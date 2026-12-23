@@ -1,4 +1,4 @@
-/* Nos ancêtres. Fond blanc, encre brune ; bleu et vert côté père, rouge et orange côté mère. */
+/* Les murmures du passé. Fond blanc, encre brune ; bleu et vert côté père, rouge et orange côté mère. */
 :root{color-scheme:light;--fond:#fff;--encre:#2a211b;--doux:#645a52;--trait:#dcd9d6;--table:#e4e5e4;--papier:#f4f5f4;--lien:#1f4fa3;--haut:64px;
 --epoux:#ff8fb8;--parent:#ffb03b;--lieu:#7fd0a0;--temoin:#86bdf5;--doute:#c9252d;
 --Auvity:#2f5fb3;--Floquet:#14808f;--Beaujard:#3b8552;--Rapinat:#6b5bb5;--Velay:#c23a55;--Volle:#cf6420;--Lepreux:#b98a00;--Desjardins:#a5428c;--Hardy:#8a5a34;
@@ -45,9 +45,9 @@ dialog::backdrop{background:rgba(42,33,27,.45)}
 
 /* accueil */
 .une{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px 28px;align-items:end;max-width:1640px;margin:auto;padding:clamp(20px,3vw,40px) max(3vw,18px) 0}
-.une h1{font:700 clamp(46px,5vw,80px)/.94 var(--titre);margin:0 0 18px}
+.une h1{font:700 clamp(46px,5vw,80px)/.94 var(--titre);margin:0 0 14px}
 .une p{font-size:21px;line-height:1.45;margin:0 0 24px;max-width:36ch}
-.une .texte{align-self:center}
+.une .texte{align-self:center}.une .sous{text-wrap:balance;font:500 26px/1.25 var(--titre);margin:0 0 18px}
 .champ{display:flex;align-items:center;gap:12px;width:100%;max-width:420px;min-height:56px;padding:0 18px;border:2px solid var(--encre);border-radius:28px;background:#fff;text-align:left;font-size:19px;color:var(--doux)}
 .champ:hover{background:var(--papier)}
 .eventail{display:block;width:100%;height:auto;overflow:visible}
@@ -208,6 +208,7 @@ footer{border-top:1px solid var(--trait);padding:28px max(4vw,18px) 40px;color:v
 }
 #pages{width:100vw;margin:auto 0 0;border-radius:14px 14px 0 0;padding:14px 18px 26px}#pages a{display:flex;gap:14px;align-items:center;min-height:56px;border-top:1px solid var(--trait);text-decoration:none;font-size:21px}#pages a:first-of-type{border:0}#pages button{width:100%;margin-top:12px;justify-content:center}
 @media(max-width:620px){
+ #menu .loupe span{display:none}#menu .loupe{padding:0 13px}#menu .marque{font-size:clamp(20px,6.2vw,25px)}
  .une .eventail{width:calc(100% + 30px);margin:0 -15px}.petit-arbre .eventail{width:calc(100% + 30px);margin:0 -15px}
  .portes{gap:22px 14px}.portes .img{height:120px}.portes b{font-size:23px}.portes span{font-size:16px}
  .familles{gap:14px 12px}.fam b{font-size:24px}.fam .encre{height:64px}.fam div{padding:10px 12px 14px}.fam span{font-size:16px}

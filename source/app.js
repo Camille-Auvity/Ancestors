@@ -1,4 +1,4 @@
-// Site « Nos ancêtres » : routes, pages et recherche. Données fabriquées par outils/donnees.py.
+// Site « Les murmures du passé » : routes, pages et recherche. Données fabriquées par outils/donnees.py.
 import {eventail,arbreProche,arbreEntier,flou} from './arbre.js';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
@@ -29,7 +29,7 @@ const NF=Object.keys(FAM).slice(0,8),SF=n=>8+NF.indexOf(n);
 const lignee=n=>{const o=[];if(n==='Hardy'){let i=HA[1];while(i){o.push(i);i=P[i].pe}return o}let s=SF(n);while(SOSA[s]){o.push(SOSA[s]);s*=2}return o};
 
 const PAGES=[['','Accueil','accueil'],['arbre','Arbre','arbre'],['familles','Familles','familles'],['carte','Carte','carte'],['histoires','Histoires','histoires'],['photos','Photos','photos'],['actes','Actes','actes'],['preuves','Est-ce sûr ?','preuves']];
-$('#menu').innerHTML=`<a class="marque" href="#accueil">Nos ancêtres</a><ul>${PAGES.slice(1).map(([r,n])=>`<li><a data-r="${r}" href="#${r||'accueil'}">${n}</a></li>`).join('')}</ul><button class="loupe" data-cherche aria-label="Chercher">${ico('loupe')}<span>Chercher</span></button>`;
+$('#menu').innerHTML=`<a class="marque" href="#accueil">Les murmures du passé</a><ul>${PAGES.slice(1).map(([r,n])=>`<li><a data-r="${r}" href="#${r||'accueil'}">${n}</a></li>`).join('')}</ul><button class="loupe" data-cherche aria-label="Chercher">${ico('loupe')}<span>Chercher</span></button>`;
 $('#bas').innerHTML=['','arbre','carte','histoires'].map(r=>PAGES.find(p=>p[0]===r)).map(([r,n,i])=>`<a data-r="${r}" href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+`<button data-plus>${ico('menu')}Tout</button>`;
 $('#pages').innerHTML=PAGES.map(([r,n,i])=>`<a href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+'<button class="b" data-ferme>Fermer</button>';
 
@@ -56,7 +56,7 @@ const descente=n=>{const o=[];if(n==='Hardy'){const y=SOSA[15],m=SOSA[7];o.push(
 
 const V={};
 V['']=()=>{const nb=A.p.length,GEN=['','','','','','','','','huit','neuf','dix','onze','douze','treize','quatorze'][Math.max(...Object.keys(SOSA).map(n=>Math.floor(Math.log2(n))))]||'dix',petit=innerWidth<=860,g=petit?3:innerWidth>1100?5:4;
- return{h:`<section class="une"><div class="texte"><h1>Nos ancêtres</h1><p>Huit familles, ${GEN} générations, des vignes de Vienne aux champs de la Creuse. Touchez un nom pour commencer.</p><button class="champ" data-cherche>${ico('loupe')}Un prénom, un nom, un village</button></div><div>${eventail({gens:g,petit})}<p class="aide-fig">Camille est en bas. Au-dessus, ses parents, puis leurs parents, et ainsi de suite.</p></div></section>
+ return{h:`<section class="une"><div class="texte"><h1>Les murmures du passé</h1><p class="sous">L’histoire des familles Auvity et Velay</p><p>Huit familles, ${GEN} générations, des vignes de Vienne aux champs de la Creuse. Touchez un nom pour commencer.</p><button class="champ" data-cherche>${ico('loupe')}Un prénom, un nom, un village</button></div><div>${eventail({gens:g,petit})}<p class="aide-fig">Camille est en bas. Au-dessus, ses parents, puis leurs parents, et ainsi de suite.</p></div></section>
  <div class="page"><h2>Par où commencer ?</h2><div class="portes">
  <a href="#arbre"><span class="img">${eventail({gens:5,nu:1})}</span><b>Se promener dans l’arbre</b><span>${nb} personnes, de proche en proche</span></a>
  <a href="#carte"><span class="img">${miniCarte(FOND.L.map((l,i)=>l?i:-1),{tout:1})}</span><b>Voir où ils vivaient</b><span>Village par village, année par année</span></a>
@@ -151,7 +151,7 @@ const defil=new Map();let avant='',tour=0;history.scrollRestoration='manual';
 const va=()=>{let h=decodeURIComponent(location.hash.slice(1)).replace(/^\//,'').replace('/','-');if(h==='accueil')h='';if(acte[h])h='acte-'+h;
  const i=h.indexOf('-'),r=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i+1),n=++tour,c=$('#contenu');if(avant)defil.set(avant[0],scrollY);
  const v=(V[r]?.(x))||{t:'Page introuvable',h:'<div class="page"><h1>Cette page n’existe pas</h1><p class="intro">Le lien est peut-être ancien. <a href="#accueil">Revenir à l’accueil</a></p></div>'};
- const pose=()=>{if(carte?.d.isConnected)carte.arret();c.innerHTML=v.h;document.title=v.t?`${v.t} | Nos ancêtres`:'Nos ancêtres';$('footer').hidden=!!v.plein;
+ const pose=()=>{if(carte?.d.isConnected)carte.arret();c.innerHTML=v.h;document.title=v.t?`${v.t} | Les murmures du passé`:'Les murmures du passé';$('footer').hidden=!!v.plein;
   const s={personne:'arbre',famille:'familles',histoire:'histoires',acte:'actes'}[r]||r;$$('[data-r]').forEach(a=>a.dataset.r===s?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   scrollTo(0,clic?0:defil.get(h)||0);clic=false;Promise.resolve(v.apres?.(c,()=>n===tour)).catch(()=>{if(n===tour)c.innerHTML='<p class="att">Cette page ne s’est pas chargée. Rechargez pour réessayer.</p>'})};
  const anime=r==='arbre'&&avant[1]==='arbre'&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
