@@ -205,7 +205,7 @@ acte(id="justin-1900",fichier="Naissance-Justin-Beaujard",personne=8,h=(21,7),cl
 titre="Naissance de Justin Beaujard",date="26 septembre 1900",lieu="Bussière-Saint-Georges (Creuse)",cadre=[350,710,1380,1190],numeros=False,
 resume="Justin naît à La Forge, à six heures du matin. Son père le déclare le soir même et signe. La marge garde deux moments de sa vie : son mariage et sa mort.",
 passages=[
-("justin","epoux","L’enfant","Justin","Justin Beaujard, l’arrière-grand-père de Cam.",[[1080,980,1178,977],[375,810,591,798]]),
+("justin","epoux","L’enfant","Justin","Justin Beaujard, l’arrière-grand-père de Camille.",[[1080,980,1178,977],[375,810,591,798]]),
 ("date","lieu","La date","Vingt-six Septembre","Le 26 septembre 1900, à six heures du soir.",[[918,739,999,739],[1236,732,1325,732]]),
 ("maire","temoin","Le maire","Pignot denis","Denis Pignot.",[[1036,759,1224,759],R(1195,1099,1368,1185)]),
 ("buss","lieu","La commune","Bussières-St georges","Bussière-Saint-Georges, où naissait déjà Gabriel en 1794.",[[1100,784,1265,781]]),
@@ -417,7 +417,7 @@ passages=[
 ("mort","lieu","Le jour et l’heure","le seize […] neuf heure du matin","Le 16 mai 1816, à neuf heures du matin.",[[600,1418,715,1416],[315,1460,700,1453]]),
 ("age","lieu","Son âge","d’auviront soixante ans","Environ 60 ans, donc né vers 1755. Son baptême n’a pas encore été lu.",[[277,1502,590,1494]]),
 ("t1","temoin","Premier témoin","claude pasquet","Claude Pasquet, 35 ans, colon au Puits. C’est sans doute le « Claude Paquet » témoin de la naissance d’Antoine en 1822.",[[330,1533,515,1527]]),
-("gab","parent","Deuxième témoin","gabriel Baujard","Gabriel Beaujard, colon au Puits. C’est très probablement son fils, l’ancêtre de Cam. L’acte lui donne 24 ans, il en a 21, et ne dit pas sa parenté.",[[838,1526,1035,1520]]),
+("gab","parent","Deuxième témoin","gabriel Baujard","Gabriel Beaujard, colon au Puits. C’est très probablement son fils, l’ancêtre de Camille. L’acte lui donne 24 ans, il en a 21, et ne dit pas sa parenté.",[[838,1526,1035,1520]]),
 ("puis","lieu","Le lieu du décès","en la maison situé au puis","Le Puits, à Nouzerines, où la famille vit déjà en 1814.",[[425,1648,855,1634],[280,1366,485,1360]])],
 lignes=["L’an mil huit cent seize, le {date|dix sept} du mois de {date|mai}, à dix heure du matin, par-devant Nous, {maire|jean pignot maire} fesant les fonctions d’Officier de l’Etat civil de la commune de {nouz|nouzerines}, canton de Boussac, département de la Creuse, sont comparus","{fils|Etienne Baujard} âgés de trente trois ans collon demeurant {puis|au lieux du puis} de cette commune de nouzerines {fils|fils aux deffunt}","lesquels nous ont déclaré que, {mort|le seize} de ce mois, à {mort|neuf heure du matin} est decédé {etienne|Etienne Baujard} agés {age|d’auviront soixante ans} ; et les dittes déclarations faites en presence de {t1|claude pasquet} âgés de trente cinq ans et {gab|gabriel Baujard} âgé de vingt quatre ans tout les deux collon demeurant aux susdit lieux du puis de cette commune de nouzerines","est décédé {puis|en la maison situé au puis}","et les déclarans, après que lecture leur a été faite du présent Acte, ont déclaré ne savoir signés."],
 signatures="{maire|Pignot maire}",
@@ -452,7 +452,7 @@ source="État civil de Nouzerines, décès de 1878, acte n° 5. "+AD+"."+SC)
 
 acte(id="silvain-1885",fichier="Deces-Beaujard-Silvain",personne=6,h=(26,9),cles=DECES,nomEcrit="silvain",strip=1,marge=.6,
 titre="Décès de Silvain Beaujard",date="10 février 1885",lieu="Nouzerines (Creuse)",cadre=[285,110,1450,1245],numeros=False,
-resume="Silvain meurt à trente ans. Juste au-dessus, sur la même page, il y a l’acte de son fils Jean, mort onze jours plus tôt à dix mois. Jacques, l’ancêtre de Cam, a huit ans.",
+resume="Silvain meurt à trente ans. Juste au-dessus, sur la même page, il y a l’acte de son fils Jean, mort onze jours plus tôt à dix mois. Jacques, l’ancêtre de Camille, a huit ans.",
 passages=[
 ("silvain","epoux","Le défunt","Beaujard Silvain","Silvain Beaujard, cultivateur.",[[905,953,1227,947],[292,1036,558,1030]]),
 ("date","lieu","La date de l’acte","onze […] février","Le 11 février 1885, à trois heures de l’après-midi.",[[960,740,1050,737],[1277,736,1375,732]]),

@@ -159,7 +159,7 @@ let q0='';
 function accueil(){sel=pers=null;lieu=null;$('pan').innerHTML=`<div id="accueil"><h1>Où vivaient-ils ?</h1>
 <p>Touchez un village pour voir qui y a vécu, ou choisissez une famille pour suivre son chemin. Le bouton Lecture fait défiler les années.</p>
 <input id="q" type="search" placeholder="Chercher un nom ou un lieu" aria-label="Chercher un nom ou un lieu" autocomplete="off" value="${esc(q0)}"><div id="res" class="res"></div>
-<div id="cote"><div class="deux">${[['Papa',[0,1,2,3]],['Maman',[4,5,6,7]]].map(([c,a])=>`<section style="--c:${C[c]}"><div class="tete"><h3>Côté ${c==='Papa'?'du père':'de la mère'} de Cam</h3><button class="lien" data-cote="${a}">Voir les quatre</button></div>${a.map(lignee).join('')}</section>`).join('')}</div>
+<div id="cote"><div class="deux">${[['Papa',[0,1,2,3]],['Maman',[4,5,6,7]]].map(([c,a])=>`<section style="--c:${C[c]}"><div class="tete"><h3>Côté ${c==='Papa'?'du père':'de la mère'} de Camille</h3><button class="lien" data-cote="${a}">Voir les quatre</button></div>${a.map(lignee).join('')}</section>`).join('')}</div>
 <label class="coche"><input type="checkbox" id="aut"${autres?' checked':''}>Ajouter les frères, sœurs et familles par alliance</label>
 <p class="doux">Un point est une commune, plus gros s'il y a plus d'événements connus. Un trait relie deux lieux connus d'une lignée, sans dire la route suivie. En pointillé, un lien de famille n’est pas encore prouvé par un acte.</p></div></div>`;
   $('q').oninput=cherche;$('aut').onchange=e=>{autres=e.target.checked;redess()};cherche();redess()}
@@ -172,7 +172,7 @@ const RET='<button class="retour" data-retour>Retour à toutes les familles</but
 const affiche=h=>{$('pan').innerHTML=h;$('pan').scrollTop=0;redess()};
 function ouvreLig(a){sel=a;pers=lieu=null;
   const pts=a.flatMap(k=>chem[k].map(s=>[L[s.l][2],L[s.l][3]]));
-  if(a.length>1){affiche(RET+`<h2>Côté ${a[0]<4?'du père':'de la mère'} de Cam</h2><p class="doux">Choisissez une famille pour lire ses étapes.</p>${a.map(lignee).join('')}`);return cadre(pts)}
+  if(a.length>1){affiche(RET+`<h2>Côté ${a[0]<4?'du père':'de la mère'} de Camille</h2><p class="doux">Choisissez une famille pour lire ses étapes.</p>${a.map(lignee).join('')}`);return cadre(pts)}
   const k=a[0],ch=lig[k],pris=new Set(chem[k].map(s=>s.x));
   affiche(RET+`<h2>${NOMS[k]}</h2><p class="doux">De génération en génération. En plus clair, ce qui arrive après le passage à la génération suivante.</p><ol style="--c:${k<4?C.Papa:C.Maman}">${ch.map(id=>`<li class="gen"><button class="lien" data-pers="${id}">${esc(P[id].nom)}</button><ul>${(evDe[id]||[]).map(x=>evL(x,pris.has(x)||!E[x][0]?'':'apres')).join('')||`<li class="doux">${P[id].ne?'Naissance : '+esc(P[id].ne)+'. ':''}Aucun lieu connu.</li>`}</ul>${doute(id)}</li>`).join('')}</ol>`);cadre(pts)}
 function ouvreLieu(i,z){lieu=i;const l=L[i],vus=new Set(),h=[];

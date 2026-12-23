@@ -11,7 +11,7 @@ SANS="Image du dossier de famille, sans cote ni numéro de vue notés."
 v=V(0,0,1770)
 acte(id="volle-chabrial-1777",dossier="/mnt/project-files/site/outils/images-composees/",fichier="Mariage-Fils-Jacques-Volle-1777",personne=0,h=(34,10),cles=MARIAGE,nomEcrit="pere",marge=.45,
 titre="Mariage du fils de Jacques Volle",date="21 octobre 1777",lieu="Mézilhac (Ardèche)",cadre=[0,60,1770,960],
-resume="Le marié s’appelle Jacques, comme son père. C’est un frère de Pierre, l’ancêtre de Cam. L’acte montre où vivait la famille : le mas de Combechave, à Mézilhac.",
+resume="Le marié s’appelle Jacques, comme son père. C’est un frère de Pierre, l’ancêtre de Camille. L’acte montre où vivait la famille : le mas de Combechave, à Mézilhac.",
 passages=[
 ("date","lieu","La date","l’an mil sept cens soixante et dix sept et le vingt uneme octobre","Le 21 octobre 1777.",v([250,108,1570,132])),
 ("jac","epoux","Le marié","jaques volle","Jacques Volle, le fils. Son nom est repris dans la marge.",v([950,235,1225,230],[45,115,185,110],[65,165,160,162])),
@@ -35,14 +35,14 @@ source=BMS+", vues 228 et 229.",lien=AR+"dec1775fd17499ec7edff183b25fdd25/daogrp
 v=V(0,714,858)
 acte(id="francoise-1778",fichier="Naissance-Fille-Francoise-Volle-1778",personne=0,h=(20,6),cles=NAISS,nomEcrit="pere",marge=.45,
 titre="Baptême de Françoise Volle",date="9 mai 1778",lieu="Mézilhac (Ardèche)",cadre=[0,710,858,915],
-resume="Françoise est la plus jeune enfant connue de Jacques Volle. Son frère Jean Pierre et sa sœur Jeanne sont parrain et marraine. Est-ce Pierre, l’ancêtre de Cam ? Rien ne le prouve.",
+resume="Françoise est la plus jeune enfant connue de Jacques Volle. Son frère Jean Pierre et sa sœur Jeanne sont parrain et marraine. Est-ce Pierre, l’ancêtre de Camille ? Rien ne le prouve.",
 passages=[
 ("date","lieu","La date","L’an mille sept cents soixante dix huit et le neufvieme may","Le 9 mai 1778. L’enfant est née et baptisée ce jour-là.",v([220,95,1590,55])),
 ("fr","epoux","L’enfant","françoise volle","Françoise Volle.",v([445,145,820,135],[45,120,205,115],[50,165,150,162])),
 ("pere","parent","Le père","jacques","Jacques Volle, le même que dans l’acte de 1777.",v([1160,120,1330,112])),
 ("mere","parent","La mère","suzonne chambonnet","Suzanne Chambonnet, écrite « suzonne ».",v([1475,115,1700,108],[215,210,495,200])),
 ("mas","lieu","Où vit la famille","mas de Combechaue","Combechave, comme en 1777. Le prieur écrit u pour v.",v([720,200,1240,180])),
-("jp","doute","Le parrain","jean pierre volle son frere","Jean Pierre, frère de l’enfant. Pour être parrain, il doit être déjà grand. Pierre, l’ancêtre de Cam, a environ 53 ans en 1831 : il serait trop jeune, sauf si son âge est faux. L’idée que ce soit le même homme reste donc fragile.",v([505,265,1090,245])),
+("jp","doute","Le parrain","jean pierre volle son frere","Jean Pierre, frère de l’enfant. Pour être parrain, il doit être déjà grand. Pierre, l’ancêtre de Camille, a environ 53 ans en 1831 : il serait trop jeune, sauf si son âge est faux. L’idée que ce soit le même homme reste donc fragile.",v([505,265,1090,245])),
 ("jea","temoin","La marraine","jeanne volle sa soeur","Jeanne Volle, sœur de l’enfant.",v([1390,240,1700,220],[200,330,390,320])),
 ("and","temoin","Un témoin","andré chassons","André Chasson, qui ne sait pas écrire.",v([580,325,925,310])),
 ("pri","temoin","Le prieur","Michel prieur","Michel, le curé de Mézilhac, qui porte ici le titre de prieur.",v([410,400,890,390]))],
@@ -62,7 +62,7 @@ passages=[
 ("maire","temoin","Le maire","jacques aulagnier","Jacques Aulagnier, maire. Il signe seul.",v([850,345,1590,342])+w([835,1130,1510,1110])),
 ("mez","lieu","La commune","Mézilhac","Mézilhac, dans le canton d’Antraigues.",v([740,460,1000,452])),
 ("chab","temoin","Le premier déclarant","jean pierre chabrial","Jean Pierre Chabrial, 40 ans environ, tisserand et voisin.",v([545,583,1190,578])),
-("and","parent","Le fils, second déclarant","André volle, vingt trois ans, tailleur d’habits, fils","André Volle, l’ancêtre de Cam. À 23 ans, il est déjà tailleur d’habits. Il serait donc né vers 1808.",v([505,770,930,760],[500,820,800,815],[1205,805,1590,800],[1110,875,1250,870])),
+("and","parent","Le fils, second déclarant","André volle, vingt trois ans, tailleur d’habits, fils","André Volle, l’ancêtre de Camille. À 23 ans, il est déjà tailleur d’habits. Il serait donc né vers 1808.",v([505,770,930,760],[500,820,800,815],[1205,805,1590,800],[1110,875,1250,870])),
 ("feu","lieu","Où ils vivent","la feuille","La Feuille, un lieu de Mézilhac. Le père et le fils y habitent.",v([490,880,830,875])+w([1360,95,1420,95],[465,185,690,180])),
 ("pierre","epoux","Le défunt","pierre volle","Pierre Volle. La marge répète son nom.",v([40,145,220,138],[100,220,265,218])+w([420,60,830,55])),
 ("age","doute","Son âge","cinquante [trois ?]","Sans doute 53 ans, mais le dernier chiffre se lit mal. Il serait né vers 1778.",w([1280,40,1690,35])),
@@ -138,7 +138,7 @@ passages=[
 ("chef","lieu","Où ils vivent","au chef lieu de Mezilhac","Au chef-lieu, c’est-à-dire au village même.",v([555,770,1250,752])),
 ("naiss","lieu","Le jour de naissance","le jour precedent à trois heure du matin","Le 16 août 1848, à trois heures du matin. En 1873, l’acte de mariage dira le 17 par erreur.",v([555,880,970,865],[1155,877,1255,874],[1570,877,1800,872],[365,950,640,942])),
 ("mere","parent","La mère","victoire sagnial","Victoire Sanial, 36 ans, ménagère. Son nom est écrit « Sagnial ».",w([495,147,1050,137],[345,200,1080,192])),
-("enf","epoux","L’enfant","André","André Volle, l’ancêtre de Cam.",v([25,372,215,367],[20,470,235,462])+w([545,330,785,317])),
+("enf","epoux","L’enfant","André","André Volle, l’ancêtre de Camille.",v([25,372,215,367],[20,470,235,462])+w([545,330,785,317])),
 ("tem","temoin","Les témoins","jean pierre delubac, jacques souche","Deux voisins : Jean Pierre Delubac, 39 ans, cultivateur, et Jacques Souche, 35 ans, voiturier. Ils ne savent pas signer.",w([360,440,910,427],[470,607,940,597]))],
 lignes=["L’an mil huit cent quarante-{date|huit}, le {date|dix sept} du mois d’{date|août}, à huit heure du matin","Par-devant nous {maire|jean pierre beydon maire} Officier de l’état civil de la commune de Mezilhac canton d’antraigues département de l’Ardèche, est comparu :","{pere|André volle} âgé de {pere|quarante un} ans, profession de {pere|cultivateur} demeurant {chef|au chef lieu de Mezilhac}","lequel nous a présenté un enfant du sexe masculin né le {naiss|jour precedent} à {naiss|trois} heure du {naiss|matin} à {naiss|Mezilhac} commune dud. Mezilhac","enfant legitime de lui déclarant et de {mere|victoire sagnial} son épouse {mere|menagère agée de trente six ans} domiciliée avec son mari","auquel enfant le dit comparant a déclaré donner les prénoms de {enf|André}","Lesdites déclaration et présentation faites en présence de {tem|jean pierre delubac} âgé de trente neuf ans, profession de cultivateur demeurant à Mezilhac voisin","et de {tem|jacques souche} âgé de trente cinq ans, profession de voiturier demeurant à Mezilhac voisin","Et ont, les dit declarant et temoins déclaré ne savoir signer l’acte ci-dessus, après qu’il leur en a été fait lecture"],
 signatures="{maire|Beydon}",

@@ -10,14 +10,14 @@ PR="Registre de Préveranges (Cher), 1744-1790. Photo du registre de la commune,
 v=V(139,924,982);w=V(1232,216,865)
 acte(id="auvity-joanny-1734",fichier="Mariage-Auvity-Joanny-1734-Culan",personne=1,h=(23,9),cles=MARIAGE,nomEcrit="pierre",marge=.45,
 titre="Mariage de Pierre Auvity et Gilberte Joanny",date="2 mars 1734",lieu="Culan (Cher)",cadre=[130,200,2110,1570],
-resume="Trois mariages en un seul acte : Gilbert Auvity marie le même jour ses enfants Marie Jeanne, Silvain et Pierre. Marie Jeanne et Silvain épousent un frère et une sœur, les Bigouret. Pierre, l’ancêtre de Cam, épouse Gilberte Joanny.",
+resume="Trois mariages en un seul acte : Gilbert Auvity marie le même jour ses enfants Marie Jeanne, Silvain et Pierre. Marie Jeanne et Silvain épousent un frère et une sœur, les Bigouret. Pierre, l’ancêtre de Camille, épouse Gilberte Joanny.",
 passages=[
 ("date","lieu","La date","L’an mil sept cent trente quatre le deux de mars","Le 2 mars 1734.",v([200,80,1430,35])),
 ("mj","parent","La sœur de Pierre","marie jeanne auvity","Marie Jeanne Auvity, qui épouse François Bigouret.",v([1110,250,1690,205])),
 ("gil1","parent","Le père","gilbert auvity laboureur","Gilbert Auvity, laboureur à Culan. L’acte le nomme trois fois, une par enfant.",v([260,345,900,315],[215,475,580,460],[220,752,570,735])),
 ("mere","parent","La mère","deffunte anne meardon","Anne Meardon, déjà morte.",v([1020,300,1680,265],[690,455,1490,410],[690,735,1420,700])),
 ("sil","parent","Le frère de Pierre","Silvain auvity","Silvain Auvity, qui épouse Anne Bigouret, la sœur de François.",v([1310,360,1690,335])),
-("pierre","epoux","Le marié","pierre auvity","Pierre Auvity, l’ancêtre de Cam.",v([1240,657,1620,635])),
+("pierre","epoux","Le marié","pierre auvity","Pierre Auvity, l’ancêtre de Camille.",v([1240,657,1620,635])),
 ("gilb","epoux","La mariée","gilberte joanny","Gilberte Joanny. Elle meurt avant 1744, quand Pierre se remarie.",v([930,803,1360,780])),
 ("pma","parent","Le père de la mariée","defunt Claude joanny","Claude Joanny, déjà mort.",v([1490,755,1750,745],[200,892,560,880])),
 ("mma","parent","La mère de la mariée","deffte marguerite dupuis","Marguerite Dupuis, déjà morte.",v([690,877,1390,855])),
@@ -100,7 +100,7 @@ source=PR,lien="http://180187.free.fr/1744-1790/1760/253vvf.jpg")
 v=V(77,724,986);w=V(77,1016,986)
 acte(id="auvity-lorcerie-1763",fichier="Mariage-Auvity-Lorcerie-1763-Francois-frere-de-Gilbert-Preveranges",personne=1,h=(19,8),cles=MARIAGE,nomEcrit="francois",marge=.8,numeros=False,
 titre="Mariage de François Auvity, frère de Gilbert",date="1er février 1763",lieu="Préveranges (Cher)",cadre=[90,730,1045,1345],
-resume="François n’est pas un ancêtre de Cam, c’est le frère de Gilbert. Mais son mariage compte : son fils, un autre Gilbert, est le « cousin germain » qui permet de rattacher la suite de la lignée. L’encre est très pâle, seuls les passages sûrs sont transcrits.",
+resume="François n’est pas un ancêtre de Camille, c’est le frère de Gilbert. Mais son mariage compte : son fils, un autre Gilbert, est le « cousin germain » qui permet de rattacher la suite de la lignée. L’encre est très pâle, seuls les passages sûrs sont transcrits.",
 passages=[
 ("date","lieu","La date","L’an mil sept cent soixante et trois le premier jour du mois de fevrier","Le 1er février 1763.",v([255,80,1560,65])),
 ("francois","epoux","Le marié","francois auvity","François Auvity.",v([1100,133,1400,130])),
@@ -162,7 +162,7 @@ source="Décès de Mesples, 1793-1894, 2 MI EC179/2, vue 29. Archives départeme
 v=V(1147,397,955);w=V(1147,878,955)
 acte(id="auvity-pasquet-1809",fichier="Mariage-Auvity-Pasquet-1809-Saint-Palais",personne=2,h=(21,9),cles=MARIAGE,nomEcrit="gilbert",strip=1,marge=.6,numeros=False,
 titre="Remariage de Gilbert Auvity et Catherine Pasquet",date="27 juin 1809",lieu="Saint-Palais (Allier)",cadre=[1145,400,2110,1370],
-resume="Veuf depuis un an, Gilbert se remarie à Saint-Palais, sous Napoléon. L’acte donne la date de la mort de sa première femme, Marie Martinat, l’ancêtre de Cam. Il ne nomme pas les parents de Gilbert.",
+resume="Veuf depuis un an, Gilbert se remarie à Saint-Palais, sous Napoléon. L’acte donne la date de la mort de sa première femme, Marie Martinat, l’ancêtre de Camille. Il ne nomme pas les parents de Gilbert.",
 passages=[
 ("date","lieu","La date","Le vingt septieme jour du mois de juin mil huit Cent neuf De Lempire francois","Le 27 juin 1809.",v([1090,170,1770,168],[320,192,1220,222])),
 ("pal","lieu","La commune","St pallais","Saint-Palais, dans l’Allier.",v([525,92,750,90])),
@@ -173,7 +173,7 @@ passages=[
 ("cath","epoux","La mariée","Caterine paquet","Catherine Pasquet, 44 ans selon l’acte, qui la dit née le 22 janvier 1763 à Soumans, dans la Creuse. Elle en a donc 46.",v([610,383,895,402],[20,440,275,430],[25,500,240,490])),
 ("pma","parent","Ses parents","pierre paquet […] francoise quéretard","Pierre Pasquet et Françoise Quéretard, morts tous les deux. Le maire s’était trompé et a rayé deux passages.",v([1400,372,1670,365],[315,540,700,548])),
 ("jac","temoin","Un témoin Auvity","jasque auvity agé De trente an","Jacques Auvity, 30 ans, propriétaire à la Ville-Rémond, commune de Saint-Sauvier. Sa parenté n’est pas dite.",w([610,395,1220,415])),
-("floq","temoin","Un témoin Floquet","pierre floquet agé De quarante huite an","Pierre Floquet, 48 ans, propriétaire au Trent, à Saint-Palais. Rien ne dit qu’il est de la famille Floquet de Cam.",w([1590,525,1775,520],[295,560,960,582])),
+("floq","temoin","Un témoin Floquet","pierre floquet agé De quarante huite an","Pierre Floquet, 48 ans, propriétaire au Trent, à Saint-Palais. Rien ne dit qu’il est de la famille Floquet de Camille.",w([1590,525,1775,520],[295,560,960,582])),
 ("maire","temoin","Le maire","blaise aumeusnier maire","Blaise Aumeusnier. Il enterrera aussi Denis en 1837.",w([1605,105,1735,102],[345,165,710,160],[1060,890,1345,885]))],
 lignes=["mairie De {pal|St pallais} arondissement Communal De montluçon département De Lallier. Aujourd’huit {date|Le vingt septieme jour du mois de juin mil huit Cent neuf De Lempire francois} acte De mariage de {gilbert|jilbert auvity} {age|agé De quarante sept an} {dom|journaillier au vilage De dommaire psse De mesple} {marie|veufe De defunte marie martinat Décedé Le vingt Deux mars mil huit Cent huite}","et {cath|Caterine paquet} fille majeur De défunt {pma|pierre paquet} Decedé Le [rayé] treze pluviose L’an sept De La republique agé De soixante et quinze an et De défunte {pma|francoise quéretard} Décédé Le vingt Cinq novembre mil sept Cent soixante et huite. Laditte Caterine paquet agé De quarante quatre an né Le vingt Deux janvier mil sept Cent soixante trois de La Commune De soument département De La Creuze (…)","(…) tous Lesquel acte il a Eté Donné Lecture par mois {maire|blaise aumeusnier maire} De La Commune De St. pallais (…) Les Dist Epoux présent ont Déclaré prendre en mariage, Ledits jilbert auvity prendre pour Epouze Caterine paquet et La Ditte Caterine paquet prendre pour Epoux jilbert auvity","en présence De {jac|jasque auvity agé De trente an} propriaitaire au vilage de Lavile rémon Commune De St sauvier et De pierre fromentaux agé De vingt huite ans journaillier au vilage De La forest Decette Commune et De {floq|pierre floquet agé De quarante huite an} propriaitaire au vilage Du trent Decette Commune et De josephe Des fauchaire agé de trente un an (…) Commune De mesples Cultivateur","(…) les partie et témoin Déclaré ne savoir signé"],
 signatures="{maire|Aumeusnier m.re}",
@@ -367,12 +367,12 @@ source="État civil de Préveranges, naissances de 1893. "+CH+SC)
 v=V(217,1197,1080);w=V(1517,92,941)
 acte(id="gabriel-auvity-1895",dossier=LI,fichier="Deces-Gabriel-Auvity",personne=4,h=(20,8),cles=DECES,nomEcrit="gabriel",marge=.45,numeros=False,
 titre="Décès de Gabriel Auvity",date="4 mars 1895",lieu="Préveranges (Cher)",cadre=[215,85,2465,1750],
-resume="Gabriel meurt à l’Âge, chez lui, à 67 ans. Deux de ses fils vont le déclarer deux heures après. François signe, Louis ne sait pas. Victor, l’arrière-grand-père de Cam, a un an.",
+resume="Gabriel meurt à l’Âge, chez lui, à 67 ans. Deux de ses fils vont le déclarer deux heures après. François signe, Louis ne sait pas. Victor, l’arrière-grand-père de Camille, a un an.",
 passages=[
 ("date","lieu","La date","quatre […] Mars […] une heure du soir","Le 4 mars 1895, à une heure de l’après-midi.",v([1230,58,1385,55],[460,118,610,115],[790,115,1190,113])),
 ("maire","temoin","Le maire","Jean-Maurice Morand, Chevalier du Mérite Agricole, maire","Jean Maurice Morand, qui tient à son titre.",v([440,190,1670,185],[450,245,890,243])+w([1290,1005,1660,980])),
 ("prev","lieu","La commune","Préveranges","Préveranges, dans le Cher.",v([530,293,825,292])),
-("louis","parent","Premier déclarant","Auvity Louis, fils du décédé","Louis Auvity, 37 ans, 38 selon sa naissance. C’est l’ancêtre de Cam.",v([820,353,1580,348])+w([1430,785,1650,785],[65,805,180,805])),
+("louis","parent","Premier déclarant","Auvity Louis, fils du décédé","Louis Auvity, 37 ans, 38 selon sa naissance. C’est l’ancêtre de Camille.",v([820,353,1580,348])+w([1430,785,1650,785],[65,805,180,805])),
 ("franc","parent","Deuxième déclarant","Auvity François, autre fils du décédé","François Auvity, 27 ans. Il signe.",v([420,533,1450,527])+w([320,890,615,885])),
 ("gabriel","epoux","Le défunt","Auvity Gabriel","Gabriel Auvity, propriétaire. Son nom est aussi dans la marge.",v([975,700,1475,695],[35,215,325,198])),
 ("femme","parent","Sa femme","époux de Françoise Cotineau","Françoise Cotineau, épousée quarante-quatre ans plus tôt.",v([1495,695,1770,695],[370,770,980,765])),

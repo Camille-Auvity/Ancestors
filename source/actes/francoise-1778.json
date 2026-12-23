@@ -8,7 +8,7 @@
   858,
   915
  ],
- "resume": "Françoise est la plus jeune enfant connue de Jacques Volle. Son frère Jean Pierre et sa sœur Jeanne sont parrain et marraine. Est-ce Pierre, l’ancêtre de Cam ? Rien ne le prouve.",
+ "resume": "Françoise est la plus jeune enfant connue de Jacques Volle. Son frère Jean Pierre et sa sœur Jeanne sont parrain et marraine. Est-ce Pierre, l’ancêtre de Camille ? Rien ne le prouve.",
  "cles": {
   "epoux": "L’enfant",
   "parent": "Ses parents",
@@ -245,7 +245,7 @@
    "type": "doute",
    "nom": "Le parrain",
    "lu": "jean pierre volle son frere",
-   "note": "Jean Pierre, frère de l’enfant. Pour être parrain, il doit être déjà grand. Pierre, l’ancêtre de Cam, a environ 53 ans en 1831 : il serait trop jeune, sauf si son âge est faux. L’idée que ce soit le même homme reste donc fragile.",
+   "note": "Jean Pierre, frère de l’enfant. Pour être parrain, il doit être déjà grand. Pierre, l’ancêtre de Camille, a environ 53 ans en 1831 : il serait trop jeune, sauf si son âge est faux. L’idée que ce soit le même homme reste donc fragile.",
    "zones": [
     {
      "p": [
@@ -531,6 +531,6 @@
    "1904"
   ]
  ],
- "ligneeTitre": "La lignée, de Jacques Volle à Cam",
- "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+ "ligneeTitre": "La lignée, de Jacques Volle à Camille",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Camille."
 }

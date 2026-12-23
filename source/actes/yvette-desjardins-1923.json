@@ -8,7 +8,7 @@
   2175,
   1167
  ],
- "resume": "Yvette est la première naissance de l’année 1923 à Celles-sur-Aisne. Deux femmes du village sont témoins. Elle deviendra la mère de Monique, la grand-mère de Cam, et mourra le 6 juin 1996.",
+ "resume": "Yvette est la première naissance de l’année 1923 à Celles-sur-Aisne. Deux femmes du village sont témoins. Elle deviendra la mère de Monique, la grand-mère de Camille, et mourra le 6 juin 1996.",
  "cles": {
   "epoux": "L’enfant",
   "parent": "Ses parents",
@@ -85,7 +85,7 @@
    "type": "epoux",
    "nom": "L’enfant",
    "lu": "Yvette",
-   "note": "Yvette, l’arrière-grand-mère de Cam. Un seul prénom.",
+   "note": "Yvette, l’arrière-grand-mère de Camille. Un seul prénom.",
    "zones": [
     {
      "p": [
@@ -635,6 +635,6 @@
    "1923"
   ]
  ],
- "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
- "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Camille",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Camille, par sa fille Monique."
 }

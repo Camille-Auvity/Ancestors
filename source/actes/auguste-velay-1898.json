@@ -343,7 +343,7 @@
    "type": "epoux",
    "nom": "L’enfant",
    "lu": "Auguste Claude Antoine",
-   "note": "Auguste, l’arrière-grand-père de Cam.",
+   "note": "Auguste, l’arrière-grand-père de Camille.",
    "zones": [
     {
      "p": [
@@ -839,6 +839,6 @@
    "1898"
   ]
  ],
- "ligneeTitre": "La lignée, de Louis Velay à Cam",
- "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+ "ligneeTitre": "La lignée, de Louis Velay à Camille",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Camille."
 }

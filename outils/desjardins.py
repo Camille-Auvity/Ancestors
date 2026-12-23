@@ -18,7 +18,7 @@ titre="Baptême de Jean-Baptiste Desjardins",date="14 août 1739",lieu="Hordain 
 resume="Le plus ancien acte des Desjardins. Le curé écrit le nom comme il l’entend : « Degardin ». Le parrain signe lui-même, d’une main lente, lettre après lettre.",
 passages=[
 ("date","lieu","La date","L’an mil sept cens trent neuf le quatorze aout […] né le treize","Né le 13 août 1739, baptisé le lendemain.",v([25,150,1475,172],[960,250,1335,255])),
-("jb","epoux","L’enfant","Jean Baptiste degardin","Jean-Baptiste, l’ancêtre de Cam. « Degardin » est la forme picarde de Desjardins.",v([215,245,895,250])),
+("jb","epoux","L’enfant","Jean Baptiste degardin","Jean-Baptiste, l’ancêtre de Camille. « Degardin » est la forme picarde de Desjardins.",v([215,245,895,250])),
 ("jean","parent","Le père","Jean françois","Jean François. Il est absent au baptême. Sa propre naissance n’a pas été trouvée.",v([1600,245,1775,245],[20,325,235,325])),
 ("neve","parent","La mère","marie margtte neve","Marie Marguerite Neve. Le prénom est abrégé.",v([465,330,1135,330])),
 ("par","temoin","Le parrain","Jean françois margerin","Il signe en grosses lettres détachées.",v([255,395,925,402],[20,615,755,615])),
@@ -60,7 +60,7 @@ titre="Baptême d’Albert François Desjardins",date="19 octobre 1764",lieu="Ho
 resume="Albert naît à cinq heures du matin et il est baptisé le jour même. Il porte le prénom de son grand-père maternel, le berger Albert Avet. Il vivra quatre-vingt-un ans.",
 passages=[
 ("date","lieu","La date","L’an mil sept cent soixante quatre le dix neuf octobre […] né le même jour à cinq heures du matin","Le 19 octobre 1764, à cinq heures du matin.",v([50,115,1745,100],[50,225,875,212],[470,325,1755,322],[65,440,465,435])),
-("albert","epoux","L’enfant","albert françois","Albert, l’ancêtre de Cam.",v([1395,205,1755,215],[80,325,430,322])),
+("albert","epoux","L’enfant","albert françois","Albert, l’ancêtre de Camille.",v([1395,205,1755,215],[80,325,430,322])),
 ("jb","parent","Le père","jean baptiste desjardins ouvrier","Jean-Baptiste, le marié de 1762. Il est absent au baptême.",v([1215,420,1755,415],[50,555,800,545])),
 ("mf","parent","La mère","marie françoise avet","Marie Françoise Avet.",v([1050,535,1750,530],[60,670,245,665])),
 ("par","temoin","Le parrain","dominique Lépine garçon tonnelier","Un jeune tonnelier du village.",v([35,765,1560,755],[95,1110,520,1112])),
@@ -123,7 +123,7 @@ titre="Naissance de Jean-Baptiste Desjardins",date="24 novembre 1813",lieu="Hord
 resume="Onze mois après le mariage de ses parents naît un deuxième Jean-Baptiste, comme son père et son arrière-grand-père. Il sera jardinier, puis cabaretier. Quinze jours plus tôt, sur la page de gauche, son oncle Albert se mariait.",
 passages=[
 ("date","lieu","La date","L’an mil huit cent treize, le vingt cinq novembre […] né le vingt quatre novembre a sept heures du soir","Né le 24 novembre 1813 à dix-neuf heures, déclaré le lendemain matin.",a([225,72,1755,45],[1460,300,1740,292],[250,394,1030,370])),
-("jb","epoux","L’enfant","jean Baptiste","Jean-Baptiste, l’ancêtre de Cam.",b([305,84,640,75])+a([5,262,215,258])),
+("jb","epoux","L’enfant","jean Baptiste","Jean-Baptiste, l’ancêtre de Camille.",b([305,84,640,75])+a([5,262,215,258])),
 ("pere","parent","Le père","jean baptiste desjardin agé de vingt un ans, couvreur de paille","Jean-Baptiste, 21 ans, le marié de 1812.",a([1465,172,1770,155],[260,255,1310,235])+b([275,408,580,395])),
 ("mere","parent","La mère","albertine Neve son épouse","Albertine Nève.",a([1490,358,1700,350],[250,475,600,458])),
 ("tem","temoin","Les témoins","albert desjardin, jardinier ; Michel plume, cultivateur","Albert, 25 ans, est très probablement le frère du père, jardinier et témoin au mariage de 1812.",b([470,140,1630,110],[250,222,555,210],[640,400,1005,396],[1035,394,1275,388])),
@@ -140,7 +140,7 @@ titre="Naissance de Théophile Desjardins",date="5 mars 1844",lieu="Hordain (Nor
 resume="Théophile naît sur la grande route de Bouchain à Cambrai, où son père est jardinier. Le greffier a une écriture à lui : ses « t » et ses « l » se ressemblent, et les noms importants sont tracés en lettres d’imprimerie.",
 passages=[
 ("date","lieu","La date","L’an mil huit cent quarante quatre, le six mars […] né hier, à dix heures du soir","Né le 5 mars 1844 à vingt-deux heures.",a([335,64,1760,72],[575,364,1200,366])),
-("theo","epoux","L’enfant","theophile","Théophile, l’ancêtre de Cam.",b([330,134,555,134])+a([20,212,265,212],[20,264,290,264])),
+("theo","epoux","L’enfant","theophile","Théophile, l’ancêtre de Camille.",b([330,134,555,134])+a([20,212,265,212],[20,264,290,264])),
 ("jb","parent","Le père","jean baptiste desjardin, agé de trente ans, jardinier","Jean-Baptiste, né en 1813. Il est le seul à signer avec le maire.",a([335,262,1555,270])+b([370,440,530,430])),
 ("mere","parent","La mère","félicité caplier, agée de vingt cinq ans, fileuse","Félicité Caplier, née vers 1819.",a([675,466,1755,468])),
 ("route","lieu","Le lieu","grande route de bouchain à Cambrai","La route qui traverse Hordain.",a([1075,416,1765,418],[320,466,530,466])),
@@ -185,7 +185,7 @@ passages=[
 ("neve","parent","Son épouse","Nève Albertine Joseph, âgée de quatre-vingt-quatre ans, fileuse","Albertine, 84 ans, toujours fileuse. Elle avait huit ans de plus que lui, comme en 1812.",b([430,162,1750,190],[35,247,340,247])),
 ("rue","lieu","Le lieu","rue du Culot","La même rue que son père en 1845.",b([775,347,1175,345])),
 ("louis","temoin","Un fils","Desjardins Louis, âgé de quarante-quatre ans, jardinier","Louis, né vers 1824.",a([555,167,1760,187],[30,247,195,247])),
-("fils","temoin","L’autre fils","Desjardins Jean Baptiste, âgé de cinquante-quatre ans, cabaretier","Jean-Baptiste, né en 1813, l’ancêtre de Cam. Il est passé du jardin au cabaret.",a([115,337,1760,362],[30,417,130,417])),
+("fils","temoin","L’autre fils","Desjardins Jean Baptiste, âgé de cinquante-quatre ans, cabaretier","Jean-Baptiste, né en 1813, l’ancêtre de Camille. Il est passé du jardin au cabaret.",a([115,337,1760,362],[30,417,130,417])),
 ("sign","temoin","Les signatures","Desjardins L — desjardins — A. Caudmont","Les deux fils, puis le maire. Le « L » semble être celui de Louis.",b([125,602,765,612],[850,607,1130,607],[1190,628,1670,625]))],
 lignes=["[…] [can]ton de Bouchain, arrondissement de Valenciennes, département du","Nord, ont comparu {louis|Desjardins Louis, âgé de quarante quatre ans, jar-}","{louis|dinier}, domicilié en cette commune, fils du défunt ci-après désigné,","et {fils|Desjardins Jean-Baptiste, âgé de cinquante-quatre ans, cabare-}","{fils|tier}, domicilié en cette commune, fils du défunt, lesquels nous ont","déclaré qu’{date|aujourd’hui, à six heures du matin}, {jb|Desjardins Jean-}","{jb|Baptiste âgé de soixante-seize ans, couvreur en paille}, né et domicilié en cette","commune, fils des feus {alb|Desjardins Albert} et {jf|François Jeanne Fran-}","{jf|çoise} ; époux de {neve|Nève Albertine Joseph, âgée de quatre-vingt-quatre}","{neve|ans, fileuse}, domiciliée en cette Commune, est décédé en sa demeure","sise en cette commune, {rue|rue du Culot}, ainsi que nous nous","en sommes assuré. Les deux témoins ont signé avec nous le","présent acte ; le tout, après qu’il leur en a été fait lecture."],
 signatures="{sign|Desjardins L — desjardins — A. Caudmont}",
@@ -225,7 +225,7 @@ titre="Naissance de Georges Desjardins",date="15 avril 1886",lieu="Celles-sur-Ai
 resume="Les Desjardins ont quitté Hordain, leur village depuis au moins 1739, pour la vallée de l’Aisne, près de Soissons. Georges y naît quinze ans après le mariage de ses parents. L’acte finit en haut de la page de droite.",
 passages=[
 ("date","lieu","La date","L’an mil huit cent quatre-vingt-six, le seizième jour du mois d’avril […] né audit Celles hier à dix heures du matin","Le 15 avril 1886, à dix heures.",a([495,92,1730,102],[370,165,1430,168],[80,632,305,625])+b([1525,170,1750,172],[375,246,1690,250])),
-("georges","epoux","L’enfant","Georges","Georges, l’ancêtre de Cam. L’acte de naissance de sa fille, en 1923, l’appelle Georges Gaston Louis ; ici, il n’a qu’un prénom.",c([195,240,550,240])+a([130,285,335,280],[85,360,320,355])),
+("georges","epoux","L’enfant","Georges","Georges, l’ancêtre de Camille. L’acte de naissance de sa fille, en 1923, l’appelle Georges Gaston Louis ; ici, il n’a qu’un prénom.",c([195,240,550,240])+a([130,285,335,280],[85,360,320,355])),
 ("theo","parent","Le père","Théophile Desjardins, âgé de quarante-trois ans, manouvrier","Théophile. Il a en fait 42 ans.",a([400,632,1745,642],[390,712,1170,712])+c([650,1058,1080,1058])),
 ("adol","parent","La mère","Adolphine Leblanc, âgée de trente-neuf ans, manouvrière","Adolphine, 38 ans.",b([1215,328,1720,330],[395,400,1730,412],[420,492,765,495])),
 ("lieu","lieu","Le lieu","Celles-sur-Aisne","Un village au bord de l’Aisne, tout près du front pendant la guerre de 14.",a([1230,404,1770,410])+b([395,88,920,92])),
@@ -286,10 +286,10 @@ apports=[["Prouvé","Georges est le fils de Théophile Desjardins et d’Adolphi
 a,b,c=V(0,9,1062),V(0,584,1062),V(1086,0,1089)
 acte(id="yvette-desjardins-1923",fichier="Naissance-Yvette-Desjardins-1923",dossier=COMP,personne=7,h=(38,12),cles=NAISS,nomEcrit="yvette",marge=.5,
 titre="Naissance d’Yvette Desjardins",date="3 février 1923",lieu="Celles-sur-Aisne (Aisne)",cadre=[0,0,2175,1167],
-resume="Yvette est la première naissance de l’année 1923 à Celles-sur-Aisne. Deux femmes du village sont témoins. Elle deviendra la mère de Monique, la grand-mère de Cam, et mourra le 6 juin 1996.",
+resume="Yvette est la première naissance de l’année 1923 à Celles-sur-Aisne. Deux femmes du village sont témoins. Elle deviendra la mère de Monique, la grand-mère de Camille, et mourra le 6 juin 1996.",
 passages=[
 ("date","lieu","La date","Le Trois Février, mil neuf cent vingt trois, à sept heures du matin","Le 3 février 1923, à sept heures.",a([10,92,1765,100],[30,215,1020,215])),
-("yvette","epoux","L’enfant","Yvette","Yvette, l’arrière-grand-mère de Cam. Un seul prénom.",a([610,340,835,335])),
+("yvette","epoux","L’enfant","Yvette","Yvette, l’arrière-grand-mère de Camille. Un seul prénom.",a([610,340,835,335])),
 ("lieu","lieu","Le lieu","Celles-sur-Aisne","Le village de son père.",a([1550,230,1745,230],[15,330,515,330])),
 ("georges","parent","Le père","Georges Gaston Louis Desjardins trente six ans, manouvrier","Georges, revenu de la guerre. L’acte donne ici ses trois prénoms.",a([180,450,1620,468],[30,572,1340,588])+c([285,250,680,250])),
 ("marie","parent","La mère","Marie Philomène Telle, trente-cinq ans","Marie Philomène, 35 ans.",a([45,695,1620,710],[45,820,245,820])),

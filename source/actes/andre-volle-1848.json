@@ -410,7 +410,7 @@
    "type": "epoux",
    "nom": "L’enfant",
    "lu": "André",
-   "note": "André Volle, l’ancêtre de Cam.",
+   "note": "André Volle, l’ancêtre de Camille.",
    "zones": [
     {
      "p": [
@@ -715,6 +715,6 @@
    "1904"
   ]
  ],
- "ligneeTitre": "La lignée, de Jacques Volle à Cam",
- "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+ "ligneeTitre": "La lignée, de Jacques Volle à Camille",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Camille."
 }

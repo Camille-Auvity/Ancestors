@@ -8,7 +8,7 @@
   2110,
   1570
  ],
- "resume": "Trois mariages en un seul acte : Gilbert Auvity marie le même jour ses enfants Marie Jeanne, Silvain et Pierre. Marie Jeanne et Silvain épousent un frère et une sœur, les Bigouret. Pierre, l’ancêtre de Cam, épouse Gilberte Joanny.",
+ "resume": "Trois mariages en un seul acte : Gilbert Auvity marie le même jour ses enfants Marie Jeanne, Silvain et Pierre. Marie Jeanne et Silvain épousent un frère et une sœur, les Bigouret. Pierre, l’ancêtre de Camille, épouse Gilberte Joanny.",
  "cles": {
   "epoux": "Les mariés",
   "parent": "Leur famille",
@@ -265,7 +265,7 @@
    "type": "epoux",
    "nom": "Le marié",
    "lu": "pierre auvity",
-   "note": "Pierre Auvity, l’ancêtre de Cam.",
+   "note": "Pierre Auvity, l’ancêtre de Camille.",
    "zones": [
     {
      "p": [
@@ -854,6 +854,6 @@
    "1893"
   ]
  ],
- "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
- "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Camille",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Camille."
 }

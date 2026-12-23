@@ -274,7 +274,7 @@
    "type": "epoux",
    "nom": "L’enfant",
    "lu": "Firmin Théodore",
-   "note": "Firmin, l’ancêtre de Cam.",
+   "note": "Firmin, l’ancêtre de Camille.",
    "zones": [
     {
      "p": [
@@ -704,6 +704,6 @@
    "1884"
   ]
  ],
- "ligneeTitre": "La lignée, de François Lepreux à Cam",
- "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+ "ligneeTitre": "La lignée, de François Lepreux à Camille",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Camille, par son fils Maurice et sa petite-fille Monique."
 }

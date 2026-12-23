@@ -85,7 +85,7 @@
    "type": "epoux",
    "nom": "L’enfant",
    "lu": "Jean Baptiste degardin",
-   "note": "Jean-Baptiste, l’ancêtre de Cam. « Degardin » est la forme picarde de Desjardins.",
+   "note": "Jean-Baptiste, l’ancêtre de Camille. « Degardin » est la forme picarde de Desjardins.",
    "zones": [
     {
      "p": [
@@ -468,6 +468,6 @@
    "1923"
   ]
  ],
- "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
- "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Camille",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Camille, par sa fille Monique."
 }

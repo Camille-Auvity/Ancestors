@@ -8,7 +8,7 @@
   2465,
   1750
  ],
- "resume": "Gabriel meurt à l’Âge, chez lui, à 67 ans. Deux de ses fils vont le déclarer deux heures après. François signe, Louis ne sait pas. Victor, l’arrière-grand-père de Cam, a un an.",
+ "resume": "Gabriel meurt à l’Âge, chez lui, à 67 ans. Deux de ses fils vont le déclarer deux heures après. François signe, Louis ne sait pas. Victor, l’arrière-grand-père de Camille, a un an.",
  "cles": {
   "epoux": "Le défunt",
   "parent": "Sa famille",
@@ -207,7 +207,7 @@
    "type": "parent",
    "nom": "Premier déclarant",
    "lu": "Auvity Louis, fils du décédé",
-   "note": "Louis Auvity, 37 ans, 38 selon sa naissance. C’est l’ancêtre de Cam.",
+   "note": "Louis Auvity, 37 ans, 38 selon sa naissance. C’est l’ancêtre de Camille.",
    "zones": [
     {
      "p": [
@@ -839,6 +839,6 @@
    "1893"
   ]
  ],
- "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
- "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Camille",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Camille."
 }

@@ -35,7 +35,7 @@ def cap(s):
     f=lambda w:w if w in('RI','RIT','PLM','SNCF','BCP','BCA','RA') else re.sub(r"(^|['’-])(\w)",lambda m:m[1]+m[2].upper(),w.lower())
     return re.sub(r"[A-ZÉÈÀÂÊÎÔÛÇÄËÏÖÜ'’-]{3,}",lambda m:f(m[0]),s)
 TYP=lambda s:re.sub(r"(\w)'(\w)",r'\1’\2',s).replace("'","’")
-# --- textes adressés à Cam, à réécrire pour la famille
+# --- textes adressés à Camille, à réécrire pour la famille
 NOTE={'auguste':'La famille raconte qu’il a perdu son poste à cause des grèves, puis travaillé à l’usine d’engrais Nitard, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
 'yvette':'Descendue à Cruas, en Ardèche, grâce à sa sœur Lucie. Elle y tenait « Les Coopérateurs », un commerce d’alimentation.',
 'kunglas':'Nom difficile à lire, peut-être Kungles.','etienneb':'Son baptême n’a pas été retrouvé. En octobre 1756, c’est son frère Gilbert qui naît.',
@@ -68,32 +68,40 @@ for n in range(1,4096):
 SOSA={}
 for n,k in SO.items():SOSA.setdefault(k,n)
 F=lambda k:P[k]['s']=='F'
-prenom=lambda k:{'cam':'Cam','marielouisel':'Marie Louise'}.get(k) or (P[k]['pre'].split()[0] if k in VIV else USU.get(k,P[k]['pre'].split(' (')[0].split()[0]))
+prenom=lambda k:{'cam':'Camille','marielouisel':'Marie Louise'}.get(k) or (P[k]['pre'].split()[0] if k in VIV else USU.get(k,P[k]['pre'].split(' (')[0].split()[0]))
 USU={'ernestine':'Ernestine','zelie':'Zélie','roch':'Antoine Roch','telle':'Marie Philomène','esprit':'Esprit','mariusj':'Marius','jb1739':'Jean-Baptiste','georgetted':'Georgette','marcellet':'Marcelle','marielouisel':'Marie Louise'}
 def rel(k):
-    if k=='cam':return 'C’est Cam, le point de départ de l’arbre'
+    if k=='cam':return 'C’est Camille, le point de départ de l’arbre'
     f=F(k);n=SOSA.get(k)
     if n:
         g=n.bit_length()-1
-        if g==1:return ('Mère' if f else 'Père')+' de Cam'
-        if g<=5:return ('arrière-'*(g-2)+('grand-mère' if f else 'grand-père')).capitalize()+' de Cam'
-        return f'Ancêtre de Cam, {g} générations plus haut'
+        if g==1:return ('Mère' if f else 'Père')+' de Camille'
+        if g<=5:return ('arrière-'*(g-2)+('grand-mère' if f else 'grand-père')).capitalize()+' de Camille'
+        return f'Ancêtre de Camille, {g} générations plus haut'
     p=P[k]
     par=[q for q in(p['pere'],p['mere']) if q in SOSA]
     if par:
         fr=[x for x in ENF[par[0]] if x in SOSA]
-        if fr:return ('Sœur' if f else 'Frère')+(' de Cam' if fr[0]=='cam' else f' {de(prenom(fr[0]))}, {rel(fr[0])[0].lower()+rel(fr[0])[1:]}')
+        if k=='elisecam':return 'Sœur jumelle de Camille'
+        if fr:return ('Sœur' if f else 'Frère')+(' de Camille' if fr[0]=='cam' else f' {de(prenom(fr[0]))}, {rel(fr[0])[0].lower()+rel(fr[0])[1:]}')
     return None
 de=lambda n:('d’' if n[0] in 'AEIOUÉHY' else 'de ')+n
 M=lig(ns['M']);CPL={}
 for r in M:
     for a,b in((r[0],r[1]),(r[1],r[0])):
         if a in P:CPL.setdefault(a,[]).append((b if b in P else '',r))
+HA={};_h={1:'hardya'}      # les Hardy se comptent à partir d'André, second mari d'Yvette
+for n in range(1,1024):
+    if n in _h:
+        for d,q in((0,'pere'),(1,'mere')):
+            if P[_h[n]][q]:_h[2*n+d]=P[_h[n]][q];HA.setdefault(_h[2*n+d],2*n+d)
 def rel2(k):
     r=rel(k)
     if r:return r
     p=P[k]
-    if p['fam']=='Hardy' and k not in('henrih','michiel'):return 'Famille Hardy, par alliance'
+    if k in HA:
+        g=HA[k].bit_length()-1;return (('Mère' if F(k) else 'Père') if g==1 else ('arrière-'*(g-2)+('grand-mère' if F(k) else 'grand-père')).capitalize()+' d’André Hardy') if g<5 else f'Ancêtre d’André Hardy, {g} générations plus haut'
+    if p['fam']=='Hardy':return 'De la famille Hardy'
     for b,_ in CPL.get(k,[]):
         if b and rel(b):return ('Femme' if F(k) else 'Mari')+f' {de(prenom(b))}, {rel(b)[0].lower()+rel(b)[1:]}'
     for q in ENF.get(k,[]):
@@ -101,7 +109,7 @@ def rel2(k):
     for q in(p['pere'],p['mere']):
         if q:return ('Fille' if F(k) else 'Fils')+f' {de(prenom(q))}'+(f' {nomf(q)}' if q not in VIV else '')
     return 'Famille Hardy, par alliance' if p['fam']=='Hardy' else 'Lien exact inconnu'
-rel2_=lambda k:{'claudeh':'De la famille Hardy, par alliance','hardya':'Second mari d’Yvette, arrière-grand-mère de Cam'}.get(k) or rel2(k)
+rel2_=lambda k:{'claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
 nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1])
 def aff(k):
     if k in VIV:return prenom(k)
@@ -114,7 +122,7 @@ for k,p in P.items():
     b=slug(aff(k)) if k in VIV else slug(f"{(USU.get(k) or p['pre'].split(' (')[0].split()[0])} {nomf(k)}")+(f"-{an(p['ne'])}" if an(p['ne']) else '')
     s=b;i=2
     while s in SL.values():s=f'{b}-{i}';i+=1
-    SL[k]=s
+    SL[k]='cam' if k=='cam' else s      # adresse gardée : des liens ont pu être partagés
 # --- passages : on écarte tout ce qui situe une personne vivante
 R=lig(ns['R'])
 PRV={('camille','1957'),('justin','1929'),('auguste','1935'),('louisl','1911'),('louisl','1918')}
@@ -134,6 +142,7 @@ for k,p in P.items():
     o=dict(id=SL[k],n=aff(k),c=prenom(k),f=p['fam'],s=p['s'],r=rel2_(k),st=ST[p['st']])
     if n:o['so']=n
     if cote:o['co']=cote
+    if k in HA or k=='hardya':o['ha']=HA.get(k,1)
     for q,z in(('pere','pe'),('mere','me')):
         if p[q]:o[z]=SL[p[q]]
     o['u']=[]
@@ -173,7 +182,7 @@ Q=[]
 for t,ks,q,pour,contre,tr,sol in lig(ns['L']):
     if ks in('gabrielf','leoniev','gilbertd'):continue
     if ks in VIV:
-        x={'claudev':('Claude et ses parents','C’est le maillon qui relie Cam aux Velay et aux Volle.'),'monique':('Monique et ses parents','C’est le maillon qui relie Cam aux Lepreux et aux Desjardins.')}[ks]
+        x={'claudev':('Claude et ses parents','C’est le maillon qui relie Camille aux Velay et aux Volle.'),'monique':('Monique et ses parents','C’est le maillon qui relie Camille aux Lepreux et aux Desjardins.')}[ks]
         Q.append(dict(t=x[0],k=SL[ks],q=x[1],pour='La filiation est donnée par la famille, et rien ne la contredit.',contre='Aucun acte n’a encore été lu.',tr='Son acte de naissance, demandé à la mairie.',s='En attente'));continue
     fam=lambda s:clair(s).replace('C’est toi qui donnes','La famille donne').replace('Cam confirme','La famille confirme').replace('Monique confirme que ce sont ses tantes','La famille confirme').replace('Monique','La famille')
     Q.append(dict(t=TYP(t),k=SL[ks],q=fam(q),pour=fam(pour),contre=fam(contre),tr=TYP(tr),s=sol.replace('À documenter','En attente')))

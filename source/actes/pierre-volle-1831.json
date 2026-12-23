@@ -216,7 +216,7 @@
    "type": "parent",
    "nom": "Le fils, second déclarant",
    "lu": "André volle, vingt trois ans, tailleur d’habits, fils",
-   "note": "André Volle, l’ancêtre de Cam. À 23 ans, il est déjà tailleur d’habits. Il serait donc né vers 1808.",
+   "note": "André Volle, l’ancêtre de Camille. À 23 ans, il est déjà tailleur d’habits. Il serait donc né vers 1808.",
    "zones": [
     {
      "p": [
@@ -884,6 +884,6 @@
    "1904"
   ]
  ],
- "ligneeTitre": "La lignée, de Jacques Volle à Cam",
- "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+ "ligneeTitre": "La lignée, de Jacques Volle à Camille",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Camille."
 }

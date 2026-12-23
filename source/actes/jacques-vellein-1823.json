@@ -211,7 +211,7 @@
    "type": "epoux",
    "nom": "Le défunt",
    "lu": "Jacques Vellein, tisserand",
-   "note": "Jacques, l’ancêtre de Cam. Tisserand jusqu’au bout.",
+   "note": "Jacques, l’ancêtre de Camille. Tisserand jusqu’au bout.",
    "zones": [
     {
      "p": [
@@ -828,6 +828,6 @@
    "1898"
   ]
  ],
- "ligneeTitre": "La lignée, de Louis Velay à Cam",
- "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+ "ligneeTitre": "La lignée, de Louis Velay à Camille",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Camille."
 }

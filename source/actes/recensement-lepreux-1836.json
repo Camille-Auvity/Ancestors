@@ -495,7 +495,7 @@
   {
    "id": "firmin",
    "type": "epoux",
-   "nom": "L’ancêtre de Cam",
+   "nom": "L’ancêtre de Camille",
    "lu": "Le Preux, firmin, 6",
    "note": "Firmin, 6 ans : cela tombe juste avec sa naissance en mars 1830.",
    "zones": [
@@ -820,6 +820,6 @@
    "1884"
   ]
  ],
- "ligneeTitre": "La lignée, de François Lepreux à Cam",
- "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+ "ligneeTitre": "La lignée, de François Lepreux à Camille",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Camille, par son fils Maurice et sa petite-fille Monique."
 }

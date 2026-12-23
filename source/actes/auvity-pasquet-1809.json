@@ -8,7 +8,7 @@
   2110,
   1370
  ],
- "resume": "Veuf depuis un an, Gilbert se remarie à Saint-Palais, sous Napoléon. L’acte donne la date de la mort de sa première femme, Marie Martinat, l’ancêtre de Cam. Il ne nomme pas les parents de Gilbert.",
+ "resume": "Veuf depuis un an, Gilbert se remarie à Saint-Palais, sous Napoléon. L’acte donne la date de la mort de sa première femme, Marie Martinat, l’ancêtre de Camille. Il ne nomme pas les parents de Gilbert.",
  "cles": {
   "epoux": "Les mariés",
   "parent": "Leur famille",
@@ -461,7 +461,7 @@
    "type": "temoin",
    "nom": "Un témoin Floquet",
    "lu": "pierre floquet agé De quarante huite an",
-   "note": "Pierre Floquet, 48 ans, propriétaire au Trent, à Saint-Palais. Rien ne dit qu’il est de la famille Floquet de Cam.",
+   "note": "Pierre Floquet, 48 ans, propriétaire au Trent, à Saint-Palais. Rien ne dit qu’il est de la famille Floquet de Camille.",
    "zones": [
     {
      "p": [
@@ -754,6 +754,6 @@
    "1893"
   ]
  ],
- "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
- "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Camille",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Camille."
 }
