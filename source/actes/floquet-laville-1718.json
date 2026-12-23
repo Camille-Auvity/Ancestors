@@ -1,0 +1,778 @@
+{
+ "titre": "Mariage de Jean Floquet et Jeanne Laville",
+ "date": "22 février 1718",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  100,
+  0,
+  2290,
+  1420
+ ],
+ "resume": "Jean a environ 36 ans et c’est déjà son troisième mariage. Jeanne vient de Viplaix, dans l’Allier. L’acte commence en bas d’une page et finit en haut de la suivante.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Secondes noces",
+   "Deuxième mariage."
+  ],
+  [
+   "Bans",
+   "L’annonce du mariage à l’église, pour que chacun puisse s’y opposer."
+  ],
+  [
+   "Congé",
+   "Permission écrite du curé, nécessaire pour se marier hors de sa paroisse."
+  ]
+ ],
+ "source": "Registre paroissial de Préveranges. Copie envoyée par la mairie le 23 décembre 2026. Les pages ne sont pas en ligne et n’ont pas de cote connue.",
+ "personne": 0,
+ "image": "images/floquet-laville-1718.jpg",
+ "largeur": 2303,
+ "hauteur": 1490,
+ "numeros": true,
+ "lien": "",
+ "aide": "Les deux morceaux de pages sont assemblés ici l’un sous l’autre. Les originaux sont deux pages séparées.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "e 22 feuvrier 1718",
+   "note": "Le 22 février 1718. Le « L » du début est perdu.",
+   "zones": [
+    {
+     "p": [
+      [
+       165,
+       77
+      ],
+      [
+       935,
+       44
+      ],
+      [
+       935,
+       118
+      ],
+      [
+       165,
+       151
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "La paroisse",
+   "lu": "[…]veranges",
+   "note": "Préveranges. Le début du mot est caché par un pli.",
+   "zones": [
+    {
+     "p": [
+      [
+       195,
+       204
+      ],
+      [
+       610,
+       198
+      ],
+      [
+       610,
+       272
+      ],
+      [
+       195,
+       278
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "[…]an floquet",
+   "note": "Jean Floquet.",
+   "zones": [
+    {
+     "p": [
+      [
+       375,
+       493
+      ],
+      [
+       735,
+       490
+      ],
+      [
+       735,
+       564
+      ],
+      [
+       375,
+       567
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noce",
+   "type": "parent",
+   "nom": "Sa précédente épouse",
+   "lu": "veuf en seconde nopsse de margue[…] maginaux",
+   "note": "Marguerite Maginaux. Jean est veuf « en secondes noces » : il a donc déjà enterré deux épouses, Françoise Blondet, mariée en 1707, puis Marguerite.",
+   "zones": [
+    {
+     "p": [
+      [
+       775,
+       490
+      ],
+      [
+       1400,
+       487
+      ],
+      [
+       1400,
+       561
+      ],
+      [
+       775,
+       564
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1400,
+       487
+      ],
+      [
+       2025,
+       494
+      ],
+      [
+       2025,
+       568
+      ],
+      [
+       1400,
+       561
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       355,
+       566
+      ],
+      [
+       712,
+       562
+      ],
+      [
+       712,
+       636
+      ],
+      [
+       355,
+       640
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jlav",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "jeanne laville",
+   "note": "Jeanne Laville. Elle meurt avant 1730, année où Jean se remarie.",
+   "zones": [
+    {
+     "p": [
+      [
+       1575,
+       564
+      ],
+      [
+       2090,
+       585
+      ],
+      [
+       2090,
+       659
+      ],
+      [
+       1575,
+       638
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "jean laville",
+   "note": "Jean Laville.",
+   "zones": [
+    {
+     "p": [
+      [
+       398,
+       642
+      ],
+      [
+       838,
+       636
+      ],
+      [
+       838,
+       710
+      ],
+      [
+       398,
+       716
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "doute",
+   "nom": "La mère de la mariée",
+   "lu": "phillipe chamavaux",
+   "note": "Philippe est ici un prénom de femme. Son nom de famille, Chamavaux, n’est pas sûr.",
+   "zones": [
+    {
+     "p": [
+      [
+       1093,
+       626
+      ],
+      [
+       1900,
+       634
+      ],
+      [
+       1900,
+       708
+      ],
+      [
+       1093,
+       700
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vip",
+   "type": "lieu",
+   "nom": "D’où vient la mariée",
+   "lu": "[…]plaix",
+   "note": "Viplaix, dans l’Allier. Le nom est entier trois lignes plus loin.",
+   "zones": [
+    {
+     "p": [
+      [
+       395,
+       702
+      ],
+      [
+       625,
+       698
+      ],
+      [
+       625,
+       772
+      ],
+      [
+       395,
+       776
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1675,
+       762
+      ],
+      [
+       1962,
+       759
+      ],
+      [
+       1962,
+       833
+      ],
+      [
+       1675,
+       836
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conge",
+   "type": "lieu",
+   "nom": "Le congé du curé",
+   "lu": "le congé de mr le curé",
+   "note": "La permission du curé de Viplaix pour que Jeanne se marie à Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       530,
+       776
+      ],
+      [
+       1590,
+       764
+      ],
+      [
+       1590,
+       838
+      ],
+      [
+       530,
+       850
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "jean thomas",
+   "note": "Jean Thomas.",
+   "zones": [
+    {
+     "p": [
+      [
+       1758,
+       1036
+      ],
+      [
+       2185,
+       1044
+      ],
+      [
+       2185,
+       1118
+      ],
+      [
+       1758,
+       1110
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "gabliel bergé",
+   "note": "Gabriel Bergé, écrit « gabliel ».",
+   "zones": [
+    {
+     "p": [
+      [
+       372,
+       1160
+      ],
+      [
+       905,
+       1148
+      ],
+      [
+       905,
+       1222
+      ],
+      [
+       372,
+       1234
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "temoin",
+   "nom": "Troisième témoin",
+   "lu": "jean lechameau",
+   "note": "Jean Lechameau.",
+   "zones": [
+    {
+     "p": [
+      [
+       1168,
+       1126
+      ],
+      [
+       1350,
+       1121
+      ],
+      [
+       1350,
+       1195
+      ],
+      [
+       1168,
+       1200
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1350,
+       1121
+      ],
+      [
+       1788,
+       1110
+      ],
+      [
+       1788,
+       1184
+      ],
+      [
+       1350,
+       1195
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "temoin",
+   "nom": "Quatrième témoin",
+   "lu": "jean […]inet",
+   "note": "Un Jean dont le début du nom est perdu.",
+   "zones": [
+    {
+     "p": [
+      [
+       2035,
+       1112
+      ],
+      [
+       2203,
+       1119
+      ],
+      [
+       2203,
+       1193
+      ],
+      [
+       2035,
+       1186
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       385,
+       1245
+      ],
+      [
+       575,
+       1242
+      ],
+      [
+       575,
+       1316
+      ],
+      [
+       385,
+       1319
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le prêtre",
+   "lu": "[…]ucartevon",
+   "note": "Ducartevon, qui célèbre le mariage. Sa signature est entière dans l’acte précédent, sur la même page.",
+   "zones": [
+    {
+     "p": [
+      [
+       370,
+       1344
+      ],
+      [
+       842,
+       1328
+      ],
+      [
+       842,
+       1402
+      ],
+      [
+       370,
+       1418
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "[L]",
+   {
+    "p": "date",
+    "t": "e 22 feuvrier 1718"
+   },
+   " apres les fiançail[les]"
+  ],
+  [
+   "[…] des ba[ns] faites en la paroisse de"
+  ],
+  [
+   {
+    "p": "prev",
+    "t": "[Pré]veranges"
+   },
+   " suivant les ordonances de […]"
+  ],
+  [
+   {
+    "p": "jean",
+    "t": "[Je]an floquet"
+   },
+   " ",
+   {
+    "p": "noce",
+    "t": "veuf en seconde nopsse de margue[rite]"
+   }
+  ],
+  [
+   {
+    "p": "noce",
+    "t": "maginaux"
+   },
+   " de cette paroisse, avec ",
+   {
+    "p": "jlav",
+    "t": "jeanne laville"
+   },
+   " [fille de]"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "jean laville"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "phillipe [chamavaux ?]"
+   },
+   " natif [de]"
+  ],
+  [
+   {
+    "p": "vip",
+    "t": "[Vi]plaix"
+   },
+   ", vü le certificat de la publication des ba[ns]"
+  ],
+  [
+   "et ",
+   {
+    "p": "conge",
+    "t": "le congé de mr le curé"
+   },
+   " de ",
+   {
+    "p": "vip",
+    "t": "viplaix"
+   },
+   " donné"
+  ],
+  [
+   "[…] pour se marier dans cette paroisse et n[e s’é]"
+  ],
+  [
+   "tant trouvé aucun empechement je l’ay reçû a [la bén]"
+  ],
+  [
+   "ediction nuptiale apres quils se sont eu donné l[e mu]"
+  ],
+  [
+   "tuel consentement en la presence de ",
+   {
+    "p": "t1",
+    "t": "jean thomas"
+   }
+  ],
+  [
+   {
+    "p": "t2",
+    "t": "gabliel bergé"
+   },
+   ", et de ",
+   {
+    "p": "t3",
+    "t": "jean lechameau"
+   },
+   " et de ",
+   {
+    "p": "t4",
+    "t": "jean"
+   }
+  ],
+  [
+   {
+    "p": "t4",
+    "t": "[…]inet"
+   },
+   " qui ont declaré ne sçavoir signer d’eux en[quis]"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "[D]ucartevon"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 22 février 1718"
+  },
+  ", après les fiançailles et la publication des bans faites en la paroisse de ",
+  {
+   "p": "prev",
+   "t": "Préveranges"
+  },
+  ", suivant les ordonnances, ",
+  {
+   "p": "jean",
+   "t": "Jean Floquet"
+  },
+  ", ",
+  {
+   "p": "noce",
+   "t": "veuf en secondes noces de Marguerite Maginaux"
+  },
+  ", de cette paroisse, avec ",
+  {
+   "p": "jlav",
+   "t": "Jeanne Laville"
+  },
+  ", fille de ",
+  {
+   "p": "pere",
+   "t": "Jean Laville"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Philippe [nom incertain]"
+  },
+  ", native de ",
+  {
+   "p": "vip",
+   "t": "Viplaix"
+  },
+  ". Vu le certificat de la publication des bans et ",
+  {
+   "p": "conge",
+   "t": "le congé de M. le curé de Viplaix"
+  },
+  ", donné pour se marier dans cette paroisse, et aucun empêchement ne s’étant trouvé, je les ai reçus à la bénédiction nuptiale après qu’ils se sont donné leur mutuel consentement, en présence de ",
+  {
+   "p": "t1",
+   "t": "Jean Thomas"
+  },
+  ", ",
+  {
+   "p": "t2",
+   "t": "Gabriel Bergé"
+  },
+  ", ",
+  {
+   "p": "t3",
+   "t": "Jean Lechameau"
+  },
+  " et ",
+  {
+   "p": "t4",
+   "t": "Jean [nom incomplet]"
+  },
+  ", qui ont déclaré ne savoir signer, d’eux enquis."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean Floquet, déjà veuf deux fois, épouse Jeanne Laville, de Viplaix."
+  },
+  {
+   "statut": "Probable",
+   "texte": "C’est bien le Jean marié en 1707. Mais l’acte ne nomme pas ses parents, donc il ne lève pas le doute sur le mot déchiré de 1707."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

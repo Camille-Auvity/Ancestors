@@ -1,0 +1,859 @@
+{
+ "titre": "Mariage de Pierre Auvity et Gilberte Joanny",
+ "date": "2 mars 1734",
+ "lieu": "Culan (Cher)",
+ "cadre": [
+  130,
+  200,
+  2110,
+  1570
+ ],
+ "resume": "Trois mariages en un seul acte : Gilbert Auvity marie le même jour ses enfants Marie Jeanne, Silvain et Pierre. Marie Jeanne et Silvain épousent un frère et une sœur, les Bigouret. Pierre, l’ancêtre de Cam, épouse Gilberte Joanny.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Congés et certificats",
+   "Les papiers du curé de l’autre paroisse, qui dit que rien n’empêche le mariage."
+  ],
+  [
+   "Sidialles",
+   "Sidiailles, une paroisse voisine de Culan."
+  ]
+ ],
+ "source": "Registre de Culan (Cher), 1728-1750. Photo du registre de la commune, publiée par des bénévoles.",
+ "personne": 1,
+ "image": "images/auvity-joanny-1734.jpg",
+ "largeur": 2310,
+ "hauteur": 1732,
+ "numeros": true,
+ "lien": "http://18083.free.fr/1728-1750/1734/0208nyd.jpg",
+ "aide": "L’acte commence en bas de la page de gauche et finit en haut de la page de droite.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cent trente quatre le deux de mars",
+   "note": "Le 2 mars 1734.",
+   "zones": [
+    {
+     "p": [
+      [
+       248,
+       945
+      ],
+      [
+       919,
+       920
+      ],
+      [
+       919,
+       952
+      ],
+      [
+       248,
+       977
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mj",
+   "type": "parent",
+   "nom": "La sœur de Pierre",
+   "lu": "marie jeanne auvity",
+   "note": "Marie Jeanne Auvity, qui épouse François Bigouret.",
+   "zones": [
+    {
+     "p": [
+      [
+       745,
+       1037
+      ],
+      [
+       1061,
+       1013
+      ],
+      [
+       1061,
+       1045
+      ],
+      [
+       745,
+       1069
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gil1",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "gilbert auvity laboureur",
+   "note": "Gilbert Auvity, laboureur à Culan. L’acte le nomme trois fois, une par enfant.",
+   "zones": [
+    {
+     "p": [
+      [
+       281,
+       1089
+      ],
+      [
+       630,
+       1073
+      ],
+      [
+       630,
+       1105
+      ],
+      [
+       281,
+       1121
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       256,
+       1160
+      ],
+      [
+       455,
+       1152
+      ],
+      [
+       455,
+       1184
+      ],
+      [
+       256,
+       1192
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       259,
+       1311
+      ],
+      [
+       450,
+       1302
+      ],
+      [
+       450,
+       1334
+      ],
+      [
+       259,
+       1343
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "deffunte anne meardon",
+   "note": "Anne Meardon, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       695,
+       1065
+      ],
+      [
+       1056,
+       1046
+      ],
+      [
+       1056,
+       1078
+      ],
+      [
+       695,
+       1097
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       515,
+       1149
+      ],
+      [
+       952,
+       1125
+      ],
+      [
+       952,
+       1157
+      ],
+      [
+       515,
+       1181
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       515,
+       1302
+      ],
+      [
+       914,
+       1283
+      ],
+      [
+       914,
+       1315
+      ],
+      [
+       515,
+       1334
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sil",
+   "type": "parent",
+   "nom": "Le frère de Pierre",
+   "lu": "Silvain auvity",
+   "note": "Silvain Auvity, qui épouse Anne Bigouret, la sœur de François.",
+   "zones": [
+    {
+     "p": [
+      [
+       854,
+       1097
+      ],
+      [
+       1061,
+       1084
+      ],
+      [
+       1061,
+       1116
+      ],
+      [
+       854,
+       1129
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "pierre auvity",
+   "note": "Pierre Auvity, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       815,
+       1259
+      ],
+      [
+       1023,
+       1247
+      ],
+      [
+       1023,
+       1279
+      ],
+      [
+       815,
+       1291
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gilb",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "gilberte joanny",
+   "note": "Gilberte Joanny. Elle meurt avant 1744, quand Pierre se remarie.",
+   "zones": [
+    {
+     "p": [
+      [
+       646,
+       1339
+      ],
+      [
+       881,
+       1327
+      ],
+      [
+       881,
+       1359
+      ],
+      [
+       646,
+       1371
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "defunt Claude joanny",
+   "note": "Claude Joanny, déjà mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       952,
+       1313
+      ],
+      [
+       1094,
+       1307
+      ],
+      [
+       1094,
+       1339
+      ],
+      [
+       952,
+       1345
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       248,
+       1388
+      ],
+      [
+       445,
+       1381
+      ],
+      [
+       445,
+       1413
+      ],
+      [
+       248,
+       1420
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "deffte marguerite dupuis",
+   "note": "Marguerite Dupuis, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       515,
+       1379
+      ],
+      [
+       897,
+       1367
+      ],
+      [
+       897,
+       1399
+      ],
+      [
+       515,
+       1411
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sat",
+   "type": "lieu",
+   "nom": "La paroisse de la mariée",
+   "lu": "St Saturnin",
+   "note": "Saint-Saturnin, la paroisse voisine.",
+   "zones": [
+    {
+     "p": [
+      [
+       603,
+       1418
+      ],
+      [
+       805,
+       1414
+      ],
+      [
+       805,
+       1446
+      ],
+      [
+       603,
+       1450
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Le père, témoin",
+   "lu": "gilbert auvity pere desdits Silvain et pierre et marie janne auvity",
+   "note": "Gilbert Auvity est présent. Il meurt deux ans plus tard.",
+   "zones": [
+    {
+     "p": [
+      [
+       1794,
+       319
+      ],
+      [
+       2078,
+       327
+      ],
+      [
+       2078,
+       359
+      ],
+      [
+       1794,
+       351
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1237,
+       359
+      ],
+      [
+       1900,
+       352
+      ],
+      [
+       1900,
+       384
+      ],
+      [
+       1237,
+       391
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "temoin",
+   "nom": "Un autre Auvity",
+   "lu": "jean auvity",
+   "note": "Jean Auvity. L’acte ne dit pas sa parenté.",
+   "zones": [
+    {
+     "p": [
+      [
+       1285,
+       437
+      ],
+      [
+       1443,
+       428
+      ],
+      [
+       1443,
+       460
+      ],
+      [
+       1285,
+       469
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé et le vicaire",
+   "lu": "[Pignault ?] vic. de Culan, Dantigny curé de culan",
+   "note": "Le vicaire écrit et signe, le curé Dantigny signe aussi. Le nom du vicaire est une lecture incertaine.",
+   "zones": [
+    {
+     "p": [
+      [
+       1410,
+       505
+      ],
+      [
+       1669,
+       491
+      ],
+      [
+       1669,
+       523
+      ],
+      [
+       1410,
+       537
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1866,
+       551
+      ],
+      [
+       2063,
+       551
+      ],
+      [
+       2063,
+       583
+      ],
+      [
+       1866,
+       583
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1842,
+       582
+      ],
+      [
+       2078,
+       587
+      ],
+      [
+       2078,
+       619
+      ],
+      [
+       1842,
+       614
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cent trente quatre le deux de mars"
+   },
+   " après les"
+  ],
+  [
+   "fiancailles et publications des trois bancs d’entre francois bigouret"
+  ],
+  [
+   "fils de jean bigouret meunier et de janne giraud ses peres et mere"
+  ],
+  [
+   "d’une part de la paroisse de Sidialles Et ",
+   {
+    "p": "mj",
+    "t": "marie jeanne auvity"
+   },
+   " fille"
+  ],
+  [
+   "de ",
+   {
+    "p": "gil1",
+    "t": "gilbert auvity laboureur"
+   },
+   " et ",
+   {
+    "p": "mere",
+    "t": "de deffunte anne meardon"
+   },
+   " ses peres"
+  ],
+  [
+   "et meres d’autre part de cette paroisse. Et ",
+   {
+    "p": "sil",
+    "t": "Silvain auvity"
+   },
+   " fils de"
+  ],
+  [
+   {
+    "p": "gil1",
+    "t": "gilbert auvity"
+   },
+   " et ",
+   {
+    "p": "mere",
+    "t": "de deffunte anne meardon"
+   },
+   " ses peres et"
+  ],
+  [
+   "meres d’une part de cette paroisse et anne bigouret fille de jean"
+  ],
+  [
+   "bigouret meunier et de jeanne giraud aussi ses peres et mere"
+  ],
+  [
+   "d’autre part de la paroisse de Sidialles. Et ",
+   {
+    "p": "pierre",
+    "t": "pierre auvity"
+   },
+   " fils de"
+  ],
+  [
+   {
+    "p": "gil1",
+    "t": "gilbert auvity"
+   },
+   " et ",
+   {
+    "p": "mere",
+    "t": "de deffunte anne meardon"
+   },
+   " ses peres et meres"
+  ],
+  [
+   "d’une part de cette paroisse et ",
+   {
+    "p": "gilb",
+    "t": "gilberte joanny"
+   },
+   " fille ",
+   {
+    "p": "pma",
+    "t": "de defunt"
+   }
+  ],
+  [
+   {
+    "p": "pma",
+    "t": "Claude joanny"
+   },
+   " et ",
+   {
+    "p": "mma",
+    "t": "de deffte marguerite dupuis"
+   },
+   " aussi ses peres"
+  ],
+  [
+   "et meres de la paroisse de ",
+   {
+    "p": "sat",
+    "t": "St Saturnin"
+   },
+   " veu les congés et"
+  ],
+  [
+   "certificats des sieurs curés de Sidialles et St Saturnin en datte"
+  ],
+  [
+   "du premier mars signés […] Curé de Sidialles. Et en datte du"
+  ],
+  [
+   "vingt huit janvier dernier signé petitjean Curé de St Saturnin"
+  ],
+  [
+   "et ne s’etant trouvé aucun Empechement [ny ?] opposition je"
+  ],
+  [
+   "soussigné les ay receu a la benediction nuptialle laquelle je"
+  ],
+  [
+   "leur ay donné apres qu’ils se sont donnés leurs mutuels"
+  ],
+  [
+   "consentement de mariage En presence de ",
+   {
+    "p": "tem",
+    "t": "gilbert auvity pere"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "desdits Silvain et pierre et marie janne auvity"
+   },
+   ", et de jean"
+  ],
+  [
+   "bigouret pere dud. francois et anne bigouret, et de leger [… ?]"
+  ],
+  [
+   "de ",
+   {
+    "p": "jean",
+    "t": "jean auvity"
+   },
+   ", d’antoine [labreuille ?] Sacristin et de plusieurs"
+  ],
+  [
+   "autres qui ont tous declarés ne scavoir signer sauf les"
+  ],
+  [
+   "soussignés"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "[Pignault ?] vic. de Culan"
+  },
+  " — Maulmond — Maulmond — f. Dantigny — G. Dantigny — ",
+  {
+   "p": "cure",
+   "t": "Dantigny, curé de Culan"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 2 mars 1734"
+  },
+  ", après les fiançailles et la publication des trois bans, le vicaire de Culan a marié François Bigouret et ",
+  {
+   "p": "mj",
+   "t": "Marie Jeanne Auvity"
+  },
+  ", puis ",
+  {
+   "p": "sil",
+   "t": "Silvain Auvity"
+  },
+  " et Anne Bigouret, puis ",
+  {
+   "p": "pierre",
+   "t": "Pierre Auvity"
+  },
+  " et ",
+  {
+   "p": "gilb",
+   "t": "Gilberte Joanny"
+  },
+  ". Les trois Auvity sont enfants de ",
+  {
+   "p": "gil1",
+   "t": "Gilbert Auvity, laboureur"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "feue Anne Meardon"
+  },
+  ". Gilberte est la fille de ",
+  {
+   "p": "pma",
+   "t": "feu Claude Joanny"
+  },
+  " et de ",
+  {
+   "p": "mma",
+   "t": "feue Marguerite Dupuis"
+  },
+  ", de ",
+  {
+   "p": "sat",
+   "t": "Saint-Saturnin"
+  },
+  ". Présents : ",
+  {
+   "p": "tem",
+   "t": "Gilbert Auvity, le père"
+  },
+  ", Jean Bigouret, ",
+  {
+   "p": "jean",
+   "t": "Jean Auvity"
+  },
+  ", et d’autres. ",
+  {
+   "p": "cure",
+   "t": "Le vicaire et le curé"
+  },
+  " signent."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre est le fils de Gilbert Auvity et d’Anne Meardon."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Il a au moins un frère, Silvain, et une sœur, Marie Jeanne."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

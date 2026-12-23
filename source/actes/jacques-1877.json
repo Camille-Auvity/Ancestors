@@ -1,0 +1,610 @@
+{
+ "titre": "Naissance de Jacques Beaujard",
+ "date": "11 janvier 1877",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  110,
+  115,
+  1410,
+  690
+ ],
+ "resume": "Jacques naît au Verger, à neuf heures du soir, moins d’un an après le mariage de ses parents. Son père le déclare le lendemain matin.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Comparant",
+   "La personne qui se présente devant l’officier d’état civil."
+  ]
+ ],
+ "source": "État civil de Nouzerines, naissances de 1877, acte n° 3. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 7,
+ "image": "images/jacques-1877.jpg",
+ "largeur": 2800,
+ "hauteur": 2000,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "jacques",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Jacques",
+   "note": "Jacques Beaujard. Il sera blessé devant Verdun en 1916.",
+   "zones": [
+    {
+     "p": [
+      [
+       921,
+       426
+      ],
+      [
+       1039,
+       426
+      ],
+      [
+       1039,
+       457
+      ],
+      [
+       921,
+       457
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       126,
+       467
+      ],
+      [
+       382,
+       464
+      ],
+      [
+       382,
+       495
+      ],
+      [
+       126,
+       498
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le jour de la déclaration",
+   "lu": "douze janvier",
+   "note": "Le 12 janvier 1877, à neuf heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       855,
+       116
+      ],
+      [
+       929,
+       116
+      ],
+      [
+       929,
+       147
+      ],
+      [
+       855,
+       147
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1141,
+       115
+      ],
+      [
+       1262,
+       115
+      ],
+      [
+       1262,
+       146
+      ],
+      [
+       1141,
+       146
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Silvain Lacoste",
+   "note": "Silvain Lacoste, qui a marié les parents l’année d’avant.",
+   "zones": [
+    {
+     "p": [
+      [
+       1035,
+       146
+      ],
+      [
+       1281,
+       142
+      ],
+      [
+       1281,
+       173
+      ],
+      [
+       1035,
+       177
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1101,
+       635
+      ],
+      [
+       1226,
+       635
+      ],
+      [
+       1226,
+       666
+      ],
+      [
+       1101,
+       666
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nouz",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Nouzerines",
+   "note": "Nouzerines, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       1002,
+       186
+      ],
+      [
+       1185,
+       186
+      ],
+      [
+       1185,
+       217
+      ],
+      [
+       1002,
+       217
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Silvain Beaujard",
+   "note": "Silvain Beaujard, cultivateur. L’acte dit 23 ans, il en a 22.",
+   "zones": [
+    {
+     "p": [
+      [
+       1101,
+       215
+      ],
+      [
+       1365,
+       213
+      ],
+      [
+       1365,
+       244
+      ],
+      [
+       1101,
+       246
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verg",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "au Verger",
+   "note": "Le Verger, à Nouzerines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1101,
+       250
+      ],
+      [
+       1347,
+       250
+      ],
+      [
+       1347,
+       281
+      ],
+      [
+       1101,
+       281
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       859,
+       325
+      ],
+      [
+       1020,
+       325
+      ],
+      [
+       1020,
+       356
+      ],
+      [
+       859,
+       356
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "de la veille à neuf heures du soir",
+   "note": "Né la veille, donc le 11 janvier 1877.",
+   "zones": [
+    {
+     "p": [
+      [
+       1057,
+       283
+      ],
+      [
+       1211,
+       283
+      ],
+      [
+       1211,
+       314
+      ],
+      [
+       1057,
+       314
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       452,
+       325
+      ],
+      [
+       738,
+       325
+      ],
+      [
+       738,
+       356
+      ],
+      [
+       452,
+       356
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Anne Cholin",
+   "note": "Anne Cholin. L’acte dit 25 ans, elle en a 26.",
+   "zones": [
+    {
+     "p": [
+      [
+       815,
+       357
+      ],
+      [
+       1057,
+       357
+      ],
+      [
+       1057,
+       388
+      ],
+      [
+       815,
+       388
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Jacques Auxiètre",
+   "note": "Jacques Auxiètre, 31 ans, cultivateur au Verger. Il porte le prénom de l’enfant, ce qui en fait peut-être le parrain. L’acte ne le dit pas.",
+   "zones": [
+    {
+     "p": [
+      [
+       1035,
+       455
+      ],
+      [
+       1303,
+       451
+      ],
+      [
+       1303,
+       482
+      ],
+      [
+       1035,
+       486
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Antoine Beaujard",
+   "note": "Antoine Beaujard, 54 ans, cultivateur au Verger. L’âge et le lieu sont ceux du grand-père de l’enfant, même si l’acte ne donne pas de parenté.",
+   "zones": [
+    {
+     "p": [
+      [
+       914,
+       488
+      ],
+      [
+       1248,
+       488
+      ],
+      [
+       1248,
+       519
+      ],
+      [
+       914,
+       519
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent soixante-dix-sept, et le ",
+   {
+    "p": "date",
+    "t": "douze"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "janvier"
+   },
+   " à neuf heures du matin par-devant nous ",
+   {
+    "p": "maire",
+    "t": "Silvain Lacoste"
+   },
+   " Maire Officier de l’état civil de la commune de ",
+   {
+    "p": "nouz",
+    "t": "Nouzerines"
+   },
+   " canton de Boussac département de la Creuse, est comparu ",
+   {
+    "p": "pere",
+    "t": "Silvain Beaujard"
+   },
+   ", âgé de vingt-trois ans, cultivateur, demeurant ",
+   {
+    "p": "verg",
+    "t": "au lieu du Verger"
+   },
+   " en cette commune."
+  ],
+  [
+   "Lequel nous a présenté un enfant du sexe masculin né ",
+   {
+    "p": "naiss",
+    "t": "de la veille à neuf heures du soir"
+   },
+   " ",
+   {
+    "p": "verg",
+    "t": "au Verger"
+   },
+   " fils de lui comparant et de ",
+   {
+    "p": "mere",
+    "t": "Anne Cholin"
+   },
+   ", âgée de vingt-cinq ans, sans profession, son épouse"
+  ],
+  [
+   "et auquel il a déclaré donner le prénom de ",
+   {
+    "p": "jacques",
+    "t": "Jacques"
+   }
+  ],
+  [
+   "lesdites déclaration et présentation faites en présence des sieurs ",
+   {
+    "p": "t1",
+    "t": "Jacques Auxiètre"
+   },
+   ", âgé de trente et un ans, cultivateur, ",
+   {
+    "p": "t2",
+    "t": "Antoine Beaujard"
+   },
+   ", âgé de cinquante-quatre ans, aussi cultivateur, domiciliés tous les deux au Verger, en cette commune."
+  ],
+  [
+   "et, lecture faite du présent acte ils ont dit ne savoir signer."
+  ]
+ ],
+ "signatures": [
+  "Le Maire ",
+  {
+   "p": "maire",
+   "t": "Lacoste"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 12 janvier 1877"
+  },
+  ", à neuf heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "Silvain Lacoste"
+  },
+  ", maire de ",
+  {
+   "p": "nouz",
+   "t": "Nouzerines"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Silvain Beaujard"
+  },
+  ", 23 ans, cultivateur ",
+  {
+   "p": "verg",
+   "t": "au Verger"
+  },
+  ", a présenté un garçon né ",
+  {
+   "p": "naiss",
+   "t": "la veille à neuf heures du soir"
+  },
+  ", de lui et ",
+  {
+   "p": "mere",
+   "t": "d’Anne Cholin"
+  },
+  ", 25 ans, son épouse, et lui a donné le prénom de ",
+  {
+   "p": "jacques",
+   "t": "Jacques"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Jacques Auxiètre"
+  },
+  ", 31 ans, et ",
+  {
+   "p": "t2",
+   "t": "Antoine Beaujard"
+  },
+  ", 54 ans, cultivateurs au Verger. Ils ont dit ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jacques est le fils de Silvain Beaujard et d’Anne Cholin."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Le témoin Antoine est son grand-père."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

@@ -1,0 +1,1773 @@
+{
+ "titre": "Mariage d’Antoine Roch Velay et Rosalie Buisson",
+ "date": "14 janvier 1864",
+ "lieu": "Vedène (Vaucluse)",
+ "cadre": [
+  200,
+  60,
+  3498,
+  1330
+ ],
+ "resume": "L’acte qui fixe le nom de la famille. Le maire remarque qu’on dit tantôt Velay, tantôt Vellein. Les témoins jurent que le vrai nom est Velay, et que Vellein n’est qu’un surnom.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Dit",
+   "« Velay dit Vellein » : le nom, puis le surnom."
+  ],
+  [
+   "Expédition",
+   "Une copie officielle d’un acte."
+  ],
+  [
+   "Passer outre",
+   "Faire le mariage malgré la différence de noms."
+  ],
+  [
+   "Percepteur",
+   "Celui qui encaisse les impôts."
+  ]
+ ],
+ "source": "Archives départementales de Vaucluse, Vedène, mariages 1863-1867, vues 8 et 9, acte n° 2.",
+ "personne": 5,
+ "image": "images/velay-buisson-1864.jpg",
+ "largeur": 3569,
+ "hauteur": 1390,
+ "numeros": true,
+ "lien": "https://v-earchives.vaucluse.fr/show/full/etat_civil/vedene/vedene_24660/AD084_1E141_008_0203.jpg",
+ "aide": "L’acte couvre trois pages : le bas de la première, toute la deuxième et le haut de la troisième. Elles sont réunies ici en une seule image.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "soixante quatre et le quatorze Janvier",
+   "note": "Le 14 janvier 1864, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       700,
+       908
+      ],
+      [
+       1064,
+       900
+      ],
+      [
+       1064,
+       927
+      ],
+      [
+       700,
+       935
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Roland Jean Pierre, Maire",
+   "note": "Jean Pierre Roland, maire de Vedène.",
+   "zones": [
+    {
+     "p": [
+      [
+       790,
+       937
+      ],
+      [
+       1046,
+       931
+      ],
+      [
+       1046,
+       958
+      ],
+      [
+       790,
+       964
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3363,
+       857
+      ],
+      [
+       3490,
+       853
+      ],
+      [
+       3490,
+       880
+      ],
+      [
+       3363,
+       884
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ved",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Vedènes",
+   "note": "Vedène, près d’Avignon, où vit la mariée.",
+   "zones": [
+    {
+     "p": [
+      [
+       738,
+       972
+      ],
+      [
+       818,
+       970
+      ],
+      [
+       818,
+       997
+      ],
+      [
+       738,
+       999
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roch",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Antoine Roch Velay dit Vellein",
+   "note": "Antoine Roch, 36 ans, mécanicien au chemin de fer. Il signe « Roch Velay ».",
+   "zones": [
+    {
+     "p": [
+      [
+       805,
+       1031
+      ],
+      [
+       1107,
+       1016
+      ],
+      [
+       1107,
+       1043
+      ],
+      [
+       805,
+       1058
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       428,
+       1067
+      ],
+      [
+       518,
+       1067
+      ],
+      [
+       518,
+       1094
+      ],
+      [
+       428,
+       1094
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       264,
+       934
+      ],
+      [
+       328,
+       934
+      ],
+      [
+       328,
+       961
+      ],
+      [
+       264,
+       961
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       226,
+       963
+      ],
+      [
+       384,
+       962
+      ],
+      [
+       384,
+       989
+      ],
+      [
+       226,
+       990
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2822,
+       134
+      ],
+      [
+       3152,
+       131
+      ],
+      [
+       3152,
+       158
+      ],
+      [
+       2822,
+       161
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2942,
+       780
+      ],
+      [
+       3097,
+       775
+      ],
+      [
+       3097,
+       802
+      ],
+      [
+       2942,
+       807
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2619,
+       289
+      ],
+      [
+       2741,
+       287
+      ],
+      [
+       2741,
+       314
+      ],
+      [
+       2619,
+       316
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "met",
+   "type": "lieu",
+   "nom": "Son métier et son âge",
+   "lu": "mécanicien au chemin de fer, âgé de trente six ans et cinq mois",
+   "note": "Son père était déjà au chemin de fer. À l’époque, « mécanicien » désigne souvent celui qui conduit la locomotive.",
+   "zones": [
+    {
+     "p": [
+      [
+       543,
+       1066
+      ],
+      [
+       1115,
+       1044
+      ],
+      [
+       1115,
+       1071
+      ],
+      [
+       543,
+       1093
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nroch",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né à Orange le seize août mil huit cent vingt sept",
+   "note": "La date de son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       431,
+       1098
+      ],
+      [
+       959,
+       1090
+      ],
+      [
+       959,
+       1117
+      ],
+      [
+       431,
+       1125
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "feu Esprit Antoine Velay dit Vellein",
+   "note": "Esprit, mort le 29 juillet 1860.",
+   "zones": [
+    {
+     "p": [
+      [
+       1059,
+       1136
+      ],
+      [
+       1118,
+       1130
+      ],
+      [
+       1118,
+       1157
+      ],
+      [
+       1059,
+       1163
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       433,
+       1192
+      ],
+      [
+       710,
+       1188
+      ],
+      [
+       710,
+       1215
+      ],
+      [
+       433,
+       1219
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "Elisabeth Saumade",
+   "note": "Élisabeth Saumade, présente. La signature « El velay » est sans doute la sienne.",
+   "zones": [
+    {
+     "p": [
+      [
+       908,
+       1277
+      ],
+      [
+       1107,
+       1261
+      ],
+      [
+       1107,
+       1288
+      ],
+      [
+       908,
+       1304
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1426,
+       584
+      ],
+      [
+       1633,
+       583
+      ],
+      [
+       1633,
+       610
+      ],
+      [
+       1426,
+       611
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2852,
+       742
+      ],
+      [
+       3052,
+       742
+      ],
+      [
+       3052,
+       769
+      ],
+      [
+       2852,
+       769
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combe",
+   "type": "parent",
+   "nom": "Sa première femme",
+   "lu": "Marie Julie Combe",
+   "note": "Marie Julie Combe, morte à Orange le 3 octobre 1862.",
+   "zones": [
+    {
+     "p": [
+      [
+       1937,
+       102
+      ],
+      [
+       2028,
+       100
+      ],
+      [
+       2028,
+       127
+      ],
+      [
+       1937,
+       129
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1335,
+       146
+      ],
+      [
+       1474,
+       142
+      ],
+      [
+       1474,
+       169
+      ],
+      [
+       1335,
+       173
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nom",
+   "type": "lieu",
+   "nom": "Le vrai nom",
+   "lu": "le véritable nom du futur et de son père est Velay",
+   "note": "Le passage le plus important. Les deux orthographes viennent d’un surnom, pas d’une erreur de lecture.",
+   "zones": [
+    {
+     "p": [
+      [
+       1815,
+       371
+      ],
+      [
+       2019,
+       367
+      ],
+      [
+       2019,
+       394
+      ],
+      [
+       1815,
+       398
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1339,
+       408
+      ],
+      [
+       1660,
+       404
+      ],
+      [
+       1660,
+       431
+      ],
+      [
+       1339,
+       435
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1790,
+       400
+      ],
+      [
+       2030,
+       396
+      ],
+      [
+       2030,
+       423
+      ],
+      [
+       1790,
+       427
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1337,
+       437
+      ],
+      [
+       1718,
+       432
+      ],
+      [
+       1718,
+       459
+      ],
+      [
+       1337,
+       464
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "err",
+   "type": "lieu",
+   "nom": "L’explication du maire",
+   "lu": "ce n’est que par erreur que […] ils ne sont désignés que sous le surnom de Vellein",
+   "note": "L’acte de décès d’Esprit, en 1860, dit « Vellein ». L’acte de naissance d’Antoine Roch dit « Velay ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1771,
+       431
+      ],
+      [
+       2038,
+       428
+      ],
+      [
+       2038,
+       455
+      ],
+      [
+       1771,
+       458
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1337,
+       468
+      ],
+      [
+       2044,
+       458
+      ],
+      [
+       2044,
+       485
+      ],
+      [
+       1337,
+       495
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ros",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Rosalie Claudine Buisson",
+   "note": "Rosalie Buisson, 20 ans. Elle a seize ans de moins que lui.",
+   "zones": [
+    {
+     "p": [
+      [
+       1982,
+       610
+      ],
+      [
+       2055,
+       608
+      ],
+      [
+       2055,
+       635
+      ],
+      [
+       1982,
+       637
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1348,
+       645
+      ],
+      [
+       1643,
+       643
+      ],
+      [
+       1643,
+       670
+      ],
+      [
+       1348,
+       672
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       249,
+       1013
+      ],
+      [
+       354,
+       1011
+      ],
+      [
+       354,
+       1038
+      ],
+      [
+       249,
+       1040
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       220,
+       1042
+      ],
+      [
+       410,
+       1040
+      ],
+      [
+       410,
+       1067
+      ],
+      [
+       220,
+       1069
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2824,
+       104
+      ],
+      [
+       3232,
+       101
+      ],
+      [
+       3232,
+       128
+      ],
+      [
+       2824,
+       131
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3185,
+       799
+      ],
+      [
+       3438,
+       797
+      ],
+      [
+       3438,
+       824
+      ],
+      [
+       3185,
+       826
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2609,
+       337
+      ],
+      [
+       2791,
+       339
+      ],
+      [
+       2791,
+       366
+      ],
+      [
+       2609,
+       364
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nros",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "née à avignon le vingt un septembre mil huit cent quarante trois",
+   "note": "Le 21 septembre 1843, à Avignon.",
+   "zones": [
+    {
+     "p": [
+      [
+       1871,
+       668
+      ],
+      [
+       2038,
+       666
+      ],
+      [
+       2038,
+       693
+      ],
+      [
+       1871,
+       695
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1348,
+       705
+      ],
+      [
+       1879,
+       698
+      ],
+      [
+       1879,
+       725
+      ],
+      [
+       1348,
+       732
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "Claude Lacroix Buisson, mécanicien",
+   "note": "Claude Lacroix Buisson, mécanicien lui aussi, présent.",
+   "zones": [
+    {
+     "p": [
+      [
+       1352,
+       795
+      ],
+      [
+       1738,
+       792
+      ],
+      [
+       1738,
+       819
+      ],
+      [
+       1352,
+       822
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3283,
+       742
+      ],
+      [
+       3433,
+       739
+      ],
+      [
+       3433,
+       766
+      ],
+      [
+       3283,
+       769
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2611,
+       241
+      ],
+      [
+       2786,
+       239
+      ],
+      [
+       2786,
+       266
+      ],
+      [
+       2611,
+       268
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "défunte Suzanne Saumade",
+   "note": "Morte à Vedène le 23 février 1863. Elle porte le même nom que la mère du marié : les époux sont peut-être cousins, mais rien ne le prouve.",
+   "zones": [
+    {
+     "p": [
+      [
+       1404,
+       824
+      ],
+      [
+       1693,
+       821
+      ],
+      [
+       1693,
+       848
+      ],
+      [
+       1404,
+       851
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "not",
+   "type": "lieu",
+   "nom": "Le contrat",
+   "lu": "Me Jean Baptiste Raymond Beauchamp, notaire à Orange",
+   "note": "Un contrat de mariage a été signé cinq jours plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       2967,
+       342
+      ],
+      [
+       3485,
+       354
+      ],
+      [
+       3485,
+       381
+      ],
+      [
+       2967,
+       369
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2819,
+       374
+      ],
+      [
+       2897,
+       374
+      ],
+      [
+       2897,
+       401
+      ],
+      [
+       2819,
+       401
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3365,
+       319
+      ],
+      [
+       3483,
+       324
+      ],
+      [
+       3483,
+       351
+      ],
+      [
+       3365,
+       346
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Combe François André, Rousset Adrien, Lajard Clément Célestin, Gavaudan Alphonse Vincent",
+   "note": "Deux instituteurs, un menuisier et un percepteur. Rien ne dit si Combe est parent de la première femme.",
+   "zones": [
+    {
+     "p": [
+      [
+       2914,
+       497
+      ],
+      [
+       3155,
+       496
+      ],
+      [
+       3155,
+       523
+      ],
+      [
+       2914,
+       524
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2819,
+       527
+      ],
+      [
+       2969,
+       526
+      ],
+      [
+       2969,
+       553
+      ],
+      [
+       2819,
+       554
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3380,
+       530
+      ],
+      [
+       3490,
+       531
+      ],
+      [
+       3490,
+       558
+      ],
+      [
+       3380,
+       557
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2822,
+       557
+      ],
+      [
+       2914,
+       556
+      ],
+      [
+       2914,
+       583
+      ],
+      [
+       2822,
+       584
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2849,
+       586
+      ],
+      [
+       3150,
+       586
+      ],
+      [
+       3150,
+       613
+      ],
+      [
+       2849,
+       613
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2889,
+       685
+      ],
+      [
+       2997,
+       684
+      ],
+      [
+       2997,
+       711
+      ],
+      [
+       2889,
+       712
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3037,
+       686
+      ],
+      [
+       3167,
+       684
+      ],
+      [
+       3167,
+       711
+      ],
+      [
+       3037,
+       713
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3222,
+       686
+      ],
+      [
+       3323,
+       682
+      ],
+      [
+       3323,
+       709
+      ],
+      [
+       3222,
+       713
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3393,
+       686
+      ],
+      [
+       3490,
+       687
+      ],
+      [
+       3490,
+       714
+      ],
+      [
+       3393,
+       713
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent ",
+   {
+    "p": "date",
+    "t": "soixante quatre et le quatorze Janvier"
+   },
+   " à dix"
+  ],
+  [
+   "heures du matin, par devant nous ",
+   {
+    "p": "maire",
+    "t": "Roland Jean Pierre, Maire"
+   },
+   ", officier de"
+  ],
+  [
+   "l’état civil de la commune de ",
+   {
+    "p": "ved",
+    "t": "Vedènes"
+   },
+   ", arrondissement d’Avignon, dépar-"
+  ],
+  [
+   "tement de Vaucluse, se sont présentés en la maison commune pour être unis"
+  ],
+  [
+   "par le mariage, d’une part : le sieur ",
+   {
+    "p": "roch",
+    "t": "Antoine Roch Velay dit"
+   }
+  ],
+  [
+   {
+    "p": "roch",
+    "t": "Vellein"
+   },
+   ", ",
+   {
+    "p": "met",
+    "t": "mécanicien au chemin de fer, âgé de trente six ans et cinq mois"
+   },
+   ","
+  ],
+  [
+   {
+    "p": "nroch",
+    "t": "né à Orange le seize août mil huit cent vingt sept"
+   },
+   ", comme il est constaté"
+  ],
+  [
+   "par l’expédition ci-jointe et en bonne forme de son acte de naissance délivrée"
+  ],
+  [
+   "par Monsieur le Maire d’Orange, y domicilié, fils majeur de ",
+   {
+    "p": "pere",
+    "t": "feu Esprit"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "Antoine Velay dit Vellein"
+   },
+   ", en son vivant employé au chemin de fer, décédé"
+  ],
+  [
+   "à Orange le vingt neuf Juillet mil huit cent soixante ainsi que cela résulte"
+  ],
+  [
+   "de l’expédition ci-jointe et en bonne forme de son acte de décès délivrée par"
+  ],
+  [
+   "Monsieur le Maire d’Orange, et de vivante ",
+   {
+    "p": "mere",
+    "t": "Elisabeth Saumade"
+   },
+   ","
+  ],
+  [
+   "sans profession, jadis mariés, même domicile ; veuf de ",
+   {
+    "p": "combe",
+    "t": "Marie"
+   }
+  ],
+  [
+   {
+    "p": "combe",
+    "t": "Julie Combe"
+   },
+   ", décédée à Orange le trois octobre mil huit cent soixante"
+  ],
+  [
+   "deux, comme il est constaté par l’expédition ci-jointe et en bonne forme"
+  ],
+  [
+   "de son acte de décès également délivrée à la Mairie d’Orange ; Nous"
+  ],
+  [
+   "avons observé que le futur était désigné dans l’acte de décès de sa"
+  ],
+  [
+   "première épouse sous le nom de Vellein, que le père du futur était"
+  ],
+  [
+   "désigné dans son acte de décès sous le même nom de Vellein, tandis"
+  ],
+  [
+   "que dans l’acte de naissance du futur celui-ci et son père sont désignés"
+  ],
+  [
+   "sous le nom de Velay ; Aussitôt les parties et les témoins ci-après"
+  ],
+  [
+   "nommés nous ont affirmé sous serment que ",
+   {
+    "p": "nom",
+    "t": "le véritable nom du"
+   }
+  ],
+  [
+   {
+    "p": "nom",
+    "t": "futur et de son père est Velay"
+   },
+   ", qu’ils sont souvent ",
+   {
+    "p": "nom",
+    "t": "désignés sous les"
+   }
+  ],
+  [
+   {
+    "p": "nom",
+    "t": "nom et surnom de Velay dit Vellein"
+   },
+   ", que ",
+   {
+    "p": "err",
+    "t": "ce n’est que par erreur que"
+   }
+  ],
+  [
+   {
+    "p": "err",
+    "t": "dans les dits actes ils ne sont désignés que sous le surnom de Vellein"
+   },
+   " ;"
+  ],
+  [
+   "Et attendu que l’identité du futur et de son père nous est suffisamment"
+  ],
+  [
+   "attestée, nous avons conformément à l’avis du conseil d’état du trente"
+  ],
+  [
+   "Mars mil huit cent huit passé outre à la célébration du mariage."
+  ],
+  [
+   "La dite ",
+   {
+    "p": "mere",
+    "t": "Elisabeth Saumade"
+   },
+   ", mère du futur, ici présente et consentant"
+  ],
+  [
+   "au mariage de son dit fils ; d’autre part : la demoiselle ",
+   {
+    "p": "ros",
+    "t": "Rosalie"
+   }
+  ],
+  [
+   {
+    "p": "ros",
+    "t": "Claudine Buisson"
+   },
+   ", sans profession, âgée de vingt ans et"
+  ],
+  [
+   "trois mois, domiciliée en cette commune de Vedènes et ",
+   {
+    "p": "nros",
+    "t": "née à avignon"
+   }
+  ],
+  [
+   {
+    "p": "nros",
+    "t": "le vingt un septembre mil huit cent quarante trois"
+   },
+   ", comme il est"
+  ],
+  [
+   "constaté par l’expédition ci-jointe de son acte de naissance délivrée"
+  ],
+  [
+   "par Monsieur l’officier de l’état civil d’Avignon, fille mineure de"
+  ],
+  [
+   {
+    "p": "pma",
+    "t": "Claude Lacroix Buisson, mécanicien"
+   },
+   ", domicilié en cette commune,"
+  ],
+  [
+   "et de ",
+   {
+    "p": "mma",
+    "t": "défunte Suzanne Saumade"
+   },
+   " décédée en cette commune de Vedènes"
+  ],
+  [
+   "le vingt trois février mil huit cent soixante trois, ainsi que cela résulte"
+  ],
+  [
+   "de son acte de décès, inscrit sur les registres de l’état civil de cette Mairie"
+  ],
+  [
+   "sous le N° 6 que nous avons vérifié ; Ledit Claude Lacroix Buisson"
+  ],
+  [
+   "père de la future ici présent et consentant au mariage de sa dite"
+  ],
+  [
+   "fille. Lesquels futurs époux nous ont requis de procéder à la célébra-"
+  ],
+  [
+   "tion du mariage projeté entre eux et dont les publications ordinaires"
+  ],
+  [
+   "ont été légalement faites, sans aucune opposition, tant devant la"
+  ],
+  [
+   "principale porte de notre maison commune que devant celle de la"
+  ],
+  [
+   "Mairie d’Orange les dimanches trois et dix janvier courant, à"
+  ],
+  [
+   "l’heure de midi, comme il est constaté par notre registre des publications"
+  ],
+  [
+   "de mariage aux actes Nos 1 & 2, et par le certificat ci-joint délivré"
+  ],
+  [
+   "par Monsieur le Maire d’Orange. Faisant droit à leur requisition"
+  ],
+  [
+   "après avoir donné lecture de toutes les pièces et actes ci-dessus mentionnés"
+  ],
+  [
+   "et du chapitre six du code Napoléon, titre du mariage, sur les devoirs"
+  ],
+  [
+   "respectifs des époux, et après avoir reçu des contractants, l’un après"
+  ],
+  [
+   "l’autre la déclaration qu’ils veulent l’un prendre pour épouse"
+  ],
+  [
+   {
+    "p": "ros",
+    "t": "Rosalie Claudine Buisson"
+   },
+   " et l’autre pour époux"
+  ],
+  [
+   {
+    "p": "roch",
+    "t": "Antoine Roch Velay"
+   },
+   ", nous avons prononcé au nom de"
+  ],
+  [
+   "la loi qu’ils sont unis par le mariage. [vingt mots rayés]"
+  ],
+  [
+   "[rayé]"
+  ],
+  [
+   "[rayé]. Nous avons ensuite interpellé les nouveaux époux et leurs père"
+  ],
+  [
+   "et mère de nous déclarer s’il a été fait un contrat de mariage, la date de"
+  ],
+  [
+   "ce contrat, le nom et le lieu de résidence du notaire qui l’a reçu ; ils nous"
+  ],
+  [
+   "ont répondu qu’un contrat de mariage a été dressé le ",
+   {
+    "p": "not",
+    "t": "neuf Janvier"
+   }
+  ],
+  [
+   "courant par ",
+   {
+    "p": "not",
+    "t": "Me Jean Baptiste Raymond Beauchamp, notaire à"
+   }
+  ],
+  [
+   {
+    "p": "not",
+    "t": "Orange"
+   },
+   " ; et ils nous avaient déjà remis un certificat constatant leur"
+  ],
+  [
+   "déclaration que les nouveaux époux et leurs père et mère ont paraphé"
+  ],
+  [
+   "avec nous et qui restera annexé au présent acte. De tout ce nous avons"
+  ],
+  [
+   "dressé acte sur le champ en présence de quatre témoins ci-après désignés"
+  ],
+  [
+   "les sieurs ",
+   {
+    "p": "tem",
+    "t": "Combe François André"
+   },
+   ", instituteur, âgé de trente neuf ans,"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Rousset Adrien"
+   },
+   ", aussi instituteur, âgé de vingt cinq ans, ",
+   {
+    "p": "tem",
+    "t": "Lajard Clément"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Célestin"
+   },
+   ", menuisier, âgé de quarante trois ans, domiciliés en cette commune"
+  ],
+  [
+   "& ",
+   {
+    "p": "tem",
+    "t": "Gavaudan Alphonse Vincent"
+   },
+   ", percepteur, âgé de quarante sept ans,"
+  ],
+  [
+   "domicilié à Sorgues, lesquels ont signé avec nous le présent acte, ainsi"
+  ],
+  [
+   "que les nouveaux époux et leurs père et mère, après lecture faite."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Combe"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Gavaudan"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Lajard"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "A. Rousset"
+  },
+  " — ",
+  {
+   "p": "mere",
+   "t": "El velay"
+  },
+  " — ",
+  {
+   "p": "pma",
+   "t": "C. Buisson"
+  },
+  " — ",
+  {
+   "p": "roch",
+   "t": "Roch Velay"
+  },
+  " — ",
+  {
+   "p": "ros",
+   "t": "Rosalie Buisson"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Roland"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 14 janvier 1864"
+  },
+  ", ",
+  {
+   "p": "maire",
+   "t": "Jean Pierre Roland"
+  },
+  ", maire de ",
+  {
+   "p": "ved",
+   "t": "Vedène"
+  },
+  ", marie ",
+  {
+   "p": "roch",
+   "t": "Antoine Roch Velay, dit Vellein"
+  },
+  ", ",
+  {
+   "p": "met",
+   "t": "mécanicien au chemin de fer, 36 ans"
+  },
+  ", ",
+  {
+   "p": "nroch",
+   "t": "né à Orange le 16 août 1827"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "feu Esprit Antoine"
+  },
+  " et d’",
+  {
+   "p": "mere",
+   "t": "Élisabeth Saumade"
+  },
+  ", veuf de ",
+  {
+   "p": "combe",
+   "t": "Marie Julie Combe"
+  },
+  ", et ",
+  {
+   "p": "ros",
+   "t": "Rosalie Claudine Buisson, 20 ans"
+  },
+  ", ",
+  {
+   "p": "nros",
+   "t": "née à Avignon le 21 septembre 1843"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "Claude Lacroix Buisson, mécanicien"
+  },
+  ", et de ",
+  {
+   "p": "mma",
+   "t": "feue Suzanne Saumade"
+  },
+  ". Tous jurent que ",
+  {
+   "p": "nom",
+   "t": "le vrai nom est Velay"
+  },
+  " et que ",
+  {
+   "p": "err",
+   "t": "Vellein n’est qu’un surnom"
+  },
+  ". Contrat chez ",
+  {
+   "p": "not",
+   "t": "maître Beauchamp"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Combe, Rousset, Lajard et Gavaudan"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Velay et Vellein sont une seule et même famille."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Antoine Roch est le fils d’Esprit et d’Élisabeth Saumade."
+  },
+  {
+   "statut": "Non prouvé",
+   "texte": "Un cousinage entre les époux, dont les mères s’appellent toutes les deux Saumade."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

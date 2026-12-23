@@ -1,0 +1,982 @@
+{
+ "titre": "Décès de Firmin Théodore Lepreux",
+ "date": "26 août 1899",
+ "lieu": "Lucy-le-Bocage (Aisne)",
+ "cadre": [
+  270,
+  80,
+  2850,
+  1880
+ ],
+ "resume": "Firmin meurt chez lui à Lucy-le-Bocage, après près d’un demi-siècle de mariage avec Zoé. Il a 69 ans, mais les deux amis qui le déclarent lui en donnent 65.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Manouvrier",
+   "Ouvrier agricole payé à la journée."
+  ],
+  [
+   "Cejourd’hui",
+   "Aujourd’hui."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 2,
+ "image": "images/firmin-lepreux-1899.jpg",
+ "largeur": 3000,
+ "hauteur": 2088,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent quatrevingt dix neuf, le vingt six Août, à midi",
+   "note": "Le 26 août 1899. Le maire a constaté la mort à six heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       636,
+       1514
+      ],
+      [
+       1532,
+       1529
+      ],
+      [
+       1532,
+       1577
+      ],
+      [
+       636,
+       1562
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       660,
+       1569
+      ],
+      [
+       1265,
+       1586
+      ],
+      [
+       1265,
+       1634
+      ],
+      [
+       660,
+       1617
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       383,
+       1733
+      ],
+      [
+       529,
+       1733
+      ],
+      [
+       529,
+       1781
+      ],
+      [
+       383,
+       1781
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2424,
+       1055
+      ],
+      [
+       2796,
+       1063
+      ],
+      [
+       2796,
+       1111
+      ],
+      [
+       2424,
+       1103
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1907,
+       1106
+      ],
+      [
+       2392,
+       1114
+      ],
+      [
+       2392,
+       1162
+      ],
+      [
+       1907,
+       1154
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firmin",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Firmin Théodore Lepreux, manouvrier",
+   "note": "Firmin, qui a fini ses jours comme ouvrier journalier.",
+   "zones": [
+    {
+     "p": [
+      [
+       465,
+       1564
+      ],
+      [
+       628,
+       1569
+      ],
+      [
+       628,
+       1617
+      ],
+      [
+       465,
+       1612
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       301,
+       1621
+      ],
+      [
+       618,
+       1621
+      ],
+      [
+       618,
+       1669
+      ],
+      [
+       301,
+       1669
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2656,
+       498
+      ],
+      [
+       2802,
+       501
+      ],
+      [
+       2802,
+       549
+      ],
+      [
+       2656,
+       546
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1920,
+       549
+      ],
+      [
+       2281,
+       552
+      ],
+      [
+       2281,
+       600
+      ],
+      [
+       1920,
+       597
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2039,
+       603
+      ],
+      [
+       2360,
+       606
+      ],
+      [
+       2360,
+       654
+      ],
+      [
+       2039,
+       651
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "âgé de soixante cinq ans",
+   "note": "Il en a 69. L’acte donne pourtant la bonne date de naissance, une ligne plus bas.",
+   "zones": [
+    {
+     "p": [
+      [
+       2322,
+       552
+      ],
+      [
+       2793,
+       557
+      ],
+      [
+       2793,
+       605
+      ],
+      [
+       2322,
+       600
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1920,
+       603
+      ],
+      [
+       2007,
+       603
+      ],
+      [
+       2007,
+       651
+      ],
+      [
+       1920,
+       651
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zoe",
+   "type": "parent",
+   "nom": "Son épouse",
+   "lu": "Françoise Félicité Zoë Lepreux",
+   "note": "Zoé lui survit : l’acte dit « époux de », et non « veuf ».",
+   "zones": [
+    {
+     "p": [
+      [
+       2424,
+       663
+      ],
+      [
+       2810,
+       676
+      ],
+      [
+       2810,
+       724
+      ],
+      [
+       2424,
+       711
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1918,
+       708
+      ],
+      [
+       2174,
+       714
+      ],
+      [
+       2174,
+       762
+      ],
+      [
+       1918,
+       756
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né à Dhuizy (Seine et Marne) le six mars mil huit cent trente",
+   "note": "Exactement la date de l’acte de 1830.",
+   "zones": [
+    {
+     "p": [
+      [
+       2214,
+       716
+      ],
+      [
+       2791,
+       724
+      ],
+      [
+       2791,
+       772
+      ],
+      [
+       2214,
+       764
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1907,
+       765
+      ],
+      [
+       2823,
+       789
+      ],
+      [
+       2823,
+       837
+      ],
+      [
+       1907,
+       813
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "des défunts Michel Eléonore Lepreux et Marie Madeleine Fallet",
+   "note": "Michel et Marie Madeleine, tous deux morts.",
+   "zones": [
+    {
+     "p": [
+      [
+       1988,
+       826
+      ],
+      [
+       2810,
+       834
+      ],
+      [
+       2810,
+       882
+      ],
+      [
+       1988,
+       874
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1977,
+       883
+      ],
+      [
+       2554,
+       888
+      ],
+      [
+       2554,
+       936
+      ],
+      [
+       1977,
+       931
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Mangin Louis Émile, sabotier ; Leclert Laurent, garde-champêtre",
+   "note": "Deux amis. Laurent Leclert, 67 ans, est très probablement le cousin déjà témoin en 1856, 1882 et 1884.",
+   "zones": [
+    {
+     "p": [
+      [
+       1912,
+       266
+      ],
+      [
+       2389,
+       277
+      ],
+      [
+       2389,
+       325
+      ],
+      [
+       1912,
+       314
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2440,
+       328
+      ],
+      [
+       2807,
+       336
+      ],
+      [
+       2807,
+       384
+      ],
+      [
+       2440,
+       376
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2661,
+       1168
+      ],
+      [
+       2815,
+       1179
+      ],
+      [
+       2815,
+       1227
+      ],
+      [
+       2661,
+       1216
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1902,
+       1214
+      ],
+      [
+       2098,
+       1214
+      ],
+      [
+       2098,
+       1262
+      ],
+      [
+       1902,
+       1262
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1896,
+       1497
+      ],
+      [
+       2225,
+       1497
+      ],
+      [
+       2225,
+       1545
+      ],
+      [
+       1896,
+       1545
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2300,
+       1502
+      ],
+      [
+       2489,
+       1497
+      ],
+      [
+       2489,
+       1545
+      ],
+      [
+       2300,
+       1550
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lucy",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "Lucy-le-Bocage",
+   "note": "Il vivait là depuis le mariage de 1852, avec un passage à La Ferté-sous-Jouarre.",
+   "zones": [
+    {
+     "p": [
+      [
+       849,
+       1735
+      ],
+      [
+       1247,
+       1746
+      ],
+      [
+       1247,
+       1794
+      ],
+      [
+       849,
+       1783
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2473,
+       439
+      ],
+      [
+       2820,
+       460
+      ],
+      [
+       2820,
+       508
+      ],
+      [
+       2473,
+       487
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Louis Joseph Moyat, Maire",
+   "note": "Le maire qui avait enregistré la naissance de Louis en 1884.",
+   "zones": [
+    {
+     "p": [
+      [
+       1094,
+       1628
+      ],
+      [
+       1528,
+       1632
+      ],
+      [
+       1528,
+       1680
+      ],
+      [
+       1094,
+       1676
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       646,
+       1678
+      ],
+      [
+       771,
+       1680
+      ],
+      [
+       771,
+       1728
+      ],
+      [
+       646,
+       1726
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2521,
+       1510
+      ],
+      [
+       2769,
+       1510
+      ],
+      [
+       2769,
+       1558
+      ],
+      [
+       2521,
+       1558
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quatrevingt dix neuf,"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "le vingt six Août, à midi"
+   },
+   ", En la Mairie"
+  ],
+  [
+   "et pardevant Nous ",
+   {
+    "p": "maire",
+    "t": "Louis Joseph Moyat,"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Maire"
+   },
+   " et officier de l’Etat-Civil de la Com-"
+  ],
+  [
+   "mune de ",
+   {
+    "p": "lucy",
+    "t": "Lucy-le-Bocage"
+   },
+   ", canton de"
+  ],
+  [
+   "Charly, arrondissement de Château Thierry,"
+  ],
+  [
+   "département de l’Aisne. Ont comparu"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Mangin Louis Émile"
+   },
+   ", âgé de quarante"
+  ],
+  [
+   "cinq ans, sabotier, et ",
+   {
+    "p": "tem",
+    "t": "Leclert Laurent"
+   },
+   ","
+  ],
+  [
+   "âgé de soixante sept ans, garde-champêtre,"
+  ],
+  [
+   "tous deux domiciliés à ",
+   {
+    "p": "lucy",
+    "t": "Lucy-le-Bocage"
+   },
+   ","
+  ],
+  [
+   "lesquels nous ont déclaré que ",
+   {
+    "p": "firmin",
+    "t": "Firmin"
+   }
+  ],
+  [
+   {
+    "p": "firmin",
+    "t": "Théodore Lepreux"
+   },
+   ", ",
+   {
+    "p": "age",
+    "t": "âgé de soixante cinq"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "ans"
+   },
+   ", ",
+   {
+    "p": "firmin",
+    "t": "manouvrier"
+   },
+   ", domicilié à Lucy-"
+  ],
+  [
+   "le-Bocage, époux de ",
+   {
+    "p": "zoe",
+    "t": "Françoise Félicité"
+   }
+  ],
+  [
+   {
+    "p": "zoe",
+    "t": "Zoë Lepreux"
+   },
+   ", ",
+   {
+    "p": "ne",
+    "t": "né à Dhuizy (Seine et"
+   }
+  ],
+  [
+   {
+    "p": "ne",
+    "t": "Marne) le six mars mil huit cent trente"
+   }
+  ],
+  [
+   "fils ",
+   {
+    "p": "par",
+    "t": "des défunts Michel Eléonore Lepreux"
+   }
+  ],
+  [
+   {
+    "p": "par",
+    "t": "et Marie Madeleine Fallet"
+   },
+   ", est décédé"
+  ],
+  [
+   "en sa demeure ; ainsi que nous nous"
+  ],
+  [
+   "en sommes assuré en nous transpor-"
+  ],
+  [
+   "tant auprès du défunt, ",
+   {
+    "p": "date",
+    "t": "cejourd’hui à"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "six heures du matin"
+   },
+   ". La présente dé-"
+  ],
+  [
+   "claration faite par les sieurs ",
+   {
+    "p": "tem",
+    "t": "Mangin"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "et Leclert"
+   },
+   " ci dessus dénommés, tous deux"
+  ],
+  [
+   "amis et non voisins du défunt. Et ont"
+  ],
+  [
+   "les comparants signé avec nous le présent"
+  ],
+  [
+   "acte après lecture faite."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Mangin — Leclert"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Moyat"
+  },
+  ". Dans la marge : N° 7, Décès de ",
+  {
+   "p": "firmin",
+   "t": "Lepreux Firmin Théodore"
+  },
+  ", marié, ",
+  {
+   "p": "date",
+   "t": "26 août"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 26 août 1899 à midi"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Louis Joseph Moyat, maire"
+  },
+  " de ",
+  {
+   "p": "lucy",
+   "t": "Lucy-le-Bocage"
+  },
+  ", ",
+  {
+   "p": "tem",
+   "t": "Louis Émile Mangin, sabotier, et Laurent Leclert, garde champêtre"
+  },
+  ", ont déclaré que ",
+  {
+   "p": "firmin",
+   "t": "Firmin Théodore Lepreux, manouvrier"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "65 ans"
+  },
+  ", mari de ",
+  {
+   "p": "zoe",
+   "t": "Françoise Félicité Zoé Lepreux"
+  },
+  ", ",
+  {
+   "p": "ne",
+   "t": "né à Dhuisy le 6 mars 1830"
+  },
+  ", fils de ",
+  {
+   "p": "par",
+   "t": "Michel Éléonore Lepreux et de Marie Madeleine Fallet, tous deux décédés"
+  },
+  ", est mort chez lui."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "C’est bien le Firmin né à Dhuisy en 1830 : même date, mêmes parents."
+  },
+  {
+   "statut": "Écart",
+   "texte": "L’acte lui donne 65 ans au lieu de 69."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

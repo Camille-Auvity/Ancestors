@@ -1,0 +1,833 @@
+{
+ "titre": "Décès de Jacques Vellein",
+ "date": "12 novembre 1823",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  1545,
+  1185,
+  2945,
+  2045
+ ],
+ "resume": "L’acte le plus précieux de la lignée : il dit que Jacques est né à Vienne, en Isère, et il nomme ses parents. C’est lui qui permet de remonter de la Provence au Dauphiné.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Septante",
+   "Soixante-dix."
+  ],
+  [
+   "Hospice",
+   "L’hôpital de la ville, qui accueille aussi les pauvres et les vieux."
+  ],
+  [
+   "9bre",
+   "Novembre, le neuvième mois de l’ancien calendrier romain."
+  ]
+ ],
+ "source": "Orange (Vaucluse), décès de 1823, acte n° 252. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 2,
+ "image": "images/jacques-vellein-1823.jpg",
+ "largeur": 3000,
+ "hauteur": 2164,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "vingt trois et le douze novembre",
+   "note": "Le 12 novembre 1823. Dans la marge, « 9bre » veut dire novembre.",
+   "zones": [
+    {
+     "p": [
+      [
+       2126,
+       1214
+      ],
+      [
+       2686,
+       1218
+      ],
+      [
+       2686,
+       1264
+      ],
+      [
+       2126,
+       1260
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1589,
+       1836
+      ],
+      [
+       1760,
+       1824
+      ],
+      [
+       1760,
+       1870
+      ],
+      [
+       1589,
+       1882
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bl",
+   "type": "temoin",
+   "nom": "Le premier déclarant",
+   "lu": "Paul Blanc employé dans les hospices",
+   "note": "Un employé des hospices, qui ne sait pas écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       2413,
+       1317
+      ],
+      [
+       2927,
+       1319
+      ],
+      [
+       2927,
+       1365
+      ],
+      [
+       2413,
+       1363
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1791,
+       1358
+      ],
+      [
+       1947,
+       1358
+      ],
+      [
+       1947,
+       1404
+      ],
+      [
+       1791,
+       1404
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "may",
+   "type": "temoin",
+   "nom": "Le second déclarant",
+   "lu": "Joseph mayoud Jardinier",
+   "note": "Un jardinier, qui signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       2779,
+       1369
+      ],
+      [
+       2915,
+       1369
+      ],
+      [
+       2915,
+       1415
+      ],
+      [
+       2779,
+       1415
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1799,
+       1416
+      ],
+      [
+       2091,
+       1416
+      ],
+      [
+       2091,
+       1462
+      ],
+      [
+       1799,
+       1462
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1846,
+       1922
+      ],
+      [
+       2028,
+       1922
+      ],
+      [
+       2028,
+       1968
+      ],
+      [
+       1846,
+       1968
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jac",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Jacques Vellein, tisserand",
+   "note": "Jacques, l’ancêtre de Cam. Tisserand jusqu’au bout.",
+   "zones": [
+    {
+     "p": [
+      [
+       2437,
+       1468
+      ],
+      [
+       2907,
+       1468
+      ],
+      [
+       2907,
+       1514
+      ],
+      [
+       2437,
+       1514
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1593,
+       1276
+      ],
+      [
+       1713,
+       1276
+      ],
+      [
+       1713,
+       1322
+      ],
+      [
+       1593,
+       1322
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1612,
+       1327
+      ],
+      [
+       1752,
+       1328
+      ],
+      [
+       1752,
+       1374
+      ],
+      [
+       1612,
+       1373
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veuf",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "Veuf d’Espritte Berbiguier",
+   "note": "Esprite Berbiguier, morte en 1817.",
+   "zones": [
+    {
+     "p": [
+      [
+       1807,
+       1517
+      ],
+      [
+       2289,
+       1517
+      ],
+      [
+       2289,
+       1563
+      ],
+      [
+       1807,
+       1563
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1628,
+       1389
+      ],
+      [
+       1709,
+       1389
+      ],
+      [
+       1709,
+       1435
+      ],
+      [
+       1628,
+       1435
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1581,
+       1436
+      ],
+      [
+       1752,
+       1436
+      ],
+      [
+       1752,
+       1482
+      ],
+      [
+       1581,
+       1482
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1573,
+       1490
+      ],
+      [
+       1776,
+       1486
+      ],
+      [
+       1776,
+       1532
+      ],
+      [
+       1573,
+       1536
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vienne",
+   "type": "lieu",
+   "nom": "Où il est né",
+   "lu": "né à Vienne, département de l’Isère",
+   "note": "L’information qui a permis de retrouver son baptême de 1745.",
+   "zones": [
+    {
+     "p": [
+      [
+       2308,
+       1517
+      ],
+      [
+       2907,
+       1517
+      ],
+      [
+       2907,
+       1563
+      ],
+      [
+       2308,
+       1563
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1791,
+       1568
+      ],
+      [
+       1923,
+       1568
+      ],
+      [
+       1923,
+       1614
+      ],
+      [
+       1791,
+       1614
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Où il vivait",
+   "lu": "rue des sept cantons",
+   "note": "Une rue d’Orange.",
+   "zones": [
+    {
+     "p": [
+      [
+       2573,
+       1568
+      ],
+      [
+       2923,
+       1572
+      ],
+      [
+       2923,
+       1618
+      ],
+      [
+       2573,
+       1614
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "claude",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu claude Vellein",
+   "note": "Claude Vellein.",
+   "zones": [
+    {
+     "p": [
+      [
+       1877,
+       1618
+      ],
+      [
+       2266,
+       1616
+      ],
+      [
+       2266,
+       1662
+      ],
+      [
+       1877,
+       1664
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "per",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "défunte Pernette Roussillon",
+   "note": "Pernette Rossillion, écrite à la provençale.",
+   "zones": [
+    {
+     "p": [
+      [
+       2406,
+       1618
+      ],
+      [
+       2911,
+       1622
+      ],
+      [
+       2911,
+       1668
+      ],
+      [
+       2406,
+       1664
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "L’heure et le lieu",
+   "lu": "cejourd’hui à huit heures du matin dans les dits hospices",
+   "note": "Il meurt à l’hospice, pas chez lui.",
+   "zones": [
+    {
+     "p": [
+      [
+       2110,
+       1665
+      ],
+      [
+       2826,
+       1669
+      ],
+      [
+       2826,
+       1715
+      ],
+      [
+       2110,
+       1711
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1791,
+       1723
+      ],
+      [
+       2133,
+       1719
+      ],
+      [
+       2133,
+       1765
+      ],
+      [
+       1791,
+       1769
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "âgé de septante huit ans",
+   "note": "78 ans : c’est exact. L’âge avait été oublié, il est ajouté en bas. « Septante » se disait encore dans le Midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1842,
+       1867
+      ],
+      [
+       2320,
+       1867
+      ],
+      [
+       2320,
+       1913
+      ],
+      [
+       1842,
+       1913
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "Ravanier adjt",
+   "note": "Joseph Henri Ravanier. Une semaine plus tard, il mariera Esprit, le petit-fils de Jacques.",
+   "zones": [
+    {
+     "p": [
+      [
+       2437,
+       1945
+      ],
+      [
+       2717,
+       1941
+      ],
+      [
+       2717,
+       1987
+      ],
+      [
+       2437,
+       1991
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent ",
+   {
+    "p": "date",
+    "t": "vingt trois et le douze novembre"
+   },
+   " à onze heures"
+  ],
+  [
+   "du matin, pardevant nous maire officier de l’Etat civil de la ville"
+  ],
+  [
+   "d’Orange, sont comparus les sieurs ",
+   {
+    "p": "bl",
+    "t": "Paul Blanc employé dans"
+   }
+  ],
+  [
+   {
+    "p": "bl",
+    "t": "les hospices"
+   },
+   " de cette ville, âgé de cinquante quatre ans, et ",
+   {
+    "p": "may",
+    "t": "Joseph"
+   }
+  ],
+  [
+   {
+    "p": "may",
+    "t": "mayoud Jardinier"
+   },
+   ", âgé de cinquante trois ans, domiciliés à"
+  ],
+  [
+   "Orange, lesquels nous ont déclaré que ",
+   {
+    "p": "jac",
+    "t": "Jacques Vellein, tisserand"
+   }
+  ],
+  [
+   {
+    "p": "veuf",
+    "t": "Veuf d’Espritte Berbiguier"
+   },
+   ", ",
+   {
+    "p": "vienne",
+    "t": "né à Vienne, département de"
+   }
+  ],
+  [
+   {
+    "p": "vienne",
+    "t": "l’Isère"
+   },
+   ", domicilié à Orange, demeurant ",
+   {
+    "p": "rue",
+    "t": "rue des sept cantons"
+   }
+  ],
+  [
+   "fils de ",
+   {
+    "p": "claude",
+    "t": "feu claude Vellein"
+   },
+   " et de ",
+   {
+    "p": "per",
+    "t": "défunte Pernette Roussillon"
+   },
+   ","
+  ],
+  [
+   "mariés, est décédé ",
+   {
+    "p": "mort",
+    "t": "cejourd’hui à huit heures du matin"
+   }
+  ],
+  [
+   {
+    "p": "mort",
+    "t": "dans les dits hospices"
+   },
+   " — Delaquelle déclaration avons dressé acte"
+  ],
+  [
+   "que le dit mayoud a signé avec nous, après qu’il en a été"
+  ],
+  [
+   "donné lecture, non le dit Blanc illitéré, de ce enquis."
+  ],
+  [
+   {
+    "p": "age",
+    "t": "âgé de septante huit ans"
+   },
+   " = approuvons le renvoi."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "may",
+   "t": "Mayoud"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Ravanier adjt"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 12 novembre 1823"
+  },
+  ", ",
+  {
+   "p": "bl",
+   "t": "Paul Blanc, employé des hospices"
+  },
+  ", et ",
+  {
+   "p": "may",
+   "t": "Joseph Mayoud, jardinier"
+  },
+  ", déclarent la mort de ",
+  {
+   "p": "jac",
+   "t": "Jacques Vellein, tisserand"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "78 ans"
+  },
+  ", ",
+  {
+   "p": "veuf",
+   "t": "veuf d’Esprite Berbiguier"
+  },
+  ", ",
+  {
+   "p": "vienne",
+   "t": "né à Vienne, en Isère"
+  },
+  ", qui vivait ",
+  {
+   "p": "rue",
+   "t": "rue des Sept-Cantons"
+  },
+  ", fils de ",
+  {
+   "p": "claude",
+   "t": "feu Claude Vellein"
+  },
+  " et de ",
+  {
+   "p": "per",
+   "t": "feue Pernette Rossillion"
+  },
+  ". Il est mort ",
+  {
+   "p": "mort",
+   "t": "aujourd’hui à huit heures du matin à l’hospice"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "Ravanier, adjoint"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jacques, le tisserand d’Orange, est bien l’enfant baptisé à Vienne en 1745 : même ville, mêmes parents, même âge."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

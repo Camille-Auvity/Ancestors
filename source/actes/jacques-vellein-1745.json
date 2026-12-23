@@ -1,0 +1,504 @@
+{
+ "titre": "Baptême de Jacques Vellein",
+ "date": "10 février 1745",
+ "lieu": "Vienne (Isère)",
+ "cadre": [
+  295,
+  915,
+  1125,
+  1165
+ ],
+ "resume": "Jacques naît dans une famille de vignerons de Vienne. Il deviendra tisserand à Orange, à 150 kilomètres au sud. L’encre du verso traverse le papier et gêne la lecture.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Naturel et légitime",
+   "Formule habituelle : enfant de parents mariés."
+  ],
+  [
+   "Charron",
+   "Artisan qui fabrique les charrettes et les roues."
+  ]
+ ],
+ "source": "Archives départementales de l’Isère, Vienne, paroisse Saint-Sévère, 9NUM/AC544/11, vue 161.",
+ "personne": 2,
+ "image": "images/jacques-vellein-1745.jpg",
+ "largeur": 2212,
+ "hauteur": 1511,
+ "numeros": true,
+ "lien": "https://archivesenligne1.archives-isere.fr/ark:46517/1f093d39623761bc96d50050568bfe75.fiche=arko_fiche_685d3b538f612.moteur=arko_default_68495321cfc3a",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Le neufvieme dud. est né & le 10e",
+   "note": "Né le 9 février 1745, baptisé le lendemain. « Dudit » renvoie au mois écrit plus haut.",
+   "zones": [
+    {
+     "p": [
+      [
+       487,
+       943
+      ],
+      [
+       856,
+       921
+      ],
+      [
+       856,
+       950
+      ],
+      [
+       487,
+       972
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jacques",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Jacques Vellein",
+   "note": "Jacques, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1015,
+       920
+      ],
+      [
+       1117,
+       914
+      ],
+      [
+       1117,
+       943
+      ],
+      [
+       1015,
+       949
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       325,
+       1040
+      ],
+      [
+       436,
+       1026
+      ],
+      [
+       436,
+       1055
+      ],
+      [
+       325,
+       1069
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       339,
+       1072
+      ],
+      [
+       440,
+       1065
+      ],
+      [
+       440,
+       1094
+      ],
+      [
+       339,
+       1101
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       489,
+       986
+      ],
+      [
+       581,
+       973
+      ],
+      [
+       581,
+       1002
+      ],
+      [
+       489,
+       1015
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "claude",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "claude Vellein Vigneron",
+   "note": "Claude, le marié de 1738. La fin de la ligne est prise dans la reliure.",
+   "zones": [
+    {
+     "p": [
+      [
+       902,
+       961
+      ],
+      [
+       1117,
+       954
+      ],
+      [
+       1117,
+       983
+      ],
+      [
+       902,
+       990
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "per",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Pernette Rossillion",
+   "note": "Pernette Rossillion.",
+   "zones": [
+    {
+     "p": [
+      [
+       554,
+       1014
+      ],
+      [
+       782,
+       1000
+      ],
+      [
+       782,
+       1029
+      ],
+      [
+       554,
+       1043
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "doute",
+   "nom": "Le parrain",
+   "lu": "Jacques [Geoffrier ?] charron",
+   "note": "Un charron. Son nom de famille se lit mal. L’enfant reçoit son prénom.",
+   "zones": [
+    {
+     "p": [
+      [
+       556,
+       1049
+      ],
+      [
+       838,
+       1034
+      ],
+      [
+       838,
+       1063
+      ],
+      [
+       556,
+       1078
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "marie Vellein sa tante paternelle",
+   "note": "Marie, la sœur de Claude.",
+   "zones": [
+    {
+     "p": [
+      [
+       1022,
+       1025
+      ],
+      [
+       1117,
+       1019
+      ],
+      [
+       1117,
+       1048
+      ],
+      [
+       1022,
+       1054
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       494,
+       1093
+      ],
+      [
+       801,
+       1074
+      ],
+      [
+       801,
+       1103
+      ],
+      [
+       494,
+       1122
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "parent",
+   "nom": "Le grand-père",
+   "lu": "louis Vellein",
+   "note": "Louis. L’acte relie ici trois générations.",
+   "zones": [
+    {
+     "p": [
+      [
+       902,
+       1072
+      ],
+      [
+       1057,
+       1065
+      ],
+      [
+       1057,
+       1094
+      ],
+      [
+       902,
+       1101
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "P. Lherbet curé",
+   "note": "Le même curé depuis 1722.",
+   "zones": [
+    {
+     "p": [
+      [
+       962,
+       1118
+      ],
+      [
+       1117,
+       1102
+      ],
+      [
+       1117,
+       1131
+      ],
+      [
+       962,
+       1147
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Le neufvieme dud. est né & le 10e"
+   },
+   " a esté baptizé ",
+   {
+    "p": "jacques",
+    "t": "Jacques"
+   }
+  ],
+  [
+   {
+    "p": "jacques",
+    "t": "Vellein"
+   },
+   " fils naturel et legitime de ",
+   {
+    "p": "claude",
+    "t": "claude Vellein Vigneron"
+   }
+  ],
+  [
+   "et de ",
+   {
+    "p": "per",
+    "t": "Pernette Rossillion"
+   },
+   " ses pere & mere, son parrain"
+  ],
+  [
+   "a esté ",
+   {
+    "p": "par",
+    "t": "Jacques [Geoffrier ?] charron"
+   },
+   " sa marraine ",
+   {
+    "p": "mar",
+    "t": "marie"
+   }
+  ],
+  [
+   {
+    "p": "mar",
+    "t": "Vellein sa tante paternelle"
+   },
+   " fille de ",
+   {
+    "p": "louis",
+    "t": "louis Vellein"
+   },
+   " aussi"
+  ],
+  [
+   "Vigneron [mots tachés : ils n’ont pas signé, faute de savoir]"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "P. Lherbet curé"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 9 février 1745 est né, et le 10"
+  },
+  " a été baptisé ",
+  {
+   "p": "jacques",
+   "t": "Jacques Vellein"
+  },
+  ", fils de ",
+  {
+   "p": "claude",
+   "t": "Claude Vellein, vigneron"
+  },
+  ", et de ",
+  {
+   "p": "per",
+   "t": "Pernette Rossillion"
+  },
+  ". Parrain : ",
+  {
+   "p": "par",
+   "t": "Jacques Geoffrier, charron"
+  },
+  ". Marraine : ",
+  {
+   "p": "mar",
+   "t": "Marie Vellein, sa tante"
+  },
+  ", fille de ",
+  {
+   "p": "louis",
+   "t": "Louis Vellein"
+  },
+  ", aussi vigneron. ",
+  {
+   "p": "cure",
+   "t": "Lherbet, curé"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jacques est le fils de Claude et de Pernette Rossillion."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Son acte de décès, à Orange, nomme les mêmes parents : c’est bien le même homme."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

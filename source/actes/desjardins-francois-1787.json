@@ -1,0 +1,886 @@
+{
+ "titre": "Mariage d’Albert Desjardins et Françoise François",
+ "date": "20 novembre 1787",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  0,
+  0,
+  2123,
+  1266
+ ],
+ "resume": "Deux ans avant la Révolution, Albert, ouvrier, épouse une fileuse du même âge. Son patronyme à elle est aussi un prénom : elle s’appelle Françoise François. Les fiançailles ont été célébrées à l’église seize jours plus tôt.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Prône",
+   "Le moment de la messe où le curé fait ses annonces."
+  ],
+  [
+   "Jeune homme",
+   "Célibataire."
+  ],
+  [
+   "Interpellée",
+   "À qui on a posé la question."
+  ]
+ ],
+ "source": "Archives départementales du Nord, Hordain, 5 Mi 050 R 019, vues 178 et 180.",
+ "personne": 2,
+ "image": "images/desjardins-francois-1787.jpg",
+ "largeur": 2123,
+ "hauteur": 1266,
+ "numeros": true,
+ "lien": "https://archivesdepartementales.lenord.fr/ark:/33518/9pgvswdmc6tb/ffbd6989-363f-486f-ace1-49de576eb052",
+ "aide": "L’acte commence en bas d’une page et finit sur une autre. Les deux pages sont réunies ici sur une seule image.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cens quatrevingt sept, le vingt de Novembre",
+   "note": "Le 20 novembre 1787.",
+   "zones": [
+    {
+     "p": [
+      [
+       86,
+       921
+      ],
+      [
+       906,
+       925
+      ],
+      [
+       906,
+       968
+      ],
+      [
+       86,
+       964
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       80,
+       976
+      ],
+      [
+       226,
+       976
+      ],
+      [
+       226,
+       1019
+      ],
+      [
+       80,
+       1019
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fian",
+   "type": "lieu",
+   "nom": "Les fiançailles",
+   "lu": "Les fiançailles célébrées le quatre",
+   "note": "Le 4 novembre. Le curé note cette cérémonie, distincte du mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       696,
+       1098
+      ],
+      [
+       960,
+       1103
+      ],
+      [
+       960,
+       1146
+      ],
+      [
+       696,
+       1141
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       96,
+       1138
+      ],
+      [
+       369,
+       1143
+      ],
+      [
+       369,
+       1186
+      ],
+      [
+       96,
+       1181
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "albert",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "albert françois joseph Desjardins […] ouvrier agé de vingt trois ans",
+   "note": "Albert, 23 ans : il est né en octobre 1764. Il signe « a f j desiardains ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1770,
+       145
+      ],
+      [
+       2093,
+       143
+      ],
+      [
+       2093,
+       186
+      ],
+      [
+       1770,
+       188
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1172,
+       192
+      ],
+      [
+       1325,
+       192
+      ],
+      [
+       1325,
+       235
+      ],
+      [
+       1172,
+       235
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1620,
+       197
+      ],
+      [
+       2082,
+       197
+      ],
+      [
+       2082,
+       240
+      ],
+      [
+       1620,
+       240
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1259,
+       928
+      ],
+      [
+       1759,
+       913
+      ],
+      [
+       1759,
+       956
+      ],
+      [
+       1259,
+       971
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "jean Baptiste ouvrier",
+   "note": "Jean-Baptiste, le marié de 1762.",
+   "zones": [
+    {
+     "p": [
+      [
+       1319,
+       252
+      ],
+      [
+       1650,
+       252
+      ],
+      [
+       1650,
+       295
+      ],
+      [
+       1319,
+       295
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avet",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "marie françoise Avet",
+   "note": "Marie Françoise Avet.",
+   "zones": [
+    {
+     "p": [
+      [
+       1754,
+       256
+      ],
+      [
+       2068,
+       252
+      ],
+      [
+       2068,
+       295
+      ],
+      [
+       1754,
+       299
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mf",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "marie françoise françois […] fileuse, agée de vingt trois ans",
+   "note": "Le curé l’appelle ici Marie Françoise. Tous les actes suivants disent Jeanne Françoise.",
+   "zones": [
+    {
+     "p": [
+      [
+       1418,
+       303
+      ],
+      [
+       1762,
+       309
+      ],
+      [
+       1762,
+       352
+      ],
+      [
+       1418,
+       346
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1188,
+       358
+      ],
+      [
+       1683,
+       362
+      ],
+      [
+       1683,
+       405
+      ],
+      [
+       1188,
+       401
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amb",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "ambroise ouvrier",
+   "note": "Ambroise François, ouvrier.",
+   "zones": [
+    {
+     "p": [
+      [
+       1790,
+       369
+      ],
+      [
+       2060,
+       369
+      ],
+      [
+       2060,
+       412
+      ],
+      [
+       1790,
+       412
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dupas",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "marie marguerite dupas",
+   "note": "Marie Marguerite Dupas.",
+   "zones": [
+    {
+     "p": [
+      [
+       1303,
+       416
+      ],
+      [
+       1675,
+       421
+      ],
+      [
+       1675,
+       464
+      ],
+      [
+       1303,
+       459
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "desiré joseph Lepine, tonnelier ; Matthias tison ; théodore dupas ; jean françois Neffe, maçon",
+   "note": "Deux d’entre eux touchent aux Dupas, la famille de la mère de la mariée : Théodore en porte le nom, Neffe a épousé Pélagie Dupas.",
+   "zones": [
+    {
+     "p": [
+      [
+       1330,
+       481
+      ],
+      [
+       1658,
+       481
+      ],
+      [
+       1658,
+       524
+      ],
+      [
+       1330,
+       524
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1885,
+       481
+      ],
+      [
+       2008,
+       481
+      ],
+      [
+       2008,
+       524
+      ],
+      [
+       1885,
+       524
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1194,
+       536
+      ],
+      [
+       1401,
+       536
+      ],
+      [
+       1401,
+       579
+      ],
+      [
+       1194,
+       579
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1749,
+       540
+      ],
+      [
+       1967,
+       540
+      ],
+      [
+       1967,
+       583
+      ],
+      [
+       1749,
+       583
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1494,
+       596
+      ],
+      [
+       1913,
+       595
+      ],
+      [
+       1913,
+       638
+      ],
+      [
+       1494,
+       639
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1781,
+       923
+      ],
+      [
+       2014,
+       909
+      ],
+      [
+       2014,
+       952
+      ],
+      [
+       1781,
+       966
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1248,
+       1002
+      ],
+      [
+       1530,
+       1017
+      ],
+      [
+       1530,
+       1060
+      ],
+      [
+       1248,
+       1045
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1587,
+       1013
+      ],
+      [
+       1945,
+       983
+      ],
+      [
+       1945,
+       1026
+      ],
+      [
+       1587,
+       1056
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1270,
+       1125
+      ],
+      [
+       1609,
+       1125
+      ],
+      [
+       1609,
+       1168
+      ],
+      [
+       1270,
+       1168
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "j. B. j. Desir curé",
+   "note": "Le curé Désir.",
+   "zones": [
+    {
+     "p": [
+      [
+       1686,
+       805
+      ],
+      [
+       1973,
+       799
+      ],
+      [
+       1973,
+       842
+      ],
+      [
+       1686,
+       848
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1795,
+       852
+      ],
+      [
+       1893,
+       849
+      ],
+      [
+       1893,
+       892
+      ],
+      [
+       1795,
+       895
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cens quatrevingt sept, le vingt de"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "Novembre"
+   },
+   ", après la publication des trois bans faite au prône"
+  ],
+  [
+   "de la messe paroissiale en cette eglise sçavoir le quatre, le"
+  ],
+  [
+   "le onze et le dix huit du susdit mois. ",
+   {
+    "p": "fian",
+    "t": "Les fiançailles célé-"
+   }
+  ],
+  [
+   {
+    "p": "fian",
+    "t": "brées le quatre"
+   },
+   ", sans qu’il se soit trouvé aucun empêche-"
+  ],
+  [
+   "ment ou opposition, après avoir pris leur consentement"
+  ],
+  [
+   "mutuel et celuy de leurs parens respectifs, ont été, par nous"
+  ],
+  [
+   "curé soussigné, solemnellement mariés ",
+   {
+    "p": "albert",
+    "t": "albert françois joseph"
+   }
+  ],
+  [
+   {
+    "p": "albert",
+    "t": "Desjardins"
+   },
+   ", de cette paroisse, ",
+   {
+    "p": "albert",
+    "t": "ouvrier agé de vingt trois ans"
+   },
+   ","
+  ],
+  [
+   "fils de ",
+   {
+    "p": "jb",
+    "t": "jean Baptiste ouvrier"
+   },
+   ", et de ",
+   {
+    "p": "avet",
+    "t": "marie françoise Avet"
+   }
+  ],
+  [
+   "d’une part. et ",
+   {
+    "p": "mf",
+    "t": "marie françoise françois"
+   },
+   ", de cette paroisse,"
+  ],
+  [
+   {
+    "p": "mf",
+    "t": "fileuse, agée de vingt trois ans"
+   },
+   ", fille d’",
+   {
+    "p": "amb",
+    "t": "ambroise ouvrier"
+   },
+   ","
+  ],
+  [
+   "et de ",
+   {
+    "p": "dupas",
+    "t": "marie marguerite dupas"
+   },
+   " de l’autre part. ont été"
+  ],
+  [
+   "témoins ",
+   {
+    "p": "tem",
+    "t": "desiré joseph Lepine"
+   },
+   ", jeune homme, ",
+   {
+    "p": "tem",
+    "t": "tonnelier"
+   },
+   ","
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Matthias tison"
+   },
+   ", jeune homme ouvrier, ",
+   {
+    "p": "tem",
+    "t": "théodore dupas"
+   },
+   ", jeune"
+  ],
+  [
+   "homme, ouvrier, et ",
+   {
+    "p": "tem",
+    "t": "jean françois Neffe, maçon"
+   },
+   ", époux de"
+  ],
+  [
+   "Pélagie dupas tous de cette paroisse qui ont signé avec"
+  ],
+  [
+   "l’époux, l’épouse ayant déclaré ne sçavoir écrire de ce"
+  ],
+  [
+   "interpellée."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "j. B. j. Desir curé"
+  },
+  " — ",
+  {
+   "p": "albert",
+   "t": "a f j desiardains"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "d. j. Lepine — M tison — t dupas — j. f. neffe"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 20 novembre 1787"
+  },
+  ", après trois annonces et des ",
+  {
+   "p": "fian",
+   "t": "fiançailles célébrées le 4"
+  },
+  ", ont été mariés ",
+  {
+   "p": "albert",
+   "t": "Albert François Joseph Desjardins, ouvrier, 23 ans"
+  },
+  ", fils de ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste, ouvrier"
+  },
+  ", et de ",
+  {
+   "p": "avet",
+   "t": "Marie Françoise Avet"
+  },
+  ", et ",
+  {
+   "p": "mf",
+   "t": "Marie Françoise François, fileuse, 23 ans"
+  },
+  ", fille d’",
+  {
+   "p": "amb",
+   "t": "Ambroise, ouvrier"
+  },
+  ", et de ",
+  {
+   "p": "dupas",
+   "t": "Marie Marguerite Dupas"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Désiré Joseph Lépine, Matthias Tison, Théodore Dupas et Jean François Neffe"
+  },
+  ". ",
+  {
+   "p": "cure",
+   "t": "Désir, curé"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Albert est le fils de Jean-Baptiste Desjardins et de Marie Françoise Avet."
+  },
+  {
+   "statut": "Écart",
+   "texte": "La mariée s’appelle Marie Françoise ici, Jeanne Françoise en 1812, 1845 et 1868. Le mari et le nom de famille sont les mêmes : c’est très probablement la même femme."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

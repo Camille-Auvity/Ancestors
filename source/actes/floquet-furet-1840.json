@@ -1,0 +1,701 @@
+{
+ "titre": "Mariage de Jean Floquet et Marie Furet",
+ "date": "8 juin 1840",
+ "lieu": "Saint-Silvain-Bas-le-Roc (Creuse)",
+ "cadre": [
+  1110,
+  570,
+  2130,
+  1345
+ ],
+ "resume": "Jean vit aux Coussières, à Saint-Marien, avec ses parents. Marie habite La Roche avec sa mère. Personne ne sait signer, sauf le maire.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Colon",
+   "Paysan qui cultive la terre d’un autre et partage la récolte avec lui, comme un métayer."
+  ],
+  [
+   "Feu",
+   "Mort."
+  ],
+  [
+   "Journalier",
+   "Ouvrier agricole payé à la journée."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Saint-Silvain-Bas-le-Roc, 4E265/7 (1833-1842), vue 114, acte n° 9.",
+ "personne": 3,
+ "image": "images/floquet-furet-1840.jpg",
+ "largeur": 2221,
+ "hauteur": 1526,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3a0e2f280a1/5b3a0e2f66fc0.fiche=arko_fiche_608189e047d22.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "huit juin",
+   "note": "Le 8 juin 1840, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1478,
+       612
+      ],
+      [
+       1590,
+       616
+      ],
+      [
+       1590,
+       646
+      ],
+      [
+       1478,
+       642
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "La commune du mariage",
+   "lu": "saint silvain Bas-le-roc",
+   "note": "Saint-Silvain-Bas-le-Roc, la commune de la mariée.",
+   "zones": [
+    {
+     "p": [
+      [
+       1625,
+       644
+      ],
+      [
+       1868,
+       655
+      ],
+      [
+       1868,
+       685
+      ],
+      [
+       1625,
+       674
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "jean floquet",
+   "note": "Jean Floquet. L’acte lui donne 27 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1795,
+       672
+      ],
+      [
+       1908,
+       679
+      ],
+      [
+       1908,
+       709
+      ],
+      [
+       1795,
+       702
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1117,
+       660
+      ],
+      [
+       1233,
+       654
+      ],
+      [
+       1233,
+       684
+      ],
+      [
+       1117,
+       690
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buss",
+   "type": "lieu",
+   "nom": "Le lieu de naissance du marié",
+   "lu": "Bussière saint george",
+   "note": "Bussière-Saint-Georges, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       1467,
+       693
+      ],
+      [
+       1658,
+       702
+      ],
+      [
+       1658,
+       732
+      ],
+      [
+       1467,
+       723
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Une date fausse",
+   "lu": "le sept septembre mil huit cent seize",
+   "note": "L’année est fausse. Son acte de naissance est du 7 septembre 1813, ce qui lui fait 26 ans, presque 27, en juin 1840.",
+   "zones": [
+    {
+     "p": [
+      [
+       1670,
+       702
+      ],
+      [
+       2020,
+       716
+      ],
+      [
+       2020,
+       746
+      ],
+      [
+       1670,
+       732
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "michel floquet",
+   "note": "Michel Floquet. L’acte lui donne une cinquantaine d’années, mais son baptême de 1775 lui en donne 64.",
+   "zones": [
+    {
+     "p": [
+      [
+       1371,
+       744
+      ],
+      [
+       1517,
+       750
+      ],
+      [
+       1517,
+       780
+      ],
+      [
+       1371,
+       774
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "francoise chaumilhot",
+   "note": "Françoise Chaumillat.",
+   "zones": [
+    {
+     "p": [
+      [
+       1783,
+       762
+      ],
+      [
+       1968,
+       772
+      ],
+      [
+       1968,
+       802
+      ],
+      [
+       1783,
+       792
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "couss",
+   "type": "lieu",
+   "nom": "Le domicile du marié",
+   "lu": "coussières",
+   "note": "Les Coussières, à Saint-Marien.",
+   "zones": [
+    {
+     "p": [
+      [
+       1665,
+       785
+      ],
+      [
+       1760,
+       791
+      ],
+      [
+       1760,
+       821
+      ],
+      [
+       1665,
+       815
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "furet marie",
+   "note": "Marie Furet, 26 ans, née dans la commune.",
+   "zones": [
+    {
+     "p": [
+      [
+       1278,
+       797
+      ],
+      [
+       1382,
+       803
+      ],
+      [
+       1382,
+       833
+      ],
+      [
+       1278,
+       827
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mp",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "jean furet",
+   "note": "Jean Furet, mort dans la commune le 13 mars 1829.",
+   "zones": [
+    {
+     "p": [
+      [
+       1428,
+       834
+      ],
+      [
+       1513,
+       840
+      ],
+      [
+       1513,
+       870
+      ],
+      [
+       1428,
+       864
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mm",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "marie Brody",
+   "note": "Marie Brody, présente au mariage, qui vit à La Roche avec sa fille.",
+   "zones": [
+    {
+     "p": [
+      [
+       1264,
+       851
+      ],
+      [
+       1374,
+       857
+      ],
+      [
+       1374,
+       887
+      ],
+      [
+       1264,
+       881
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "jean floquet",
+   "note": "Un autre Jean Floquet, 34 ans, frère du marié. Deux frères portent donc le même prénom.",
+   "zones": [
+    {
+     "p": [
+      [
+       2010,
+       1159
+      ],
+      [
+       2108,
+       1169
+      ],
+      [
+       2108,
+       1199
+      ],
+      [
+       2010,
+       1189
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "jean chatte",
+   "note": "Un beau-frère du marié, 30 ans. Son nom de famille se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       1976,
+       1179
+      ],
+      [
+       2068,
+       1188
+      ],
+      [
+       2068,
+       1218
+      ],
+      [
+       1976,
+       1209
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "temoin",
+   "nom": "Troisième témoin",
+   "lu": "furet francois",
+   "note": "François Furet, journalier, 32 ans, de La Roche.",
+   "zones": [
+    {
+     "p": [
+      [
+       1278,
+       1180
+      ],
+      [
+       1378,
+       1186
+      ],
+      [
+       1378,
+       1216
+      ],
+      [
+       1278,
+       1210
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "temoin",
+   "nom": "Quatrième témoin",
+   "lu": "jean perot",
+   "note": "Jean Perot, cultivateur, 32 ans, beau-frère de la mariée.",
+   "zones": [
+    {
+     "p": [
+      [
+       2012,
+       1242
+      ],
+      [
+       2070,
+       1249
+      ],
+      [
+       2070,
+       1279
+      ],
+      [
+       2012,
+       1272
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1250,
+       1207
+      ],
+      [
+       1299,
+       1211
+      ],
+      [
+       1299,
+       1241
+      ],
+      [
+       1250,
+       1237
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "amouturier",
+   "note": "La signature de Martin Amouturier, maire de la commune.",
+   "zones": [
+    {
+     "p": [
+      [
+       1355,
+       1275
+      ],
+      [
+       1550,
+       1275
+      ],
+      [
+       1550,
+       1325
+      ],
+      [
+       1355,
+       1325
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quarante, le ",
+   {
+    "p": "date",
+    "t": "huit juin"
+   },
+   " à dix heures du matin pardevant nous martin amouturier maire officier de l’état civil de la commune de ",
+   {
+    "p": "lieu",
+    "t": "saint silvain Bas-le-roc"
+   },
+   " canton de Boussac département de la creuse"
+  ],
+  [
+   "sont comparu en notre maison commune ",
+   {
+    "p": "jean",
+    "t": "jean floquet"
+   },
+   " agé de vingt sept ans né en la commune de ",
+   {
+    "p": "buss",
+    "t": "Bussière saint george"
+   },
+   " ",
+   {
+    "p": "age",
+    "t": "le sept septembre mil huit cent seize"
+   },
+   " comme il nous est constaté par l’extrait de naissance (…)"
+  ],
+  [
+   "fils majeur de ",
+   {
+    "p": "pere",
+    "t": "michel floquet"
+   },
+   " (…) et de ",
+   {
+    "p": "mere",
+    "t": "francoise chaumilhot"
+   },
+   " agé de cinquante ans ci présents et consentants tous collons demeurant ensembles au lieu des ",
+   {
+    "p": "couss",
+    "t": "coussières"
+   },
+   " commune de saint marien d’une part."
+  ],
+  [
+   "Et ",
+   {
+    "p": "marie",
+    "t": "furet marie"
+   },
+   " fille majeure agée de vingt six ans née en cette commune le seize octobre mil huit Cent seize"
+  ],
+  [
+   "de feu ",
+   {
+    "p": "mp",
+    "t": "jean furet"
+   },
+   " décédé en cette commune le treize mars mil huit cent vingt neuf et de ",
+   {
+    "p": "mm",
+    "t": "marie Brody"
+   },
+   " agée de cinquante deux ans ci présente et consentante tous deux sans profession demeurant ensemble au lieu de la roche en cette commune d’autre part."
+  ],
+  [
+   "(…) floquet jean et furet marie sont uni par le mariage de tout quoi nous avons dressé acte en presence de ",
+   {
+    "p": "t1",
+    "t": "jean floquet"
+   },
+   " Collon agé de trente quatre [ans] demeurant au dit lieu des coussières frère du marié"
+  ],
+  [
+   "et en presence de ",
+   {
+    "p": "t2",
+    "t": "jean [chatte ?]"
+   },
+   " collon agé de trente ans (…) Beau frère du marié en presence de ",
+   {
+    "p": "t3",
+    "t": "furet francois"
+   },
+   " journalier agé de trente deux ans demeurant au dit lieu de la roche, et en presence de ",
+   {
+    "p": "t4",
+    "t": "jean perot"
+   },
+   " cultivateur (…) agé de trente deux ans Beau frère de la mariée"
+  ],
+  [
+   "et ont les parties et témoins sus nommés après lecture faite du présent acte declaré ne savoir Signer"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "amouturier"
+  }
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean est le fils de Michel Floquet et de Françoise Chaumillat."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marie Furet est la fille de Jean Furet, mort en 1829, et de Marie Brody."
+  },
+  {
+   "statut": "Écart",
+   "texte": "L’année de naissance de Marie, 1816, ne va pas avec ses 26 ans. L’une des deux est fausse."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

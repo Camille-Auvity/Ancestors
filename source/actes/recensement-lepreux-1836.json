@@ -1,0 +1,825 @@
+{
+ "titre": "La famille Lepreux au recensement",
+ "date": "1836",
+ "lieu": "Germigny-sous-Coulombs (Seine-et-Marne)",
+ "cadre": [
+  170,
+  150,
+  1500,
+  800
+ ],
+ "resume": "Six ans après la naissance de Firmin, la famille vit à Germigny-sous-Coulombs, à quelques kilomètres de Dhuisy. Le recensement montre toute la maison, parents et enfants, du plus grand au bébé de dix-huit mois.",
+ "cles": {
+  "epoux": "Firmin",
+  "parent": "Ses parents",
+  "temoin": "Ses frères et sa sœur",
+  "lieu": "Maison et lieu"
+ },
+ "mots": [
+  [
+   "Chartier",
+   "Charretier."
+  ],
+  [
+   "fe",
+   "Femme de."
+  ],
+  [
+   "Id.",
+   "Idem : la même chose que plus haut."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 1,
+ "image": "images/recensement-lepreux-1836.jpg",
+ "largeur": 3000,
+ "hauteur": 2433,
+ "numeros": false,
+ "lien": "",
+ "aide": "Sur le registre, chaque personne tient sur une ligne. Les colonnes 6 à 11 disent si elle est garçon, homme marié, veuf, fille, femme mariée ou veuve : une coche suffit.",
+ "passages": [
+  {
+   "id": "men",
+   "type": "lieu",
+   "nom": "Le ménage",
+   "lu": "69",
+   "note": "Le numéro du ménage. Les six personnes qui le portent vivent ensemble.",
+   "zones": [
+    {
+     "p": [
+      [
+       286,
+       421
+      ],
+      [
+       340,
+       421
+      ],
+      [
+       340,
+       465
+      ],
+      [
+       286,
+       465
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       286,
+       483
+      ],
+      [
+       340,
+       483
+      ],
+      [
+       340,
+       527
+      ],
+      [
+       286,
+       527
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       293,
+       541
+      ],
+      [
+       340,
+       541
+      ],
+      [
+       340,
+       585
+      ],
+      [
+       293,
+       585
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       286,
+       603
+      ],
+      [
+       340,
+       603
+      ],
+      [
+       340,
+       647
+      ],
+      [
+       286,
+       647
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       286,
+       661
+      ],
+      [
+       340,
+       661
+      ],
+      [
+       340,
+       705
+      ],
+      [
+       286,
+       705
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       286,
+       727
+      ],
+      [
+       340,
+       727
+      ],
+      [
+       340,
+       771
+      ],
+      [
+       286,
+       771
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "Le hameau",
+   "lu": "Germigny",
+   "note": "Le bourg de Germigny. Plus bas, « id. » veut dire : pareil.",
+   "zones": [
+    {
+     "p": [
+      [
+       1348,
+       366
+      ],
+      [
+       1461,
+       366
+      ],
+      [
+       1461,
+       410
+      ],
+      [
+       1348,
+       410
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "michel",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Le Preux, Michel Eleonor, chartier, 43",
+   "note": "Michel, 43 ans, charretier.",
+   "zones": [
+    {
+     "p": [
+      [
+       355,
+       421
+      ],
+      [
+       529,
+       421
+      ],
+      [
+       529,
+       465
+      ],
+      [
+       355,
+       465
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       537,
+       421
+      ],
+      [
+       813,
+       421
+      ],
+      [
+       813,
+       465
+      ],
+      [
+       537,
+       465
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1108,
+       425
+      ],
+      [
+       1152,
+       425
+      ],
+      [
+       1152,
+       469
+      ],
+      [
+       1108,
+       469
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "fallet fe Lepreux, marie madelaine, 40",
+   "note": "Marie Madeleine Fallet, « femme Lepreux », 40 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       351,
+       483
+      ],
+      [
+       529,
+       483
+      ],
+      [
+       529,
+       527
+      ],
+      [
+       351,
+       527
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       544,
+       483
+      ],
+      [
+       719,
+       483
+      ],
+      [
+       719,
+       527
+      ],
+      [
+       544,
+       527
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1108,
+       485
+      ],
+      [
+       1152,
+       485
+      ],
+      [
+       1152,
+       529
+      ],
+      [
+       1108,
+       529
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eleo",
+   "type": "temoin",
+   "nom": "Le fils aîné",
+   "lu": "Lepreux, Eleonore, 16",
+   "note": "Un garçon, malgré le prénom : la coche est dans la colonne des hommes. En 1852, il sera témoin au mariage de Firmin.",
+   "zones": [
+    {
+     "p": [
+      [
+       355,
+       541
+      ],
+      [
+       500,
+       541
+      ],
+      [
+       500,
+       585
+      ],
+      [
+       355,
+       585
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       551,
+       541
+      ],
+      [
+       689,
+       541
+      ],
+      [
+       689,
+       585
+      ],
+      [
+       551,
+       585
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       890,
+       545
+      ],
+      [
+       915,
+       545
+      ],
+      [
+       915,
+       589
+      ],
+      [
+       890,
+       589
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1108,
+       546
+      ],
+      [
+       1159,
+       546
+      ],
+      [
+       1159,
+       590
+      ],
+      [
+       1108,
+       590
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vict",
+   "type": "temoin",
+   "nom": "La fille",
+   "lu": "Le preux, victoire, 10",
+   "note": "Victoire, 10 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       355,
+       601
+      ],
+      [
+       500,
+       601
+      ],
+      [
+       500,
+       645
+      ],
+      [
+       355,
+       645
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       544,
+       604
+      ],
+      [
+       660,
+       604
+      ],
+      [
+       660,
+       648
+      ],
+      [
+       544,
+       648
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1108,
+       607
+      ],
+      [
+       1155,
+       607
+      ],
+      [
+       1155,
+       651
+      ],
+      [
+       1108,
+       651
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firmin",
+   "type": "epoux",
+   "nom": "L’ancêtre de Cam",
+   "lu": "Le Preux, firmin, 6",
+   "note": "Firmin, 6 ans : cela tombe juste avec sa naissance en mars 1830.",
+   "zones": [
+    {
+     "p": [
+      [
+       355,
+       661
+      ],
+      [
+       522,
+       661
+      ],
+      [
+       522,
+       705
+      ],
+      [
+       355,
+       705
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       558,
+       663
+      ],
+      [
+       646,
+       663
+      ],
+      [
+       646,
+       707
+      ],
+      [
+       558,
+       707
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1112,
+       668
+      ],
+      [
+       1148,
+       668
+      ],
+      [
+       1148,
+       712
+      ],
+      [
+       1112,
+       712
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fv",
+   "type": "temoin",
+   "nom": "Le dernier",
+   "lu": "Le Preux, francois victor, 18 mois",
+   "note": "François Victor, un an et demi.",
+   "zones": [
+    {
+     "p": [
+      [
+       355,
+       723
+      ],
+      [
+       508,
+       723
+      ],
+      [
+       508,
+       767
+      ],
+      [
+       355,
+       767
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       537,
+       723
+      ],
+      [
+       689,
+       723
+      ],
+      [
+       689,
+       767
+      ],
+      [
+       537,
+       767
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1101,
+       727
+      ],
+      [
+       1188,
+       727
+      ],
+      [
+       1188,
+       771
+      ],
+      [
+       1101,
+       771
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "272. Ménage ",
+   {
+    "p": "men",
+    "t": "69"
+   },
+   ". ",
+   {
+    "p": "michel",
+    "t": "Le Preux, Michel Eleonor, chartier"
+   },
+   ", homme marié, ",
+   {
+    "p": "michel",
+    "t": "43"
+   },
+   " ans — ",
+   {
+    "p": "lieu",
+    "t": "Germigny"
+   }
+  ],
+  [
+   "273. Ménage ",
+   {
+    "p": "men",
+    "t": "69"
+   },
+   ". ",
+   {
+    "p": "mere",
+    "t": "fallet fe Lepreux, marie madelaine"
+   },
+   ", femme mariée, ",
+   {
+    "p": "mere",
+    "t": "40"
+   },
+   " ans"
+  ],
+  [
+   "274. Ménage ",
+   {
+    "p": "men",
+    "t": "69"
+   },
+   ". ",
+   {
+    "p": "eleo",
+    "t": "Lepreux, Eleonore"
+   },
+   ", garçon, ",
+   {
+    "p": "eleo",
+    "t": "16"
+   },
+   " ans"
+  ],
+  [
+   "275. Ménage ",
+   {
+    "p": "men",
+    "t": "69"
+   },
+   ". ",
+   {
+    "p": "vict",
+    "t": "Le preux, victoire"
+   },
+   ", fille, ",
+   {
+    "p": "vict",
+    "t": "10"
+   },
+   " ans"
+  ],
+  [
+   "276. Ménage ",
+   {
+    "p": "men",
+    "t": "69"
+   },
+   ". ",
+   {
+    "p": "firmin",
+    "t": "Le Preux, firmin"
+   },
+   ", garçon, ",
+   {
+    "p": "firmin",
+    "t": "6"
+   },
+   " ans"
+  ],
+  [
+   "277. Ménage ",
+   {
+    "p": "men",
+    "t": "69"
+   },
+   ". ",
+   {
+    "p": "fv",
+    "t": "Le Preux, francois victor"
+   },
+   ", garçon, ",
+   {
+    "p": "fv",
+    "t": "18 mois"
+   }
+  ]
+ ],
+ "signatures": [],
+ "moderne": [
+  "À ",
+  {
+   "p": "lieu",
+   "t": "Germigny-sous-Coulombs"
+  },
+  ", dans la ",
+  {
+   "p": "men",
+   "t": "maison du ménage 69"
+  },
+  ", vivent ",
+  {
+   "p": "michel",
+   "t": "Michel Éléonore Lepreux, charretier, 43 ans"
+  },
+  ", sa femme ",
+  {
+   "p": "mere",
+   "t": "Marie Madeleine Fallet, 40 ans"
+  },
+  ", et leurs quatre enfants : ",
+  {
+   "p": "eleo",
+   "t": "Éléonore, 16 ans"
+  },
+  ", ",
+  {
+   "p": "vict",
+   "t": "Victoire, 10 ans"
+  },
+  ", ",
+  {
+   "p": "firmin",
+   "t": "Firmin, 6 ans"
+  },
+  ", et ",
+  {
+   "p": "fv",
+   "t": "François Victor, 18 mois"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les noms des parents et l’âge de Firmin correspondent à son acte de naissance."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Michel serait né vers 1793 d’après ce recensement, vers 1795 d’après l’acte de 1830."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

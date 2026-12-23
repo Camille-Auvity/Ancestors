@@ -1,0 +1,598 @@
+{
+ "titre": "Décès de Denis Auvity",
+ "date": "24 décembre 1837",
+ "lieu": "Saint-Palais (Allier)",
+ "cadre": [
+  60,
+  848,
+  1520,
+  1310
+ ],
+ "resume": "Denis meurt chez lui la veille de Noël, à 47 ans. Le maire, Blaise Aumeusnier, écrit comme il entend : « Auvitit ». C’est lui qui avait déjà remarié Gilbert, le père de Denis, en 1809. Gabriel a dix ans.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Colon",
+   "Paysan qui cultive la terre d’un autre et partage la récolte avec lui."
+  ]
+ ],
+ "source": "État civil de Saint-Palais, décès de 1837, acte n° 41. Archives départementales de l’Allier. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/denis-auvity-1837.jpg",
+ "largeur": 3000,
+ "hauteur": 2156,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent trente sept le vingte quatre décembre",
+   "note": "Le 24 décembre 1837, à sept heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       372,
+       849
+      ],
+      [
+       1232,
+       878
+      ],
+      [
+       1232,
+       913
+      ],
+      [
+       372,
+       884
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Blaise aumeusnier maire",
+   "note": "Blaise Aumeusnier.",
+   "zones": [
+    {
+     "p": [
+      [
+       644,
+       892
+      ],
+      [
+       1054,
+       908
+      ],
+      [
+       1054,
+       943
+      ],
+      [
+       644,
+       927
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       993,
+       1259
+      ],
+      [
+       1366,
+       1255
+      ],
+      [
+       1366,
+       1290
+      ],
+      [
+       993,
+       1294
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pal",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "St palais",
+   "note": "Saint-Palais, dans l’Allier.",
+   "zones": [
+    {
+     "p": [
+      [
+       563,
+       918
+      ],
+      [
+       713,
+       932
+      ],
+      [
+       713,
+       967
+      ],
+      [
+       563,
+       953
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decl",
+   "type": "temoin",
+   "nom": "Les déclarants",
+   "lu": "gaumis michot […] josephe verneuille […] voisens du défunt",
+   "note": "Michot, 32 ans, et Joseph Verneuille, 34 ans, des voisins.",
+   "zones": [
+    {
+     "p": [
+      [
+       368,
+       959
+      ],
+      [
+       599,
+       959
+      ],
+      [
+       599,
+       994
+      ],
+      [
+       368,
+       994
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       725,
+       1007
+      ],
+      [
+       1070,
+       1024
+      ],
+      [
+       1070,
+       1059
+      ],
+      [
+       725,
+       1042
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       928,
+       1050
+      ],
+      [
+       1159,
+       1060
+      ],
+      [
+       1159,
+       1095
+      ],
+      [
+       928,
+       1085
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "L’heure",
+   "lu": "ce matin sur les onze heure",
+   "note": "Le jour même, vers onze heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       506,
+       1072
+      ],
+      [
+       952,
+       1091
+      ],
+      [
+       952,
+       1126
+      ],
+      [
+       506,
+       1107
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "denis",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "auvitit denis",
+   "note": "Denis Auvity.",
+   "zones": [
+    {
+     "p": [
+      [
+       960,
+       1094
+      ],
+      [
+       1179,
+       1099
+      ],
+      [
+       1179,
+       1134
+      ],
+      [
+       960,
+       1129
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       101,
+       1029
+      ],
+      [
+       263,
+       1025
+      ],
+      [
+       263,
+       1060
+      ],
+      [
+       101,
+       1064
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       109,
+       1101
+      ],
+      [
+       251,
+       1097
+      ],
+      [
+       251,
+       1132
+      ],
+      [
+       109,
+       1136
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "agé de quarante sept ans",
+   "note": "47 ans, donc né vers 1790.",
+   "zones": [
+    {
+     "p": [
+      [
+       1196,
+       1099
+      ],
+      [
+       1508,
+       1105
+      ],
+      [
+       1508,
+       1140
+      ],
+      [
+       1196,
+       1134
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       368,
+       1107
+      ],
+      [
+       417,
+       1109
+      ],
+      [
+       417,
+       1144
+      ],
+      [
+       368,
+       1142
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "femme",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "Epoux de francoize amichaux",
+   "note": "Françoise Amichaut. L’acte lui donne 45 ans, elle en a 47.",
+   "zones": [
+    {
+     "p": [
+      [
+       595,
+       1121
+      ],
+      [
+       1131,
+       1143
+      ],
+      [
+       1131,
+       1178
+      ],
+      [
+       595,
+       1156
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "Où il meurt",
+   "lu": "en sa maison au lieu des Simonnais",
+   "note": "Les Simonnais, à Saint-Palais. La famille y est encore en 1851.",
+   "zones": [
+    {
+     "p": [
+      [
+       567,
+       1153
+      ],
+      [
+       1114,
+       1175
+      ],
+      [
+       1114,
+       1210
+      ],
+      [
+       567,
+       1188
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent trente sept le vingte quatre décembre"
+   },
+   " a sept heure du soir"
+  ],
+  [
+   "par devant nous ",
+   {
+    "p": "maire",
+    "t": "Blaise aumeusnier maire"
+   },
+   " offisier de l’état civil de la"
+  ],
+  [
+   "Commune de ",
+   {
+    "p": "pal",
+    "t": "St palais"
+   },
+   " canton d’huriel département de l’allier. sont comparus"
+  ],
+  [
+   {
+    "p": "decl",
+    "t": "gaumis michot"
+   },
+   " agé de trente deux ans propriétère cultivateur domisillier"
+  ],
+  [
+   "au vilage dutrent et de ",
+   {
+    "p": "decl",
+    "t": "josephe verneuille"
+   },
+   " agé de trente quatre ans colon"
+  ],
+  [
+   "Domisillier au lieu dela [Chinaux ?] ",
+   {
+    "p": "decl",
+    "t": "voisens du défunt"
+   },
+   " les quel nous ont dé-"
+  ],
+  [
+   "claré qua ",
+   {
+    "p": "mort",
+    "t": "ce matin sur les onze heure"
+   },
+   " ",
+   {
+    "p": "denis",
+    "t": "auvitit denis"
+   },
+   " ",
+   {
+    "p": "age",
+    "t": "agé de quarante sept"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "ans"
+   },
+   " laboureur ",
+   {
+    "p": "femme",
+    "t": "Epoux de francoize amichaux"
+   },
+   " agé de quarante cinq ans"
+  ],
+  [
+   "est décédé ",
+   {
+    "p": "lieu",
+    "t": "en sa maison au lieu des Simonnais"
+   },
+   " insis que nous nous en somme"
+  ],
+  [
+   "assuré et ont les déclarant déclaré ne savoir signé avec nous le présent acte"
+  ],
+  [
+   "après que lecture leur en a Eté faite"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Aumeusnier maire"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 24 décembre 1837"
+  },
+  ", à sept heures du soir, devant ",
+  {
+   "p": "maire",
+   "t": "Blaise Aumeusnier"
+  },
+  ", maire de ",
+  {
+   "p": "pal",
+   "t": "Saint-Palais"
+  },
+  ", ",
+  {
+   "p": "decl",
+   "t": "deux voisins, Michot et Joseph Verneuille"
+  },
+  ", ont déclaré que ",
+  {
+   "p": "mort",
+   "t": "ce matin vers onze heures"
+  },
+  " ",
+  {
+   "p": "denis",
+   "t": "Denis Auvity"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "47 ans"
+  },
+  ", laboureur, ",
+  {
+   "p": "femme",
+   "t": "époux de Françoise Amichaut"
+  },
+  ", est mort ",
+  {
+   "p": "lieu",
+   "t": "dans sa maison, aux Simonnais"
+  },
+  ". Les déclarants ne savent pas signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Le mari de Françoise Amichaut s’appelle Denis, et il est mort le 24 décembre 1837."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

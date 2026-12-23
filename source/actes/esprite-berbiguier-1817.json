@@ -1,0 +1,605 @@
+{
+ "titre": "Décès d’Esprite Berbiguier, femme de Jacques",
+ "date": "18 janvier 1817",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  1130,
+  895,
+  2140,
+  1345
+ ],
+ "resume": "Esprite meurt au quartier du Pont-Neuf. Le secrétaire écrit « Velaÿ » avec un y, alors que les autres actes de l’époque disent « Vellein ». Le nom hésite déjà.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Cejourd’hui",
+   "Aujourd’hui."
+  ]
+ ],
+ "source": "Archives départementales de Vaucluse, Orange, décès 1816-1817, vue 41, acte n° 9.",
+ "personne": 2,
+ "image": "images/esprite-berbiguier-1817.jpg",
+ "largeur": 2212,
+ "hauteur": 1583,
+ "numeros": true,
+ "lien": "https://v-earchives.vaucluse.fr/show/full/etat_civil/orange/orange_22882/041.jpg",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "dix sept et le dix huit Janvier",
+   "note": "Le 18 janvier 1817, à cinq heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       1535,
+       943
+      ],
+      [
+       1913,
+       954
+      ],
+      [
+       1913,
+       988
+      ],
+      [
+       1535,
+       977
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Jean pierre Brender, michel lange Gabelon",
+   "note": "Un menuisier de 24 ans et un cordonnier de 32 ans. Michel-Ange Gabelon signe d’une belle écriture.",
+   "zones": [
+    {
+     "p": [
+      [
+       1702,
+       1007
+      ],
+      [
+       1991,
+       1016
+      ],
+      [
+       1991,
+       1050
+      ],
+      [
+       1702,
+       1041
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1688,
+       1043
+      ],
+      [
+       2027,
+       1057
+      ],
+      [
+       2027,
+       1091
+      ],
+      [
+       1688,
+       1077
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1379,
+       1303
+      ],
+      [
+       1535,
+       1303
+      ],
+      [
+       1535,
+       1337
+      ],
+      [
+       1379,
+       1337
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1546,
+       1314
+      ],
+      [
+       1746,
+       1309
+      ],
+      [
+       1746,
+       1343
+      ],
+      [
+       1546,
+       1348
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp",
+   "type": "epoux",
+   "nom": "La défunte",
+   "lu": "Espritte Berbiguier",
+   "note": "Esprite Berbiguier.",
+   "zones": [
+    {
+     "p": [
+      [
+       1441,
+       1096
+      ],
+      [
+       1707,
+       1112
+      ],
+      [
+       1707,
+       1146
+      ],
+      [
+       1441,
+       1130
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1146,
+       951
+      ],
+      [
+       1302,
+       951
+      ],
+      [
+       1302,
+       985
+      ],
+      [
+       1146,
+       985
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1152,
+       996
+      ],
+      [
+       1254,
+       996
+      ],
+      [
+       1254,
+       1030
+      ],
+      [
+       1152,
+       1030
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "soixante et onze ans",
+   "note": "Elle serait donc née vers 1745 ou 1746, comme son mari.",
+   "zones": [
+    {
+     "p": [
+      [
+       1804,
+       1115
+      ],
+      [
+       2107,
+       1121
+      ],
+      [
+       2107,
+       1155
+      ],
+      [
+       1804,
+       1149
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jac",
+   "type": "parent",
+   "nom": "Son mari",
+   "lu": "sieur Jacques Velaÿ tisserand",
+   "note": "Jacques. C’est le premier acte d’Orange où le nom s’écrit presque comme aujourd’hui.",
+   "zones": [
+    {
+     "p": [
+      [
+       1513,
+       1137
+      ],
+      [
+       1843,
+       1151
+      ],
+      [
+       1843,
+       1185
+      ],
+      [
+       1513,
+       1171
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nee",
+   "type": "lieu",
+   "nom": "Où elle est née",
+   "lu": "née et domiciliée à Orange",
+   "note": "Elle est née à Orange. Ses parents ne sont pas nommés.",
+   "zones": [
+    {
+     "p": [
+      [
+       1854,
+       1151
+      ],
+      [
+       2110,
+       1159
+      ],
+      [
+       2110,
+       1193
+      ],
+      [
+       1854,
+       1185
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1296,
+       1158
+      ],
+      [
+       1385,
+       1169
+      ],
+      [
+       1385,
+       1203
+      ],
+      [
+       1296,
+       1192
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "L’heure",
+   "lu": "cejourd’huÿ à une heure après midi",
+   "note": "Le jour même, à une heure de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1554,
+       1173
+      ],
+      [
+       2018,
+       1190
+      ],
+      [
+       2018,
+       1224
+      ],
+      [
+       1554,
+       1207
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Où elle vivait",
+   "lu": "au quartier du pont neuf",
+   "note": "Le quartier où Antoine se marie en 1797.",
+   "zones": [
+    {
+     "p": [
+      [
+       1635,
+       1212
+      ],
+      [
+       1957,
+       1223
+      ],
+      [
+       1957,
+       1257
+      ],
+      [
+       1635,
+       1246
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "[Reynaud ?] adjt",
+   "note": "L’adjoint qui signe. Son nom est une lecture incertaine.",
+   "zones": [
+    {
+     "p": [
+      [
+       1835,
+       1287
+      ],
+      [
+       2057,
+       1290
+      ],
+      [
+       2057,
+       1324
+      ],
+      [
+       1835,
+       1321
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent ",
+   {
+    "p": "date",
+    "t": "dix sept et le dix huit Janvier"
+   },
+   " à cinq heures du"
+  ],
+  [
+   "soir, par devant nous maire officier public de l’Etat-civil de la ville"
+  ],
+  [
+   "d’Orange, sont comparus sieur ",
+   {
+    "p": "tem",
+    "t": "Jean pierre Brender"
+   },
+   " ménuisier"
+  ],
+  [
+   "agé de vingt quatre ans, et ",
+   {
+    "p": "tem",
+    "t": "michel lange Gabelon"
+   },
+   " cordonnier"
+  ],
+  [
+   "agé de trente deux ans, domiciliés à Orange ; lesquels nous ont"
+  ],
+  [
+   "déclaré que ",
+   {
+    "p": "esp",
+    "t": "Espritte Berbiguier"
+   },
+   " agée de ",
+   {
+    "p": "age",
+    "t": "soixante et onze ans"
+   },
+   ","
+  ],
+  [
+   "épouse du ",
+   {
+    "p": "jac",
+    "t": "sieur Jacques Velaÿ tisserand"
+   },
+   ", ",
+   {
+    "p": "nee",
+    "t": "née et domiciliée à"
+   }
+  ],
+  [
+   {
+    "p": "nee",
+    "t": "Orange"
+   },
+   ", est décédée ",
+   {
+    "p": "mort",
+    "t": "cejourd’huÿ à une heure après midi"
+   },
+   " dans"
+  ],
+  [
+   "sa maison d’habitation ",
+   {
+    "p": "rue",
+    "t": "au quartier du pont neuf"
+   },
+   ", et ont les"
+  ],
+  [
+   "témoins avec nous signé le présent acte après lecture."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Brender"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Gabelloy"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "[Reynaud ?] adjt"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 18 janvier 1817"
+  },
+  ", ",
+  {
+   "p": "tem",
+   "t": "Jean-Pierre Brender et Michel-Ange Gabelon"
+  },
+  " déclarent la mort d’",
+  {
+   "p": "esp",
+   "t": "Esprite Berbiguier"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "71 ans"
+  },
+  ", femme de ",
+  {
+   "p": "jac",
+   "t": "Jacques Velay, tisserand"
+  },
+  ", ",
+  {
+   "p": "nee",
+   "t": "née à Orange"
+  },
+  ". Elle est morte ",
+  {
+   "p": "mort",
+   "t": "aujourd’hui à une heure"
+  },
+  ", chez elle, ",
+  {
+   "p": "rue",
+   "t": "au quartier du Pont-Neuf"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "L’adjoint"
+  },
+  " signe."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Esprite est la femme de Jacques."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Ses parents : il faudrait trouver son baptême à Orange, vers 1745."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

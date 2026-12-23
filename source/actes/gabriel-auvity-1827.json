@@ -1,0 +1,752 @@
+{
+ "titre": "Naissance de Gabriel Auvity",
+ "date": "11 novembre 1827",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  1300,
+  85,
+  2400,
+  635
+ ],
+ "resume": "Gabriel naît à onze heures du soir. C’est la sage-femme, 70 ans, qui vient le déclarer deux jours plus tard. Un des témoins est Gabriel Amichaut : l’enfant porte son prénom.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Du courant",
+   "Du mois en cours."
+  ]
+ ],
+ "source": "État civil de Préveranges, naissances de 1827, acte n° 22. Archives départementales du Cher. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/gabriel-auvity-1827.jpg",
+ "largeur": 2500,
+ "hauteur": 1641,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le jour de la déclaration",
+   "lu": "L’an mil huit cent vingt sept le treize du mois de novembre",
+   "note": "Le 13 novembre 1827, à huit heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1503,
+       102
+      ],
+      [
+       2319,
+       122
+      ],
+      [
+       2319,
+       150
+      ],
+      [
+       1503,
+       130
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1503,
+       138
+      ],
+      [
+       1622,
+       136
+      ],
+      [
+       1622,
+       164
+      ],
+      [
+       1503,
+       166
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "doute",
+   "nom": "L’officier",
+   "lu": "jean Baptiste [Bellaigue ?]",
+   "note": "Jean Baptiste, dont le nom se lit mal, ici et dans la signature.",
+   "zones": [
+    {
+     "p": [
+      [
+       2271,
+       150
+      ],
+      [
+       2331,
+       151
+      ],
+      [
+       2331,
+       179
+      ],
+      [
+       2271,
+       178
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1500,
+       166
+      ],
+      [
+       1740,
+       169
+      ],
+      [
+       1740,
+       197
+      ],
+      [
+       1500,
+       194
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1828,
+       588
+      ],
+      [
+       2161,
+       586
+      ],
+      [
+       2161,
+       614
+      ],
+      [
+       1828,
+       616
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "préverangès",
+   "note": "Préveranges, dans le Cher.",
+   "zones": [
+    {
+     "p": [
+      [
+       1506,
+       190
+      ],
+      [
+       1670,
+       193
+      ],
+      [
+       1670,
+       221
+      ],
+      [
+       1506,
+       218
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sage",
+   "type": "temoin",
+   "nom": "La sage-femme",
+   "lu": "anne [moutut ?] agée de soixante dix ans sage femme",
+   "note": "Anne, sage-femme à Préveranges. Son nom de famille se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       2240,
+       202
+      ],
+      [
+       2334,
+       205
+      ],
+      [
+       2334,
+       233
+      ],
+      [
+       2240,
+       230
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1506,
+       219
+      ],
+      [
+       2161,
+       230
+      ],
+      [
+       2161,
+       258
+      ],
+      [
+       1506,
+       247
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "Le lieu et le jour",
+   "lu": "né à préverangès, le onze du Courant a onze heures du soir",
+   "note": "Né le 11 novembre 1827, à onze heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       2289,
+       260
+      ],
+      [
+       2343,
+       261
+      ],
+      [
+       2343,
+       289
+      ],
+      [
+       2289,
+       288
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1500,
+       275
+      ],
+      [
+       2362,
+       295
+      ],
+      [
+       2362,
+       323
+      ],
+      [
+       1500,
+       303
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Denis auvitis",
+   "note": "Denis Auvity. Dès cet acte, il s’appelle Denis et non Léonard.",
+   "zones": [
+    {
+     "p": [
+      [
+       1543,
+       309
+      ],
+      [
+       1734,
+       310
+      ],
+      [
+       1734,
+       338
+      ],
+      [
+       1543,
+       337
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "francoise amichaud",
+   "note": "Françoise Amichaut, la mariée de 1814.",
+   "zones": [
+    {
+     "p": [
+      [
+       1846,
+       313
+      ],
+      [
+       2092,
+       316
+      ],
+      [
+       2092,
+       344
+      ],
+      [
+       1846,
+       341
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lab",
+   "type": "lieu",
+   "nom": "Leur métier",
+   "lu": "laboureurs demeurant Ensemble à préverangès",
+   "note": "Laboureurs.",
+   "zones": [
+    {
+     "p": [
+      [
+       2101,
+       320
+      ],
+      [
+       2374,
+       339
+      ],
+      [
+       2374,
+       367
+      ],
+      [
+       2101,
+       348
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1512,
+       336
+      ],
+      [
+       1834,
+       339
+      ],
+      [
+       1834,
+       367
+      ],
+      [
+       1512,
+       364
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gabriel",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Gabriel",
+   "note": "Gabriel Auvity. Son nom entier est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       1670,
+       375
+      ],
+      [
+       1800,
+       370
+      ],
+      [
+       1800,
+       398
+      ],
+      [
+       1670,
+       403
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1312,
+       169
+      ],
+      [
+       1461,
+       164
+      ],
+      [
+       1461,
+       192
+      ],
+      [
+       1312,
+       197
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1342,
+       207
+      ],
+      [
+       1436,
+       202
+      ],
+      [
+       1436,
+       230
+      ],
+      [
+       1342,
+       235
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "gabriel amichaud agé de cinquante cinq ans propriétaire à St marien",
+   "note": "Gabriel Amichaut, propriétaire à Saint-Marien, dans la Creuse. C’est sans doute l’oncle de Françoise, témoin de son mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       1797,
+       409
+      ],
+      [
+       2343,
+       419
+      ],
+      [
+       2343,
+       447
+      ],
+      [
+       1797,
+       437
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1500,
+       433
+      ],
+      [
+       1995,
+       443
+      ],
+      [
+       1995,
+       471
+      ],
+      [
+       1500,
+       461
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "doute",
+   "nom": "Deuxième témoin",
+   "lu": "[charles autissier ?]",
+   "note": "Un marchand de Préveranges, 26 ans. Son nom se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       1570,
+       463
+      ],
+      [
+       1788,
+       466
+      ],
+      [
+       1788,
+       494
+      ],
+      [
+       1570,
+       491
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent vingt sept le treize du mois de"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "novembre"
+   },
+   " à huit heures du matin pardevant nous ",
+   {
+    "p": "maire",
+    "t": "jean"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Baptiste [Bellaigue ?]"
+   },
+   " officier d l’état civil dela commune de"
+  ],
+  [
+   {
+    "p": "prev",
+    "t": "préverangès"
+   },
+   " Canton de chateaumeillant, est Comparue ",
+   {
+    "p": "sage",
+    "t": "anne"
+   }
+  ],
+  [
+   {
+    "p": "sage",
+    "t": "[moutut ?], agée de soixante dix ans sage femme"
+   },
+   " à préverangès"
+  ],
+  [
+   "la quelle nous a présenté un Enfant du Sexe masculin ",
+   {
+    "p": "ne",
+    "t": "né"
+   }
+  ],
+  [
+   {
+    "p": "ne",
+    "t": "à préverangès, le onze du Courant a onze heures du soir"
+   }
+  ],
+  [
+   "de ",
+   {
+    "p": "pere",
+    "t": "Denis auvitis"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "francoise amichaud"
+   },
+   " ",
+   {
+    "p": "lab",
+    "t": "laboureurs demeurant"
+   }
+  ],
+  [
+   {
+    "p": "lab",
+    "t": "Ensemble à préverangès"
+   },
+   " auquel Enfant il a été donné le"
+  ],
+  [
+   "prénom de ",
+   {
+    "p": "gabriel",
+    "t": "Gabriel"
+   },
+   ". les dites présentation et déclaration"
+  ],
+  [
+   "faites En présence de ",
+   {
+    "p": "t1",
+    "t": "gabriel amichaud agé de cinquante"
+   }
+  ],
+  [
+   {
+    "p": "t1",
+    "t": "cinq ans propriétaire à St marien département dela creuse"
+   },
+   ","
+  ],
+  [
+   "et de ",
+   {
+    "p": "t2",
+    "t": "[charles autissier ?]"
+   },
+   " agé de vingt six ans marchand à"
+  ],
+  [
+   "préverangès, lecture faite du présent acte, les dits comparants et"
+  ],
+  [
+   "témoins ont déclaré ne Savoir Signer."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "B. [… ?]"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 13 novembre 1827"
+  },
+  ", à huit heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "l’officier de l’état civil"
+  },
+  " de ",
+  {
+   "p": "prev",
+   "t": "Préveranges"
+  },
+  ", ",
+  {
+   "p": "sage",
+   "t": "une sage-femme prénommée Anne, 70 ans"
+  },
+  ", a présenté un garçon ",
+  {
+   "p": "ne",
+   "t": "né à Préveranges le 11 à onze heures du soir"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Denis Auvity"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Françoise Amichaut"
+  },
+  ", ",
+  {
+   "p": "lab",
+   "t": "laboureurs à Préveranges"
+  },
+  ", nommé ",
+  {
+   "p": "gabriel",
+   "t": "Gabriel"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Gabriel Amichaut, 55 ans, propriétaire à Saint-Marien"
+  },
+  ", et ",
+  {
+   "p": "t2",
+   "t": "un marchand de 26 ans"
+  },
+  ". Aucun ne sait signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Gabriel est le fils de Denis Auvity et de Françoise Amichaut."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

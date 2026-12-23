@@ -1,0 +1,425 @@
+{
+ "titre": "Baptême d’Antoine Jacques Vellein",
+ "date": "1er juin 1780",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  440,
+  1395,
+  1490,
+  1780
+ ],
+ "resume": "Le premier Velay né à Orange. Son père Jacques est devenu tisseur en toiles. On ne sait pas pourquoi ni quand il a quitté Vienne.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Sr, dlle",
+   "Sieur et demoiselle."
+  ],
+  [
+   "Tisseur en toiles",
+   "Il tisse le lin ou le chanvre."
+  ]
+ ],
+ "source": "Orange (Vaucluse), baptêmes de 1780. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/antoine-vellein-1780.jpg",
+ "largeur": 3000,
+ "hauteur": 2395,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Le meme jour",
+   "note": "Le même jour que l’acte du dessus, le 1er juin 1780. Le mariage d’Antoine, en 1797, confirme cette date.",
+   "zones": [
+    {
+     "p": [
+      [
+       467,
+       1428
+      ],
+      [
+       726,
+       1428
+      ],
+      [
+       726,
+       1464
+      ],
+      [
+       467,
+       1464
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ant",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "antoine jaiques",
+   "note": "Antoine Jacques, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1171,
+       1436
+      ],
+      [
+       1438,
+       1436
+      ],
+      [
+       1438,
+       1472
+      ],
+      [
+       1171,
+       1472
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jac",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "jacques vellein Tisseur en Toiles",
+   "note": "Jacques, né à Vienne en 1745.",
+   "zones": [
+    {
+     "p": [
+      [
+       691,
+       1488
+      ],
+      [
+       1292,
+       1488
+      ],
+      [
+       1292,
+       1524
+      ],
+      [
+       691,
+       1524
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "d’esprite berbiguier",
+   "note": "Esprite Berbiguier, d’Orange. Esprit et Esprite sont des prénoms courants en Provence.",
+   "zones": [
+    {
+     "p": [
+      [
+       1335,
+       1494
+      ],
+      [
+       1473,
+       1494
+      ],
+      [
+       1473,
+       1530
+      ],
+      [
+       1335,
+       1530
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       479,
+       1528
+      ],
+      [
+       660,
+       1525
+      ],
+      [
+       660,
+       1561
+      ],
+      [
+       479,
+       1564
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "sr jean antoine laugier",
+   "note": "Jean Antoine Laugier. Il est le seul à savoir signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1027,
+       1545
+      ],
+      [
+       1444,
+       1548
+      ],
+      [
+       1444,
+       1584
+      ],
+      [
+       1027,
+       1581
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       476,
+       1711
+      ],
+      [
+       637,
+       1709
+      ],
+      [
+       637,
+       1745
+      ],
+      [
+       476,
+       1747
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "dlle magdelaine [donseille ?]",
+   "note": "Une « demoiselle », donc d’une famille aisée. Son nom est une lecture incertaine.",
+   "zones": [
+    {
+     "p": [
+      [
+       714,
+       1600
+      ],
+      [
+       1269,
+       1603
+      ],
+      [
+       1269,
+       1639
+      ],
+      [
+       714,
+       1636
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "[Boussier ?] curé",
+   "note": "Le curé d’Orange. Sa signature se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       1111,
+       1692
+      ],
+      [
+       1467,
+       1686
+      ],
+      [
+       1467,
+       1722
+      ],
+      [
+       1111,
+       1728
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Le meme jour"
+   },
+   " est né et a eté Baptisé ",
+   {
+    "p": "ant",
+    "t": "antoine jaiques"
+   },
+   " fils"
+  ],
+  [
+   "Legitime de ",
+   {
+    "p": "jac",
+    "t": "jacques vellein Tisseur en Toiles"
+   },
+   ", et ",
+   {
+    "p": "esp",
+    "t": "d’esprite"
+   }
+  ],
+  [
+   {
+    "p": "esp",
+    "t": "berbiguier"
+   },
+   ". Le parrein a eté ",
+   {
+    "p": "par",
+    "t": "sr jean antoine laugier"
+   },
+   " et"
+  ],
+  [
+   "La marreine ",
+   {
+    "p": "mar",
+    "t": "dlle magdelaine [donseille ?]"
+   },
+   ". Le parrein"
+  ],
+  [
+   "seul a sçu signer avec nous curé"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "par",
+   "t": "Laugier"
+  },
+  " — ",
+  {
+   "p": "cure",
+   "t": "[Boussier ?] curé"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 1er juin 1780"
+  },
+  " est né et a été baptisé ",
+  {
+   "p": "ant",
+   "t": "Antoine Jacques"
+  },
+  ", fils de ",
+  {
+   "p": "jac",
+   "t": "Jacques Vellein, tisseur en toiles"
+  },
+  ", et ",
+  {
+   "p": "esp",
+   "t": "d’Esprite Berbiguier"
+  },
+  ". Parrain : ",
+  {
+   "p": "par",
+   "t": "Jean Antoine Laugier"
+  },
+  ", qui a signé. Marraine : ",
+  {
+   "p": "mar",
+   "t": "Magdeleine Donseille"
+  },
+  ". ",
+  {
+   "p": "cure",
+   "t": "Le curé"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Antoine est le fils de Jacques et d’Esprite Berbiguier."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Le mariage de Jacques et d’Esprite n’est pas dans les registres d’Orange de 1775 à 1780."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

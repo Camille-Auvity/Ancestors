@@ -1,0 +1,260 @@
+"""Fabrique les données du site (arbre, récits, photos, carte) à partir de l'arbre du projet.
+Usage : python3 donnees.py <carte-ancetres.html>   (relancer après une mise à jour de data.py ou histoires.py)
+Règle : une personne vivante n'a que son prénom et son lien de parenté. verifier() arrête tout si une donnée passe."""
+import re,json,sys,unicodedata,os
+from PIL import Image,ImageOps
+Image.MAX_IMAGE_PIXELS=None
+ICI=os.path.dirname(os.path.abspath(__file__));SRC=ICI+'/../source/';sys.path.insert(0,ICI)
+from histoires import PHOTOS,HISTOIRES
+from actes_personnes import ACTES
+ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
+lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
+BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
+P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
+for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
+an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
+ANNEE=2026
+VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh'}
+MOIS='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
+def date(s,mort=False):
+    if not s:return ''
+    m=re.match(r'([~<>]?)(\d{4})(?:-(\d\d))?(?:-(\d\d))?$',s);q,a,mo,j=m.groups()
+    if q=='<':return 'avant '+(a if (mo or '12')!='01' else a)
+    if q=='>':return ('encore en vie en ' if mort else 'après ')+a
+    t=(('1er ' if j=='01' else f'{int(j)} ') if j else '')+(MOIS[int(mo)-1]+' ' if mo else '')+a
+    return ('vers ' if q else '')+t
+html=open(sys.argv[1]).read();D=json.JSONDecoder().raw_decode(html[html.index('const D=')+8:])[0]
+DEP=dict(D['nd'])
+def lieu(s):
+    m=re.match(r'(.*) \((\w+)\)$',s or '')
+    return TYP(f'{m[1]} ({DEP.get(m[2],m[2])})' if m else s or '')
+def ou(s):   # indice du lieu sur la carte
+    m=re.match(r'(.*) \((\w+)\)$',s or '')
+    return next((i for i,l in enumerate(D['L']) if m and l[0]==m[1] and str(l[1])==m[2]),None)
+def cap(s):
+    f=lambda w:w if w in('RI','RIT','PLM','SNCF','BCP','BCA','RA') else re.sub(r"(^|['’-])(\w)",lambda m:m[1]+m[2].upper(),w.lower())
+    return re.sub(r"[A-ZÉÈÀÂÊÎÔÛÇÄËÏÖÜ'’-]{3,}",lambda m:f(m[0]),s)
+TYP=lambda s:re.sub(r"(\w)'(\w)",r'\1’\2',s).replace("'","’")
+# --- textes adressés à Cam, à réécrire pour la famille
+NOTE={'auguste':'La famille raconte qu’il a perdu son poste à cause des grèves, puis travaillé à l’usine d’engrais Nitard, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
+'yvette':'Descendue à Cruas, en Ardèche, grâce à sa sœur Lucie. Elle y tenait « Les Coopérateurs », un commerce d’alimentation.',
+'kunglas':'Nom difficile à lire, peut-être Kungles.','etienneb':'Son baptême n’a pas été retrouvé. En octobre 1756, c’est son frère Gilbert qui naît.',
+'suzannev':'Son acte de naissance n’a pas encore été lu.','victor':'Né au hameau de L’Âge. Blessé à l’épaule en octobre 1914.','ernestine':'Née à Villeveix.',
+'camille':'','elisev':'Née au lieu-dit de la Gare.','maurice':'','georgetted':'','lucied':'Tenait le restaurant Cabanel, devant la mairie de Portes-lès-Valence.',
+'furet':'L’année de naissance donnée par son acte de mariage ne correspond pas à son âge.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
+'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.'}
+PQ={'camille':'Livret de famille.','suzannev':'Sœur d’Auguste, de Paul et de Marius, selon la famille. L’acte n’a pas encore été lu.','yvonne':'Acte de naissance et livret de famille.','justin':'Acte de naissance, avec mention du décès.',
+'georgetted':'Selon la famille. La fiche militaire de son père donne le bon nombre d’enfants. L’acte n’a pas encore été lu.','lucied':'Selon la famille. La fiche militaire de son père donne le bon nombre d’enfants. L’acte n’a pas encore été lu.'}
+ABR=[(r'\bRI de ligne','régiment d’infanterie de ligne'),(r'\bRI coloniale','régiment d’infanterie coloniale'),(r'\bRIT\b','régiment territorial'),(r'\bRI\b','régiment d’infanterie'),(r'\bBCP\b','bataillon de chasseurs à pied'),(r'\bBCA\b','bataillon de chasseurs alpins'),(r'\bRA\b','régiment d’artillerie'),(r'PLM','chemin de fer PLM')]
+def clair(s):
+    s=re.sub(r'(\d\d)/(\d\d)/(\d{4})',lambda m:date(f'{m[3]}-{m[2]}-{m[1]}'),s)
+    s=re.sub(r'(\d\d)/(\d\d)\b',lambda m:f"{int(m[1])} {MOIS[int(m[2])-1]}",s)
+    for a,b in ABR:s=re.sub(a,b,s)
+    return TYP(s.replace('chemin de fer chemin de fer','chemin de fer'))
+def propre(s):
+    s=re.sub(r"[^.]*(feuille|dossier vide|\bCam\b|\btoi\b|\bton\b)[^.]*\.?",'',s).strip()
+    return clair(re.sub(r'\s+',' ',s))
+ENF={}
+for k,p in P.items():
+    for q in(p['pere'],p['mere']):
+        if q:ENF.setdefault(q,[]).append(k)
+# --- numéros d'ancêtre et lien de parenté
+SO={1:'cam'}
+for n in range(1,4096):
+    if n in SO:
+        p=P[SO[n]]
+        for d,q in((0,'pere'),(1,'mere')):
+            if p[q]:SO[2*n+d]=p[q]
+SOSA={}
+for n,k in SO.items():SOSA.setdefault(k,n)
+F=lambda k:P[k]['s']=='F'
+prenom=lambda k:{'cam':'Cam','marielouisel':'Marie Louise'}.get(k) or (P[k]['pre'].split()[0] if k in VIV else USU.get(k,P[k]['pre'].split(' (')[0].split()[0]))
+USU={'ernestine':'Ernestine','zelie':'Zélie','roch':'Antoine Roch','telle':'Marie Philomène','esprit':'Esprit','mariusj':'Marius','jb1739':'Jean-Baptiste','georgetted':'Georgette','marcellet':'Marcelle','marielouisel':'Marie Louise'}
+def rel(k):
+    if k=='cam':return 'C’est Cam, le point de départ de l’arbre'
+    f=F(k);n=SOSA.get(k)
+    if n:
+        g=n.bit_length()-1
+        if g==1:return ('Mère' if f else 'Père')+' de Cam'
+        if g<=5:return ('arrière-'*(g-2)+('grand-mère' if f else 'grand-père')).capitalize()+' de Cam'
+        return f'Ancêtre de Cam, {g} générations plus haut'
+    p=P[k]
+    par=[q for q in(p['pere'],p['mere']) if q in SOSA]
+    if par:
+        fr=[x for x in ENF[par[0]] if x in SOSA]
+        if fr:return ('Sœur' if f else 'Frère')+(' de Cam' if fr[0]=='cam' else f' {de(prenom(fr[0]))}, {rel(fr[0])[0].lower()+rel(fr[0])[1:]}')
+    return None
+de=lambda n:('d’' if n[0] in 'AEIOUÉHY' else 'de ')+n
+M=lig(ns['M']);CPL={}
+for r in M:
+    for a,b in((r[0],r[1]),(r[1],r[0])):
+        if a in P:CPL.setdefault(a,[]).append((b if b in P else '',r))
+def rel2(k):
+    r=rel(k)
+    if r:return r
+    p=P[k]
+    if p['fam']=='Hardy' and k not in('henrih','michiel'):return 'Famille Hardy, par alliance'
+    for b,_ in CPL.get(k,[]):
+        if b and rel(b):return ('Femme' if F(k) else 'Mari')+f' {de(prenom(b))}, {rel(b)[0].lower()+rel(b)[1:]}'
+    for q in ENF.get(k,[]):
+        if rel(q) or any(rel(b) for b,_ in CPL.get(q,[]) if b):return ('Mère' if F(k) else 'Père')+f' {de(prenom(q))}'
+    for q in(p['pere'],p['mere']):
+        if q:return ('Fille' if F(k) else 'Fils')+f' {de(prenom(q))}'+(f' {nomf(q)}' if q not in VIV else '')
+    return 'Famille Hardy, par alliance' if p['fam']=='Hardy' else 'Lien exact inconnu'
+rel2_=lambda k:{'claudeh':'De la famille Hardy, par alliance','hardya':'Second mari d’Yvette, arrière-grand-mère de Cam'}.get(k) or rel2(k)
+nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1])
+def aff(k):
+    if k in VIV:return prenom(k)
+    p=P[k];x=USU.get(k) or p['pre']
+    return f'{x} {nomf(k)}'
+def slug(s):
+    s=unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower();return re.sub(r'[^a-z0-9]+','-',s).strip('-')
+SL={}
+for k,p in P.items():
+    b=slug(aff(k)) if k in VIV else slug(f"{(USU.get(k) or p['pre'].split(' (')[0].split()[0])} {nomf(k)}")+(f"-{an(p['ne'])}" if an(p['ne']) else '')
+    s=b;i=2
+    while s in SL.values():s=f'{b}-{i}';i+=1
+    SL[k]=s
+# --- passages : on écarte tout ce qui situe une personne vivante
+R=lig(ns['R'])
+PRV={('camille','1957'),('justin','1929'),('auguste','1935'),('louisl','1911'),('louisl','1918')}
+ST={'P':'prouve','R':'probable','N':'incertain','D':'attente'}
+G={r[0]:r for r in lig(ns['G'])}
+actp={}
+for i,ks in ACTES.items():
+    for k in ks.split():
+        assert k in P,(i,k);actp.setdefault(k,[]).append(i)
+LISTE=json.load(open(SRC+'actes/liste.json'))
+assert {a['id'] for a in LISTE}==set(ACTES),{a['id'] for a in LISTE}^set(ACTES)
+rang={a['id']:a['annee'] for a in LISTE}
+S={}
+for k,p in P.items():
+    n=SOSA.get(k)
+    cote=('' if not n or n==1 else 'pere' if bin(n)[3]=='0' else 'mere')
+    o=dict(id=SL[k],n=aff(k),c=prenom(k),f=p['fam'],s=p['s'],r=rel2_(k),st=ST[p['st']])
+    if n:o['so']=n
+    if cote:o['co']=cote
+    for q,z in(('pere','pe'),('mere','me')):
+        if p[q]:o[z]=SL[p[q]]
+    o['u']=[]
+    for b,r in CPL.get(k,[]):
+        v=k in VIV or b in VIV
+        if not b and k in VIV:continue
+        note=clair(cap(r[5]));m=re.match(r'(?:.*, )?[Aa]vec ([^,.(]+)',note) if not b else None
+        o['u'].append({x:y for x,y in dict(k=SL[b] if b else '',n='' if b else (m[1].strip() if m else ''),t='' if v else date(r[2]),l='' if v else lieu(r[3])).items() if y})
+    if k in VIV:
+        o['v']=1;o['pq']='Lien lu dans un acte ou un livret de famille.' if p['st']=='P' else 'Selon la famille. Son acte de naissance n’a pas encore été lu.'
+        S[k]={a:b for a,b in o.items() if b not in('',[])};continue
+    o['a']=an(p['ne']);o['z']=an(p['de'])
+    o['vie']=[date(p['ne']),lieu(p['nel']),date(p['de'],True),lieu(p['del_'])]
+    o['m']=clair(p['met']);o['pq']=TYP(PQ.get(k) or propre(p['pq']));o['no']=TYP(NOTE[k] if k in NOTE else propre(p['no']))
+    e=[]
+    if p['ne'] or p['nel']:e.append((p['ne'],'Naissance',p['nel'],''))
+    for b,r in CPL.get(k,[]):
+        if b in VIV or not r[2]:continue
+        nb=aff(b) if b else (re.match(r'(?:.*, )?[Aa]vec ([^,.(]+)',cap(r[5])) or [0,''])[1].strip()
+        e.append((r[2],'Mariage'+(f' avec {nb}' if nb else ''),r[3],'' if b else cap(r[5])))
+    for r in R:
+        if r[0]==k and (k,r[1]) not in PRV and 'Naissance de Claude' not in r[3] and 'selon la famille' not in r[3]:
+            e.append((r[1],re.sub(r'\s*\((dit par|témoignage)[^)]*\)','',r[3]),r[2],''))
+    if k in G and k not in('auguste','mariusj','husson'):
+        g=G[k];e.append((re.match(r'\d*',g[1])[0],'Armée : '+g[2] if g[2] not in('Inconnue','Inconnu','Aucun','Aucun régiment') else 'Armée',None,(g[3]+' '+g[4]+('.' if g[4] and g[4][-1]!='.' else '')) ))
+    if p['de'] and p['de'][0]!='>' :e.append((p['de'],'Décès',p['del_'],''))
+    fin=an(p['de']) or 9999
+    clef=lambda x:(an(x[0]) or fin)+({'Naissance':-.5,'Décès':.6}.get(x[1],0))+(int(x[0].lstrip('~<>')[5:7] or 0)/100 if len(x[0].lstrip('~<>'))>=7 else 0)
+    e.sort(key=clef)
+    o['e']=[{x:y for x,y in dict(a=date(a),q=clair(cap(q)),l=lieu(l) if l else '',p=ou(l) if l else None,d=clair(d)).items() if y not in('',None)} for a,q,l,d in e]
+    o['ac']=sorted(actp.get(k,[]),key=rang.get)
+    o['ph']=[x[0] for x in PHOTOS if k in x[6].split()]
+    o['hi']=[h['id'] for h in HISTOIRES if k in h['qui'].split()]
+    S[k]={a:b for a,b in o.items() if b not in('',[],None)}
+# --- questions ouvertes
+Q=[]
+for t,ks,q,pour,contre,tr,sol in lig(ns['L']):
+    if ks in('gabrielf','leoniev','gilbertd'):continue
+    if ks in VIV:
+        x={'claudev':('Claude et ses parents','C’est le maillon qui relie Cam aux Velay et aux Volle.'),'monique':('Monique et ses parents','C’est le maillon qui relie Cam aux Lepreux et aux Desjardins.')}[ks]
+        Q.append(dict(t=x[0],k=SL[ks],q=x[1],pour='La filiation est donnée par la famille, et rien ne la contredit.',contre='Aucun acte n’a encore été lu.',tr='Son acte de naissance, demandé à la mairie.',s='En attente'));continue
+    fam=lambda s:clair(s).replace('C’est toi qui donnes','La famille donne').replace('Cam confirme','La famille confirme').replace('Monique confirme que ce sont ses tantes','La famille confirme').replace('Monique','La famille')
+    Q.append(dict(t=TYP(t),k=SL[ks],q=fam(q),pour=fam(pour),contre=fam(contre),tr=TYP(tr),s=sol.replace('À documenter','En attente')))
+OUT=SRC+'donnees/';os.makedirs(OUT,exist_ok=True);os.makedirs(SRC+'images/photos',exist_ok=True)
+ec=lambda n,o:open(OUT+n,'w').write(json.dumps(o,ensure_ascii=False,separators=(',',':')))
+for a in LISTE:a['p']=[SL[k] for k in ACTES[a['id']].split()]
+json.dump(LISTE,open(SRC+'actes/liste.json','w'),ensure_ascii=False,indent=1)
+# --- images
+def tire(src,dst,w,q=80,boite=None,ratio=None):
+    if os.path.exists(dst) and '--images' not in sys.argv:return Image.open(dst).size
+    im=ImageOps.exif_transpose(Image.open(src)).convert('RGB')
+    if boite:im=im.crop(boite)
+    if ratio:
+        W,H=im.size;h=min(H,int(W/ratio));im=im.crop((0,0,W,h))
+    if im.width>w:im=im.resize((w,round(im.height*w/im.width)),Image.LANCZOS)
+    im.save(dst,quality=q,progressive=True);return im.size
+ph=[]
+for i,f,t,l,c,d,qui,so,li in PHOTOS:
+    b=None
+    if i in('zossen','schneidemuhl'):w_,h_=Image.open(f).size;b=(24,22,w_-24,h_-24)      # cadre noir de la numérisation
+    W,H=tire(f,f'{SRC}images/photos/{i}.jpg',2000,82,b);tire(f'{SRC}images/photos/{i}.jpg',f'{SRC}images/photos/{i}-m.jpg',760,78)
+    ph.append(dict(id=i,t=t,l=l,c=c,d=d,p=[SL[k] for k in qui.split()],s=so,li=li,w=W,h=H))
+hi=[]
+for h in HISTOIRES:
+    im=h['img']
+    if im[0]=='@':
+        a=json.load(open(f'{SRC}actes/{im[1:]}.json'));x0,y0,x1,y1=a['cadre'];tire(f'{SRC}{a["image"]}',f'{SRC}images/photos/acte-{im[1:]}-m.jpg',900,78,(x0,y0,x1,y1),1.5);im='acte-'+im[1:]
+    for t,v in h['corps']:assert t=='t' or (t=='a' and v in ACTES) or (t=='i' and any(x[0]==v for x in PHOTOS)),(h['id'],v)
+    hi.append(dict(h,img=im,qui=[SL[k] for k in h['qui'].split()]))
+# --- fonds de carte légers (France) et carte complète filtrée
+def alleger(d,pas):
+    o=[]
+    for r in re.findall(r'M([^MZ]*)',d):
+        P_=[tuple(map(float,q.split())) for q in r.split('L')];k=[P_[0]]
+        for q in P_[1:]:
+            if abs(q[0]-k[-1][0])+abs(q[1]-k[-1][1])>=pas:k.append(q)
+        if len(k)>3:o.append('M'+'L'.join(f'{x:.0f} {y:.0f}' for x,y in k)+'Z')
+    return ''.join(o)
+vus={e['p'] for o in S.values() for e in o.get('e',[]) if 'p' in e}
+ec('fond.json',dict(dep=[[x[0],alleger(x[3],5)] for x in D['deps']],L=[[l[0],DEP.get(str(l[1]),l[1]),l[2],l[3]] if i in vus else 0 for i,l in enumerate(D['L'])]))
+ID={p['id']:k for k,p in P.items()}
+CP={i:dict(v) for i,v in D['P'].items() if i in ID and ID[i] not in VIV}
+for i,v in CP.items():
+    k=ID[i];v.update(k=SL[k],c={'pere':'Papa','mere':'Maman'}.get(S[k].get('co'),v['c']),ro=S[k]['r'],ne=S[k]['vie'][0],de=S[k]['vie'][2],pq=S[k].get('pq',''),m=S[k].get('m',''));v.pop('lien',None)
+E=[]
+for e in D['E']:
+    k=ID.get(e[2])
+    if e[2] not in CP or (k,str(e[0])) in PRV:continue
+    d=e[5] or ''
+    if k=='auguste' and (e[0]==1935):continue
+    if any(b in VIV and e[3]=='Mariage' for b,_ in CPL.get(k,[])):continue
+    e=list(e);e[1]=clair(str(e[1])) if e[1] else 'Date inconnue';e[5]=clair(re.sub(r'\s*\((dit par|témoignage)[^)]*\)','',d));E.append(e)
+use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}
+for e in E:e[4]=new[e[4]]
+CD=dict(D,P=CP,E=E,L=[D['L'][o] for o in sorted(use)],lig=[[x for x in l if x in CP] for l in D['lig']],liens={k:v for k,v in D['liens'].items() if k in CP})
+CD['liens']={k:[[TYP(re.sub(r'\bCam confirme','La famille confirme',str(y))) for y in x] for x in v] for k,v in CD['liens'].items()}
+nd={str(l[1]) for l in CD['L']};CD['nd']={k:v for k,v in D['nd'].items() if k in nd};CD['pays']=[[n,alleger(d,2.2)] for n,d in D['pays']]
+ec('carte.json',CD)
+nb={x:sum(1 for k,o in S.items() if o['st']==x) for x in ST.values()}
+ec('arbre.json',dict(p=list(S.values()),q=Q,nb=nb));ec('histoires.json',hi);ec('photos.json',ph)
+# --- contrôle : rien sur les vivants
+# interdits.json : mots à ne jamais laisser passer (lieux de personnes vivantes). Gardé hors du repo.
+INTERDITS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'interdits.json')))
+def verifier():
+    t={f:open(OUT+f).read() for f in os.listdir(OUT) if f.endswith('.json')};mal=[]
+    for k in VIV:
+        p=P[k];fl=[]
+        if p['ne'] and len(p['ne'])>=10:fl+=[date(p['ne']),p['ne'],'/'.join(p['ne'].split('-')[::-1])]
+        pr=p['pre'].split()
+        fl+=[f"{x} {nomf(k)}" for x in({pr[0],p['pre']} if nomf(k) not in('',) else [])]+([p['pre']] if len(pr)>1 and pr[0]!='Marie' else [])
+        for f,s in t.items():
+            for x in fl:
+                for m in re.finditer(re.escape(x)+r'(?![\w])',s):
+                    c=s[max(0,m.start()-40):m.end()+50]
+                    if any(re.search(re.escape(x),aff(j)) for j in P if j not in VIV and aff(j) in s[max(0,m.start()-40):m.end()+40]):continue
+                    mal.append((k,f,x,c))
+    for x in INTERDITS:
+        for f,s in t.items():
+            if x in s:mal.append(('texte',f,x,s[max(0,s.index(x)-60):s.index(x)+60]))
+    return mal
+mal=verifier()
+print('vivants',sorted(VIV));print(len(S),'personnes',nb,len(SOSA),'ancêtres directs',{f:os.path.getsize(OUT+f)//1024 for f in os.listdir(OUT)})
+for m in mal:print('!',m)
+if mal:sys.exit('Données à corriger avant de mettre en ligne')

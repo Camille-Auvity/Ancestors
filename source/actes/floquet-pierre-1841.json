@@ -1,0 +1,717 @@
+{
+ "titre": "Naissance de Pierre Floquet",
+ "date": "26 mars 1841",
+ "lieu": "Saint-Marien (Creuse)",
+ "cadre": [
+  180,
+  750,
+  1400,
+  1480
+ ],
+ "resume": "Pierre naît à trois heures du matin aux Coussières, un hameau de Saint-Marien. Ce n’est pas son père qui le déclare, mais un voisin de la commune d’à côté. L’acte est le n° 4 de l’année.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Au lieu de",
+   "Au hameau de."
+  ],
+  [
+   "Pardevant",
+   "Devant."
+  ]
+ ],
+ "source": "État civil de Saint-Marien, naissances de 1841, acte n° 4. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/floquet-pierre-1841.jpg",
+ "largeur": 2800,
+ "hauteur": 1987,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "pierre floquet",
+   "note": "Pierre Floquet.",
+   "zones": [
+    {
+     "p": [
+      [
+       725,
+       1076
+      ],
+      [
+       922,
+       1071
+      ],
+      [
+       922,
+       1111
+      ],
+      [
+       725,
+       1116
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       215,
+       949
+      ],
+      [
+       330,
+       940
+      ],
+      [
+       330,
+       980
+      ],
+      [
+       215,
+       989
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       207,
+       1002
+      ],
+      [
+       300,
+       998
+      ],
+      [
+       300,
+       1038
+      ],
+      [
+       207,
+       1042
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "mil huit cent quarante un le vingt six mars",
+   "note": "Le 26 mars 1841.",
+   "zones": [
+    {
+     "p": [
+      [
+       555,
+       782
+      ],
+      [
+       1122,
+       760
+      ],
+      [
+       1122,
+       800
+      ],
+      [
+       555,
+       822
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heure",
+   "type": "lieu",
+   "nom": "L’heure de naissance",
+   "lu": "ce jourd’hui a trois heures du matin",
+   "note": "Né le jour même, à trois heures du matin. L’acte est écrit à trois heures de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1050,
+       940
+      ],
+      [
+       1370,
+       926
+      ],
+      [
+       1370,
+       966
+      ],
+      [
+       1050,
+       980
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       470,
+       1001
+      ],
+      [
+       612,
+       993
+      ],
+      [
+       612,
+       1033
+      ],
+      [
+       470,
+       1041
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "couss",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "au lieu des coussières",
+   "note": "Les Coussières, à Saint-Marien. La famille y vit déjà au mariage de 1840.",
+   "zones": [
+    {
+     "p": [
+      [
+       708,
+       993
+      ],
+      [
+       1250,
+       971
+      ],
+      [
+       1250,
+       1011
+      ],
+      [
+       708,
+       1033
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1098,
+       1157
+      ],
+      [
+       1312,
+       1147
+      ],
+      [
+       1312,
+       1187
+      ],
+      [
+       1098,
+       1197
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       458,
+       1354
+      ],
+      [
+       660,
+       1350
+      ],
+      [
+       660,
+       1390
+      ],
+      [
+       458,
+       1394
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "jean floquet",
+   "note": "Jean Floquet, cultivateur, 27 ans. C’est juste : il est né le 7 septembre 1813.",
+   "zones": [
+    {
+     "p": [
+      [
+       1020,
+       1069
+      ],
+      [
+       1187,
+       1062
+      ],
+      [
+       1187,
+       1102
+      ],
+      [
+       1020,
+       1109
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "marie furet",
+   "note": "Marie Furet, cultivatrice.",
+   "zones": [
+    {
+     "p": [
+      [
+       865,
+       1117
+      ],
+      [
+       1034,
+       1113
+      ],
+      [
+       1034,
+       1153
+      ],
+      [
+       865,
+       1157
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agem",
+   "type": "doute",
+   "nom": "L’âge de la mère",
+   "lu": "vingt six ans",
+   "note": "26 ans, comme dans son acte de mariage neuf mois plus tôt. Cela ne va pas avec la naissance en octobre 1816 que donne ce mariage : elle aurait 24 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1300,
+       1105
+      ],
+      [
+       1366,
+       1103
+      ],
+      [
+       1366,
+       1143
+      ],
+      [
+       1300,
+       1145
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       450,
+       1172
+      ],
+      [
+       548,
+       1167
+      ],
+      [
+       548,
+       1207
+      ],
+      [
+       450,
+       1212
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decl",
+   "type": "temoin",
+   "nom": "Qui déclare la naissance",
+   "lu": "pierre cheminaud",
+   "note": "Pierre Cheminaud (lecture probable), cultivateur, 31 ans, de Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       944,
+       857
+      ],
+      [
+       1145,
+       850
+      ],
+      [
+       1145,
+       890
+      ],
+      [
+       944,
+       897
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "michel floquet",
+   "note": "Michel Floquet, 64 ans, qui vit aux Coussières. C’est très probablement le grand-père de l’enfant, né en 1775 et mort à Saint-Marien en 1842, même si l’acte ne le dit pas.",
+   "zones": [
+    {
+     "p": [
+      [
+       614,
+       1256
+      ],
+      [
+       810,
+       1251
+      ],
+      [
+       810,
+       1291
+      ],
+      [
+       614,
+       1296
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "nicolas floquet",
+   "note": "Nicolas Floquet, 29 ans, des Coussières. En 1868, il est témoin au mariage de Pierre, qui l’appelle son oncle.",
+   "zones": [
+    {
+     "p": [
+      [
+       1267,
+       1246
+      ],
+      [
+       1352,
+       1243
+      ],
+      [
+       1352,
+       1283
+      ],
+      [
+       1267,
+       1286
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       455,
+       1299
+      ],
+      [
+       550,
+       1295
+      ],
+      [
+       550,
+       1335
+      ],
+      [
+       455,
+       1339
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Chamoraud",
+   "note": "La signature du maire, lecture probable.",
+   "zones": [
+    {
+     "p": [
+      [
+       900,
+       1426
+      ],
+      [
+       1143,
+       1418
+      ],
+      [
+       1143,
+       1458
+      ],
+      [
+       900,
+       1466
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil huit cent quarante un le vingt six mars"
+   },
+   " a trois heures du soir"
+  ],
+  [
+   "pardevant nous maire de la commune de St marien canton de Boussac"
+  ],
+  [
+   "departement de la creuse est comparu ",
+   {
+    "p": "decl",
+    "t": "pierre cheminaud"
+   },
+   " cultivateur agé"
+  ],
+  [
+   "de trente un an demeurant au lieu de la forge au picard commune de"
+  ],
+  [
+   "Buxière St george lequel nous a déclaré que ",
+   {
+    "p": "heure",
+    "t": "ce jourd’hui a trois heures"
+   }
+  ],
+  [
+   {
+    "p": "heure",
+    "t": "du matin"
+   },
+   " est né ",
+   {
+    "p": "couss",
+    "t": "au lieu des coussières commune de St marien"
+   },
+   " un"
+  ],
+  [
+   "enfant du sexe masculin auquel il a déclaré vouloir lui donner les"
+  ],
+  [
+   "prénom et nom de ",
+   {
+    "p": "pierre",
+    "t": "pierre floquet"
+   },
+   " fils de ",
+   {
+    "p": "pere",
+    "t": "jean floquet"
+   },
+   " cultivateur"
+  ],
+  [
+   "âgé de vingt-sept ans et de ",
+   {
+    "p": "mere",
+    "t": "marie furet"
+   },
+   " cultivatrice agée de ",
+   {
+    "p": "agem",
+    "t": "vingt"
+   }
+  ],
+  [
+   {
+    "p": "agem",
+    "t": "six ans"
+   },
+   " son épouse legitime demeurant ensemble au lieu des ",
+   {
+    "p": "couss",
+    "t": "coussières"
+   },
+   " dite"
+  ],
+  [
+   "commune de St marien lesquelles déclaration et présentation faites en"
+  ],
+  [
+   "présence de ",
+   {
+    "p": "t1",
+    "t": "michel floquet"
+   },
+   " âgé de soixante quatre ans et de ",
+   {
+    "p": "t2",
+    "t": "nicolas"
+   }
+  ],
+  [
+   {
+    "p": "t2",
+    "t": "floquet"
+   },
+   " âgé de vingt-neuf ans cultivateurs demeurant ensemble au dit"
+  ],
+  [
+   {
+    "p": "couss",
+    "t": "lieu des coussières"
+   },
+   " dite commune de St marien qui avec le declarant"
+  ],
+  [
+   "après lecture faite ont déclaré ne savoir signer"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Chamoraud"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 26 mars 1841"
+  },
+  ", à trois heures du soir, devant le maire de Saint-Marien, a comparu ",
+  {
+   "p": "decl",
+   "t": "Pierre Cheminaud"
+  },
+  ", cultivateur, 31 ans, demeurant à la Forge au Picard, commune de Bussière-Saint-Georges. Il a déclaré que ",
+  {
+   "p": "heure",
+   "t": "ce jour, à trois heures du matin"
+  },
+  ", est né ",
+  {
+   "p": "couss",
+   "t": "aux Coussières, commune de Saint-Marien"
+  },
+  ", un garçon nommé ",
+  {
+   "p": "pierre",
+   "t": "Pierre Floquet"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Jean Floquet"
+  },
+  ", cultivateur, 27 ans, et de ",
+  {
+   "p": "mere",
+   "t": "Marie Furet"
+  },
+  ", cultivatrice, ",
+  {
+   "p": "agem",
+   "t": "26 ans"
+  },
+  ", son épouse légitime, demeurant ensemble aux Coussières. Fait en présence de ",
+  {
+   "p": "t1",
+   "t": "Michel Floquet"
+  },
+  ", 64 ans, et de ",
+  {
+   "p": "t2",
+   "t": "Nicolas Floquet"
+  },
+  ", 29 ans, cultivateurs demeurant ensemble aux Coussières. Tous ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre est le fils de Jean Floquet et de Marie Furet."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Le témoin Michel est son grand-père."
+  },
+  {
+   "statut": "Écart",
+   "texte": "L’âge de Marie Furet change de deux ans selon l’acte et la ligne qu’on lit."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

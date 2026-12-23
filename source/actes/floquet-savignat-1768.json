@@ -1,0 +1,641 @@
+{
+ "titre": "Mariage de François Floquet et Gilberte Savignat",
+ "date": "9 février 1768",
+ "lieu": "Clugnat (Creuse)",
+ "cadre": [
+  385,
+  385,
+  1200,
+  1025
+ ],
+ "resume": "Une double noce : ce jour-là, le frère de Gilberte, René Savignat, se marie aussi. Le curé écrit un seul acte pour les deux couples.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Defft, deffte",
+   "Défunt, défunte."
+  ],
+  [
+   "Bans",
+   "L’annonce du mariage à l’église, trois dimanches de suite, pour que chacun puisse s’y opposer."
+  ],
+  [
+   "Prône",
+   "Le moment de la messe où le curé fait ses annonces."
+  ],
+  [
+   "Item",
+   "De même."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Clugnat, 4E77/3 (1767-1778), vue 32, page de gauche.",
+ "personne": 1,
+ "image": "images/floquet-savignat-1768.jpg",
+ "largeur": 2221,
+ "hauteur": 1355,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3547736b6f6/5b3547737e8f7.fiche=arko_fiche_6081884597e68.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "neuf fevrier mil sept cent soixante huit",
+   "note": "Le 9 février 1768.",
+   "zones": [
+    {
+     "p": [
+      [
+       431,
+       414
+      ],
+      [
+       888,
+       405
+      ],
+      [
+       888,
+       435
+      ],
+      [
+       431,
+       444
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "francois flocquet",
+   "note": "François Floquet. Il habite le bourg de Clugnat.",
+   "zones": [
+    {
+     "p": [
+      [
+       993,
+       436
+      ],
+      [
+       1157,
+       427
+      ],
+      [
+       1157,
+       457
+      ],
+      [
+       993,
+       466
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "jean flocquet",
+   "note": "Jean Floquet, déjà mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       620,
+       477
+      ],
+      [
+       778,
+       469
+      ],
+      [
+       778,
+       499
+      ],
+      [
+       620,
+       507
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "jeanne devenin",
+   "note": "Jeanne Devenat, morte elle aussi. Le curé écrit plutôt « devenin ».",
+   "zones": [
+    {
+     "p": [
+      [
+       938,
+       466
+      ],
+      [
+       1130,
+       459
+      ],
+      [
+       1130,
+       489
+      ],
+      [
+       938,
+       496
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gil",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "gilberthe savignat",
+   "note": "Gilberte Savignat.",
+   "zones": [
+    {
+     "p": [
+      [
+       863,
+       501
+      ],
+      [
+       1051,
+       495
+      ],
+      [
+       1051,
+       525
+      ],
+      [
+       863,
+       531
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gp",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "leonard savignat",
+   "note": "Léonard Savignat. Il est présent au mariage, comme premier témoin.",
+   "zones": [
+    {
+     "p": [
+      [
+       441,
+       547
+      ],
+      [
+       612,
+       540
+      ],
+      [
+       612,
+       570
+      ],
+      [
+       441,
+       577
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1019,
+       868
+      ],
+      [
+       1164,
+       862
+      ],
+      [
+       1164,
+       892
+      ],
+      [
+       1019,
+       898
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gm",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "silvaine amicheau",
+   "note": "Silvaine Amicheau, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       812,
+       530
+      ],
+      [
+       1017,
+       523
+      ],
+      [
+       1017,
+       553
+      ],
+      [
+       812,
+       560
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buss",
+   "type": "lieu",
+   "nom": "Le village de la mariée",
+   "lu": "bussiere",
+   "note": "Bussière, un lieu-dit de la paroisse de Clugnat. À ne pas confondre avec Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       405,
+       575
+      ],
+      [
+       492,
+       567
+      ],
+      [
+       492,
+       597
+      ],
+      [
+       405,
+       605
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rene",
+   "type": "temoin",
+   "nom": "Le second marié",
+   "lu": "rene savignat",
+   "note": "René Savignat, frère de Gilberte, qui se marie dans le même acte.",
+   "zones": [
+    {
+     "p": [
+      [
+       561,
+       605
+      ],
+      [
+       729,
+       597
+      ],
+      [
+       729,
+       627
+      ],
+      [
+       561,
+       635
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ag",
+   "type": "temoin",
+   "nom": "La seconde mariée",
+   "lu": "anne grandjean",
+   "note": "Anne Grandjean, l’épouse de René.",
+   "zones": [
+    {
+     "p": [
+      [
+       586,
+       662
+      ],
+      [
+       772,
+       653
+      ],
+      [
+       772,
+       683
+      ],
+      [
+       586,
+       692
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "temoin",
+   "nom": "Un témoin de la famille",
+   "lu": "pierre flocquet",
+   "note": "Pierre Floquet, dit frère. C’est le frère du marié, baptisé à Préveranges en 1739.",
+   "zones": [
+    {
+     "p": [
+      [
+       829,
+       908
+      ],
+      [
+       997,
+       897
+      ],
+      [
+       997,
+       927
+      ],
+      [
+       829,
+       938
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vic",
+   "type": "temoin",
+   "nom": "Le vicaire",
+   "lu": "Banassat",
+   "note": "Banassat, vicaire de Clugnat.",
+   "zones": [
+    {
+     "p": [
+      [
+       674,
+       972
+      ],
+      [
+       955,
+       962
+      ],
+      [
+       955,
+       990
+      ],
+      [
+       674,
+       1010
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "le ",
+   {
+    "p": "date",
+    "t": "neuf fevrier mil sept cent soixante huit"
+   },
+   " après les fiancailles"
+  ],
+  [
+   "et la publication des bans du futur mariage entre ",
+   {
+    "p": "fr",
+    "t": "francois flocquet"
+   }
+  ],
+  [
+   "fils majeur de defft ",
+   {
+    "p": "pere",
+    "t": "jean flocquet"
+   },
+   " et de deffte ",
+   {
+    "p": "mere",
+    "t": "jeanne devenin"
+   }
+  ],
+  [
+   "demeurant en ce bourg d’une part et ",
+   {
+    "p": "gil",
+    "t": "gilberthe savignat"
+   },
+   " fille"
+  ],
+  [
+   "de ",
+   {
+    "p": "gp",
+    "t": "leonard savignat"
+   },
+   " et de deffte ",
+   {
+    "p": "gm",
+    "t": "silvaine amicheau"
+   },
+   " du lieu de"
+  ],
+  [
+   {
+    "p": "buss",
+    "t": "bussiere"
+   },
+   " en cette paroisse d’autre part"
+  ],
+  [
+   "item entre ",
+   {
+    "p": "rene",
+    "t": "rene savignat"
+   },
+   " fils de leonard savignat et de"
+  ],
+  [
+   "deffte silvaine amicheau du lieu de bussiere en cette paroisse"
+  ],
+  [
+   "d’une part, et ",
+   {
+    "p": "ag",
+    "t": "anne grandjean"
+   },
+   " fille majeure de defft blaise"
+  ],
+  [
+   "grandjean et de deffte marie bon temps demeurant aussi aud."
+  ],
+  [
+   "lieu de bussiere d’autre part faite en prônes de nos grand messes"
+  ],
+  [
+   "paroissialles par trois divers dimanches ou fetes consecutivement"
+  ],
+  [
+   "sans avoir decouvert aucun empechement ni reçû d’opposition je"
+  ],
+  [
+   "soussigné après avoir reçû leur consentement mutuel par paroles"
+  ],
+  [
+   "de present les ai solennellement conjoint en mariage, et leur ai"
+  ],
+  [
+   "donné la benediction nuptialle en presence dud. ",
+   {
+    "p": "gp",
+    "t": "leonard savignat"
+   }
+  ],
+  [
+   "de leonard grand jean frere de ",
+   {
+    "p": "pierre",
+    "t": "pierre flocquet"
+   },
+   " frere de rené"
+  ],
+  [
+   "[juniat ?] et plusieurs autres les quels ont declaré ne savoir"
+  ],
+  [
+   "signer de ce enquis."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "vic",
+   "t": "Banassat vic. de clugnac"
+  }
+ ],
+ "moderne": [
+  "Le ",
+  {
+   "p": "date",
+   "t": "9 février 1768"
+  },
+  ", après les fiançailles et la publication des bans du futur mariage entre ",
+  {
+   "p": "fr",
+   "t": "François Floquet"
+  },
+  ", fils majeur de défunt ",
+  {
+   "p": "pere",
+   "t": "Jean Floquet"
+  },
+  " et de défunte ",
+  {
+   "p": "mere",
+   "t": "Jeanne Devenat"
+  },
+  ", demeurant en ce bourg, d’une part, et ",
+  {
+   "p": "gil",
+   "t": "Gilberte Savignat"
+  },
+  ", fille de ",
+  {
+   "p": "gp",
+   "t": "Léonard Savignat"
+  },
+  " et de défunte ",
+  {
+   "p": "gm",
+   "t": "Silvaine Amicheau"
+  },
+  ", du lieu de ",
+  {
+   "p": "buss",
+   "t": "Bussière"
+  },
+  ", en cette paroisse, d’autre part ; de même entre ",
+  {
+   "p": "rene",
+   "t": "René Savignat"
+  },
+  ", fils des mêmes parents, et ",
+  {
+   "p": "ag",
+   "t": "Anne Grandjean"
+  },
+  ", fille majeure de défunt Blaise Grandjean et de défunte Marie Bontemps, demeurant aussi à Bussière ; publications faites aux prônes de nos grand-messes par trois dimanches ou fêtes consécutifs, sans avoir découvert aucun empêchement ni reçu d’opposition, je soussigné, après avoir reçu leur consentement mutuel, les ai solennellement unis en mariage et leur ai donné la bénédiction nuptiale, en présence dudit ",
+  {
+   "p": "gp",
+   "t": "Léonard Savignat"
+  },
+  ", de Léonard Grandjean, frère, de ",
+  {
+   "p": "pierre",
+   "t": "Pierre Floquet"
+  },
+  ", frère, de René [nom incertain] et de plusieurs autres, qui ont déclaré ne savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "François est le fils de Jean Floquet. Gilberte est la fille de Léonard Savignat et de Silvaine Amicheau."
+  },
+  {
+   "statut": "Probable",
+   "texte": "« Jeanne devenin » est bien Jeanne Devenat, la mère nommée au baptême de François en 1736 : le nom du père, l’époque et le frère Pierre concordent."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

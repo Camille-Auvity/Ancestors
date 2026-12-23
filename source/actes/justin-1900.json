@@ -1,0 +1,784 @@
+{
+ "titre": "Naissance de Justin Beaujard",
+ "date": "26 septembre 1900",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  350,
+  710,
+  1380,
+  1190
+ ],
+ "resume": "Justin naît à La Forge, à six heures du matin. Son père le déclare le soir même et signe. La marge garde deux moments de sa vie : son mariage et sa mort.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Mention marginale",
+   "Note ajoutée plus tard dans la marge, au mariage puis au décès."
+  ]
+ ],
+ "source": "État civil de Bussière-Saint-Georges, naissances de 1900, acte n° 10. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 8,
+ "image": "images/justin-1900.jpg",
+ "largeur": 2800,
+ "hauteur": 1866,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "justin",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Justin",
+   "note": "Justin Beaujard, l’arrière-grand-père de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1080,
+       959
+      ],
+      [
+       1178,
+       956
+      ],
+      [
+       1178,
+       984
+      ],
+      [
+       1080,
+       987
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       375,
+       789
+      ],
+      [
+       591,
+       777
+      ],
+      [
+       591,
+       805
+      ],
+      [
+       375,
+       817
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Vingt-six Septembre",
+   "note": "Le 26 septembre 1900, à six heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       918,
+       718
+      ],
+      [
+       999,
+       718
+      ],
+      [
+       999,
+       746
+      ],
+      [
+       918,
+       746
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1236,
+       711
+      ],
+      [
+       1325,
+       711
+      ],
+      [
+       1325,
+       739
+      ],
+      [
+       1236,
+       739
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Pignot denis",
+   "note": "Denis Pignot.",
+   "zones": [
+    {
+     "p": [
+      [
+       1036,
+       738
+      ],
+      [
+       1224,
+       738
+      ],
+      [
+       1224,
+       766
+      ],
+      [
+       1036,
+       766
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1195,
+       1099
+      ],
+      [
+       1368,
+       1099
+      ],
+      [
+       1368,
+       1185
+      ],
+      [
+       1195,
+       1185
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buss",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Bussières-St georges",
+   "note": "Bussière-Saint-Georges, où naissait déjà Gabriel en 1794.",
+   "zones": [
+    {
+     "p": [
+      [
+       1100,
+       763
+      ],
+      [
+       1265,
+       760
+      ],
+      [
+       1265,
+       788
+      ],
+      [
+       1100,
+       791
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Beaujard Jacques",
+   "note": "Jacques Beaujard, cultivateur, 23 ans. Il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       704,
+       821
+      ],
+      [
+       851,
+       818
+      ],
+      [
+       851,
+       846
+      ],
+      [
+       704,
+       849
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       739,
+       1141
+      ],
+      [
+       993,
+       1135
+      ],
+      [
+       993,
+       1163
+      ],
+      [
+       739,
+       1169
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forge",
+   "type": "lieu",
+   "nom": "Où vit la famille",
+   "lu": "à La Forge, de Bussières",
+   "note": "La Forge, à Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1305,
+       805
+      ],
+      [
+       1340,
+       805
+      ],
+      [
+       1340,
+       833
+      ],
+      [
+       1305,
+       833
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       707,
+       841
+      ],
+      [
+       880,
+       838
+      ],
+      [
+       880,
+       866
+      ],
+      [
+       707,
+       869
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "aujourd’hui à Six heures du matin",
+   "note": "Né le jour même, à six heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1149,
+       855
+      ],
+      [
+       1250,
+       855
+      ],
+      [
+       1250,
+       883
+      ],
+      [
+       1149,
+       883
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       701,
+       890
+      ],
+      [
+       941,
+       886
+      ],
+      [
+       941,
+       914
+      ],
+      [
+       701,
+       918
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Jannot Marie-Honorine",
+   "note": "Marie Honorine Jannot, 21 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       866,
+       910
+      ],
+      [
+       1077,
+       905
+      ],
+      [
+       1077,
+       933
+      ],
+      [
+       866,
+       938
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gp",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Jeannot Barthélemy",
+   "note": "Barthélemy Jannot, 65 ans, cultivateur à Nouzerines, le grand-père de l’enfant. Il ne sait pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1160,
+       982
+      ],
+      [
+       1357,
+       977
+      ],
+      [
+       1357,
+       1005
+      ],
+      [
+       1160,
+       1010
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Alalinarde Jean",
+   "note": "Jean Alalinarde (lecture probable), 35 ans, cultivateur à La Forge, oncle de l’enfant.",
+   "zones": [
+    {
+     "p": [
+      [
+       866,
+       1037
+      ],
+      [
+       1028,
+       1033
+      ],
+      [
+       1028,
+       1061
+      ],
+      [
+       866,
+       1065
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1019,
+       1135
+      ],
+      [
+       1134,
+       1135
+      ],
+      [
+       1134,
+       1163
+      ],
+      [
+       1019,
+       1163
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "lieu",
+   "nom": "Son mariage, dans la marge",
+   "lu": "Marié à Chatelus le 31 Janvier 1925 avec Rapinat Yvonne",
+   "note": "Marié à Châtelus-Malvaleix le 31 janvier 1925 avec Yvonne Rapinat.",
+   "zones": [
+    {
+     "p": [
+      [
+       363,
+       855
+      ],
+      [
+       473,
+       838
+      ],
+      [
+       473,
+       866
+      ],
+      [
+       363,
+       883
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       499,
+       830
+      ],
+      [
+       667,
+       822
+      ],
+      [
+       667,
+       850
+      ],
+      [
+       499,
+       858
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       360,
+       884
+      ],
+      [
+       684,
+       873
+      ],
+      [
+       684,
+       901
+      ],
+      [
+       360,
+       912
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dec",
+   "type": "lieu",
+   "nom": "Son décès, dans la marge",
+   "lu": "Décédé à Genouillac le 19 novembre 1965",
+   "note": "Mort à Genouillac le 19 novembre 1965, à 65 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       392,
+       1063
+      ],
+      [
+       638,
+       1043
+      ],
+      [
+       638,
+       1071
+      ],
+      [
+       392,
+       1091
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       378,
+       1089
+      ],
+      [
+       638,
+       1078
+      ],
+      [
+       638,
+       1106
+      ],
+      [
+       378,
+       1117
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil neuf cent, et le ",
+   {
+    "p": "date",
+    "t": "Vingt-six"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "Septembre"
+   },
+   " à Six heures du Soir par-devant nous ",
+   {
+    "p": "maire",
+    "t": "Pignot denis, maire"
+   },
+   " Officier de l’état civil de la commune de ",
+   {
+    "p": "buss",
+    "t": "Bussières-St georges"
+   },
+   ", canton de Boussac, département de la Creuse, est comparu le Sieur ",
+   {
+    "p": "pere",
+    "t": "Beaujard Jacques"
+   },
+   ", cultivateur, âgé de vingt-trois ans, domicilié ",
+   {
+    "p": "forge",
+    "t": "à La Forge, de Bussières"
+   }
+  ],
+  [
+   "Lequel nous a présenté un enfant du sexe masculin né ",
+   {
+    "p": "naiss",
+    "t": "aujourd’hui à Six heures du matin"
+   },
+   " à son domicile fils de lui déclarant et de ",
+   {
+    "p": "mere",
+    "t": "Jannot Marie-Honorine"
+   },
+   ", son épouse, sans profession, âgée de vingt-un ans, domiciliée avec son mari"
+  ],
+  [
+   "et auquel il a déclaré donner le prénom de ",
+   {
+    "p": "justin",
+    "t": "Justin"
+   }
+  ],
+  [
+   "les dites déclaration et présentation faites en présence des sieurs ",
+   {
+    "p": "gp",
+    "t": "Jeannot Barthélemy"
+   },
+   ", cultivateur, âgé de soixante-cinq ans, domicilié à Nouzerines, grand-père à l’enfant ; ",
+   {
+    "p": "t2",
+    "t": "Alalinarde Jean"
+   },
+   ", cultivateur, âgé de trente-cinq ans, domicilié au lieu dit La Forge, oncle au nouveau-né"
+  ],
+  [
+   "Et, lecture faite du présent acte, les déclarant et témoins ont signé à l’exception de Jeannot qui a dit ne savoir."
+  ],
+  [
+   "Dans la marge : ",
+   {
+    "p": "mar",
+    "t": "Marié à Chatelus le 31 Janvier 1925 avec Rapinat Yvonne"
+   },
+   ". ",
+   {
+    "p": "dec",
+    "t": "Décédé à Genouillac le 19 novembre 1965"
+   },
+   "."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "pere",
+   "t": "Beaujard Jacques"
+  },
+  ", ",
+  {
+   "p": "t2",
+   "t": "Alalinarde"
+  },
+  ", ",
+  {
+   "p": "maire",
+   "t": "Pignot"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 26 septembre 1900"
+  },
+  ", à six heures du soir, devant ",
+  {
+   "p": "maire",
+   "t": "Denis Pignot"
+  },
+  ", maire de ",
+  {
+   "p": "buss",
+   "t": "Bussière-Saint-Georges"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Jacques Beaujard"
+  },
+  ", 23 ans, cultivateur ",
+  {
+   "p": "forge",
+   "t": "à La Forge"
+  },
+  ", a présenté un garçon né chez lui ",
+  {
+   "p": "naiss",
+   "t": "le jour même à six heures du matin"
+  },
+  ", de lui et de ",
+  {
+   "p": "mere",
+   "t": "Marie Honorine Jannot"
+  },
+  ", 21 ans, son épouse, et lui a donné le prénom de ",
+  {
+   "p": "justin",
+   "t": "Justin"
+  },
+  ". Témoins : ",
+  {
+   "p": "gp",
+   "t": "Barthélemy Jannot"
+  },
+  ", 65 ans, grand-père de l’enfant, et ",
+  {
+   "p": "t2",
+   "t": "Jean Alalinarde"
+  },
+  ", 35 ans, son oncle."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Justin est le fils de Jacques Beaujard et de Marie Honorine Jannot."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Il épouse Yvonne Rapinat en 1925 et meurt en 1965."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

@@ -1,0 +1,815 @@
+{
+ "titre": "Naissance de Gabriel Beaujard",
+ "date": "30 juillet 1794",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  230,
+  200,
+  1420,
+  1225
+ ],
+ "resume": "Gabriel naît sous la Révolution. L’acte porte donc une date du calendrier républicain : le 12 thermidor an II. C’est la sage-femme qui le présente à la mairie, avec deux témoins.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Thermidor",
+   "Mois du calendrier républicain, de la mi-juillet à la mi-août."
+  ],
+  [
+   "Du soir",
+   "De l’après-midi : on compte ainsi dès midi."
+  ],
+  [
+   "Interpellation",
+   "La question posée par l’officier public : « savez-vous signer ? »"
+  ]
+ ],
+ "source": "État civil de Bussière-Saint-Georges, naissances de l’an II. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/gabriel-1794.jpg",
+ "largeur": 2800,
+ "hauteur": 1968,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "gabriel",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "gabriel",
+   "note": "Gabriel Beaujard. Son nom entier est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       911,
+       798
+      ],
+      [
+       1043,
+       795
+      ],
+      [
+       1043,
+       832
+      ],
+      [
+       911,
+       835
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       250,
+       712
+      ],
+      [
+       403,
+       709
+      ],
+      [
+       403,
+       746
+      ],
+      [
+       250,
+       749
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       244,
+       665
+      ],
+      [
+       379,
+       663
+      ],
+      [
+       379,
+       700
+      ],
+      [
+       244,
+       702
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "douze thermidor l’an deuxieme de la republique",
+   "note": "Le 12 thermidor an II, c’est-à-dire le 30 juillet 1794.",
+   "zones": [
+    {
+     "p": [
+      [
+       742,
+       215
+      ],
+      [
+       1047,
+       211
+      ],
+      [
+       1047,
+       248
+      ],
+      [
+       742,
+       252
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1071,
+       209
+      ],
+      [
+       1383,
+       202
+      ],
+      [
+       1383,
+       239
+      ],
+      [
+       1071,
+       246
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       417,
+       261
+      ],
+      [
+       915,
+       253
+      ],
+      [
+       915,
+       290
+      ],
+      [
+       417,
+       298
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buss",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Bussiere",
+   "note": "Bussière-Saint-Georges, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       1223,
+       292
+      ],
+      [
+       1383,
+       285
+      ],
+      [
+       1383,
+       322
+      ],
+      [
+       1223,
+       329
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’officier public",
+   "lu": "leprat agent",
+   "note": "Leprat, agent de la commune. C’est le seul à signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       722,
+       350
+      ],
+      [
+       905,
+       343
+      ],
+      [
+       905,
+       380
+      ],
+      [
+       722,
+       387
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1169,
+       1173
+      ],
+      [
+       1396,
+       1173
+      ],
+      [
+       1396,
+       1210
+      ],
+      [
+       1169,
+       1210
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sage",
+   "type": "temoin",
+   "nom": "La sage-femme",
+   "lu": "francoise de grolard sage femme",
+   "note": "Françoise de Grolard, qui présente l’enfant.",
+   "zones": [
+    {
+     "p": [
+      [
+       1142,
+       441
+      ],
+      [
+       1389,
+       432
+      ],
+      [
+       1389,
+       469
+      ],
+      [
+       1142,
+       478
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       417,
+       509
+      ],
+      [
+       833,
+       495
+      ],
+      [
+       833,
+       532
+      ],
+      [
+       417,
+       546
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "homo",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "gabriel Beaujard cultivateur",
+   "note": "Un autre Gabriel Beaujard, 21 ans, mari de la sage-femme. L’acte ne dit pas s’il est de la famille de l’enfant.",
+   "zones": [
+    {
+     "p": [
+      [
+       1050,
+       492
+      ],
+      [
+       1332,
+       486
+      ],
+      [
+       1332,
+       523
+      ],
+      [
+       1050,
+       529
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       952,
+       1065
+      ],
+      [
+       1294,
+       1060
+      ],
+      [
+       1294,
+       1097
+      ],
+      [
+       952,
+       1102
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jup",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "marie jupillat",
+   "note": "Marie Jupillat, lecture probable.",
+   "zones": [
+    {
+     "p": [
+      [
+       766,
+       543
+      ],
+      [
+       1033,
+       536
+      ],
+      [
+       1033,
+       573
+      ],
+      [
+       766,
+       580
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jour",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "cejourd’huy a deux heures du soire",
+   "note": "Né le jour même, à deux heures de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1033,
+       701
+      ],
+      [
+       1277,
+       695
+      ],
+      [
+       1277,
+       732
+      ],
+      [
+       1033,
+       738
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1223,
+       746
+      ],
+      [
+       1413,
+       743
+      ],
+      [
+       1413,
+       780
+      ],
+      [
+       1223,
+       783
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       403,
+       809
+      ],
+      [
+       569,
+       805
+      ],
+      [
+       569,
+       842
+      ],
+      [
+       403,
+       846
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bourse",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "au dit lieu de la Bourse",
+   "note": "La Bourse, un hameau de Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1298,
+       695
+      ],
+      [
+       1403,
+       695
+      ],
+      [
+       1403,
+       732
+      ],
+      [
+       1298,
+       732
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       410,
+       756
+      ],
+      [
+       749,
+       751
+      ],
+      [
+       749,
+       788
+      ],
+      [
+       410,
+       793
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "d’etienne Beaujard",
+   "note": "Étienne Beaujard, cultivateur à La Bourse.",
+   "zones": [
+    {
+     "p": [
+      [
+       406,
+       868
+      ],
+      [
+       749,
+       857
+      ],
+      [
+       749,
+       894
+      ],
+      [
+       406,
+       905
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "doute",
+   "nom": "La mère",
+   "lu": "margueritte dusons",
+   "note": "Marguerite Dussous. Ici le nom ressemble à « Dusous » ou « Dusons ». Son acte de mariage de 1776 dit Dussous.",
+   "zones": [
+    {
+     "p": [
+      [
+       542,
+       919
+      ],
+      [
+       908,
+       909
+      ],
+      [
+       908,
+       946
+      ],
+      [
+       542,
+       956
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Aujourd’huy ",
+   {
+    "p": "date",
+    "t": "douze thermidor l’an deuxieme de"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "la republique francaise"
+   },
+   " une et indivisible en la"
+  ],
+  [
+   "maison commune de la municipalité de ",
+   {
+    "p": "buss",
+    "t": "Bussiere"
+   }
+  ],
+  [
+   "pardevent nous (gabriel) ",
+   {
+    "p": "maire",
+    "t": "leprat agent"
+   },
+   " (…) d’officier"
+  ],
+  [
+   "public pour constater les naissances mariage et deces"
+  ],
+  [
+   "de la ditte commune ont comparue ",
+   {
+    "p": "sage",
+    "t": "francoise de"
+   }
+  ],
+  [
+   {
+    "p": "sage",
+    "t": "grolard sage femme"
+   },
+   " epouse de ",
+   {
+    "p": "homo",
+    "t": "gabriel Beaujard"
+   }
+  ],
+  [
+   {
+    "p": "homo",
+    "t": "cultivateur"
+   },
+   " et de ",
+   {
+    "p": "jup",
+    "t": "marie jupillat"
+   },
+   " cultivateur au lieu"
+  ],
+  [
+   "de la Bourse temoins tous les deux agé de vingt un"
+  ],
+  [
+   "ans accomplie qui nous ont representée un enfant"
+  ],
+  [
+   "mâle qui nous ont dit etre né ",
+   {
+    "p": "jour",
+    "t": "cejourd’huy"
+   },
+   " ",
+   {
+    "p": "bourse",
+    "t": "au dit"
+   }
+  ],
+  [
+   {
+    "p": "bourse",
+    "t": "lieu de la Bourse"
+   },
+   " en cette commune ",
+   {
+    "p": "jour",
+    "t": "a deux heures"
+   }
+  ],
+  [
+   {
+    "p": "jour",
+    "t": "du soire"
+   },
+   " et se nomme ",
+   {
+    "p": "gabriel",
+    "t": "gabriel"
+   },
+   " fils legitime"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "d’etienne Beaujard"
+   },
+   " cultivateur au dit lieu de la Bourse"
+  ],
+  [
+   "et de ",
+   {
+    "p": "mere",
+    "t": "margueritte dusons"
+   },
+   " les temoins sus nommée"
+  ],
+  [
+   "nous ont atestée sincere et veritable en consequence"
+  ],
+  [
+   "nous l’avons signé sur le present registre avec la ditte"
+  ],
+  [
+   "francoise de grolard et ",
+   {
+    "p": "homo",
+    "t": "gabriel Beaujard"
+   },
+   " et marie"
+  ],
+  [
+   "jupillat qui ont sur notre interpellation declarée"
+  ],
+  [
+   "ne scavoire signer de ce enquis"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Leprat agent"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 12 thermidor an II de la République"
+  },
+  ", à la maison commune de ",
+  {
+   "p": "buss",
+   "t": "Bussière"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Leprat, agent"
+  },
+  " faisant fonction d’officier public, ont comparu ",
+  {
+   "p": "sage",
+   "t": "Françoise de Grolard, sage-femme"
+  },
+  ", épouse de ",
+  {
+   "p": "homo",
+   "t": "Gabriel Beaujard, cultivateur"
+  },
+  ", et ",
+  {
+   "p": "jup",
+   "t": "Marie Jupillat"
+  },
+  ", demeurant à La Bourse, témoins, tous deux âgés de 21 ans accomplis. Ils ont présenté un garçon né ",
+  {
+   "p": "jour",
+   "t": "ce jour à deux heures de l’après-midi"
+  },
+  " ",
+  {
+   "p": "bourse",
+   "t": "à La Bourse"
+  },
+  ", nommé ",
+  {
+   "p": "gabriel",
+   "t": "Gabriel"
+  },
+  ", fils légitime ",
+  {
+   "p": "pere",
+   "t": "d’Étienne Beaujard"
+  },
+  ", cultivateur à La Bourse, et de ",
+  {
+   "p": "mere",
+   "t": "Marguerite Dussous"
+  },
+  ". Les témoins ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Gabriel est le fils d’Étienne Beaujard et de Marguerite Dussous, de La Bourse."
+  },
+  {
+   "statut": "Non établi",
+   "texte": "La parenté avec l’autre Gabriel Beaujard, le témoin."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

@@ -1,0 +1,1159 @@
+{
+ "titre": "Mariage de René Beaujard et Marie Butte",
+ "date": "20 février 1753",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  1500,
+  225,
+  2300,
+  1400
+ ],
+ "resume": "Soixante ans après Martin et Gabriel, deux frères Beaujard épousent encore deux sœurs le même jour. René et Étienne se marient avec Marie et Marguerite Butte. René a dix-huit ans, Marie environ seize.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Procédant sous l’autorité de",
+   "Trop jeunes pour se marier seuls, ils ont l’accord de leur père."
+  ],
+  [
+   "Congé",
+   "Permission écrite du curé, nécessaire pour se marier hors de sa paroisse."
+  ],
+  [
+   "Ledit, dudit",
+   "Celui dont on vient de parler. Le curé abrège en « led. » ou « dud. »."
+  ]
+ ],
+ "source": "Registre de Bussière-Saint-Georges, 35Edépôt/GG4, vue 58. Archives départementales de la Creuse.",
+ "personne": 2,
+ "image": "images/beaujard-butte-1753.jpg",
+ "largeur": 2422,
+ "hauteur": 1760,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3d3ed6562b7/5b3d3ed67b9d9.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "rene",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "René Beaujard",
+   "note": "René Beaujard, laboureur à La Brosse.",
+   "zones": [
+    {
+     "p": [
+      [
+       1628,
+       478
+      ],
+      [
+       1835,
+       483
+      ],
+      [
+       1835,
+       516
+      ],
+      [
+       1628,
+       511
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "vingtieme feurier mil sept cent cinquante trois",
+   "note": "Le 20 février 1753.",
+   "zones": [
+    {
+     "p": [
+      [
+       1858,
+       248
+      ],
+      [
+       2070,
+       255
+      ],
+      [
+       2070,
+       288
+      ],
+      [
+       1858,
+       281
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1554,
+       275
+      ],
+      [
+       1650,
+       275
+      ],
+      [
+       1650,
+       308
+      ],
+      [
+       1554,
+       308
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1886,
+       277
+      ],
+      [
+       2105,
+       282
+      ],
+      [
+       2105,
+       315
+      ],
+      [
+       1886,
+       310
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eti",
+   "type": "parent",
+   "nom": "Le frère, l’autre marié",
+   "lu": "Etienne Beaujard",
+   "note": "Étienne, d’environ 22 ans, le frère de René. Il épouse Marguerite Butte.",
+   "zones": [
+    {
+     "p": [
+      [
+       2184,
+       337
+      ],
+      [
+       2270,
+       337
+      ],
+      [
+       2270,
+       370
+      ],
+      [
+       2184,
+       370
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1557,
+       360
+      ],
+      [
+       1691,
+       360
+      ],
+      [
+       1691,
+       393
+      ],
+      [
+       1557,
+       393
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père des deux frères",
+   "lu": "jean Beaujard",
+   "note": "Jean Beaujard, laboureur, présent et d’accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       1929,
+       360
+      ],
+      [
+       2166,
+       363
+      ],
+      [
+       2166,
+       396
+      ],
+      [
+       1929,
+       393
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2070,
+       489
+      ],
+      [
+       2260,
+       489
+      ],
+      [
+       2260,
+       522
+      ],
+      [
+       2070,
+       522
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1729,
+       1163
+      ],
+      [
+       1927,
+       1165
+      ],
+      [
+       1927,
+       1198
+      ],
+      [
+       1729,
+       1196
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère des deux frères",
+   "lu": "deffunte francoise merot",
+   "note": "Françoise Merot, inhumée le 26 novembre 1738. L’acte dit bien Merot, pas Pagier.",
+   "zones": [
+    {
+     "p": [
+      [
+       1582,
+       387
+      ],
+      [
+       1934,
+       391
+      ],
+      [
+       1934,
+       424
+      ],
+      [
+       1582,
+       420
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1592,
+       511
+      ],
+      [
+       1767,
+       511
+      ],
+      [
+       1767,
+       544
+      ],
+      [
+       1592,
+       544
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marg",
+   "type": "parent",
+   "nom": "La sœur, l’autre mariée",
+   "lu": "Marg[ueri]tte Butte",
+   "note": "Marguerite Butte, d’environ 19 ans, qui épouse Étienne.",
+   "zones": [
+    {
+     "p": [
+      [
+       1554,
+       419
+      ],
+      [
+       1752,
+       419
+      ],
+      [
+       1752,
+       452
+      ],
+      [
+       1554,
+       452
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Marie Butte",
+   "note": "Marie Butte.",
+   "zones": [
+    {
+     "p": [
+      [
+       2073,
+       524
+      ],
+      [
+       2250,
+       524
+      ],
+      [
+       2250,
+       557
+      ],
+      [
+       2073,
+       557
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silv",
+   "type": "parent",
+   "nom": "Le père des deux sœurs",
+   "lu": "silvain Butte",
+   "note": "Silvain Butte, laboureur au Puy, à Nouzerines, présent et d’accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       1870,
+       421
+      ],
+      [
+       2075,
+       423
+      ],
+      [
+       2075,
+       456
+      ],
+      [
+       1870,
+       454
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1673,
+       542
+      ],
+      [
+       1868,
+       542
+      ],
+      [
+       1868,
+       575
+      ],
+      [
+       1673,
+       575
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1980,
+       1165
+      ],
+      [
+       2219,
+       1165
+      ],
+      [
+       2219,
+       1198
+      ],
+      [
+       1980,
+       1198
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plas",
+   "type": "parent",
+   "nom": "La mère des deux sœurs",
+   "lu": "deffunte jeanne plassat",
+   "note": "Jeanne Plassat, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       1547,
+       449
+      ],
+      [
+       1883,
+       456
+      ],
+      [
+       1883,
+       489
+      ],
+      [
+       1547,
+       482
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1921,
+       545
+      ],
+      [
+       2098,
+       547
+      ],
+      [
+       2098,
+       580
+      ],
+      [
+       1921,
+       578
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bros",
+   "type": "lieu",
+   "nom": "Où vivent les frères",
+   "lu": "au village de la Brosse",
+   "note": "La Brosse, à Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1835,
+       579
+      ],
+      [
+       2209,
+       582
+      ],
+      [
+       2209,
+       615
+      ],
+      [
+       1835,
+       612
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1537,
+       607
+      ],
+      [
+       1623,
+       607
+      ],
+      [
+       1623,
+       640
+      ],
+      [
+       1537,
+       640
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puy",
+   "type": "lieu",
+   "nom": "Où vivent les sœurs",
+   "lu": "au lieu du puy p[aroi]sse de nouzerines",
+   "note": "Le Puy, à Nouzerines, sans doute le Puits où la famille habite en 1814.",
+   "zones": [
+    {
+     "p": [
+      [
+       1534,
+       677
+      ],
+      [
+       1982,
+       679
+      ],
+      [
+       1982,
+       712
+      ],
+      [
+       1534,
+       710
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ager",
+   "type": "lieu",
+   "nom": "L’âge du marié",
+   "lu": "agé d’entour dix huit ans",
+   "note": "Environ 18 ans. René est né en mars 1734 : il va en avoir 19.",
+   "zones": [
+    {
+     "p": [
+      [
+       1527,
+       775
+      ],
+      [
+       1891,
+       775
+      ],
+      [
+       1891,
+       808
+      ],
+      [
+       1527,
+       808
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agem",
+   "type": "lieu",
+   "nom": "L’âge de la mariée",
+   "lu": "Marie d’entour seize ans",
+   "note": "Environ 16 ans, donc née vers 1737.",
+   "zones": [
+    {
+     "p": [
+      [
+       2017,
+       807
+      ],
+      [
+       2250,
+       806
+      ],
+      [
+       2250,
+       839
+      ],
+      [
+       2017,
+       840
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1524,
+       839
+      ],
+      [
+       1648,
+       839
+      ],
+      [
+       1648,
+       872
+      ],
+      [
+       1524,
+       872
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premiers témoins",
+   "lu": "d’etienne Beaujard, de pierre Beaujard",
+   "note": "Étienne et Pierre Beaujard. L’acte ne donne pas leur parenté.",
+   "zones": [
+    {
+     "p": [
+      [
+       1527,
+       1192
+      ],
+      [
+       1784,
+       1192
+      ],
+      [
+       1784,
+       1225
+      ],
+      [
+       1527,
+       1225
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1832,
+       1196
+      ],
+      [
+       2088,
+       1196
+      ],
+      [
+       2088,
+       1229
+      ],
+      [
+       1832,
+       1229
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "doute",
+   "nom": "Un témoin",
+   "lu": "Mathieu [Baubet ?]",
+   "note": "Mathieu, dont le nom de famille est incertain.",
+   "zones": [
+    {
+     "p": [
+      [
+       1504,
+       1223
+      ],
+      [
+       1754,
+       1224
+      ],
+      [
+       1754,
+       1257
+      ],
+      [
+       1504,
+       1256
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "temoin",
+   "nom": "Autres témoins",
+   "lu": "marin plassat, jean audoux",
+   "note": "Marin Plassat, sans doute un parent de la mère des mariées, et Jean Audoux.",
+   "zones": [
+    {
+     "p": [
+      [
+       1830,
+       1226
+      ],
+      [
+       2052,
+       1226
+      ],
+      [
+       2052,
+       1259
+      ],
+      [
+       1830,
+       1259
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2108,
+       1228
+      ],
+      [
+       2189,
+       1228
+      ],
+      [
+       2189,
+       1261
+      ],
+      [
+       2108,
+       1261
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1501,
+       1259
+      ],
+      [
+       1618,
+       1259
+      ],
+      [
+       1618,
+       1292
+      ],
+      [
+       1501,
+       1292
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Deualloys curé",
+   "note": "Devalloys, qui a baptisé René et enterré Martin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1516,
+       1362
+      ],
+      [
+       2042,
+       1365
+      ],
+      [
+       2042,
+       1398
+      ],
+      [
+       1516,
+       1395
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "aujourdhuy ",
+   {
+    "p": "date",
+    "t": "vingtieme feurier"
+   },
+   " mil"
+  ],
+  [
+   {
+    "p": "date",
+    "t": "sept cent"
+   },
+   " ",
+   {
+    "p": "date",
+    "t": "cinquante trois"
+   },
+   " apres les"
+  ],
+  [
+   "publications faittes par trois diverses fois"
+  ],
+  [
+   "des bans de mariages proposés entre ",
+   {
+    "p": "eti",
+    "t": "Etienne"
+   }
+  ],
+  [
+   {
+    "p": "eti",
+    "t": "Beaujard"
+   },
+   " laboureur fils de ",
+   {
+    "p": "pere",
+    "t": "jean Beaujard"
+   },
+   " lab[oureu]r"
+  ],
+  [
+   "et de ",
+   {
+    "p": "mere",
+    "t": "deffunte francoise merot"
+   },
+   " d’une part et entre"
+  ],
+  [
+   {
+    "p": "marg",
+    "t": "Marg[ueri]tte Butte"
+   },
+   " fille de ",
+   {
+    "p": "silv",
+    "t": "silvain Butte"
+   },
+   " lab[oureu]r et de"
+  ],
+  [
+   {
+    "p": "plas",
+    "t": "deffunte jeanne plassat"
+   },
+   " d’autre part. Et encore"
+  ],
+  [
+   "entre ",
+   {
+    "p": "rene",
+    "t": "René Beaujard"
+   },
+   " lab[oureu]r fils dud[it] ",
+   {
+    "p": "pere",
+    "t": "jean Beaujard"
+   }
+  ],
+  [
+   "et de ",
+   {
+    "p": "mere",
+    "t": "lad[ite] Merot"
+   },
+   " d’une part et entre ",
+   {
+    "p": "marie",
+    "t": "Marie Butte"
+   }
+  ],
+  [
+   "fille dud[it] ",
+   {
+    "p": "silv",
+    "t": "silvain Butte"
+   },
+   " et de ",
+   {
+    "p": "plas",
+    "t": "lad[ite] plassat"
+   },
+   " d’autre"
+  ],
+  [
+   "part. Lesd[its] Beaujard ",
+   {
+    "p": "bros",
+    "t": "demeurant au village de la"
+   }
+  ],
+  [
+   {
+    "p": "bros",
+    "t": "Brosse"
+   },
+   " de cette p[aroi]sse procedants sous l’authorité"
+  ],
+  [
+   "dud[it] Beaujard leur pere et lesd[ites] Butte demeurante"
+  ],
+  [
+   {
+    "p": "puy",
+    "t": "au lieu du puy p[aroi]sse de nouzerines"
+   },
+   " procedante sous"
+  ],
+  [
+   "l’authorité dudit Butte leur pere Ledit Etienne"
+  ],
+  [
+   "Beaujard agé d’entour vingt deux ans Ledit René"
+  ],
+  [
+   {
+    "p": "ager",
+    "t": "agé d’entour dix huit ans"
+   },
+   " Lad[ite] Marg[ueri]tte Butte"
+  ],
+  [
+   "agée d’entour dix neuf ans et lad[ite] ",
+   {
+    "p": "agem",
+    "t": "Marie d’entour"
+   }
+  ],
+  [
+   {
+    "p": "agem",
+    "t": "seize ans"
+   },
+   " sans avoir decouvert aucune empechement"
+  ],
+  [
+   "(…) et apres le congé du s[ieu]r curé de nouzerines (…) je curé soussigné en face de la ste eglise ay conjoint en legitime mariage les parties susnommées (…) en presence et du"
+  ],
+  [
+   "consentement de ",
+   {
+    "p": "pere",
+    "t": "jean Beaujard"
+   },
+   ", de ",
+   {
+    "p": "silv",
+    "t": "silvain Butte"
+   }
+  ],
+  [
+   {
+    "p": "t1",
+    "t": "d’etienne Beaujard, de pierre Beaujard"
+   },
+   ", de"
+  ],
+  [
+   {
+    "p": "t2",
+    "t": "Mathieu [Baubet ?]"
+   },
+   ", de ",
+   {
+    "p": "t3",
+    "t": "marin plassat, de jean"
+   }
+  ],
+  [
+   {
+    "p": "t3",
+    "t": "audoux"
+   },
+   " tesmoins quy avec les parties ont"
+  ],
+  [
+   "declaré ne scavoir signer enquis fait a Bussiere"
+  ],
+  [
+   "St george les jours et an que dessus"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "Deualloys curé de bussierre St george"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 20 février 1753"
+  },
+  ", après trois publications des bans de mariage entre ",
+  {
+   "p": "eti",
+   "t": "Étienne Beaujard"
+  },
+  ", laboureur, fils de ",
+  {
+   "p": "pere",
+   "t": "Jean Beaujard"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "feue Françoise Merot"
+  },
+  ", et ",
+  {
+   "p": "marg",
+   "t": "Marguerite Butte"
+  },
+  ", fille de ",
+  {
+   "p": "silv",
+   "t": "Silvain Butte"
+  },
+  " et de ",
+  {
+   "p": "plas",
+   "t": "feue Jeanne Plassat"
+  },
+  ", et encore entre ",
+  {
+   "p": "rene",
+   "t": "René Beaujard"
+  },
+  ", fils des mêmes parents, et ",
+  {
+   "p": "marie",
+   "t": "Marie Butte"
+  },
+  ", sœur de Marguerite. Les Beaujard vivent ",
+  {
+   "p": "bros",
+   "t": "à La Brosse"
+  },
+  ", les Butte ",
+  {
+   "p": "puy",
+   "t": "au Puy, paroisse de Nouzerines"
+  },
+  ". René a ",
+  {
+   "p": "ager",
+   "t": "environ 18 ans"
+  },
+  " et Marie ",
+  {
+   "p": "agem",
+   "t": "environ 16 ans"
+  },
+  ". Aucun empêchement n’étant découvert, le curé les a mariés, avec l’accord des deux pères, en présence ",
+  {
+   "p": "t1",
+   "t": "d’Étienne et de Pierre Beaujard"
+  },
+  ", de ",
+  {
+   "p": "t2",
+   "t": "Mathieu [nom incertain]"
+  },
+  ", et de ",
+  {
+   "p": "t3",
+   "t": "Marin Plassat et Jean Audoux"
+  },
+  ", qui n’ont pas su signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "René est le fils de Jean Beaujard et de Françoise Merot."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marie est la fille de Silvain Butte et de Jeanne Plassat, de Nouzerines."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

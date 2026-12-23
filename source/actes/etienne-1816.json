@@ -1,0 +1,637 @@
+{
+ "titre": "Décès d’Étienne Beaujard",
+ "date": "16 mai 1816",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  230,
+  1115,
+  1100,
+  1815
+ ],
+ "resume": "Étienne meurt au Puits, à Nouzerines, à neuf heures du matin. Deux Beaujard viennent à la mairie le lendemain : Étienne, son fils, qui déclare le décès, et Gabriel, qui est témoin.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Colon",
+   "Paysan qui cultive la terre d’un autre et partage la récolte avec lui."
+  ]
+ ],
+ "source": "État civil de Nouzerines, décès de 1816. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/etienne-1816.jpg",
+ "largeur": 2800,
+ "hauteur": 1974,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "etienne",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Etienne Baujard",
+   "note": "Étienne Beaujard, le marié de 1776.",
+   "zones": [
+    {
+     "p": [
+      [
+       738,
+       1424
+      ],
+      [
+       940,
+       1420
+      ],
+      [
+       940,
+       1456
+      ],
+      [
+       738,
+       1460
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "dix sept […] mai",
+   "note": "Le 17 mai 1816, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       598,
+       1121
+      ],
+      [
+       745,
+       1115
+      ],
+      [
+       745,
+       1151
+      ],
+      [
+       598,
+       1157
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       345,
+       1164
+      ],
+      [
+       415,
+       1161
+      ],
+      [
+       415,
+       1197
+      ],
+      [
+       345,
+       1200
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jean pignot maire",
+   "note": "Jean Pignot, qui a marié Gabriel en 1814.",
+   "zones": [
+    {
+     "p": [
+      [
+       360,
+       1194
+      ],
+      [
+       615,
+       1191
+      ],
+      [
+       615,
+       1227
+      ],
+      [
+       360,
+       1230
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       645,
+       1725
+      ],
+      [
+       885,
+       1725
+      ],
+      [
+       885,
+       1800
+      ],
+      [
+       645,
+       1800
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nouz",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "nouzerines",
+   "note": "Nouzerines, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       728,
+       1222
+      ],
+      [
+       855,
+       1220
+      ],
+      [
+       855,
+       1256
+      ],
+      [
+       728,
+       1258
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fils",
+   "type": "parent",
+   "nom": "Son fils, qui déclare le décès",
+   "lu": "Etienne Baujard […] fils aux deffunt",
+   "note": "Étienne, 33 ans, colon au Puits. Il sera témoin au mariage d’Antoine, son neveu, en 1850.",
+   "zones": [
+    {
+     "p": [
+      [
+       280,
+       1306
+      ],
+      [
+       500,
+       1300
+      ],
+      [
+       500,
+       1336
+      ],
+      [
+       280,
+       1342
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       880,
+       1326
+      ],
+      [
+       1030,
+       1321
+      ],
+      [
+       1030,
+       1357
+      ],
+      [
+       880,
+       1362
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       285,
+       1372
+      ],
+      [
+       385,
+       1370
+      ],
+      [
+       385,
+       1406
+      ],
+      [
+       285,
+       1408
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "le seize […] neuf heure du matin",
+   "note": "Le 16 mai 1816, à neuf heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       600,
+       1392
+      ],
+      [
+       715,
+       1390
+      ],
+      [
+       715,
+       1426
+      ],
+      [
+       600,
+       1428
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       315,
+       1434
+      ],
+      [
+       700,
+       1427
+      ],
+      [
+       700,
+       1463
+      ],
+      [
+       315,
+       1470
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "d’auviront soixante ans",
+   "note": "Environ 60 ans, donc né vers 1755. Son baptême n’a pas encore été lu.",
+   "zones": [
+    {
+     "p": [
+      [
+       277,
+       1476
+      ],
+      [
+       590,
+       1468
+      ],
+      [
+       590,
+       1504
+      ],
+      [
+       277,
+       1512
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "claude pasquet",
+   "note": "Claude Pasquet, 35 ans, colon au Puits. C’est sans doute le « Claude Paquet » témoin de la naissance d’Antoine en 1822.",
+   "zones": [
+    {
+     "p": [
+      [
+       330,
+       1507
+      ],
+      [
+       515,
+       1501
+      ],
+      [
+       515,
+       1537
+      ],
+      [
+       330,
+       1543
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gab",
+   "type": "parent",
+   "nom": "Deuxième témoin",
+   "lu": "gabriel Baujard",
+   "note": "Gabriel Beaujard, colon au Puits. C’est très probablement son fils, l’ancêtre de Cam. L’acte lui donne 24 ans, il en a 21, et ne dit pas sa parenté.",
+   "zones": [
+    {
+     "p": [
+      [
+       838,
+       1500
+      ],
+      [
+       1035,
+       1494
+      ],
+      [
+       1035,
+       1530
+      ],
+      [
+       838,
+       1536
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puis",
+   "type": "lieu",
+   "nom": "Le lieu du décès",
+   "lu": "en la maison situé au puis",
+   "note": "Le Puits, à Nouzerines, où la famille vit déjà en 1814.",
+   "zones": [
+    {
+     "p": [
+      [
+       425,
+       1622
+      ],
+      [
+       855,
+       1608
+      ],
+      [
+       855,
+       1644
+      ],
+      [
+       425,
+       1658
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       280,
+       1340
+      ],
+      [
+       485,
+       1334
+      ],
+      [
+       485,
+       1370
+      ],
+      [
+       280,
+       1376
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent seize, le ",
+   {
+    "p": "date",
+    "t": "dix sept"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "mai"
+   },
+   ", à dix heure du matin, par-devant Nous, ",
+   {
+    "p": "maire",
+    "t": "jean pignot maire"
+   },
+   " fesant les fonctions d’Officier de l’Etat civil de la commune de ",
+   {
+    "p": "nouz",
+    "t": "nouzerines"
+   },
+   ", canton de Boussac, département de la Creuse, sont comparus"
+  ],
+  [
+   {
+    "p": "fils",
+    "t": "Etienne Baujard"
+   },
+   " âgés de trente trois ans collon demeurant ",
+   {
+    "p": "puis",
+    "t": "au lieux du puis"
+   },
+   " de cette commune de nouzerines ",
+   {
+    "p": "fils",
+    "t": "fils aux deffunt"
+   }
+  ],
+  [
+   "lesquels nous ont déclaré que, ",
+   {
+    "p": "mort",
+    "t": "le seize"
+   },
+   " de ce mois, à ",
+   {
+    "p": "mort",
+    "t": "neuf heure du matin"
+   },
+   " est decédé ",
+   {
+    "p": "etienne",
+    "t": "Etienne Baujard"
+   },
+   " agés ",
+   {
+    "p": "age",
+    "t": "d’auviront soixante ans"
+   },
+   " ; et les dittes déclarations faites en presence de ",
+   {
+    "p": "t1",
+    "t": "claude pasquet"
+   },
+   " âgés de trente cinq ans et ",
+   {
+    "p": "gab",
+    "t": "gabriel Baujard"
+   },
+   " âgé de vingt quatre ans tout les deux collon demeurant aux susdit lieux du puis de cette commune de nouzerines"
+  ],
+  [
+   "est décédé ",
+   {
+    "p": "puis",
+    "t": "en la maison situé au puis"
+   }
+  ],
+  [
+   "et les déclarans, après que lecture leur a été faite du présent Acte, ont déclaré ne savoir signés."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Pignot maire"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 17 mai 1816"
+  },
+  ", à dix heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "Jean Pignot"
+  },
+  ", maire de ",
+  {
+   "p": "nouz",
+   "t": "Nouzerines"
+  },
+  ", ",
+  {
+   "p": "fils",
+   "t": "Étienne Beaujard"
+  },
+  ", 33 ans, colon au Puits, a déclaré que son père, ",
+  {
+   "p": "etienne",
+   "t": "Étienne Beaujard"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "âgé d’environ 60 ans"
+  },
+  ", est mort ",
+  {
+   "p": "mort",
+   "t": "la veille à neuf heures du matin"
+  },
+  " ",
+  {
+   "p": "puis",
+   "t": "dans la maison du Puits"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Claude Pasquet"
+  },
+  ", 35 ans, et ",
+  {
+   "p": "gab",
+   "t": "Gabriel Beaujard"
+  },
+  ", 24 ans, colons au même lieu. Ils ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Étienne Beaujard meurt au Puits le 16 mai 1816. Il a un fils, lui aussi prénommé Étienne."
+  },
+  {
+   "statut": "Manque",
+   "texte": "L’acte ne nomme ni ses parents ni sa femme. Le lieu et la famille présente permettent de le reconnaître."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

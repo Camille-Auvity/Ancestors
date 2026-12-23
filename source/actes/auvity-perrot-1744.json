@@ -1,0 +1,757 @@
+{
+ "titre": "Mariage de Pierre Auvity et Jeanne Perrot",
+ "date": "4 février 1744",
+ "lieu": "Culan (Cher)",
+ "cadre": [
+  1285,
+  540,
+  2130,
+  1600
+ ],
+ "resume": "Veuf de Gilberte Joanny, Pierre épouse Jeanne Perrot, domestique à Sidiailles. Sa mère vit à Préveranges : c’est sans doute par elle que les Auvity y arrivent.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Psse",
+   "Abréviation de paroisse."
+  ],
+  [
+   "Dud., lesd., susd.",
+   "Du dit, les dites, sus-dites."
+  ]
+ ],
+ "source": "Registre de Culan (Cher), 1728-1750. Photo du registre de la commune, publiée par des bénévoles.",
+ "personne": 1,
+ "image": "images/auvity-perrot-1744.jpg",
+ "largeur": 2310,
+ "hauteur": 1732,
+ "numeros": true,
+ "lien": "http://18083.free.fr/1728-1750/1744/0203elp.jpg",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "doute",
+   "nom": "La date",
+   "lu": "ce [quatrieme] fevrier mil sept cens quarente",
+   "note": "Le 4 février 1744. Le jour ressemble à « quatorieme » et le vicaire oublie « quatre » dans l’année. Mais l’acte du dessus est du 3 février 1744, et le 4 est un mardi, jour habituel des mariages.",
+   "zones": [
+    {
+     "p": [
+      [
+       1490,
+       560
+      ],
+      [
+       2025,
+       617
+      ],
+      [
+       2025,
+       650
+      ],
+      [
+       1490,
+       593
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "pierre auvyté Laboureur",
+   "note": "Pierre Auvity, laboureur. Son nom est écrit « auvyté ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1984,
+       652
+      ],
+      [
+       2117,
+       662
+      ],
+      [
+       2117,
+       695
+      ],
+      [
+       1984,
+       685
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1314,
+       636
+      ],
+      [
+       1439,
+       638
+      ],
+      [
+       1439,
+       671
+      ],
+      [
+       1314,
+       669
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veuf",
+   "type": "parent",
+   "nom": "Sa première femme",
+   "lu": "veuf de defunte gilberte joani",
+   "note": "Gilberte Joanny, épousée en 1734.",
+   "zones": [
+    {
+     "p": [
+      [
+       1443,
+       639
+      ],
+      [
+       1827,
+       675
+      ],
+      [
+       1827,
+       708
+      ],
+      [
+       1443,
+       672
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "jeanne peraux domestique",
+   "note": "Jeanne Perrot. Le vicaire écrit « peraux », les actes suivants « Perrot » ou « Peyrot ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1383,
+       677
+      ],
+      [
+       1725,
+       705
+      ],
+      [
+       1725,
+       738
+      ],
+      [
+       1383,
+       710
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sidi",
+   "type": "lieu",
+   "nom": "Où elle travaille",
+   "lu": "dans la psse de Sidialles",
+   "note": "Sidiailles, près de Culan.",
+   "zones": [
+    {
+     "p": [
+      [
+       1730,
+       703
+      ],
+      [
+       2037,
+       726
+      ],
+      [
+       2037,
+       759
+      ],
+      [
+       1730,
+       736
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "feu gilbert peraux vivant laboureur",
+   "note": "Gilbert Perrot, laboureur, déjà mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       1397,
+       721
+      ],
+      [
+       1873,
+       751
+      ],
+      [
+       1873,
+       784
+      ],
+      [
+       1397,
+       754
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "doute",
+   "nom": "La mère de la mariée",
+   "lu": "d’etiennette [… ?]",
+   "note": "Étiennette. Son nom de famille ne se lit pas bien.",
+   "zones": [
+    {
+     "p": [
+      [
+       1928,
+       756
+      ],
+      [
+       2104,
+       767
+      ],
+      [
+       2104,
+       800
+      ],
+      [
+       1928,
+       789
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "Où vit la mère",
+   "lu": "habitante dans la psse de preverange",
+   "note": "Préveranges, où la famille Auvity vivra ensuite.",
+   "zones": [
+    {
+     "p": [
+      [
+       1309,
+       767
+      ],
+      [
+       1863,
+       791
+      ],
+      [
+       1863,
+       824
+      ],
+      [
+       1309,
+       800
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gil",
+   "type": "temoin",
+   "nom": "Le frère du marié",
+   "lu": "gilbert auvity laboureur frere dud. epoux",
+   "note": "Gilbert Auvity, un autre fils de Gilbert.",
+   "zones": [
+    {
+     "p": [
+      [
+       1566,
+       1242
+      ],
+      [
+       2048,
+       1250
+      ],
+      [
+       2048,
+       1283
+      ],
+      [
+       1566,
+       1275
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sil",
+   "type": "temoin",
+   "nom": "L’autre frère du marié",
+   "lu": "Silvain auvity aussi son frere",
+   "note": "Silvain Auvity, marié le même jour que Pierre en 1734.",
+   "zones": [
+    {
+     "p": [
+      [
+       1337,
+       1278
+      ],
+      [
+       1706,
+       1286
+      ],
+      [
+       1706,
+       1319
+      ],
+      [
+       1337,
+       1311
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sac",
+   "type": "temoin",
+   "nom": "Un témoin qui signe",
+   "lu": "leonard sacro boulenger",
+   "note": "Léonard Sacrot, boulanger.",
+   "zones": [
+    {
+     "p": [
+      [
+       1882,
+       1285
+      ],
+      [
+       2034,
+       1285
+      ],
+      [
+       2034,
+       1318
+      ],
+      [
+       1882,
+       1318
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1300,
+       1318
+      ],
+      [
+       1411,
+       1321
+      ],
+      [
+       1411,
+       1354
+      ],
+      [
+       1300,
+       1351
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "Le frère et le cousin de la mariée",
+   "lu": "martin peraux son frere laboureur, pierre peraux Cousin germain",
+   "note": "Martin et Pierre Perrot.",
+   "zones": [
+    {
+     "p": [
+      [
+       1300,
+       1361
+      ],
+      [
+       1748,
+       1366
+      ],
+      [
+       1748,
+       1399
+      ],
+      [
+       1300,
+       1394
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1794,
+       1366
+      ],
+      [
+       2048,
+       1366
+      ],
+      [
+       2048,
+       1399
+      ],
+      [
+       1794,
+       1399
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1305,
+       1393
+      ],
+      [
+       1416,
+       1397
+      ],
+      [
+       1416,
+       1430
+      ],
+      [
+       1305,
+       1426
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vic",
+   "type": "temoin",
+   "nom": "Le vicaire",
+   "lu": "Gandilhon vic.",
+   "note": "Gandilhon, vicaire de Culan.",
+   "zones": [
+    {
+     "p": [
+      [
+       1480,
+       1535
+      ],
+      [
+       1776,
+       1513
+      ],
+      [
+       1776,
+       1546
+      ],
+      [
+       1480,
+       1568
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "aujourd’hui ",
+   {
+    "p": "date",
+    "t": "ce [quatrieme ?] fevrier mil sept cens quarente"
+   },
+   " après les"
+  ],
+  [
+   "fiancailles et publications du futur mariage d’entre ",
+   {
+    "p": "pierre",
+    "t": "pierre auvyté"
+   }
+  ],
+  [
+   {
+    "p": "pierre",
+    "t": "Laboureur"
+   },
+   " ",
+   {
+    "p": "veuf",
+    "t": "veuf de defunte gilberte joani"
+   },
+   " d’une part de cette psse"
+  ],
+  [
+   "avec ",
+   {
+    "p": "jeanne",
+    "t": "jeanne peraux domestique"
+   },
+   " ",
+   {
+    "p": "sidi",
+    "t": "dans la psse de Sidialles"
+   },
+   " fille"
+  ],
+  [
+   "de ",
+   {
+    "p": "pma",
+    "t": "feu gilbert peraux vivant laboureur"
+   },
+   ", et ",
+   {
+    "p": "mma",
+    "t": "d’etiennette [… ?]"
+   }
+  ],
+  [
+   {
+    "p": "prev",
+    "t": "habitante dans la psse de preverange"
+   },
+   ". je soussigné vicaire"
+  ],
+  [
+   "de cette psse vu le congé des trois bans faits dans la psse"
+  ],
+  [
+   "de Sidialle en datte du quatrieme du present mois et an cy dessus"
+  ],
+  [
+   "signé […] desservant de Sidialle vu aussi le certificat des"
+  ],
+  [
+   "publications des trois bans faites dans la psse de preverange"
+  ],
+  [
+   "En datte du trois fevrier de la presente signé […] Curé de preve-"
+  ],
+  [
+   "range. ne s’etant trouvé aucune opposition ny ne connoissent"
+  ],
+  [
+   "pas aucun empechement canonique ny civil aud. futur mariage"
+  ],
+  [
+   "ai receu les susd. parties a la benediction nuptiale que je leur ai [accordé]"
+  ],
+  [
+   "apres que lesd. parties se sont eu donnés leur mutuel consentement"
+  ],
+  [
+   "de mariage selon la forme prescrite par l’eglise et le reglement de ce"
+  ],
+  [
+   "diocese en presence de ",
+   {
+    "p": "gil",
+    "t": "gilbert auvity laboureur frere dud. epoux"
+   }
+  ],
+  [
+   "de ",
+   {
+    "p": "sil",
+    "t": "Silvain auvity aussi son frere"
+   },
+   " laboureur. de ",
+   {
+    "p": "sac",
+    "t": "leonard sacro"
+   }
+  ],
+  [
+   {
+    "p": "sac",
+    "t": "boulenger"
+   },
+   " soussigné de la part de jeanne peraux en presence de"
+  ],
+  [
+   {
+    "p": "mar",
+    "t": "martin peraux son frere laboureur"
+   },
+   ". de ",
+   {
+    "p": "mar",
+    "t": "pierre peraux Cousin"
+   }
+  ],
+  [
+   {
+    "p": "mar",
+    "t": "germain"
+   },
+   " et plusieurs autres parens et amis qui ont declaré ne"
+  ],
+  [
+   "scavoir signer. sauf led. leonard sacro qui a signé avec moy"
+  ],
+  [
+   "de ce enquis."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "vic",
+   "t": "Gandilhon vic."
+  },
+  " — ",
+  {
+   "p": "sac",
+   "t": "Sacrot"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 4 février 1744"
+  },
+  ", le vicaire de Culan a marié ",
+  {
+   "p": "pierre",
+   "t": "Pierre Auvity, laboureur"
+  },
+  ", ",
+  {
+   "p": "veuf",
+   "t": "veuf de Gilberte Joanny"
+  },
+  ", et ",
+  {
+   "p": "jeanne",
+   "t": "Jeanne Perrot, domestique"
+  },
+  " ",
+  {
+   "p": "sidi",
+   "t": "à Sidiailles"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "feu Gilbert Perrot, laboureur"
+  },
+  ", et ",
+  {
+   "p": "mma",
+   "t": "d’Étiennette"
+  },
+  ", ",
+  {
+   "p": "prev",
+   "t": "qui vit à Préveranges"
+  },
+  ". Présents : ",
+  {
+   "p": "gil",
+   "t": "Gilbert Auvity"
+  },
+  " et ",
+  {
+   "p": "sil",
+   "t": "Silvain Auvity"
+  },
+  ", frères de l’époux, ",
+  {
+   "p": "sac",
+   "t": "Léonard Sacrot, boulanger"
+  },
+  ", ",
+  {
+   "p": "mar",
+   "t": "Martin Perrot, frère de l’épouse, et Pierre Perrot, son cousin germain"
+  },
+  ". ",
+  {
+   "p": "vic",
+   "t": "Gandilhon, vicaire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "C’est le Pierre du mariage de 1734 : l’acte nomme Gilberte Joanny, et son frère Silvain est là."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Jeanne est la fille de Gilbert Perrot et d’Étiennette."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

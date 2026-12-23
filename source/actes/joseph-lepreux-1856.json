@@ -1,0 +1,927 @@
+{
+ "titre": "Naissance de Joseph Théodore Lepreux",
+ "date": "28 décembre 1856",
+ "lieu": "Lucy-le-Bocage (Aisne)",
+ "cadre": [
+  0,
+  0,
+  2372,
+  1710
+ ],
+ "resume": "Ses parents habitent La Ferté-sous-Jouarre, où Firmin est domestique, mais Joseph naît à Lucy, chez ses grands-parents maternels. C’est son grand-père, le maçon Joseph Protais, qui le déclare et lui donne son prénom.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Cousin issu de germain",
+   "Enfant d’un cousin germain."
+  ],
+  [
+   "Domestique",
+   "Ouvrier logé chez son patron, souvent dans une ferme."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/joseph-lepreux-1856.jpg",
+ "largeur": 2372,
+ "hauteur": 1710,
+ "numeros": true,
+ "lien": "",
+ "aide": "La fin de l’acte est sur la page suivante. Les deux pages sont réunies ici sur une seule image.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "le vingt huitième jour du mois de décembre, à midi",
+   "note": "Le 28 décembre 1856. L’enfant est né le matin même, à cinq heures.",
+   "zones": [
+    {
+     "p": [
+      [
+       968,
+       755
+      ],
+      [
+       1149,
+       762
+      ],
+      [
+       1149,
+       808
+      ],
+      [
+       968,
+       801
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       314,
+       786
+      ],
+      [
+       982,
+       796
+      ],
+      [
+       982,
+       842
+      ],
+      [
+       314,
+       832
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       800,
+       1126
+      ],
+      [
+       1134,
+       1128
+      ],
+      [
+       1134,
+       1174
+      ],
+      [
+       800,
+       1172
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       439,
+       1171
+      ],
+      [
+       620,
+       1171
+      ],
+      [
+       620,
+       1217
+      ],
+      [
+       439,
+       1217
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joseph",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Lepreux Joseph Théodor",
+   "note": "Joseph, l’ancêtre de Cam. Dans cet acte, Théodore s’écrit sans e.",
+   "zones": [
+    {
+     "p": [
+      [
+       10,
+       809
+      ],
+      [
+       311,
+       821
+      ],
+      [
+       311,
+       867
+      ],
+      [
+       10,
+       855
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       23,
+       859
+      ],
+      [
+       177,
+       859
+      ],
+      [
+       177,
+       905
+      ],
+      [
+       23,
+       905
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       385,
+       1418
+      ],
+      [
+       645,
+       1418
+      ],
+      [
+       645,
+       1464
+      ],
+      [
+       385,
+       1464
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jp",
+   "type": "parent",
+   "nom": "Le grand-père",
+   "lu": "Joseph Protais Lepreux, âgé de cinquante ans, maçon",
+   "note": "Le père de Zoé. Il signe avec les mêmes lettres détachées qu’en 1852.",
+   "zones": [
+    {
+     "p": [
+      [
+       321,
+       1003
+      ],
+      [
+       1102,
+       1006
+      ],
+      [
+       1102,
+       1052
+      ],
+      [
+       321,
+       1049
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       321,
+       1047
+      ],
+      [
+       461,
+       1047
+      ],
+      [
+       461,
+       1093
+      ],
+      [
+       321,
+       1093
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       464,
+       1336
+      ],
+      [
+       1090,
+       1333
+      ],
+      [
+       1090,
+       1379
+      ],
+      [
+       464,
+       1382
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1571,
+       307
+      ],
+      [
+       1766,
+       307
+      ],
+      [
+       1766,
+       353
+      ],
+      [
+       1571,
+       353
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firmin",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "firmin Théodor Lepreux, vingt-six ans, domestique",
+   "note": "Firmin n’est pas là pour déclarer son fils : l’acte ne dit pas pourquoi.",
+   "zones": [
+    {
+     "p": [
+      [
+       686,
+       1169
+      ],
+      [
+       1134,
+       1169
+      ],
+      [
+       1134,
+       1215
+      ],
+      [
+       686,
+       1215
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       394,
+       1210
+      ],
+      [
+       898,
+       1210
+      ],
+      [
+       898,
+       1256
+      ],
+      [
+       394,
+       1256
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zoe",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "félicité Zoé Lepreux, âgée de vingt trois ans",
+   "note": "Zoé, 23 ans, revenue chez ses parents pour la naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       1024,
+       1209
+      ],
+      [
+       1143,
+       1209
+      ],
+      [
+       1143,
+       1255
+      ],
+      [
+       1024,
+       1255
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       394,
+       1251
+      ],
+      [
+       921,
+       1251
+      ],
+      [
+       921,
+       1297
+      ],
+      [
+       394,
+       1297
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       321,
+       1251
+      ],
+      [
+       377,
+       1251
+      ],
+      [
+       377,
+       1297
+      ],
+      [
+       321,
+       1297
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ferte",
+   "type": "lieu",
+   "nom": "Où ils vivent",
+   "lu": "domiciliés tous deux à la ferté sous Jouarre",
+   "note": "La Ferté-sous-Jouarre, en Seine-et-Marne, à une vingtaine de kilomètres.",
+   "zones": [
+    {
+     "p": [
+      [
+       958,
+       1251
+      ],
+      [
+       1111,
+       1251
+      ],
+      [
+       1111,
+       1297
+      ],
+      [
+       958,
+       1297
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       391,
+       1291
+      ],
+      [
+       875,
+       1291
+      ],
+      [
+       875,
+       1337
+      ],
+      [
+       391,
+       1337
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lucy",
+   "type": "lieu",
+   "nom": "Où il naît",
+   "lu": "la Commune de Lucy-le-Bocage",
+   "note": "Le village de sa mère.",
+   "zones": [
+    {
+     "p": [
+      [
+       608,
+       876
+      ],
+      [
+       1119,
+       881
+      ],
+      [
+       1119,
+       927
+      ],
+      [
+       608,
+       922
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Etienne Laurent Leclert, grand-oncle maternel ; Louis Laurent Leclert, cousin",
+   "note": "La famille de sa grand-mère. Étienne était déjà témoin au mariage de 1852 ; Louis Laurent le sera encore en 1882 et en 1884.",
+   "zones": [
+    {
+     "p": [
+      [
+       595,
+       1459
+      ],
+      [
+       1024,
+       1459
+      ],
+      [
+       1024,
+       1505
+      ],
+      [
+       595,
+       1505
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       417,
+       1546
+      ],
+      [
+       713,
+       1546
+      ],
+      [
+       713,
+       1592
+      ],
+      [
+       417,
+       1592
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1674,
+       134
+      ],
+      [
+       2357,
+       159
+      ],
+      [
+       2357,
+       205
+      ],
+      [
+       1674,
+       180
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1739,
+       174
+      ],
+      [
+       2169,
+       192
+      ],
+      [
+       2169,
+       238
+      ],
+      [
+       1739,
+       220
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1814,
+       307
+      ],
+      [
+       1929,
+       307
+      ],
+      [
+       1929,
+       353
+      ],
+      [
+       1814,
+       353
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1589,
+       357
+      ],
+      [
+       1711,
+       354
+      ],
+      [
+       1711,
+       400
+      ],
+      [
+       1589,
+       403
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Louis Alexandre Grare, maire",
+   "note": "Le même maire qu’au mariage de ses parents.",
+   "zones": [
+    {
+     "p": [
+      [
+       417,
+       826
+      ],
+      [
+       885,
+       834
+      ],
+      [
+       885,
+       880
+      ],
+      [
+       417,
+       872
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2022,
+       324
+      ],
+      [
+       2157,
+       324
+      ],
+      [
+       2157,
+       370
+      ],
+      [
+       2022,
+       370
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent cinquante-six, ",
+   {
+    "p": "date",
+    "t": "le vingt-hui-"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "tième jour du mois de décembre, à midi"
+   },
+   ", pardevant"
+  ],
+  [
+   "nous ",
+   {
+    "p": "maire",
+    "t": "Louis Alexandre Grare, maire"
+   },
+   " et officier de"
+  ],
+  [
+   "l’état civil de ",
+   {
+    "p": "lucy",
+    "t": "la Commune de Lucy-le-Bocage"
+   },
+   ","
+  ],
+  [
+   "canton de Charly, arrondissement de Château"
+  ],
+  [
+   "Thierry, département de l’Aisne, a comparu"
+  ],
+  [
+   {
+    "p": "jp",
+    "t": "Joseph Protais Lepreux, âgé de cinquante ans"
+   },
+   ","
+  ],
+  [
+   {
+    "p": "jp",
+    "t": "maçon"
+   },
+   ", demeurant en cette commune, lequel"
+  ],
+  [
+   "nous a présenté un enfant du sexe masculin,"
+  ],
+  [
+   "né audit Lucy-le-Bocage, ",
+   {
+    "p": "date",
+    "t": "aujourd’hui à cinq"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "heures du matin"
+   },
+   ", de ",
+   {
+    "p": "firmin",
+    "t": "firmin Théodor Lepreux,"
+   }
+  ],
+  [
+   {
+    "p": "firmin",
+    "t": "âgé de vingt-six ans, domestique"
+   },
+   " et de ",
+   {
+    "p": "zoe",
+    "t": "félicité"
+   }
+  ],
+  [
+   {
+    "p": "zoe",
+    "t": "Zoé Lepreux, âgée de vingt-trois ans"
+   },
+   ", ",
+   {
+    "p": "ferte",
+    "t": "domiciliés"
+   }
+  ],
+  [
+   {
+    "p": "ferte",
+    "t": "tous deux à la ferté sous Jouarre"
+   },
+   ", en la demeure"
+  ],
+  [
+   "du sieur ",
+   {
+    "p": "jp",
+    "t": "Joseph Protais Lepreux susnommé"
+   },
+   ","
+  ],
+  [
+   "auquel enfant il a été donné les prénoms"
+  ],
+  [
+   "de ",
+   {
+    "p": "joseph",
+    "t": "Joseph Théodor"
+   },
+   ". Le présent acte a été rédigé"
+  ],
+  [
+   "en présence de ",
+   {
+    "p": "tem",
+    "t": "Etienne Laurent Leclert"
+   },
+   ", âgé"
+  ],
+  [
+   "de cinquante six ans, manouvrier et de"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Louis Laurent Leclert"
+   },
+   ", âgé de vingt-quatre"
+  ],
+  [
+   "ans, domestique, domiciliés tous deux à Lucy-le-"
+  ],
+  [
+   "Bocage, le premier, ",
+   {
+    "p": "tem",
+    "t": "grand-oncle maternel de l’enfant"
+   }
+  ],
+  [
+   "et le second, ",
+   {
+    "p": "tem",
+    "t": "cousin issu de germain"
+   },
+   " dudit enfant"
+  ],
+  [
+   "et ont les témoins et le comparant signé avec"
+  ],
+  [
+   "nous le présent acte après lecture faite."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "jp",
+   "t": "Lepreux"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Leclert — Leclert"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Grare"
+  },
+  ". Dans la marge : N° 16, Naissance de ",
+  {
+   "p": "joseph",
+   "t": "Lepreux Joseph Théodor"
+  },
+  ", enfant légitime"
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 28 décembre 1856 à midi"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Grare, maire"
+  },
+  " de ",
+  {
+   "p": "lucy",
+   "t": "Lucy-le-Bocage"
+  },
+  ", ",
+  {
+   "p": "jp",
+   "t": "Joseph Protais Lepreux, maçon, 50 ans"
+  },
+  ", a présenté un garçon né chez lui ",
+  {
+   "p": "date",
+   "t": "à cinq heures du matin"
+  },
+  ", fils de ",
+  {
+   "p": "firmin",
+   "t": "Firmin Théodore Lepreux, 26 ans, domestique"
+  },
+  ", et de ",
+  {
+   "p": "zoe",
+   "t": "Félicité Zoé Lepreux, 23 ans"
+  },
+  ", qui ",
+  {
+   "p": "ferte",
+   "t": "habitent La Ferté-sous-Jouarre"
+  },
+  ". Il s’appelle ",
+  {
+   "p": "joseph",
+   "t": "Joseph Théodore"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Étienne Laurent Leclert, son grand-oncle, et Louis Laurent Leclert, un cousin"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Joseph est le fils de Firmin et de Zoé Lepreux, mariés quatre ans plus tôt."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

@@ -1,0 +1,792 @@
+{
+ "titre": "Mariage de Michel Floquet et Anne Françoise Chaumillat",
+ "date": "5 octobre 1802",
+ "lieu": "Boussac-Bourg (Creuse)",
+ "cadre": [
+  125,
+  60,
+  1125,
+  1385
+ ],
+ "resume": "La date est celle du calendrier révolutionnaire : 13 vendémiaire an XI. Michel a 27 ans et ses parents sont morts. Anne Françoise, 32 ans, est veuve.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Vendémiaire",
+   "Premier mois du calendrier révolutionnaire, de fin septembre à fin octobre."
+  ],
+  [
+   "Laboureur",
+   "Paysan qui possède au moins une charrue et des bêtes pour la tirer."
+  ],
+  [
+   "Contractant",
+   "Le marié ou la mariée."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Boussac-Bourg, 4E38/5 (an XI-1812), vue 103.",
+ "personne": 2,
+ "image": "images/floquet-chaumillat-1802.jpg",
+ "largeur": 2221,
+ "hauteur": 1611,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b365bf9bc85f/5b365bf9e2dc1.fiche=arko_fiche_6081881540458.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Mardi treizieme jour du mois de vendemiaire l’an onze",
+   "note": "Le 13 vendémiaire an XI, soit le mardi 5 octobre 1802.",
+   "zones": [
+    {
+     "p": [
+      [
+       333,
+       73
+      ],
+      [
+       860,
+       69
+      ],
+      [
+       860,
+       101
+      ],
+      [
+       333,
+       105
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "michel",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Michel floquet",
+   "note": "Michel Floquet, 27 ans, laboureur.",
+   "zones": [
+    {
+     "p": [
+      [
+       510,
+       122
+      ],
+      [
+       667,
+       119
+      ],
+      [
+       667,
+       151
+      ],
+      [
+       510,
+       154
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       143,
+       134
+      ],
+      [
+       302,
+       122
+      ],
+      [
+       302,
+       154
+      ],
+      [
+       143,
+       166
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clug",
+   "type": "lieu",
+   "nom": "Le lieu de naissance du marié",
+   "lu": "clugnat",
+   "note": "Clugnat, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       589,
+       146
+      ],
+      [
+       655,
+       146
+      ],
+      [
+       655,
+       178
+      ],
+      [
+       589,
+       178
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "La naissance du marié",
+   "lu": "Dix juillet an mil Sept Cent soixante et quinse",
+   "note": "Le 10 juillet 1775. C’est exactement la date de son acte de baptême à Clugnat.",
+   "zones": [
+    {
+     "p": [
+      [
+       667,
+       168
+      ],
+      [
+       712,
+       168
+      ],
+      [
+       712,
+       200
+      ],
+      [
+       667,
+       200
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       922,
+       166
+      ],
+      [
+       992,
+       164
+      ],
+      [
+       992,
+       196
+      ],
+      [
+       922,
+       198
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       532,
+       194
+      ],
+      [
+       782,
+       194
+      ],
+      [
+       782,
+       226
+      ],
+      [
+       532,
+       226
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sug",
+   "type": "doute",
+   "nom": "Le domicile",
+   "lu": "sugeres",
+   "note": "Le village où vivent les deux mariés. Le nom n’est pas lu avec certitude.",
+   "zones": [
+    {
+     "p": [
+      [
+       636,
+       216
+      ],
+      [
+       712,
+       214
+      ],
+      [
+       712,
+       246
+      ],
+      [
+       636,
+       248
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "defunt francois floquet",
+   "note": "François Floquet, déjà mort en 1802.",
+   "zones": [
+    {
+     "p": [
+      [
+       740,
+       237
+      ],
+      [
+       922,
+       235
+      ],
+      [
+       922,
+       267
+      ],
+      [
+       740,
+       269
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "defunte Gilberte savignat",
+   "note": "Gilberte Savignat, morte elle aussi.",
+   "zones": [
+    {
+     "p": [
+      [
+       755,
+       281
+      ],
+      [
+       945,
+       280
+      ],
+      [
+       945,
+       312
+      ],
+      [
+       755,
+       313
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "anne francoise chaumillot",
+   "note": "Anne Françoise Chaumillat, 32 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       376,
+       318
+      ],
+      [
+       591,
+       315
+      ],
+      [
+       591,
+       347
+      ],
+      [
+       376,
+       350
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       136,
+       166
+      ],
+      [
+       292,
+       166
+      ],
+      [
+       292,
+       250
+      ],
+      [
+       136,
+       250
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bux",
+   "type": "lieu",
+   "nom": "Le lieu de naissance de la mariée",
+   "lu": "a Buxieres",
+   "note": "Le témoin Antoine Chaumillat, son cousin, est de « Buxieres St georges » : il s’agit sans doute de Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       926,
+       320
+      ],
+      [
+       1018,
+       322
+      ],
+      [
+       1018,
+       354
+      ],
+      [
+       926,
+       352
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veuve",
+   "type": "parent",
+   "nom": "Son premier mari",
+   "lu": "veuve d’andré cholin",
+   "note": "Elle est veuve d’André Cholin. Ses parents ne sont pas nommés.",
+   "zones": [
+    {
+     "p": [
+      [
+       667,
+       427
+      ],
+      [
+       848,
+       425
+      ],
+      [
+       848,
+       457
+      ],
+      [
+       667,
+       459
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Léonard floquet",
+   "note": "Léonard Floquet, frère du marié, laboureur à Bussière-Saint-Georges, 32 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       456,
+       837
+      ],
+      [
+       582,
+       837
+      ],
+      [
+       582,
+       869
+      ],
+      [
+       456,
+       869
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "jean Baptiste violard",
+   "note": "Jean Baptiste Violard, cousin du marié, 40 ans. Le seul des quatre à signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       358,
+       931
+      ],
+      [
+       538,
+       929
+      ],
+      [
+       538,
+       961
+      ],
+      [
+       358,
+       963
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       774,
+       1320
+      ],
+      [
+       866,
+       1320
+      ],
+      [
+       866,
+       1354
+      ],
+      [
+       774,
+       1354
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "temoin",
+   "nom": "Troisième témoin",
+   "lu": "Gabriel cholin",
+   "note": "Gabriel Cholin, 34 ans, beau-frère de la mariée. Il porte le nom du premier mari.",
+   "zones": [
+    {
+     "p": [
+      [
+       360,
+       1017
+      ],
+      [
+       472,
+       1013
+      ],
+      [
+       472,
+       1045
+      ],
+      [
+       360,
+       1049
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "temoin",
+   "nom": "Quatrième témoin",
+   "lu": "antoine chaumillat",
+   "note": "Antoine Chaumillat, 34 ans, cousin germain de la mariée.",
+   "zones": [
+    {
+     "p": [
+      [
+       378,
+       1117
+      ],
+      [
+       540,
+       1114
+      ],
+      [
+       540,
+       1146
+      ],
+      [
+       378,
+       1149
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jean claude Parrot",
+   "note": "Jean Claude Parrot, maire de Boussac-Bourg.",
+   "zones": [
+    {
+     "p": [
+      [
+       461,
+       1215
+      ],
+      [
+       634,
+       1212
+      ],
+      [
+       634,
+       1244
+      ],
+      [
+       461,
+       1247
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       440,
+       1320
+      ],
+      [
+       690,
+       1320
+      ],
+      [
+       690,
+       1382
+      ],
+      [
+       440,
+       1382
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb",
+   "type": "lieu",
+   "nom": "La commune du mariage",
+   "lu": "Boussac-Bourg",
+   "note": "Boussac-Bourg.",
+   "zones": [
+    {
+     "p": [
+      [
+       770,
+       1214
+      ],
+      [
+       904,
+       1214
+      ],
+      [
+       904,
+       1246
+      ],
+      [
+       770,
+       1246
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Du ",
+   {
+    "p": "date",
+    "t": "Mardi treizieme jour du mois de vendemiaire l’an onze"
+   },
+   " de la République française :"
+  ],
+  [
+   "Acte de mariage de ",
+   {
+    "p": "michel",
+    "t": "Michel floquet"
+   },
+   " âgé de Vingt Sept ans, né à ",
+   {
+    "p": "clug",
+    "t": "clugnat"
+   },
+   " département de la creuse le ",
+   {
+    "p": "ne",
+    "t": "Dix du mois de juillet an mil Sept Cent soixante et quinse"
+   },
+   ", profession de laboureur, demeurant à ",
+   {
+    "p": "sug",
+    "t": "[sugeres ?]"
+   },
+   " département de la creuse"
+  ],
+  [
+   "fils majeur de ",
+   {
+    "p": "pere",
+    "t": "defunt francois floquet"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "defunte Gilberte savignat"
+   }
+  ],
+  [
+   "Et de ",
+   {
+    "p": "anne",
+    "t": "anne francoise chaumillot"
+   },
+   " âgée de trente deux ans, née ",
+   {
+    "p": "bux",
+    "t": "a Buxieres"
+   },
+   " département de la creuse (…) ",
+   {
+    "p": "veuve",
+    "t": "veuve d’andré cholin"
+   },
+   "."
+  ],
+  [
+   "(…) En présence de ",
+   {
+    "p": "t1",
+    "t": "Léonard floquet"
+   },
+   " frere du contractant, demeurant à Buxieres St georges, profession de Laboureur, âgé de trente deux ans"
+  ],
+  [
+   "De ",
+   {
+    "p": "t2",
+    "t": "jean Baptiste violard"
+   },
+   " Cousin du contractant, demeurant à clugnat, âgé de quarante ans"
+  ],
+  [
+   "De ",
+   {
+    "p": "t3",
+    "t": "Gabriel cholin"
+   },
+   " Beaufrere de la contractante, profession de Laboureur, âgé de trente quatre ans"
+  ],
+  [
+   "Et de ",
+   {
+    "p": "t4",
+    "t": "antoine chaumillat"
+   },
+   " Cousin germain de la contractante, demeurant (…) Commune de buxieres St georges, profession de Laboureur, âgé de trente quatre ans"
+  ],
+  [
+   "Après quoi, moi ",
+   {
+    "p": "maire",
+    "t": "jean claude Parrot"
+   },
+   " Maire de ",
+   {
+    "p": "bb",
+    "t": "Boussac-Bourg"
+   },
+   " (…) ai prononcé qu’au nom de la loi lesdits époux sont unis en mariage."
+  ],
+  [
+   "Et ont lesdits époux et témoins declaré ne savoir signer sauf jean Baptiste violard qui a signé avec moi."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Parrot"
+  },
+  ", ",
+  {
+   "p": "t2",
+   "t": "violard"
+  }
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Michel est le fils de François Floquet et de Gilberte Savignat, et il est né le 10 juillet 1775 à Clugnat."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Anne Françoise Chaumillat était veuve d’André Cholin."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

@@ -1,0 +1,998 @@
+{
+ "titre": "Naissance de Georges Desjardins",
+ "date": "15 avril 1886",
+ "lieu": "Celles-sur-Aisne (Aisne)",
+ "cadre": [
+  270,
+  100,
+  2720,
+  1760
+ ],
+ "resume": "Les Desjardins ont quitté Hordain, leur village depuis au moins 1739, pour la vallée de l’Aisne, près de Soissons. Georges y naît quinze ans après le mariage de ses parents. L’acte finit en haut de la page de droite.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "9bre",
+   "Novembre, le neuvième mois de l’ancien calendrier romain."
+  ],
+  [
+   "Manouvrier",
+   "Ouvrier payé à la journée."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 6,
+ "image": "images/georges-desjardins-1886.jpg",
+ "largeur": 3000,
+ "hauteur": 1972,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent quatre-vingt-six, le seizième jour du mois d’avril […] né audit Celles hier à dix heures du matin",
+   "note": "Le 15 avril 1886, à dix heures.",
+   "zones": [
+    {
+     "p": [
+      [
+       613,
+       889
+      ],
+      [
+       1443,
+       896
+      ],
+      [
+       1443,
+       940
+      ],
+      [
+       613,
+       933
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       529,
+       938
+      ],
+      [
+       1241,
+       940
+      ],
+      [
+       1241,
+       984
+      ],
+      [
+       529,
+       982
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       334,
+       1252
+      ],
+      [
+       485,
+       1247
+      ],
+      [
+       485,
+       1291
+      ],
+      [
+       334,
+       1296
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1305,
+       1411
+      ],
+      [
+       1456,
+       1413
+      ],
+      [
+       1456,
+       1457
+      ],
+      [
+       1305,
+       1455
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       532,
+       1462
+      ],
+      [
+       1416,
+       1465
+      ],
+      [
+       1416,
+       1509
+      ],
+      [
+       532,
+       1506
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "georges",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Georges",
+   "note": "Georges, l’ancêtre de Cam. L’acte de naissance de sa fille, en 1923, l’appelle Georges Gaston Louis ; ici, il n’a qu’un prénom.",
+   "zones": [
+    {
+     "p": [
+      [
+       1870,
+       210
+      ],
+      [
+       2051,
+       210
+      ],
+      [
+       2051,
+       254
+      ],
+      [
+       1870,
+       254
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       367,
+       1019
+      ],
+      [
+       505,
+       1015
+      ],
+      [
+       505,
+       1059
+      ],
+      [
+       367,
+       1063
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       337,
+       1069
+      ],
+      [
+       495,
+       1066
+      ],
+      [
+       495,
+       1110
+      ],
+      [
+       337,
+       1113
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theo",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Théophile Desjardins, âgé de quarante-trois ans, manouvrier",
+   "note": "Théophile. Il a en fait 42 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       549,
+       1252
+      ],
+      [
+       1453,
+       1259
+      ],
+      [
+       1453,
+       1303
+      ],
+      [
+       549,
+       1296
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       542,
+       1306
+      ],
+      [
+       1066,
+       1306
+      ],
+      [
+       1066,
+       1350
+      ],
+      [
+       542,
+       1350
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2102,
+       628
+      ],
+      [
+       2322,
+       628
+      ],
+      [
+       2322,
+       672
+      ],
+      [
+       2102,
+       672
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adol",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Adolphine Leblanc, âgée de trente-neuf ans, manouvrière",
+   "note": "Adolphine, 38 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1097,
+       1517
+      ],
+      [
+       1436,
+       1519
+      ],
+      [
+       1436,
+       1563
+      ],
+      [
+       1097,
+       1561
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       546,
+       1566
+      ],
+      [
+       1443,
+       1574
+      ],
+      [
+       1443,
+       1618
+      ],
+      [
+       546,
+       1610
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       562,
+       1628
+      ],
+      [
+       794,
+       1630
+      ],
+      [
+       794,
+       1674
+      ],
+      [
+       562,
+       1672
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "Celles-sur-Aisne",
+   "note": "Un village au bord de l’Aisne, tout près du front pendant la guerre de 14.",
+   "zones": [
+    {
+     "p": [
+      [
+       1107,
+       1099
+      ],
+      [
+       1470,
+       1103
+      ],
+      [
+       1470,
+       1147
+      ],
+      [
+       1107,
+       1143
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       546,
+       1356
+      ],
+      [
+       898,
+       1359
+      ],
+      [
+       898,
+       1403
+      ],
+      [
+       546,
+       1400
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "epoux",
+   "nom": "Son mariage, dans la marge",
+   "lu": "Desjardins Georges […] a contracté mariage avec Telle Marie Philomène, 13 9bre 1909",
+   "note": "Le tampon, daté du 13 novembre 1909, semble dire « dix » novembre. L’acte de mariage, lui, est du 3.",
+   "zones": [
+    {
+     "p": [
+      [
+       293,
+       1371
+      ],
+      [
+       515,
+       1370
+      ],
+      [
+       515,
+       1414
+      ],
+      [
+       293,
+       1415
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       304,
+       1398
+      ],
+      [
+       529,
+       1391
+      ],
+      [
+       529,
+       1435
+      ],
+      [
+       304,
+       1442
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       398,
+       1465
+      ],
+      [
+       475,
+       1464
+      ],
+      [
+       475,
+       1508
+      ],
+      [
+       398,
+       1509
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       290,
+       1496
+      ],
+      [
+       505,
+       1492
+      ],
+      [
+       505,
+       1536
+      ],
+      [
+       290,
+       1540
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       377,
+       1519
+      ],
+      [
+       512,
+       1517
+      ],
+      [
+       512,
+       1561
+      ],
+      [
+       377,
+       1563
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Lemoine (Gustave), épicier ; Lemoine (Emmanuel), vigneron",
+   "note": "Un épicier de 58 ans et un vigneron de 28 ans. L’acte ne dit pas s’ils sont parents.",
+   "zones": [
+    {
+     "p": [
+      [
+       2161,
+       262
+      ],
+      [
+       2583,
+       263
+      ],
+      [
+       2583,
+       307
+      ],
+      [
+       2161,
+       306
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2368,
+       314
+      ],
+      [
+       2537,
+       314
+      ],
+      [
+       2537,
+       358
+      ],
+      [
+       2368,
+       358
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1796,
+       368
+      ],
+      [
+       2332,
+       368
+      ],
+      [
+       2332,
+       412
+      ],
+      [
+       1796,
+       412
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2015,
+       419
+      ],
+      [
+       2233,
+       419
+      ],
+      [
+       2233,
+       463
+      ],
+      [
+       2015,
+       463
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1852,
+       629
+      ],
+      [
+       2003,
+       629
+      ],
+      [
+       2003,
+       673
+      ],
+      [
+       1852,
+       673
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2368,
+       630
+      ],
+      [
+       2511,
+       630
+      ],
+      [
+       2511,
+       674
+      ],
+      [
+       2368,
+       674
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Doffémont (Adolphe), maire",
+   "note": "Le maire de Celles.",
+   "zones": [
+    {
+     "p": [
+      [
+       1272,
+       992
+      ],
+      [
+       1426,
+       992
+      ],
+      [
+       1426,
+       1036
+      ],
+      [
+       1272,
+       1036
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       522,
+       1042
+      ],
+      [
+       1043,
+       1045
+      ],
+      [
+       1043,
+       1089
+      ],
+      [
+       522,
+       1086
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2256,
+       688
+      ],
+      [
+       2578,
+       682
+      ],
+      [
+       2578,
+       726
+      ],
+      [
+       2256,
+       732
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quatre-vingt-six,"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "le seizième jour du mois d’avril"
+   },
+   ", à sept"
+  ],
+  [
+   "heures du matin. Pardevant nous, ",
+   {
+    "p": "maire",
+    "t": "Doffé-"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "mont (Adolphe), maire"
+   },
+   " et officier de l’état"
+  ],
+  [
+   "civil de la commune de ",
+   {
+    "p": "lieu",
+    "t": "Celles-sur-Aisne"
+   },
+   ","
+  ],
+  [
+   "canton de Vailly, arrondissement de Soissons,"
+  ],
+  [
+   "département de l’Aisne, a comparu"
+  ],
+  [
+   {
+    "p": "theo",
+    "t": "Théophile Desjardins, âgé de quarante-"
+   }
+  ],
+  [
+   {
+    "p": "theo",
+    "t": "trois ans, manouvrier"
+   },
+   ", demeurant à"
+  ],
+  [
+   {
+    "p": "lieu",
+    "t": "Celles-sur-Aisne"
+   },
+   ", lequel nous a présenté"
+  ],
+  [
+   "un enfant du sexe masculin ",
+   {
+    "p": "date",
+    "t": "né audit"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "Celles hier à dix heures du matin"
+   },
+   ", de"
+  ],
+  [
+   "lui (déclarant) et de ",
+   {
+    "p": "adol",
+    "t": "Adolphine Le-"
+   }
+  ],
+  [
+   {
+    "p": "adol",
+    "t": "blanc, âgée de trente-neuf ans, ma-"
+   }
+  ],
+  [
+   {
+    "p": "adol",
+    "t": "nouvrière"
+   },
+   ", son épouse, en sa demeure,"
+  ],
+  [
+   "auquel enfant il a été donné le prénom"
+  ],
+  [
+   "de ",
+   {
+    "p": "georges",
+    "t": "Georges"
+   },
+   ". Le présent acte a été rédigé"
+  ],
+  [
+   "en présence de ",
+   {
+    "p": "tem",
+    "t": "Lemoine (Gustave)"
+   },
+   ", âgé"
+  ],
+  [
+   "de cinquante-huit ans, ",
+   {
+    "p": "tem",
+    "t": "épicier"
+   },
+   ", et de"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Lemoine (Emmanuel)"
+   },
+   ", âgé de vingt-"
+  ],
+  [
+   "huit ans, ",
+   {
+    "p": "tem",
+    "t": "vigneron"
+   },
+   ", tous deux domici-"
+  ],
+  [
+   "liés à Celles-sur-Aisne ; et ont, les témoins"
+  ],
+  [
+   "et le comparant, signé avec nous le"
+  ],
+  [
+   "présent acte, après lecture faite."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Lemoine"
+  },
+  " — ",
+  {
+   "p": "theo",
+   "t": "Desjardins"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Lemoine"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Doffémont"
+  },
+  ". Dans la marge : N° 9, Naissance de ",
+  {
+   "p": "georges",
+   "t": "Desjardins (Georges)"
+  },
+  ", enfant légitime, ",
+  {
+   "p": "date",
+   "t": "15 avril"
+  },
+  ". Tampon : ",
+  {
+   "p": "mar",
+   "t": "Celles-sur-Aisne, Desjardins Georges"
+  },
+  " […] a contracté mariage avec ",
+  {
+   "p": "mar",
+   "t": "Telle Marie Philomène"
+  },
+  ", Soissons, le ",
+  {
+   "p": "mar",
+   "t": "13 9bre 1909"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 16 avril 1886 à sept heures du matin"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Adolphe Doffémont, maire"
+  },
+  " de ",
+  {
+   "p": "lieu",
+   "t": "Celles-sur-Aisne"
+  },
+  ", ",
+  {
+   "p": "theo",
+   "t": "Théophile Desjardins, manouvrier, 43 ans"
+  },
+  ", a présenté un garçon ",
+  {
+   "p": "date",
+   "t": "né la veille à dix heures"
+  },
+  ", qu’il a eu avec ",
+  {
+   "p": "adol",
+   "t": "Adolphine Leblanc, manouvrière, 39 ans"
+  },
+  ". Il l’appelle ",
+  {
+   "p": "georges",
+   "t": "Georges"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Gustave Lemoine, épicier, et Emmanuel Lemoine, vigneron"
+  },
+  ". ",
+  {
+   "p": "mar",
+   "t": "Marié en novembre 1909 avec Marie Philomène Telle"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Georges est le fils de Théophile Desjardins et d’Adolphine Leblanc, mariés à Hordain en 1871."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "La date exacte et la raison du départ de Hordain."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

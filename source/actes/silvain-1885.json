@@ -1,0 +1,851 @@
+{
+ "titre": "Décès de Silvain Beaujard",
+ "date": "10 février 1885",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  285,
+  110,
+  1450,
+  1245
+ ],
+ "resume": "Silvain meurt à trente ans. Juste au-dessus, sur la même page, il y a l’acte de son fils Jean, mort onze jours plus tôt à dix mois. Jacques, l’ancêtre de Cam, a huit ans.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Journalier",
+   "Ouvrier agricole payé à la journée."
+  ]
+ ],
+ "source": "État civil de Nouzerines, décès de 1885, actes n° 3 et 4. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 6,
+ "image": "images/silvain-1885.jpg",
+ "largeur": 2800,
+ "hauteur": 1903,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "silvain",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Beaujard Silvain",
+   "note": "Silvain Beaujard, cultivateur.",
+   "zones": [
+    {
+     "p": [
+      [
+       905,
+       927
+      ],
+      [
+       1227,
+       921
+      ],
+      [
+       1227,
+       956
+      ],
+      [
+       905,
+       962
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       292,
+       1010
+      ],
+      [
+       558,
+       1004
+      ],
+      [
+       558,
+       1039
+      ],
+      [
+       292,
+       1045
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "onze […] février",
+   "note": "Le 11 février 1885, à trois heures de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       960,
+       714
+      ],
+      [
+       1050,
+       711
+      ],
+      [
+       1050,
+       746
+      ],
+      [
+       960,
+       749
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1277,
+       710
+      ],
+      [
+       1375,
+       706
+      ],
+      [
+       1375,
+       741
+      ],
+      [
+       1277,
+       745
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "parent",
+   "nom": "Son fils Jean, dans l’acte du dessus",
+   "lu": "Beaujard Jean […] dix-mois",
+   "note": "Jean Beaujard meurt le 30 janvier 1885, à sept heures du matin. C’est son grand-père Antoine qui le déclare.",
+   "zones": [
+    {
+     "p": [
+      [
+       830,
+       337
+      ],
+      [
+       1125,
+       324
+      ],
+      [
+       1125,
+       359
+      ],
+      [
+       830,
+       372
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       660,
+       392
+      ],
+      [
+       800,
+       386
+      ],
+      [
+       800,
+       421
+      ],
+      [
+       660,
+       427
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       270,
+       419
+      ],
+      [
+       528,
+       411
+      ],
+      [
+       528,
+       446
+      ],
+      [
+       270,
+       454
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Silvain Lacoste",
+   "note": "Silvain Lacoste.",
+   "zones": [
+    {
+     "p": [
+      [
+       1065,
+       741
+      ],
+      [
+       1335,
+       739
+      ],
+      [
+       1335,
+       774
+      ],
+      [
+       1065,
+       776
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1310,
+       1206
+      ],
+      [
+       1390,
+       1204
+      ],
+      [
+       1390,
+       1239
+      ],
+      [
+       1310,
+       1241
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nouz",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Nouzerines",
+   "note": "Nouzerines, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       1140,
+       768
+      ],
+      [
+       1310,
+       765
+      ],
+      [
+       1310,
+       800
+      ],
+      [
+       1140,
+       803
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aux",
+   "type": "temoin",
+   "nom": "Premier déclarant",
+   "lu": "Auxiètre Jacques […] beaufrère au défunt",
+   "note": "Jacques Auxiètre, 39 ans, maçon à la Sciauve. C’est sans doute le témoin de la naissance de Jacques en 1877.",
+   "zones": [
+    {
+     "p": [
+      [
+       1215,
+       797
+      ],
+      [
+       1448,
+       796
+      ],
+      [
+       1448,
+       831
+      ],
+      [
+       1215,
+       832
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       825,
+       863
+      ],
+      [
+       1060,
+       861
+      ],
+      [
+       1060,
+       896
+      ],
+      [
+       825,
+       898
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eti",
+   "type": "parent",
+   "nom": "Deuxième déclarant",
+   "lu": "Beaujard Etienne […] oncle au défunt",
+   "note": "Étienne Beaujard, 66 ans, journalier à La Cellette. Il était déjà témoin au mariage de son frère Antoine en 1850.",
+   "zones": [
+    {
+     "p": [
+      [
+       1065,
+       861
+      ],
+      [
+       1350,
+       858
+      ],
+      [
+       1350,
+       893
+      ],
+      [
+       1065,
+       896
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       665,
+       916
+      ],
+      [
+       890,
+       909
+      ],
+      [
+       890,
+       944
+      ],
+      [
+       665,
+       951
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anne",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "époux de Anne Cholin",
+   "note": "Anne Cholin, épousée en 1876.",
+   "zones": [
+    {
+     "p": [
+      [
+       1240,
+       923
+      ],
+      [
+       1355,
+       920
+      ],
+      [
+       1355,
+       955
+      ],
+      [
+       1240,
+       958
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       588,
+       958
+      ],
+      [
+       868,
+       954
+      ],
+      [
+       868,
+       989
+      ],
+      [
+       588,
+       993
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terc",
+   "type": "lieu",
+   "nom": "Son lieu de naissance",
+   "lu": "Tercillat",
+   "note": "Tercillat, comme dans son acte de 1854.",
+   "zones": [
+    {
+     "p": [
+      [
+       1200,
+       947
+      ],
+      [
+       1345,
+       944
+      ],
+      [
+       1345,
+       979
+      ],
+      [
+       1200,
+       982
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "vingt-neuf ans",
+   "note": "L’acte dit 29 ans. Né le 13 août 1854, il en a 30.",
+   "zones": [
+    {
+     "p": [
+      [
+       670,
+       990
+      ],
+      [
+       885,
+       984
+      ],
+      [
+       885,
+       1019
+      ],
+      [
+       670,
+       1025
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verg",
+   "type": "lieu",
+   "nom": "Où il vit et meurt",
+   "lu": "au Verger",
+   "note": "Le Verger, à Nouzerines. Il meurt « à son domicile ».",
+   "zones": [
+    {
+     "p": [
+      [
+       585,
+       1023
+      ],
+      [
+       705,
+       1019
+      ],
+      [
+       705,
+       1054
+      ],
+      [
+       585,
+       1058
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Beaujard Antoine",
+   "note": "Antoine Beaujard.",
+   "zones": [
+    {
+     "p": [
+      [
+       1085,
+       1010
+      ],
+      [
+       1370,
+       1004
+      ],
+      [
+       1370,
+       1039
+      ],
+      [
+       1085,
+       1045
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Ladet Jeanne",
+   "note": "Jeanne Ladet. L’acte lui rend son vrai prénom, après « Anne » en 1854 et en 1876.",
+   "zones": [
+    {
+     "p": [
+      [
+       577,
+       1051
+      ],
+      [
+       850,
+       1044
+      ],
+      [
+       850,
+       1079
+      ],
+      [
+       577,
+       1086
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "dix du présent mois, à une heure du soir",
+   "note": "Le 10 février 1885, à une heure de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       580,
+       1078
+      ],
+      [
+       625,
+       1076
+      ],
+      [
+       625,
+       1111
+      ],
+      [
+       580,
+       1113
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       810,
+       1073
+      ],
+      [
+       1265,
+       1066
+      ],
+      [
+       1265,
+       1101
+      ],
+      [
+       810,
+       1108
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quatre-vingt-cinq, et le ",
+   {
+    "p": "date",
+    "t": "onze"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "février"
+   },
+   " à trois heures du soir, par-devant nous ",
+   {
+    "p": "maire",
+    "t": "Silvain Lacoste"
+   },
+   ", Maire, Officier de l’état civil de la commune de ",
+   {
+    "p": "nouz",
+    "t": "Nouzerines"
+   },
+   ", canton de Boussac, département de la Creuse, sont comparus ",
+   {
+    "p": "aux",
+    "t": "Auxiètre Jacques"
+   },
+   ", âgé de trente-neuf ans, maçon, domicilié à la Sciauve en cette commune, ",
+   {
+    "p": "aux",
+    "t": "beaufrère au défunt"
+   },
+   ", ",
+   {
+    "p": "eti",
+    "t": "Beaujard Etienne"
+   },
+   ", âgé de soixante six ans, journalier, domicilié à la [Pérelle ?], commune de la Cellette, ",
+   {
+    "p": "eti",
+    "t": "oncle au défunt"
+   },
+   "."
+  ],
+  [
+   "lesquels nous ont déclaré que ",
+   {
+    "p": "silvain",
+    "t": "Beaujard Silvain"
+   },
+   ", ",
+   {
+    "p": "anne",
+    "t": "époux de Anne Cholin"
+   },
+   ", né à ",
+   {
+    "p": "terc",
+    "t": "Tercillat"
+   },
+   ", âgé de ",
+   {
+    "p": "age",
+    "t": "vingt-neuf ans"
+   },
+   ", profession de cultivateur, domicilié ",
+   {
+    "p": "verg",
+    "t": "au Verger"
+   },
+   ", en cette commune, fils de ",
+   {
+    "p": "pere",
+    "t": "Beaujard Antoine"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "Ladet Jeanne"
+   },
+   ", est décédé à son domicile, le ",
+   {
+    "p": "mort",
+    "t": "dix du présent mois, à une heure du soir"
+   }
+  ],
+  [
+   "ainsi que nous nous en sommes assuré, en nous transportant au domicile du décédé."
+  ],
+  [
+   "Et, lecture faite du présent acte, les déclarants ont dit ne savoir signer."
+  ],
+  [
+   "Dans l’acte du dessus : ",
+   {
+    "p": "jean",
+    "t": "Beaujard Jean"
+   },
+   ", né à Nouzerines, âgé de ",
+   {
+    "p": "jean",
+    "t": "dix-mois"
+   },
+   ", fils de Beaujard Silvain et de Cholin Anne, est décédé le trente du présent mois, à sept heures du matin."
+  ]
+ ],
+ "signatures": [
+  "Le Maire ",
+  {
+   "p": "maire",
+   "t": "Lacoste"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 11 février 1885"
+  },
+  ", à trois heures de l’après-midi, devant ",
+  {
+   "p": "maire",
+   "t": "Silvain Lacoste"
+  },
+  ", maire de ",
+  {
+   "p": "nouz",
+   "t": "Nouzerines"
+  },
+  ", ",
+  {
+   "p": "aux",
+   "t": "Jacques Auxiètre"
+  },
+  ", beau-frère du défunt, et ",
+  {
+   "p": "eti",
+   "t": "Étienne Beaujard"
+  },
+  ", son oncle, ont déclaré que ",
+  {
+   "p": "silvain",
+   "t": "Silvain Beaujard"
+  },
+  ", ",
+  {
+   "p": "anne",
+   "t": "époux d’Anne Cholin"
+  },
+  ", né à ",
+  {
+   "p": "terc",
+   "t": "Tercillat"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "29 ans"
+  },
+  ", cultivateur ",
+  {
+   "p": "verg",
+   "t": "au Verger"
+  },
+  ", fils d’",
+  {
+   "p": "pere",
+   "t": "Antoine Beaujard"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Jeanne Ladet"
+  },
+  ", est mort chez lui ",
+  {
+   "p": "mort",
+   "t": "la veille à une heure de l’après-midi"
+  },
+  ". Les déclarants ne savent pas signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Silvain est le fils d’Antoine Beaujard et de Jeanne Ladet, et le mari d’Anne Cholin."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Son fils Jean est mort onze jours avant lui. Aucun des deux actes ne donne la cause."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

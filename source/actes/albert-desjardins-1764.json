@@ -1,0 +1,579 @@
+{
+ "titre": "Baptême d’Albert François Desjardins",
+ "date": "19 octobre 1764",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  1350,
+  515,
+  2160,
+  1030
+ ],
+ "resume": "Albert naît à cinq heures du matin et il est baptisé le jour même. Il porte le prénom de son grand-père maternel, le berger Albert Avet. Il vivra quatre-vingt-un ans.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Garçon, fille",
+   "Célibataires tous les deux."
+  ],
+  [
+   "Tonnelier",
+   "Artisan qui fabrique les tonneaux."
+  ]
+ ],
+ "source": "Archives départementales du Nord, Hordain, 5 Mi 050 R 018, vue 485.",
+ "personne": 2,
+ "image": "images/albert-desjardins-1764.jpg",
+ "largeur": 2274,
+ "hauteur": 1406,
+ "numeros": true,
+ "lien": "https://archivesdepartementales.lenord.fr/ark:/33518/vgkfbr27hql0/e7f4f3e1-23eb-44b4-b767-02c25073cff4",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cent soixante quatre le dix neuf octobre […] né le même jour à cinq heures du matin",
+   "note": "Le 19 octobre 1764, à cinq heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1379,
+       540
+      ],
+      [
+       2129,
+       533
+      ],
+      [
+       2129,
+       568
+      ],
+      [
+       1379,
+       575
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1379,
+       588
+      ],
+      [
+       1744,
+       583
+      ],
+      [
+       1744,
+       618
+      ],
+      [
+       1379,
+       623
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1565,
+       633
+      ],
+      [
+       2133,
+       631
+      ],
+      [
+       2133,
+       666
+      ],
+      [
+       1565,
+       668
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1386,
+       684
+      ],
+      [
+       1563,
+       681
+      ],
+      [
+       1563,
+       716
+      ],
+      [
+       1386,
+       719
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "albert",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "albert françois",
+   "note": "Albert, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1974,
+       580
+      ],
+      [
+       2133,
+       584
+      ],
+      [
+       2133,
+       619
+      ],
+      [
+       1974,
+       615
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1392,
+       633
+      ],
+      [
+       1547,
+       631
+      ],
+      [
+       1547,
+       666
+      ],
+      [
+       1392,
+       668
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "jean baptiste desjardins ouvrier",
+   "note": "Jean-Baptiste, le marié de 1762. Il est absent au baptême.",
+   "zones": [
+    {
+     "p": [
+      [
+       1894,
+       675
+      ],
+      [
+       2133,
+       673
+      ],
+      [
+       2133,
+       708
+      ],
+      [
+       1894,
+       710
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1379,
+       734
+      ],
+      [
+       1711,
+       730
+      ],
+      [
+       1711,
+       765
+      ],
+      [
+       1379,
+       769
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mf",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "marie françoise avet",
+   "note": "Marie Françoise Avet.",
+   "zones": [
+    {
+     "p": [
+      [
+       1821,
+       726
+      ],
+      [
+       2131,
+       723
+      ],
+      [
+       2131,
+       758
+      ],
+      [
+       1821,
+       761
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1384,
+       785
+      ],
+      [
+       1465,
+       783
+      ],
+      [
+       1465,
+       818
+      ],
+      [
+       1384,
+       820
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "dominique Lépine garçon tonnelier",
+   "note": "Un jeune tonnelier du village.",
+   "zones": [
+    {
+     "p": [
+      [
+       1372,
+       827
+      ],
+      [
+       2047,
+       823
+      ],
+      [
+       2047,
+       858
+      ],
+      [
+       1372,
+       862
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1399,
+       980
+      ],
+      [
+       1587,
+       981
+      ],
+      [
+       1587,
+       1016
+      ],
+      [
+       1399,
+       1015
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "marie therese dieulo",
+   "note": "Marie Thérèse Dieulo. Elle signe « dieu loc ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1563,
+       880
+      ],
+      [
+       1930,
+       878
+      ],
+      [
+       1930,
+       913
+      ],
+      [
+       1563,
+       915
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1616,
+       980
+      ],
+      [
+       1793,
+       981
+      ],
+      [
+       1793,
+       1016
+      ],
+      [
+       1616,
+       1015
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "J : a a Briast curé",
+   "note": "Le curé qui avait marié les parents.",
+   "zones": [
+    {
+     "p": [
+      [
+       1799,
+       978
+      ],
+      [
+       2138,
+       973
+      ],
+      [
+       2138,
+       1008
+      ],
+      [
+       1799,
+       1013
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cent soixante quatre"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "le dix neuf octobre"
+   },
+   " fut baptisé ",
+   {
+    "p": "albert",
+    "t": "albert"
+   }
+  ],
+  [
+   {
+    "p": "albert",
+    "t": "françois"
+   },
+   " ",
+   {
+    "p": "date",
+    "t": "né le meme jour a cinq heure"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "du matin"
+   },
+   " fils legitime de ",
+   {
+    "p": "jb",
+    "t": "jean baptiste"
+   }
+  ],
+  [
+   {
+    "p": "jb",
+    "t": "desjardins ouvrier"
+   },
+   " et de ",
+   {
+    "p": "mf",
+    "t": "marie francoise"
+   }
+  ],
+  [
+   {
+    "p": "mf",
+    "t": "avet"
+   },
+   " son epouse de cette paroisse fut parain"
+  ],
+  [
+   {
+    "p": "par",
+    "t": "dominique Lépine garcon tonnelier"
+   },
+   ", et"
+  ],
+  [
+   "maraine ",
+   {
+    "p": "mar",
+    "t": "marie therese dieulo"
+   },
+   " fille tous"
+  ],
+  [
+   "deux de cette soussignés le pere absent."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "par",
+   "t": "d Lepine"
+  },
+  " — ",
+  {
+   "p": "mar",
+   "t": "dieu loc"
+  },
+  " — ",
+  {
+   "p": "cure",
+   "t": "J : a a Briast curé"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 19 octobre 1764"
+  },
+  " a été baptisé ",
+  {
+   "p": "albert",
+   "t": "Albert François"
+  },
+  ", ",
+  {
+   "p": "date",
+   "t": "né le même jour à cinq heures du matin"
+  },
+  ", fils de ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste Desjardins, ouvrier"
+  },
+  ", et de ",
+  {
+   "p": "mf",
+   "t": "Marie Françoise Avet"
+  },
+  ". Parrain : ",
+  {
+   "p": "par",
+   "t": "Dominique Lépine, tonnelier"
+  },
+  ". Marraine : ",
+  {
+   "p": "mar",
+   "t": "Marie Thérèse Dieulo"
+  },
+  ". Le père est absent. ",
+  {
+   "p": "cure",
+   "t": "Briast, curé"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Albert est le fils de Jean-Baptiste Desjardins et de Marie Françoise Avet."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

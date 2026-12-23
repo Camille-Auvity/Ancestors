@@ -1,0 +1,620 @@
+{
+ "titre": "Naissance d’Antoine Beaujard",
+ "date": "24 avril 1822",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  1420,
+  530,
+  2690,
+  1000
+ ],
+ "resume": "Antoine naît au Puits, à huit heures du soir. Son père Gabriel le déclare le lendemain. Ni le père ni les témoins ne savent signer.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Colon",
+   "Paysan qui cultive la terre d’un autre et partage la récolte avec lui."
+  ],
+  [
+   "Comparant",
+   "La personne qui se présente devant l’officier d’état civil."
+  ]
+ ],
+ "source": "État civil de Nouzerines, naissances de 1822. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/antoine-1822.jpg",
+ "largeur": 2800,
+ "hauteur": 1935,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "antoine",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "d’antoine",
+   "note": "Antoine Beaujard. L’acte n’écrit que son prénom. Le nom vient du père.",
+   "zones": [
+    {
+     "p": [
+      [
+       2449,
+       749
+      ],
+      [
+       2571,
+       747
+      ],
+      [
+       2571,
+       781
+      ],
+      [
+       2449,
+       783
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le jour de la déclaration",
+   "lu": "mil huit cent vingt deux et le vingt cinquieme jour du mois d’avril",
+   "note": "Le 25 avril 1822, à quatre heures de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1636,
+       549
+      ],
+      [
+       2489,
+       544
+      ],
+      [
+       2489,
+       578
+      ],
+      [
+       1636,
+       583
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’adjoint au maire",
+   "lu": "pierre antoine Beaufils adjoint",
+   "note": "Pierre Antoine Beaufils. Il sera maire en 1850 et mariera Antoine.",
+   "zones": [
+    {
+     "p": [
+      [
+       1775,
+       588
+      ],
+      [
+       2023,
+       582
+      ],
+      [
+       2023,
+       616
+      ],
+      [
+       1775,
+       622
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2055,
+       943
+      ],
+      [
+       2202,
+       943
+      ],
+      [
+       2202,
+       977
+      ],
+      [
+       2055,
+       977
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nouz",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "nouzerines",
+   "note": "Nouzerines, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       1474,
+       631
+      ],
+      [
+       1571,
+       631
+      ],
+      [
+       1571,
+       665
+      ],
+      [
+       1474,
+       665
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "gabrielle Beaujard",
+   "note": "Gabriel Beaujard, colon au Puits. L’adjoint écrit « gabrielle ».",
+   "zones": [
+    {
+     "p": [
+      [
+       2349,
+       630
+      ],
+      [
+       2582,
+       626
+      ],
+      [
+       2582,
+       660
+      ],
+      [
+       2349,
+       664
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "L’âge du père",
+   "lu": "agé de vingt neuf ans",
+   "note": "L’acte dit 29 ans. Gabriel, né en juillet 1794, en a 27.",
+   "zones": [
+    {
+     "p": [
+      [
+       2596,
+       627
+      ],
+      [
+       2672,
+       627
+      ],
+      [
+       2672,
+       661
+      ],
+      [
+       2596,
+       661
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1431,
+       671
+      ],
+      [
+       1596,
+       671
+      ],
+      [
+       1596,
+       705
+      ],
+      [
+       1431,
+       705
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puits",
+   "type": "lieu",
+   "nom": "Où vit la famille",
+   "lu": "colon demeurant au puits",
+   "note": "Le Puits, à Nouzerines, comme en 1814.",
+   "zones": [
+    {
+     "p": [
+      [
+       1625,
+       685
+      ],
+      [
+       1976,
+       685
+      ],
+      [
+       1976,
+       719
+      ],
+      [
+       1625,
+       719
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "né de la veille à huit heures du soir",
+   "note": "Né la veille, donc le 24 avril 1822, à huit heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       1625,
+       732
+      ],
+      [
+       2159,
+       721
+      ],
+      [
+       2159,
+       755
+      ],
+      [
+       1625,
+       766
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "marie Bourdeau",
+   "note": "Marie Bourdeau.",
+   "zones": [
+    {
+     "p": [
+      [
+       2553,
+       706
+      ],
+      [
+       2646,
+       703
+      ],
+      [
+       2646,
+       737
+      ],
+      [
+       2553,
+       740
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1439,
+       767
+      ],
+      [
+       1575,
+       767
+      ],
+      [
+       1575,
+       801
+      ],
+      [
+       1439,
+       801
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "d’antoine Bourdeau",
+   "note": "Antoine Bourdeau, 31 ans, colon à la Bétoulière, où vivait Marie avant son mariage. C’est probablement un parent de la mère.",
+   "zones": [
+    {
+     "p": [
+      [
+       1983,
+       810
+      ],
+      [
+       2277,
+       803
+      ],
+      [
+       2277,
+       837
+      ],
+      [
+       1983,
+       844
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "claude paquet",
+   "note": "Claude Paquet, 43 ans, colon au Puits.",
+   "zones": [
+    {
+     "p": [
+      [
+       2102,
+       846
+      ],
+      [
+       2277,
+       839
+      ],
+      [
+       2277,
+       873
+      ],
+      [
+       2102,
+       880
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil huit cent vingt deux et le vingt cinquieme jour du mois d’avril"
+   },
+   " à quatre heures"
+  ],
+  [
+   "du soir pardevant nous ",
+   {
+    "p": "maire",
+    "t": "pierre antoine Beaufils adjoint"
+   },
+   " au maire officier de l’état civil de la commune"
+  ],
+  [
+   "de ",
+   {
+    "p": "nouz",
+    "t": "nouzerines"
+   },
+   " canton de Boussac departement de la Creuse, est comparu ",
+   {
+    "p": "pere",
+    "t": "gabrielle Beaujard"
+   },
+   " ",
+   {
+    "p": "age",
+    "t": "agé de"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "vingt neuf ans"
+   },
+   " ",
+   {
+    "p": "puits",
+    "t": "colon demeurant au puits"
+   },
+   " en cette commune, le quel nous a présenté un enfant du"
+  ],
+  [
+   "sexe masculin, ",
+   {
+    "p": "naiss",
+    "t": "né de la veille à huit heures du soir"
+   },
+   " fils de lui comparant et de ",
+   {
+    "p": "mere",
+    "t": "marie"
+   }
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "Bourdeau"
+   },
+   " son épouse et auquel il nous a déclaré vouloir donner le prénom ",
+   {
+    "p": "antoine",
+    "t": "d’antoine"
+   },
+   ", laquelle"
+  ],
+  [
+   "déclaration et présentation faite en présence ",
+   {
+    "p": "t1",
+    "t": "d’antoine Bourdeau"
+   },
+   " agé de trente et un ans colon"
+  ],
+  [
+   "demeurant à labetouilliere en cette commune et de ",
+   {
+    "p": "t2",
+    "t": "claude paquet"
+   },
+   " agé de quarante trois ans aussi"
+  ],
+  [
+   "colon demeurant au puits aussi en cette commune, et ont les père et témoins déclaré ne savoir signer"
+  ],
+  [
+   "après que lecture du présent acte leur a été faite."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Beaufils adjoint"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 25 avril 1822"
+  },
+  ", à quatre heures de l’après-midi, devant ",
+  {
+   "p": "maire",
+   "t": "Pierre Antoine Beaufils"
+  },
+  ", adjoint au maire de ",
+  {
+   "p": "nouz",
+   "t": "Nouzerines"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Gabriel Beaujard"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "29 ans"
+  },
+  ", ",
+  {
+   "p": "puits",
+   "t": "colon au Puits"
+  },
+  ", a présenté un garçon ",
+  {
+   "p": "naiss",
+   "t": "né la veille à huit heures du soir"
+  },
+  ", de lui et de ",
+  {
+   "p": "mere",
+   "t": "Marie Bourdeau"
+  },
+  ", son épouse, et lui a donné le prénom ",
+  {
+   "p": "antoine",
+   "t": "d’Antoine"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Antoine Bourdeau"
+  },
+  ", 31 ans, colon à la Bétoulière, et ",
+  {
+   "p": "t2",
+   "t": "Claude Paquet"
+  },
+  ", 43 ans, colon au Puits. Le père et les témoins ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Antoine est le fils de Gabriel Beaujard et de Marie Bourdeau."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

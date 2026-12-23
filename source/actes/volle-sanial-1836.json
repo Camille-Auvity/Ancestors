@@ -1,0 +1,860 @@
+{
+ "titre": "Mariage d’André Volle et Victoire Sanial",
+ "date": "30 janvier 1836",
+ "lieu": "Mézilhac (Ardèche)",
+ "cadre": [
+  1410,
+  295,
+  2821,
+  1770
+ ],
+ "resume": "André, le tailleur d’habits, épouse Victoire, fille d’un maçon de Sardiges. Le maire se trompe sur un point : il écrit que les parents d’André sont présents, alors que tous deux sont morts.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Natif",
+   "Né dans la commune."
+  ]
+ ],
+ "source": "Mézilhac (Ardèche), mariages de 1836, acte n° 2. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 2,
+ "image": "images/volle-sanial-1836.jpg",
+ "largeur": 2821,
+ "hauteur": 2081,
+ "numeros": false,
+ "lien": "",
+ "aide": "La fin de l’acte, avec les témoins et les signatures, est sur la page suivante. Elle n’est pas dans le dossier de famille.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "mil huit cent trente six, le trente du mois de janvier",
+   "note": "Le 30 janvier 1836, à trois heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       1745,
+       495
+      ],
+      [
+       2217,
+       492
+      ],
+      [
+       2217,
+       531
+      ],
+      [
+       1745,
+       534
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2276,
+       492
+      ],
+      [
+       2424,
+       490
+      ],
+      [
+       2424,
+       529
+      ],
+      [
+       2276,
+       531
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1824,
+       538
+      ],
+      [
+       2072,
+       528
+      ],
+      [
+       2072,
+       567
+      ],
+      [
+       1824,
+       577
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jacques aulagnier",
+   "note": "Jacques Aulagnier.",
+   "zones": [
+    {
+     "p": [
+      [
+       1869,
+       577
+      ],
+      [
+       2404,
+       577
+      ],
+      [
+       2404,
+       616
+      ],
+      [
+       1869,
+       616
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mez",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Mezilhac",
+   "note": "Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       1948,
+       654
+      ],
+      [
+       2155,
+       650
+      ],
+      [
+       2155,
+       689
+      ],
+      [
+       1948,
+       693
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "and",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "André volle",
+   "note": "André Volle, le fils de Pierre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1758,
+       730
+      ],
+      [
+       2086,
+       726
+      ],
+      [
+       2086,
+       765
+      ],
+      [
+       1758,
+       769
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1431,
+       512
+      ],
+      [
+       1672,
+       509
+      ],
+      [
+       1672,
+       548
+      ],
+      [
+       1431,
+       551
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge et son métier",
+   "lu": "vingt sept ans, tailleur d’habits",
+   "note": "27 ans, tailleur d’habits. Il serait né vers 1808, mais sa naissance n’est pas dans les registres de Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       1696,
+       768
+      ],
+      [
+       1921,
+       761
+      ],
+      [
+       1921,
+       800
+      ],
+      [
+       1696,
+       807
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2231,
+       757
+      ],
+      [
+       2569,
+       748
+      ],
+      [
+       2569,
+       787
+      ],
+      [
+       2231,
+       796
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "feu pierre volle",
+   "note": "Pierre Volle, mort en 1831.",
+   "zones": [
+    {
+     "p": [
+      [
+       2003,
+       844
+      ],
+      [
+       2369,
+       842
+      ],
+      [
+       2369,
+       881
+      ],
+      [
+       2003,
+       883
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "feue jeanne marie michel",
+   "note": "Jeanne Marie Michel, morte en 1832.",
+   "zones": [
+    {
+     "p": [
+      [
+       1762,
+       923
+      ],
+      [
+       2431,
+       909
+      ],
+      [
+       2431,
+       948
+      ],
+      [
+       1762,
+       962
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "err",
+   "type": "doute",
+   "nom": "Une erreur du maire",
+   "lu": "ses parents presents et acceptants",
+   "note": "Impossible : les deux parents d’André sont morts, et le maire l’a écrit quelques lignes plus haut.",
+   "zones": [
+    {
+     "p": [
+      [
+       2214,
+       992
+      ],
+      [
+       2649,
+       982
+      ],
+      [
+       2649,
+       1021
+      ],
+      [
+       2214,
+       1031
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1665,
+       1023
+      ],
+      [
+       1865,
+       1020
+      ],
+      [
+       1865,
+       1059
+      ],
+      [
+       1665,
+       1062
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vic",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "victoire sanial",
+   "note": "Victoire Sanial, 22 ans, ménagère, née à Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       1751,
+       1384
+      ],
+      [
+       2156,
+       1380
+      ],
+      [
+       2156,
+       1419
+      ],
+      [
+       1751,
+       1423
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1699,
+       1419
+      ],
+      [
+       1897,
+       1413
+      ],
+      [
+       1897,
+       1452
+      ],
+      [
+       1699,
+       1458
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1424,
+       550
+      ],
+      [
+       1658,
+       539
+      ],
+      [
+       1658,
+       578
+      ],
+      [
+       1424,
+       589
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1434,
+       588
+      ],
+      [
+       1610,
+       582
+      ],
+      [
+       1610,
+       621
+      ],
+      [
+       1434,
+       627
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "jean sanial, maçon",
+   "note": "Jean Sanial, maçon. Une ancienne lecture donnait « Ziaz Sonial » : c’est bien Jean Sanial.",
+   "zones": [
+    {
+     "p": [
+      [
+       1971,
+       1497
+      ],
+      [
+       2279,
+       1494
+      ],
+      [
+       2279,
+       1533
+      ],
+      [
+       1971,
+       1536
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1861,
+       1533
+      ],
+      [
+       2007,
+       1529
+      ],
+      [
+       2007,
+       1568
+      ],
+      [
+       1861,
+       1572
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "rose armandon",
+   "note": "Rose Armandon, ménagère.",
+   "zones": [
+    {
+     "p": [
+      [
+       1758,
+       1575
+      ],
+      [
+       2169,
+       1578
+      ],
+      [
+       2169,
+       1617
+      ],
+      [
+       1758,
+       1614
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sar",
+   "type": "lieu",
+   "nom": "Où vivent ses parents",
+   "lu": "au lieu de Sardiges",
+   "note": "Sardiges, un lieu de Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       2234,
+       1526
+      ],
+      [
+       2661,
+       1516
+      ],
+      [
+       2661,
+       1555
+      ],
+      [
+       2234,
+       1565
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2234,
+       1601
+      ],
+      [
+       2590,
+       1581
+      ],
+      [
+       2590,
+       1620
+      ],
+      [
+       2234,
+       1640
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pres",
+   "type": "parent",
+   "nom": "L’accord des parents",
+   "lu": "son pere et de sa mere presents et acceptants",
+   "note": "Eux sont bien là.",
+   "zones": [
+    {
+     "p": [
+      [
+       2234,
+       1648
+      ],
+      [
+       2700,
+       1628
+      ],
+      [
+       2700,
+       1667
+      ],
+      [
+       2234,
+       1687
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1661,
+       1687
+      ],
+      [
+       2156,
+       1677
+      ],
+      [
+       2156,
+       1716
+      ],
+      [
+       1661,
+       1726
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil huit cent trente six"
+   },
+   " le ",
+   {
+    "p": "date",
+    "t": "trente"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "janvier"
+   },
+   " à trois heures du soir"
+  ],
+  [
+   "par-devant nous ",
+   {
+    "p": "maire",
+    "t": "jacques aulagnier"
+   },
+   " Officier de l’état civil de la commune de ",
+   {
+    "p": "mez",
+    "t": "Mezilhac"
+   },
+   " canton d’antraigue département de l’Ardèche, sont comparus :"
+  ],
+  [
+   "1° ",
+   {
+    "p": "and",
+    "t": "André volle"
+   },
+   " âgé de ",
+   {
+    "p": "age",
+    "t": "vingt sept"
+   },
+   " ans, profession de ",
+   {
+    "p": "age",
+    "t": "tailleur d’habits"
+   },
+   " natif de Mezilhac domicilié à Mezilhac"
+  ],
+  [
+   "fils legitime de ",
+   {
+    "p": "pere",
+    "t": "feu pierre volle"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "feue jeanne marie michel"
+   }
+  ],
+  [
+   "ledit comparant ayant le consentement de ",
+   {
+    "p": "err",
+    "t": "ses parents presents et acceptants"
+   }
+  ],
+  [
+   "2° ",
+   {
+    "p": "vic",
+    "t": "victoire sanial"
+   },
+   " âgée de ",
+   {
+    "p": "vic",
+    "t": "vingt deux"
+   },
+   " ans, profession de menagère native de Mezilhac domiciliée à Mezilhac"
+  ],
+  [
+   "fille legitime de ",
+   {
+    "p": "pma",
+    "t": "jean sanial"
+   },
+   " profession de ",
+   {
+    "p": "pma",
+    "t": "maçon"
+   },
+   " domicilié ",
+   {
+    "p": "sar",
+    "t": "au lieu de sardiges"
+   }
+  ],
+  [
+   "et de ",
+   {
+    "p": "mma",
+    "t": "rose armandon"
+   },
+   " profession de menagère domiciliée ",
+   {
+    "p": "sar",
+    "t": "au lieu de sardiges"
+   }
+  ],
+  [
+   "ladite comparante ayant le consentement de ",
+   {
+    "p": "pres",
+    "t": "son pere et de sa mere presents et acceptants"
+   }
+  ]
+ ],
+ "signatures": [],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 30 janvier 1836"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Jacques Aulagnier"
+  },
+  ", maire de ",
+  {
+   "p": "mez",
+   "t": "Mézilhac"
+  },
+  ", se marient ",
+  {
+   "p": "and",
+   "t": "André Volle"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "27 ans, tailleur d’habits"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "feu Pierre Volle"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "feue Jeanne Marie Michel"
+  },
+  ", et ",
+  {
+   "p": "vic",
+   "t": "Victoire Sanial, 22 ans"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "Jean Sanial, maçon"
+  },
+  ", et de ",
+  {
+   "p": "mma",
+   "t": "Rose Armandon"
+  },
+  ", ",
+  {
+   "p": "sar",
+   "t": "qui vivent à Sardiges"
+  },
+  " et ",
+  {
+   "p": "pres",
+   "t": "sont présents"
+  },
+  ". ",
+  {
+   "p": "err",
+   "t": "L’acte dit aussi que les parents d’André sont présents, ce qui est impossible."
+  }
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "André est le fils de Pierre Volle et de Jeanne Marie Michel."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Victoire est la fille de Jean Sanial et de Rose Armandon."
+  },
+  {
+   "statut": "Manque",
+   "texte": "L’acte de naissance d’André, vers 1808."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

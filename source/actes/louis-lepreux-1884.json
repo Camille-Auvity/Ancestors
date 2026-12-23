@@ -1,0 +1,1002 @@
+{
+ "titre": "Naissance de Louis Théodore Lepreux",
+ "date": "25 avril 1884",
+ "lieu": "Lucy-le-Bocage (Aisne)",
+ "cadre": [
+  310,
+  190,
+  1460,
+  1530
+ ],
+ "resume": "Le dernier Lepreux né à Lucy-le-Bocage. Toute sa vie tient dans la marge : son mariage en 1908, puis sa mort en 1973, à presque 89 ans.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Mention marginale",
+   "Ajout fait plus tard dans la marge, au mariage ou au décès."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/louis-lepreux-1884.jpg",
+ "largeur": 3000,
+ "hauteur": 2031,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’An mil huit cent quatre vingt-quatre, le vingt-cinquième jour du mois d’Avril",
+   "note": "Le 25 avril 1884. L’enfant est né le jour même, à une heure et demie du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       662,
+       244
+      ],
+      [
+       1415,
+       242
+      ],
+      [
+       1415,
+       292
+      ],
+      [
+       662,
+       294
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       646,
+       295
+      ],
+      [
+       1346,
+       291
+      ],
+      [
+       1346,
+       341
+      ],
+      [
+       646,
+       345
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       844,
+       724
+      ],
+      [
+       1441,
+       719
+      ],
+      [
+       1441,
+       769
+      ],
+      [
+       844,
+       774
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       643,
+       774
+      ],
+      [
+       769,
+       774
+      ],
+      [
+       769,
+       824
+      ],
+      [
+       643,
+       824
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Lepreux Louis Théodore",
+   "note": "Louis, l’ancêtre de Cam. Théodore passe de père en fils depuis 1830.",
+   "zones": [
+    {
+     "p": [
+      [
+       376,
+       358
+      ],
+      [
+       624,
+       358
+      ],
+      [
+       624,
+       408
+      ],
+      [
+       376,
+       408
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       383,
+       408
+      ],
+      [
+       530,
+       408
+      ],
+      [
+       530,
+       458
+      ],
+      [
+       383,
+       458
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       370,
+       670
+      ],
+      [
+       618,
+       674
+      ],
+      [
+       618,
+       724
+      ],
+      [
+       370,
+       720
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1136,
+       913
+      ],
+      [
+       1365,
+       910
+      ],
+      [
+       1365,
+       960
+      ],
+      [
+       1136,
+       963
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joseph",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Joseph Théodore Lepreux, âgé de Vingt-sept ans, domestique",
+   "note": "Joseph, 27 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1158,
+       532
+      ],
+      [
+       1441,
+       532
+      ],
+      [
+       1441,
+       582
+      ],
+      [
+       1158,
+       582
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       650,
+       583
+      ],
+      [
+       1419,
+       578
+      ],
+      [
+       1419,
+       628
+      ],
+      [
+       650,
+       633
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1051,
+       1443
+      ],
+      [
+       1205,
+       1443
+      ],
+      [
+       1205,
+       1493
+      ],
+      [
+       1051,
+       1493
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delphine",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Delphine Crouzet, âgée de Vingt-et-un ans",
+   "note": "Delphine, venue de l’Aveyron.",
+   "zones": [
+    {
+     "p": [
+      [
+       1174,
+       771
+      ],
+      [
+       1394,
+       771
+      ],
+      [
+       1394,
+       821
+      ],
+      [
+       1174,
+       821
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       653,
+       825
+      ],
+      [
+       1246,
+       820
+      ],
+      [
+       1246,
+       870
+      ],
+      [
+       653,
+       875
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lucy",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "la Commune de Lucy-le-Bocage",
+   "note": "Lucy-le-Bocage, près de Château-Thierry.",
+   "zones": [
+    {
+     "p": [
+      [
+       1202,
+       385
+      ],
+      [
+       1437,
+       385
+      ],
+      [
+       1437,
+       435
+      ],
+      [
+       1202,
+       435
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       634,
+       438
+      ],
+      [
+       985,
+       433
+      ],
+      [
+       985,
+       483
+      ],
+      [
+       634,
+       488
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "epoux",
+   "nom": "Son mariage, dans la marge",
+   "lu": "a contracté mariage le vingt Janvier 1908 avec Lhermitte Angèle Lucie en la Mairie de Vichel-Nanteuil",
+   "note": "Louis épouse Angèle Lucie Lhermitte le 20 janvier 1908 à Vichel-Nanteuil, dans l’Aisne.",
+   "zones": [
+    {
+     "p": [
+      [
+       367,
+       760
+      ],
+      [
+       596,
+       755
+      ],
+      [
+       596,
+       805
+      ],
+      [
+       367,
+       810
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       367,
+       793
+      ],
+      [
+       618,
+       793
+      ],
+      [
+       618,
+       843
+      ],
+      [
+       367,
+       843
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       373,
+       832
+      ],
+      [
+       637,
+       830
+      ],
+      [
+       637,
+       880
+      ],
+      [
+       373,
+       882
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       370,
+       878
+      ],
+      [
+       624,
+       874
+      ],
+      [
+       624,
+       924
+      ],
+      [
+       370,
+       928
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       373,
+       916
+      ],
+      [
+       624,
+       913
+      ],
+      [
+       624,
+       963
+      ],
+      [
+       373,
+       966
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       376,
+       950
+      ],
+      [
+       587,
+       947
+      ],
+      [
+       587,
+       997
+      ],
+      [
+       376,
+       1000
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dec",
+   "type": "epoux",
+   "nom": "Son décès, dans la marge",
+   "lu": "Décédé le 18 Mars 1973 à Château Thierry",
+   "note": "Louis meurt à 88 ans. Cette mention suffit à dater sa mort, sans l’acte lui-même.",
+   "zones": [
+    {
+     "p": [
+      [
+       373,
+       1164
+      ],
+      [
+       643,
+       1159
+      ],
+      [
+       643,
+       1209
+      ],
+      [
+       373,
+       1214
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       427,
+       1213
+      ],
+      [
+       568,
+       1208
+      ],
+      [
+       568,
+       1258
+      ],
+      [
+       427,
+       1263
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       373,
+       1264
+      ],
+      [
+       631,
+       1261
+      ],
+      [
+       631,
+       1311
+      ],
+      [
+       373,
+       1314
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Jean Louis Mazerand, maçon ; Louis Laurent Leclert, cultivateur",
+   "note": "Leclert est le cousin déjà témoin à la naissance de Joseph. Ici, l’acte dit seulement « ami ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1346,
+       962
+      ],
+      [
+       1425,
+       960
+      ],
+      [
+       1425,
+       1010
+      ],
+      [
+       1346,
+       1012
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       656,
+       1013
+      ],
+      [
+       916,
+       1010
+      ],
+      [
+       916,
+       1060
+      ],
+      [
+       656,
+       1063
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       772,
+       1063
+      ],
+      [
+       1120,
+       1060
+      ],
+      [
+       1120,
+       1110
+      ],
+      [
+       772,
+       1113
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       596,
+       1352
+      ],
+      [
+       822,
+       1349
+      ],
+      [
+       822,
+       1399
+      ],
+      [
+       596,
+       1402
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1136,
+       1349
+      ],
+      [
+       1284,
+       1346
+      ],
+      [
+       1284,
+       1396
+      ],
+      [
+       1136,
+       1399
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Moyat Louis Joseph, maire",
+   "note": "Le maire de Lucy, qui avait marié les parents en 1882.",
+   "zones": [
+    {
+     "p": [
+      [
+       1161,
+       341
+      ],
+      [
+       1441,
+       341
+      ],
+      [
+       1441,
+       391
+      ],
+      [
+       1161,
+       391
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       872,
+       1355
+      ],
+      [
+       1017,
+       1352
+      ],
+      [
+       1017,
+       1402
+      ],
+      [
+       872,
+       1405
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’An mil huit cent quatre vingt-quatre, le"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "vingt-cinquième jour du mois d’Avril"
+   },
+   " à sept"
+  ],
+  [
+   "heures du soir Pardevant nous ",
+   {
+    "p": "maire",
+    "t": "Moyat Louis Joseph"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Maire"
+   },
+   " et officier de l’Etat-civil de ",
+   {
+    "p": "lucy",
+    "t": "la Commune"
+   }
+  ],
+  [
+   {
+    "p": "lucy",
+    "t": "de Lucy-le-Bocage"
+   },
+   ", canton de Charly, arron-"
+  ],
+  [
+   "dissement de Château-Thierry, département"
+  ],
+  [
+   "de l’Aisne. A comparu ",
+   {
+    "p": "joseph",
+    "t": "Joseph Théodore"
+   }
+  ],
+  [
+   {
+    "p": "joseph",
+    "t": "Lepreux âgé de Vingt-sept ans, domestique"
+   }
+  ],
+  [
+   "domicilié à Lucy-le-Bocage, lequel nous a"
+  ],
+  [
+   "présenté un enfant du sexe masculin né"
+  ],
+  [
+   "audit lieu ",
+   {
+    "p": "date",
+    "t": "aujourd’hui à une heure et demie du"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "matin"
+   },
+   " ; de lui, déclarant, et de ",
+   {
+    "p": "delphine",
+    "t": "Delphine"
+   }
+  ],
+  [
+   {
+    "p": "delphine",
+    "t": "Crouzet, âgée de Vingt-et-un ans"
+   },
+   ", sans profession"
+  ],
+  [
+   "son épouse en sa demeure, auquel enfant il"
+  ],
+  [
+   "a été donné les prénoms de ",
+   {
+    "p": "louis",
+    "t": "Louis Théodore"
+   },
+   ". Le"
+  ],
+  [
+   "présent acte a été rédigé en présence de ",
+   {
+    "p": "tem",
+    "t": "Jean"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Louis Mazerand"
+   },
+   " âgé de trente-neuf ans maçon"
+  ],
+  [
+   "et de ",
+   {
+    "p": "tem",
+    "t": "Louis Laurent Leclert"
+   },
+   " âgé de cinquante-"
+  ],
+  [
+   "deux ans, cultivateur tous deux domiciliés à Lucy"
+  ],
+  [
+   "le-Bocage et tous deux amis au comparant qui"
+  ],
+  [
+   "a signé avec nous, ainsi que les témoins, le"
+  ],
+  [
+   "présent acte après qu’il leur en a été donné"
+  ],
+  [
+   "lecture."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Mazerand"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Moyat"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Leclert"
+  },
+  " — ",
+  {
+   "p": "joseph",
+   "t": "Lepreux"
+  },
+  ". Dans la marge : N° 4, Naissance de ",
+  {
+   "p": "louis",
+   "t": "Lepreux Louis Théodore"
+  },
+  ", enfant légitime. ",
+  {
+   "p": "louis",
+   "t": "Lepreux Louis Théodore"
+  },
+  ", dont la naissance est constatée ci-contre, ",
+  {
+   "p": "mar",
+   "t": "a contracté mariage le vingt Janvier 1908 avec Lhermitte Angèle Lucie en la Mairie de Vichel-Nanteuil (Aisne)"
+  },
+  ". À Lucy-le-Bocage, le 30 janvier 1908. ",
+  {
+   "p": "dec",
+   "t": "Décédé le 18 Mars 1973 à Château Thierry"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 25 avril 1884 à sept heures du soir"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Louis Joseph Moyat, maire"
+  },
+  " de ",
+  {
+   "p": "lucy",
+   "t": "Lucy-le-Bocage"
+  },
+  ", ",
+  {
+   "p": "joseph",
+   "t": "Joseph Théodore Lepreux, 27 ans, domestique"
+  },
+  ", a présenté un garçon ",
+  {
+   "p": "date",
+   "t": "né à une heure et demie du matin"
+  },
+  ", qu’il a eu avec ",
+  {
+   "p": "delphine",
+   "t": "Delphine Crouzet, 21 ans"
+  },
+  ". Il l’appelle ",
+  {
+   "p": "louis",
+   "t": "Louis Théodore"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Jean Louis Mazerand, maçon, et Louis Laurent Leclert, cultivateur"
+  },
+  ". Marié ",
+  {
+   "p": "mar",
+   "t": "le 20 janvier 1908 à Vichel-Nanteuil avec Angèle Lucie Lhermitte"
+  },
+  ". Mort ",
+  {
+   "p": "dec",
+   "t": "le 18 mars 1973 à Château-Thierry"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Louis est le fils de Joseph Lepreux et de Delphine Crouzet."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "La marge donne son mariage de 1908 et son décès de 1973."
+  },
+  {
+   "statut": "Manque",
+   "texte": "L’acte de mariage de Vichel-Nanteuil n’est pas encore dans le dossier de famille. Il nommerait les parents d’Angèle."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

@@ -1,0 +1,441 @@
+{
+ "titre": "Naissance de Jean Floquet",
+ "date": "7 septembre 1813",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  130,
+  1170,
+  1130,
+  1575
+ ],
+ "resume": "Le maire écrit comme il parle : « akte denessans » pour acte de naissance, « Ceigne » pour signe. Il faut lire l’acte à voix haute pour le comprendre.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Colon",
+   "Paysan qui cultive la terre d’un autre et partage la récolte avec lui."
+  ],
+  [
+   "De ce enquis",
+   "Après qu’on leur a posé la question."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Bussière-Saint-Georges, 4E43/4 (1813-1822), vue 5.",
+ "personne": 3,
+ "image": "images/jean-1813.jpg",
+ "largeur": 2221,
+ "hauteur": 1617,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3e8f4cc5075/5b3e8f4cc8d53.fiche=arko_fiche_6081881bc4de5.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "sept septtambre mille huit Cant treize",
+   "note": "Le 7 septembre 1813.",
+   "zones": [
+    {
+     "p": [
+      [
+       495,
+       1188
+      ],
+      [
+       1000,
+       1202
+      ],
+      [
+       1000,
+       1242
+      ],
+      [
+       495,
+       1228
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "jan floquet",
+   "note": "Jean Floquet.",
+   "zones": [
+    {
+     "p": [
+      [
+       490,
+       1230
+      ],
+      [
+       645,
+       1228
+      ],
+      [
+       645,
+       1268
+      ],
+      [
+       490,
+       1270
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "michelle floquet",
+   "note": "Michel Floquet. Le maire écrit « michelle ».",
+   "zones": [
+    {
+     "p": [
+      [
+       866,
+       1238
+      ],
+      [
+       1086,
+       1236
+      ],
+      [
+       1086,
+       1276
+      ],
+      [
+       866,
+       1278
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "franssois Choimillait",
+   "note": "Françoise Chaumillat.",
+   "zones": [
+    {
+     "p": [
+      [
+       355,
+       1263
+      ],
+      [
+       602,
+       1270
+      ],
+      [
+       602,
+       1310
+      ],
+      [
+       355,
+       1303
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "Le village",
+   "lu": "bouichardous",
+   "note": "Le village des parents, à Bussière-Saint-Georges. Le nom est écrit au son, son orthographe d’aujourd’hui n’est pas vérifiée.",
+   "zones": [
+    {
+     "p": [
+      [
+       760,
+       1272
+      ],
+      [
+       905,
+       1274
+      ],
+      [
+       905,
+       1314
+      ],
+      [
+       760,
+       1312
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "jan aucler",
+   "note": "Jean Aucler, colon. C’est le seul témoin qui signe, dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       819,
+       1311
+      ],
+      [
+       950,
+       1315
+      ],
+      [
+       950,
+       1355
+      ],
+      [
+       819,
+       1351
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       155,
+       1420
+      ],
+      [
+       275,
+       1420
+      ],
+      [
+       275,
+       1472
+      ],
+      [
+       155,
+       1472
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "doute",
+   "nom": "Second témoin",
+   "lu": "jan yece",
+   "note": "Un maçon prénommé Jean. Son nom de famille n’est pas sûr.",
+   "zones": [
+    {
+     "p": [
+      [
+       598,
+       1343
+      ],
+      [
+       718,
+       1349
+      ],
+      [
+       718,
+       1389
+      ],
+      [
+       598,
+       1383
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "aucler maire",
+   "note": "La signature du maire. Il s’appelle Aucler, comme le premier témoin.",
+   "zones": [
+    {
+     "p": [
+      [
+       298,
+       1492
+      ],
+      [
+       440,
+       1492
+      ],
+      [
+       440,
+       1552
+      ],
+      [
+       298,
+       1552
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "aujour Dhuis le ",
+   {
+    "p": "date",
+    "t": "sept septtambre mille huit Cant treize"
+   }
+  ],
+  [
+   "akte denessans de ",
+   {
+    "p": "jean",
+    "t": "jan floquet"
+   },
+   " fit legittiem de ",
+   {
+    "p": "pere",
+    "t": "michelle floquet"
+   }
+  ],
+  [
+   "et de ",
+   {
+    "p": "mere",
+    "t": "franssois Choimillait"
+   },
+   " demeurrant a ",
+   {
+    "p": "lieu",
+    "t": "bouichardous"
+   },
+   " Collong Lant"
+  ],
+  [
+   "fant aete arConnuis masCullan premeir ",
+   {
+    "p": "t1",
+    "t": "jan aucler"
+   },
+   " demourran"
+  ],
+  [
+   "a bouichardous Collong et ",
+   {
+    "p": "t2",
+    "t": "jan [yece ?]"
+   },
+   " massont demeurran a bouichardou"
+  ],
+  [
+   "et mois maire deladit Comeune sout Ceigne jedonne lecteuir"
+  ],
+  [
+   "aupartiet Comparrante Cauittemmont quit ont Declarre ne"
+  ],
+  [
+   "saivoir seigne de sant quit sof ledit aucler quit seig avoic mais"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "t1",
+   "t": "Aucler"
+  },
+  ", ",
+  {
+   "p": "maire",
+   "t": "aucler maire"
+  }
+ ],
+ "moderne": [
+  "Aujourd’hui, le ",
+  {
+   "p": "date",
+   "t": "7 septembre 1813"
+  },
+  ", acte de naissance de ",
+  {
+   "p": "jean",
+   "t": "Jean Floquet"
+  },
+  ", fils légitime de ",
+  {
+   "p": "pere",
+   "t": "Michel Floquet"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Françoise Chaumillat"
+  },
+  ", demeurant à ",
+  {
+   "p": "lieu",
+   "t": "Bouichardous"
+  },
+  ", colons. L’enfant a été reconnu masculin. Premier témoin, ",
+  {
+   "p": "t1",
+   "t": "Jean Aucler"
+  },
+  ", demeurant à Bouichardous, colon, et ",
+  {
+   "p": "t2",
+   "t": "Jean [nom incertain]"
+  },
+  ", maçon, demeurant à Bouichardous. Et moi, maire de ladite commune, soussigné, je donne lecture aux parties comparantes, qui ont déclaré ne savoir signer, de ce enquis, sauf ledit Aucler, qui signe avec moi."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean est né le 7 septembre 1813, de Michel Floquet et de Françoise Chaumillat."
+  },
+  {
+   "statut": "Écart",
+   "texte": "Son acte de mariage, en 1840, le dit né en 1816. C’est l’acte de naissance qui fait foi."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

@@ -1,0 +1,1487 @@
+{
+ "titre": "Mariage de Théophile Desjardins et Marie Adolphine Leblanc",
+ "date": "10 juillet 1871",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  0,
+  0,
+  1908,
+  1409
+ ],
+ "resume": "Le jour de leurs noces, Théophile et Adolphine reconnaissent un petit garçon de trois ans, Armand Théophile. Il portait déjà le prénom de Théophile. La guerre contre la Prusse vient de finir.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Légitimer",
+   "Donner à un enfant né avant le mariage les mêmes droits qu’aux autres."
+  ],
+  [
+   "Enfant naturel",
+   "Né de parents qui ne sont pas mariés."
+  ],
+  [
+   "Tisseur",
+   "Ouvrier du tissage."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/desjardins-leblanc-1871.jpg",
+ "largeur": 1908,
+ "hauteur": 1409,
+ "numeros": true,
+ "lien": "",
+ "aide": "L’acte commence sur une page et finit au dos. Les deux pages sont réunies ici sur une seule image.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent soixante-onze, le dix Juillet à onze heures du matin",
+   "note": "Le 10 juillet 1871, à onze heures.",
+   "zones": [
+    {
+     "p": [
+      [
+       216,
+       89
+      ],
+      [
+       1011,
+       89
+      ],
+      [
+       1011,
+       125
+      ],
+      [
+       216,
+       125
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       204,
+       130
+      ],
+      [
+       437,
+       130
+      ],
+      [
+       437,
+       166
+      ],
+      [
+       204,
+       166
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theo",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Théophile Desjardins âgé de vingt-sept ans révolus, journalier",
+   "note": "Théophile, 27 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       813,
+       325
+      ],
+      [
+       1020,
+       327
+      ],
+      [
+       1020,
+       363
+      ],
+      [
+       813,
+       361
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       207,
+       364
+      ],
+      [
+       756,
+       365
+      ],
+      [
+       756,
+       401
+      ],
+      [
+       207,
+       400
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       17,
+       358
+      ],
+      [
+       175,
+       358
+      ],
+      [
+       175,
+       394
+      ],
+      [
+       17,
+       394
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       20,
+       398
+      ],
+      [
+       164,
+       398
+      ],
+      [
+       164,
+       434
+      ],
+      [
+       20,
+       434
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1581,
+       506
+      ],
+      [
+       1884,
+       506
+      ],
+      [
+       1884,
+       542
+      ],
+      [
+       1581,
+       542
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né à Hordain, le cinq Mars mil huit cent quarante-quatre",
+   "note": "Le 5 mars 1844, comme dans son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       776,
+       365
+      ],
+      [
+       1000,
+       367
+      ],
+      [
+       1000,
+       403
+      ],
+      [
+       776,
+       401
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       207,
+       401
+      ],
+      [
+       770,
+       403
+      ],
+      [
+       770,
+       439
+      ],
+      [
+       207,
+       437
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "Jeanbaptiste Desjardins, âgé de cinquante-huit ans, jardinier",
+   "note": "Jean-Baptiste, redevenu jardinier. Il était cabaretier en 1868.",
+   "zones": [
+    {
+     "p": [
+      [
+       419,
+       442
+      ],
+      [
+       1017,
+       446
+      ],
+      [
+       1017,
+       482
+      ],
+      [
+       419,
+       478
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       207,
+       480
+      ],
+      [
+       388,
+       480
+      ],
+      [
+       388,
+       516
+      ],
+      [
+       207,
+       516
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fel",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "Félicité Caplier, âgée de cinquante-quatre ans, ménagère",
+   "note": "Félicité Caplier. Elle ne sait pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       474,
+       480
+      ],
+      [
+       1020,
+       485
+      ],
+      [
+       1020,
+       521
+      ],
+      [
+       474,
+       516
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       218,
+       522
+      ],
+      [
+       399,
+       522
+      ],
+      [
+       399,
+       558
+      ],
+      [
+       218,
+       558
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adol",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Marie-Adolphine Leblanc, âgée d’environ vingt-quatre ans, journalière",
+   "note": "Marie Adolphine, 23 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       420,
+       566
+      ],
+      [
+       1028,
+       567
+      ],
+      [
+       1028,
+       603
+      ],
+      [
+       420,
+       602
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       209,
+       604
+      ],
+      [
+       534,
+       604
+      ],
+      [
+       534,
+       640
+      ],
+      [
+       209,
+       640
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       29,
+       480
+      ],
+      [
+       161,
+       480
+      ],
+      [
+       161,
+       516
+      ],
+      [
+       29,
+       516
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       20,
+       516
+      ],
+      [
+       213,
+       519
+      ],
+      [
+       213,
+       555
+      ],
+      [
+       20,
+       552
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1106,
+       547
+      ],
+      [
+       1555,
+       547
+      ],
+      [
+       1555,
+       583
+      ],
+      [
+       1106,
+       583
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adne",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "née en cette commune, le huit Décembre mil huit cent quarante-sept",
+   "note": "Le 8 décembre 1847, à Hordain.",
+   "zones": [
+    {
+     "p": [
+      [
+       551,
+       604
+      ],
+      [
+       1020,
+       607
+      ],
+      [
+       1020,
+       643
+      ],
+      [
+       551,
+       640
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       200,
+       640
+      ],
+      [
+       579,
+       642
+      ],
+      [
+       579,
+       678
+      ],
+      [
+       200,
+       676
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "victor",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "Victor Leblanc, âgé de quarante-neuf ans, journalier",
+   "note": "Victor Leblanc, présent. Il signe à côté de sa fille.",
+   "zones": [
+    {
+     "p": [
+      [
+       247,
+       684
+      ],
+      [
+       978,
+       689
+      ],
+      [
+       978,
+       725
+      ],
+      [
+       247,
+       720
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lucie",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "Lucie-Adélaïde Simon, décédée à Hordain, le douze Septembre mil huit cent soixante",
+   "note": "Morte le 12 septembre 1860, quand Adolphine avait douze ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       204,
+       765
+      ],
+      [
+       1016,
+       768
+      ],
+      [
+       1016,
+       804
+      ],
+      [
+       204,
+       801
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       204,
+       805
+      ],
+      [
+       506,
+       805
+      ],
+      [
+       506,
+       841
+      ],
+      [
+       204,
+       841
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arm",
+   "type": "epoux",
+   "nom": "L’enfant reconnu",
+   "lu": "ils reconnaissent et veulent légitimer un enfant du sexe masculin […] Armand-Théophile",
+   "note": "Armand Théophile, né le 15 janvier 1868, inscrit jusque-là comme « né de parents inconnus ». En 1909, il sera témoin au mariage de son frère Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       859,
+       1006
+      ],
+      [
+       1030,
+       1007
+      ],
+      [
+       1030,
+       1043
+      ],
+      [
+       859,
+       1042
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       211,
+       1045
+      ],
+      [
+       871,
+       1047
+      ],
+      [
+       871,
+       1083
+      ],
+      [
+       211,
+       1081
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       612,
+       1085
+      ],
+      [
+       1011,
+       1087
+      ],
+      [
+       1011,
+       1123
+      ],
+      [
+       612,
+       1121
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       209,
+       1126
+      ],
+      [
+       563,
+       1127
+      ],
+      [
+       563,
+       1163
+      ],
+      [
+       209,
+       1162
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       361,
+       1203
+      ],
+      [
+       631,
+       1205
+      ],
+      [
+       631,
+       1241
+      ],
+      [
+       361,
+       1239
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Pierre-Joseph Desjardins, peintre, frère ; Louis Desjardins, oncle ; Loignon Jeanbaptiste, fabricant de chaises, beau-frère ; Ernest Boda, tisseur",
+   "note": "Un frère, un oncle, un beau-frère venu d’Iwuy, et un ami qui ne sait pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1456,
+       586
+      ],
+      [
+       1769,
+       587
+      ],
+      [
+       1769,
+       623
+      ],
+      [
+       1456,
+       622
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1296,
+       628
+      ],
+      [
+       1604,
+       629
+      ],
+      [
+       1604,
+       665
+      ],
+      [
+       1296,
+       664
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1668,
+       628
+      ],
+      [
+       1882,
+       628
+      ],
+      [
+       1882,
+       664
+      ],
+      [
+       1668,
+       664
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1644,
+       669
+      ],
+      [
+       1861,
+       670
+      ],
+      [
+       1861,
+       706
+      ],
+      [
+       1644,
+       705
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1534,
+       709
+      ],
+      [
+       1823,
+       710
+      ],
+      [
+       1823,
+       746
+      ],
+      [
+       1534,
+       745
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1334,
+       753
+      ],
+      [
+       1887,
+       754
+      ],
+      [
+       1887,
+       790
+      ],
+      [
+       1334,
+       789
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1395,
+       793
+      ],
+      [
+       1569,
+       794
+      ],
+      [
+       1569,
+       830
+      ],
+      [
+       1395,
+       829
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sign",
+   "type": "temoin",
+   "nom": "Les signatures",
+   "lu": "Desjardins, Leblanc, desjardins, Leblanc, Desjardins, Desjardins, loignon jean baptiste",
+   "note": "Quatre Desjardins et deux Leblanc signent. L’acte ne dit pas laquelle est à qui.",
+   "zones": [
+    {
+     "p": [
+      [
+       1115,
+       1039
+      ],
+      [
+       1263,
+       1034
+      ],
+      [
+       1263,
+       1070
+      ],
+      [
+       1115,
+       1075
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1287,
+       1036
+      ],
+      [
+       1402,
+       1036
+      ],
+      [
+       1402,
+       1072
+      ],
+      [
+       1287,
+       1072
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1428,
+       1034
+      ],
+      [
+       1604,
+       1029
+      ],
+      [
+       1604,
+       1065
+      ],
+      [
+       1428,
+       1070
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1659,
+       1036
+      ],
+      [
+       1821,
+       1032
+      ],
+      [
+       1821,
+       1068
+      ],
+      [
+       1659,
+       1072
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1082,
+       1083
+      ],
+      [
+       1252,
+       1074
+      ],
+      [
+       1252,
+       1110
+      ],
+      [
+       1082,
+       1119
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1273,
+       1081
+      ],
+      [
+       1501,
+       1076
+      ],
+      [
+       1501,
+       1112
+      ],
+      [
+       1273,
+       1117
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1522,
+       1079
+      ],
+      [
+       1863,
+       1076
+      ],
+      [
+       1863,
+       1112
+      ],
+      [
+       1522,
+       1115
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adj",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "Auguste Oliviez, adjoint",
+   "note": "Il remplace le maire. Il sera maire à son tour en 1890.",
+   "zones": [
+    {
+     "p": [
+      [
+       684,
+       130
+      ],
+      [
+       1000,
+       133
+      ],
+      [
+       1000,
+       169
+      ],
+      [
+       684,
+       166
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1522,
+       1123
+      ],
+      [
+       1637,
+       1121
+      ],
+      [
+       1637,
+       1157
+      ],
+      [
+       1522,
+       1159
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent soixante-onze, le dix Juillet, à onze"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "heures du matin"
+   },
+   ", pardevant nous ",
+   {
+    "p": "adj",
+    "t": "Auguste Oliviez, adjoint"
+   }
+  ],
+  [
+   "remplissant en l’absence et par délégation spéciale du"
+  ],
+  [
+   "Maire, les fonctions d’officier de l’Etat-civil de la commu-"
+  ],
+  [
+   "ne d’Hordain, canton de Bouchain, arrondissement de"
+  ],
+  [
+   "Valenciennes, département du Nord, ont comparu publique-"
+  ],
+  [
+   "ment en notre maison commune, d’une part, ",
+   {
+    "p": "theo",
+    "t": "Théophile Desjardins"
+   }
+  ],
+  [
+   {
+    "p": "theo",
+    "t": "âgé de vingt-sept ans révolus, journalier"
+   },
+   ", ",
+   {
+    "p": "ne",
+    "t": "né à Hordain, le"
+   }
+  ],
+  [
+   {
+    "p": "ne",
+    "t": "cinq Mars mil huit cent quarante-quatre"
+   },
+   ", y domicilié, majeur,"
+  ],
+  [
+   "fils légitime de ",
+   {
+    "p": "jb",
+    "t": "Jeanbaptiste Desjardins, âgé de cinquante-huit"
+   }
+  ],
+  [
+   {
+    "p": "jb",
+    "t": "ans, jardinier"
+   },
+   ", et de ",
+   {
+    "p": "fel",
+    "t": "Félicité Caplier, âgée de cinquante-quatre"
+   }
+  ],
+  [
+   {
+    "p": "fel",
+    "t": "ans, ménagère"
+   },
+   ", de même domicile, ici présents et consentants,"
+  ],
+  [
+   "et, d’autre part, ",
+   {
+    "p": "adol",
+    "t": "Marie-Adolphine Leblanc, âgée d’environ vingt-"
+   }
+  ],
+  [
+   {
+    "p": "adol",
+    "t": "quatre ans, journalière"
+   },
+   ", ",
+   {
+    "p": "adne",
+    "t": "née en cette commune, le huit Décembre"
+   }
+  ],
+  [
+   {
+    "p": "adne",
+    "t": "mil huit cent quarante-sept"
+   },
+   ", y domiciliée, majeure, fille légitime"
+  ],
+  [
+   "de ",
+   {
+    "p": "victor",
+    "t": "Victor Leblanc, âgé de quarante-neuf ans, journalier"
+   },
+   ", do-"
+  ],
+  [
+   "micilié en ce même lieu, ici présent et consentant, et de feue"
+  ],
+  [
+   {
+    "p": "lucie",
+    "t": "Lucie-Adélaïde Simon, décédée à Hordain, le douze Septembre"
+   }
+  ],
+  [
+   {
+    "p": "lucie",
+    "t": "mil huit cent soixante"
+   },
+   ", lesquels nous ont requis de procéder à"
+  ],
+  [
+   "la célébration du mariage projeté entre eux, dont les publica-"
+  ],
+  [
+   "tions ont été faites en cette commune les dimanches vingt-cinq"
+  ],
+  [
+   "Juin et deux Juillet de la présente année, ainsi qu’il résulte"
+  ],
+  [
+   "du registre des publications qui a été mis sous nos yeux, les"
+  ],
+  [
+   "comparants nous ont en même temps déclaré qu’",
+   {
+    "p": "arm",
+    "t": "ils reconnaissent"
+   }
+  ],
+  [
+   {
+    "p": "arm",
+    "t": "et veulent légitimer un enfant du sexe masculin"
+   },
+   ", né d’Adolphine"
+  ],
+  [
+   "Leblanc et d’un père inconnu, ",
+   {
+    "p": "arm",
+    "t": "le quinze Janvier mil huit cent"
+   }
+  ],
+  [
+   {
+    "p": "arm",
+    "t": "soixante-huit, à Hordain"
+   },
+   ", et qui a été inscrit sur les registres"
+  ],
+  [
+   "de ladite commune, à la date du même jour sous les pré-"
+  ],
+  [
+   "noms de ",
+   {
+    "p": "arm",
+    "t": "Armand-Théophile"
+   },
+   ", et comme né de parents incon-"
+  ],
+  [
+   "nus. Aucune opposition audit mariage ne nous ayant été signi-"
+  ],
+  [
+   "fiée, faisant droit à leur réquisition, après avoir donné lecture"
+  ],
+  [
+   "des actes de naissance des futurs époux, de l’acte de décès de"
+  ],
+  [
+   "la mère de la future épouse, de l’acte de naissance de"
+  ],
+  [
+   "l’enfant naturel légitimé, et du chapitre six du titre du"
+  ],
+  [
+   "code civil intitulé : du mariage, sur les droits et devoirs"
+  ],
+  [
+   "respectifs des époux, après avoir, conformément à la loi, inter-"
+  ],
+  [
+   "pellé les futurs époux et les parties consentantes sur l’exis-"
+  ],
+  [
+   "tence d’un contrat de mariage, à quoi ils ont répondu qu’"
+  ],
+  [
+   "un contrat de cette nature a été passé devant maître Daix,"
+  ],
+  [
+   "notaire à Bouchain, le premier Juillet mil huit cent soixante-"
+  ],
+  [
+   "onze, lequel certificat nous a été remis aussitôt par les futurs"
+  ],
+  [
+   "époux, nous avons demandé au futur époux et à la future"
+  ],
+  [
+   "épouse s’ils veulent se prendre pour mari et pour femme, chacun"
+  ],
+  [
+   "d’eux ayant répondu séparément et affirmativement nous"
+  ],
+  [
+   "déclarons au nom de la loi que ",
+   {
+    "p": "theo",
+    "t": "Théophile Desjardins"
+   }
+  ],
+  [
+   "et ",
+   {
+    "p": "adol",
+    "t": "Marie-Adolphine Leblanc"
+   },
+   " sont unis par le mariage."
+  ],
+  [
+   "Ainsi fait en présence de ",
+   {
+    "p": "tem",
+    "t": "Pierre-Joseph Desjardins"
+   },
+   ", âgé de"
+  ],
+  [
+   "vingt-trois ans, ",
+   {
+    "p": "tem",
+    "t": "peintre, frère à l’époux"
+   },
+   ", de ",
+   {
+    "p": "tem",
+    "t": "Louis Desjardins"
+   },
+   ","
+  ],
+  [
+   "âgé de quarante-huit ans, journalier, ",
+   {
+    "p": "tem",
+    "t": "oncle à l’époux"
+   },
+   ","
+  ],
+  [
+   "domiciliés en cette commune, de ",
+   {
+    "p": "tem",
+    "t": "Loignon Jeanbaptiste"
+   },
+   ", âgé"
+  ],
+  [
+   "de vingt-huit ans, ",
+   {
+    "p": "tem",
+    "t": "fabricant de chaises, beau-frère à l’époux"
+   }
+  ],
+  [
+   "domicilié à Iwuy, et de ",
+   {
+    "p": "tem",
+    "t": "Ernest Boda"
+   },
+   ", âgé de trente-cinq ans,"
+  ],
+  [
+   "tisseur, domicilié à Hordain, non parent aux époux ; la mère"
+  ],
+  [
+   "de l’époux et le quatrième témoin ont déclaré ne pas savoir signer,"
+  ],
+  [
+   "l’époux, l’épouse, le père de l’époux et de l’épouse et les trois pre-"
+  ],
+  [
+   "miers témoins ont signé avec nous le présent acte ; le tout après"
+  ],
+  [
+   "qu’il leur en a été fait lecture."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "sign",
+   "t": "Desjardins — Leblanc — desjardins — Leblanc — Desjardins — Desjardins — loignon jean baptiste"
+  },
+  " — ",
+  {
+   "p": "adj",
+   "t": "A Oliviez"
+  },
+  ". Dans la marge : N° 63, Mariage ",
+  {
+   "p": "theo",
+   "t": "Desjardins Théophile"
+  },
+  " et ",
+  {
+   "p": "adol",
+   "t": "Leblanc Marie-Adolphine"
+  },
+  ", 10 Juillet. Cet acte contient reconnaissance et légitimation d’un enfant naturel non reconnu."
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 10 juillet 1871 à onze heures"
+  },
+  ", ",
+  {
+   "p": "theo",
+   "t": "Théophile Desjardins, journalier, 27 ans"
+  },
+  ", ",
+  {
+   "p": "ne",
+   "t": "né le 5 mars 1844"
+  },
+  ", fils de ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste, jardinier"
+  },
+  ", et de ",
+  {
+   "p": "fel",
+   "t": "Félicité Caplier"
+  },
+  ", a épousé ",
+  {
+   "p": "adol",
+   "t": "Marie Adolphine Leblanc, journalière"
+  },
+  ", ",
+  {
+   "p": "adne",
+   "t": "née le 8 décembre 1847"
+  },
+  ", fille de ",
+  {
+   "p": "victor",
+   "t": "Victor Leblanc, journalier"
+  },
+  ", et de ",
+  {
+   "p": "lucie",
+   "t": "Lucie Adélaïde Simon, morte en 1860"
+  },
+  ". Ils reconnaissent ",
+  {
+   "p": "arm",
+   "t": "leur fils Armand Théophile, né le 15 janvier 1868"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Pierre Joseph et Louis Desjardins, Jean-Baptiste Loignon et Ernest Boda"
+  },
+  ". ",
+  {
+   "p": "sign",
+   "t": "Tous signent sauf la mère du marié et le dernier témoin"
+  },
+  ". ",
+  {
+   "p": "adj",
+   "t": "Auguste Oliviez, adjoint"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Théophile est le fils de Jean-Baptiste Desjardins et de Félicité Caplier."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marie Adolphine est la fille de Victor Leblanc et de Lucie Adélaïde Simon."
+  },
+  {
+   "statut": "Écart",
+   "texte": "Plusieurs âges sont arrondis au-dessus : la mariée a 23 ans, pas 24."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

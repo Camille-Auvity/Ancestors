@@ -1,0 +1,807 @@
+{
+ "titre": "Décès d’Esprit Antoine Vellein",
+ "date": "29 juillet 1860",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  155,
+  60,
+  2860,
+  2030
+ ],
+ "resume": "Esprit meurt cinq mois après son père. Il n’est plus tisserand : il travaille au chemin de fer. C’est le premier cheminot de la famille, avant son fils et son petit-fils.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Débitant de vins",
+   "Il tient un petit café ou vend du vin au détail."
+  ]
+ ],
+ "source": "Orange (Vaucluse), décès de 1860, acte n° 132. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/esprit-vellein-1860.jpg",
+ "largeur": 3000,
+ "hauteur": 2146,
+ "numeros": true,
+ "lien": "",
+ "aide": "L’acte commence en bas de la page de gauche et finit en haut de la page de droite.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Soixante et le Vingt neuf Juillet",
+   "note": "Le 29 juillet 1860, à neuf heures et demie du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       813,
+       1621
+      ],
+      [
+       1432,
+       1612
+      ],
+      [
+       1432,
+       1654
+      ],
+      [
+       813,
+       1663
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "Jean baptiste Laurent Barnoin",
+   "note": "Il signera aussi la naissance de Jules, en 1869.",
+   "zones": [
+    {
+     "p": [
+      [
+       461,
+       1701
+      ],
+      [
+       1088,
+       1698
+      ],
+      [
+       1088,
+       1740
+      ],
+      [
+       461,
+       1743
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2360,
+       555
+      ],
+      [
+       2756,
+       537
+      ],
+      [
+       2756,
+       579
+      ],
+      [
+       2360,
+       597
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arn",
+   "type": "temoin",
+   "nom": "Un ami de longue date",
+   "lu": "florent Arnoux, menuisier",
+   "note": "Menuisier, 61 ans. Un Florent Arnoux, menuisier, était déjà témoin au mariage d’Esprit en 1823 : même nom, même métier, âge qui correspond.",
+   "zones": [
+    {
+     "p": [
+      [
+       472,
+       1852
+      ],
+      [
+       974,
+       1833
+      ],
+      [
+       974,
+       1875
+      ],
+      [
+       472,
+       1894
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1850,
+       500
+      ],
+      [
+       2312,
+       492
+      ],
+      [
+       2312,
+       534
+      ],
+      [
+       1850,
+       542
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tou",
+   "type": "temoin",
+   "nom": "Le second déclarant",
+   "lu": "pierre Antoine [Toussac ?]",
+   "note": "Un débitant de vins de 52 ans. Son nom se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       464,
+       1888
+      ],
+      [
+       908,
+       1883
+      ],
+      [
+       908,
+       1925
+      ],
+      [
+       464,
+       1930
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2414,
+       468
+      ],
+      [
+       2726,
+       456
+      ],
+      [
+       2726,
+       498
+      ],
+      [
+       2414,
+       510
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Esprit Antoine Vellein",
+   "note": "Esprit Antoine, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       197,
+       1709
+      ],
+      [
+       373,
+       1707
+      ],
+      [
+       373,
+       1749
+      ],
+      [
+       197,
+       1751
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       930,
+       1958
+      ],
+      [
+       1407,
+       1958
+      ],
+      [
+       1407,
+       2000
+      ],
+      [
+       930,
+       2000
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       167,
+       1756
+      ],
+      [
+       413,
+       1756
+      ],
+      [
+       413,
+       1798
+      ],
+      [
+       167,
+       1798
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "met",
+   "type": "lieu",
+   "nom": "Son métier",
+   "lu": "Employé au chemin de fer",
+   "note": "La ligne d’Avignon à Valence passe à Orange depuis 1854. Il a changé de métier vers cinquante ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1778,
+       111
+      ],
+      [
+       2312,
+       111
+      ],
+      [
+       2312,
+       153
+      ],
+      [
+       1778,
+       153
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "Soixante un ans",
+   "note": "Il a 59 ans : il est né le 18 avril 1801. L’acte se trompe de deux ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2333,
+       110
+      ],
+      [
+       2594,
+       110
+      ],
+      [
+       2594,
+       152
+      ],
+      [
+       2333,
+       152
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1778,
+       150
+      ],
+      [
+       1925,
+       150
+      ],
+      [
+       1925,
+       192
+      ],
+      [
+       1778,
+       192
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu Antoine Vellein",
+   "note": "Antoine Jacques, mort en février.",
+   "zones": [
+    {
+     "p": [
+      [
+       2591,
+       150
+      ],
+      [
+       2795,
+       150
+      ],
+      [
+       2795,
+       192
+      ],
+      [
+       2591,
+       192
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1784,
+       201
+      ],
+      [
+       1919,
+       201
+      ],
+      [
+       1919,
+       243
+      ],
+      [
+       1784,
+       243
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "défunte Marguerite Gazet",
+   "note": "Marguerite Gazet, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       2072,
+       200
+      ],
+      [
+       2534,
+       200
+      ],
+      [
+       2534,
+       242
+      ],
+      [
+       2072,
+       242
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eli",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "Elisabeth Saumade",
+   "note": "Élisabeth Saumade. Elle sera au mariage de leur fils en 1864.",
+   "zones": [
+    {
+     "p": [
+      [
+       1826,
+       248
+      ],
+      [
+       2231,
+       248
+      ],
+      [
+       2231,
+       290
+      ],
+      [
+       1826,
+       290
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "L’heure",
+   "lu": "aujourd’hui à Sept heures et demie du matin",
+   "note": "Deux heures avant la déclaration.",
+   "zones": [
+    {
+     "p": [
+      [
+       2438,
+       248
+      ],
+      [
+       2792,
+       245
+      ],
+      [
+       2792,
+       287
+      ],
+      [
+       2438,
+       290
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1787,
+       287
+      ],
+      [
+       2222,
+       285
+      ],
+      [
+       2222,
+       327
+      ],
+      [
+       1787,
+       329
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "rue du pont neuf",
+   "note": "Toujours la rue du Pont-Neuf.",
+   "zones": [
+    {
+     "p": [
+      [
+       2582,
+       290
+      ],
+      [
+       2792,
+       286
+      ],
+      [
+       2792,
+       328
+      ],
+      [
+       2582,
+       332
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1790,
+       327
+      ],
+      [
+       1886,
+       327
+      ],
+      [
+       1886,
+       369
+      ],
+      [
+       1790,
+       369
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit Cent ",
+   {
+    "p": "date",
+    "t": "Soixante Et le Vingt neuf Juillet"
+   },
+   ","
+  ],
+  [
+   "à neuf heures et demie du matin, par devant nous"
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Jean baptiste Laurent Barnoin"
+   },
+   ", adjoint du maire"
+  ],
+  [
+   "de la Ville d’Orange, délégué pour remplir les fonctions"
+  ],
+  [
+   "d’officier de l’état Civil, Sont Comparus les Sieurs"
+  ],
+  [
+   {
+    "p": "arn",
+    "t": "florent Arnoux, menuisier"
+   },
+   ", âgé de Soixante un ans,"
+  ],
+  [
+   {
+    "p": "tou",
+    "t": "pierre Antoine [Toussac ?]"
+   },
+   ", débitant de Vins, âgé de"
+  ],
+  [
+   "Cinquante Deux ans, domiciliés à Orange, lesquels"
+  ],
+  [
+   "nous ont déclaré qu’",
+   {
+    "p": "esp",
+    "t": "Esprit Antoine Vellein"
+   }
+  ],
+  [
+   {
+    "p": "met",
+    "t": "Employé au chemin de fer"
+   },
+   ", ",
+   {
+    "p": "age",
+    "t": "âgé de Soixante"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "un ans"
+   },
+   ", né et domicilié à Orange, fils de ",
+   {
+    "p": "pere",
+    "t": "feu Antoine"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "Vellein"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "défunte Marguerite Gazet"
+   },
+   ", époux"
+  ],
+  [
+   "d’",
+   {
+    "p": "eli",
+    "t": "Elisabeth Saumade"
+   },
+   ", est décédé ",
+   {
+    "p": "mort",
+    "t": "aujourd’hui à Sept"
+   }
+  ],
+  [
+   {
+    "p": "mort",
+    "t": "heures et demie du matin"
+   },
+   ", dans Son domicile, ",
+   {
+    "p": "rue",
+    "t": "rue du pont"
+   }
+  ],
+  [
+   {
+    "p": "rue",
+    "t": "neuf"
+   },
+   ". après nous Etre assuré du décès avons Dressé"
+  ],
+  [
+   "le présent acte que les Comparants ont Signé avec"
+  ],
+  [
+   "nous après qu’il en a été donné Lecture."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "arn",
+   "t": "florent arnoux"
+  },
+  " — ",
+  {
+   "p": "tou",
+   "t": "Toussac pierre"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "B. Barnoin adjt"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 29 juillet 1860"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "l’adjoint Barnoin"
+  },
+  ", ",
+  {
+   "p": "arn",
+   "t": "Florent Arnoux, menuisier"
+  },
+  ", et ",
+  {
+   "p": "tou",
+   "t": "Pierre Antoine Toussac, débitant de vins"
+  },
+  ", déclarent la mort d’",
+  {
+   "p": "esp",
+   "t": "Esprit Antoine Vellein"
+  },
+  ", ",
+  {
+   "p": "met",
+   "t": "employé au chemin de fer"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "61 ans"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "feu Antoine"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "feue Marguerite Gazet"
+  },
+  ", mari d’",
+  {
+   "p": "eli",
+   "t": "Élisabeth Saumade"
+  },
+  ". Il est mort ",
+  {
+   "p": "mort",
+   "t": "ce matin à sept heures et demie"
+  },
+  ", chez lui, ",
+  {
+   "p": "rue",
+   "t": "rue du Pont-Neuf"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Esprit est le fils d’Antoine et de Marguerite Gazet, et le mari d’Élisabeth Saumade."
+  },
+  {
+   "statut": "Écart",
+   "texte": "L’âge de l’acte est faux de deux ans."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

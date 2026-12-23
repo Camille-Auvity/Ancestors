@@ -1,0 +1,1666 @@
+{
+ "titre": "Mariage de Georges Desjardins et Marie Philomène Telle",
+ "date": "3 novembre 1909",
+ "lieu": "Celles-sur-Aisne (Aisne)",
+ "cadre": [
+  0,
+  0,
+  3846,
+  1961
+ ],
+ "resume": "Comme ses parents en 1871, Georges reconnaît le jour de son mariage un enfant déjà né : Marcelle, quatre ans. Marie Philomène, elle, n’avait été reconnue par sa propre mère que quatre semaines plus tôt, à vingt-deux ans.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Légitimation",
+   "L’enfant né avant le mariage reçoit les mêmes droits que les autres."
+  ],
+  [
+   "Mérite agricole",
+   "Une décoration donnée pour services rendus à l’agriculture."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 6,
+ "image": "images/desjardins-telle-1909.jpg",
+ "largeur": 3846,
+ "hauteur": 1961,
+ "numeros": true,
+ "lien": "",
+ "aide": "L’acte tient sur trois pages, réunies ici sur une seule image.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’An mil neuf cent-neuf, le trois Novembre à cinq heures et demie du soir",
+   "note": "Le 3 novembre 1909, à dix-sept heures trente.",
+   "zones": [
+    {
+     "p": [
+      [
+       391,
+       113
+      ],
+      [
+       1383,
+       113
+      ],
+      [
+       1383,
+       162
+      ],
+      [
+       391,
+       162
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       375,
+       177
+      ],
+      [
+       988,
+       177
+      ],
+      [
+       988,
+       226
+      ],
+      [
+       375,
+       226
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       16,
+       621
+      ],
+      [
+       320,
+       623
+      ],
+      [
+       320,
+       672
+      ],
+      [
+       16,
+       670
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "georges",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Desjardins Georges, âgé de vingt-trois ans, manouvrier",
+   "note": "Georges, 23 ans. Il signe en toutes lettres.",
+   "zones": [
+    {
+     "p": [
+      [
+       476,
+       548
+      ],
+      [
+       1328,
+       550
+      ],
+      [
+       1328,
+       599
+      ],
+      [
+       476,
+       597
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       375,
+       613
+      ],
+      [
+       601,
+       613
+      ],
+      [
+       601,
+       662
+      ],
+      [
+       375,
+       662
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       12,
+       240
+      ],
+      [
+       316,
+       240
+      ],
+      [
+       316,
+       289
+      ],
+      [
+       12,
+       289
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       4,
+       304
+      ],
+      [
+       102,
+       304
+      ],
+      [
+       102,
+       353
+      ],
+      [
+       4,
+       353
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2836,
+       88
+      ],
+      [
+       3165,
+       88
+      ],
+      [
+       3165,
+       137
+      ],
+      [
+       2836,
+       137
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3223,
+       1627
+      ],
+      [
+       3641,
+       1627
+      ],
+      [
+       3641,
+       1676
+      ],
+      [
+       3223,
+       1676
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né le quinze Avril mil huit cent quatre-vingt-six",
+   "note": "Le 15 avril 1886, à Celles-sur-Aisne.",
+   "zones": [
+    {
+     "p": [
+      [
+       441,
+       675
+      ],
+      [
+       1383,
+       671
+      ],
+      [
+       1383,
+       720
+      ],
+      [
+       441,
+       724
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       375,
+       738
+      ],
+      [
+       566,
+       738
+      ],
+      [
+       566,
+       787
+      ],
+      [
+       375,
+       787
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theo",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "Desjardins Théophile, âgé de soixante-six ans, manouvrier",
+   "note": "Théophile, présent. Il a 65 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       948,
+       798
+      ],
+      [
+       1383,
+       798
+      ],
+      [
+       1383,
+       847
+      ],
+      [
+       948,
+       847
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       378,
+       864
+      ],
+      [
+       1146,
+       861
+      ],
+      [
+       1146,
+       910
+      ],
+      [
+       378,
+       913
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2972,
+       1752
+      ],
+      [
+       3384,
+       1745
+      ],
+      [
+       3384,
+       1794
+      ],
+      [
+       2972,
+       1801
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adol",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "défunte Leblanc Adolphine, décédée en cette commune, le vingt-trois Octobre mil neuf cent huit",
+   "note": "Adolphine, morte un an plus tôt, le 23 octobre 1908.",
+   "zones": [
+    {
+     "p": [
+      [
+       989,
+       919
+      ],
+      [
+       1353,
+       918
+      ],
+      [
+       1353,
+       967
+      ],
+      [
+       989,
+       968
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       375,
+       986
+      ],
+      [
+       1391,
+       980
+      ],
+      [
+       1391,
+       1029
+      ],
+      [
+       375,
+       1035
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       387,
+       1047
+      ],
+      [
+       939,
+       1047
+      ],
+      [
+       939,
+       1096
+      ],
+      [
+       387,
+       1096
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Telle Marie-Philomène, âgée de vingt-deux ans",
+   "note": "Marie Philomène. Elle vivra jusqu’au 1er décembre 1992, à 105 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1012,
+       1170
+      ],
+      [
+       1374,
+       1170
+      ],
+      [
+       1374,
+       1219
+      ],
+      [
+       1012,
+       1219
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       381,
+       1234
+      ],
+      [
+       1000,
+       1233
+      ],
+      [
+       1000,
+       1282
+      ],
+      [
+       381,
+       1283
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       16,
+       371
+      ],
+      [
+       367,
+       371
+      ],
+      [
+       367,
+       420
+      ],
+      [
+       16,
+       420
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3251,
+       88
+      ],
+      [
+       3679,
+       88
+      ],
+      [
+       3679,
+       137
+      ],
+      [
+       3251,
+       137
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2873,
+       1630
+      ],
+      [
+       3185,
+       1630
+      ],
+      [
+       3185,
+       1679
+      ],
+      [
+       2873,
+       1679
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ham",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "Ham (Somme), où elle est née le trente mai mil huit cent quatre-vingt-sept",
+   "note": "Le 30 mai 1887 à Ham, dans la Somme.",
+   "zones": [
+    {
+     "p": [
+      [
+       641,
+       1296
+      ],
+      [
+       1365,
+       1290
+      ],
+      [
+       1365,
+       1339
+      ],
+      [
+       641,
+       1345
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       381,
+       1357
+      ],
+      [
+       1318,
+       1354
+      ],
+      [
+       1318,
+       1403
+      ],
+      [
+       381,
+       1406
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "Telle Marie-Louise-Philomène, âgée de soixante-six ans",
+   "note": "Marie Louise Philomène Telle, présente. Elle signe d’une main tremblée.",
+   "zones": [
+    {
+     "p": [
+      [
+       1470,
+       34
+      ],
+      [
+       2425,
+       33
+      ],
+      [
+       2425,
+       82
+      ],
+      [
+       1470,
+       83
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1489,
+       93
+      ],
+      [
+       1723,
+       93
+      ],
+      [
+       1723,
+       142
+      ],
+      [
+       1489,
+       142
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3416,
+       1757
+      ],
+      [
+       3728,
+       1751
+      ],
+      [
+       3728,
+       1800
+      ],
+      [
+       3416,
+       1806
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "doute",
+   "nom": "Le père de la mariée",
+   "lu": "de père non dénommé",
+   "note": "L’acte ne nomme pas son père. C’est une réponse de l’acte, pas un mot illisible.",
+   "zones": [
+    {
+     "p": [
+      [
+       1623,
+       154
+      ],
+      [
+       2058,
+       154
+      ],
+      [
+       2058,
+       203
+      ],
+      [
+       1623,
+       203
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rec",
+   "type": "parent",
+   "nom": "Une reconnaissance tardive",
+   "lu": "reconnue par sa mère, le six octobre dernier",
+   "note": "Sa mère l’a reconnue officiellement le 6 octobre 1909, sans doute pour préparer le mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       2188,
+       154
+      ],
+      [
+       2425,
+       154
+      ],
+      [
+       2425,
+       203
+      ],
+      [
+       2188,
+       203
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1461,
+       215
+      ],
+      [
+       2091,
+       215
+      ],
+      [
+       2091,
+       264
+      ],
+      [
+       1461,
+       264
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marc",
+   "type": "epoux",
+   "nom": "L’enfant reconnue",
+   "lu": "une enfant du sexe féminin […] Telle Marcelle-Camille",
+   "note": "Marcelle Camille, inscrite à Ham le 23 juin 1905. Elle devient une Desjardins.",
+   "zones": [
+    {
+     "p": [
+      [
+       2954,
+       322
+      ],
+      [
+       3514,
+       322
+      ],
+      [
+       3514,
+       371
+      ],
+      [
+       2954,
+       371
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3026,
+       384
+      ],
+      [
+       3751,
+       384
+      ],
+      [
+       3751,
+       433
+      ],
+      [
+       3026,
+       433
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3220,
+       510
+      ],
+      [
+       3641,
+       510
+      ],
+      [
+       3641,
+       559
+      ],
+      [
+       3220,
+       559
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2830,
+       632
+      ],
+      [
+       3410,
+       631
+      ],
+      [
+       3410,
+       680
+      ],
+      [
+       2830,
+       681
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Franjus Eugène, garde champêtre ; Minouflet François-Alexandre, instituteur ; Desjardins Laure, cuisinière ; Desjardins Armand-Théophile, manouvrier",
+   "note": "Armand Théophile est l’enfant reconnu au mariage de 1871 : c’est le frère de Georges. L’acte dit pourtant « ami de l’épouse ».",
+   "zones": [
+    {
+     "p": [
+      [
+       3058,
+       883
+      ],
+      [
+       3350,
+       883
+      ],
+      [
+       3350,
+       932
+      ],
+      [
+       3058,
+       932
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2917,
+       944
+      ],
+      [
+       3249,
+       944
+      ],
+      [
+       3249,
+       993
+      ],
+      [
+       2917,
+       993
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3269,
+       944
+      ],
+      [
+       3823,
+       944
+      ],
+      [
+       3823,
+       993
+      ],
+      [
+       3269,
+       993
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3338,
+       1007
+      ],
+      [
+       3529,
+       1007
+      ],
+      [
+       3529,
+       1056
+      ],
+      [
+       3338,
+       1056
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3168,
+       1133
+      ],
+      [
+       3514,
+       1133
+      ],
+      [
+       3514,
+       1182
+      ],
+      [
+       3168,
+       1182
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3038,
+       1195
+      ],
+      [
+       3205,
+       1195
+      ],
+      [
+       3205,
+       1244
+      ],
+      [
+       3038,
+       1244
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2813,
+       1316
+      ],
+      [
+       3445,
+       1316
+      ],
+      [
+       3445,
+       1365
+      ],
+      [
+       2813,
+       1365
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2946,
+       1696
+      ],
+      [
+       3263,
+       1693
+      ],
+      [
+       3263,
+       1742
+      ],
+      [
+       2946,
+       1745
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3563,
+       1682
+      ],
+      [
+       3791,
+       1676
+      ],
+      [
+       3791,
+       1725
+      ],
+      [
+       3563,
+       1731
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2914,
+       1812
+      ],
+      [
+       3413,
+       1809
+      ],
+      [
+       3413,
+       1858
+      ],
+      [
+       2914,
+       1861
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3428,
+       1817
+      ],
+      [
+       3733,
+       1814
+      ],
+      [
+       3733,
+       1863
+      ],
+      [
+       3428,
+       1866
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Terlet Clément, chevalier du Mérite Agricole",
+   "note": "Le maire de Celles.",
+   "zones": [
+    {
+     "p": [
+      [
+       1129,
+       240
+      ],
+      [
+       1383,
+       238
+      ],
+      [
+       1383,
+       287
+      ],
+      [
+       1129,
+       289
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       375,
+       303
+      ],
+      [
+       984,
+       302
+      ],
+      [
+       984,
+       351
+      ],
+      [
+       375,
+       352
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2940,
+       1875
+      ],
+      [
+       3159,
+       1866
+      ],
+      [
+       3159,
+       1915
+      ],
+      [
+       2940,
+       1924
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’An mil neuf cent-neuf, le trois Novembre"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "à cinq heures et demie du soir"
+   },
+   ". En la Mairie,"
+  ],
+  [
+   "publiquement, et pardevant Nous ",
+   {
+    "p": "maire",
+    "t": "Terlet Clément,"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "chevalier du Mérite Agricole"
+   },
+   ", Maire et Officier"
+  ],
+  [
+   "de l’Etat civil de la commune de Celles-sur-"
+  ],
+  [
+   "Aisne, canton de Vailly, arrondissement de"
+  ],
+  [
+   "Soissons, département de l’Aisne. Ont compa-"
+  ],
+  [
+   "ru : ",
+   {
+    "p": "georges",
+    "t": "Desjardins Georges, âgé de vingt-trois ans,"
+   }
+  ],
+  [
+   {
+    "p": "georges",
+    "t": "manouvrier"
+   },
+   ", domicilié à Celles-sur-Aisne, où il"
+  ],
+  [
+   "est ",
+   {
+    "p": "ne",
+    "t": "né le quinze Avril mil huit cent quatre-"
+   }
+  ],
+  [
+   {
+    "p": "ne",
+    "t": "vingt-six"
+   },
+   ", ainsi qu’il résulte des registres de cette"
+  ],
+  [
+   "commune, fils majeur de ",
+   {
+    "p": "theo",
+    "t": "Desjardins Théophile,"
+   }
+  ],
+  [
+   {
+    "p": "theo",
+    "t": "âgé de soixante-six ans, manouvrier"
+   },
+   ", demeurant"
+  ],
+  [
+   "audit Celles-sur-Aisne, et de ",
+   {
+    "p": "adol",
+    "t": "défunte Leblanc"
+   }
+  ],
+  [
+   {
+    "p": "adol",
+    "t": "Adolphine, décédée en cette commune, le vingt-trois"
+   }
+  ],
+  [
+   {
+    "p": "adol",
+    "t": "Octobre, mil neuf cent huit"
+   },
+   ", suivant l’énonciation"
+  ],
+  [
+   "portée aux Registre de cette Commune, ici présent"
+  ],
+  [
+   "et consentant, d’une part ; Et ",
+   {
+    "p": "marie",
+    "t": "Telle Marie-Philo-"
+   }
+  ],
+  [
+   {
+    "p": "marie",
+    "t": "mène, âgée de vingt-deux ans"
+   },
+   ", sans profession,"
+  ],
+  [
+   "domiciliée à ",
+   {
+    "p": "ham",
+    "t": "Ham (Somme), où elle est née le"
+   }
+  ],
+  [
+   {
+    "p": "ham",
+    "t": "trente mai mil huit cent quatre-vingt-sept"
+   },
+   ","
+  ],
+  [
+   "ainsi qu’il résulte de son acte de naissance"
+  ],
+  [
+   "qu’elle nous a représenté, fille majeure de"
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "Telle Marie-Louise-Philomène, âgée de soixante-"
+   }
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "six ans"
+   },
+   ", sans profession, domiciliée audit"
+  ],
+  [
+   "Ham, ",
+   {
+    "p": "pere",
+    "t": "de père non dénommé"
+   },
+   ", mais ",
+   {
+    "p": "rec",
+    "t": "reconnue par"
+   }
+  ],
+  [
+   {
+    "p": "rec",
+    "t": "sa mère, le six octobre dernier"
+   },
+   " suivant mention"
+  ],
+  [
+   "inscrite en marge de son acte de naissance, ici"
+  ],
+  [
+   "présente et consentante, d’autre part ; Lesquels"
+  ],
+  [
+   "nous ont requis de procéder à la célébration"
+  ],
+  [
+   "du mariage projeté entre eux et dont les publi-"
+  ],
+  [
+   "cations ont été faites à Celles-sur-Aisne et à"
+  ],
+  [
+   "Ham, les huit et dix octobre présent mois,"
+  ],
+  [
+   "pendant les dix jours prescrits, sans qu’il se"
+  ],
+  [
+   "soit présenté d’opposition, ainsi qu’il résulte"
+  ],
+  [
+   "des registres de publications de cette commune"
+  ],
+  [
+   "et d’un certificat délivré par Monsieur le"
+  ],
+  [
+   "Maire de Ham ; Nous avons demandé aux"
+  ],
+  [
+   "futurs époux ainsi qu’aux personnes présentes"
+  ],
+  [
+   "ayant qualité pour autoriser le mariage, s’il"
+  ],
+  [
+   "a été fait un contrat de mariage, ils nous ont"
+  ],
+  [
+   "déclaré qu’ils n’en avaient point fait. Aucune"
+  ],
+  [
+   "opposition audit mariage n’ayant été signifiée"
+  ],
+  [
+   "faisant droit à la réquisition qui nous a"
+  ],
+  [
+   "été adressée, lecture faite, tant des actes repré-"
+  ],
+  [
+   "sentés qui demeureront annexés au présent après"
+  ],
+  [
+   "avoir été paraphés par les parties et par nous,"
+  ],
+  [
+   "que du chapitre six, du titre cinq du Code civil,"
+  ],
+  [
+   "intitulé : du Mariage, le futur ayant justifié"
+  ],
+  [
+   "de sa situation au point de vue du recrutement,"
+  ],
+  [
+   "par la production de son livret militaire, nous"
+  ],
+  [
+   "avons demandé aux Contractants s’ils veulent"
+  ],
+  [
+   "se prendre pour époux, sur leur réponse séparée"
+  ],
+  [
+   "et affirmative, déclarons au nom de la loi que"
+  ],
+  [
+   {
+    "p": "georges",
+    "t": "Desjardins Georges"
+   },
+   " et ",
+   {
+    "p": "marie",
+    "t": "Telle Marie-Philomène"
+   },
+   ", sont"
+  ],
+  [
+   "unis par le mariage. Lesdits Desjardins Georges"
+  ],
+  [
+   "et Telle Marie-Philomène nous ont déclaré qu’"
+  ],
+  [
+   "antérieurement à leur présent mariage il est issu"
+  ],
+  [
+   "d’eux ",
+   {
+    "p": "marc",
+    "t": "une enfant du sexe féminin"
+   },
+   ", qui a été"
+  ],
+  [
+   "inscrite ",
+   {
+    "p": "marc",
+    "t": "le vingt-trois juin, mil neuf cent cinq"
+   },
+   ", sur"
+  ],
+  [
+   "les registres de la Mairie de Ham, (Somme), sous les"
+  ],
+  [
+   "nom et prénoms de ",
+   {
+    "p": "marc",
+    "t": "Telle Marcelle-Camille"
+   },
+   ", comme"
+  ],
+  [
+   "née de Telle Marie-Philomène, qu’ils reconnaissent"
+  ],
+  [
+   {
+    "p": "marc",
+    "t": "cette enfant comme leur fille"
+   },
+   ", qu’ils entendent"
+  ],
+  [
+   "qu’elle jouisse du bienfait de la légitimation"
+  ],
+  [
+   "autorisée par l’article trois cent trente et un du"
+  ],
+  [
+   "Code civil. De quoi nous avons rédigé acte en"
+  ],
+  [
+   "présence de ",
+   {
+    "p": "tem",
+    "t": "Franjus Eugène"
+   },
+   ", âgé de soixante-treize"
+  ],
+  [
+   "ans, ",
+   {
+    "p": "tem",
+    "t": "garde-champêtre ; Minouflet François-Alexandre"
+   },
+   ","
+  ],
+  [
+   "âgé de quarante-neuf ans, ",
+   {
+    "p": "tem",
+    "t": "instituteur"
+   },
+   ", tous deux"
+  ],
+  [
+   "domiciliés à Celles-sur-Aisne, non parents, mais"
+  ],
+  [
+   "amis de l’époux ; ",
+   {
+    "p": "tem",
+    "t": "Desjardins Laure"
+   },
+   ", âgée de trente-"
+  ],
+  [
+   "sept ans, ",
+   {
+    "p": "tem",
+    "t": "cuisinière"
+   },
+   ", demeurant à Reims (Marne)"
+  ],
+  [
+   "rue Boulard, numéro trois, amie seulement de l’épouse,"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Desjardins Armand-Théophile"
+   },
+   ", âgé de quarante"
+  ],
+  [
+   "et un ans, manouvrier, domicilié à Celles-sur-"
+  ],
+  [
+   "Aisne, aussi ami de l’Epouse. Et ont les Comparants"
+  ],
+  [
+   "et les témoins signé avec nous le présent acte"
+  ],
+  [
+   "après lecture faite."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "marie",
+   "t": "Marie Telle"
+  },
+  " — ",
+  {
+   "p": "georges",
+   "t": "Georges Desjardins"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Franjus — Minouflet"
+  },
+  " — ",
+  {
+   "p": "theo",
+   "t": "Desjardins"
+  },
+  " — ",
+  {
+   "p": "mere",
+   "t": "Telle L P"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "L Desjardins — Desjardin Armand"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "C. Terlet"
+  },
+  ". Dans la marge : N° 16, Mariage de ",
+  {
+   "p": "georges",
+   "t": "Desjardins Georges"
+  },
+  ", 23 ans, et ",
+  {
+   "p": "marie",
+   "t": "Telle Marie-Philomène"
+  },
+  ", 22 ans, tous deux célibataires. ",
+  {
+   "p": "date",
+   "t": "Du 3 Novembre 1909"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 3 novembre 1909 à cinq heures et demie du soir"
+  },
+  ", ",
+  {
+   "p": "georges",
+   "t": "Georges Desjardins, manouvrier, 23 ans"
+  },
+  ", ",
+  {
+   "p": "ne",
+   "t": "né le 15 avril 1886"
+  },
+  ", fils de ",
+  {
+   "p": "theo",
+   "t": "Théophile"
+  },
+  " et d’",
+  {
+   "p": "adol",
+   "t": "Adolphine Leblanc, morte le 23 octobre 1908"
+  },
+  ", a épousé ",
+  {
+   "p": "marie",
+   "t": "Marie Philomène Telle, 22 ans"
+  },
+  ", ",
+  {
+   "p": "ham",
+   "t": "née à Ham le 30 mai 1887"
+  },
+  ", fille de ",
+  {
+   "p": "mere",
+   "t": "Marie Louise Philomène Telle"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "père non nommé"
+  },
+  ", ",
+  {
+   "p": "rec",
+   "t": "reconnue par sa mère le 6 octobre 1909"
+  },
+  ". Ils reconnaissent ",
+  {
+   "p": "marc",
+   "t": "leur fille Marcelle Camille, inscrite à Ham le 23 juin 1905"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Eugène Franjus, François Alexandre Minouflet, Laure et Armand Théophile Desjardins"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "Clément Terlet, maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Georges est le fils de Théophile Desjardins et d’Adolphine Leblanc."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marie Philomène est la fille de Marie Louise Philomène Telle."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "L’acte dit Laure Desjardins et Armand « amis » de la mariée. Armand est un frère de Georges ; Laure est peut-être une sœur, rien ici ne le prouve."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

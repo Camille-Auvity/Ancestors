@@ -1,0 +1,1034 @@
+{
+ "titre": "Mariage d’Antoine Beaujard et Jeanne Ladet",
+ "date": "25 juin 1850",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  1430,
+  20,
+  2700,
+  1860
+ ],
+ "resume": "Antoine a 28 ans, Jeanne en a 23. Lui vit aux Guérins avec son père. Elle est domestique à la Petite Bétoulle, à Bussière-Saint-Georges. Deux Étienne Beaujard sont témoins : le frère et l’oncle du marié.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Frère germain",
+   "Frère de même père et de même mère."
+  ],
+  [
+   "Maison commune",
+   "La mairie."
+  ],
+  [
+   "Requérir",
+   "Demander officiellement."
+  ]
+ ],
+ "source": "État civil de Nouzerines, mariages de 1850, acte n° 3. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/beaujard-ladet-1850.jpg",
+ "largeur": 2800,
+ "hauteur": 1907,
+ "numeros": false,
+ "lien": "",
+ "aide": "L’acte est long. Les formules toutes faites sont abrégées par (…).",
+ "passages": [
+  {
+   "id": "antoine",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "antoine Beaujard",
+   "note": "Antoine Beaujard, cultivateur.",
+   "zones": [
+    {
+     "p": [
+      [
+       2186,
+       209
+      ],
+      [
+       2523,
+       213
+      ],
+      [
+       2523,
+       247
+      ],
+      [
+       2186,
+       243
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1495,
+       262
+      ],
+      [
+       1645,
+       257
+      ],
+      [
+       1645,
+       291
+      ],
+      [
+       1495,
+       296
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1444,
+       287
+      ],
+      [
+       1563,
+       287
+      ],
+      [
+       1563,
+       321
+      ],
+      [
+       1444,
+       321
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1767,
+       1392
+      ],
+      [
+       2100,
+       1365
+      ],
+      [
+       2100,
+       1399
+      ],
+      [
+       1767,
+       1426
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "mil huit cent cinquante, le vingt cinq juin",
+   "note": "Le 25 juin 1850, à neuf heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1842,
+       59
+      ],
+      [
+       2570,
+       70
+      ],
+      [
+       2570,
+       104
+      ],
+      [
+       1842,
+       93
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "pierre antoine Beaufils",
+   "note": "Pierre Antoine Beaufils. C’est lui qui avait écrit l’acte de naissance d’Antoine.",
+   "zones": [
+    {
+     "p": [
+      [
+       2369,
+       110
+      ],
+      [
+       2684,
+       108
+      ],
+      [
+       2684,
+       142
+      ],
+      [
+       2369,
+       144
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2387,
+       1793
+      ],
+      [
+       2523,
+       1786
+      ],
+      [
+       2523,
+       1820
+      ],
+      [
+       2387,
+       1827
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nan",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "le vingt quatre avril, mil huit cent vingt deux",
+   "note": "Le 24 avril 1822, à Nouzerines : c’est ce que dit son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       1677,
+       275
+      ],
+      [
+       2684,
+       253
+      ],
+      [
+       2684,
+       287
+      ],
+      [
+       1677,
+       309
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "gabriel Beaujard",
+   "note": "Gabriel Beaujard, cultivateur, présent.",
+   "zones": [
+    {
+     "p": [
+      [
+       2168,
+       295
+      ],
+      [
+       2462,
+       292
+      ],
+      [
+       2462,
+       326
+      ],
+      [
+       2168,
+       329
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "marie Bourdeau, décédée",
+   "note": "Marie Bourdeau, morte à Nouzerines le 5 juin 1825. Antoine avait trois ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1774,
+       360
+      ],
+      [
+       2079,
+       341
+      ],
+      [
+       2079,
+       375
+      ],
+      [
+       1774,
+       394
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2107,
+       335
+      ],
+      [
+       2638,
+       328
+      ],
+      [
+       2638,
+       362
+      ],
+      [
+       2107,
+       369
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1681,
+       414
+      ],
+      [
+       2204,
+       382
+      ],
+      [
+       2204,
+       416
+      ],
+      [
+       1681,
+       448
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guer",
+   "type": "lieu",
+   "nom": "Où vit le marié",
+   "lu": "lieu des guérins",
+   "note": "Les Guérins, à Nouzerines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1677,
+       447
+      ],
+      [
+       1928,
+       431
+      ],
+      [
+       1928,
+       465
+      ],
+      [
+       1677,
+       481
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "jeanne Ladet",
+   "note": "Jeanne Ladet, domestique. Les actes suivants l’appellent Anne.",
+   "zones": [
+    {
+     "p": [
+      [
+       1720,
+       489
+      ],
+      [
+       1968,
+       479
+      ],
+      [
+       1968,
+       513
+      ],
+      [
+       1720,
+       523
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1444,
+       335
+      ],
+      [
+       1641,
+       326
+      ],
+      [
+       1641,
+       360
+      ],
+      [
+       1444,
+       369
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2172,
+       1368
+      ],
+      [
+       2426,
+       1354
+      ],
+      [
+       2426,
+       1388
+      ],
+      [
+       2172,
+       1402
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nje",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "née en cette commune le dix aout mil huit cent vingt six",
+   "note": "Le 10 août 1826, à Nouzerines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1993,
+       472
+      ],
+      [
+       2656,
+       438
+      ],
+      [
+       2656,
+       472
+      ],
+      [
+       1993,
+       506
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1677,
+       529
+      ],
+      [
+       2025,
+       515
+      ],
+      [
+       2025,
+       549
+      ],
+      [
+       1677,
+       563
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bet",
+   "type": "lieu",
+   "nom": "Où vit la mariée",
+   "lu": "la petite Betoulle, commune de Bussières Saint georges",
+   "note": "La Petite Bétoulle, à Bussière-Saint-Georges. Deux des témoins y vivent aussi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1677,
+       574
+      ],
+      [
+       1985,
+       558
+      ],
+      [
+       1985,
+       592
+      ],
+      [
+       1677,
+       608
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2258,
+       536
+      ],
+      [
+       2627,
+       529
+      ],
+      [
+       2627,
+       563
+      ],
+      [
+       2258,
+       570
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pje",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "feu Barthélemy Ladet",
+   "note": "Barthélemy Ladet, mort à Nouzerines le 8 mars 1848.",
+   "zones": [
+    {
+     "p": [
+      [
+       1996,
+       593
+      ],
+      [
+       2408,
+       572
+      ],
+      [
+       2408,
+       606
+      ],
+      [
+       1996,
+       627
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1688,
+       651
+      ],
+      [
+       2648,
+       615
+      ],
+      [
+       2648,
+       649
+      ],
+      [
+       1688,
+       685
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mje",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "marie Bord",
+   "note": "Marie Bord, présente. Elle vit au Montjoint (lecture probable), à Nouzerines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1774,
+       687
+      ],
+      [
+       2003,
+       672
+      ],
+      [
+       2003,
+       706
+      ],
+      [
+       1774,
+       721
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "étienne Beaujard, frere germain à l’époux",
+   "note": "Étienne Beaujard, 32 ans, le frère d’Antoine. Il vit aussi aux Guérins.",
+   "zones": [
+    {
+     "p": [
+      [
+       1738,
+       1467
+      ],
+      [
+       2011,
+       1453
+      ],
+      [
+       2011,
+       1487
+      ],
+      [
+       1738,
+       1501
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2279,
+       1463
+      ],
+      [
+       2630,
+       1449
+      ],
+      [
+       2630,
+       1483
+      ],
+      [
+       2279,
+       1497
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "étienne Beaujard, oncle paternel à l’époux",
+   "note": "Un autre Étienne Beaujard, 68 ans, le frère de Gabriel.",
+   "zones": [
+    {
+     "p": [
+      [
+       1817,
+       1528
+      ],
+      [
+       2093,
+       1510
+      ],
+      [
+       2093,
+       1544
+      ],
+      [
+       1817,
+       1562
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1957,
+       1582
+      ],
+      [
+       2347,
+       1560
+      ],
+      [
+       2347,
+       1594
+      ],
+      [
+       1957,
+       1616
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "temoin",
+   "nom": "Troisième témoin",
+   "lu": "antoine auxiètre",
+   "note": "Antoine Auxiètre, 48 ans, couvreur, ami de la mariée.",
+   "zones": [
+    {
+     "p": [
+      [
+       1692,
+       1639
+      ],
+      [
+       1964,
+       1621
+      ],
+      [
+       1964,
+       1655
+      ],
+      [
+       1692,
+       1673
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "temoin",
+   "nom": "Quatrième témoin",
+   "lu": "antoine auxiètre",
+   "note": "Un autre Antoine Auxiètre, 34 ans, couvreur au même endroit.",
+   "zones": [
+    {
+     "p": [
+      [
+       2043,
+       1678
+      ],
+      [
+       2329,
+       1668
+      ],
+      [
+       2329,
+       1702
+      ],
+      [
+       2043,
+       1712
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil huit cent cinquante, le vingt cinq juin"
+   },
+   ", à neuf heures du matin, pardevant nous ",
+   {
+    "p": "maire",
+    "t": "pierre antoine Beaufils"
+   },
+   ", maire officier de l’état civil de la commune de nouzerines, canton de Boussac, département de la creuse, sont comparus en notre maison commune"
+  ],
+  [
+   {
+    "p": "antoine",
+    "t": "antoine Beaujard"
+   },
+   ", né en ",
+   {
+    "p": "nan",
+    "t": "cette commune le vingt quatre avril, mil huit cent vingt deux"
+   },
+   ", cultivateur, fils majeur de ",
+   {
+    "p": "pere",
+    "t": "gabriel Beaujard"
+   },
+   ", aussi cultivateur, et de ",
+   {
+    "p": "mere",
+    "t": "marie Bourdeau, décédée en cette commune le cinq juin mil huit cent vingt cinq"
+   },
+   ", demeurant ensemble au ",
+   {
+    "p": "guer",
+    "t": "lieu des guérins"
+   },
+   ", en cette commune, ici présent et consentant,"
+  ],
+  [
+   "et ",
+   {
+    "p": "jeanne",
+    "t": "jeanne Ladet"
+   },
+   ", ",
+   {
+    "p": "nje",
+    "t": "née en cette commune le dix aout mil huit cent vingt six"
+   },
+   ", domestique demeurant au lieu de ",
+   {
+    "p": "bet",
+    "t": "la petite Betoulle, commune de Bussières Saint georges"
+   },
+   ", fille majeure de ",
+   {
+    "p": "pje",
+    "t": "feu Barthélemy Ladet, décédé en cette commune le huit mars, mil huit cent quarante huit"
+   },
+   ", et de ",
+   {
+    "p": "mje",
+    "t": "marie Bord"
+   },
+   ", sans profession, demeurant au lieu du [montjoint ?] en cette commune, et ici présente et consentante."
+  ],
+  [
+   "Les quels nous ont requis de procéder à la célébration du mariage projeté entre eux, et dont les publications ont été faites (…) la première le neuf juin, mil huit cent cinquante à dix heures du matin, et la seconde le seize du même mois à la même heure (…)"
+  ],
+  [
+   "(…) déclarons au nom de la loi que ",
+   {
+    "p": "antoine",
+    "t": "Beaujard antoine"
+   },
+   " et ",
+   {
+    "p": "jeanne",
+    "t": "Ladet jeanne"
+   },
+   ", sont unis par le mariage. De quoi avons dressé acte publiquement en présence"
+  ],
+  [
+   "de ",
+   {
+    "p": "t1",
+    "t": "étienne Beaujard"
+   },
+   ", âgé de trente deux ans, cultivateur demeurant au lieu des guérins, en cette commune, ",
+   {
+    "p": "t1",
+    "t": "frere germain à l’époux"
+   },
+   ", et d’autre ",
+   {
+    "p": "t2",
+    "t": "étienne Beaujard"
+   },
+   ", âgé de soixante huit ans, aussi cultivateur demeurant au lieu du grand carteron aussi en cette commune, ",
+   {
+    "p": "t2",
+    "t": "oncle paternel à l’époux"
+   },
+   ","
+  ],
+  [
+   "et en présence de ",
+   {
+    "p": "t3",
+    "t": "antoine auxiètre"
+   },
+   ", âgé de quarante huit ans, couvreur demeurant au lieu de la petite Betoulle, commune de Bussières Saint georges, ami à l’épouse, et d’autre ",
+   {
+    "p": "t4",
+    "t": "antoine auxiètre"
+   },
+   ", âgé de trente quatre ans, aussi couvreur demeurant au même lieu, et aussi ami à l’épouse."
+  ],
+  [
+   "Lecture fait du présent acte aux mariés, à leurs père et mère et aux témoins, ils ont déclaré ne savoir signer."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Beaufils maire"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 25 juin 1850"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Pierre Antoine Beaufils"
+  },
+  ", maire de Nouzerines, se marient ",
+  {
+   "p": "antoine",
+   "t": "Antoine Beaujard"
+  },
+  ", cultivateur, né ",
+  {
+   "p": "nan",
+   "t": "le 24 avril 1822"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Gabriel Beaujard"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Marie Bourdeau, morte le 5 juin 1825"
+  },
+  ", demeurant ",
+  {
+   "p": "guer",
+   "t": "aux Guérins"
+  },
+  ", et ",
+  {
+   "p": "jeanne",
+   "t": "Jeanne Ladet"
+  },
+  ", domestique, née ",
+  {
+   "p": "nje",
+   "t": "le 10 août 1826"
+  },
+  ", demeurant ",
+  {
+   "p": "bet",
+   "t": "à la Petite Bétoulle"
+  },
+  ", fille de ",
+  {
+   "p": "pje",
+   "t": "Barthélemy Ladet, mort le 8 mars 1848"
+  },
+  ", et de ",
+  {
+   "p": "mje",
+   "t": "Marie Bord"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Étienne Beaujard"
+  },
+  ", 32 ans, frère du marié, ",
+  {
+   "p": "t2",
+   "t": "Étienne Beaujard"
+  },
+  ", 68 ans, son oncle, ",
+  {
+   "p": "t3",
+   "t": "Antoine Auxiètre"
+  },
+  ", 48 ans, et ",
+  {
+   "p": "t4",
+   "t": "Antoine Auxiètre"
+  },
+  ", 34 ans, amis de la mariée. Personne ne sait signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Antoine est le fils de Gabriel Beaujard et de Marie Bourdeau."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Gabriel a un frère Étienne, né vers 1782, et un fils Étienne, né vers 1818."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Jeanne est la fille de Barthélemy Ladet et de Marie Bord."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

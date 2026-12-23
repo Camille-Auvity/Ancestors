@@ -1,0 +1,462 @@
+{
+ "titre": "Baptême de Jean Beaujard",
+ "date": "26 décembre 1700",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  1345,
+  145,
+  2195,
+  410
+ ],
+ "resume": "Jean est baptisé le lendemain de Noël. Le nom s’écrit maintenant « Boias ». Les arbres en ligne le font naître en 1701 : l’acte dit bien 1700.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "B, en tête de l’acte",
+   "Baptême. Le curé met M pour un mariage et S pour une sépulture."
+  ]
+ ],
+ "source": "Registre de Bussière-Saint-Georges, 35Edépôt/GG2, vue 77. Archives départementales de la Creuse.",
+ "personne": 1,
+ "image": "images/jean-1700.jpg",
+ "largeur": 2422,
+ "hauteur": 1760,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b431d1b34f3c/5b431d1b6d78c.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "jean",
+   "note": "Jean Beaujard. Le titre de l’acte dit « jean Boias ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1600,
+       258
+      ],
+      [
+       1672,
+       256
+      ],
+      [
+       1672,
+       302
+      ],
+      [
+       1600,
+       304
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1763,
+       146
+      ],
+      [
+       1941,
+       141
+      ],
+      [
+       1941,
+       187
+      ],
+      [
+       1763,
+       192
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "vingt sixieme jour de decembre",
+   "note": "Le 26 décembre 1700.",
+   "zones": [
+    {
+     "p": [
+      [
+       1398,
+       182
+      ],
+      [
+       1579,
+       178
+      ],
+      [
+       1579,
+       224
+      ],
+      [
+       1398,
+       228
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1877,
+       175
+      ],
+      [
+       2070,
+       171
+      ],
+      [
+       2070,
+       217
+      ],
+      [
+       1877,
+       221
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1378,
+       214
+      ],
+      [
+       1584,
+       212
+      ],
+      [
+       1584,
+       258
+      ],
+      [
+       1378,
+       260
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1880,
+       211
+      ],
+      [
+       2167,
+       222
+      ],
+      [
+       2167,
+       268
+      ],
+      [
+       1880,
+       257
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Martin boias",
+   "note": "Martin Beaujard.",
+   "zones": [
+    {
+     "p": [
+      [
+       1825,
+       257
+      ],
+      [
+       2054,
+       255
+      ],
+      [
+       2054,
+       301
+      ],
+      [
+       1825,
+       303
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "jeannes gendros",
+   "note": "Jeanne Gendraud, écrite ici « gendros ». Le mot raturé juste avant est une erreur du curé.",
+   "zones": [
+    {
+     "p": [
+      [
+       1450,
+       290
+      ],
+      [
+       1682,
+       290
+      ],
+      [
+       1682,
+       336
+      ],
+      [
+       1450,
+       336
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "jean boias",
+   "note": "Un Jean Beaujard, peut-être le frère de Martin. Ce n’est pas Jean Boiat, le père probable de Martin : il était mort en mars.",
+   "zones": [
+    {
+     "p": [
+      [
+       1557,
+       327
+      ],
+      [
+       1741,
+       324
+      ],
+      [
+       1741,
+       370
+      ],
+      [
+       1557,
+       373
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "anne juton",
+   "note": "Anne Juton, lecture probable.",
+   "zones": [
+    {
+     "p": [
+      [
+       1992,
+       326
+      ],
+      [
+       2176,
+       324
+      ],
+      [
+       2176,
+       370
+      ],
+      [
+       1992,
+       372
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "[Pouchol ?] curé",
+   "note": "Le même curé qu’au mariage de 1692.",
+   "zones": [
+    {
+     "p": [
+      [
+       1834,
+       364
+      ],
+      [
+       2169,
+       356
+      ],
+      [
+       2169,
+       402
+      ],
+      [
+       1834,
+       410
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’",
+   {
+    "p": "date",
+    "t": "an Mil sept"
+   },
+   " ",
+   {
+    "p": "date",
+    "t": "cents et le"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "vingt sixieme"
+   },
+   " ",
+   {
+    "p": "date",
+    "t": "jour de decembre"
+   }
+  ],
+  [
+   "a esté baptisé ",
+   {
+    "p": "jean",
+    "t": "jean"
+   },
+   " fils de ",
+   {
+    "p": "pere",
+    "t": "Martin boias"
+   },
+   " et de"
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "jeannes gendros"
+   },
+   " ses pere et mere a esté"
+  ],
+  [
+   "parrain ",
+   {
+    "p": "par",
+    "t": "jean boias"
+   },
+   " et mairaine ",
+   {
+    "p": "mar",
+    "t": "anne juton"
+   }
+  ],
+  [
+   "qui a signé"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "[Pouchol ?] curé"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 26 décembre 1700"
+  },
+  " a été baptisé ",
+  {
+   "p": "jean",
+   "t": "Jean"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Martin Beaujard"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Jeanne Gendraud"
+  },
+  ". Le parrain est ",
+  {
+   "p": "par",
+   "t": "Jean Beaujard"
+  },
+  " et la marraine ",
+  {
+   "p": "mar",
+   "t": "Anne Juton"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean est le fils de Martin Beaujard et de Jeanne Gendraud."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

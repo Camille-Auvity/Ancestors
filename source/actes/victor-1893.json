@@ -1,0 +1,714 @@
+{
+ "titre": "Naissance de Victor Marius Auvity",
+ "date": "22 septembre 1893",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  80,
+  95,
+  2420,
+  1790
+ ],
+ "resume": "Victor naît à l’Âge, un hameau de Préveranges, à dix heures du matin. Son père le déclare le jour même. Ni lui ni les témoins ne savent signer. Sept ans plus tard, jour pour jour, naît Ernestine Floquet, sa future femme.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Scieur de long",
+   "Ouvrier qui débite les troncs en planches, à deux, avec une grande scie."
+  ]
+ ],
+ "source": "État civil de Préveranges, naissances de 1893. Archives départementales du Cher. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 6,
+ "image": "images/victor-1893.jpg",
+ "largeur": 2500,
+ "hauteur": 1853,
+ "numeros": false,
+ "lien": "",
+ "aide": "L’acte commence en bas de la page de gauche et finit en haut de la page de droite.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "vingt-deux […] septembre",
+   "note": "Le 22 septembre 1893, à cinq heures de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       831,
+       1210
+      ],
+      [
+       1023,
+       1208
+      ],
+      [
+       1023,
+       1235
+      ],
+      [
+       831,
+       1237
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       359,
+       1247
+      ],
+      [
+       520,
+       1246
+      ],
+      [
+       520,
+       1273
+      ],
+      [
+       359,
+       1274
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Jean-Maurice Morand, maire",
+   "note": "Jean Maurice Morand. Il écrira aussi l’acte de décès de Gabriel en 1895.",
+   "zones": [
+    {
+     "p": [
+      [
+       381,
+       1289
+      ],
+      [
+       902,
+       1288
+      ],
+      [
+       902,
+       1315
+      ],
+      [
+       381,
+       1316
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2157,
+       606
+      ],
+      [
+       2392,
+       573
+      ],
+      [
+       2392,
+       600
+      ],
+      [
+       2157,
+       633
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Préveranges",
+   "note": "Préveranges, dans le Cher.",
+   "zones": [
+    {
+     "p": [
+      [
+       350,
+       1362
+      ],
+      [
+       539,
+       1362
+      ],
+      [
+       539,
+       1389
+      ],
+      [
+       350,
+       1389
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Auvity Louis, père de l’enfant",
+   "note": "Louis Auvity, 36 ans, cultivateur.",
+   "zones": [
+    {
+     "p": [
+      [
+       561,
+       1401
+      ],
+      [
+       1104,
+       1401
+      ],
+      [
+       1104,
+       1428
+      ],
+      [
+       561,
+       1428
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lage",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "à l’âge de cette commune",
+   "note": "L’Âge, un hameau de Préveranges. Ici ce n’est pas un nombre d’années.",
+   "zones": [
+    {
+     "p": [
+      [
+       632,
+       1552
+      ],
+      [
+       961,
+       1552
+      ],
+      [
+       961,
+       1579
+      ],
+      [
+       632,
+       1579
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "le vingt-deux […] septembre […] dix heures du matin",
+   "note": "Le 22 septembre 1893, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       977,
+       1552
+      ],
+      [
+       1166,
+       1553
+      ],
+      [
+       1166,
+       1580
+      ],
+      [
+       977,
+       1579
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       434,
+       1589
+      ],
+      [
+       579,
+       1587
+      ],
+      [
+       579,
+       1614
+      ],
+      [
+       434,
+       1616
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1048,
+       1592
+      ],
+      [
+       1101,
+       1592
+      ],
+      [
+       1101,
+       1619
+      ],
+      [
+       1048,
+       1619
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       353,
+       1626
+      ],
+      [
+       455,
+       1625
+      ],
+      [
+       455,
+       1652
+      ],
+      [
+       353,
+       1653
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Catherine Dagois, son épouse",
+   "note": "Catherine Dagois, 34 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       759,
+       1705
+      ],
+      [
+       1150,
+       1707
+      ],
+      [
+       1150,
+       1734
+      ],
+      [
+       759,
+       1732
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       316,
+       1739
+      ],
+      [
+       424,
+       1738
+      ],
+      [
+       424,
+       1765
+      ],
+      [
+       316,
+       1766
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "victor",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Victor-Marius",
+   "note": "Victor Marius Auvity. Son nom entier est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       1737,
+       196
+      ],
+      [
+       1984,
+       197
+      ],
+      [
+       1984,
+       224
+      ],
+      [
+       1737,
+       223
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       95,
+       1378
+      ],
+      [
+       282,
+       1372
+      ],
+      [
+       282,
+       1399
+      ],
+      [
+       95,
+       1405
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       120,
+       1427
+      ],
+      [
+       254,
+       1426
+      ],
+      [
+       254,
+       1453
+      ],
+      [
+       120,
+       1454
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Dupoirier Louis […] scieur de long",
+   "note": "Louis Dupoirier, 42 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2157,
+       238
+      ],
+      [
+       2315,
+       238
+      ],
+      [
+       2315,
+       265
+      ],
+      [
+       2157,
+       265
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1533,
+       263
+      ],
+      [
+       1615,
+       263
+      ],
+      [
+       1615,
+       290
+      ],
+      [
+       1533,
+       290
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1566,
+       303
+      ],
+      [
+       1801,
+       308
+      ],
+      [
+       1801,
+       335
+      ],
+      [
+       1566,
+       330
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Martinat Jean […] propriétaire",
+   "note": "Jean Martinat, 59 ans. C’est le nom de famille de la femme de Gilbert, mais l’acte ne dit aucune parenté.",
+   "zones": [
+    {
+     "p": [
+      [
+       1892,
+       348
+      ],
+      [
+       2167,
+       354
+      ],
+      [
+       2167,
+       381
+      ],
+      [
+       1892,
+       375
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quatre-vingt treize, le ",
+   {
+    "p": "date",
+    "t": "vingt-deux"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "septembre"
+   },
+   ", à cinq heures du soir, par devant Nous, ",
+   {
+    "p": "maire",
+    "t": "Jean-Maurice Morand, maire"
+   },
+   ", Officier de l’État Civil de la commune de ",
+   {
+    "p": "prev",
+    "t": "Préveranges"
+   },
+   ", canton de Châteaumeillant département du Cher, est comparu ",
+   {
+    "p": "pere",
+    "t": "Auvity Louis, père de l’enfant"
+   },
+   ", âgé de trente-six ans, profession de Cultivateur, demeurant à Préveranges département du Cher,"
+  ],
+  [
+   "lequel nous a présenté un enfant du sexe masculin, né ",
+   {
+    "p": "lage",
+    "t": "à l’âge de cette commune"
+   },
+   ", ",
+   {
+    "p": "ne",
+    "t": "le vingt-deux"
+   },
+   " du mois de ",
+   {
+    "p": "ne",
+    "t": "septembre"
+   },
+   " an mil huit cent quatre vingt-treize, à ",
+   {
+    "p": "ne",
+    "t": "dix"
+   },
+   " heures du ",
+   {
+    "p": "ne",
+    "t": "matin"
+   },
+   ", du sieur Auvity, déclarant, et de ",
+   {
+    "p": "mere",
+    "t": "Catherine Dagois, son épouse"
+   },
+   ", âgée de trente-quatre ans,"
+  ],
+  [
+   "profession de Cultivatrice, demeurant à Préveranges département du Cher, auquel enfant le comparant a déclaré donner les prénoms de ",
+   {
+    "p": "victor",
+    "t": "Victor-Marius"
+   },
+   "."
+  ],
+  [
+   "Les dites déclaration et présentation faites en présence de ",
+   {
+    "p": "t1",
+    "t": "Dupoirier Louis"
+   },
+   ", âgé de quarante-deux ans, profession de ",
+   {
+    "p": "t1",
+    "t": "scieur de long"
+   },
+   ", demeurant à Préveranges, département du Cher, et de ",
+   {
+    "p": "t2",
+    "t": "Martinat Jean"
+   },
+   ", âgé de cinquante-neuf ans, profession de propriétaire, demeurant à Préveranges, département du Cher,"
+  ],
+  [
+   "Lecture faite du présent acte, les dits comparant et témoins ne l’ont signé avec nous, ayant dit ne savoir."
+  ]
+ ],
+ "signatures": [
+  "Le Maire, ",
+  {
+   "p": "maire",
+   "t": "J. M. Morand"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 22 septembre 1893"
+  },
+  ", à cinq heures de l’après-midi, devant ",
+  {
+   "p": "maire",
+   "t": "Jean Maurice Morand"
+  },
+  ", maire de ",
+  {
+   "p": "prev",
+   "t": "Préveranges"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Louis Auvity"
+  },
+  ", cultivateur, 36 ans, a présenté un garçon né ",
+  {
+   "p": "lage",
+   "t": "à l’Âge"
+  },
+  " ",
+  {
+   "p": "ne",
+   "t": "le jour même à dix heures du matin"
+  },
+  ", son fils et celui de ",
+  {
+   "p": "mere",
+   "t": "Catherine Dagois"
+  },
+  ", 34 ans, nommé ",
+  {
+   "p": "victor",
+   "t": "Victor Marius"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Louis Dupoirier, scieur de long"
+  },
+  ", et ",
+  {
+   "p": "t2",
+   "t": "Jean Martinat, propriétaire"
+  },
+  ". Ils ne savent pas signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Victor est le fils de Louis Auvity et de Catherine Dagois."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

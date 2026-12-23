@@ -1,0 +1,569 @@
+{
+ "titre": "Naissance de Jean-Baptiste Desjardins",
+ "date": "24 novembre 1813",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  1080,
+  420,
+  2140,
+  1000
+ ],
+ "resume": "Onze mois après le mariage de ses parents naît un deuxième Jean-Baptiste, comme son père et son arrière-grand-père. Il sera jardinier, puis cabaretier. Quinze jours plus tôt, sur la page de gauche, son oncle Albert se mariait.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Cultivateur",
+   "Celui qui exploite une terre, à la différence du journalier qui travaille chez les autres."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/jean-baptiste-desjardins-1813.jpg",
+ "largeur": 2200,
+ "hauteur": 1560,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent treize, le vingt cinq novembre […] né le vingt quatre novembre a sept heures du soir",
+   "note": "Né le 24 novembre 1813 à dix-neuf heures, déclaré le lendemain matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1233,
+       457
+      ],
+      [
+       2087,
+       442
+      ],
+      [
+       2087,
+       482
+      ],
+      [
+       1233,
+       497
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1922,
+       584
+      ],
+      [
+       2078,
+       580
+      ],
+      [
+       2078,
+       620
+      ],
+      [
+       1922,
+       624
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1247,
+       637
+      ],
+      [
+       1682,
+       624
+      ],
+      [
+       1682,
+       664
+      ],
+      [
+       1247,
+       677
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "jean Baptiste",
+   "note": "Jean-Baptiste, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1277,
+       721
+      ],
+      [
+       1464,
+       716
+      ],
+      [
+       1464,
+       756
+      ],
+      [
+       1277,
+       761
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1110,
+       563
+      ],
+      [
+       1227,
+       561
+      ],
+      [
+       1227,
+       601
+      ],
+      [
+       1110,
+       603
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "jean baptiste desjardin agé de vingt un ans, couvreur de paille",
+   "note": "Jean-Baptiste, 21 ans, le marié de 1812.",
+   "zones": [
+    {
+     "p": [
+      [
+       1925,
+       513
+      ],
+      [
+       2095,
+       504
+      ],
+      [
+       2095,
+       544
+      ],
+      [
+       1925,
+       553
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1252,
+       559
+      ],
+      [
+       1838,
+       548
+      ],
+      [
+       1838,
+       588
+      ],
+      [
+       1252,
+       599
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1261,
+       902
+      ],
+      [
+       1431,
+       895
+      ],
+      [
+       1431,
+       935
+      ],
+      [
+       1261,
+       942
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "albertine Neve son épouse",
+   "note": "Albertine Nève.",
+   "zones": [
+    {
+     "p": [
+      [
+       1939,
+       617
+      ],
+      [
+       2056,
+       612
+      ],
+      [
+       2056,
+       652
+      ],
+      [
+       1939,
+       657
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1247,
+       682
+      ],
+      [
+       1442,
+       673
+      ],
+      [
+       1442,
+       713
+      ],
+      [
+       1247,
+       722
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "albert desjardin, jardinier ; Michel plume, cultivateur",
+   "note": "Albert, 25 ans, est très probablement le frère du père, jardinier et témoin au mariage de 1812.",
+   "zones": [
+    {
+     "p": [
+      [
+       1369,
+       752
+      ],
+      [
+       2017,
+       735
+      ],
+      [
+       2017,
+       775
+      ],
+      [
+       1369,
+       792
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1247,
+       798
+      ],
+      [
+       1417,
+       791
+      ],
+      [
+       1417,
+       831
+      ],
+      [
+       1247,
+       838
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1464,
+       897
+      ],
+      [
+       1668,
+       895
+      ],
+      [
+       1668,
+       935
+      ],
+      [
+       1464,
+       937
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1685,
+       894
+      ],
+      [
+       1819,
+       891
+      ],
+      [
+       1819,
+       931
+      ],
+      [
+       1685,
+       934
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "fardel maire",
+   "note": "Le maire Fardel.",
+   "zones": [
+    {
+     "p": [
+      [
+       1858,
+       907
+      ],
+      [
+       1978,
+       904
+      ],
+      [
+       1978,
+       944
+      ],
+      [
+       1858,
+       947
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent treize, le vingt cinq novembre"
+   },
+   " à huit heures du matin"
+  ],
+  [
+   "pardevant nous maire officier de l’état civil de la commune d’hordain"
+  ],
+  [
+   "canton de bouchain, departement du nord, est comparu ",
+   {
+    "p": "pere",
+    "t": "jean baptiste"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "desjardin agé de vingt un ans, couvreur de paille"
+   },
+   " domicilié à hordain,"
+  ],
+  [
+   "lequel nous a présenté un enfant du sexe masculin ",
+   {
+    "p": "date",
+    "t": "né le vingt"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "quatre novembre a sept heures du soir"
+   },
+   ", de lui déclarant et d’",
+   {
+    "p": "mere",
+    "t": "albertine"
+   }
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "Neve son épouse"
+   },
+   ", et auquel il a déclaré vouloir donner les prénoms"
+  ],
+  [
+   "de ",
+   {
+    "p": "jb",
+    "t": "jean Baptiste"
+   },
+   ", les dites déclarations, présentation faites en"
+  ],
+  [
+   "présence d’",
+   {
+    "p": "tem",
+    "t": "albert desjardin agé de vingt cinq ans, jardinier"
+   },
+   ", et de"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Michel plume"
+   },
+   " agé de quarante neuf ans, cultivateur, tous deux"
+  ],
+  [
+   "domicilié à hordain, et ont les pere et temoins signé avec nous le"
+  ],
+  [
+   "présent acte de naissance après que lecture leur en a été faite"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "pere",
+   "t": "j : b : desjardin"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "albert dejardin — M : plume"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "fardel maire"
+  },
+  ". Dans la marge : Naissance ",
+  {
+   "p": "jb",
+   "t": "Desjardin"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 25 novembre 1813"
+  },
+  " à huit heures du matin, ",
+  {
+   "p": "pere",
+   "t": "Jean-Baptiste Desjardins, couvreur en paille, 21 ans"
+  },
+  ", a présenté un garçon ",
+  {
+   "p": "date",
+   "t": "né la veille à sept heures du soir"
+  },
+  ", qu’il a eu avec ",
+  {
+   "p": "mere",
+   "t": "Albertine Nève, sa femme"
+  },
+  ". Il l’appelle ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Albert Desjardins, jardinier, et Michel Plume, cultivateur"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "Fardel, maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Ce Jean-Baptiste est le fils de Jean-Baptiste Desjardins et d’Albertine Nève."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

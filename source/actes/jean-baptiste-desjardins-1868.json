@@ -1,0 +1,631 @@
+{
+ "titre": "Décès de Jean-Baptiste Desjardins",
+ "date": "Janvier 1868",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  90,
+  220,
+  1115,
+  940
+ ],
+ "resume": "Le couvreur en paille meurt rue du Culot, comme son père. Deux de ses fils viennent le déclarer : Louis, jardinier, et Jean-Baptiste, qui tient désormais un cabaret. Le début de l’acte, avec le jour exact, est sur la page d’avant.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Cabaretier",
+   "Celui qui tient un cabaret : on y boit et on y mange."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/jean-baptiste-desjardins-1868.jpg",
+ "largeur": 2232,
+ "hauteur": 1712,
+ "numeros": true,
+ "lien": "",
+ "aide": "Le panneau « Encre pâle » vient des archives, qui préviennent que la page se lit mal.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le moment",
+   "lu": "aujourd’hui, à six heures du matin",
+   "note": "Le jour est écrit sur la page précédente, qui n’est pas dans le dossier de famille. L’acte suivant est du 27 janvier 1868 : Jean-Baptiste est donc mort ce jour-là au plus tard.",
+   "zones": [
+    {
+     "p": [
+      [
+       440,
+       492
+      ],
+      [
+       865,
+       498
+      ],
+      [
+       865,
+       533
+      ],
+      [
+       440,
+       527
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Desjardins Jean Baptiste âgé de soixante-seize ans, couvreur en paille",
+   "note": "Jean-Baptiste, le marié de 1812, encore dit couvreur à 76 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       869,
+       498
+      ],
+      [
+       1098,
+       505
+      ],
+      [
+       1098,
+       540
+      ],
+      [
+       869,
+       533
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       311,
+       527
+      ],
+      [
+       874,
+       537
+      ],
+      [
+       874,
+       572
+      ],
+      [
+       311,
+       562
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alb",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Desjardins Albert",
+   "note": "Albert.",
+   "zones": [
+    {
+     "p": [
+      [
+       573,
+       575
+      ],
+      [
+       785,
+       576
+      ],
+      [
+       785,
+       611
+      ],
+      [
+       573,
+       610
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jf",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "François Jeanne Françoise",
+   "note": "Jeanne Françoise François : le nom de famille est écrit d’abord.",
+   "zones": [
+    {
+     "p": [
+      [
+       841,
+       582
+      ],
+      [
+       1108,
+       584
+      ],
+      [
+       1108,
+       619
+      ],
+      [
+       841,
+       617
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       309,
+       612
+      ],
+      [
+       367,
+       612
+      ],
+      [
+       367,
+       647
+      ],
+      [
+       309,
+       647
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neve",
+   "type": "parent",
+   "nom": "Son épouse",
+   "lu": "Nève Albertine Joseph, âgée de quatre-vingt-quatre ans, fileuse",
+   "note": "Albertine, 84 ans, toujours fileuse. Elle avait huit ans de plus que lui, comme en 1812.",
+   "zones": [
+    {
+     "p": [
+      [
+       491,
+       615
+      ],
+      [
+       1108,
+       628
+      ],
+      [
+       1108,
+       663
+      ],
+      [
+       491,
+       650
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       306,
+       654
+      ],
+      [
+       449,
+       654
+      ],
+      [
+       449,
+       689
+      ],
+      [
+       306,
+       689
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "rue du Culot",
+   "note": "La même rue que son père en 1845.",
+   "zones": [
+    {
+     "p": [
+      [
+       652,
+       701
+      ],
+      [
+       839,
+       700
+      ],
+      [
+       839,
+       735
+      ],
+      [
+       652,
+       736
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "temoin",
+   "nom": "Un fils",
+   "lu": "Desjardins Louis, âgé de quarante-quatre ans, jardinier",
+   "note": "Louis, né vers 1824.",
+   "zones": [
+    {
+     "p": [
+      [
+       549,
+       327
+      ],
+      [
+       1112,
+       336
+      ],
+      [
+       1112,
+       371
+      ],
+      [
+       549,
+       362
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       304,
+       364
+      ],
+      [
+       381,
+       364
+      ],
+      [
+       381,
+       399
+      ],
+      [
+       304,
+       399
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fils",
+   "type": "temoin",
+   "nom": "L’autre fils",
+   "lu": "Desjardins Jean Baptiste, âgé de cinquante-quatre ans, cabaretier",
+   "note": "Jean-Baptiste, né en 1813, l’ancêtre de Cam. Il est passé du jardin au cabaret.",
+   "zones": [
+    {
+     "p": [
+      [
+       344,
+       406
+      ],
+      [
+       1112,
+       418
+      ],
+      [
+       1112,
+       453
+      ],
+      [
+       344,
+       441
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       304,
+       444
+      ],
+      [
+       351,
+       444
+      ],
+      [
+       351,
+       479
+      ],
+      [
+       304,
+       479
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sign",
+   "type": "temoin",
+   "nom": "Les signatures",
+   "lu": "Desjardins L — desjardins — A. Caudmont",
+   "note": "Les deux fils, puis le maire. Le « L » semble être celui de Louis.",
+   "zones": [
+    {
+     "p": [
+      [
+       348,
+       820
+      ],
+      [
+       647,
+       825
+      ],
+      [
+       647,
+       860
+      ],
+      [
+       348,
+       855
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       687,
+       823
+      ],
+      [
+       818,
+       823
+      ],
+      [
+       818,
+       858
+      ],
+      [
+       687,
+       858
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       846,
+       832
+      ],
+      [
+       1070,
+       831
+      ],
+      [
+       1070,
+       866
+      ],
+      [
+       846,
+       867
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "[…] [can]ton de Bouchain, arrondissement de Valenciennes, département du"
+  ],
+  [
+   "Nord, ont comparu ",
+   {
+    "p": "louis",
+    "t": "Desjardins Louis, âgé de quarante quatre ans, jar-"
+   }
+  ],
+  [
+   {
+    "p": "louis",
+    "t": "dinier"
+   },
+   ", domicilié en cette commune, fils du défunt ci-après désigné,"
+  ],
+  [
+   "et ",
+   {
+    "p": "fils",
+    "t": "Desjardins Jean-Baptiste, âgé de cinquante-quatre ans, cabare-"
+   }
+  ],
+  [
+   {
+    "p": "fils",
+    "t": "tier"
+   },
+   ", domicilié en cette commune, fils du défunt, lesquels nous ont"
+  ],
+  [
+   "déclaré qu’",
+   {
+    "p": "date",
+    "t": "aujourd’hui, à six heures du matin"
+   },
+   ", ",
+   {
+    "p": "jb",
+    "t": "Desjardins Jean-"
+   }
+  ],
+  [
+   {
+    "p": "jb",
+    "t": "Baptiste âgé de soixante-seize ans, couvreur en paille"
+   },
+   ", né et domicilié en cette"
+  ],
+  [
+   "commune, fils des feus ",
+   {
+    "p": "alb",
+    "t": "Desjardins Albert"
+   },
+   " et ",
+   {
+    "p": "jf",
+    "t": "François Jeanne Fran-"
+   }
+  ],
+  [
+   {
+    "p": "jf",
+    "t": "çoise"
+   },
+   " ; époux de ",
+   {
+    "p": "neve",
+    "t": "Nève Albertine Joseph, âgée de quatre-vingt-quatre"
+   }
+  ],
+  [
+   {
+    "p": "neve",
+    "t": "ans, fileuse"
+   },
+   ", domiciliée en cette Commune, est décédé en sa demeure"
+  ],
+  [
+   "sise en cette commune, ",
+   {
+    "p": "rue",
+    "t": "rue du Culot"
+   },
+   ", ainsi que nous nous"
+  ],
+  [
+   "en sommes assuré. Les deux témoins ont signé avec nous le"
+  ],
+  [
+   "présent acte ; le tout, après qu’il leur en a été fait lecture."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "sign",
+   "t": "Desjardins L — desjardins — A. Caudmont"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "louis",
+   "t": "Louis Desjardins, jardinier, 44 ans"
+  },
+  ", et ",
+  {
+   "p": "fils",
+   "t": "Jean-Baptiste Desjardins, cabaretier, 54 ans"
+  },
+  ", ont déclaré que leur père ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste Desjardins, couvreur en paille, 76 ans"
+  },
+  ", était mort ",
+  {
+   "p": "date",
+   "t": "ce jour à six heures du matin"
+  },
+  " chez lui, ",
+  {
+   "p": "rue",
+   "t": "rue du Culot"
+  },
+  ". Il était le fils d’",
+  {
+   "p": "alb",
+   "t": "Albert Desjardins"
+  },
+  " et de ",
+  {
+   "p": "jf",
+   "t": "Jeanne Françoise François"
+  },
+  ", et le mari d’",
+  {
+   "p": "neve",
+   "t": "Albertine Joseph Nève, fileuse, 84 ans"
+  },
+  ". ",
+  {
+   "p": "sign",
+   "t": "Les deux fils ont signé avec le maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean-Baptiste est le fils d’Albert Desjardins et de Jeanne Françoise François, et le mari d’Albertine Nève."
+  },
+  {
+   "statut": "Manque",
+   "texte": "La page précédente du registre, avec la date complète."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

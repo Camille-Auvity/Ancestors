@@ -1,0 +1,707 @@
+{
+ "titre": "Décès de René Beaujard",
+ "date": "30 janvier 1800",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  1420,
+  800,
+  2350,
+  1410
+ ],
+ "resume": "René meurt à La Brosse à neuf heures du matin, chez Étienne Beaujard. L’officier public se déplace le lendemain pour constater le décès.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Pluviôse",
+   "Mois du calendrier républicain, de la fin janvier à la mi-février."
+  ],
+  [
+   "Agent",
+   "Sous la Révolution, l’élu qui tient l’état civil dans une petite commune."
+  ],
+  [
+   "Citoyens",
+   "La façon officielle de s’appeler sous la Révolution."
+  ]
+ ],
+ "source": "État civil de Bussière-Saint-Georges, 4E43/2, vue 131. Archives départementales de la Creuse.",
+ "personne": 2,
+ "image": "images/rene-1800.jpg",
+ "largeur": 2422,
+ "hauteur": 1592,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3ce00d8104f/5b3ce00de7ff8.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "rene",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Renest Baujard",
+   "note": "René Beaujard. L’agent écrit « Renest ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1480,
+       1024
+      ],
+      [
+       1747,
+       1024
+      ],
+      [
+       1747,
+       1060
+      ],
+      [
+       1480,
+       1060
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1520,
+       1165
+      ],
+      [
+       1749,
+       1165
+      ],
+      [
+       1749,
+       1201
+      ],
+      [
+       1520,
+       1201
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "onze pluviose l’an 8",
+   "note": "Le 11 pluviôse an VIII, soit le 31 janvier 1800.",
+   "zones": [
+    {
+     "p": [
+      [
+       1619,
+       819
+      ],
+      [
+       1880,
+       814
+      ],
+      [
+       1880,
+       850
+      ],
+      [
+       1619,
+       855
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2019,
+       817
+      ],
+      [
+       2248,
+       817
+      ],
+      [
+       2248,
+       853
+      ],
+      [
+       2019,
+       853
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’officier public",
+   "lu": "gilbert Leprat agent",
+   "note": "Gilbert Leprat, qui avait déjà écrit l’acte de naissance de Gabriel en 1794.",
+   "zones": [
+    {
+     "p": [
+      [
+       2120,
+       846
+      ],
+      [
+       2253,
+       844
+      ],
+      [
+       2253,
+       880
+      ],
+      [
+       2120,
+       882
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1835,
+       882
+      ],
+      [
+       2029,
+       876
+      ],
+      [
+       2029,
+       912
+      ],
+      [
+       1835,
+       918
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2104,
+       1331
+      ],
+      [
+       2219,
+       1331
+      ],
+      [
+       2219,
+       1367
+      ],
+      [
+       2104,
+       1367
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buss",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Bussieres St george",
+   "note": "Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1448,
+       892
+      ],
+      [
+       1811,
+       882
+      ],
+      [
+       1811,
+       918
+      ],
+      [
+       1448,
+       928
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier déclarant",
+   "lu": "Silvain Baujard",
+   "note": "Silvain Beaujard. L’acte ne donne pas sa parenté avec René.",
+   "zones": [
+    {
+     "p": [
+      [
+       1483,
+       931
+      ],
+      [
+       1795,
+       926
+      ],
+      [
+       1795,
+       962
+      ],
+      [
+       1483,
+       967
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Autre déclarant",
+   "lu": "francois Roujat et jamet",
+   "note": "L’acte écrit « francois Roujat et jamet » : un ou deux hommes, ce n’est pas clair.",
+   "zones": [
+    {
+     "p": [
+      [
+       1845,
+       937
+      ],
+      [
+       2235,
+       941
+      ],
+      [
+       2235,
+       977
+      ],
+      [
+       1845,
+       973
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "hier sur les neuf heures du matin",
+   "note": "Mort la veille, donc le 30 janvier 1800, vers neuf heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1848,
+       1027
+      ],
+      [
+       2333,
+       1032
+      ],
+      [
+       2333,
+       1068
+      ],
+      [
+       1848,
+       1063
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1432,
+       1058
+      ],
+      [
+       1592,
+       1055
+      ],
+      [
+       1592,
+       1091
+      ],
+      [
+       1432,
+       1094
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bros",
+   "type": "lieu",
+   "nom": "Le lieu du décès",
+   "lu": "au lieu de la brosse",
+   "note": "La Brosse, où il est né en 1734.",
+   "zones": [
+    {
+     "p": [
+      [
+       1603,
+       1057
+      ],
+      [
+       1885,
+       1059
+      ],
+      [
+       1885,
+       1095
+      ],
+      [
+       1603,
+       1093
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eti",
+   "type": "parent",
+   "nom": "La maison où il meurt",
+   "lu": "la maison de Estienne Baujar",
+   "note": "Étienne Beaujard, peut-être son fils, marié en 1776. L’acte ne le précise pas.",
+   "zones": [
+    {
+     "p": [
+      [
+       2136,
+       1109
+      ],
+      [
+       2336,
+       1105
+      ],
+      [
+       2336,
+       1141
+      ],
+      [
+       2136,
+       1145
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "deffeu marie Butte",
+   "note": "Marie Butte, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       1755,
+       1166
+      ],
+      [
+       2099,
+       1177
+      ],
+      [
+       2099,
+       1213
+      ],
+      [
+       1755,
+       1202
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "agée de soisante et cinq ans",
+   "note": "65 ans : c’est juste, il est né en mars 1734.",
+   "zones": [
+    {
+     "p": [
+      [
+       2125,
+       1183
+      ],
+      [
+       2328,
+       1183
+      ],
+      [
+       2328,
+       1219
+      ],
+      [
+       2125,
+       1219
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1931,
+       1198
+      ],
+      [
+       2091,
+       1198
+      ],
+      [
+       2091,
+       1234
+      ],
+      [
+       1931,
+       1234
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "natif",
+   "type": "lieu",
+   "nom": "Son lieu de naissance",
+   "lu": "Bussieres",
+   "note": "Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1608,
+       1219
+      ],
+      [
+       1779,
+       1216
+      ],
+      [
+       1779,
+       1252
+      ],
+      [
+       1608,
+       1255
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Aujourd’hui ",
+   {
+    "p": "date",
+    "t": "onze pluviose l’an 8"
+   },
+   " de la République française, une et indivisible, à dix heures du matin nous ",
+   {
+    "p": "maire",
+    "t": "gilbert Leprat agent"
+   },
+   " de la commune de ",
+   {
+    "p": "buss",
+    "t": "Bussieres St george"
+   },
+   " sur la déclaration qui nous a été faite par ",
+   {
+    "p": "t1",
+    "t": "Silvain Baujard"
+   },
+   " et ",
+   {
+    "p": "t2",
+    "t": "francois Roujat et jamet"
+   },
+   " temoins demeurant en la commune de Bussieres"
+  ],
+  [
+   "que ",
+   {
+    "p": "rene",
+    "t": "Renest Baujard"
+   },
+   " etoit decedé ",
+   {
+    "p": "mort",
+    "t": "hier sur les neuf heures du matin"
+   },
+   " ",
+   {
+    "p": "bros",
+    "t": "au lieu de la brosse"
+   },
+   " susditte commune de Bussieres"
+  ],
+  [
+   "nous nous sommes transportés, assisté des déclarans, dans ",
+   {
+    "p": "eti",
+    "t": "la maison de Estienne Baujar"
+   },
+   " où nous nous sommes rendus certains du décès de ",
+   {
+    "p": "rene",
+    "t": "Renest Baujard"
+   },
+   " veuf de ",
+   {
+    "p": "marie",
+    "t": "deffeu marie Butte"
+   },
+   " ",
+   {
+    "p": "age",
+    "t": "agée de soisante et cinq ans"
+   },
+   " et qui était natif de ",
+   {
+    "p": "natif",
+    "t": "Bussieres"
+   }
+  ],
+  [
+   "de tout quoi nous avons fait acte. Nous avons interpellés les citoyens Baujard et Roujat et jamet présens, de signer ; ils ont déclaré ne savoir signé"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Leprat agt"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 11 pluviôse an VIII"
+  },
+  ", à dix heures du matin, ",
+  {
+   "p": "maire",
+   "t": "Gilbert Leprat"
+  },
+  ", agent de la commune de ",
+  {
+   "p": "buss",
+   "t": "Bussière-Saint-Georges"
+  },
+  ", sur la déclaration de ",
+  {
+   "p": "t1",
+   "t": "Silvain Beaujard"
+  },
+  " et de ",
+  {
+   "p": "t2",
+   "t": "François Roujat et Jamet"
+  },
+  ", que ",
+  {
+   "p": "rene",
+   "t": "René Beaujard"
+  },
+  " était mort ",
+  {
+   "p": "mort",
+   "t": "la veille vers neuf heures du matin"
+  },
+  " ",
+  {
+   "p": "bros",
+   "t": "à La Brosse"
+  },
+  ", s’est rendu dans ",
+  {
+   "p": "eti",
+   "t": "la maison d’Étienne Beaujard"
+  },
+  " et a constaté le décès de René, veuf de ",
+  {
+   "p": "marie",
+   "t": "Marie Butte"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "âgé de 65 ans"
+  },
+  ", né à ",
+  {
+   "p": "natif",
+   "t": "Bussière"
+  },
+  ". Les témoins ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "René Beaujard, veuf de Marie Butte, meurt à La Brosse le 30 janvier 1800. L’âge va avec son baptême de 1734."
+  },
+  {
+   "statut": "Manque",
+   "texte": "La ligne « fils de » est restée vide."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

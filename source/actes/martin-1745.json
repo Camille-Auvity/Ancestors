@@ -1,0 +1,552 @@
+{
+ "titre": "Inhumation de Martin Beaujard",
+ "date": "2 juin 1745",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  350,
+  735,
+  1320,
+  1040
+ ],
+ "resume": "Martin meurt à La Brosse le 1er juin 1745, à environ quatre-vingts ans. C’est cet âge qui place sa naissance vers 1665.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "D’entour",
+   "Environ. L’âge est une estimation du curé."
+  ],
+  [
+   "Convoi",
+   "Le cortège qui accompagne le mort."
+  ],
+  [
+   "Laboureur",
+   "Paysan qui possède ses bêtes et sa charrue."
+  ]
+ ],
+ "source": "Registre de Bussière-Saint-Georges, 35Edépôt/GG4, vue 22. Archives départementales de la Creuse.",
+ "personne": 0,
+ "image": "images/martin-1745.jpg",
+ "largeur": 2422,
+ "hauteur": 1752,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3d3ed6562b7/5b3d3ed665f78.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "martin",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "martin baujard",
+   "note": "Martin Beaujard, laboureur. C’est le marié de 1692.",
+   "zones": [
+    {
+     "p": [
+      [
+       881,
+       795
+      ],
+      [
+       1086,
+       786
+      ],
+      [
+       1086,
+       826
+      ],
+      [
+       881,
+       835
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       370,
+       821
+      ],
+      [
+       475,
+       812
+      ],
+      [
+       475,
+       852
+      ],
+      [
+       370,
+       861
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       372,
+       851
+      ],
+      [
+       483,
+       837
+      ],
+      [
+       483,
+       877
+      ],
+      [
+       372,
+       891
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "second juin mille sept cent quarente cinq",
+   "note": "Inhumé le 2 juin 1745.",
+   "zones": [
+    {
+     "p": [
+      [
+       706,
+       752
+      ],
+      [
+       1229,
+       731
+      ],
+      [
+       1229,
+       771
+      ],
+      [
+       706,
+       792
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "jeanne gendros",
+   "note": "Jeanne Gendraud, épousée en 1692.",
+   "zones": [
+    {
+     "p": [
+      [
+       644,
+       841
+      ],
+      [
+       857,
+       823
+      ],
+      [
+       857,
+       863
+      ],
+      [
+       644,
+       881
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et le lieu du décès",
+   "lu": "decedé le jour precedent au village de la brosse",
+   "note": "Mort la veille, le 1er juin, à La Brosse.",
+   "zones": [
+    {
+     "p": [
+      [
+       863,
+       823
+      ],
+      [
+       1286,
+       803
+      ],
+      [
+       1286,
+       843
+      ],
+      [
+       863,
+       863
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       526,
+       877
+      ],
+      [
+       690,
+       862
+      ],
+      [
+       690,
+       902
+      ],
+      [
+       526,
+       917
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "agé d’entour quatre vingt ans",
+   "note": "Environ 80 ans, donc né vers 1665. Aucun registre de baptêmes n’existe en ligne pour ces années.",
+   "zones": [
+    {
+     "p": [
+      [
+       970,
+       845
+      ],
+      [
+       1286,
+       827
+      ],
+      [
+       1286,
+       867
+      ],
+      [
+       970,
+       885
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       550,
+       902
+      ],
+      [
+       599,
+       899
+      ],
+      [
+       599,
+       939
+      ],
+      [
+       550,
+       942
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "parent",
+   "nom": "Les Beaujard présents",
+   "lu": "jean et gilbert baujard",
+   "note": "Jean est sans doute son fils, le marié de 1720. Gilbert est un autre Beaujard de la famille : Martin a un fils et un petit-fils de ce prénom.",
+   "zones": [
+    {
+     "p": [
+      [
+       900,
+       873
+      ],
+      [
+       1240,
+       855
+      ],
+      [
+       1240,
+       895
+      ],
+      [
+       900,
+       913
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nic",
+   "type": "temoin",
+   "nom": "Un témoin",
+   "lu": "nicolas bailly",
+   "note": "Nicolas Bailly.",
+   "zones": [
+    {
+     "p": [
+      [
+       556,
+       929
+      ],
+      [
+       744,
+       914
+      ],
+      [
+       744,
+       954
+      ],
+      [
+       556,
+       969
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anne",
+   "type": "temoin",
+   "nom": "Un autre témoin",
+   "lu": "anné salaize",
+   "note": "Anne Salaize, lecture probable.",
+   "zones": [
+    {
+     "p": [
+      [
+       779,
+       909
+      ],
+      [
+       960,
+       899
+      ],
+      [
+       960,
+       939
+      ],
+      [
+       779,
+       949
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Deualloys curé",
+   "note": "Devalloys, qui avait baptisé René en 1734.",
+   "zones": [
+    {
+     "p": [
+      [
+       545,
+       994
+      ],
+      [
+       1078,
+       952
+      ],
+      [
+       1078,
+       992
+      ],
+      [
+       545,
+       1034
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Aujourd’huy ",
+   {
+    "p": "date",
+    "t": "second juin mille sept cent quarente cinq"
+   },
+   " dans"
+  ],
+  [
+   "le cimettierre de cette parroisse par moy soussigné a esté"
+  ],
+  [
+   "inhumé le corps de defunt ",
+   {
+    "p": "martin",
+    "t": "martin baujard"
+   },
+   " laboureur"
+  ],
+  [
+   "mary de ",
+   {
+    "p": "jeanne",
+    "t": "jeanne gendros"
+   },
+   " ",
+   {
+    "p": "mort",
+    "t": "decedé le jour precedent au village"
+   }
+  ],
+  [
+   {
+    "p": "mort",
+    "t": "de la brosse"
+   },
+   " muni des sacrements ",
+   {
+    "p": "age",
+    "t": "agé d’entour quatre vingt"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "ans"
+   },
+   " ont assisté au convoy ",
+   {
+    "p": "jean",
+    "t": "jean et gilbert baujard"
+   }
+  ],
+  [
+   {
+    "p": "nic",
+    "t": "nicolas bailly"
+   },
+   " et ",
+   {
+    "p": "anne",
+    "t": "anné salaize"
+   },
+   " qui ont declaré ne savoir"
+  ],
+  [
+   "signer enquis fait a bussiere les jours et an que dessus"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "Deualloys curé de bussierre St george"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 2 juin 1745"
+  },
+  ", dans le cimetière de cette paroisse, j’ai inhumé le corps de ",
+  {
+   "p": "martin",
+   "t": "Martin Beaujard"
+  },
+  ", laboureur, mari de ",
+  {
+   "p": "jeanne",
+   "t": "Jeanne Gendraud"
+  },
+  ", ",
+  {
+   "p": "mort",
+   "t": "mort la veille au village de La Brosse"
+  },
+  ", muni des sacrements, ",
+  {
+   "p": "age",
+   "t": "âgé d’environ 80 ans"
+  },
+  ". Ont assisté au convoi ",
+  {
+   "p": "jean",
+   "t": "Jean et Gilbert Beaujard"
+  },
+  ", ",
+  {
+   "p": "nic",
+   "t": "Nicolas Bailly"
+  },
+  " et ",
+  {
+   "p": "anne",
+   "t": "Anne Salaize"
+  },
+  ", qui ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Martin, mari de Jeanne Gendraud, meurt à La Brosse le 1er juin 1745."
+  },
+  {
+   "statut": "Estimé",
+   "texte": "Sa naissance vers 1665, d’après l’âge donné ici."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

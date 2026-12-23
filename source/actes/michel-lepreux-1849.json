@@ -1,0 +1,526 @@
+{
+ "titre": "Décès de Michel Éléonore Lepreux",
+ "date": "9 juillet 1849",
+ "lieu": "Germigny-sous-Coulombs (Seine-et-Marne)",
+ "cadre": [
+  90,
+  130,
+  2860,
+  2080
+ ],
+ "resume": "Michel meurt chez lui à deux heures du matin, à 56 ans. Cet acte donne le nom de ses parents, la génération la plus ancienne connue chez les Lepreux. Le registre est une copie faite plus tard : une même main a tout écrit.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Dressé",
+   "Écrit officiellement."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 1,
+ "image": "images/michel-lepreux-1849.jpg",
+ "largeur": 2944,
+ "hauteur": 2143,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent quarante neuf, le neuf juillet, deux heures du matin",
+   "note": "Le 9 juillet 1849. La fin de la ligne est prise dans la reliure.",
+   "zones": [
+    {
+     "p": [
+      [
+       652,
+       1714
+      ],
+      [
+       1505,
+       1712
+      ],
+      [
+       1505,
+       1766
+      ],
+      [
+       652,
+       1768
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       574,
+       1773
+      ],
+      [
+       1190,
+       1765
+      ],
+      [
+       1190,
+       1819
+      ],
+      [
+       574,
+       1827
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1493,
+       239
+      ],
+      [
+       1770,
+       242
+      ],
+      [
+       1770,
+       296
+      ],
+      [
+       1493,
+       293
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "michel",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Michel Eléonore Lepreux, agé de cinquante six ans",
+   "note": "Michel, né vers 1793 d’après cet âge.",
+   "zones": [
+    {
+     "p": [
+      [
+       761,
+       1829
+      ],
+      [
+       1505,
+       1820
+      ],
+      [
+       1505,
+       1874
+      ],
+      [
+       761,
+       1883
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       570,
+       1890
+      ],
+      [
+       870,
+       1886
+      ],
+      [
+       870,
+       1940
+      ],
+      [
+       570,
+       1944
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1486,
+       189
+      ],
+      [
+       1846,
+       186
+      ],
+      [
+       1846,
+       240
+      ],
+      [
+       1486,
+       243
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "francois",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "François Lepreux",
+   "note": "François Lepreux. On ne sait rien d’autre de lui.",
+   "zones": [
+    {
+     "p": [
+      [
+       1053,
+       1886
+      ],
+      [
+       1396,
+       1882
+      ],
+      [
+       1396,
+       1936
+      ],
+      [
+       1053,
+       1940
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guidet",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Marie Geneviève Guidet son épouse, décédés",
+   "note": "Marie Geneviève Guidet. Les deux parents sont morts avant 1849.",
+   "zones": [
+    {
+     "p": [
+      [
+       1853,
+       182
+      ],
+      [
+       2751,
+       174
+      ],
+      [
+       2751,
+       228
+      ],
+      [
+       1853,
+       236
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fallet",
+   "type": "parent",
+   "nom": "L’épouse",
+   "lu": "Marie Madeleine Fallet",
+   "note": "Marie Madeleine Fallet, la mère de Firmin. Elle vit encore en 1852.",
+   "zones": [
+    {
+     "p": [
+      [
+       2096,
+       239
+      ],
+      [
+       2638,
+       235
+      ],
+      [
+       2638,
+       289
+      ],
+      [
+       2096,
+       293
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decl",
+   "type": "doute",
+   "nom": "Le déclarant",
+   "lu": "sur la déclaration du père",
+   "note": "C’est impossible : son père est dit décédé trois lignes plus haut. Le copiste a sans doute répété la formule des naissances, comme dans les actes voisins.",
+   "zones": [
+    {
+     "p": [
+      [
+       2660,
+       292
+      ],
+      [
+       2801,
+       290
+      ],
+      [
+       2801,
+       344
+      ],
+      [
+       2660,
+       346
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1853,
+       356
+      ],
+      [
+       2285,
+       352
+      ],
+      [
+       2285,
+       406
+      ],
+      [
+       1853,
+       410
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Nous Tournet maire de Germigny s. Coulombs",
+   "note": "Le maire Tournet, qui a reçu la déclaration.",
+   "zones": [
+    {
+     "p": [
+      [
+       1944,
+       413
+      ],
+      [
+       2801,
+       405
+      ],
+      [
+       2801,
+       459
+      ],
+      [
+       1944,
+       467
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "copie",
+   "type": "doute",
+   "nom": "Une copie",
+   "lu": "Suivent les signatures",
+   "note": "Le copiste signale qu’il y avait des signatures, sans les reproduire.",
+   "zones": [
+    {
+     "p": [
+      [
+       1868,
+       474
+      ],
+      [
+       2308,
+       466
+      ],
+      [
+       2308,
+       520
+      ],
+      [
+       1868,
+       528
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quarante neuf, le neuf"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "juillet, deux heures du matin"
+   },
+   ", est décédé en son"
+  ],
+  [
+   "domicile, ",
+   {
+    "p": "michel",
+    "t": "Michel Eléonore Lepreux, agé de cin-"
+   }
+  ],
+  [
+   {
+    "p": "michel",
+    "t": "quante six ans"
+   },
+   ", fils de ",
+   {
+    "p": "francois",
+    "t": "François Lepreux"
+   },
+   " et de"
+  ],
+  [
+   {
+    "p": "guidet",
+    "t": "Marie Geneviève Guidet son épouse, décédés"
+   },
+   ","
+  ],
+  [
+   "époux de ",
+   {
+    "p": "fallet",
+    "t": "Marie Madeleine Fallet"
+   },
+   ". Dressé"
+  ],
+  [
+   "le jour susdit, huit heures du matin, ",
+   {
+    "p": "decl",
+    "t": "sur la"
+   }
+  ],
+  [
+   {
+    "p": "decl",
+    "t": "déclaration du père"
+   },
+   ", qui, lecture faite, a signé"
+  ],
+  [
+   "avec ",
+   {
+    "p": "maire",
+    "t": "Nous Tournet maire de Germigny s. Coulombs"
+   },
+   "."
+  ],
+  [
+   {
+    "p": "copie",
+    "t": "Suivent les signatures"
+   },
+   "."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 9 juillet 1849 à deux heures du matin"
+  },
+  ", ",
+  {
+   "p": "michel",
+   "t": "Michel Éléonore Lepreux, 56 ans"
+  },
+  ", est mort chez lui. Il était le fils de ",
+  {
+   "p": "francois",
+   "t": "François Lepreux"
+  },
+  " et de ",
+  {
+   "p": "guidet",
+   "t": "Marie Geneviève Guidet, tous deux décédés"
+  },
+  ", et le mari de ",
+  {
+   "p": "fallet",
+   "t": "Marie Madeleine Fallet"
+  },
+  ". L’acte est dressé à huit heures ",
+  {
+   "p": "decl",
+   "t": "sur la déclaration du père"
+  },
+  ", par ",
+  {
+   "p": "maire",
+   "t": "Tournet, maire de Germigny-sous-Coulombs"
+  },
+  ". ",
+  {
+   "p": "copie",
+   "t": "Les signatures ne sont pas copiées"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Michel est le fils de François Lepreux et de Marie Geneviève Guidet."
+  },
+  {
+   "statut": "Écart",
+   "texte": "L’acte de mariage de Firmin, en 1852, place ce décès le 28 juillet. La table du registre donne bien le 9 : c’est la date à garder."
+  },
+  {
+   "statut": "Manque",
+   "texte": "La naissance de Michel, vers 1793, n’a pas été trouvée. Elle ouvrirait la génération d’avant."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

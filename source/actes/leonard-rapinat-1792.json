@@ -1,0 +1,676 @@
+{
+ "titre": "Sépulture de Léonard Rapinat",
+ "date": "27 décembre 1792",
+ "lieu": "Châtelus-Malvaleix (Creuse)",
+ "cadre": [
+  232,
+  350,
+  1185,
+  820
+ ],
+ "resume": "Léonard meurt à 28 ans, au début de la République. Son père est là pour l’enterrement. Son fils Pierre a six ans.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Métayer",
+   "Paysan qui cultive la ferme d’un autre et lui donne une part de la récolte."
+  ],
+  [
+   "Muni des sacrements",
+   "Il a reçu les derniers sacrements avant de mourir."
+  ]
+ ],
+ "source": "Registre de Châtelus-Malvaleix, 4E70/2, vue 224. Archives départementales de la Creuse.",
+ "personne": 2,
+ "image": "images/leonard-rapinat-1792.jpg",
+ "largeur": 2221,
+ "hauteur": 1834,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3615755f021/5b361575c1dc3.fiche=arko_fiche_60818838b82b6.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Lan premier de la republique […] le vingt Sept decembre mil Sept Cent quatre vingt douze",
+   "note": "Le 27 décembre 1792. La République a été proclamée en septembre.",
+   "zones": [
+    {
+     "p": [
+      [
+       456,
+       382
+      ],
+      [
+       898,
+       365
+      ],
+      [
+       898,
+       399
+      ],
+      [
+       456,
+       416
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1041,
+       358
+      ],
+      [
+       1152,
+       352
+      ],
+      [
+       1152,
+       386
+      ],
+      [
+       1041,
+       392
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       472,
+       423
+      ],
+      [
+       1146,
+       389
+      ],
+      [
+       1146,
+       423
+      ],
+      [
+       472,
+       457
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batt",
+   "type": "lieu",
+   "nom": "Où il meurt",
+   "lu": "au village du Batteix",
+   "note": "Le Batteix, à Châtelus-Malvaleix.",
+   "zones": [
+    {
+     "p": [
+      [
+       602,
+       460
+      ],
+      [
+       906,
+       444
+      ],
+      [
+       906,
+       478
+      ],
+      [
+       602,
+       494
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leonard",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Leonard rapinat",
+   "note": "Léonard Rapinat, le marié de 1785. Son nom est aussi dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       914,
+       445
+      ],
+      [
+       1138,
+       428
+      ],
+      [
+       1138,
+       462
+      ],
+      [
+       914,
+       479
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       238,
+       446
+      ],
+      [
+       378,
+       437
+      ],
+      [
+       378,
+       471
+      ],
+      [
+       238,
+       480
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       262,
+       504
+      ],
+      [
+       411,
+       493
+      ],
+      [
+       411,
+       527
+      ],
+      [
+       262,
+       538
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "agé de vingt huit ans",
+   "note": "28 ans : il serait donc né vers 1764. Son baptême n’est pas trouvé.",
+   "zones": [
+    {
+     "p": [
+      [
+       793,
+       492
+      ],
+      [
+       1081,
+       476
+      ],
+      [
+       1081,
+       510
+      ],
+      [
+       793,
+       526
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "femme",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "epoux de henriette Gouyer",
+   "note": "Henriette Gouyet, veuve après sept ans de mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       472,
+       547
+      ],
+      [
+       844,
+       531
+      ],
+      [
+       844,
+       565
+      ],
+      [
+       472,
+       581
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "met",
+   "type": "lieu",
+   "nom": "Leur métier",
+   "lu": "metayers",
+   "note": "Métayers. En 1786, l’acte de baptême disait laboureur.",
+   "zones": [
+    {
+     "p": [
+      [
+       852,
+       531
+      ],
+      [
+       966,
+       525
+      ],
+      [
+       966,
+       559
+      ],
+      [
+       852,
+       565
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inh",
+   "type": "lieu",
+   "nom": "L’enterrement",
+   "lu": "inhumé le landemain",
+   "note": "Enterré le lendemain, 28 décembre, dans le cimetière de la paroisse.",
+   "zones": [
+    {
+     "p": [
+      [
+       755,
+       578
+      ],
+      [
+       1049,
+       562
+      ],
+      [
+       1049,
+       596
+      ],
+      [
+       755,
+       612
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Trois témoins",
+   "lu": "louis ageorges pierre nicot nicolas paret",
+   "note": "Louis Ageorges, Pierre Nicot et Nicolas Paret.",
+   "zones": [
+    {
+     "p": [
+      [
+       1068,
+       598
+      ],
+      [
+       1127,
+       594
+      ],
+      [
+       1127,
+       628
+      ],
+      [
+       1068,
+       632
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       470,
+       674
+      ],
+      [
+       588,
+       668
+      ],
+      [
+       588,
+       702
+      ],
+      [
+       470,
+       708
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       605,
+       666
+      ],
+      [
+       971,
+       651
+      ],
+      [
+       971,
+       685
+      ],
+      [
+       605,
+       700
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Leonard Rapinat pere",
+   "note": "Léonard Rapinat père. C’est la dernière fois qu’on le voit dans les actes trouvés.",
+   "zones": [
+    {
+     "p": [
+      [
+       1049,
+       648
+      ],
+      [
+       1154,
+       640
+      ],
+      [
+       1154,
+       674
+      ],
+      [
+       1049,
+       682
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       470,
+       725
+      ],
+      [
+       677,
+       707
+      ],
+      [
+       677,
+       741
+      ],
+      [
+       470,
+       759
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "doute",
+   "nom": "Le curé",
+   "lu": "[Seruron ?] curé de chatelus",
+   "note": "Le nom du curé se lit mal : Seruron ou Souvron.",
+   "zones": [
+    {
+     "p": [
+      [
+       920,
+       746
+      ],
+      [
+       1141,
+       735
+      ],
+      [
+       1141,
+       769
+      ],
+      [
+       920,
+       780
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       998,
+       778
+      ],
+      [
+       1170,
+       775
+      ],
+      [
+       1170,
+       809
+      ],
+      [
+       998,
+       812
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Lan premier de la republique"
+   },
+   " francaise ",
+   {
+    "p": "date",
+    "t": "le vingt"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "Sept decembre mil Sept Cent quatre vingt douze"
+   }
+  ],
+  [
+   "est decedé ",
+   {
+    "p": "batt",
+    "t": "au village du Batteix"
+   },
+   " ",
+   {
+    "p": "leonard",
+    "t": "Leonard rapinat"
+   }
+  ],
+  [
+   "munit des Sacrements ",
+   {
+    "p": "age",
+    "t": "agé de vingt huit ans"
+   },
+   " et"
+  ],
+  [
+   {
+    "p": "femme",
+    "t": "epoux de henriette Gouyer"
+   },
+   " ",
+   {
+    "p": "met",
+    "t": "metayers"
+   },
+   " dont le corps a"
+  ],
+  [
+   "été par le Soussigné ",
+   {
+    "p": "inh",
+    "t": "inhumé le landemain"
+   },
+   " dans le"
+  ],
+  [
+   "Cimetiere de Cette paroisse en presance de ",
+   {
+    "p": "tem",
+    "t": "louis"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "ageorges pierre nicot nicolas paret"
+   },
+   " et de ",
+   {
+    "p": "pere",
+    "t": "Leonard"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "Rapinat pere"
+   },
+   " qui ont declarés ne savoir Signer de"
+  ],
+  [
+   "ce enquis."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "[Seruron ?] curé de chatelus"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 27 décembre 1792, an premier de la République"
+  },
+  ", est mort ",
+  {
+   "p": "batt",
+   "t": "au village du Batteix"
+  },
+  " ",
+  {
+   "p": "leonard",
+   "t": "Léonard Rapinat"
+  },
+  ", muni des sacrements, ",
+  {
+   "p": "age",
+   "t": "âgé de 28 ans"
+  },
+  ", ",
+  {
+   "p": "femme",
+   "t": "époux d’Henriette Gouyet"
+  },
+  ", ",
+  {
+   "p": "met",
+   "t": "métayers"
+  },
+  ". Son corps a été ",
+  {
+   "p": "inh",
+   "t": "inhumé le lendemain"
+  },
+  " dans le cimetière de la paroisse, en présence de ",
+  {
+   "p": "tem",
+   "t": "Louis Ageorges, Pierre Nicot, Nicolas Paret"
+  },
+  " et de ",
+  {
+   "p": "pere",
+   "t": "Léonard Rapinat père"
+  },
+  ", qui ne savent pas signer. ",
+  {
+   "p": "cure",
+   "t": "Le curé de Châtelus"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Léonard, mari d’Henriette Gouyet, meurt le 27 décembre 1792. Son fils Pierre donnera cette même date en 1825."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Son père Léonard vit encore à cette date."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Cam",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Cam."
+}

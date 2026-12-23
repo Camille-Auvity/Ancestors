@@ -1,0 +1,747 @@
+{
+ "titre": "Naissance de Silvain Beaujard",
+ "date": "13 août 1854",
+ "lieu": "Tercillat (Creuse)",
+ "cadre": [
+  1400,
+  715,
+  2770,
+  1315
+ ],
+ "resume": "Silvain naît à Viviers, un village de Tercillat, à dix heures du soir. L’acte vieillit ses deux parents et appelle sa mère Anne au lieu de Jeanne.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Déclarant",
+   "La personne qui vient annoncer la naissance à la mairie."
+  ]
+ ],
+ "source": "État civil de Tercillat, naissances de 1854, acte n° 7. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 6,
+ "image": "images/silvain-1854.jpg",
+ "largeur": 2800,
+ "hauteur": 2002,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "silvain",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Silvain",
+   "note": "Silvain Beaujard. La marge donne son nom entier.",
+   "zones": [
+    {
+     "p": [
+      [
+       2178,
+       1042
+      ],
+      [
+       2358,
+       1042
+      ],
+      [
+       2358,
+       1080
+      ],
+      [
+       2178,
+       1080
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1423,
+       820
+      ],
+      [
+       1599,
+       809
+      ],
+      [
+       1599,
+       847
+      ],
+      [
+       1423,
+       858
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1477,
+       880
+      ],
+      [
+       1630,
+       880
+      ],
+      [
+       1630,
+       918
+      ],
+      [
+       1477,
+       918
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le jour de la déclaration",
+   "lu": "quatorze août",
+   "note": "Le 14 août 1854, à sept heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       2101,
+       728
+      ],
+      [
+       2262,
+       728
+      ],
+      [
+       2262,
+       766
+      ],
+      [
+       2101,
+       766
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2404,
+       728
+      ],
+      [
+       2473,
+       728
+      ],
+      [
+       2473,
+       766
+      ],
+      [
+       2404,
+       766
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "de Beaufranchet Claude Amable",
+   "note": "Claude Amable de Beaufranchet.",
+   "zones": [
+    {
+     "p": [
+      [
+       2270,
+       762
+      ],
+      [
+       2746,
+       755
+      ],
+      [
+       2746,
+       793
+      ],
+      [
+       2270,
+       800
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2132,
+       1258
+      ],
+      [
+       2397,
+       1253
+      ],
+      [
+       2397,
+       1291
+      ],
+      [
+       2132,
+       1296
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terc",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Terçillat",
+   "note": "Tercillat, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       2293,
+       801
+      ],
+      [
+       2485,
+       801
+      ],
+      [
+       2485,
+       839
+      ],
+      [
+       2293,
+       839
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Beaujar antoine",
+   "note": "Antoine Beaujard, cultivateur à Viviers.",
+   "zones": [
+    {
+     "p": [
+      [
+       2312,
+       832
+      ],
+      [
+       2596,
+       828
+      ],
+      [
+       2596,
+       866
+      ],
+      [
+       2312,
+       870
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agep",
+   "type": "doute",
+   "nom": "L’âge du père",
+   "lu": "agé de trente huit ans",
+   "note": "L’acte dit 38 ans. Antoine, né en avril 1822, en a 32.",
+   "zones": [
+    {
+     "p": [
+      [
+       2604,
+       828
+      ],
+      [
+       2700,
+       826
+      ],
+      [
+       2700,
+       864
+      ],
+      [
+       2604,
+       866
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1699,
+       851
+      ],
+      [
+       1895,
+       851
+      ],
+      [
+       1895,
+       889
+      ],
+      [
+       1699,
+       889
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viv",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "Viviers",
+   "note": "Viviers, un village de Tercillat.",
+   "zones": [
+    {
+     "p": [
+      [
+       2098,
+       857
+      ],
+      [
+       2251,
+       857
+      ],
+      [
+       2251,
+       895
+      ],
+      [
+       2098,
+       895
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2151,
+       939
+      ],
+      [
+       2293,
+       939
+      ],
+      [
+       2293,
+       977
+      ],
+      [
+       2151,
+       977
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1477,
+       943
+      ],
+      [
+       1607,
+       943
+      ],
+      [
+       1607,
+       981
+      ],
+      [
+       1477,
+       981
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "hier à dix heures du soir",
+   "note": "Né la veille, donc le 13 août 1854. Son acte de mariage dira le 18 août, par erreur.",
+   "zones": [
+    {
+     "p": [
+      [
+       2328,
+       897
+      ],
+      [
+       2424,
+       897
+      ],
+      [
+       2424,
+       935
+      ],
+      [
+       2328,
+       935
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1695,
+       935
+      ],
+      [
+       2010,
+       935
+      ],
+      [
+       2010,
+       973
+      ],
+      [
+       1695,
+       973
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Ladet anne",
+   "note": "C’est Jeanne Ladet, mariée à Antoine en 1850. Elle est appelée Anne ici et au mariage de Silvain.",
+   "zones": [
+    {
+     "p": [
+      [
+       2079,
+       970
+      ],
+      [
+       2293,
+       970
+      ],
+      [
+       2293,
+       1008
+      ],
+      [
+       2079,
+       1008
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agem",
+   "type": "doute",
+   "nom": "L’âge de la mère",
+   "lu": "agée de trente deux ans",
+   "note": "L’acte dit 32 ans. Jeanne, née le 10 août 1826, vient d’en avoir 28.",
+   "zones": [
+    {
+     "p": [
+      [
+       1707,
+       995
+      ],
+      [
+       1971,
+       995
+      ],
+      [
+       1971,
+       1033
+      ],
+      [
+       1707,
+       1033
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Billard clair",
+   "note": "Clair Billard, 60 ans, cultivateur à Viviers.",
+   "zones": [
+    {
+     "p": [
+      [
+       2278,
+       1079
+      ],
+      [
+       2539,
+       1069
+      ],
+      [
+       2539,
+       1107
+      ],
+      [
+       2278,
+       1117
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Nouazat jean",
+   "note": "Jean Nouazat, 44 ans, cultivateur à Viviers.",
+   "zones": [
+    {
+     "p": [
+      [
+       1803,
+       1111
+      ],
+      [
+       2048,
+       1111
+      ],
+      [
+       2048,
+       1149
+      ],
+      [
+       1803,
+       1149
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent cinquante-quatre, et le ",
+   {
+    "p": "date",
+    "t": "quatorze"
+   },
+   " du mois d’",
+   {
+    "p": "date",
+    "t": "août"
+   },
+   " à sept heures du matin par-devant nous ",
+   {
+    "p": "maire",
+    "t": "de Beaufranchet Claude Amable"
+   },
+   " Maire Officier de l’état civil de la commune de ",
+   {
+    "p": "terc",
+    "t": "Terçillat"
+   },
+   " canton de Chatelus département de la Creuse, est comparu ",
+   {
+    "p": "pere",
+    "t": "Beaujar antoine"
+   },
+   " ",
+   {
+    "p": "agep",
+    "t": "agé de trente huit ans"
+   },
+   ", cultivateur a ",
+   {
+    "p": "viv",
+    "t": "Viviers"
+   }
+  ],
+  [
+   "Lequel nous a présenté un enfant du sexe masculin, né ",
+   {
+    "p": "naiss",
+    "t": "hier à dix heures du soir"
+   },
+   " a ",
+   {
+    "p": "viv",
+    "t": "Viviers"
+   },
+   " fils de lui déclarant et de ",
+   {
+    "p": "mere",
+    "t": "Ladet anne"
+   },
+   " son épouse, ",
+   {
+    "p": "agem",
+    "t": "agée de trente deux ans"
+   },
+   ","
+  ],
+  [
+   "et auquel il a déclaré donner le prénom de ",
+   {
+    "p": "silvain",
+    "t": "Silvain"
+   }
+  ],
+  [
+   "lesdites déclaration et présentation faites en présence des sieurs : ",
+   {
+    "p": "t1",
+    "t": "Billard clair"
+   },
+   " agé de soixante ans, ",
+   {
+    "p": "t2",
+    "t": "Nouazat jean"
+   },
+   ", agé de quarante quatre ans, tous deux cultivateurs a Viviers"
+  ],
+  [
+   "et, lecture faite du présent acte, le déclarant et les témoins ont dit ne savoir signer."
+  ]
+ ],
+ "signatures": [
+  "Le Maire ",
+  {
+   "p": "maire",
+   "t": "de Beaufranchet"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 14 août 1854"
+  },
+  ", à sept heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "Claude Amable de Beaufranchet"
+  },
+  ", maire de ",
+  {
+   "p": "terc",
+   "t": "Tercillat"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Antoine Beaujard"
+  },
+  ", ",
+  {
+   "p": "agep",
+   "t": "38 ans"
+  },
+  ", cultivateur à Viviers, a présenté un garçon né ",
+  {
+   "p": "naiss",
+   "t": "la veille à dix heures du soir"
+  },
+  " à ",
+  {
+   "p": "viv",
+   "t": "Viviers"
+  },
+  ", de lui et de ",
+  {
+   "p": "mere",
+   "t": "Anne Ladet"
+  },
+  ", son épouse, ",
+  {
+   "p": "agem",
+   "t": "32 ans"
+  },
+  ", et lui a donné le prénom de ",
+  {
+   "p": "silvain",
+   "t": "Silvain"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Clair Billard"
+  },
+  ", 60 ans, et ",
+  {
+   "p": "t2",
+   "t": "Jean Nouazat"
+  },
+  ", 44 ans, cultivateurs à Viviers. Ni le père ni les témoins ne savent signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Silvain est le fils d’Antoine Beaujard et de sa femme, née Ladet."
+  },
+  {
+   "statut": "Écart",
+   "texte": "Les âges des parents et le prénom de la mère ne vont pas avec leur mariage de 1850. L’acte de mariage de Silvain, en 1876, confirme pourtant les mêmes parents, et le grand-père Gabriel y est témoin."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

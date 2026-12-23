@@ -1,0 +1,1184 @@
+{
+ "titre": "Mariage d’Antoine Vellein et Marguerite Gazet",
+ "date": "31 décembre 1797",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  90,
+  85,
+  1490,
+  1910
+ ],
+ "resume": "Un mariage de la Révolution : pas de curé, des « citoyens », et le calendrier républicain. Antoine a dix-sept ans, Marguerite dix-huit. Elle signe, lui non.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Nivôse",
+   "Le mois de la neige du calendrier républicain, de fin décembre à fin janvier."
+  ],
+  [
+   "Maison commune",
+   "La mairie."
+  ],
+  [
+   "D.",
+   "Dit, dite."
+  ],
+  [
+   "Renvoi",
+   "Un mot oublié, ajouté plus loin avec un signe."
+  ]
+ ],
+ "source": "Orange (Vaucluse), mariages de l’an VI, acte n° 21. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/vellein-gazet-1797.jpg",
+ "largeur": 3000,
+ "hauteur": 2084,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "onzieme nivose sixieme année Republicaine",
+   "note": "Le 11 nivôse an VI, c’est-à-dire le 31 décembre 1797.",
+   "zones": [
+    {
+     "p": [
+      [
+       592,
+       101
+      ],
+      [
+       1215,
+       101
+      ],
+      [
+       1215,
+       144
+      ],
+      [
+       592,
+       144
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "off",
+   "type": "temoin",
+   "nom": "L’officier public",
+   "lu": "charles Estienne potier Duplessy",
+   "note": "L’adjoint qui tient l’état civil. Il écrit et signe l’acte.",
+   "zones": [
+    {
+     "p": [
+      [
+       700,
+       149
+      ],
+      [
+       1173,
+       143
+      ],
+      [
+       1173,
+       186
+      ],
+      [
+       700,
+       192
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       751,
+       1840
+      ],
+      [
+       1307,
+       1818
+      ],
+      [
+       1307,
+       1861
+      ],
+      [
+       751,
+       1883
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ant",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "[antoine] jacques vellein tisseur En toile",
+   "note": "Antoine Jacques. L’officier a oublié « antoine » : il l’ajoute à la fin de l’acte, avec un signe de renvoi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1392,
+       351
+      ],
+      [
+       1465,
+       360
+      ],
+      [
+       1465,
+       403
+      ],
+      [
+       1392,
+       394
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       438,
+       391
+      ],
+      [
+       757,
+       391
+      ],
+      [
+       757,
+       434
+      ],
+      [
+       438,
+       434
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       131,
+       337
+      ],
+      [
+       358,
+       334
+      ],
+      [
+       358,
+       377
+      ],
+      [
+       131,
+       380
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       177,
+       393
+      ],
+      [
+       288,
+       393
+      ],
+      [
+       288,
+       436
+      ],
+      [
+       177,
+       436
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       491,
+       1513
+      ],
+      [
+       597,
+       1507
+      ],
+      [
+       597,
+       1550
+      ],
+      [
+       491,
+       1556
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "L’âge du marié",
+   "lu": "dix sept ans",
+   "note": "Dix-sept ans et demi. Se marier jeune pouvait servir à éviter l’armée ; ici, c’est seulement une hypothèse. Il sera soldat en 1813.",
+   "zones": [
+    {
+     "p": [
+      [
+       869,
+       385
+      ],
+      [
+       1034,
+       385
+      ],
+      [
+       1034,
+       428
+      ],
+      [
+       869,
+       428
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jac",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "jacques vellein tisseur En toile",
+   "note": "Jacques, qui fait le même métier que son fils.",
+   "zones": [
+    {
+     "p": [
+      [
+       1365,
+       403
+      ],
+      [
+       1457,
+       411
+      ],
+      [
+       1457,
+       454
+      ],
+      [
+       1365,
+       446
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       438,
+       441
+      ],
+      [
+       761,
+       443
+      ],
+      [
+       761,
+       486
+      ],
+      [
+       438,
+       484
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "Esprite Berbiguier",
+   "note": "Esprite Berbiguier.",
+   "zones": [
+    {
+     "p": [
+      [
+       1011,
+       435
+      ],
+      [
+       1253,
+       447
+      ],
+      [
+       1253,
+       490
+      ],
+      [
+       1011,
+       478
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "anne marguerite gazet",
+   "note": "Anne Marguerite Gazet, dix-huit ans. Elle signe « marguerite gazet ».",
+   "zones": [
+    {
+     "p": [
+      [
+       588,
+       489
+      ],
+      [
+       1188,
+       488
+      ],
+      [
+       1188,
+       531
+      ],
+      [
+       588,
+       532
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       115,
+       480
+      ],
+      [
+       377,
+       476
+      ],
+      [
+       377,
+       519
+      ],
+      [
+       115,
+       523
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       169,
+       529
+      ],
+      [
+       288,
+       528
+      ],
+      [
+       288,
+       571
+      ],
+      [
+       169,
+       572
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       586,
+       1578
+      ],
+      [
+       928,
+       1584
+      ],
+      [
+       928,
+       1627
+      ],
+      [
+       586,
+       1621
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "feu michel gazet",
+   "note": "Michel Gazet, déjà mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       1411,
+       497
+      ],
+      [
+       1453,
+       501
+      ],
+      [
+       1453,
+       544
+      ],
+      [
+       1411,
+       540
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       438,
+       539
+      ],
+      [
+       623,
+       539
+      ],
+      [
+       623,
+       582
+      ],
+      [
+       438,
+       582
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "marie anne deloye",
+   "note": "Marie Anne Deloye.",
+   "zones": [
+    {
+     "p": [
+      [
+       877,
+       531
+      ],
+      [
+       1153,
+       529
+      ],
+      [
+       1153,
+       572
+      ],
+      [
+       877,
+       574
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "jerome fargeon, pierre soubeiras, pierre Blanc, pierre Raymond",
+   "note": "Un chapelier, un cultivateur et deux tisserands. Tous signent, Raymond en lettres très maladroites.",
+   "zones": [
+    {
+     "p": [
+      [
+       446,
+       624
+      ],
+      [
+       669,
+       629
+      ],
+      [
+       669,
+       672
+      ],
+      [
+       446,
+       667
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1084,
+       624
+      ],
+      [
+       1276,
+       626
+      ],
+      [
+       1276,
+       669
+      ],
+      [
+       1084,
+       667
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       681,
+       670
+      ],
+      [
+       838,
+       666
+      ],
+      [
+       838,
+       709
+      ],
+      [
+       681,
+       713
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1257,
+       670
+      ],
+      [
+       1457,
+       677
+      ],
+      [
+       1457,
+       720
+      ],
+      [
+       1257,
+       713
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       952,
+       1580
+      ],
+      [
+       1318,
+       1578
+      ],
+      [
+       1318,
+       1621
+      ],
+      [
+       952,
+       1623
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       503,
+       1625
+      ],
+      [
+       724,
+       1625
+      ],
+      [
+       724,
+       1668
+      ],
+      [
+       503,
+       1668
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       967,
+       1516
+      ],
+      [
+       1227,
+       1516
+      ],
+      [
+       1227,
+       1559
+      ],
+      [
+       967,
+       1559
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       757,
+       1643
+      ],
+      [
+       1017,
+       1646
+      ],
+      [
+       1017,
+       1689
+      ],
+      [
+       757,
+       1686
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Le quartier",
+   "lu": "quartier et Rue du pont neuf",
+   "note": "La rue du Pont-Neuf, à Orange. Les Velay y vivront encore en 1827 et en 1860.",
+   "zones": [
+    {
+     "p": [
+      [
+       1153,
+       712
+      ],
+      [
+       1453,
+       716
+      ],
+      [
+       1453,
+       759
+      ],
+      [
+       1153,
+       755
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       446,
+       754
+      ],
+      [
+       619,
+       758
+      ],
+      [
+       619,
+       801
+      ],
+      [
+       446,
+       797
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nant",
+   "type": "lieu",
+   "nom": "La naissance du marié",
+   "lu": "premier juin mille sept cent quatre vingt",
+   "note": "Le 1er juin 1780 : la même date que son baptême.",
+   "zones": [
+    {
+     "p": [
+      [
+       1023,
+       834
+      ],
+      [
+       1469,
+       847
+      ],
+      [
+       1469,
+       890
+      ],
+      [
+       1023,
+       877
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       450,
+       890
+      ],
+      [
+       529,
+       888
+      ],
+      [
+       529,
+       931
+      ],
+      [
+       450,
+       933
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nanne",
+   "type": "lieu",
+   "nom": "La naissance de la mariée",
+   "lu": "onze fevrier mille sept cent soixante et dix neuf",
+   "note": "Le 11 février 1779.",
+   "zones": [
+    {
+     "p": [
+      [
+       834,
+       975
+      ],
+      [
+       1446,
+       969
+      ],
+      [
+       1446,
+       1012
+      ],
+      [
+       834,
+       1018
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ill",
+   "type": "epoux",
+   "nom": "Le marié ne signe pas",
+   "lu": "pour etre illiteré",
+   "note": "Antoine ne sait pas écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       1147,
+       1430
+      ],
+      [
+       1360,
+       1430
+      ],
+      [
+       1360,
+       1473
+      ],
+      [
+       1147,
+       1473
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "aujourdhuy ",
+   {
+    "p": "date",
+    "t": "onzieme nivose sixieme année Republicaine"
+   },
+   " a trois heures apres"
+  ],
+  [
+   "midy, pardevant moi ",
+   {
+    "p": "off",
+    "t": "charles Estienne potier Duplessy"
+   },
+   " adjoint a l’officier"
+  ],
+  [
+   "public de cette commune d’orange departement de vaucluse, elu le onze"
+  ],
+  [
+   "thermidor, an cinq, pour dresser les actes destinez a constater les naissances"
+  ],
+  [
+   "mariages et decès des citoyens, sont comparus En la sale publique de cette"
+  ],
+  [
+   "maison commune pour contracter mariage D’une part, le citoyen ",
+   {
+    "p": "ant",
+    "t": "[antoine] jacques"
+   }
+  ],
+  [
+   {
+    "p": "ant",
+    "t": "vellein tisseur En toile"
+   },
+   " agé de ",
+   {
+    "p": "age",
+    "t": "dix sept ans"
+   },
+   ", fils legitime du citoyen ",
+   {
+    "p": "jac",
+    "t": "jacques"
+   }
+  ],
+  [
+   {
+    "p": "jac",
+    "t": "vellein tisseur En toile"
+   },
+   " et de la citoyene ",
+   {
+    "p": "esp",
+    "t": "Esprite Berbiguier"
+   },
+   ", D’autre part"
+  ],
+  [
+   "la citoyene ",
+   {
+    "p": "anne",
+    "t": "anne marguerite gazet"
+   },
+   " agée de dix huit ans, fille legitime de ",
+   {
+    "p": "pma",
+    "t": "feu"
+   }
+  ],
+  [
+   {
+    "p": "pma",
+    "t": "michel gazet"
+   },
+   " et de la citoyene ",
+   {
+    "p": "mma",
+    "t": "marie anne deloye"
+   },
+   " touts domiciliez de cette"
+  ],
+  [
+   "d. commune d’orange, les quels futurs conjoints etoient accompagnez des citoyens"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "jerome fargeon"
+   },
+   " fils chapelier agé de trente cinq ans, ",
+   {
+    "p": "tem",
+    "t": "pierre soubeiras"
+   },
+   " cultivateur agé"
+  ],
+  [
+   "de trente cinq ans, ",
+   {
+    "p": "tem",
+    "t": "pierre Blanc"
+   },
+   " tisserand agé de quarante ans et ",
+   {
+    "p": "tem",
+    "t": "pierre Raymond"
+   }
+  ],
+  [
+   "tisserand agé de quarante ans touts domiciliez de cette d. commune ",
+   {
+    "p": "rue",
+    "t": "quartier et Rue"
+   }
+  ],
+  [
+   {
+    "p": "rue",
+    "t": "du pont neuf"
+   },
+   ". moi charles Estienne potier Duplessy adjoint a l’officier public apres"
+  ],
+  [
+   "avoir fait lecture En presence des parties et des temoins, 1° de l’acte de naissance du"
+  ],
+  [
+   "citoyen antoine jacques vellein En date du ",
+   {
+    "p": "nant",
+    "t": "premier juin mille sept cent quatre"
+   }
+  ],
+  [
+   {
+    "p": "nant",
+    "t": "vingt"
+   },
+   " qui constate qu’il est né le meme jour du legitime mariage entre jacques"
+  ],
+  [
+   "vellein et Esprite Berbiguier. 2° de l’acte de naissance de la citoyene anne"
+  ],
+  [
+   "marguerite gazet En date du ",
+   {
+    "p": "nanne",
+    "t": "onze fevrier mille sept cent soixante et dix neuf"
+   }
+  ],
+  [
+   "qui constate qu’elle est née le meme jour du legitime mariage entre michel gazet"
+  ],
+  [
+   "et marie anne deloye. 3° de l’acte de publication de mariage entre le d. antoine"
+  ],
+  [
+   "jacques vellein et la d. anne marguerite gazet, dressé par moi adjoint a l’officier"
+  ],
+  [
+   "public le neuf du courrant et affiché le meme jour a la porte Exterieure et principale"
+  ],
+  [
+   "de cette maison commune d’orange, apres aussi que le d. antoine jacques vellein et la"
+  ],
+  [
+   "d. anne marguerite gazet ont declaré a haute et intelligible voix se prendre"
+  ],
+  [
+   "mutuellement pour epoux avec le consentement de leurs parents, j’ai prononcé au"
+  ],
+  [
+   "nom de la loi que le d. antoine jacques vellein et la d. anne marguerite gazet"
+  ],
+  [
+   "sont unis En mariage et j’ai Redigé le present acte que les d. fargeon fils, soubeiras"
+  ],
+  [
+   "Blanc et Raymond ont signé avec moi ainsi que la d. anne marguerite gazet"
+  ],
+  [
+   "conjointe et non le d. antoine jacques vellein conjoint ",
+   {
+    "p": "ill",
+    "t": "pour etre illiteré"
+   },
+   "."
+  ],
+  [
+   "fait En la maison commune d’orange les an et jour que dessus."
+  ],
+  [
+   {
+    "p": "ant",
+    "t": "antoine"
+   },
+   ", aprouvons le Renvoi"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "pierre blanc"
+  },
+  " — ",
+  {
+   "p": "anne",
+   "t": "marguerite gazet"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "jerome fargeon"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "soubiras"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "raimond"
+  },
+  " — Esprit [jeanclou ?] — Esprit Toussac — francois pinquet — ",
+  {
+   "p": "off",
+   "t": "potier Duplessy adjt a l’offr public"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 31 décembre 1797"
+  },
+  ", ",
+  {
+   "p": "off",
+   "t": "Charles Étienne Potier Duplessy"
+  },
+  " marie ",
+  {
+   "p": "ant",
+   "t": "Antoine Jacques Vellein, tisseur en toile"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "17 ans"
+  },
+  ", ",
+  {
+   "p": "nant",
+   "t": "né le 1er juin 1780"
+  },
+  ", fils de ",
+  {
+   "p": "jac",
+   "t": "Jacques"
+  },
+  " et d’",
+  {
+   "p": "esp",
+   "t": "Esprite Berbiguier"
+  },
+  ", et ",
+  {
+   "p": "anne",
+   "t": "Anne Marguerite Gazet, 18 ans"
+  },
+  ", ",
+  {
+   "p": "nanne",
+   "t": "née le 11 février 1779"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "feu Michel Gazet"
+  },
+  " et de ",
+  {
+   "p": "mma",
+   "t": "Marie Anne Deloye"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Jérôme Fargeon, Pierre Soubeiras, Pierre Blanc et Pierre Raymond"
+  },
+  ", du ",
+  {
+   "p": "rue",
+   "t": "quartier du Pont-Neuf"
+  },
+  ". Le marié ne signe pas, ",
+  {
+   "p": "ill",
+   "t": "car il ne sait pas écrire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Antoine est le fils de Jacques Vellein et d’Esprite Berbiguier."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marguerite est la fille de Michel Gazet et de Marie Anne Deloye."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

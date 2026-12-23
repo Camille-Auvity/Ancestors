@@ -1,0 +1,580 @@
+{
+ "titre": "Décès de Pierre Rapinat",
+ "date": "25 janvier 1838",
+ "lieu": "Châtelus-Malvaleix (Creuse)",
+ "cadre": [
+  1132,
+  815,
+  2145,
+  1430
+ ],
+ "resume": "Pierre a été laboureur, puis colon. Il meurt journalier, à 51 ans. C’est le premier décès de l’année à Châtelus. Silvestre a onze ans.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Journalier",
+   "Ouvrier agricole payé à la journée."
+  ]
+ ],
+ "source": "Registre de Châtelus-Malvaleix, 4E70/8, vue 271, décès de 1838, acte n° 1. Archives départementales de la Creuse.",
+ "personne": 3,
+ "image": "images/pierre-rapinat-1838.jpg",
+ "largeur": 2221,
+ "hauteur": 1565,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b35d2ccb1261/5b35d2cd2c312.fiche=arko_fiche_60818838d339f.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "vingt Six […] janvier",
+   "note": "Le 26 janvier 1838, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1722,
+       861
+      ],
+      [
+       1855,
+       861
+      ],
+      [
+       1855,
+       893
+      ],
+      [
+       1722,
+       893
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1476,
+       884
+      ],
+      [
+       1564,
+       881
+      ],
+      [
+       1564,
+       913
+      ],
+      [
+       1476,
+       916
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Chatelus chef Lieu de canton",
+   "note": "Châtelus-Malvaleix.",
+   "zones": [
+    {
+     "p": [
+      [
+       1745,
+       937
+      ],
+      [
+       1980,
+       939
+      ],
+      [
+       1980,
+       971
+      ],
+      [
+       1745,
+       969
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decl",
+   "type": "doute",
+   "nom": "Les déclarants",
+   "lu": "francois [marie ?] et antoine [Boudachin ?], macons",
+   "note": "Deux maçons de plus de quarante ans. Leurs noms de famille sont des lectures incertaines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1436,
+       991
+      ],
+      [
+       1784,
+       1008
+      ],
+      [
+       1784,
+       1040
+      ],
+      [
+       1436,
+       1023
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "Le vingt Cinq […] à huit heure du matin",
+   "note": "Le 25 janvier 1838, à huit heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1657,
+       1103
+      ],
+      [
+       1807,
+       1105
+      ],
+      [
+       1807,
+       1137
+      ],
+      [
+       1657,
+       1135
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1459,
+       1125
+      ],
+      [
+       1496,
+       1124
+      ],
+      [
+       1496,
+       1156
+      ],
+      [
+       1459,
+       1157
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1592,
+       1131
+      ],
+      [
+       1651,
+       1132
+      ],
+      [
+       1651,
+       1164
+      ],
+      [
+       1592,
+       1163
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Pierre Rapinat, journalier",
+   "note": "Pierre Rapinat. Son nom est aussi dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       1442,
+       1165
+      ],
+      [
+       1629,
+       1168
+      ],
+      [
+       1629,
+       1200
+      ],
+      [
+       1442,
+       1197
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1141,
+       1182
+      ],
+      [
+       1340,
+       1182
+      ],
+      [
+       1340,
+       1214
+      ],
+      [
+       1141,
+       1214
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1640,
+       1171
+      ],
+      [
+       1728,
+       1172
+      ],
+      [
+       1728,
+       1204
+      ],
+      [
+       1640,
+       1203
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "femme",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "époux de marie guittard",
+   "note": "Marie Guitard. Elle vit encore en 1848.",
+   "zones": [
+    {
+     "p": [
+      [
+       1742,
+       1173
+      ],
+      [
+       1997,
+       1185
+      ],
+      [
+       1997,
+       1217
+      ],
+      [
+       1742,
+       1205
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forg",
+   "type": "lieu",
+   "nom": "Où il vit et meurt",
+   "lu": "a Forges en Cette Commune",
+   "note": "Forges, à Châtelus.",
+   "zones": [
+    {
+     "p": [
+      [
+       1442,
+       1206
+      ],
+      [
+       1702,
+       1210
+      ],
+      [
+       1702,
+       1242
+      ],
+      [
+       1442,
+       1238
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1521,
+       1291
+      ],
+      [
+       1612,
+       1290
+      ],
+      [
+       1612,
+       1322
+      ],
+      [
+       1521,
+       1323
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "agé de Cinquante deux ans",
+   "note": "L’acte dit 52 ans. Né le 25 octobre 1786, il en a 51.",
+   "zones": [
+    {
+     "p": [
+      [
+       1736,
+       1212
+      ],
+      [
+       2040,
+       1229
+      ],
+      [
+       2040,
+       1261
+      ],
+      [
+       1736,
+       1244
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Royron",
+   "note": "Royron, qui est seul à signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1830,
+       1383
+      ],
+      [
+       1974,
+       1383
+      ],
+      [
+       1974,
+       1415
+      ],
+      [
+       1830,
+       1415
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent trente-huit, le ",
+   {
+    "p": "date",
+    "t": "vingt Six"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "janvier"
+   },
+   ", à Dix heure du matin, par-devant nous, maire, Officier de l’état civil de la commune de ",
+   {
+    "p": "chat",
+    "t": "Chatelus chef Lieu de"
+   },
+   " canton, département de la Creuse, sont comparus ",
+   {
+    "p": "decl",
+    "t": "francois [marie ?] et antoine [Boudachin ?], macons"
+   },
+   ", tous les deux agé de plus de quarante ans, Demeurant a Forges"
+  ],
+  [
+   "lesquels nous ont déclaré que, ",
+   {
+    "p": "mort",
+    "t": "Le vingt Cinq"
+   },
+   " de ce mois, à ",
+   {
+    "p": "mort",
+    "t": "huit"
+   },
+   " heure du ",
+   {
+    "p": "mort",
+    "t": "matin"
+   }
+  ],
+  [
+   {
+    "p": "pierre",
+    "t": "Pierre Rapinat, journalier"
+   },
+   ", ",
+   {
+    "p": "femme",
+    "t": "époux de marie guittard"
+   },
+   ", Demeurant ",
+   {
+    "p": "forg",
+    "t": "a Forges en Cette Commune"
+   },
+   " et ",
+   {
+    "p": "age",
+    "t": "agé de Cinquante deux ans"
+   }
+  ],
+  [
+   "est décédé ",
+   {
+    "p": "forg",
+    "t": "a Forges"
+   }
+  ],
+  [
+   "et les déclarants, après que lecture leur a été faite du présent acte, ont dit ne Savoir Signer"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Royron"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 26 janvier 1838"
+  },
+  ", à dix heures du matin, devant le maire de ",
+  {
+   "p": "chat",
+   "t": "Châtelus"
+  },
+  ", ",
+  {
+   "p": "decl",
+   "t": "deux maçons"
+  },
+  " demeurant à Forges ont déclaré que ",
+  {
+   "p": "mort",
+   "t": "la veille, à huit heures du matin"
+  },
+  ", ",
+  {
+   "p": "pierre",
+   "t": "Pierre Rapinat, journalier"
+  },
+  ", ",
+  {
+   "p": "femme",
+   "t": "époux de Marie Guitard"
+  },
+  ", demeurant ",
+  {
+   "p": "forg",
+   "t": "à Forges"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "âgé de 52 ans"
+  },
+  ", est mort chez lui. Les déclarants ne savent pas signer. ",
+  {
+   "p": "maire",
+   "t": "Royron, maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre, mari de Marie Guitard, meurt le 25 janvier 1838. Son fils Silvestre donnera cette même date à son mariage."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Cam",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Cam."
+}

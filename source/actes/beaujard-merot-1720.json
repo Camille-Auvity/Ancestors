@@ -1,0 +1,743 @@
+{
+ "titre": "Mariage de Jean Beaujard et Françoise Merot",
+ "date": "8 février 1720",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  0,
+  30,
+  1000,
+  975
+ ],
+ "resume": "Jean a dix-neuf ans, Françoise environ vingt-deux. Son père et son oncle sont là. L’encre du verso traverse le papier, ce qui rend la page difficile à lire.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Tuteur",
+   "Celui qui représente un enfant dont le père est mort."
+  ],
+  [
+   "Canonique",
+   "Selon les règles de l’Église."
+  ]
+ ],
+ "source": "Registre de Bussière-Saint-Georges, 35Edépôt/GG3, vue 30 et 31. Archives départementales de la Creuse. Le lien ouvre la première page.",
+ "personne": 1,
+ "image": "images/beaujard-merot-1720.jpg",
+ "largeur": 1000,
+ "hauteur": 975,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3d45da33148/5b3d45da453b1.moteur=arko_default_6089614c0e9ed",
+ "aide": "L’acte commence en bas d’une page et finit en haut de la suivante. Les deux morceaux sont assemblés ici l’un sous l’autre.",
+ "passages": [
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "jean baujar",
+   "note": "Jean Beaujard.",
+   "zones": [
+    {
+     "p": [
+      [
+       756,
+       93
+      ],
+      [
+       933,
+       72
+      ],
+      [
+       933,
+       116
+      ],
+      [
+       756,
+       137
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "mil sept cent vingt et le huitiesme […] feuvrier",
+   "note": "Le 8 février 1720.",
+   "zones": [
+    {
+     "p": [
+      [
+       255,
+       77
+      ],
+      [
+       753,
+       30
+      ],
+      [
+       753,
+       74
+      ],
+      [
+       255,
+       121
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       44,
+       126
+      ],
+      [
+       294,
+       109
+      ],
+      [
+       294,
+       153
+      ],
+      [
+       44,
+       170
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "martin",
+   "note": "Martin Beaujard. À la fin, il est présent : « martin bojar son pere ».",
+   "zones": [
+    {
+     "p": [
+      [
+       52,
+       191
+      ],
+      [
+       263,
+       175
+      ],
+      [
+       263,
+       219
+      ],
+      [
+       52,
+       235
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       384,
+       634
+      ],
+      [
+       743,
+       602
+      ],
+      [
+       743,
+       646
+      ],
+      [
+       384,
+       678
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "jeanne [endrieux ?]",
+   "note": "Jeanne Gendraud. Le curé écrit à peu près « endrieux ».",
+   "zones": [
+    {
+     "p": [
+      [
+       379,
+       172
+      ],
+      [
+       590,
+       143
+      ],
+      [
+       590,
+       187
+      ],
+      [
+       379,
+       216
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fran",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "francoise merot",
+   "note": "Françoise Merot, d’environ 22 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       242,
+       213
+      ],
+      [
+       505,
+       191
+      ],
+      [
+       505,
+       235
+      ],
+      [
+       242,
+       257
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       643,
+       394
+      ],
+      [
+       912,
+       367
+      ],
+      [
+       912,
+       411
+      ],
+      [
+       643,
+       438
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfr",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "deffunt francois",
+   "note": "François Merot, déjà mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       671,
+       177
+      ],
+      [
+       901,
+       150
+      ],
+      [
+       901,
+       194
+      ],
+      [
+       671,
+       221
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mfr",
+   "type": "doute",
+   "nom": "La mère de la mariée",
+   "lu": "gilberte [aujaure ?]",
+   "note": "Gilberte, dont le nom de famille est incertain.",
+   "zones": [
+    {
+     "p": [
+      [
+       148,
+       267
+      ],
+      [
+       409,
+       238
+      ],
+      [
+       409,
+       282
+      ],
+      [
+       148,
+       311
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "L’âge du marié",
+   "lu": "agé d’environ dixhuit ans",
+   "note": "L’acte dit environ 18 ans. Baptisé le 26 décembre 1700, Jean en a 19.",
+   "zones": [
+    {
+     "p": [
+      [
+       210,
+       441
+      ],
+      [
+       590,
+       396
+      ],
+      [
+       590,
+       440
+      ],
+      [
+       210,
+       485
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onc",
+   "type": "temoin",
+   "nom": "L’oncle du marié",
+   "lu": "gabriel […] son oncle",
+   "note": "Gabriel, le frère de Martin, marié avec lui en 1692.",
+   "zones": [
+    {
+     "p": [
+      [
+       775,
+       600
+      ],
+      [
+       891,
+       589
+      ],
+      [
+       891,
+       633
+      ],
+      [
+       775,
+       644
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       82,
+       780
+      ],
+      [
+       296,
+       777
+      ],
+      [
+       296,
+       821
+      ],
+      [
+       82,
+       824
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tut",
+   "type": "temoin",
+   "nom": "Le tuteur de la mariée",
+   "lu": "pierre [gamaire ?] tuteur",
+   "note": "Pierre, sans doute Gamaire. Le père de Françoise est mort, un tuteur la représente.",
+   "zones": [
+    {
+     "p": [
+      [
+       406,
+       774
+      ],
+      [
+       918,
+       769
+      ],
+      [
+       918,
+       813
+      ],
+      [
+       406,
+       818
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       82,
+       818
+      ],
+      [
+       180,
+       816
+      ],
+      [
+       180,
+       860
+      ],
+      [
+       82,
+       862
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Un témoin",
+   "lu": "cleuand lande",
+   "note": "Clément Lande, lecture probable.",
+   "zones": [
+    {
+     "p": [
+      [
+       222,
+       816
+      ],
+      [
+       472,
+       814
+      ],
+      [
+       472,
+       858
+      ],
+      [
+       222,
+       860
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Desaincthorent",
+   "note": "Desainthorent, curé de Bussière-Saint-Georges et de Saint-Martin de Malevaix.",
+   "zones": [
+    {
+     "p": [
+      [
+       38,
+       891
+      ],
+      [
+       571,
+       882
+      ],
+      [
+       571,
+       926
+      ],
+      [
+       38,
+       935
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an de grace ",
+   {
+    "p": "date",
+    "t": "mil sept cent vingt et le huitiesme"
+   },
+   " jour du"
+  ],
+  [
+   {
+    "p": "date",
+    "t": "mois de feuvrier"
+   },
+   " apres les fiancailles et la publication des"
+  ],
+  [
+   "bans du futur mariage a contracter entre ",
+   {
+    "p": "jean",
+    "t": "jean baujar"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "fils de martin"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "jeanne [endrieux ?]"
+   },
+   " ses pere et mere d’une"
+  ],
+  [
+   "part, avec ",
+   {
+    "p": "fran",
+    "t": "francoise merot"
+   },
+   " fille de ",
+   {
+    "p": "pfr",
+    "t": "deffunt francois"
+   }
+  ],
+  [
+   "et de ",
+   {
+    "p": "mfr",
+    "t": "gilberte [aujaure ?]"
+   },
+   " ses pere et mere d’autre parts"
+  ],
+  [
+   "tous de cette p[aroi]sse aux prosnes de mes messes parroissiales"
+  ],
+  [
+   "pendant trois dimanches ou festes consecutifs et ne s’estant"
+  ],
+  [
+   "trouvé aucun empechement civil ny canonique ny aucune"
+  ],
+  [
+   "oposition je curé soussigné ayant interrogé le dit jean"
+  ],
+  [
+   "baujar ",
+   {
+    "p": "age",
+    "t": "agé d’environ dixhuit ans"
+   },
+   " et ",
+   {
+    "p": "fran",
+    "t": "francoise merot"
+   }
+  ],
+  [
+   "d’environ vingt deux ans apres avoir receu leurs"
+  ],
+  [
+   "consentement les ay solemnellement conjoints [par]"
+  ],
+  [
+   "parole de present et ay ensuitte celebré la ste […]"
+  ],
+  [
+   "je leur ay donné la benediction nuptiale […]"
+  ],
+  [
+   "nostre mere et les ceremonies de la ste eglise […]"
+  ],
+  [
+   "[…] presence de ",
+   {
+    "p": "pere",
+    "t": "martin bojar son pere"
+   },
+   " et ",
+   {
+    "p": "onc",
+    "t": "gabriel"
+   }
+  ],
+  [
+   {
+    "p": "onc",
+    "t": "[…] son oncle"
+   },
+   ", et de ",
+   {
+    "p": "tut",
+    "t": "pierre [gamaire ?], tuteur de francoise"
+   }
+  ],
+  [
+   {
+    "p": "tut",
+    "t": "merot"
+   },
+   ", de ",
+   {
+    "p": "t2",
+    "t": "cleuand lande"
+   },
+   ", et de plusieurs autres parents"
+  ],
+  [
+   "et amis qui ont declaré ne scavoir signer de ce enquis."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "Desaincthorent"
+  },
+  " prestre curé de bussiere St george et de St martin de malevaix"
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 8 février 1720"
+  },
+  ", après les fiançailles et la publication des bans du mariage entre ",
+  {
+   "p": "jean",
+   "t": "Jean Beaujard"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Martin"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Jeanne Gendraud"
+  },
+  ", et ",
+  {
+   "p": "fran",
+   "t": "Françoise Merot"
+  },
+  ", fille de ",
+  {
+   "p": "pfr",
+   "t": "feu François"
+  },
+  " et de ",
+  {
+   "p": "mfr",
+   "t": "Gilberte [nom incertain]"
+  },
+  ", tous de cette paroisse, sans empêchement ni opposition, moi, curé, après avoir interrogé Jean, ",
+  {
+   "p": "age",
+   "t": "âgé d’environ 18 ans"
+  },
+  ", et Françoise, d’environ 22 ans, et reçu leur consentement, je les ai mariés. Présents : ",
+  {
+   "p": "pere",
+   "t": "Martin Beaujard"
+  },
+  ", père du marié, ",
+  {
+   "p": "onc",
+   "t": "Gabriel"
+  },
+  ", son oncle, ",
+  {
+   "p": "tut",
+   "t": "Pierre Gamaire, tuteur de Françoise"
+  },
+  ", ",
+  {
+   "p": "t2",
+   "t": "Clément Lande"
+  },
+  ", et plusieurs parents et amis, qui ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean est le fils de Martin Beaujard, présent à son mariage."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Gabriel, le marié de 1692, est bien l’oncle de Jean."
+  },
+  {
+   "statut": "Incertain",
+   "texte": "Les noms de famille des deux mères se lisent mal dans cet acte."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

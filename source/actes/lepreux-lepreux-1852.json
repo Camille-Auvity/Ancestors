@@ -1,0 +1,1423 @@
+{
+ "titre": "Mariage de Firmin et Zoé Lepreux",
+ "date": "30 décembre 1852",
+ "lieu": "Lucy-le-Bocage (Aisne)",
+ "cadre": [
+  0,
+  0,
+  3408,
+  1680
+ ],
+ "resume": "Un Lepreux épouse une Lepreux. L’acte ne signale aucune parenté entre eux. Lui est charretier et vient de Seine-et-Marne ; elle est journalière à Lucy-le-Bocage, a dix-neuf ans et signe « Zoé Lepreux ».",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Représenté",
+   "Montré au maire."
+  ],
+  [
+   "Journalière",
+   "Ouvrière payée à la journée."
+  ],
+  [
+   "Paraphés",
+   "Signés en abrégé."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 2,
+ "image": "images/lepreux-lepreux-1852.jpg",
+ "largeur": 3408,
+ "hauteur": 1680,
+ "numeros": true,
+ "lien": "",
+ "aide": "L’acte tient sur trois pages, réunies ici sur une seule image. Le petit panneau « Encre pâle » vient des archives, qui préviennent que la page se lit mal.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent cinquante deux, le trente décembre, une heure du soir",
+   "note": "Le 30 décembre 1852, à treize heures. Le greffier a repassé quelques mots à l’encre noire.",
+   "zones": [
+    {
+     "p": [
+      [
+       294,
+       1267
+      ],
+      [
+       1088,
+       1267
+      ],
+      [
+       1088,
+       1306
+      ],
+      [
+       294,
+       1306
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       324,
+       1318
+      ],
+      [
+       642,
+       1321
+      ],
+      [
+       642,
+       1360
+      ],
+      [
+       324,
+       1357
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firmin",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Firmin Théodore Lepreux, charretier",
+   "note": "Firmin, 22 ans. Il est encore mineur : pour se marier, un homme avait besoin du consentement de ses parents jusqu’à 25 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       21,
+       1421
+      ],
+      [
+       279,
+       1421
+      ],
+      [
+       279,
+       1460
+      ],
+      [
+       21,
+       1460
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1528,
+       123
+      ],
+      [
+       1949,
+       123
+      ],
+      [
+       1949,
+       162
+      ],
+      [
+       1528,
+       162
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1373,
+       174
+      ],
+      [
+       1520,
+       174
+      ],
+      [
+       1520,
+       213
+      ],
+      [
+       1373,
+       213
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3334,
+       728
+      ],
+      [
+       3393,
+       728
+      ],
+      [
+       3393,
+       767
+      ],
+      [
+       3334,
+       767
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2643,
+       780
+      ],
+      [
+       2950,
+       780
+      ],
+      [
+       2950,
+       819
+      ],
+      [
+       2643,
+       819
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2633,
+       1437
+      ],
+      [
+       2798,
+       1437
+      ],
+      [
+       2798,
+       1476
+      ],
+      [
+       2633,
+       1476
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né à Dhuizy, le six mars mil huit cent trente",
+   "note": "Dhuisy, le 6 mars 1830 : la date de son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       1907,
+       173
+      ],
+      [
+       2133,
+       172
+      ],
+      [
+       2133,
+       211
+      ],
+      [
+       1907,
+       212
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1368,
+       273
+      ],
+      [
+       1829,
+       271
+      ],
+      [
+       1829,
+       310
+      ],
+      [
+       1368,
+       312
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "michel",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "Michel Eléonor Lepreux, décédé à Germigny sous Coulombs",
+   "note": "Michel, mort trois ans plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       1569,
+       372
+      ],
+      [
+       2109,
+       369
+      ],
+      [
+       2109,
+       408
+      ],
+      [
+       1569,
+       411
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1373,
+       421
+      ],
+      [
+       1834,
+       418
+      ],
+      [
+       1834,
+       457
+      ],
+      [
+       1373,
+       460
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dec",
+   "type": "doute",
+   "nom": "La date de son décès",
+   "lu": "le vingt huit juillet mil huit cent quarante neuf",
+   "note": "L’acte de décès dit le 9 juillet, pas le 28. L’année et le mois sont justes.",
+   "zones": [
+    {
+     "p": [
+      [
+       1546,
+       469
+      ],
+      [
+       2180,
+       468
+      ],
+      [
+       2180,
+       507
+      ],
+      [
+       1546,
+       508
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1370,
+       520
+      ],
+      [
+       1431,
+       520
+      ],
+      [
+       1431,
+       559
+      ],
+      [
+       1370,
+       559
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fallet",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "Marie Madelaine Fallet, âgée de cinquante six ans",
+   "note": "Elle est venue de Germigny et donne son accord. Elle ne sait pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1727,
+       568
+      ],
+      [
+       2130,
+       565
+      ],
+      [
+       2130,
+       604
+      ],
+      [
+       1727,
+       607
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1373,
+       621
+      ],
+      [
+       1944,
+       616
+      ],
+      [
+       1944,
+       655
+      ],
+      [
+       1373,
+       660
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zoe",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Françoise Félicité Zoé Lepreux, journalière, âgée de dix neuf ans",
+   "note": "Née vers 1833. Dans la marge, on l’appelle Félicité Zoé ; elle signe Zoé.",
+   "zones": [
+    {
+     "p": [
+      [
+       55,
+       1464
+      ],
+      [
+       261,
+       1461
+      ],
+      [
+       261,
+       1500
+      ],
+      [
+       55,
+       1503
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1614,
+       768
+      ],
+      [
+       2120,
+       765
+      ],
+      [
+       2120,
+       804
+      ],
+      [
+       1614,
+       807
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1373,
+       820
+      ],
+      [
+       1834,
+       818
+      ],
+      [
+       1834,
+       857
+      ],
+      [
+       1373,
+       859
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3034,
+       780
+      ],
+      [
+       3393,
+       782
+      ],
+      [
+       3393,
+       821
+      ],
+      [
+       3034,
+       819
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2650,
+       827
+      ],
+      [
+       2778,
+       827
+      ],
+      [
+       2778,
+       866
+      ],
+      [
+       2650,
+       866
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2817,
+       1447
+      ],
+      [
+       2970,
+       1447
+      ],
+      [
+       2970,
+       1486
+      ],
+      [
+       2817,
+       1486
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jp",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "Joseph Protais Lepreux, maçon, âgé de quarante sept ans",
+   "note": "Joseph Protais, maçon à Lucy, né vers 1805. Il signe en grosses lettres détachées.",
+   "zones": [
+    {
+     "p": [
+      [
+       1360,
+       870
+      ],
+      [
+       2156,
+       862
+      ],
+      [
+       2156,
+       901
+      ],
+      [
+       1360,
+       909
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2980,
+       1454
+      ],
+      [
+       3184,
+       1454
+      ],
+      [
+       3184,
+       1493
+      ],
+      [
+       2980,
+       1493
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hel",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "Hélène Apolline Leclert, âgée de cinquante ans",
+   "note": "Son premier prénom, très pâle, se lit Hélène. Elle ne sait pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1533,
+       920
+      ],
+      [
+       1913,
+       917
+      ],
+      [
+       1913,
+       956
+      ],
+      [
+       1533,
+       959
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1535,
+       967
+      ],
+      [
+       1879,
+       964
+      ],
+      [
+       1879,
+       1003
+      ],
+      [
+       1535,
+       1006
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lucy",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "la commune de Lucy le Bocage",
+   "note": "Le village où vivra la famille jusqu’à Louis, trois générations plus tard.",
+   "zones": [
+    {
+     "p": [
+      [
+       1457,
+       1019
+      ],
+      [
+       1889,
+       1014
+      ],
+      [
+       1889,
+       1053
+      ],
+      [
+       1457,
+       1058
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eleo",
+   "type": "temoin",
+   "nom": "Le frère du marié",
+   "lu": "Eléonor Lepreux, charretier, trente deux ans, frère de l’époux",
+   "note": "Le grand frère de Firmin, 16 ans au recensement de 1836. Il habite Montreuil-aux-Lions et signe « Léonore Le preux ».",
+   "zones": [
+    {
+     "p": [
+      [
+       3172,
+       891
+      ],
+      [
+       3393,
+       893
+      ],
+      [
+       3393,
+       932
+      ],
+      [
+       3172,
+       930
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2638,
+       932
+      ],
+      [
+       3108,
+       942
+      ],
+      [
+       3108,
+       981
+      ],
+      [
+       2638,
+       971
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2724,
+       986
+      ],
+      [
+       3036,
+       991
+      ],
+      [
+       3036,
+       1030
+      ],
+      [
+       2724,
+       1025
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2643,
+       1498
+      ],
+      [
+       2933,
+       1501
+      ],
+      [
+       2933,
+       1540
+      ],
+      [
+       2643,
+       1537
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les autres témoins",
+   "lu": "Firmin Lamiral ; Théodore Leroy ; Étienne Laurent Leclert, oncle de l’épouse",
+   "note": "Lamiral vient de Germigny. Leclert est le frère de la mère de la mariée, ou son beau-frère : l’acte dit seulement « oncle ».",
+   "zones": [
+    {
+     "p": [
+      [
+       3076,
+       991
+      ],
+      [
+       3354,
+       996
+      ],
+      [
+       3354,
+       1035
+      ],
+      [
+       3076,
+       1030
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2955,
+       1090
+      ],
+      [
+       3206,
+       1092
+      ],
+      [
+       3206,
+       1131
+      ],
+      [
+       2955,
+       1129
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3039,
+       1146
+      ],
+      [
+       3393,
+       1151
+      ],
+      [
+       3393,
+       1190
+      ],
+      [
+       3039,
+       1185
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3169,
+       1203
+      ],
+      [
+       3393,
+       1203
+      ],
+      [
+       3393,
+       1242
+      ],
+      [
+       3169,
+       1242
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2967,
+       1506
+      ],
+      [
+       3157,
+       1503
+      ],
+      [
+       3157,
+       1542
+      ],
+      [
+       2967,
+       1545
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2692,
+       1565
+      ],
+      [
+       3007,
+       1565
+      ],
+      [
+       3007,
+       1604
+      ],
+      [
+       2692,
+       1604
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3073,
+       1562
+      ],
+      [
+       3337,
+       1562
+      ],
+      [
+       3337,
+       1601
+      ],
+      [
+       3073,
+       1601
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Grare, Louis Alexandre, maire",
+   "note": "Le maire de Lucy. Il marie ici Firmin, et recevra la naissance de son fils quatre ans plus tard.",
+   "zones": [
+    {
+     "p": [
+      [
+       933,
+       1321
+      ],
+      [
+       1088,
+       1321
+      ],
+      [
+       1088,
+       1360
+      ],
+      [
+       933,
+       1360
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       300,
+       1376
+      ],
+      [
+       564,
+       1373
+      ],
+      [
+       564,
+       1412
+      ],
+      [
+       300,
+       1415
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3190,
+       1435
+      ],
+      [
+       3400,
+       1435
+      ],
+      [
+       3400,
+       1530
+      ],
+      [
+       3190,
+       1530
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent cinquante deux, le trente décembre"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "une heure du soir"
+   },
+   ". Pardevant nous, ",
+   {
+    "p": "maire",
+    "t": "Grare, Louis"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Alexandre, maire"
+   },
+   " et officier de l’état civil de la commune"
+  ],
+  [
+   "de Lucy le Bocage, canton de Charly, arrondissement"
+  ],
+  [
+   "de Château-Thierry, département de l’Aisne, Ont"
+  ],
+  [
+   "comparu : ",
+   {
+    "p": "firmin",
+    "t": "Firmin Théodore Lepreux,"
+   }
+  ],
+  [
+   {
+    "p": "firmin",
+    "t": "charretier"
+   },
+   ", âgé de vingt-deux ans, ",
+   {
+    "p": "ne",
+    "t": "né à Dhuizy"
+   },
+   ","
+  ],
+  [
+   "arrondissement de Meaux (Seine et Marne) le"
+  ],
+  [
+   {
+    "p": "ne",
+    "t": "six mars mil huit cent trente"
+   },
+   ", ainsi qu’il résulte de"
+  ],
+  [
+   "son acte de naissance qu’il nous a représenté ; fils"
+  ],
+  [
+   "mineur de ",
+   {
+    "p": "michel",
+    "t": "Michel Eléonor Lepreux, décédé"
+   }
+  ],
+  [
+   {
+    "p": "michel",
+    "t": "à Germigny-sous-Coulombs"
+   },
+   ", dudit arrondissement"
+  ],
+  [
+   "de Meaux, ",
+   {
+    "p": "dec",
+    "t": "le vingt huit juillet mil huit cent quarante"
+   }
+  ],
+  [
+   {
+    "p": "dec",
+    "t": "neuf"
+   },
+   ", ainsi qu’il résulte de son acte de décès qui nous"
+  ],
+  [
+   "a été représenté ; et de ",
+   {
+    "p": "fallet",
+    "t": "Marie Madelaine Fallet"
+   }
+  ],
+  [
+   {
+    "p": "fallet",
+    "t": "son épouse, âgée de cinquante six ans"
+   }
+  ],
+  [
+   "L’un et l’autre domiciliés audit Germigny-sous-Coulombs,"
+  ],
+  [
+   "la dernière ici présente et consentante, d’une part ;"
+  ],
+  [
+   "Et Demoiselle ",
+   {
+    "p": "zoe",
+    "t": "Françoise Félicité Zoé Lepreux,"
+   }
+  ],
+  [
+   {
+    "p": "zoe",
+    "t": "journalière, âgée de dix neuf ans"
+   },
+   " ; fille mineure de"
+  ],
+  [
+   {
+    "p": "jp",
+    "t": "Joseph Protais Lepreux, maçon, âgé de quarante sept"
+   }
+  ],
+  [
+   "ans et de ",
+   {
+    "p": "hel",
+    "t": "Hélène Apolline Leclert"
+   },
+   ", son épouse, sans"
+  ],
+  [
+   "profession, ",
+   {
+    "p": "hel",
+    "t": "âgée de cinquante ans"
+   },
+   ", tous les trois domiciliés"
+  ],
+  [
+   "en ",
+   {
+    "p": "lucy",
+    "t": "la commune de Lucy le Bocage"
+   },
+   " ; le tout résultant"
+  ],
+  [
+   "des registres de cette commune ; les deux derniers ici"
+  ],
+  [
+   "présents et consentants d’autre part ;"
+  ],
+  [
+   "Lesquels nous ont requis de procéder à la célébration"
+  ],
+  [
+   "du mariage projeté entre eux et dont les publications"
+  ],
+  [
+   "ont été faites tant en cette commune qu’en celle de"
+  ],
+  [
+   "Germigny, les dimanches dix neuf et vingt six de"
+  ],
+  [
+   "ce mois, ainsi qu’il appert du registre des publications"
+  ],
+  [
+   "de mariage de cette commune et du certificat de"
+  ],
+  [
+   "Mr le Maire de Germigny, lesquels constatent"
+  ],
+  [
+   "qu’il n’y a pas eu d’opposition."
+  ],
+  [
+   "Nous avons demandé aux futurs époux"
+  ],
+  [
+   "ainsi qu’aux personnes présentes, ayant qualité"
+  ],
+  [
+   "pour autoriser le mariage, s’il a été fait un contrat"
+  ],
+  [
+   "de mariage ; ils nous ont déclaré qu’ils n’en avaient"
+  ],
+  [
+   "point fait de cette nature. Aucune opposition audit"
+  ],
+  [
+   "mariage n’ayant été signifiée ; faisant droit à"
+  ],
+  [
+   "la réquisition qui nous a été adressée, lecture faite"
+  ],
+  [
+   "tant des actes représentés qui demeureront annexés"
+  ],
+  [
+   "au présent, après avoir été paraphés par les parties"
+  ],
+  [
+   "et par nous, que du chapitre six du code civil intitulé"
+  ],
+  [
+   "du mariage, avons demandé aux futurs contractants"
+  ],
+  [
+   "s’ils veulent se prendre pour époux : sur leur réponse séparée"
+  ],
+  [
+   "et affirmative, déclarons au nom de la loi que ",
+   {
+    "p": "firmin",
+    "t": "Firmin"
+   }
+  ],
+  [
+   {
+    "p": "firmin",
+    "t": "Théodore Lepreux"
+   },
+   " et ",
+   {
+    "p": "zoe",
+    "t": "Françoise Félicité Zoé"
+   }
+  ],
+  [
+   {
+    "p": "zoe",
+    "t": "Lepreux"
+   },
+   " sont unis par le mariage. De quoi"
+  ],
+  [
+   "avons rédigé acte en présence de ",
+   {
+    "p": "eleo",
+    "t": "Eléonor Lepreux"
+   }
+  ],
+  [
+   {
+    "p": "eleo",
+    "t": "charretier, âgé de trente deux ans"
+   },
+   ", domicilié à Montreuil"
+  ],
+  [
+   "aux Lions, ",
+   {
+    "p": "eleo",
+    "t": "frère de l’époux"
+   },
+   " ; ",
+   {
+    "p": "tem",
+    "t": "Firmin Lamiral"
+   },
+   " manou-"
+  ],
+  [
+   "vrier âgé de quarante quatre ans, domicilié à Germigny"
+  ],
+  [
+   "sous Coulombs ; de ",
+   {
+    "p": "tem",
+    "t": "Leroy, Théodore"
+   },
+   ", propriétaire,"
+  ],
+  [
+   "âgé de soixante cinq ans ; ",
+   {
+    "p": "tem",
+    "t": "Leclert, Étienne Laurent"
+   }
+  ],
+  [
+   "manouvrier, le premier ami et ",
+   {
+    "p": "tem",
+    "t": "le second oncle"
+   },
+   " de"
+  ],
+  [
+   "l’épouse, domiciliés audit Lucy le Bocage ; Et ont"
+  ],
+  [
+   "les comparants et les témoins, excepté la mère de"
+  ],
+  [
+   "l’époux et celle de l’épouse, signé avec nous le présent"
+  ],
+  [
+   "acte, ces derniers ayant déclaré ne savoir signer."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "firmin",
+   "t": "F. Lepreux"
+  },
+  " — ",
+  {
+   "p": "zoe",
+   "t": "Zoé Lepreux"
+  },
+  " — ",
+  {
+   "p": "jp",
+   "t": "Lepreux"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Grare"
+  },
+  " — ",
+  {
+   "p": "eleo",
+   "t": "Léonore Le preux"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Lamiral — Leclert Laurent — Théodore Leroy"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 30 décembre 1852 à une heure de l’après-midi"
+  },
+  ", à ",
+  {
+   "p": "lucy",
+   "t": "Lucy-le-Bocage"
+  },
+  ", ",
+  {
+   "p": "firmin",
+   "t": "Firmin Théodore Lepreux, charretier"
+  },
+  ", 22 ans, ",
+  {
+   "p": "ne",
+   "t": "né à Dhuisy le 6 mars 1830"
+  },
+  ", fils de ",
+  {
+   "p": "michel",
+   "t": "Michel Éléonore Lepreux, mort à Germigny"
+  },
+  " ",
+  {
+   "p": "dec",
+   "t": "le 28 juillet 1849"
+  },
+  ", et de ",
+  {
+   "p": "fallet",
+   "t": "Marie Madeleine Fallet, 56 ans"
+  },
+  ", a épousé ",
+  {
+   "p": "zoe",
+   "t": "Françoise Félicité Zoé Lepreux, journalière, 19 ans"
+  },
+  ", fille de ",
+  {
+   "p": "jp",
+   "t": "Joseph Protais Lepreux, maçon, 47 ans"
+  },
+  ", et de ",
+  {
+   "p": "hel",
+   "t": "Hélène Apolline Leclert, 50 ans"
+  },
+  ". Témoins : ",
+  {
+   "p": "eleo",
+   "t": "Éléonore, frère du marié"
+  },
+  ", ",
+  {
+   "p": "tem",
+   "t": "Firmin Lamiral, Théodore Leroy et Étienne Laurent Leclert"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "Grare, maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Firmin est le fils de Michel et de Marie Madeleine Fallet ; Zoé est la fille de Joseph Protais Lepreux et de Hélène Apolline Leclert."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Les deux époux portent le même nom sans qu’aucune parenté soit écrite. Une origine commune plus ancienne reste possible, rien ne la prouve."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

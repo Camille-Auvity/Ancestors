@@ -1,0 +1,1310 @@
+{
+ "titre": "Mariage de Marius Volle et Julie Aimé",
+ "date": "10 septembre 1898",
+ "lieu": "Saint-Genest-Lachamp (Ardèche)",
+ "cadre": [
+  40,
+  79,
+  2378,
+  1480
+ ],
+ "resume": "Julie a vingt ans et travaille la soie, comme beaucoup de jeunes filles de la région. Son grand-père est témoin. Marius signe en grand, et ses parents signent aussi.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Ouvrière en soie",
+   "Elle travaille sans doute dans une des fabriques où l’on préparait le fil de soie, nombreuses en Ardèche."
+  ],
+  [
+   "Futur, future",
+   "Le marié et la mariée."
+  ],
+  [
+   "Renvoi",
+   "Une note ajoutée dans la marge, qui complète le texte."
+  ]
+ ],
+ "source": "Archives départementales de l’Ardèche, Saint-Genest-Lachamp, NC 17204, vues 3 et 4, acte n° 2.",
+ "personne": 4,
+ "image": "images/volle-aime-1898.jpg",
+ "largeur": 2378,
+ "hauteur": 1626,
+ "numeros": false,
+ "lien": "https://archives.ardeche.fr/ark:/39673/vta7a9344f11a26782a/daogrp/0/3",
+ "aide": "L’acte commence à gauche et finit à droite. Les phrases imprimées qui se répètent d’un acte à l’autre sont abrégées dans le texte.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "dix huit, le dix du mois de septembre",
+   "note": "Le 10 septembre 1898, à cinq heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       614,
+       196
+      ],
+      [
+       703,
+       194
+      ],
+      [
+       703,
+       222
+      ],
+      [
+       614,
+       224
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       756,
+       196
+      ],
+      [
+       801,
+       195
+      ],
+      [
+       801,
+       223
+      ],
+      [
+       756,
+       224
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       400,
+       227
+      ],
+      [
+       536,
+       224
+      ],
+      [
+       536,
+       252
+      ],
+      [
+       400,
+       255
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "St Genest Lachamp",
+   "note": "Saint-Genest-Lachamp, la commune de la mariée.",
+   "zones": [
+    {
+     "p": [
+      [
+       507,
+       106
+      ],
+      [
+       819,
+       101
+      ],
+      [
+       819,
+       129
+      ],
+      [
+       507,
+       134
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       733,
+       324
+      ],
+      [
+       1039,
+       320
+      ],
+      [
+       1039,
+       348
+      ],
+      [
+       733,
+       352
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "ambert henri maire",
+   "note": "Henri Ambert, maire.",
+   "zones": [
+    {
+     "p": [
+      [
+       563,
+       261
+      ],
+      [
+       911,
+       259
+      ],
+      [
+       911,
+       287
+      ],
+      [
+       563,
+       289
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2080,
+       1383
+      ],
+      [
+       2296,
+       1381
+      ],
+      [
+       2296,
+       1409
+      ],
+      [
+       2080,
+       1411
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "volle marius ernest",
+   "note": "Marius Ernest Volle, 23 ans, cultivateur. Il habite Gluiras.",
+   "zones": [
+    {
+     "p": [
+      [
+       349,
+       418
+      ],
+      [
+       730,
+       418
+      ],
+      [
+       730,
+       446
+      ],
+      [
+       349,
+       446
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       296,
+       446
+      ],
+      [
+       444,
+       444
+      ],
+      [
+       444,
+       472
+      ],
+      [
+       296,
+       474
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       801,
+       483
+      ],
+      [
+       932,
+       481
+      ],
+      [
+       932,
+       509
+      ],
+      [
+       801,
+       511
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       67,
+       808
+      ],
+      [
+       325,
+       804
+      ],
+      [
+       325,
+       832
+      ],
+      [
+       67,
+       836
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1901,
+       1193
+      ],
+      [
+       2216,
+       1173
+      ],
+      [
+       2216,
+       1201
+      ],
+      [
+       1901,
+       1221
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2077,
+       539
+      ],
+      [
+       2319,
+       535
+      ],
+      [
+       2319,
+       563
+      ],
+      [
+       2077,
+       567
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nmar",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "vingt six août mil huit cent soixante quinze, à mezilhac",
+   "note": "La date est exacte : elle est la même que dans son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       533,
+       449
+      ],
+      [
+       1092,
+       455
+      ],
+      [
+       1092,
+       483
+      ],
+      [
+       533,
+       477
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       293,
+       478
+      ],
+      [
+       447,
+       476
+      ],
+      [
+       447,
+       504
+      ],
+      [
+       293,
+       506
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "volle andré, aubergiste",
+   "note": "André Volle. À 50 ans, l’ancien cultivateur tient une auberge à Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       628,
+       513
+      ],
+      [
+       819,
+       510
+      ],
+      [
+       819,
+       538
+      ],
+      [
+       628,
+       541
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       397,
+       541
+      ],
+      [
+       554,
+       538
+      ],
+      [
+       554,
+       566
+      ],
+      [
+       397,
+       569
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2002,
+       1349
+      ],
+      [
+       2149,
+       1337
+      ],
+      [
+       2149,
+       1365
+      ],
+      [
+       2002,
+       1377
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "beydon elisa",
+   "note": "Élisa Beydon. Elle signe « Beydon ».",
+   "zones": [
+    {
+     "p": [
+      [
+       340,
+       575
+      ],
+      [
+       551,
+       572
+      ],
+      [
+       551,
+       600
+      ],
+      [
+       340,
+       603
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1622,
+       1349
+      ],
+      [
+       1829,
+       1343
+      ],
+      [
+       1829,
+       1371
+      ],
+      [
+       1622,
+       1377
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jul",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "aimé julie melanie victoire",
+   "note": "Julie Mélanie Victoire Aimé, ouvrière en soie.",
+   "zones": [
+    {
+     "p": [
+      [
+       337,
+       835
+      ],
+      [
+       798,
+       835
+      ],
+      [
+       798,
+       863
+      ],
+      [
+       337,
+       863
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       275,
+       858
+      ],
+      [
+       453,
+       857
+      ],
+      [
+       453,
+       885
+      ],
+      [
+       275,
+       886
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       52,
+       860
+      ],
+      [
+       245,
+       854
+      ],
+      [
+       245,
+       882
+      ],
+      [
+       52,
+       888
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       85,
+       896
+      ],
+      [
+       168,
+       892
+      ],
+      [
+       168,
+       920
+      ],
+      [
+       85,
+       924
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1927,
+       1228
+      ],
+      [
+       2135,
+       1219
+      ],
+      [
+       2135,
+       1247
+      ],
+      [
+       1927,
+       1256
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1612,
+       564
+      ],
+      [
+       1984,
+       562
+      ],
+      [
+       1984,
+       590
+      ],
+      [
+       1612,
+       592
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "njul",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "onze mai mil huit cent soixante dix huit, à St Genest Lachamp",
+   "note": "Le 11 mai 1878. À 20 ans, elle est mineure : la majorité est à 21 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       563,
+       858
+      ],
+      [
+       1101,
+       861
+      ],
+      [
+       1101,
+       889
+      ],
+      [
+       563,
+       886
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       296,
+       893
+      ],
+      [
+       587,
+       890
+      ],
+      [
+       587,
+       918
+      ],
+      [
+       296,
+       921
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "aimé henri",
+   "note": "Henri Aimé, cultivateur à Saint-Genest-Lachamp.",
+   "zones": [
+    {
+     "p": [
+      [
+       661,
+       927
+      ],
+      [
+       869,
+       924
+      ],
+      [
+       869,
+       952
+      ],
+      [
+       661,
+       955
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "monteil julie victoire melanie",
+   "note": "Julie Victoire Mélanie Monteil. Elle ne sait pas signer : une note dans la marge le dit.",
+   "zones": [
+    {
+     "p": [
+      [
+       343,
+       982
+      ],
+      [
+       845,
+       980
+      ],
+      [
+       845,
+       1008
+      ],
+      [
+       343,
+       1010
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "not",
+   "type": "lieu",
+   "nom": "Le contrat",
+   "lu": "Me Delarbre achille, notaire à gluiras, vingt sept août",
+   "note": "Un contrat de mariage signé deux semaines plus tôt chez le notaire de Gluiras.",
+   "zones": [
+    {
+     "p": [
+      [
+       2021,
+       421
+      ],
+      [
+       2243,
+       418
+      ],
+      [
+       2243,
+       446
+      ],
+      [
+       2021,
+       449
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1582,
+       447
+      ],
+      [
+       1675,
+       445
+      ],
+      [
+       1675,
+       473
+      ],
+      [
+       1582,
+       475
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1887,
+       444
+      ],
+      [
+       2118,
+       438
+      ],
+      [
+       2118,
+       466
+      ],
+      [
+       1887,
+       472
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "michel eugène, monteil emile, avenas louis henri",
+   "note": "Eugène Michel, 54 ans, aubergiste à Gluiras, est l’oncle de Marius. Émile Monteil, 40 ans, est l’oncle de Julie. Louis Henri Avenas, 30 ans, est garde champêtre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1593,
+       720
+      ],
+      [
+       1826,
+       719
+      ],
+      [
+       1826,
+       747
+      ],
+      [
+       1593,
+       748
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1601,
+       811
+      ],
+      [
+       1823,
+       808
+      ],
+      [
+       1823,
+       836
+      ],
+      [
+       1601,
+       839
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1601,
+       904
+      ],
+      [
+       1919,
+       902
+      ],
+      [
+       1919,
+       930
+      ],
+      [
+       1601,
+       932
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1714,
+       781
+      ],
+      [
+       1996,
+       778
+      ],
+      [
+       1996,
+       806
+      ],
+      [
+       1714,
+       809
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1760,
+       873
+      ],
+      [
+       2057,
+       871
+      ],
+      [
+       2057,
+       899
+      ],
+      [
+       1760,
+       901
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gp",
+   "type": "parent",
+   "nom": "Le grand-père de la mariée",
+   "lu": "monteil jacques, grand père de la future",
+   "note": "Jacques Monteil, 69 ans, cultivateur à Marcols. Il ne sait pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1630,
+       998
+      ],
+      [
+       1875,
+       997
+      ],
+      [
+       1875,
+       1025
+      ],
+      [
+       1630,
+       1026
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1763,
+       1065
+      ],
+      [
+       2135,
+       1062
+      ],
+      [
+       2135,
+       1090
+      ],
+      [
+       1763,
+       1093
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quatre-vingt ",
+   {
+    "p": "date",
+    "t": "dix huit"
+   },
+   ", le ",
+   {
+    "p": "date",
+    "t": "dix"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "septembre"
+   },
+   " à cinq heures du soir"
+  ],
+  [
+   "par-devant nous soussigné ",
+   {
+    "p": "maire",
+    "t": "ambert henri maire"
+   },
+   " Officier de l’état civil de la commune de ",
+   {
+    "p": "lieu",
+    "t": "St Genest Lachamp"
+   },
+   " canton du cheylard département de l’Ardèche, sont comparus publiquement et dans la maison commune :"
+  ],
+  [
+   "1° ",
+   {
+    "p": "mar",
+    "t": "volle marius ernest"
+   },
+   " profession de ",
+   {
+    "p": "mar",
+    "t": "cultivateur"
+   },
+   " né le ",
+   {
+    "p": "nmar",
+    "t": "vingt six août mil huit cent soixante quinze"
+   },
+   " à ",
+   {
+    "p": "nmar",
+    "t": "mezilhac"
+   },
+   " domicilié à ",
+   {
+    "p": "mar",
+    "t": "gluiras"
+   }
+  ],
+  [
+   "fils légitime de ",
+   {
+    "p": "pere",
+    "t": "volle andré"
+   },
+   " profession d’",
+   {
+    "p": "pere",
+    "t": "aubergiste"
+   },
+   " domicilié à mezilhac et de ",
+   {
+    "p": "mere",
+    "t": "beydon elisa"
+   },
+   " profession de ménagère domiciliée à mezilhac"
+  ],
+  [
+   "ledit comparant ayant le consentement de ses père et mère ici présents"
+  ],
+  [
+   "2° ",
+   {
+    "p": "jul",
+    "t": "aimé julie melanie victoire"
+   },
+   " profession d’",
+   {
+    "p": "jul",
+    "t": "ouvrière en soie"
+   },
+   " née le ",
+   {
+    "p": "njul",
+    "t": "onze mai mil huit cent soixante dix huit"
+   },
+   " à ",
+   {
+    "p": "njul",
+    "t": "St Genest Lachamp"
+   },
+   " domiciliée à St Genest Lachamp"
+  ],
+  [
+   "fille légitime et mineure de ",
+   {
+    "p": "pma",
+    "t": "aimé henri"
+   },
+   " profession de cultivateur domicilié à St Genest Lachamp et de ",
+   {
+    "p": "mma",
+    "t": "monteil julie victoire melanie"
+   },
+   " profession de ménagère domiciliée à St Genest Lachamp"
+  ],
+  [
+   "ladite comparante ayant le consentement de ses père et mère ici présents"
+  ],
+  [
+   "publications : la première, le vingt huit du mois d’août dernier à onze heures du matin et la seconde, le quatre du mois de septembre, et pareilles publications faites à mezilhac et à gluiras"
+  ],
+  [
+   "leur contrat a été reçu par ",
+   {
+    "p": "not",
+    "t": "Me Delarbre achille"
+   },
+   " notaire à ",
+   {
+    "p": "not",
+    "t": "gluiras"
+   },
+   ", le ",
+   {
+    "p": "not",
+    "t": "vingt sept août"
+   },
+   " mil huit cent quatre vingt dix huit"
+  ],
+  [
+   "nous avons déclaré au nom de la loi, que lesdits ",
+   {
+    "p": "mar",
+    "t": "volle marius ernest"
+   },
+   " et ",
+   {
+    "p": "jul",
+    "t": "aimé julie melanie victoire"
+   },
+   " étaient unis en mariage."
+  ],
+  [
+   "en présence de ",
+   {
+    "p": "tem",
+    "t": "michel eugène"
+   },
+   " âgé de cinquante quatre ans, profession d’aubergiste domicilié à gluiras ",
+   {
+    "p": "tem",
+    "t": "oncle du futur"
+   }
+  ],
+  [
+   "de ",
+   {
+    "p": "tem",
+    "t": "monteil emile"
+   },
+   " âgé de quarante ans, profession de cultivateur domicilié à marcols ",
+   {
+    "p": "tem",
+    "t": "oncle de la future"
+   }
+  ],
+  [
+   "de ",
+   {
+    "p": "tem",
+    "t": "avenas louis henri"
+   },
+   " âgé de trente ans, profession de garde champêtre domicilié à St Genest Lachamp non parent des futurs"
+  ],
+  [
+   "et de ",
+   {
+    "p": "gp",
+    "t": "monteil jacques"
+   },
+   " âgé de soixante neuf ans, profession de cultivateur domicilié à marcols ",
+   {
+    "p": "gp",
+    "t": "grand père de la future"
+   }
+  ],
+  [
+   "Après lecture du présent acte, les parties et les témoins ont signé avec nous. sauf monteil jacques grand père de la future qui a dit ne savoir signer (1)"
+  ],
+  [
+   "(1) ainsi que monteil julie victoire melanie mère de la future. renvoi approuvé"
+  ]
+ ],
+ "signatures": [
+  "Michel — ",
+  {
+   "p": "mar",
+   "t": "Volle Marius"
+  },
+  " — ",
+  {
+   "p": "jul",
+   "t": "Julie Aimé"
+  },
+  " — Monteil — Avenas — ",
+  {
+   "p": "mere",
+   "t": "Beydon"
+  },
+  " — ",
+  {
+   "p": "pere",
+   "t": "volle"
+  },
+  " — Aimé — ",
+  {
+   "p": "maire",
+   "t": "Ambert maire"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 10 septembre 1898"
+  },
+  ", ",
+  {
+   "p": "maire",
+   "t": "Henri Ambert"
+  },
+  ", maire de ",
+  {
+   "p": "lieu",
+   "t": "Saint-Genest-Lachamp"
+  },
+  ", marie ",
+  {
+   "p": "mar",
+   "t": "Marius Ernest Volle, cultivateur à Gluiras"
+  },
+  ", ",
+  {
+   "p": "nmar",
+   "t": "né le 26 août 1875 à Mézilhac"
+  },
+  ", fils d’",
+  {
+   "p": "pere",
+   "t": "André Volle, aubergiste"
+  },
+  ", et d’",
+  {
+   "p": "mere",
+   "t": "Élisa Beydon"
+  },
+  ", et ",
+  {
+   "p": "jul",
+   "t": "Julie Mélanie Victoire Aimé, ouvrière en soie"
+  },
+  ", ",
+  {
+   "p": "njul",
+   "t": "née le 11 mai 1878"
+  },
+  ", fille d’",
+  {
+   "p": "pma",
+   "t": "Henri Aimé"
+  },
+  " et de ",
+  {
+   "p": "mma",
+   "t": "Julie Victoire Mélanie Monteil"
+  },
+  ". Le ",
+  {
+   "p": "not",
+   "t": "contrat"
+  },
+  " a été signé à Gluiras. Témoins : ",
+  {
+   "p": "tem",
+   "t": "Eugène Michel, Émile Monteil, Louis Henri Avenas"
+  },
+  ", et ",
+  {
+   "p": "gp",
+   "t": "Jacques Monteil, grand-père de Julie"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Marius est le fils d’André Volle et d’Élisa Beydon."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "On connaît trois générations du côté de Julie, jusqu’à Jacques Monteil, né vers 1829."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

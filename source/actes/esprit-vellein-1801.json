@@ -1,0 +1,589 @@
+{
+ "titre": "Naissance d’Esprit Antoine Vellein",
+ "date": "18 avril 1801",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  1495,
+  1295,
+  2835,
+  1835
+ ],
+ "resume": "Esprit naît à une heure du matin, et l’acte est écrit le jour même. Son père Antoine est tisserand, comme son grand-père Jacques.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Germinal",
+   "Le mois où les plantes germent, de fin mars à fin avril."
+  ]
+ ],
+ "source": "Orange (Vaucluse), naissances de l’an IX, acte n° 164. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/esprit-vellein-1801.jpg",
+ "largeur": 3000,
+ "hauteur": 2083,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "vingt huitieme jour du mois de germinal de l’an neuf",
+   "note": "Le 28 germinal an IX, c’est-à-dire le 18 avril 1801.",
+   "zones": [
+    {
+     "p": [
+      [
+       1799,
+       1351
+      ],
+      [
+       2453,
+       1349
+      ],
+      [
+       2453,
+       1391
+      ],
+      [
+       1799,
+       1393
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Esprit antoine vellein",
+   "note": "Esprit Antoine, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       2062,
+       1395
+      ],
+      [
+       2339,
+       1395
+      ],
+      [
+       2339,
+       1437
+      ],
+      [
+       2062,
+       1437
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1515,
+       1406
+      ],
+      [
+       1740,
+       1404
+      ],
+      [
+       1740,
+       1446
+      ],
+      [
+       1515,
+       1448
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1552,
+       1454
+      ],
+      [
+       1681,
+       1454
+      ],
+      [
+       1681,
+       1496
+      ],
+      [
+       1552,
+       1496
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heure",
+   "type": "lieu",
+   "nom": "L’heure",
+   "lu": "ce jourdhuy a une heure du matin",
+   "note": "Né dans la nuit, à une heure.",
+   "zones": [
+    {
+     "p": [
+      [
+       2376,
+       1391
+      ],
+      [
+       2800,
+       1394
+      ],
+      [
+       2800,
+       1436
+      ],
+      [
+       2376,
+       1433
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "antoine vellein tisserand",
+   "note": "Antoine Jacques, vingt ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1991,
+       1431
+      ],
+      [
+       2298,
+       1429
+      ],
+      [
+       2298,
+       1471
+      ],
+      [
+       1991,
+       1473
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1929,
+       1623
+      ],
+      [
+       2128,
+       1623
+      ],
+      [
+       2128,
+       1665
+      ],
+      [
+       1929,
+       1665
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "marguerite gazet",
+   "note": "Marguerite Gazet, vingt-deux ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2498,
+       1428
+      ],
+      [
+       2727,
+       1435
+      ],
+      [
+       2727,
+       1477
+      ],
+      [
+       2498,
+       1470
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "thomas Estran, antoine Caulet",
+   "note": "Un propriétaire et un tourneur. Ils sont témoins de tous les actes de la page : la mairie les a sans doute sous la main.",
+   "zones": [
+    {
+     "p": [
+      [
+       1803,
+       1506
+      ],
+      [
+       1988,
+       1506
+      ],
+      [
+       1988,
+       1548
+      ],
+      [
+       1803,
+       1548
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1796,
+       1547
+      ],
+      [
+       1980,
+       1544
+      ],
+      [
+       1980,
+       1586
+      ],
+      [
+       1796,
+       1589
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1899,
+       1787
+      ],
+      [
+       2039,
+       1779
+      ],
+      [
+       2039,
+       1821
+      ],
+      [
+       1899,
+       1829
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2468,
+       1746
+      ],
+      [
+       2675,
+       1746
+      ],
+      [
+       2675,
+       1788
+      ],
+      [
+       2468,
+       1788
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ill",
+   "type": "parent",
+   "nom": "Le père ne signe pas",
+   "lu": "qui est illiteré",
+   "note": "Antoine ne sait pas écrire, comme en 1797.",
+   "zones": [
+    {
+     "p": [
+      [
+       2339,
+       1618
+      ],
+      [
+       2534,
+       1617
+      ],
+      [
+       2534,
+       1659
+      ],
+      [
+       2339,
+       1660
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "joseph Richier maire",
+   "note": "Joseph Richier, maire d’Orange.",
+   "zones": [
+    {
+     "p": [
+      [
+       2036,
+       1660
+      ],
+      [
+       2335,
+       1657
+      ],
+      [
+       2335,
+       1699
+      ],
+      [
+       2036,
+       1702
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2135,
+       1731
+      ],
+      [
+       2453,
+       1709
+      ],
+      [
+       2453,
+       1751
+      ],
+      [
+       2135,
+       1773
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Mairie d’orange — arrondissement Communal d’orange"
+  ],
+  [
+   "du ",
+   {
+    "p": "date",
+    "t": "vingt huitieme jour du mois de germinal de l’an neuf"
+   },
+   " de la Republique francaise"
+  ],
+  [
+   "acte de naissance de ",
+   {
+    "p": "esp",
+    "t": "Esprit antoine vellein"
+   },
+   ", né ",
+   {
+    "p": "heure",
+    "t": "ce jourdhuy a une heure du matin"
+   }
+  ],
+  [
+   "fils du citoyen ",
+   {
+    "p": "pere",
+    "t": "antoine vellein tisserand"
+   },
+   " et de la citoyene ",
+   {
+    "p": "mere",
+    "t": "marguerite gazet"
+   },
+   ", mariez,"
+  ],
+  [
+   "le sexe de l’Enfant a eté Reconnu etre masculin, le premier temoin le citoyen"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "thomas Estran"
+   },
+   " proprietaire agé de cinquante sept ans, le second temoin le citoyen"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "antoine Caulet"
+   },
+   " tourneur agé de cinquante deux ans, domiciliez l’un et l’autre de"
+  ],
+  [
+   "cette ville d’orange, departement de vaucluse, sur la Requisition a nous faite par"
+  ],
+  [
+   "le citoyen ",
+   {
+    "p": "pere",
+    "t": "antoine vellein"
+   },
+   " pere de l’Enfant ",
+   {
+    "p": "ill",
+    "t": "qui est illiteré"
+   },
+   " et ont signé"
+  ],
+  [
+   "constaté par moi ",
+   {
+    "p": "maire",
+    "t": "joseph Richier maire"
+   },
+   " d’orange faisant les fonctions d’officier"
+  ],
+  [
+   "public de l’etat civil"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Caulet"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Richier maire"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Estran"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 18 avril 1801"
+  },
+  ", naissance d’",
+  {
+   "p": "esp",
+   "t": "Esprit Antoine Vellein"
+  },
+  ", ",
+  {
+   "p": "heure",
+   "t": "né aujourd’hui à une heure du matin"
+  },
+  ", fils d’",
+  {
+   "p": "pere",
+   "t": "Antoine Vellein, tisserand"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "Marguerite Gazet"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Thomas Estran et Antoine Caulet"
+  },
+  ". Le père ",
+  {
+   "p": "ill",
+   "t": "ne sait pas écrire"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "Joseph Richier, maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Esprit est le fils d’Antoine Vellein et de Marguerite Gazet."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

@@ -1,0 +1,382 @@
+{
+ "titre": "Baptême de François Floquet",
+ "date": "7 avril 1736",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  1125,
+  325,
+  2135,
+  590
+ ],
+ "resume": "François est né et baptisé le même jour. Son père Jean a environ 54 ans, et c’est son quatrième mariage.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Pbre",
+   "Abréviation de « prêtre »."
+  ],
+  [
+   "De ce enquis",
+   "Après qu’on leur a posé la question."
+  ]
+ ],
+ "source": "Registre paroissial de Préveranges. Photo du registre de la commune, sans cote ni numéro de vue.",
+ "personne": 1,
+ "image": "images/francois-1736.jpg",
+ "largeur": 2308,
+ "hauteur": 1731,
+ "numeros": true,
+ "lien": "http://180187.free.fr/1728-1743/1736/289nlx.jpg",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cent trante six le sept jours d’avril",
+   "note": "Le 7 avril 1736. Le curé a surchargé le « six ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1155,
+       342
+      ],
+      [
+       1690,
+       340
+      ],
+      [
+       1690,
+       380
+      ],
+      [
+       1155,
+       382
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1710,
+       362
+      ],
+      [
+       2023,
+       364
+      ],
+      [
+       2023,
+       404
+      ],
+      [
+       1710,
+       402
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "francois",
+   "note": "François Floquet.",
+   "zones": [
+    {
+     "p": [
+      [
+       1800,
+       391
+      ],
+      [
+       1930,
+       396
+      ],
+      [
+       1930,
+       436
+      ],
+      [
+       1800,
+       431
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Jean floquet",
+   "note": "Jean Floquet, l’ancêtre le plus ancien dont la vie est prouvée par plusieurs actes.",
+   "zones": [
+    {
+     "p": [
+      [
+       1156,
+       417
+      ],
+      [
+       1420,
+       410
+      ],
+      [
+       1420,
+       450
+      ],
+      [
+       1156,
+       457
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Jeanne devenat",
+   "note": "Jeanne Devenat, sa quatrième épouse.",
+   "zones": [
+    {
+     "p": [
+      [
+       1505,
+       416
+      ],
+      [
+       1772,
+       425
+      ],
+      [
+       1772,
+       465
+      ],
+      [
+       1505,
+       456
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "doute",
+   "nom": "Le parrain",
+   "lu": "francois demonfetouar",
+   "note": "Un François dont le nom de famille n’est pas sûr. La fin de la ligne est effacée.",
+   "zones": [
+    {
+     "p": [
+      [
+       1540,
+       453
+      ],
+      [
+       1952,
+       467
+      ],
+      [
+       1952,
+       507
+      ],
+      [
+       1540,
+       493
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "marie duvaugés",
+   "note": "Marie Duvaugès.",
+   "zones": [
+    {
+     "p": [
+      [
+       1156,
+       494
+      ],
+      [
+       1488,
+       488
+      ],
+      [
+       1488,
+       528
+      ],
+      [
+       1156,
+       534
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Benoist",
+   "note": "Benoist, prêtre et curé de Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1255,
+       542
+      ],
+      [
+       1987,
+       540
+      ],
+      [
+       1987,
+       580
+      ],
+      [
+       1255,
+       582
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cent trante six le sept jours d’avril"
+   },
+   " est"
+  ],
+  [
+   "nee et a esté baptisé le mesme jour ",
+   {
+    "p": "fr",
+    "t": "francois"
+   },
+   " fils de"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "Jean floquet"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "Jeanne devenat"
+   },
+   " sa legitime femme"
+  ],
+  [
+   "feme a esté son parin ",
+   {
+    "p": "par",
+    "t": "francois [demonfetouar ?]"
+   },
+   " [et marraine]"
+  ],
+  [
+   {
+    "p": "mar",
+    "t": "marie duvaugés"
+   },
+   " qui n’ont seu signer de ce enques"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "Benoist pbre et curé de preveranges"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "L’an 1736, le 7 avril"
+  },
+  ", est né et a été baptisé le même jour ",
+  {
+   "p": "fr",
+   "t": "François"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Jean Floquet"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Jeanne Devenat"
+  },
+  ", sa légitime femme. Son parrain a été ",
+  {
+   "p": "par",
+   "t": "François [nom incertain]"
+  },
+  ", et sa marraine ",
+  {
+   "p": "mar",
+   "t": "Marie Duvaugès"
+  },
+  ", qui n’ont su signer, de ce enquis."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "François est le fils de Jean Floquet et de Jeanne Devenat."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

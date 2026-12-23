@@ -1,0 +1,943 @@
+{
+ "titre": "Mariage de Pierre Rapinat et Marie Guitard",
+ "date": "15 mars 1825",
+ "lieu": "Châtelus-Malvaleix (Creuse)",
+ "cadre": [
+  135,
+  370,
+  1112,
+  1450
+ ],
+ "resume": "Pierre, veuf depuis sept mois, se remarie à 38 ans avec Marie Guitard, domestique, orpheline depuis ses deux ans. L’acte recopie les dates de leurs naissances et des décès de leurs parents. Il finit sur la page suivante, que le dossier de famille n’a pas.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Majeur",
+   "Pour se marier librement, il faut alors 25 ans pour un homme, 21 pour une femme."
+  ],
+  [
+   "Germinal, pluviôse",
+   "Mois du calendrier républicain : mars et avril, janvier et février."
+  ]
+ ],
+ "source": "Registre de Châtelus-Malvaleix, 4E70/7, vue 117, mariages de 1825, acte n° 8. Archives départementales de la Creuse.",
+ "personne": 3,
+ "image": "images/rapinat-guitard-1825.jpg",
+ "largeur": 2221,
+ "hauteur": 1496,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b35d26f06c55/5b35d26f2f09c.fiche=arko_fiche_60818838cd62b.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "an mil huit cent vingt cinq Le quinze Du mois de mars",
+   "note": "Le 15 mars 1825.",
+   "zones": [
+    {
+     "p": [
+      [
+       383,
+       426
+      ],
+      [
+       1001,
+       421
+      ],
+      [
+       1001,
+       454
+      ],
+      [
+       383,
+       459
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Chatelus",
+   "note": "Châtelus-Malvaleix, chef-lieu de canton.",
+   "zones": [
+    {
+     "p": [
+      [
+       843,
+       470
+      ],
+      [
+       919,
+       468
+      ],
+      [
+       919,
+       501
+      ],
+      [
+       843,
+       503
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "pierre Rapinat",
+   "note": "Pierre Rapinat, laboureur.",
+   "zones": [
+    {
+     "p": [
+      [
+       726,
+       519
+      ],
+      [
+       873,
+       518
+      ],
+      [
+       873,
+       551
+      ],
+      [
+       726,
+       552
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       152,
+       659
+      ],
+      [
+       293,
+       648
+      ],
+      [
+       293,
+       681
+      ],
+      [
+       152,
+       692
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1034,
+       1292
+      ],
+      [
+       1094,
+       1289
+      ],
+      [
+       1094,
+       1322
+      ],
+      [
+       1034,
+       1325
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       293,
+       1333
+      ],
+      [
+       372,
+       1330
+      ],
+      [
+       372,
+       1363
+      ],
+      [
+       293,
+       1366
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né a Chatelus Le vingt cinq octobre mil Sept cent quatre vingt Six",
+   "note": "Le 25 octobre 1786 : la date de son acte de baptême.",
+   "zones": [
+    {
+     "p": [
+      [
+       884,
+       519
+      ],
+      [
+       1086,
+       517
+      ],
+      [
+       1086,
+       550
+      ],
+      [
+       884,
+       552
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       310,
+       575
+      ],
+      [
+       753,
+       562
+      ],
+      [
+       753,
+       595
+      ],
+      [
+       310,
+       608
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "Leonard Rapinat Decedé Le vingt Sept Decembre mil Sept cent quatre vingt douze",
+   "note": "Léonard Rapinat, mort le 27 décembre 1792. C’est la date de son acte de sépulture.",
+   "zones": [
+    {
+     "p": [
+      [
+       435,
+       610
+      ],
+      [
+       1072,
+       596
+      ],
+      [
+       1072,
+       629
+      ],
+      [
+       435,
+       643
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       304,
+       657
+      ],
+      [
+       492,
+       645
+      ],
+      [
+       492,
+       678
+      ],
+      [
+       304,
+       690
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "d’henriette [goyatt] cy presente",
+   "note": "Henriette Gouyet, présente et d’accord. Son nom est écrit autrement à chaque acte.",
+   "zones": [
+    {
+     "p": [
+      [
+       514,
+       645
+      ],
+      [
+       800,
+       639
+      ],
+      [
+       800,
+       672
+      ],
+      [
+       514,
+       678
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veuf",
+   "type": "doute",
+   "nom": "Sa première femme",
+   "lu": "veuf de therese aureille Décédé Le Dix neuf aout mil huit cent vingt quatre",
+   "note": "Thérèse Aureille, morte le 19 août 1824. Son nom de famille est une lecture incertaine.",
+   "zones": [
+    {
+     "p": [
+      [
+       1047,
+       640
+      ],
+      [
+       1099,
+       639
+      ],
+      [
+       1099,
+       672
+      ],
+      [
+       1047,
+       673
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       307,
+       700
+      ],
+      [
+       451,
+       695
+      ],
+      [
+       451,
+       728
+      ],
+      [
+       307,
+       733
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       459,
+       694
+      ],
+      [
+       1047,
+       683
+      ],
+      [
+       1047,
+       716
+      ],
+      [
+       459,
+       727
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "marie guittard",
+   "note": "Marie Guitard, domestique à Saint-Dizier-les-Domaines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1069,
+       683
+      ],
+      [
+       1102,
+       682
+      ],
+      [
+       1102,
+       715
+      ],
+      [
+       1069,
+       716
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       307,
+       741
+      ],
+      [
+       391,
+       737
+      ],
+      [
+       391,
+       770
+      ],
+      [
+       307,
+       774
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       146,
+       695
+      ],
+      [
+       269,
+       689
+      ],
+      [
+       269,
+       722
+      ],
+      [
+       146,
+       728
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       405,
+       1335
+      ],
+      [
+       544,
+       1330
+      ],
+      [
+       544,
+       1363
+      ],
+      [
+       405,
+       1368
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nma",
+   "type": "lieu",
+   "nom": "La naissance de la mariée",
+   "lu": "née a La Dapeyre Le vingt trois germinal de L’an huit",
+   "note": "À Ladapeyre, le 23 germinal an VIII, soit le 13 avril 1800. Elle a 24 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       400,
+       737
+      ],
+      [
+       996,
+       718
+      ],
+      [
+       996,
+       751
+      ],
+      [
+       400,
+       770
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "fille de pierre decedé a La dapeyre Le vingt huit germinal an dix",
+   "note": "Pierre Guitard, mort le 28 germinal an X, soit le 18 avril 1802.",
+   "zones": [
+    {
+     "p": [
+      [
+       631,
+       771
+      ],
+      [
+       1080,
+       759
+      ],
+      [
+       1080,
+       792
+      ],
+      [
+       631,
+       804
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       310,
+       823
+      ],
+      [
+       470,
+       816
+      ],
+      [
+       470,
+       849
+      ],
+      [
+       310,
+       856
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "jeanne Simonet décédée au meme Lieu Le vingt sept pluviose an onze",
+   "note": "Jeanne Simonet, morte le 27 pluviôse an XI, soit le 16 février 1803, dix mois après son mari.",
+   "zones": [
+    {
+     "p": [
+      [
+       530,
+       813
+      ],
+      [
+       1086,
+       800
+      ],
+      [
+       1086,
+       833
+      ],
+      [
+       530,
+       846
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       307,
+       858
+      ],
+      [
+       391,
+       856
+      ],
+      [
+       391,
+       889
+      ],
+      [
+       307,
+       891
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "doute",
+   "nom": "Premier témoin",
+   "lu": "francois [Defrenix ?]",
+   "note": "François Defrenix (lecture incertaine), propriétaire à Saint-Dizier.",
+   "zones": [
+    {
+     "p": [
+      [
+       498,
+       1370
+      ],
+      [
+       680,
+       1367
+      ],
+      [
+       680,
+       1400
+      ],
+      [
+       498,
+       1403
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "doute",
+   "nom": "Deuxième témoin",
+   "lu": "Silvain [jallet ?]",
+   "note": "Silvain Jallet (lecture incertaine), 48 ans, laboureur à Saint-Dizier.",
+   "zones": [
+    {
+     "p": [
+      [
+       419,
+       1406
+      ],
+      [
+       546,
+       1402
+      ],
+      [
+       546,
+       1435
+      ],
+      [
+       419,
+       1439
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L",
+   {
+    "p": "date",
+    "t": "an mil huit cent vingt cinq Le quinze Du mois de mars"
+   },
+   ", pardevant"
+  ],
+  [
+   "nous maire officier de L’état civil de La Commune de ",
+   {
+    "p": "chat",
+    "t": "Chatelus"
+   },
+   " chef Lieu de Canton"
+  ],
+  [
+   "Département de La Creuse : Sont Comparus ",
+   {
+    "p": "pierre",
+    "t": "pierre Rapinat"
+   },
+   " ",
+   {
+    "p": "naiss",
+    "t": "né a Chatelus Le vingt"
+   }
+  ],
+  [
+   {
+    "p": "naiss",
+    "t": "cinq octobre mil Sept cent quatre vingt Six"
+   },
+   ", Laboureur Demeurant a chatelus"
+  ],
+  [
+   "majeur fils ",
+   {
+    "p": "pere",
+    "t": "Leonard Rapinat Decedé Le vingt Sept Decembre mil Sept cent"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "quatre vingt douze"
+   },
+   " et ",
+   {
+    "p": "mere",
+    "t": "d’henriette [goyatt] cy presente"
+   },
+   " et Consentante Et encore ",
+   {
+    "p": "veuf",
+    "t": "veuf de"
+   }
+  ],
+  [
+   {
+    "p": "veuf",
+    "t": "therese aureille Décédé Le Dix neuf aout mil huit cent vingt quatre"
+   },
+   " et ",
+   {
+    "p": "marie",
+    "t": "marie"
+   }
+  ],
+  [
+   {
+    "p": "marie",
+    "t": "guittard"
+   },
+   " ",
+   {
+    "p": "nma",
+    "t": "née a La Dapeyre Le vingt trois germinal de L’an huit"
+   },
+   " Domestique"
+  ],
+  [
+   "Demeurant a St dizier, majeure ",
+   {
+    "p": "pma",
+    "t": "fille de pierre decedé a La dapeyre Le vingt huit"
+   }
+  ],
+  [
+   {
+    "p": "pma",
+    "t": "germinal an dix"
+   },
+   " et de ",
+   {
+    "p": "mma",
+    "t": "jeanne Simonet décédée au meme Lieu Le vingt sept pluviose"
+   }
+  ],
+  [
+   {
+    "p": "mma",
+    "t": "an onze"
+   },
+   " Suivant qu’il est constaté par Leurs actes de Décès ; Lesquels nous ont"
+  ],
+  [
+   "Requis de proceder a La Celebration du mariage projeté entre eux et dont les"
+  ],
+  [
+   "publications ont été faites devant La principale porte de notre maison comune"
+  ],
+  [
+   "Savoir La premiere Le vingt Sept du mois de fevrier mil huit cent vingt cinq a Dix"
+  ],
+  [
+   "heures du matin et La Seconde Le dix du present de La même année Et a la"
+  ],
+  [
+   "même heure, Semblables publications ont été faites a St dizier Domicile de La future"
+  ],
+  [
+   "Les vingt Sept fevrier et dix mars de La presente année, aucune opposition au"
+  ],
+  [
+   "Dit mariage ne nous ayant été Signiffiée faisant droit a leur Requisition après"
+  ],
+  [
+   "avoir donné Lecture de toutes Les pièces cidessus mentionnés et du chapitre Six du titre du"
+  ],
+  [
+   "Code civil intitulé du mariage, avons Demandé au futur epoux et a La future"
+  ],
+  [
+   "epouse S’ils Veulent Se prendre pour mari et pour femme chacun deux ayant"
+  ],
+  [
+   "Repondu Separement et affirmativement Declarons au nom de La Loi que ",
+   {
+    "p": "pierre",
+    "t": "pierre"
+   }
+  ],
+  [
+   {
+    "p": "pierre",
+    "t": "Rapinat"
+   },
+   " et ",
+   {
+    "p": "marie",
+    "t": "marie guittard"
+   },
+   " Sont unis par le mariage de quoi avons dressé acte en"
+  ],
+  [
+   "presence De ",
+   {
+    "p": "t1",
+    "t": "francois [Defrenix ?]"
+   },
+   " propriétaire demeurant a St dizier agé de trente"
+  ],
+  [
+   "Six ans de ",
+   {
+    "p": "t2",
+    "t": "Silvain [jallet ?]"
+   },
+   " agé de quarante huit ans Laboureur demeurant a St dizier (suite sur la page suivante)"
+  ]
+ ],
+ "signatures": [],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 15 mars 1825"
+  },
+  ", devant le maire de ",
+  {
+   "p": "chat",
+   "t": "Châtelus"
+  },
+  ", ont comparu ",
+  {
+   "p": "pierre",
+   "t": "Pierre Rapinat"
+  },
+  ", ",
+  {
+   "p": "naiss",
+   "t": "né à Châtelus le 25 octobre 1786"
+  },
+  ", laboureur, fils de ",
+  {
+   "p": "pere",
+   "t": "Léonard Rapinat, mort le 27 décembre 1792"
+  },
+  ", et ",
+  {
+   "p": "mere",
+   "t": "d’Henriette Gouyet, présente"
+  },
+  ", ",
+  {
+   "p": "veuf",
+   "t": "veuf de Thérèse Aureille, morte le 19 août 1824"
+  },
+  ", et ",
+  {
+   "p": "marie",
+   "t": "Marie Guitard"
+  },
+  ", ",
+  {
+   "p": "nma",
+   "t": "née à Ladapeyre le 13 avril 1800"
+  },
+  ", domestique à Saint-Dizier, ",
+  {
+   "p": "pma",
+   "t": "fille de Pierre, mort à Ladapeyre le 18 avril 1802"
+  },
+  ", et de ",
+  {
+   "p": "mma",
+   "t": "Jeanne Simonet, morte au même lieu le 16 février 1803"
+  },
+  ". Le mariage a été annoncé à Châtelus et à Saint-Dizier, sans opposition. Le maire les déclare mariés, en présence de ",
+  {
+   "p": "t1",
+   "t": "François Defrenix"
+  },
+  ", propriétaire, de ",
+  {
+   "p": "t2",
+   "t": "Silvain Jallet"
+  },
+  ", laboureur, et d’autres témoins nommés à la page suivante."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre est le fils de Léonard Rapinat et d’Henriette Gouyet : la naissance et le décès du père ont les mêmes dates que dans les registres."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marie est la fille de Pierre Guitard et de Jeanne Simonet, de Ladapeyre."
+  },
+  {
+   "statut": "Manque",
+   "texte": "La fin de l’acte, sur la page suivante."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Cam",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Cam."
+}

@@ -1,0 +1,1158 @@
+{
+ "titre": "Mariage de Denis Auvity, sous le nom de Léonard, et Françoise Amichaut",
+ "date": "26 juillet 1814",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  125,
+  50,
+  2215,
+  1470
+ ],
+ "resume": "L’acte marie « Léonard » Auvity, né en l’an III. Mais ce Léonard est mort à quatre ans. Le marié est très probablement son frère Denis, marié avec l’acte de naissance de l’enfant mort : tous les actes suivants disent Denis, avec la même femme.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Nivôse",
+   "Mois du calendrier républicain, de la fin décembre à la mi-janvier."
+  ],
+  [
+   "Cousin germain",
+   "Les deux pères sont frères, ou les mères sœurs, ou l’un frère de l’autre."
+  ]
+ ],
+ "source": "Mariages de Préveranges, 1807-1814, 3E 705, vue 322, acte n° 71. Archives départementales du Cher.",
+ "personne": 3,
+ "image": "images/auvity-amichaut-1814.jpg",
+ "largeur": 2310,
+ "hauteur": 1606,
+ "numeros": false,
+ "lien": "https://www.archives18.fr/ark:41383/s00512b7c6ea46a0/512b7c7260bad.fiche=arko_fiche_60febc3c613fe.moteur=arko_default_61011a8e5db65",
+ "aide": "L’acte commence sur la page de gauche et finit sur la page de droite.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit Cent quatorze le vingt six juillet",
+   "note": "Le 26 juillet 1814, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       379,
+       472
+      ],
+      [
+       1077,
+       441
+      ],
+      [
+       1077,
+       472
+      ],
+      [
+       379,
+       503
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jean Simon [Delorfz ?] maire",
+   "note": "Jean Simon, dont le nom se lit mal, maire de Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       466,
+       518
+      ],
+      [
+       847,
+       499
+      ],
+      [
+       847,
+       530
+      ],
+      [
+       466,
+       549
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1908,
+       926
+      ],
+      [
+       2115,
+       902
+      ],
+      [
+       2115,
+       933
+      ],
+      [
+       1908,
+       957
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "préverangès",
+   "note": "Préveranges, dans le Cher.",
+   "zones": [
+    {
+     "p": [
+      [
+       623,
+       554
+      ],
+      [
+       818,
+       547
+      ],
+      [
+       818,
+       578
+      ],
+      [
+       623,
+       585
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leonard",
+   "type": "doute",
+   "nom": "Le marié",
+   "lu": "Léonard auvity",
+   "note": "Très probablement Denis. Le vrai Léonard est mort à Mesples en mars 1799.",
+   "zones": [
+    {
+     "p": [
+      [
+       373,
+       654
+      ],
+      [
+       591,
+       643
+      ],
+      [
+       591,
+       674
+      ],
+      [
+       373,
+       685
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       140,
+       720
+      ],
+      [
+       315,
+       691
+      ],
+      [
+       315,
+       722
+      ],
+      [
+       140,
+       751
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       152,
+       787
+      ],
+      [
+       263,
+       780
+      ],
+      [
+       263,
+       811
+      ],
+      [
+       152,
+       818
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1419,
+       418
+      ],
+      [
+       1624,
+       401
+      ],
+      [
+       1624,
+       432
+      ],
+      [
+       1419,
+       449
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nleo",
+   "type": "doute",
+   "nom": "La naissance écrite dans l’acte",
+   "lu": "né en la Commune de méspless […] le douze nivos an trois",
+   "note": "Le 12 nivôse an III, soit le 1er janvier 1795. C’est la naissance de Léonard. Et l’acte donne 21 ans au marié, alors que cette date en ferait 19.",
+   "zones": [
+    {
+     "p": [
+      [
+       885,
+       635
+      ],
+      [
+       1144,
+       621
+      ],
+      [
+       1144,
+       652
+      ],
+      [
+       885,
+       666
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       379,
+       697
+      ],
+      [
+       478,
+       691
+      ],
+      [
+       478,
+       722
+      ],
+      [
+       379,
+       728
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       833,
+       684
+      ],
+      [
+       1141,
+       668
+      ],
+      [
+       1141,
+       699
+      ],
+      [
+       833,
+       715
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       373,
+       739
+      ],
+      [
+       585,
+       732
+      ],
+      [
+       585,
+       763
+      ],
+      [
+       373,
+       770
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "gilbert auvity propriétaire",
+   "note": "Gilbert Auvity, de Mesples, présent et d’accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       757,
+       729
+      ],
+      [
+       1138,
+       707
+      ],
+      [
+       1138,
+       738
+      ],
+      [
+       757,
+       760
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "deffunte marie martinat décédée […] le vingt trois mars mil huit Cent huit",
+   "note": "Marie Martinat. L’acte de 1809 donne le 22 mars 1808, celui-ci le 23.",
+   "zones": [
+    {
+     "p": [
+      [
+       623,
+       815
+      ],
+      [
+       1141,
+       784
+      ],
+      [
+       1141,
+       815
+      ],
+      [
+       623,
+       846
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       740,
+       860
+      ],
+      [
+       1141,
+       834
+      ],
+      [
+       1141,
+       865
+      ],
+      [
+       740,
+       891
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       373,
+       914
+      ],
+      [
+       524,
+       906
+      ],
+      [
+       524,
+       937
+      ],
+      [
+       373,
+       945
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "franc",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "francoise amichaut",
+   "note": "Françoise Amichaut, 24 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       594,
+       902
+      ],
+      [
+       873,
+       891
+      ],
+      [
+       873,
+       922
+      ],
+      [
+       594,
+       933
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       140,
+       924
+      ],
+      [
+       298,
+       912
+      ],
+      [
+       298,
+       943
+      ],
+      [
+       140,
+       955
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       143,
+       996
+      ],
+      [
+       289,
+       988
+      ],
+      [
+       289,
+       1019
+      ],
+      [
+       143,
+       1027
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1692,
+       406
+      ],
+      [
+       1977,
+       387
+      ],
+      [
+       1977,
+       418
+      ],
+      [
+       1692,
+       437
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nfr",
+   "type": "lieu",
+   "nom": "La naissance de la mariée",
+   "lu": "née en la Commune de préveranges le trente un may mil Sept Cent quatre vingt dix",
+   "note": "Le 31 mai 1790.",
+   "zones": [
+    {
+     "p": [
+      [
+       437,
+       955
+      ],
+      [
+       1150,
+       921
+      ],
+      [
+       1150,
+       952
+      ],
+      [
+       437,
+       986
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       379,
+       1000
+      ],
+      [
+       920,
+       982
+      ],
+      [
+       920,
+       1013
+      ],
+      [
+       379,
+       1031
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfr",
+   "type": "parent",
+   "nom": "Les parents de la mariée",
+   "lu": "françois amichaut propriétaire et de jeanne moraud",
+   "note": "François Amichaut et Jeanne Moraud, présents.",
+   "zones": [
+    {
+     "p": [
+      [
+       414,
+       1046
+      ],
+      [
+       1138,
+       1009
+      ],
+      [
+       1138,
+       1040
+      ],
+      [
+       414,
+       1077
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cout",
+   "type": "lieu",
+   "nom": "Où vit la famille de la mariée",
+   "lu": "au lieu de la Couture",
+   "note": "La Couture, à Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       530,
+       1084
+      ],
+      [
+       841,
+       1071
+      ],
+      [
+       841,
+       1102
+      ],
+      [
+       530,
+       1115
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cous",
+   "type": "temoin",
+   "nom": "Le cousin germain",
+   "lu": "gilbert auvity propriétaire agé de quarante [six] ans Cousin germain de l’epoux",
+   "note": "Gilbert Auvity, 46 ans. L’unité est ajoutée au-dessus de la ligne. C’est l’âge du Gilbert baptisé en 1768, fils de François et petit-fils de Pierre Auvity et Jeanne Perrot. C’est l’indice qui rattache le marié à cette famille.",
+   "zones": [
+    {
+     "p": [
+      [
+       1447,
+       505
+      ],
+      [
+       2212,
+       458
+      ],
+      [
+       2212,
+       489
+      ],
+      [
+       1447,
+       536
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1414,
+       553
+      ],
+      [
+       1697,
+       531
+      ],
+      [
+       1697,
+       562
+      ],
+      [
+       1414,
+       584
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dem",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "françois demont […] amy de l’epoux",
+   "note": "François Demont, 41 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1762,
+       534
+      ],
+      [
+       1988,
+       517
+      ],
+      [
+       1988,
+       548
+      ],
+      [
+       1762,
+       565
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1741,
+       573
+      ],
+      [
+       1974,
+       561
+      ],
+      [
+       1974,
+       592
+      ],
+      [
+       1741,
+       604
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gpa",
+   "type": "parent",
+   "nom": "Le grand-père de la mariée",
+   "lu": "pierre amichaut […] grand pere de l’epouse",
+   "note": "Pierre Amichaut, 73 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2031,
+       556
+      ],
+      [
+       2158,
+       543
+      ],
+      [
+       2158,
+       574
+      ],
+      [
+       2031,
+       587
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1405,
+       641
+      ],
+      [
+       1546,
+       629
+      ],
+      [
+       1546,
+       660
+      ],
+      [
+       1405,
+       672
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1400,
+       680
+      ],
+      [
+       1720,
+       664
+      ],
+      [
+       1720,
+       695
+      ],
+      [
+       1400,
+       711
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gab",
+   "type": "parent",
+   "nom": "L’oncle de la mariée",
+   "lu": "gabriel amichaut […] oncle de l’epouse",
+   "note": "Gabriel Amichaut, 40 ans. Le fils né en 1827 porte son prénom.",
+   "zones": [
+    {
+     "p": [
+      [
+       1777,
+       666
+      ],
+      [
+       2040,
+       641
+      ],
+      [
+       2040,
+       672
+      ],
+      [
+       1777,
+       697
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1857,
+       699
+      ],
+      [
+       2080,
+       683
+      ],
+      [
+       2080,
+       714
+      ],
+      [
+       1857,
+       730
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sig",
+   "type": "temoin",
+   "nom": "Les Amichaut signent",
+   "lu": "amichaud, amichaud, amichaut",
+   "note": "Trois Amichaut savent signer, dont un de la main lourde de quelqu’un qui écrit peu.",
+   "zones": [
+    {
+     "p": [
+      [
+       1395,
+       968
+      ],
+      [
+       1640,
+       940
+      ],
+      [
+       1640,
+       971
+      ],
+      [
+       1395,
+       999
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1697,
+       949
+      ],
+      [
+       1875,
+       935
+      ],
+      [
+       1875,
+       966
+      ],
+      [
+       1697,
+       980
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1621,
+       989
+      ],
+      [
+       1824,
+       1001
+      ],
+      [
+       1824,
+       1032
+      ],
+      [
+       1621,
+       1020
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit Cent quatorze le vingt six juillet"
+   },
+   " pardevant nous ",
+   {
+    "p": "maire",
+    "t": "jean Simon [Delorfz ?] maire"
+   },
+   " et officier de letât Civil de la Commune de ",
+   {
+    "p": "prev",
+    "t": "préverangès"
+   },
+   " Canton de Chataumeillant département du cher, sont Comparûs a dix heures du matin ",
+   {
+    "p": "leonard",
+    "t": "Léonard auvity"
+   },
+   " agé de vingt un an ",
+   {
+    "p": "nleo",
+    "t": "né en la Commune de méspless département de lallier le douze nivos an trois de la république"
+   },
+   ", fils majeur de ",
+   {
+    "p": "pere",
+    "t": "gilbert auvity propriétaire"
+   },
+   " domicilier en la Commûne de méspless Cy présent et Consentant, et de ",
+   {
+    "p": "mere",
+    "t": "deffunte marie martinat décédée en la Commune de méspless le vingt trois mars mil huit Cent huit"
+   },
+   " ;"
+  ],
+  [
+   "et ",
+   {
+    "p": "franc",
+    "t": "françoise amichaut"
+   },
+   " agée de vingt quatre ans ",
+   {
+    "p": "nfr",
+    "t": "née en la Commune de préveranges le trente un may mil Sept Cent quatre vingt dix"
+   },
+   ", fille majeure de ",
+   {
+    "p": "pfr",
+    "t": "françois amichaut propriétaire et de jeanne moraud"
+   },
+   " domiciliés ",
+   {
+    "p": "cout",
+    "t": "au lieu de la Couture"
+   },
+   " Cy présents et Consentants,"
+  ],
+  [
+   "lesquels nous ont réquis de procéder à la Celebration du mariage projetté entre eux, et dont les publications et affiches ont été faites tant en Cette Commune quen Celle de viplaix département de lallier les dix et dix sept julliet présent mois jours de dimanche onze heures du matin (…)"
+  ],
+  [
+   "(…) déclarons au nom de la loy que ",
+   {
+    "p": "leonard",
+    "t": "léonard auvity"
+   },
+   " et ",
+   {
+    "p": "franc",
+    "t": "françoise amichaut"
+   },
+   " Sont unis par le mariage,"
+  ],
+  [
+   "de tout Ce avons dréssé acte en présence ",
+   {
+    "p": "cous",
+    "t": "de gilbert auvity propriétaire agé de quarante [six] ans Cousin germain de l’epoux"
+   },
+   ", de ",
+   {
+    "p": "dem",
+    "t": "françois demont"
+   },
+   " propriétaire agé de quarante un an ",
+   {
+    "p": "dem",
+    "t": "amy de l’epoux"
+   },
+   ", de ",
+   {
+    "p": "gpa",
+    "t": "pierre amichaut"
+   },
+   " aussy propriétaire agé de Soixante treize ans ",
+   {
+    "p": "gpa",
+    "t": "grand pere de l’epouse"
+   },
+   ", de ",
+   {
+    "p": "gab",
+    "t": "gabriel amichaut"
+   },
+   " aussy propriétaire agé de quarante ans ",
+   {
+    "p": "gab",
+    "t": "oncle de l’epouse"
+   },
+   ", tous domiciliés en Cette Commûne, lesquels témoins après quil leur en à été donné lecture ont déclaré ainsy que les parties Contractantes ne Savoir Signer de Ce enquis Sauf les Souffsignés"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "sig",
+   "t": "amichaud — amichaud — amichaut"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "[Delorfz ?] maire"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 26 juillet 1814"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "le maire"
+  },
+  " de ",
+  {
+   "p": "prev",
+   "t": "Préveranges"
+  },
+  ", ont comparu ",
+  {
+   "p": "leonard",
+   "t": "« Léonard » Auvity"
+  },
+  ", 21 ans, ",
+  {
+   "p": "nleo",
+   "t": "né à Mesples le 12 nivôse an III"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Gilbert Auvity, propriétaire à Mesples, présent"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "feue Marie Martinat, morte à Mesples le 23 mars 1808"
+  },
+  ", et ",
+  {
+   "p": "franc",
+   "t": "Françoise Amichaut"
+  },
+  ", 24 ans, ",
+  {
+   "p": "nfr",
+   "t": "née à Préveranges le 31 mai 1790"
+  },
+  ", fille de ",
+  {
+   "p": "pfr",
+   "t": "François Amichaut, propriétaire, et de Jeanne Moraud"
+  },
+  ", ",
+  {
+   "p": "cout",
+   "t": "de la Couture"
+  },
+  ". Ils sont déclarés mariés, en présence de ",
+  {
+   "p": "cous",
+   "t": "Gilbert Auvity, 46 ans, cousin germain de l’époux"
+  },
+  ", ",
+  {
+   "p": "dem",
+   "t": "François Demont, son ami"
+  },
+  ", ",
+  {
+   "p": "gpa",
+   "t": "Pierre Amichaut, grand-père de l’épouse"
+  },
+  ", et ",
+  {
+   "p": "gab",
+   "t": "Gabriel Amichaut, son oncle"
+  },
+  ". ",
+  {
+   "p": "sig",
+   "t": "Les Amichaut signent"
+  },
+  ", les autres ne savent pas."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Le marié est un fils de Gilbert Auvity et de Marie Martinat, de Mesples."
+  },
+  {
+   "statut": "Très probable",
+   "texte": "C’est Denis. Le Léonard de l’an III est mort en 1799, et les actes de 1827, 1837, 1851 et 1895 donnent tous Denis comme mari de Françoise Amichaut."
+  },
+  {
+   "statut": "Manque",
+   "texte": "La naissance de Denis, vers 1790 d’après son âge à sa mort. Elle n’est pas trouvée."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

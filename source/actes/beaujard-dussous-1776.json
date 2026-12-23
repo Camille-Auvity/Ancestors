@@ -1,0 +1,970 @@
+{
+ "titre": "Mariage d’Étienne Beaujard et Marguerite Dussous",
+ "date": "13 février 1776",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  240,
+  150,
+  2660,
+  1720
+ ],
+ "resume": "Étienne, de La Brosse, épouse la fille d’un couvreur de Bétête. Un autre Étienne Beaujard est le tuteur de la mariée, et aussi son beau-frère. L’acte commence en bas à gauche et continue en haut à droite.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Couvreur",
+   "Artisan qui pose les toits, souvent en chaume."
+  ],
+  [
+   "Cousin germain",
+   "Enfant d’un frère ou d’une sœur du père ou de la mère."
+  ],
+  [
+   "Dûment interpellés",
+   "À qui on a bien posé la question."
+  ]
+ ],
+ "source": "Registre de Bussière-Saint-Georges, 35Edépôt/GG6, vue 22. Archives départementales de la Creuse.",
+ "personne": 3,
+ "image": "images/beaujard-dussous-1776.jpg",
+ "largeur": 2800,
+ "hauteur": 1930,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3df569bb6f0/5b3df569c9f39.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "etienne",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Etiene beaujeard",
+   "note": "Étienne Beaujard.",
+   "zones": [
+    {
+     "p": [
+      [
+       2287,
+       351
+      ],
+      [
+       2625,
+       336
+      ],
+      [
+       2625,
+       380
+      ],
+      [
+       2287,
+       395
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1416,
+       374
+      ],
+      [
+       1526,
+       358
+      ],
+      [
+       1526,
+       402
+      ],
+      [
+       1416,
+       418
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1412,
+       413
+      ],
+      [
+       1551,
+       392
+      ],
+      [
+       1551,
+       436
+      ],
+      [
+       1412,
+       457
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "mil sept cent soixante seize le treize feurier",
+   "note": "Le 13 février 1776.",
+   "zones": [
+    {
+     "p": [
+      [
+       279,
+       1565
+      ],
+      [
+       1297,
+       1508
+      ],
+      [
+       1297,
+       1552
+      ],
+      [
+       279,
+       1609
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       282,
+       1598
+      ],
+      [
+       411,
+       1588
+      ],
+      [
+       411,
+       1632
+      ],
+      [
+       282,
+       1642
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "renet beaujeard",
+   "note": "René Beaujard, laboureur, présent et d’accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       1732,
+       422
+      ],
+      [
+       2077,
+       406
+      ],
+      [
+       2077,
+       450
+      ],
+      [
+       1732,
+       466
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2148,
+       725
+      ],
+      [
+       2553,
+       713
+      ],
+      [
+       2553,
+       757
+      ],
+      [
+       2148,
+       769
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bros",
+   "type": "lieu",
+   "nom": "Où vit le marié",
+   "lu": "au village de la brosse",
+   "note": "La Brosse, à Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1540,
+       470
+      ],
+      [
+       1956,
+       456
+      ],
+      [
+       1956,
+       500
+      ],
+      [
+       1540,
+       514
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "marie butte",
+   "note": "Marie Butte, épousée en 1753.",
+   "zones": [
+    {
+     "p": [
+      [
+       2084,
+       433
+      ],
+      [
+       2365,
+       415
+      ],
+      [
+       2365,
+       459
+      ],
+      [
+       2084,
+       477
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marg",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "marguerite dussous",
+   "note": "Marguerite Dussous.",
+   "zones": [
+    {
+     "p": [
+      [
+       2194,
+       458
+      ],
+      [
+       2603,
+       443
+      ],
+      [
+       2603,
+       487
+      ],
+      [
+       2194,
+       502
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1416,
+       463
+      ],
+      [
+       1579,
+       433
+      ],
+      [
+       1579,
+       477
+      ],
+      [
+       1416,
+       507
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1416,
+       495
+      ],
+      [
+       1544,
+       476
+      ],
+      [
+       1544,
+       520
+      ],
+      [
+       1416,
+       539
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "deffunt jean dussous couvreur",
+   "note": "Jean Dussous, couvreur, déjà mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       1771,
+       532
+      ],
+      [
+       2450,
+       479
+      ],
+      [
+       2450,
+       523
+      ],
+      [
+       1771,
+       576
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "marguerite rapin",
+   "note": "Marguerite Rapin, présente.",
+   "zones": [
+    {
+     "p": [
+      [
+       1544,
+       587
+      ],
+      [
+       1992,
+       550
+      ],
+      [
+       1992,
+       594
+      ],
+      [
+       1544,
+       631
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1697,
+       945
+      ],
+      [
+       2255,
+       883
+      ],
+      [
+       2255,
+       927
+      ],
+      [
+       1697,
+       989
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bet",
+   "type": "lieu",
+   "nom": "D’où vient la mariée",
+   "lu": "du village du petit [… ?], paroisse de betete",
+   "note": "Un village de Bétête, dans la Creuse, dont le nom se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       2024,
+       540
+      ],
+      [
+       2511,
+       510
+      ],
+      [
+       2511,
+       554
+      ],
+      [
+       2024,
+       584
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1544,
+       624
+      ],
+      [
+       1992,
+       586
+      ],
+      [
+       1992,
+       630
+      ],
+      [
+       1544,
+       668
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onc",
+   "type": "temoin",
+   "nom": "L’oncle du marié",
+   "lu": "etienne beaujard oncle du marié",
+   "note": "Étienne, le frère de René, marié le même jour que lui en 1753.",
+   "zones": [
+    {
+     "p": [
+      [
+       1775,
+       825
+      ],
+      [
+       2475,
+       756
+      ],
+      [
+       2475,
+       800
+      ],
+      [
+       1775,
+       869
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tut",
+   "type": "temoin",
+   "nom": "Le tuteur de la mariée",
+   "lu": "Etienne beaujard tuteur et beau frere de la mariée",
+   "note": "Un troisième Étienne Beaujard. Il est le beau-frère de Marguerite et vit avec sa mère.",
+   "zones": [
+    {
+     "p": [
+      [
+       2344,
+       790
+      ],
+      [
+       2504,
+       784
+      ],
+      [
+       2504,
+       828
+      ],
+      [
+       2344,
+       834
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1533,
+       933
+      ],
+      [
+       2475,
+       823
+      ],
+      [
+       2475,
+       867
+      ],
+      [
+       1533,
+       977
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Un témoin",
+   "lu": "Gabriel marsat",
+   "note": "Gabriel Marsat. Il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       1835,
+       991
+      ],
+      [
+       2148,
+       966
+      ],
+      [
+       2148,
+       1010
+      ],
+      [
+       1835,
+       1035
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2386,
+       1171
+      ],
+      [
+       2564,
+       1158
+      ],
+      [
+       2564,
+       1202
+      ],
+      [
+       2386,
+       1215
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Le cousin de la mariée",
+   "lu": "francois rapin cousin germain",
+   "note": "François Rapin, cousin germain de la mariée. Il signe en grandes lettres.",
+   "zones": [
+    {
+     "p": [
+      [
+       1629,
+       1066
+      ],
+      [
+       2340,
+       976
+      ],
+      [
+       2340,
+       1020
+      ],
+      [
+       1629,
+       1110
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1583,
+       1340
+      ],
+      [
+       1764,
+       1306
+      ],
+      [
+       1764,
+       1350
+      ],
+      [
+       1583,
+       1384
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "[Rebiere ?] curé",
+   "note": "Le curé, sans doute Rebière.",
+   "zones": [
+    {
+     "p": [
+      [
+       1803,
+       1279
+      ],
+      [
+       2589,
+       1208
+      ],
+      [
+       2589,
+       1252
+      ],
+      [
+       1803,
+       1323
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil sept cent soixante seize le treize"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "feurier"
+   },
+   " apres les fiancailles et publication faites"
+  ],
+  [
+   "les vingt huit janvier, deux et quatre feurier"
+  ],
+  [
+   "de la presente année semblables publications"
+  ],
+  [
+   "ayant eté faites par le sieur curé [… ?]"
+  ],
+  [
+   "de betete comme il m’a paru"
+  ],
+  [
+   "par son certificat en datte du douze"
+  ],
+  [
+   "de ce mois, je soussigné ne sçavant d’aucun"
+  ],
+  [
+   "autre empechement, et n’y ayant eu aucune"
+  ],
+  [
+   "opposition ay procedé au mariage d’",
+   {
+    "p": "etienne",
+    "t": "Etiene beaujeard"
+   }
+  ],
+  [
+   "fils de ",
+   {
+    "p": "pere",
+    "t": "renet beaujeard"
+   },
+   " lab[oureu]r demeurant au"
+  ],
+  [
+   {
+    "p": "bros",
+    "t": "village de la brosse"
+   },
+   ", et de ",
+   {
+    "p": "mere",
+    "t": "marie butte"
+   },
+   " de la p[aroi]sse"
+  ],
+  [
+   "de bussiere St george avec ",
+   {
+    "p": "marg",
+    "t": "marguerite dussous"
+   }
+  ],
+  [
+   "fille de ",
+   {
+    "p": "pma",
+    "t": "deffunt jean dussous couvreur"
+   },
+   ", et de"
+  ],
+  [
+   {
+    "p": "mma",
+    "t": "marguerite rapin"
+   },
+   " ",
+   {
+    "p": "bet",
+    "t": "du village du petit [… ?]"
+   }
+  ],
+  [
+   {
+    "p": "bet",
+    "t": "paroisse de betete"
+   },
+   " et apres receu leur consentement"
+  ],
+  [
+   "mutuel par parolles de present, les ay solennellement"
+  ],
+  [
+   "conjoins en mariage (…) le tout en presence"
+  ],
+  [
+   "et du consentement du dit ",
+   {
+    "p": "pere",
+    "t": "renet beaujeard pere"
+   }
+  ],
+  [
+   "du marié, ",
+   {
+    "p": "onc",
+    "t": "Etienne beaujard oncle du marié"
+   }
+  ],
+  [
+   "demeurant au dit village de la brosse, ",
+   {
+    "p": "tut",
+    "t": "Etienne"
+   }
+  ],
+  [
+   {
+    "p": "tut",
+    "t": "beaujard tuteur et beau frere de la mariée"
+   }
+  ],
+  [
+   "et de ",
+   {
+    "p": "mma",
+    "t": "marguerite rapin mere"
+   },
+   " de la mariée"
+  ],
+  [
+   "demeurante avec ledit tuteur (…)"
+  ],
+  [
+   "de ",
+   {
+    "p": "t1",
+    "t": "Gabriel marsat"
+   },
+   " qui s’est soussigné, et"
+  ],
+  [
+   "de ",
+   {
+    "p": "t2",
+    "t": "francois rapin cousin germain"
+   },
+   " qui s’est"
+  ],
+  [
+   "aussi soussigné (…) les parties ont declaré ne sçavoir"
+  ],
+  [
+   "signer de ce duement interpellés"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "t1",
+   "t": "marsat"
+  },
+  ", ",
+  {
+   "p": "t2",
+   "t": "Rapin"
+  },
+  ", ",
+  {
+   "p": "cure",
+   "t": "[Rebiere ?] curé de bussiere St george"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 13 février 1776"
+  },
+  ", après les fiançailles et trois publications ici et à Bétête, sans empêchement ni opposition, j’ai marié ",
+  {
+   "p": "etienne",
+   "t": "Étienne Beaujard"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "René Beaujard"
+  },
+  ", laboureur ",
+  {
+   "p": "bros",
+   "t": "à La Brosse"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "Marie Butte"
+  },
+  ", avec ",
+  {
+   "p": "marg",
+   "t": "Marguerite Dussous"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "feu Jean Dussous, couvreur"
+  },
+  ", et de ",
+  {
+   "p": "mma",
+   "t": "Marguerite Rapin"
+  },
+  ", ",
+  {
+   "p": "bet",
+   "t": "de la paroisse de Bétête"
+  },
+  ". Présents : ",
+  {
+   "p": "pere",
+   "t": "René"
+  },
+  ", père du marié, ",
+  {
+   "p": "onc",
+   "t": "Étienne Beaujard, son oncle"
+  },
+  ", ",
+  {
+   "p": "tut",
+   "t": "Étienne Beaujard, tuteur et beau-frère de la mariée"
+  },
+  ", sa mère, ",
+  {
+   "p": "t1",
+   "t": "Gabriel Marsat"
+  },
+  " et ",
+  {
+   "p": "t2",
+   "t": "François Rapin"
+  },
+  ", son cousin germain. Ces deux derniers ont signé."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Étienne est le fils de René Beaujard et de Marie Butte. Certains arbres en ligne lui donnent une autre mère : l’acte tranche."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marguerite est la fille de Jean Dussous et de Marguerite Rapin."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

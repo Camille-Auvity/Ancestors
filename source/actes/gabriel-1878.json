@@ -1,0 +1,753 @@
+{
+ "titre": "Décès de Gabriel Beaujard",
+ "date": "9 juillet 1878",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  195,
+  1275,
+  1410,
+  1850
+ ],
+ "resume": "Né sous la Révolution, Gabriel meurt au Verger à onze heures du soir, à quatre-vingt-trois ans. Son fils Antoine déclare le décès. L’acte nomme ses parents, ce qui confirme la lignée.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Déclarants",
+   "Les personnes qui viennent annoncer le décès à la mairie."
+  ],
+  [
+   "Feu, feue",
+   "Mort, morte."
+  ]
+ ],
+ "source": "État civil de Nouzerines, décès de 1878, acte n° 5. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/gabriel-1878.jpg",
+ "largeur": 2800,
+ "hauteur": 1920,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "gabriel",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Beaujard Gabriel",
+   "note": "Gabriel Beaujard, cultivateur.",
+   "zones": [
+    {
+     "p": [
+      [
+       800,
+       1491
+      ],
+      [
+       1055,
+       1489
+      ],
+      [
+       1055,
+       1524
+      ],
+      [
+       800,
+       1526
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       195,
+       1596
+      ],
+      [
+       450,
+       1589
+      ],
+      [
+       450,
+       1624
+      ],
+      [
+       195,
+       1631
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "dix […] juillet",
+   "note": "Le 10 juillet 1878, à huit heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       725,
+       1277
+      ],
+      [
+       985,
+       1277
+      ],
+      [
+       985,
+       1312
+      ],
+      [
+       725,
+       1312
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1190,
+       1275
+      ],
+      [
+       1325,
+       1272
+      ],
+      [
+       1325,
+       1307
+      ],
+      [
+       1190,
+       1310
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Silvain Lacoste",
+   "note": "Silvain Lacoste, qui a aussi marié Silvain, le petit-fils de Gabriel.",
+   "zones": [
+    {
+     "p": [
+      [
+       1040,
+       1312
+      ],
+      [
+       1305,
+       1307
+      ],
+      [
+       1305,
+       1342
+      ],
+      [
+       1040,
+       1347
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1225,
+       1807
+      ],
+      [
+       1345,
+       1800
+      ],
+      [
+       1345,
+       1835
+      ],
+      [
+       1225,
+       1842
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nouz",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Nouzerines",
+   "note": "Nouzerines, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       1088,
+       1347
+      ],
+      [
+       1280,
+       1344
+      ],
+      [
+       1280,
+       1379
+      ],
+      [
+       1088,
+       1382
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ant",
+   "type": "parent",
+   "nom": "Son fils, qui déclare le décès",
+   "lu": "Beaujard Antoine […] fils au défunt",
+   "note": "Antoine Beaujard, cultivateur au Verger. L’acte dit 57 ans, il en a 56.",
+   "zones": [
+    {
+     "p": [
+      [
+       1130,
+       1386
+      ],
+      [
+       1400,
+       1382
+      ],
+      [
+       1400,
+       1417
+      ],
+      [
+       1130,
+       1421
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       795,
+       1434
+      ],
+      [
+       985,
+       1430
+      ],
+      [
+       985,
+       1465
+      ],
+      [
+       795,
+       1469
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pas",
+   "type": "temoin",
+   "nom": "Deuxième déclarant",
+   "lu": "Pasquet Silvain",
+   "note": "Silvain Pasquet, 64 ans, cultivateur à la Chapelle, commune de Vigoulant. Son lien de parenté se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       1018,
+       1433
+      ],
+      [
+       1265,
+       1429
+      ],
+      [
+       1265,
+       1464
+      ],
+      [
+       1018,
+       1468
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bebon",
+   "type": "parent",
+   "nom": "Sa seconde femme",
+   "lu": "veuf de Anne Bébon",
+   "note": "Anne Bébon, épousée à Vijon le 14 juin 1830, cinq ans après la mort de Marie Bourdeau.",
+   "zones": [
+    {
+     "p": [
+      [
+       1083,
+       1493
+      ],
+      [
+       1375,
+       1492
+      ],
+      [
+       1375,
+       1527
+      ],
+      [
+       1083,
+       1528
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buss",
+   "type": "lieu",
+   "nom": "Son lieu de naissance",
+   "lu": "Bussières St Georges",
+   "note": "Bussière-Saint-Georges, comme dans son acte de 1794.",
+   "zones": [
+    {
+     "p": [
+      [
+       1090,
+       1525
+      ],
+      [
+       1370,
+       1522
+      ],
+      [
+       1370,
+       1557
+      ],
+      [
+       1090,
+       1560
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "quatre-vingt-cinq ans",
+   "note": "L’acte dit 85 ans. Né le 30 juillet 1794, il en a 83.",
+   "zones": [
+    {
+     "p": [
+      [
+       615,
+       1557
+      ],
+      [
+       885,
+       1554
+      ],
+      [
+       885,
+       1589
+      ],
+      [
+       615,
+       1592
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verg",
+   "type": "lieu",
+   "nom": "Le lieu du décès",
+   "lu": "au Verger",
+   "note": "Le Verger, à Nouzerines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1022,
+       1622
+      ],
+      [
+       1180,
+       1619
+      ],
+      [
+       1180,
+       1654
+      ],
+      [
+       1022,
+       1657
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       545,
+       1588
+      ],
+      [
+       680,
+       1586
+      ],
+      [
+       680,
+       1621
+      ],
+      [
+       545,
+       1623
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu Beaujard Etienne",
+   "note": "Étienne Beaujard, mort en 1816.",
+   "zones": [
+    {
+     "p": [
+      [
+       975,
+       1591
+      ],
+      [
+       1336,
+       1586
+      ],
+      [
+       1336,
+       1621
+      ],
+      [
+       975,
+       1626
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "feue Marguerite Dussous",
+   "note": "Marguerite Dussous, déjà morte. Le nom est ici écrit clairement.",
+   "zones": [
+    {
+     "p": [
+      [
+       525,
+       1621
+      ],
+      [
+       880,
+       1616
+      ],
+      [
+       880,
+       1651
+      ],
+      [
+       525,
+       1656
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "neuf du présent mois à onze heures du soir",
+   "note": "Le 9 juillet 1878, à onze heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       530,
+       1650
+      ],
+      [
+       600,
+       1650
+      ],
+      [
+       600,
+       1685
+      ],
+      [
+       530,
+       1685
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       755,
+       1653
+      ],
+      [
+       1230,
+       1651
+      ],
+      [
+       1230,
+       1686
+      ],
+      [
+       755,
+       1688
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent soixante-dix-huit, et le ",
+   {
+    "p": "date",
+    "t": "dix"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "juillet"
+   },
+   " à huit heures du matin, par-devant nous, ",
+   {
+    "p": "maire",
+    "t": "Silvain Lacoste"
+   },
+   " Maire, Officier de l’état civil de la commune de ",
+   {
+    "p": "nouz",
+    "t": "Nouzerines"
+   },
+   ", canton de Boussac, dépt de la Creuse, sont comparus ",
+   {
+    "p": "ant",
+    "t": "Beaujard Antoine"
+   },
+   ", âgé de cinquante-sept ans, cultivateur, demeurant au Verger, en cette commune, ",
+   {
+    "p": "ant",
+    "t": "fils au défunt"
+   },
+   ", ",
+   {
+    "p": "pas",
+    "t": "Pasquet Silvain"
+   },
+   ", âgé de soixante-quatre ans, cultivateur, domicilié à la Chapelle commune de Vigoulant, [… ?] au défunt"
+  ],
+  [
+   "lesquels nous ont déclaré que ",
+   {
+    "p": "gabriel",
+    "t": "Beaujard Gabriel"
+   },
+   ", ",
+   {
+    "p": "bebon",
+    "t": "veuf de Anne Bébon"
+   },
+   " né à ",
+   {
+    "p": "buss",
+    "t": "Bussières St Georges"
+   },
+   ", âgé de ",
+   {
+    "p": "age",
+    "t": "quatre-vingt-cinq ans"
+   },
+   ", profession de cultivateur, domicilié ",
+   {
+    "p": "verg",
+    "t": "au Verger"
+   },
+   ", en cette commune, fils de ",
+   {
+    "p": "pere",
+    "t": "feu Beaujard Etienne"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "feue Marguerite Dussous"
+   },
+   " est décédé ",
+   {
+    "p": "verg",
+    "t": "au Verger"
+   },
+   " le ",
+   {
+    "p": "mort",
+    "t": "neuf du présent mois à onze heures du soir"
+   }
+  ],
+  [
+   "ainsi que nous nous en sommes assuré, en nous transportant au domicile du décédé."
+  ],
+  [
+   "Et lecture faite du présent acte, les déclarants ont dit ne savoir signer."
+  ]
+ ],
+ "signatures": [
+  "Le Maire ",
+  {
+   "p": "maire",
+   "t": "Lacoste"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 10 juillet 1878"
+  },
+  ", à huit heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "Silvain Lacoste"
+  },
+  ", maire de ",
+  {
+   "p": "nouz",
+   "t": "Nouzerines"
+  },
+  ", ",
+  {
+   "p": "ant",
+   "t": "Antoine Beaujard"
+  },
+  ", fils du défunt, et ",
+  {
+   "p": "pas",
+   "t": "Silvain Pasquet"
+  },
+  " ont déclaré que ",
+  {
+   "p": "gabriel",
+   "t": "Gabriel Beaujard"
+  },
+  ", ",
+  {
+   "p": "bebon",
+   "t": "veuf d’Anne Bébon"
+  },
+  ", né à ",
+  {
+   "p": "buss",
+   "t": "Bussière-Saint-Georges"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "85 ans"
+  },
+  ", cultivateur, fils de ",
+  {
+   "p": "pere",
+   "t": "feu Étienne Beaujard"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "feue Marguerite Dussous"
+  },
+  ", est mort ",
+  {
+   "p": "verg",
+   "t": "au Verger"
+  },
+  " ",
+  {
+   "p": "mort",
+   "t": "la veille à onze heures du soir"
+  },
+  ". Les déclarants ne savent pas signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Gabriel est le fils d’Étienne Beaujard et de Marguerite Dussous, et le père d’Antoine."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Il a eu une seconde femme, Anne Bébon."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

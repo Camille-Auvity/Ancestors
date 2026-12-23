@@ -1,0 +1,541 @@
+{
+ "titre": "Baptême de Pierre Rapinat",
+ "date": "25 octobre 1786",
+ "lieu": "Châtelus-Malvaleix (Creuse)",
+ "cadre": [
+  1375,
+  505,
+  2165,
+  835
+ ],
+ "resume": "Pierre naît un an après le mariage de ses parents et il est baptisé le jour même. Sa grand-mère Jeanne Capton est sa marraine.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Soussé",
+   "Abréviation de soussigné."
+  ],
+  [
+   "Mareine",
+   "Marraine."
+  ]
+ ],
+ "source": "Registre de Châtelus-Malvaleix, 4E70/2, vue 141. Archives départementales de la Creuse.",
+ "personne": 3,
+ "image": "images/pierre-rapinat-1786.jpg",
+ "largeur": 2221,
+ "hauteur": 1751,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3615755f021/5b3615759b32b.fiche=arko_fiche_60818838b82b6.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Lan Mil Sept Cent quatre vingt Six Et Le vingt Cinquieme jour Du Mois Doctobre",
+   "note": "Le 25 octobre 1786.",
+   "zones": [
+    {
+     "p": [
+      [
+       1397,
+       518
+      ],
+      [
+       2126,
+       529
+      ],
+      [
+       2126,
+       562
+      ],
+      [
+       1397,
+       551
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1402,
+       554
+      ],
+      [
+       1595,
+       555
+      ],
+      [
+       1595,
+       588
+      ],
+      [
+       1402,
+       587
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batt",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "au village Du batteix",
+   "note": "Le Batteix, à Châtelus-Malvaleix.",
+   "zones": [
+    {
+     "p": [
+      [
+       1669,
+       559
+      ],
+      [
+       1932,
+       562
+      ],
+      [
+       1932,
+       595
+      ],
+      [
+       1669,
+       592
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bapt",
+   "type": "lieu",
+   "nom": "Le baptême",
+   "lu": "baptizé Le Même jour",
+   "note": "Baptisé le jour de sa naissance, comme presque tous les enfants alors.",
+   "zones": [
+    {
+     "p": [
+      [
+       1487,
+       589
+      ],
+      [
+       1768,
+       592
+      ],
+      [
+       1768,
+       625
+      ],
+      [
+       1487,
+       622
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "pierre rapinat",
+   "note": "Pierre Rapinat. Il porte le prénom de son arrière-grand-père et de son parrain.",
+   "zones": [
+    {
+     "p": [
+      [
+       1975,
+       598
+      ],
+      [
+       2140,
+       605
+      ],
+      [
+       2140,
+       638
+      ],
+      [
+       1975,
+       631
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Leonard Rapinat Laboureur",
+   "note": "Léonard Rapinat, laboureur. Il meurt six ans plus tard.",
+   "zones": [
+    {
+     "p": [
+      [
+       1586,
+       629
+      ],
+      [
+       1928,
+       634
+      ],
+      [
+       1928,
+       667
+      ],
+      [
+       1586,
+       662
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "D’henriette Gouyette",
+   "note": "Henriette Gouyet. Le curé met son nom au féminin, « Gouyette ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1968,
+       634
+      ],
+      [
+       2099,
+       640
+      ],
+      [
+       2099,
+       673
+      ],
+      [
+       1968,
+       667
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1406,
+       668
+      ],
+      [
+       1510,
+       668
+      ],
+      [
+       1510,
+       701
+      ],
+      [
+       1406,
+       701
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parrain",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "pierre Rapinat son oncle",
+   "note": "Pierre Rapinat, l’oncle de l’enfant.",
+   "zones": [
+    {
+     "p": [
+      [
+       1811,
+       671
+      ],
+      [
+       2101,
+       674
+      ],
+      [
+       2101,
+       707
+      ],
+      [
+       1811,
+       704
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marr",
+   "type": "parent",
+   "nom": "La marraine",
+   "lu": "jeanne Capton sa Grand Mere",
+   "note": "Jeanne Capton, la mère de Léonard.",
+   "zones": [
+    {
+     "p": [
+      [
+       1570,
+       713
+      ],
+      [
+       1910,
+       713
+      ],
+      [
+       1910,
+       746
+      ],
+      [
+       1570,
+       746
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Charlat Curé de Chatelus",
+   "note": "Charlat, qui a marié les parents en 1785.",
+   "zones": [
+    {
+     "p": [
+      [
+       1806,
+       774
+      ],
+      [
+       1955,
+       770
+      ],
+      [
+       1955,
+       803
+      ],
+      [
+       1806,
+       807
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2014,
+       756
+      ],
+      [
+       2151,
+       752
+      ],
+      [
+       2151,
+       785
+      ],
+      [
+       2014,
+       789
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2036,
+       778
+      ],
+      [
+       2151,
+       778
+      ],
+      [
+       2151,
+       811
+      ],
+      [
+       2036,
+       811
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Lan Mil Sept Cent quatre vingt Six Et Le vingt Cinquieme jour"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "Du Mois Doctobre"
+   },
+   " Est né ",
+   {
+    "p": "batt",
+    "t": "au village Du batteix"
+   },
+   " En Cette paroisse"
+  ],
+  [
+   "Et a Eté ",
+   {
+    "p": "bapt",
+    "t": "baptizé Le Même jour"
+   },
+   " par Moy Soussé ",
+   {
+    "p": "pierre",
+    "t": "pierre rapinat"
+   }
+  ],
+  [
+   "fils Legitime de ",
+   {
+    "p": "pere",
+    "t": "Leonard Rapinat Laboureur"
+   },
+   " Et ",
+   {
+    "p": "mere",
+    "t": "D’henriette"
+   }
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "Gouyette"
+   },
+   " sa femme, Dont Le parrein ",
+   {
+    "p": "parrain",
+    "t": "pierre Rapinat son oncle"
+   }
+  ],
+  [
+   "Et La Mareine ",
+   {
+    "p": "marr",
+    "t": "jeanne Capton sa Grand Mere"
+   },
+   ", qui ont Declarés"
+  ],
+  [
+   "ne scavoir Signer De Ce Enquis"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "Charlat Curé de Chatelus"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 25 octobre 1786"
+  },
+  " est né ",
+  {
+   "p": "batt",
+   "t": "au village du Batteix"
+  },
+  ", et a été ",
+  {
+   "p": "bapt",
+   "t": "baptisé le même jour"
+  },
+  ", ",
+  {
+   "p": "pierre",
+   "t": "Pierre Rapinat"
+  },
+  ", fils légitime de ",
+  {
+   "p": "pere",
+   "t": "Léonard Rapinat, laboureur"
+  },
+  ", et ",
+  {
+   "p": "mere",
+   "t": "d’Henriette Gouyet"
+  },
+  ". Parrain : ",
+  {
+   "p": "parrain",
+   "t": "Pierre Rapinat, son oncle"
+  },
+  ". Marraine : ",
+  {
+   "p": "marr",
+   "t": "Jeanne Capton, sa grand-mère"
+  },
+  ". Ils ont déclaré ne pas savoir signer. ",
+  {
+   "p": "cure",
+   "t": "Charlat, curé de Châtelus"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre est le fils de Léonard Rapinat et d’Henriette Gouyet."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Jeanne Capton vit encore en 1786."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Cam",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Cam."
+}

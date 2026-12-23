@@ -1,0 +1,394 @@
+{
+ "titre": "Inhumation de Gilbert Auvity",
+ "date": "25 février 1736",
+ "lieu": "Culan (Cher)",
+ "cadre": [
+  165,
+  990,
+  1115,
+  1190
+ ],
+ "resume": "Quatre lignes pour le plus ancien Auvity connu. Il a environ 64 ans, ce qui le fait naître vers 1672, sous Louis XIV.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Céans",
+   "Ici, dans ce lieu."
+  ],
+  [
+   "Vivant",
+   "De son vivant."
+  ]
+ ],
+ "source": "Registre de Culan (Cher), 1728-1750. Photo du registre de la commune, publiée par des bénévoles.",
+ "personne": 0,
+ "image": "images/gilbert-auvity-1736.jpg",
+ "largeur": 2310,
+ "hauteur": 1732,
+ "numeros": true,
+ "lien": "http://18083.free.fr/1728-1750/1736/0210nxv.jpg",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cent trente […] Six le Vingt Cinq du mois de fevrier",
+   "note": "Le 25 février 1736. Le vicaire a d’abord écrit une autre année, puis il l’a rayée.",
+   "zones": [
+    {
+     "p": [
+      [
+       221,
+       1007
+      ],
+      [
+       504,
+       1001
+      ],
+      [
+       504,
+       1033
+      ],
+      [
+       221,
+       1039
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       625,
+       1000
+      ],
+      [
+       1018,
+       991
+      ],
+      [
+       1018,
+       1023
+      ],
+      [
+       625,
+       1032
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cim",
+   "type": "lieu",
+   "nom": "L’enterrement",
+   "lu": "dans le Cimetiere de ceans",
+   "note": "Dans le cimetière « de céans », c’est-à-dire d’ici, à Culan.",
+   "zones": [
+    {
+     "p": [
+      [
+       551,
+       1035
+      ],
+      [
+       866,
+       1031
+      ],
+      [
+       866,
+       1063
+      ],
+      [
+       551,
+       1067
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gilbert",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Gilbert Auvity",
+   "note": "Gilbert Auvity.",
+   "zones": [
+    {
+     "p": [
+      [
+       342,
+       1079
+      ],
+      [
+       530,
+       1075
+      ],
+      [
+       530,
+       1107
+      ],
+      [
+       342,
+       1111
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "femme",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "veuf d’anne Merdon",
+   "note": "Anne Meardon, écrite ici « Merdon ». Elle était déjà morte en 1734.",
+   "zones": [
+    {
+     "p": [
+      [
+       643,
+       1071
+      ],
+      [
+       916,
+       1063
+      ],
+      [
+       916,
+       1095
+      ],
+      [
+       643,
+       1103
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "agé d’environ Soixante et quatre ans",
+   "note": "Un âge « environ », donné par la famille. Sa naissance vers 1672 est donc une estimation.",
+   "zones": [
+    {
+     "p": [
+      [
+       923,
+       1062
+      ],
+      [
+       1096,
+       1054
+      ],
+      [
+       1096,
+       1086
+      ],
+      [
+       923,
+       1094
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       227,
+       1119
+      ],
+      [
+       473,
+       1112
+      ],
+      [
+       473,
+       1144
+      ],
+      [
+       227,
+       1151
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vic",
+   "type": "temoin",
+   "nom": "Le vicaire",
+   "lu": "J. F. Sacrot Vic. de Culan",
+   "note": "Sacrot, vicaire de Culan, avec sa signature à grandes boucles.",
+   "zones": [
+    {
+     "p": [
+      [
+       803,
+       1103
+      ],
+      [
+       1091,
+       1101
+      ],
+      [
+       1091,
+       1133
+      ],
+      [
+       803,
+       1135
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       808,
+       1128
+      ],
+      [
+       986,
+       1128
+      ],
+      [
+       986,
+       1160
+      ],
+      [
+       808,
+       1160
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cent trente [rayé] Six le Vingt Cinq du mois de fevrier"
+   },
+   " a eté"
+  ],
+  [
+   "inhumé par moy soussigné ",
+   {
+    "p": "cim",
+    "t": "dans le Cimetiere de ceans"
+   },
+   " avec les ceremonies"
+  ],
+  [
+   "ordinaires ",
+   {
+    "p": "gilbert",
+    "t": "Gilbert Auvity"
+   },
+   " vivant ",
+   {
+    "p": "femme",
+    "t": "veuf d’anne Merdon"
+   },
+   " ",
+   {
+    "p": "age",
+    "t": "agé d’environ"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "Soixante et quatre ans"
+   },
+   " en foy de quoy jay signé"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "vic",
+   "t": "J. F. Sacrot Vic. de Culan"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 25 février 1736"
+  },
+  ", j’ai inhumé ",
+  {
+   "p": "cim",
+   "t": "dans le cimetière de Culan"
+  },
+  ", avec les cérémonies ordinaires, ",
+  {
+   "p": "gilbert",
+   "t": "Gilbert Auvity"
+  },
+  ", ",
+  {
+   "p": "femme",
+   "t": "veuf d’Anne Meardon"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "âgé d’environ 64 ans"
+  },
+  ". ",
+  {
+   "p": "vic",
+   "t": "Sacrot, vicaire de Culan"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Gilbert, le père de Pierre, est mort à Culan en février 1736 : même femme qu’en 1734."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Ses parents et son mariage, avant 1697, ne sont pas trouvés."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

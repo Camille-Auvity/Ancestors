@@ -1,0 +1,640 @@
+{
+ "titre": "Naissance d’Yvette Desjardins",
+ "date": "3 février 1923",
+ "lieu": "Celles-sur-Aisne (Aisne)",
+ "cadre": [
+  0,
+  0,
+  2175,
+  1167
+ ],
+ "resume": "Yvette est la première naissance de l’année 1923 à Celles-sur-Aisne. Deux femmes du village sont témoins. Elle deviendra la mère de Monique, la grand-mère de Cam, et mourra le 6 juin 1996.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Dressé",
+   "Écrit officiellement."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 7,
+ "image": "images/yvette-desjardins-1923.jpg",
+ "largeur": 2175,
+ "hauteur": 1167,
+ "numeros": true,
+ "lien": "",
+ "aide": "La fin de l’acte est au dos : les deux morceaux sont réunis ici. La marge du registre n’est pas montrée, parce qu’elle parle d’une personne peut-être encore en vie.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Le Trois Février, mil neuf cent vingt trois, à sept heures du matin",
+   "note": "Le 3 février 1923, à sept heures.",
+   "zones": [
+    {
+     "p": [
+      [
+       6,
+       25
+      ],
+      [
+       1041,
+       30
+      ],
+      [
+       1041,
+       80
+      ],
+      [
+       6,
+       75
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       18,
+       98
+      ],
+      [
+       602,
+       98
+      ],
+      [
+       602,
+       148
+      ],
+      [
+       18,
+       148
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yvette",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Yvette",
+   "note": "Yvette, l’arrière-grand-mère de Cam. Un seul prénom.",
+   "zones": [
+    {
+     "p": [
+      [
+       360,
+       172
+      ],
+      [
+       493,
+       169
+      ],
+      [
+       493,
+       219
+      ],
+      [
+       360,
+       222
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "Celles-sur-Aisne",
+   "note": "Le village de son père.",
+   "zones": [
+    {
+     "p": [
+      [
+       914,
+       107
+      ],
+      [
+       1030,
+       107
+      ],
+      [
+       1030,
+       157
+      ],
+      [
+       914,
+       157
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       9,
+       166
+      ],
+      [
+       304,
+       166
+      ],
+      [
+       304,
+       216
+      ],
+      [
+       9,
+       216
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "georges",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Georges Gaston Louis Desjardins trente six ans, manouvrier",
+   "note": "Georges, revenu de la guerre. L’acte donne ici ses trois prénoms.",
+   "zones": [
+    {
+     "p": [
+      [
+       106,
+       236
+      ],
+      [
+       956,
+       247
+      ],
+      [
+       956,
+       297
+      ],
+      [
+       106,
+       286
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       18,
+       308
+      ],
+      [
+       791,
+       318
+      ],
+      [
+       791,
+       368
+      ],
+      [
+       18,
+       358
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1258,
+       113
+      ],
+      [
+       1497,
+       113
+      ],
+      [
+       1497,
+       163
+      ],
+      [
+       1258,
+       163
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Marie Philomène Telle, trente-cinq ans",
+   "note": "Marie Philomène, 35 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       27,
+       381
+      ],
+      [
+       956,
+       390
+      ],
+      [
+       956,
+       440
+      ],
+      [
+       27,
+       431
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       27,
+       455
+      ],
+      [
+       145,
+       455
+      ],
+      [
+       145,
+       505
+      ],
+      [
+       27,
+       505
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Madame Guillaume ; Madame Lefebvre",
+   "note": "Deux femmes du village. Avant une loi de 1897, seuls les hommes pouvaient être témoins à l’état civil.",
+   "zones": [
+    {
+     "p": [
+      [
+       581,
+       812
+      ],
+      [
+       1038,
+       820
+      ],
+      [
+       1038,
+       870
+      ],
+      [
+       581,
+       862
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       519,
+       879
+      ],
+      [
+       971,
+       891
+      ],
+      [
+       971,
+       941
+      ],
+      [
+       519,
+       929
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1195,
+       183
+      ],
+      [
+       1491,
+       180
+      ],
+      [
+       1491,
+       230
+      ],
+      [
+       1195,
+       233
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1195,
+       271
+      ],
+      [
+       1591,
+       274
+      ],
+      [
+       1591,
+       324
+      ],
+      [
+       1195,
+       321
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Gaston Charmaille, Maire de Celles-sur-Aisne",
+   "note": "Le maire du village.",
+   "zones": [
+    {
+     "p": [
+      [
+       879,
+       1089
+      ],
+      [
+       1030,
+       1089
+      ],
+      [
+       1030,
+       1139
+      ],
+      [
+       879,
+       1139
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1168,
+       47
+      ],
+      [
+       2166,
+       50
+      ],
+      [
+       2166,
+       100
+      ],
+      [
+       1168,
+       97
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1682,
+       177
+      ],
+      [
+       2042,
+       162
+      ],
+      [
+       2042,
+       212
+      ],
+      [
+       1682,
+       227
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Le Trois Février, mil neuf cent vingt trois,"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "à sept heures du matin"
+   },
+   ", est née à ",
+   {
+    "p": "lieu",
+    "t": "Celles-"
+   }
+  ],
+  [
+   {
+    "p": "lieu",
+    "t": "sur-Aisne"
+   },
+   ", ",
+   {
+    "p": "yvette",
+    "t": "Yvette"
+   },
+   ", du sexe féminin,"
+  ],
+  [
+   "de ",
+   {
+    "p": "georges",
+    "t": "Georges Gaston Louis Desjardins"
+   }
+  ],
+  [
+   {
+    "p": "georges",
+    "t": "trente six ans, manouvrier"
+   },
+   " et de"
+  ],
+  [
+   {
+    "p": "marie",
+    "t": "Marie Philomène Telle, trente-cinq"
+   }
+  ],
+  [
+   {
+    "p": "marie",
+    "t": "ans"
+   },
+   ", son épouse, domiciliés en cette"
+  ],
+  [
+   "commune."
+  ],
+  [
+   "Dressé par Nous, le quatre février"
+  ],
+  [
+   "mil neuf cent vingt trois, sur présentation"
+  ],
+  [
+   "de l’enfant et déclaration faite par le"
+  ],
+  [
+   "père, En présence de ",
+   {
+    "p": "tem",
+    "t": "Madame Guillaume,"
+   }
+  ],
+  [
+   "sans profession et de ",
+   {
+    "p": "tem",
+    "t": "Madame Lefebvre"
+   }
+  ],
+  [
+   "sans profession, demeurant à Celles-sur-"
+  ],
+  [
+   "Aisne, qui, lecture faite ont signé"
+  ],
+  [
+   "avec le déclarant et Nous, ",
+   {
+    "p": "maire",
+    "t": "Gaston"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Charmaille, Maire de Celles-sur-Aisne"
+   }
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "georges",
+   "t": "Desjardins"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Mme Lefebvre — M Guillaume"
+  },
+  " — Le Maire ",
+  {
+   "p": "maire",
+   "t": "Charmaille"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 3 février 1923 à sept heures du matin"
+  },
+  " est née à ",
+  {
+   "p": "lieu",
+   "t": "Celles-sur-Aisne"
+  },
+  " ",
+  {
+   "p": "yvette",
+   "t": "Yvette"
+  },
+  ", fille de ",
+  {
+   "p": "georges",
+   "t": "Georges Gaston Louis Desjardins, manouvrier, 36 ans"
+  },
+  ", et de ",
+  {
+   "p": "marie",
+   "t": "Marie Philomène Telle, 35 ans"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Mme Guillaume et Mme Lefebvre"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "Gaston Charmaille, maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Yvette est la fille de Georges Desjardins et de Marie Philomène Telle."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Le lien entre Yvette et Monique reste à prouver par l’acte de naissance de Monique, demandé le 23 décembre 2026."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

@@ -1,0 +1,432 @@
+{
+ "titre": "Baptême de Michel Floquet",
+ "date": "10 juillet 1775",
+ "lieu": "Clugnat (Creuse)",
+ "cadre": [
+  1200,
+  950,
+  2145,
+  1260
+ ],
+ "resume": "Michel est baptisé le jour même de sa naissance, comme presque tous les enfants à cette époque. Il est né à trois heures du matin.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Les fonts",
+   "Le bassin de pierre où l’on baptise, dans l’église."
+  ],
+  [
+   "De ce interpellés",
+   "Après qu’on leur a posé la question."
+  ],
+  [
+   "Ch. reg.",
+   "Chanoine régulier : un prêtre qui vit selon la règle d’un ordre."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Clugnat, 4E77/3 (1767-1778), vue 194, page de droite.",
+ "personne": 2,
+ "image": "images/michel-1775.jpg",
+ "largeur": 2221,
+ "hauteur": 1349,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3547736b6f6/5b354773bb2f4.fiche=arko_fiche_6081884597e68.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "dix juillet mil sept cent soixante et quinze",
+   "note": "Le 10 juillet 1775.",
+   "zones": [
+    {
+     "p": [
+      [
+       1392,
+       980
+      ],
+      [
+       1842,
+       960
+      ],
+      [
+       1842,
+       993
+      ],
+      [
+       1392,
+       1013
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "michel",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "michel",
+   "note": "Michel Floquet, né du jour à trois heures du matin. Son nom complet est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       1622,
+       1005
+      ],
+      [
+       1704,
+       999
+      ],
+      [
+       1704,
+       1032
+      ],
+      [
+       1622,
+       1038
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1225,
+       1015
+      ],
+      [
+       1335,
+       1000
+      ],
+      [
+       1345,
+       1108
+      ],
+      [
+       1225,
+       1138
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "francois floquet",
+   "note": "François Floquet, laboureur.",
+   "zones": [
+    {
+     "p": [
+      [
+       1527,
+       1039
+      ],
+      [
+       1700,
+       1030
+      ],
+      [
+       1700,
+       1063
+      ],
+      [
+       1527,
+       1072
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Berthe savignat",
+   "note": "Gilberte Savignat, que le curé appelle « Berthe ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1750,
+       1033
+      ],
+      [
+       1932,
+       1025
+      ],
+      [
+       1932,
+       1058
+      ],
+      [
+       1750,
+       1066
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vill",
+   "type": "doute",
+   "nom": "Le village",
+   "lu": "Damien",
+   "note": "Le village de la famille, à Clugnat. Le nom n’est pas lu avec certitude.",
+   "zones": [
+    {
+     "p": [
+      [
+       1737,
+       1067
+      ],
+      [
+       1828,
+       1062
+      ],
+      [
+       1828,
+       1095
+      ],
+      [
+       1737,
+       1100
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "michel talot",
+   "note": "Michel Talot, dont l’enfant porte le prénom.",
+   "zones": [
+    {
+     "p": [
+      [
+       1417,
+       1122
+      ],
+      [
+       1573,
+       1111
+      ],
+      [
+       1573,
+       1144
+      ],
+      [
+       1417,
+       1155
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "Louise germain",
+   "note": "Louise Germain, tante de l’enfant.",
+   "zones": [
+    {
+     "p": [
+      [
+       1705,
+       1110
+      ],
+      [
+       1882,
+       1100
+      ],
+      [
+       1882,
+       1133
+      ],
+      [
+       1705,
+       1143
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Delachenal",
+   "note": "Delachenal, prieur et curé de Clugnat.",
+   "zones": [
+    {
+     "p": [
+      [
+       1540,
+       1200
+      ],
+      [
+       2098,
+       1175
+      ],
+      [
+       2098,
+       1222
+      ],
+      [
+       1540,
+       1236
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Le ",
+   {
+    "p": "date",
+    "t": "dix juillet mil sept cent soixante et quinze"
+   },
+   " a étté Baptisé sur"
+  ],
+  [
+   "les fonts de cette paroisse ",
+   {
+    "p": "michel",
+    "t": "michel"
+   },
+   " né du jour a trois heures du matin"
+  ],
+  [
+   "fils legitime de ",
+   {
+    "p": "pere",
+    "t": "francois floquet"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "Berthe savignat"
+   },
+   " son epouse"
+  ],
+  [
+   "laboureur demeurant au village de ",
+   {
+    "p": "vill",
+    "t": "[Damien ?]"
+   },
+   " de cette paroisse Le parrain"
+  ],
+  [
+   "a étté ",
+   {
+    "p": "par",
+    "t": "michel talot"
+   },
+   " La marraine ",
+   {
+    "p": "mar",
+    "t": "Louise germain"
+   },
+   " tante de L’enfant Les"
+  ],
+  [
+   "quels ont declarés ne savoir signer de ce interpellé"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "Delachenal ch. reg. pr. curé de clugnat"
+  }
+ ],
+ "moderne": [
+  "Le ",
+  {
+   "p": "date",
+   "t": "10 juillet 1775"
+  },
+  " a été baptisé sur les fonts de cette paroisse ",
+  {
+   "p": "michel",
+   "t": "Michel"
+  },
+  ", né du jour à trois heures du matin, fils légitime de ",
+  {
+   "p": "pere",
+   "t": "François Floquet"
+  },
+  ", laboureur, et de ",
+  {
+   "p": "mere",
+   "t": "Berthe Savignat"
+  },
+  ", son épouse, demeurant au village de ",
+  {
+   "p": "vill",
+   "t": "[nom incertain]"
+  },
+  ", de cette paroisse. Le parrain a été ",
+  {
+   "p": "par",
+   "t": "Michel Talot"
+  },
+  ", la marraine ",
+  {
+   "p": "mar",
+   "t": "Louise Germain"
+  },
+  ", tante de l’enfant, qui ont déclaré ne savoir signer, de ce interpellés."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Michel est le fils de François Floquet et de Gilberte (Berthe) Savignat."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

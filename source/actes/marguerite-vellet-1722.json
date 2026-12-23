@@ -1,0 +1,424 @@
+{
+ "titre": "Baptême de Marguerite Vellet",
+ "date": "12 septembre 1722",
+ "lieu": "Vienne (Isère)",
+ "cadre": [
+  1100,
+  1075,
+  2030,
+  1400
+ ],
+ "resume": "La plus ancienne trace des Velay. Louis est vigneron à Vienne, au bord du Rhône. Sa fille Marguerite ne vit que deux jours. Son fils Claude, l’ancêtre de Cam, se marie dans la même paroisse seize ans plus tard.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Fontanier",
+   "Celui qui s’occupe des fontaines."
+  ],
+  [
+   "B.",
+   "Dans la marge : baptême."
+  ]
+ ],
+ "source": "Archives départementales de l’Isère, Vienne, paroisse Saint-Sévère, 9NUM/AC544/10, vue 123.",
+ "personne": 0,
+ "image": "images/marguerite-vellet-1722.jpg",
+ "largeur": 2212,
+ "hauteur": 1511,
+ "numeros": true,
+ "lien": "https://archivesenligne1.archives-isere.fr/ark:46517/1f093d3433b765d0b5d80050568bfe75.fiche=arko_fiche_685d3b51243e6.moteur=arko_default_68495321cfc3a",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Le douzieme de septembre mil sept cents vingt & deux",
+   "note": "Le 12 septembre 1722. Marguerite est née et baptisée le même jour.",
+   "zones": [
+    {
+     "p": [
+      [
+       1274,
+       1084
+      ],
+      [
+       1972,
+       1066
+      ],
+      [
+       1972,
+       1098
+      ],
+      [
+       1274,
+       1116
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marg",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Marguerite Vellet",
+   "note": "Marguerite. Elle meurt le 14 septembre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1580,
+       1107
+      ],
+      [
+       1847,
+       1101
+      ],
+      [
+       1847,
+       1133
+      ],
+      [
+       1580,
+       1139
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1109,
+       1139
+      ],
+      [
+       1254,
+       1136
+      ],
+      [
+       1254,
+       1168
+      ],
+      [
+       1109,
+       1171
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1126,
+       1182
+      ],
+      [
+       1218,
+       1178
+      ],
+      [
+       1218,
+       1210
+      ],
+      [
+       1126,
+       1214
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Loüis Vellet vigneron",
+   "note": "Louis Vellet. Le nom s’écrit Vellet, Vellay, Velley ou Vellein selon les curés.",
+   "zones": [
+    {
+     "p": [
+      [
+       1317,
+       1145
+      ],
+      [
+       1615,
+       1136
+      ],
+      [
+       1615,
+       1168
+      ],
+      [
+       1317,
+       1177
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "claudine",
+   "type": "doute",
+   "nom": "La mère",
+   "lu": "claudine Roche",
+   "note": "Le curé écrit « Roche ». L’acte de mariage de son fils Claude, en 1738, écrit « Coche ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1682,
+       1135
+      ],
+      [
+       1903,
+       1130
+      ],
+      [
+       1903,
+       1162
+      ],
+      [
+       1682,
+       1167
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "Jean Bapte Eymin Vigneron",
+   "note": "Jean-Baptiste Eymin, vigneron lui aussi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1338,
+       1206
+      ],
+      [
+       1733,
+       1191
+      ],
+      [
+       1733,
+       1223
+      ],
+      [
+       1338,
+       1238
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "marie [Julin ?]",
+   "note": "La fille d’un fontainier de Beauvoir. Son nom se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       1282,
+       1244
+      ],
+      [
+       1473,
+       1232
+      ],
+      [
+       1473,
+       1264
+      ],
+      [
+       1282,
+       1276
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "P. Lherbet Curé",
+   "note": "Le curé Lherbet. Il est encore là en 1745.",
+   "zones": [
+    {
+     "p": [
+      [
+       1483,
+       1327
+      ],
+      [
+       1819,
+       1315
+      ],
+      [
+       1819,
+       1347
+      ],
+      [
+       1483,
+       1359
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Le douzieme de septembre mil sept cents vingt & deux"
+   }
+  ],
+  [
+   "est née & a esté baptizée ",
+   {
+    "p": "marg",
+    "t": "Marguerite Vellet"
+   },
+   " fille legitime"
+  ],
+  [
+   "de ",
+   {
+    "p": "louis",
+    "t": "Loüis Vellet Vigneron"
+   },
+   " & de ",
+   {
+    "p": "claudine",
+    "t": "claudine Roche"
+   },
+   " ses pere"
+  ],
+  [
+   "& mere habitants dans cette parroisse, son parrain a"
+  ],
+  [
+   "esté ",
+   {
+    "p": "par",
+    "t": "Jean Bapte Eymin Vigneron"
+   },
+   ", sa marraine"
+  ],
+  [
+   {
+    "p": "mar",
+    "t": "marie [Julin ?]"
+   },
+   " fille de Jean [Julin ?] fontanier de"
+  ],
+  [
+   "Beauvoir qui n’ont signés pour ne savoir de"
+  ],
+  [
+   "ce Requis"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "P. Lherbet Curé"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 12 septembre 1722"
+  },
+  " est née et a été baptisée ",
+  {
+   "p": "marg",
+   "t": "Marguerite Vellet"
+  },
+  ", fille de ",
+  {
+   "p": "louis",
+   "t": "Louis Vellet, vigneron"
+  },
+  ", et de ",
+  {
+   "p": "claudine",
+   "t": "Claudine Roche"
+  },
+  ", qui habitent cette paroisse. Parrain : ",
+  {
+   "p": "par",
+   "t": "Jean-Baptiste Eymin, vigneron"
+  },
+  ". Marraine : ",
+  {
+   "p": "mar",
+   "t": "Marie Julin"
+  },
+  ". Ils ne savent pas signer. ",
+  {
+   "p": "cure",
+   "t": "Lherbet, curé"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Louis est à Vienne dès 1722, avec sa femme Claudine."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Le mariage de Louis et le baptême de son fils Claude n’ont pas été trouvés."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

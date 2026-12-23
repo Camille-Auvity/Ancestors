@@ -1,0 +1,635 @@
+{
+ "titre": "Naissance de Silvestre Rapinat",
+ "date": "6 février 1826",
+ "lieu": "Bétête (Creuse)",
+ "cadre": [
+  1112,
+  338,
+  2155,
+  742
+ ],
+ "resume": "Silvestre naît à Bétête, la commune voisine, où son père est colon. Il porte le prénom d’un des témoins, Silvestre Bourdaud. Son père ne le déclare que cinq jours plus tard.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Colon",
+   "Paysan qui cultive la terre d’un autre et partage la récolte avec lui."
+  ]
+ ],
+ "source": "Registre de Bétête, 4E24/7, vue 20, naissances de 1826, acte n° 6. Archives départementales de la Creuse.",
+ "personne": 4,
+ "image": "images/silvestre-1826.jpg",
+ "largeur": 2221,
+ "hauteur": 1569,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3a2d5123533/5b3a2d5133c76.fiche=arko_fiche_60818808363ab.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le jour de la déclaration",
+   "lu": "Lan Mil huit cent vingt six, le onze fevrier, a deux heures du soir",
+   "note": "Le 11 février 1826, à deux heures de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1313,
+       357
+      ],
+      [
+       2111,
+       348
+      ],
+      [
+       2111,
+       376
+      ],
+      [
+       1313,
+       385
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "francois Paret Maire",
+   "note": "François Paret, maire de Bétête.",
+   "zones": [
+    {
+     "p": [
+      [
+       1457,
+       387
+      ],
+      [
+       1696,
+       382
+      ],
+      [
+       1696,
+       410
+      ],
+      [
+       1457,
+       415
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1790,
+       704
+      ],
+      [
+       2111,
+       691
+      ],
+      [
+       2111,
+       719
+      ],
+      [
+       1790,
+       732
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bet",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Betête",
+   "note": "Bétête, dans le canton de Châtelus.",
+   "zones": [
+    {
+     "p": [
+      [
+       1284,
+       433
+      ],
+      [
+       1360,
+       430
+      ],
+      [
+       1360,
+       458
+      ],
+      [
+       1284,
+       461
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "pierre rapinat colon, agé de quarante ans",
+   "note": "Pierre Rapinat. Il a 39 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1967,
+       415
+      ],
+      [
+       2138,
+       405
+      ],
+      [
+       2138,
+       433
+      ],
+      [
+       1967,
+       443
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1216,
+       468
+      ],
+      [
+       1525,
+       447
+      ],
+      [
+       1525,
+       475
+      ],
+      [
+       1216,
+       496
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tour",
+   "type": "doute",
+   "nom": "Où vit la famille",
+   "lu": "a tourne[…]",
+   "note": "Un lieu de Bétête dont la fin du nom ne se lit pas bien.",
+   "zones": [
+    {
+     "p": [
+      [
+       1649,
+       445
+      ],
+      [
+       1781,
+       440
+      ],
+      [
+       1781,
+       468
+      ],
+      [
+       1649,
+       473
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de la naissance",
+   "lu": "né le six du present mois a quatre heures du Soir",
+   "note": "Le 6 février 1826. L’heure est surchargée, « quatre » se lit au bout de la ligne.",
+   "zones": [
+    {
+     "p": [
+      [
+       1772,
+       474
+      ],
+      [
+       2141,
+       464
+      ],
+      [
+       2141,
+       492
+      ],
+      [
+       1772,
+       502
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1213,
+       538
+      ],
+      [
+       1425,
+       525
+      ],
+      [
+       1425,
+       553
+      ],
+      [
+       1213,
+       566
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "marie guitard son Epouse",
+   "note": "Marie Guitard, épousée onze mois plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       1755,
+       504
+      ],
+      [
+       2052,
+       497
+      ],
+      [
+       2052,
+       525
+      ],
+      [
+       1755,
+       532
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silvestre",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Silvestre",
+   "note": "Silvestre Rapinat. Son nom entier est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       1720,
+       538
+      ],
+      [
+       1823,
+       535
+      ],
+      [
+       1823,
+       563
+      ],
+      [
+       1720,
+       566
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1123,
+       560
+      ],
+      [
+       1204,
+       554
+      ],
+      [
+       1204,
+       582
+      ],
+      [
+       1123,
+       588
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1119,
+       586
+      ],
+      [
+       1192,
+       582
+      ],
+      [
+       1192,
+       610
+      ],
+      [
+       1119,
+       614
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Silvestre Bourdaud proprietaire […] aux varennes",
+   "note": "Silvestre Bourdaud, propriétaire aux Varennes, à Saint-Dizier. L’enfant porte son prénom, l’acte ne dit pas pourquoi.",
+   "zones": [
+    {
+     "p": [
+      [
+       1699,
+       571
+      ],
+      [
+       2046,
+       563
+      ],
+      [
+       2046,
+       591
+      ],
+      [
+       1699,
+       599
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1331,
+       626
+      ],
+      [
+       1743,
+       603
+      ],
+      [
+       1743,
+       631
+      ],
+      [
+       1331,
+       654
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "francois larigaudrie",
+   "note": "François Larigaudrie, propriétaire au bourg de Bétête.",
+   "zones": [
+    {
+     "p": [
+      [
+       1808,
+       603
+      ],
+      [
+       2058,
+       594
+      ],
+      [
+       2058,
+       622
+      ],
+      [
+       1808,
+       631
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Lan Mil huit cent vingt six, le onze fevrier, a deux heures du soir"
+   },
+   ","
+  ],
+  [
+   "pardevant nous ",
+   {
+    "p": "maire",
+    "t": "francois Paret Maire"
+   },
+   " et officier de letat Civil de la Commune"
+  ],
+  [
+   "de ",
+   {
+    "p": "bet",
+    "t": "Betête"
+   },
+   " canton de Châtelus, departement de la Creuse, est comparu ",
+   {
+    "p": "pere",
+    "t": "pierre rapinat"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "colon, agé de quarante ans"
+   },
+   ", demeurant ",
+   {
+    "p": "tour",
+    "t": "a tourne[… ?]"
+   },
+   ", lequel nous a presenté un"
+  ],
+  [
+   "Enfant du sexe Masculin lequel il nous a dit Etre ",
+   {
+    "p": "naiss",
+    "t": "né le six du present mois a quatre"
+   }
+  ],
+  [
+   {
+    "p": "naiss",
+    "t": "heures du Soir"
+   },
+   " et Etre Son fils legitime et de ",
+   {
+    "p": "mere",
+    "t": "marie guitard son Epouse"
+   },
+   ","
+  ],
+  [
+   "auquel il a declaré vouloir donner le prenom de ",
+   {
+    "p": "silvestre",
+    "t": "Silvestre"
+   },
+   ", lesquels declaration et"
+  ],
+  [
+   "presentation ont eté faites, En présence de ",
+   {
+    "p": "t1",
+    "t": "Silvestre Bourdaud proprietaire"
+   },
+   " majeur"
+  ],
+  [
+   "demeurant ",
+   {
+    "p": "t1",
+    "t": "aux varennes commune de Saint disier"
+   },
+   ", et de ",
+   {
+    "p": "t2",
+    "t": "francois larigaudrie"
+   }
+  ],
+  [
+   "proprietaire aussy Majeur, demeurant au Bourg de Betête, tous lesquels susnommés"
+  ],
+  [
+   "ont declarés ne scavoir Signer de ce enquis."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Paret maire"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 11 février 1826, à deux heures de l’après-midi"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "François Paret, maire"
+  },
+  " de ",
+  {
+   "p": "bet",
+   "t": "Bétête"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Pierre Rapinat, colon, 40 ans"
+  },
+  ", demeurant ",
+  {
+   "p": "tour",
+   "t": "dans un lieu au nom peu lisible"
+  },
+  ", a présenté un garçon ",
+  {
+   "p": "naiss",
+   "t": "né le 6 février"
+  },
+  ", son fils légitime et celui de ",
+  {
+   "p": "mere",
+   "t": "Marie Guitard, son épouse"
+  },
+  ", nommé ",
+  {
+   "p": "silvestre",
+   "t": "Silvestre"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Silvestre Bourdaud, propriétaire aux Varennes, commune de Saint-Dizier"
+  },
+  ", et ",
+  {
+   "p": "t2",
+   "t": "François Larigaudrie"
+  },
+  ", propriétaire à Bétête. Aucun ne sait signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Silvestre est le fils de Pierre Rapinat et de Marie Guitard."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Cam",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Cam."
+}

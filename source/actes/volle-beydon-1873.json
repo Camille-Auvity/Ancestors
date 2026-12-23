@@ -1,0 +1,813 @@
+{
+ "titre": "Mariage d’André Volle et Élisa Beydon",
+ "date": "10 février 1873",
+ "lieu": "Mézilhac (Ardèche)",
+ "cadre": [
+  1500,
+  110,
+  2920,
+  1860
+ ],
+ "resume": "Les parents d’André sont là, et son père est de nouveau « tailleur d’habits ». Élisa vient aussi de Mézilhac. Sa mère est morte.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Maison commune",
+   "La mairie."
+  ],
+  [
+   "Publications",
+   "L’annonce du mariage, affichée deux dimanches de suite."
+  ]
+ ],
+ "source": "Mézilhac (Ardèche), mariages de 1873, acte n° 3. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/volle-beydon-1873.jpg",
+ "largeur": 3000,
+ "hauteur": 2122,
+ "numeros": false,
+ "lien": "",
+ "aide": "La fin de l’acte, avec les témoins et les signatures, est sur la page suivante. Elle n’est pas dans le dossier de famille.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "treize, le dix du mois de fevrier",
+   "note": "Le 10 février 1873, à quatre heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       2099,
+       240
+      ],
+      [
+       2215,
+       237
+      ],
+      [
+       2215,
+       280
+      ],
+      [
+       2099,
+       283
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2341,
+       237
+      ],
+      [
+       2399,
+       235
+      ],
+      [
+       2399,
+       278
+      ],
+      [
+       2341,
+       280
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1879,
+       289
+      ],
+      [
+       2027,
+       283
+      ],
+      [
+       2027,
+       326
+      ],
+      [
+       1879,
+       332
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jean pierre mathon maire",
+   "note": "Jean Pierre Mathon, maire.",
+   "zones": [
+    {
+     "p": [
+      [
+       2060,
+       329
+      ],
+      [
+       2623,
+       320
+      ],
+      [
+       2623,
+       363
+      ],
+      [
+       2060,
+       372
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "and",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "André volle",
+   "note": "André Volle, cultivateur.",
+   "zones": [
+    {
+     "p": [
+      [
+       1760,
+       549
+      ],
+      [
+       2006,
+       543
+      ],
+      [
+       2006,
+       586
+      ],
+      [
+       1760,
+       592
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1756,
+       590
+      ],
+      [
+       1962,
+       585
+      ],
+      [
+       1962,
+       628
+      ],
+      [
+       1756,
+       633
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1516,
+       1155
+      ],
+      [
+       1644,
+       1151
+      ],
+      [
+       1644,
+       1194
+      ],
+      [
+       1516,
+       1198
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1516,
+       1218
+      ],
+      [
+       1640,
+       1214
+      ],
+      [
+       1640,
+       1257
+      ],
+      [
+       1516,
+       1261
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "doute",
+   "nom": "Sa date de naissance",
+   "lu": "dix sept août 1848",
+   "note": "C’est la date où sa naissance a été déclarée. Il est né la veille, le 16.",
+   "zones": [
+    {
+     "p": [
+      [
+       2432,
+       578
+      ],
+      [
+       2768,
+       567
+      ],
+      [
+       2768,
+       610
+      ],
+      [
+       2432,
+       621
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "André volle, tailleur d’habits",
+   "note": "André Volle, le tailleur.",
+   "zones": [
+    {
+     "p": [
+      [
+       2143,
+       668
+      ],
+      [
+       2396,
+       661
+      ],
+      [
+       2396,
+       704
+      ],
+      [
+       2143,
+       711
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1922,
+       715
+      ],
+      [
+       2204,
+       710
+      ],
+      [
+       2204,
+       753
+      ],
+      [
+       1922,
+       758
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "victoire sanial",
+   "note": "Victoire Sanial, ménagère.",
+   "zones": [
+    {
+     "p": [
+      [
+       1800,
+       766
+      ],
+      [
+       2128,
+       760
+      ],
+      [
+       2128,
+       803
+      ],
+      [
+       1800,
+       809
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cons",
+   "type": "parent",
+   "nom": "Leur accord",
+   "lu": "ses père et mère ici presents",
+   "note": "Ils sont tous les deux présents.",
+   "zones": [
+    {
+     "p": [
+      [
+       2284,
+       836
+      ],
+      [
+       2721,
+       825
+      ],
+      [
+       2721,
+       868
+      ],
+      [
+       2284,
+       879
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1717,
+       889
+      ],
+      [
+       2193,
+       880
+      ],
+      [
+       2193,
+       923
+      ],
+      [
+       1717,
+       932
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eli",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "marie henriette eliza beydon",
+   "note": "Marie Henriette Élisa Beydon, ménagère. Les actes suivants l’appellent Élisa.",
+   "zones": [
+    {
+     "p": [
+      [
+       1834,
+       1101
+      ],
+      [
+       2496,
+       1089
+      ],
+      [
+       2496,
+       1132
+      ],
+      [
+       1834,
+       1144
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1516,
+       1299
+      ],
+      [
+       1694,
+       1288
+      ],
+      [
+       1694,
+       1331
+      ],
+      [
+       1516,
+       1342
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1508,
+       1350
+      ],
+      [
+       1733,
+       1346
+      ],
+      [
+       1733,
+       1389
+      ],
+      [
+       1508,
+       1393
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1519,
+       1404
+      ],
+      [
+       1628,
+       1400
+      ],
+      [
+       1628,
+       1443
+      ],
+      [
+       1519,
+       1447
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neli",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "dix mars 1847, à mezilhac",
+   "note": "Née le 10 mars 1847 à Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       2461,
+       1130
+      ],
+      [
+       2768,
+       1122
+      ],
+      [
+       2768,
+       1165
+      ],
+      [
+       2461,
+       1173
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1757,
+       1190
+      ],
+      [
+       1967,
+       1186
+      ],
+      [
+       1967,
+       1229
+      ],
+      [
+       1757,
+       1233
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "jean pierre beydon, cultivateur",
+   "note": "Jean Pierre Beydon, cultivateur. Il est présent.",
+   "zones": [
+    {
+     "p": [
+      [
+       2235,
+       1223
+      ],
+      [
+       2659,
+       1212
+      ],
+      [
+       2659,
+       1255
+      ],
+      [
+       2235,
+       1266
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1924,
+       1276
+      ],
+      [
+       2146,
+       1270
+      ],
+      [
+       2146,
+       1313
+      ],
+      [
+       1924,
+       1319
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "defunte hortense vallete",
+   "note": "Hortense Vallette, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       1819,
+       1316
+      ],
+      [
+       2348,
+       1303
+      ],
+      [
+       2348,
+       1346
+      ],
+      [
+       1819,
+       1359
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent soixante-",
+   {
+    "p": "date",
+    "t": "treize"
+   },
+   ", le ",
+   {
+    "p": "date",
+    "t": "dix"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "fevrier"
+   },
+   " à quatre heures du soir"
+  ],
+  [
+   "par-devant nous soussigné ",
+   {
+    "p": "maire",
+    "t": "jean pierre mathon maire"
+   },
+   " Officier de l’état civil de la commune de Mezilhac canton d’antraigues département de l’Ardèche, sont comparus publiquement et dans la maison commune :"
+  ],
+  [
+   "1° ",
+   {
+    "p": "and",
+    "t": "André volle"
+   },
+   " profession de ",
+   {
+    "p": "and",
+    "t": "cultivateur"
+   },
+   " né le ",
+   {
+    "p": "naiss",
+    "t": "dix sept août 1848"
+   },
+   " à Mezilhac domicilié à Mezilhac"
+  ],
+  [
+   "fils legitime et majeur de ",
+   {
+    "p": "pere",
+    "t": "André volle"
+   },
+   " profession de ",
+   {
+    "p": "pere",
+    "t": "tailleur d’abits"
+   },
+   " domicilié à Mezilhac"
+  ],
+  [
+   "et de ",
+   {
+    "p": "mere",
+    "t": "victoire sanial"
+   },
+   " profession de menagère domiciliée à Mezilhac"
+  ],
+  [
+   "ledit comparant ayant le consentement de ",
+   {
+    "p": "cons",
+    "t": "ses père et mère ici presents et acceptents"
+   }
+  ],
+  [
+   "2° ",
+   {
+    "p": "eli",
+    "t": "marie henriette eliza beydon"
+   },
+   " profession de menagère née le ",
+   {
+    "p": "neli",
+    "t": "dix mars 1847"
+   },
+   " à ",
+   {
+    "p": "neli",
+    "t": "Mezilhac"
+   },
+   " domiciliée à Mezilhac"
+  ],
+  [
+   "fille legitime et majeure de ",
+   {
+    "p": "pma",
+    "t": "jean pierre beydon"
+   },
+   " profession de ",
+   {
+    "p": "pma",
+    "t": "cultivateur"
+   },
+   " domicilié à Mezilhac"
+  ],
+  [
+   "et de ",
+   {
+    "p": "mma",
+    "t": "defunte hortense vallete"
+   },
+   " profession de menagère domiciliée à Mezilhac de son vivant"
+  ],
+  [
+   "ladite comparante ayant le consentement de son père ici present et acceptent"
+  ],
+  [
+   "Lesquels nous ont requis de procéder à la célébration du mariage projeté entr’eux et dont les publications ont été faites devant la principale porte de notre Maison-commune, savoir : la première, le vingt six quatrième dimenche du mois de janvier à onze heures du matin"
+  ]
+ ],
+ "signatures": [],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 10 février 1873"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Jean Pierre Mathon, maire"
+  },
+  ", se marient ",
+  {
+   "p": "and",
+   "t": "André Volle, cultivateur"
+  },
+  ", ",
+  {
+   "p": "naiss",
+   "t": "né en août 1848"
+  },
+  ", fils d’",
+  {
+   "p": "pere",
+   "t": "André Volle, tailleur d’habits"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "Victoire Sanial"
+  },
+  ", ",
+  {
+   "p": "cons",
+   "t": "tous deux présents"
+  },
+  ", et ",
+  {
+   "p": "eli",
+   "t": "Marie Henriette Élisa Beydon"
+  },
+  ", ",
+  {
+   "p": "neli",
+   "t": "née le 10 mars 1847 à Mézilhac"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "Jean Pierre Beydon, cultivateur"
+  },
+  ", et de ",
+  {
+   "p": "mma",
+   "t": "feue Hortense Vallette"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "André est le fils d’André Volle et de Victoire Sanial."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Élisa est la fille de Jean Pierre Beydon et d’Hortense Vallette."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

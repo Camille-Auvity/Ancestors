@@ -1,0 +1,788 @@
+{
+ "titre": "Mariage de Léonard Rapinat et Henriette Gouyet",
+ "date": "6 septembre 1785",
+ "lieu": "Châtelus-Malvaleix (Creuse)",
+ "cadre": [
+  385,
+  130,
+  1170,
+  740
+ ],
+ "resume": "Un seul acte, trois générations : Léonard se marie devant son père, Léonard lui aussi, et devant son grand-père Pierre. Ce Pierre est le plus ancien Rapinat connu de la lignée.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Labr",
+   "Abréviation de laboureur : un paysan qui possède son attelage."
+  ],
+  [
+   "Bans",
+   "L’annonce du mariage, faite à l’église les dimanches d’avant."
+  ],
+  [
+   "De ce enquis",
+   "Après qu’on leur a posé la question."
+  ]
+ ],
+ "source": "Registre de Châtelus-Malvaleix, 4E70/2, vue 129. Archives départementales de la Creuse.",
+ "personne": 2,
+ "image": "images/rapinat-gouyet-1785.jpg",
+ "largeur": 2221,
+ "hauteur": 1747,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3615755f021/5b361575962d0.fiche=arko_fiche_60818838b82b6.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Lan mil sept cens quatre vingt cinq Et le sixieme jour Du mois de septembre",
+   "note": "Le 6 septembre 1785. Le mot « sixieme » est surchargé.",
+   "zones": [
+    {
+     "p": [
+      [
+       398,
+       154
+      ],
+      [
+       1142,
+       131
+      ],
+      [
+       1142,
+       163
+      ],
+      [
+       398,
+       186
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       396,
+       179
+      ],
+      [
+       698,
+       167
+      ],
+      [
+       698,
+       199
+      ],
+      [
+       396,
+       211
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leonard",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "leonard Rapinat",
+   "note": "Léonard Rapinat, environ 21 ans d’après l’âge donné à sa mort en 1792.",
+   "zones": [
+    {
+     "p": [
+      [
+       958,
+       185
+      ],
+      [
+       1078,
+       180
+      ],
+      [
+       1078,
+       212
+      ],
+      [
+       958,
+       217
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       393,
+       240
+      ],
+      [
+       527,
+       233
+      ],
+      [
+       527,
+       265
+      ],
+      [
+       393,
+       272
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "leonard Rapinat labr",
+   "note": "Léonard Rapinat, laboureur. Il est présent au mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       616,
+       228
+      ],
+      [
+       951,
+       210
+      ],
+      [
+       951,
+       242
+      ],
+      [
+       616,
+       260
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "Jeanne Capton",
+   "note": "Jeanne Capton. L’année suivante, elle est la marraine de son petit-fils Pierre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1036,
+       208
+      ],
+      [
+       1129,
+       205
+      ],
+      [
+       1129,
+       237
+      ],
+      [
+       1036,
+       240
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       391,
+       268
+      ],
+      [
+       504,
+       261
+      ],
+      [
+       504,
+       293
+      ],
+      [
+       391,
+       300
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batt",
+   "type": "lieu",
+   "nom": "Où vit la famille",
+   "lu": "Village du Battheix",
+   "note": "Le Batteix, à Châtelus-Malvaleix. Les Rapinat y sont encore un siècle plus tard.",
+   "zones": [
+    {
+     "p": [
+      [
+       540,
+       260
+      ],
+      [
+       816,
+       242
+      ],
+      [
+       816,
+       274
+      ],
+      [
+       540,
+       292
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "henr",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "henriette Gouyet",
+   "note": "Henriette Gouyet. Elle vit encore en 1825, au second mariage de son fils.",
+   "zones": [
+    {
+     "p": [
+      [
+       553,
+       290
+      ],
+      [
+       824,
+       277
+      ],
+      [
+       824,
+       309
+      ],
+      [
+       553,
+       322
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "Jacques Gouyet",
+   "note": "Jacques Gouyet, présent au mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       936,
+       271
+      ],
+      [
+       1129,
+       263
+      ],
+      [
+       1129,
+       295
+      ],
+      [
+       936,
+       303
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "deffunte margueritte le Cocq",
+   "note": "Marguerite Le Cocq, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       464,
+       331
+      ],
+      [
+       927,
+       307
+      ],
+      [
+       927,
+       339
+      ],
+      [
+       464,
+       363
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jal",
+   "type": "lieu",
+   "nom": "Le village de la mariée",
+   "lu": "du Bourg de jalesche",
+   "note": "Jalesches, la commune voisine.",
+   "zones": [
+    {
+     "p": [
+      [
+       936,
+       303
+      ],
+      [
+       1127,
+       291
+      ],
+      [
+       1127,
+       323
+      ],
+      [
+       936,
+       335
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       400,
+       367
+      ],
+      [
+       533,
+       358
+      ],
+      [
+       533,
+       390
+      ],
+      [
+       400,
+       399
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gp",
+   "type": "parent",
+   "nom": "Le père et le grand-père du marié",
+   "lu": "De pierre Et de leonard Rapinat Grand pere Et pere de l’Epoux",
+   "note": "Pierre Rapinat, le grand-père, et Léonard, le père. L’ordre des mots les met dans cet ordre.",
+   "zones": [
+    {
+     "p": [
+      [
+       687,
+       545
+      ],
+      [
+       1151,
+       512
+      ],
+      [
+       1151,
+       544
+      ],
+      [
+       687,
+       577
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       411,
+       605
+      ],
+      [
+       862,
+       567
+      ],
+      [
+       862,
+       599
+      ],
+      [
+       411,
+       637
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gouy",
+   "type": "temoin",
+   "nom": "Les témoins de la mariée",
+   "lu": "de Jacques Et de Jean Gouyet pere Et oncle de l’Epouse",
+   "note": "Jacques Gouyet, son père, et Jean Gouyet, son oncle.",
+   "zones": [
+    {
+     "p": [
+      [
+       869,
+       565
+      ],
+      [
+       1158,
+       547
+      ],
+      [
+       1158,
+       579
+      ],
+      [
+       869,
+       597
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       418,
+       640
+      ],
+      [
+       958,
+       594
+      ],
+      [
+       958,
+       626
+      ],
+      [
+       418,
+       672
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Charlat curé de Chatelus",
+   "note": "Charlat, curé de Châtelus.",
+   "zones": [
+    {
+     "p": [
+      [
+       749,
+       691
+      ],
+      [
+       900,
+       680
+      ],
+      [
+       900,
+       712
+      ],
+      [
+       749,
+       723
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       951,
+       658
+      ],
+      [
+       1073,
+       654
+      ],
+      [
+       1073,
+       686
+      ],
+      [
+       951,
+       690
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       996,
+       680
+      ],
+      [
+       1131,
+       675
+      ],
+      [
+       1131,
+       707
+      ],
+      [
+       996,
+       712
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Lan mil sept cens quatre vingt cinq Et le sixieme jour"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "Du mois de septembre"
+   },
+   " après les fiancailles Et la publicaon"
+  ],
+  [
+   "Des Bans duement faittes du mariage de ",
+   {
+    "p": "leonard",
+    "t": "leonard"
+   }
+  ],
+  [
+   {
+    "p": "leonard",
+    "t": "Rapinat"
+   },
+   " fils de ",
+   {
+    "p": "pere",
+    "t": "leonard Rapinat labr"
+   },
+   " Et de ",
+   {
+    "p": "mere",
+    "t": "Jeanne"
+   }
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "Capton"
+   },
+   " du ",
+   {
+    "p": "batt",
+    "t": "Village du Battheix"
+   },
+   " En Cette parroisse d’une"
+  ],
+  [
+   "part, Et de ",
+   {
+    "p": "henr",
+    "t": "henriette Gouyet"
+   },
+   " fille de ",
+   {
+    "p": "pma",
+    "t": "Jacques Gouyet"
+   }
+  ],
+  [
+   "Et de ",
+   {
+    "p": "mma",
+    "t": "deffunte margueritte le Cocq"
+   },
+   " ",
+   {
+    "p": "jal",
+    "t": "du Bourg de"
+   }
+  ],
+  [
+   {
+    "p": "jal",
+    "t": "jalesche"
+   },
+   " dautre part, Je Curé soussigné n’ayant"
+  ],
+  [
+   "Decouvert aucun Enpechement ni opposition"
+  ],
+  [
+   "après avoir Receus le mutuel Consentement des"
+  ],
+  [
+   "parties les ay Conjoint En mariage, Et leurs ay"
+  ],
+  [
+   "Donné la Benediction nuptialle dans le st"
+  ],
+  [
+   "Sacrifice de la messe que J’ay offers pour [eux ?]."
+  ],
+  [
+   "Et Ce En presance ",
+   {
+    "p": "gp",
+    "t": "De pierre Et de leonard Rapinat"
+   }
+  ],
+  [
+   {
+    "p": "gp",
+    "t": "Grand pere Et pere de l’Epoux"
+   },
+   ", ",
+   {
+    "p": "gouy",
+    "t": "de Jacques Et de Jean"
+   }
+  ],
+  [
+   {
+    "p": "gouy",
+    "t": "Gouyet pere Et oncle de l’Epouse"
+   },
+   " Temoins qui"
+  ],
+  [
+   "avec lesdittes parties ont Declarés ne scavoir"
+  ],
+  [
+   "Signer de Ce Enquis"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "Charlat curé de Chatelus"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 6 septembre 1785"
+  },
+  ", après les fiançailles et la publication des bans, le curé a marié ",
+  {
+   "p": "leonard",
+   "t": "Léonard Rapinat"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Léonard Rapinat, laboureur"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "Jeanne Capton"
+  },
+  ", ",
+  {
+   "p": "batt",
+   "t": "du village du Batteix"
+  },
+  ", et ",
+  {
+   "p": "henr",
+   "t": "Henriette Gouyet"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "Jacques Gouyet"
+  },
+  " et de ",
+  {
+   "p": "mma",
+   "t": "feue Marguerite Le Cocq"
+  },
+  ", ",
+  {
+   "p": "jal",
+   "t": "du bourg de Jalesches"
+  },
+  ". Témoins : ",
+  {
+   "p": "gp",
+   "t": "Pierre et Léonard Rapinat, grand-père et père de l’époux"
+  },
+  ", ",
+  {
+   "p": "gouy",
+   "t": "Jacques et Jean Gouyet, père et oncle de l’épouse"
+  },
+  ". Personne ne sait signer. ",
+  {
+   "p": "cure",
+   "t": "Charlat, curé de Châtelus"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Léonard est le fils de Léonard Rapinat et de Jeanne Capton, et le petit-fils de Pierre Rapinat."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Le baptême de Léonard, vers 1764, et le mariage de ses parents ne sont pas trouvés. Pierre vit encore en 1785, sa mort n’est pas retrouvée."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Cam",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Cam."
+}

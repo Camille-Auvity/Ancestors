@@ -1,0 +1,435 @@
+{
+ "titre": "Louis et Angèle Lepreux au recensement",
+ "date": "1921",
+ "lieu": "Dizy-Magenta (Marne)",
+ "cadre": [
+  0,
+  0,
+  1424,
+  322
+ ],
+ "resume": "Louis a quitté les fermes de l’Aisne pour le chemin de fer. En 1921, il est employé de gare à la Compagnie de l’Est et vit rue de l’École maternelle, à Magenta, un quartier de cheminots près d’Épernay.",
+ "cles": {
+  "epoux": "Louis",
+  "parent": "Son épouse",
+  "lieu": "Lieux de naissance",
+  "temoin": "Son métier"
+ },
+ "mots": [
+  [
+   "F",
+   "Française ou français."
+  ],
+  [
+   "S. p.",
+   "Sans profession."
+  ]
+ ],
+ "source": "Recensement de 1921. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/recensement-lepreux-1921.jpg",
+ "largeur": 1424,
+ "hauteur": 322,
+ "numeros": false,
+ "lien": "",
+ "aide": "L’image est recadrée : l’en-tête et les deux lignes des parents. Leurs enfants suivent dans le registre, mais certains sont peut-être encore en vie, donc ils n’apparaissent pas ici.",
+ "passages": [
+  {
+   "id": "louis",
+   "type": "epoux",
+   "nom": "Le chef de famille",
+   "lu": "Lepreux Louis, 1884",
+   "note": "Louis, né en 1884.",
+   "zones": [
+    {
+     "p": [
+      [
+       344,
+       215
+      ],
+      [
+       475,
+       215
+      ],
+      [
+       475,
+       246
+      ],
+      [
+       344,
+       246
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       550,
+       214
+      ],
+      [
+       613,
+       214
+      ],
+      [
+       613,
+       245
+      ],
+      [
+       550,
+       245
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       684,
+       214
+      ],
+      [
+       748,
+       214
+      ],
+      [
+       748,
+       245
+      ],
+      [
+       684,
+       245
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lucy",
+   "type": "lieu",
+   "nom": "Où il est né",
+   "lu": "Lucy le Bocage, Aisne",
+   "note": "Lucy-le-Bocage, comme son père.",
+   "zones": [
+    {
+     "p": [
+      [
+       756,
+       214
+      ],
+      [
+       894,
+       214
+      ],
+      [
+       894,
+       245
+      ],
+      [
+       756,
+       245
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       811,
+       235
+      ],
+      [
+       866,
+       235
+      ],
+      [
+       866,
+       266
+      ],
+      [
+       811,
+       266
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "metier",
+   "type": "temoin",
+   "nom": "Son métier",
+   "lu": "Employé de gare, Cie de l’Est",
+   "note": "La Compagnie des chemins de fer de l’Est, qui avait de grands ateliers à Épernay.",
+   "zones": [
+    {
+     "p": [
+      [
+       1159,
+       203
+      ],
+      [
+       1250,
+       203
+      ],
+      [
+       1250,
+       234
+      ],
+      [
+       1159,
+       234
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1151,
+       225
+      ],
+      [
+       1242,
+       225
+      ],
+      [
+       1242,
+       256
+      ],
+      [
+       1151,
+       256
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1274,
+       209
+      ],
+      [
+       1380,
+       209
+      ],
+      [
+       1380,
+       240
+      ],
+      [
+       1274,
+       240
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angele",
+   "type": "parent",
+   "nom": "Son épouse",
+   "lu": "Lepreux Angèle, 1886",
+   "note": "Angèle Lhermitte, inscrite sous le nom de son mari.",
+   "zones": [
+    {
+     "p": [
+      [
+       344,
+       280
+      ],
+      [
+       463,
+       280
+      ],
+      [
+       463,
+       311
+      ],
+      [
+       344,
+       311
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       534,
+       279
+      ],
+      [
+       621,
+       279
+      ],
+      [
+       621,
+       310
+      ],
+      [
+       534,
+       310
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       684,
+       280
+      ],
+      [
+       744,
+       280
+      ],
+      [
+       744,
+       311
+      ],
+      [
+       684,
+       311
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vichel",
+   "type": "lieu",
+   "nom": "Où elle est née",
+   "lu": "Vichel-Nanteuil, Aisne",
+   "note": "Vichel-Nanteuil, où ils se sont mariés en 1908. Ce lieu ouvre la piste de ses parents.",
+   "zones": [
+    {
+     "p": [
+      [
+       756,
+       279
+      ],
+      [
+       894,
+       279
+      ],
+      [
+       894,
+       310
+      ],
+      [
+       756,
+       310
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       827,
+       296
+      ],
+      [
+       882,
+       296
+      ],
+      [
+       882,
+       327
+      ],
+      [
+       827,
+       327
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "louis",
+    "t": "Lepreux, Louis, 1884"
+   },
+   ", ",
+   {
+    "p": "lucy",
+    "t": "Lucy le Bocage, Aisne"
+   },
+   ", F, Chef, ",
+   {
+    "p": "metier",
+    "t": "Employé de gare, Cie de l’Est"
+   }
+  ],
+  [
+   {
+    "p": "angele",
+    "t": "Lepreux, Angèle, 1886"
+   },
+   ", ",
+   {
+    "p": "vichel",
+    "t": "Vichel-Nanteuil, Aisne"
+   },
+   ", F, Épouse, S. p."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [
+  {
+   "p": "louis",
+   "t": "Louis Lepreux, né en 1884"
+  },
+  " à ",
+  {
+   "p": "lucy",
+   "t": "Lucy-le-Bocage (Aisne)"
+  },
+  ", français, chef de ménage, ",
+  {
+   "p": "metier",
+   "t": "employé de gare à la Compagnie de l’Est"
+  },
+  ". ",
+  {
+   "p": "angele",
+   "t": "Angèle Lepreux, née en 1886"
+  },
+  " à ",
+  {
+   "p": "vichel",
+   "t": "Vichel-Nanteuil (Aisne)"
+  },
+  ", française, son épouse, sans profession."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Louis est cheminot en 1921."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Les parents d’Angèle sont inconnus. Son acte de naissance est à chercher à Vichel-Nanteuil, vers 1886."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

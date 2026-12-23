@@ -1,0 +1,844 @@
+{
+ "titre": "Décès de Gabriel Auvity",
+ "date": "4 mars 1895",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  215,
+  85,
+  2465,
+  1750
+ ],
+ "resume": "Gabriel meurt à l’Âge, chez lui, à 67 ans. Deux de ses fils vont le déclarer deux heures après. François signe, Louis ne sait pas. Victor, l’arrière-grand-père de Cam, a un an.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Heure légale",
+   "Depuis 1891, toute la France est à l’heure de Paris."
+  ],
+  [
+   "Par notre transport",
+   "Le maire s’est déplacé pour vérifier."
+  ]
+ ],
+ "source": "État civil de Préveranges, décès de 1895, acte n° 8. Archives départementales du Cher. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/gabriel-auvity-1895.jpg",
+ "largeur": 2500,
+ "hauteur": 1862,
+ "numeros": false,
+ "lien": "",
+ "aide": "L’acte commence en bas de la page de gauche et finit en haut de la page de droite.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "quatre […] Mars […] une heure du soir",
+   "note": "Le 4 mars 1895, à une heure de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       955,
+       1212
+      ],
+      [
+       1048,
+       1210
+      ],
+      [
+       1048,
+       1238
+      ],
+      [
+       955,
+       1240
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       493,
+       1248
+      ],
+      [
+       583,
+       1246
+      ],
+      [
+       583,
+       1274
+      ],
+      [
+       493,
+       1276
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       691,
+       1246
+      ],
+      [
+       931,
+       1245
+      ],
+      [
+       931,
+       1273
+      ],
+      [
+       691,
+       1274
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Jean-Maurice Morand, Chevalier du Mérite Agricole, maire",
+   "note": "Jean Maurice Morand, qui tient à son titre.",
+   "zones": [
+    {
+     "p": [
+      [
+       481,
+       1291
+      ],
+      [
+       1219,
+       1288
+      ],
+      [
+       1219,
+       1316
+      ],
+      [
+       481,
+       1319
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       487,
+       1324
+      ],
+      [
+       751,
+       1323
+      ],
+      [
+       751,
+       1351
+      ],
+      [
+       487,
+       1352
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2191,
+       597
+      ],
+      [
+       2385,
+       584
+      ],
+      [
+       2385,
+       612
+      ],
+      [
+       2191,
+       625
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Préveranges",
+   "note": "Préveranges, dans le Cher.",
+   "zones": [
+    {
+     "p": [
+      [
+       535,
+       1353
+      ],
+      [
+       712,
+       1352
+      ],
+      [
+       712,
+       1380
+      ],
+      [
+       535,
+       1381
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "parent",
+   "nom": "Premier déclarant",
+   "lu": "Auvity Louis, fils du décédé",
+   "note": "Louis Auvity, 37 ans, 38 selon sa naissance. C’est l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       709,
+       1389
+      ],
+      [
+       1165,
+       1386
+      ],
+      [
+       1165,
+       1414
+      ],
+      [
+       709,
+       1417
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2265,
+       482
+      ],
+      [
+       2380,
+       482
+      ],
+      [
+       2380,
+       510
+      ],
+      [
+       2265,
+       510
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1551,
+       493
+      ],
+      [
+       1611,
+       493
+      ],
+      [
+       1611,
+       521
+      ],
+      [
+       1551,
+       521
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "franc",
+   "type": "parent",
+   "nom": "Deuxième déclarant",
+   "lu": "Auvity François, autre fils du décédé",
+   "note": "François Auvity, 27 ans. Il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       469,
+       1497
+      ],
+      [
+       1087,
+       1493
+      ],
+      [
+       1087,
+       1521
+      ],
+      [
+       469,
+       1525
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1684,
+       537
+      ],
+      [
+       1839,
+       535
+      ],
+      [
+       1839,
+       563
+      ],
+      [
+       1684,
+       565
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gabriel",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Auvity Gabriel",
+   "note": "Gabriel Auvity, propriétaire. Son nom est aussi dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       802,
+       1597
+      ],
+      [
+       1102,
+       1594
+      ],
+      [
+       1102,
+       1622
+      ],
+      [
+       802,
+       1625
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       238,
+       1306
+      ],
+      [
+       412,
+       1296
+      ],
+      [
+       412,
+       1324
+      ],
+      [
+       238,
+       1334
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "femme",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "époux de Françoise Cotineau",
+   "note": "Françoise Cotineau, épousée quarante-quatre ans plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       1114,
+       1594
+      ],
+      [
+       1279,
+       1594
+      ],
+      [
+       1279,
+       1622
+      ],
+      [
+       1114,
+       1622
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       439,
+       1639
+      ],
+      [
+       805,
+       1636
+      ],
+      [
+       805,
+       1664
+      ],
+      [
+       439,
+       1667
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "âgé de soixante-sept ans",
+   "note": "67 ans, juste : il est né le 11 novembre 1827.",
+   "zones": [
+    {
+     "p": [
+      [
+       805,
+       1672
+      ],
+      [
+       1174,
+       1669
+      ],
+      [
+       1174,
+       1697
+      ],
+      [
+       805,
+       1700
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu Auvity Denis",
+   "note": "Denis Auvity.",
+   "zones": [
+    {
+     "p": [
+      [
+       2011,
+       169
+      ],
+      [
+       2356,
+       169
+      ],
+      [
+       2356,
+       197
+      ],
+      [
+       2011,
+       197
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "feue Amichaud Françoise",
+   "note": "Françoise Amichaut.",
+   "zones": [
+    {
+     "p": [
+      [
+       1585,
+       268
+      ],
+      [
+       2042,
+       271
+      ],
+      [
+       2042,
+       299
+      ],
+      [
+       1585,
+       296
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lage",
+   "type": "lieu",
+   "nom": "Où il meurt",
+   "lu": "à l’âge de cette commune",
+   "note": "L’Âge, à Préveranges, le hameau où Victor est né.",
+   "zones": [
+    {
+     "p": [
+      [
+       1682,
+       373
+      ],
+      [
+       2074,
+       376
+      ],
+      [
+       2074,
+       404
+      ],
+      [
+       1682,
+       401
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "le quatre […] Mars […] onze heures du matin",
+   "note": "Le 4 mars 1895, à onze heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       2087,
+       378
+      ],
+      [
+       2223,
+       378
+      ],
+      [
+       2223,
+       406
+      ],
+      [
+       2087,
+       406
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1585,
+       404
+      ],
+      [
+       1676,
+       402
+      ],
+      [
+       1676,
+       430
+      ],
+      [
+       1585,
+       432
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2147,
+       412
+      ],
+      [
+       2204,
+       411
+      ],
+      [
+       2204,
+       439
+      ],
+      [
+       2147,
+       440
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2327,
+       418
+      ],
+      [
+       2427,
+       417
+      ],
+      [
+       2427,
+       445
+      ],
+      [
+       2327,
+       446
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quatre vingt-quinze, le ",
+   {
+    "p": "date",
+    "t": "quatre"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "Mars"
+   },
+   " à ",
+   {
+    "p": "date",
+    "t": "une heure du soir"
+   },
+   " (heure légale) pardevant Nous ",
+   {
+    "p": "maire",
+    "t": "Jean-Maurice Morand, Chevalier du Mérite Agricole, maire"
+   },
+   ", Officier de l’Etat Civil de la commune de ",
+   {
+    "p": "prev",
+    "t": "Préveranges"
+   },
+   " canton de Châteaumeillant département du Cher, sont comparus : ",
+   {
+    "p": "louis",
+    "t": "Auvity Louis, fils du décédé"
+   },
+   " âgé de trente-sept ans, profession de Cultivateur demeurant à Préveranges département du Cher et ",
+   {
+    "p": "franc",
+    "t": "Auvity François, autre fils du décédé"
+   },
+   " âgé de vingt-sept ans, profession de cultivateur demeurant à Préveranges département du Cher"
+  ],
+  [
+   "lesquels nous ont déclaré que ",
+   {
+    "p": "gabriel",
+    "t": "Auvity Gabriel"
+   },
+   ", ",
+   {
+    "p": "femme",
+    "t": "époux de Françoise Cotineau"
+   },
+   ", ",
+   {
+    "p": "age",
+    "t": "âgé de soixante-sept ans"
+   },
+   ", profession de propriétaire demeurant à Préveranges"
+  ],
+  [
+   "département du Cher né à Préveranges département du Cher fils de ",
+   {
+    "p": "pere",
+    "t": "feu Auvity Denis"
+   },
+   ", en son vivant profession de cultivateur demeurant à Saint-Palais département de l’Allier et de ",
+   {
+    "p": "mere",
+    "t": "feue Amichaud Françoise"
+   },
+   " en son vivant profession de cultivatrice demeurant à Saint-Palais département de l’Allier"
+  ],
+  [
+   "est décédé ",
+   {
+    "p": "lage",
+    "t": "à l’âge de cette commune"
+   },
+   ", ",
+   {
+    "p": "mort",
+    "t": "le quatre"
+   },
+   " du mois de ",
+   {
+    "p": "mort",
+    "t": "Mars"
+   },
+   " mil huit cent quatre vingt-quinze, à ",
+   {
+    "p": "mort",
+    "t": "onze"
+   },
+   " heures du ",
+   {
+    "p": "mort",
+    "t": "matin"
+   }
+  ],
+  [
+   "Duquel décès nous nous sommes assuré par notre transport ; et lesdits déclarants ont signé avec nous le présent acte, après lecture, Sauf ",
+   {
+    "p": "louis",
+    "t": "Auvity Louis"
+   },
+   " qui a dit ne savoir."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "franc",
+   "t": "Auvity"
+  },
+  " — Le Maire, ",
+  {
+   "p": "maire",
+   "t": "J. M. Morand"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 4 mars 1895, à une heure de l’après-midi"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Jean Maurice Morand"
+  },
+  ", maire de ",
+  {
+   "p": "prev",
+   "t": "Préveranges"
+  },
+  ", ",
+  {
+   "p": "louis",
+   "t": "Louis Auvity"
+  },
+  " et ",
+  {
+   "p": "franc",
+   "t": "François Auvity"
+  },
+  ", fils du défunt, ont déclaré que ",
+  {
+   "p": "gabriel",
+   "t": "Gabriel Auvity"
+  },
+  ", ",
+  {
+   "p": "femme",
+   "t": "époux de Françoise Cotineau"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "67 ans"
+  },
+  ", propriétaire, fils de ",
+  {
+   "p": "pere",
+   "t": "feu Denis Auvity"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "feue Françoise Amichaut"
+  },
+  ", est mort ",
+  {
+   "p": "lage",
+   "t": "à l’Âge"
+  },
+  " ",
+  {
+   "p": "mort",
+   "t": "le jour même à onze heures du matin"
+  },
+  ". François signe, Louis ne sait pas."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Gabriel est le fils de Denis Auvity et de Françoise Amichaut, et le père de Louis."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

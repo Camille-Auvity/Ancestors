@@ -1,0 +1,1022 @@
+{
+ "titre": "Mariage de Victor Auvity et Ernestine Floquet",
+ "date": "27 avril 1920",
+ "lieu": "Châtelus-Malvaleix (Creuse)",
+ "cadre": [
+  125,
+  105,
+  1265,
+  1770
+ ],
+ "resume": "Les familles Auvity et Floquet se rejoignent. Victor et Ernestine sont nés tous les deux un 22 septembre, à sept ans d’écart. Un témoin, Paul Auvity, est encore soldat. Les mariés signent, ce que les parents de Victor ne savent pas faire.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Domicilié depuis moins de six mois",
+   "La loi demandait alors d’annoncer aussi le mariage au domicile précédent."
+  ]
+ ],
+ "source": "État civil de Châtelus-Malvaleix, mariages de 1920, acte n° 10. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 6,
+ "image": "images/auvity-floquet-1920.jpg",
+ "largeur": 2500,
+ "hauteur": 1804,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Vingt Sept Avril mil neuf cent vingt. quinze heures quarante",
+   "note": "Le 27 avril 1920, à 15 h 40.",
+   "zones": [
+    {
+     "p": [
+      [
+       528,
+       130
+      ],
+      [
+       772,
+       128
+      ],
+      [
+       772,
+       158
+      ],
+      [
+       528,
+       160
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       880,
+       119
+      ],
+      [
+       1254,
+       119
+      ],
+      [
+       1254,
+       149
+      ],
+      [
+       880,
+       149
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "victor",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Victor Marius Auvity, Cultivateur",
+   "note": "Victor Auvity, 26 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       633,
+       247
+      ],
+      [
+       1077,
+       246
+      ],
+      [
+       1077,
+       276
+      ],
+      [
+       633,
+       277
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       144,
+       293
+      ],
+      [
+       306,
+       290
+      ],
+      [
+       306,
+       320
+      ],
+      [
+       144,
+       323
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       138,
+       331
+      ],
+      [
+       328,
+       329
+      ],
+      [
+       328,
+       359
+      ],
+      [
+       138,
+       361
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       498,
+       1616
+      ],
+      [
+       675,
+       1617
+      ],
+      [
+       675,
+       1647
+      ],
+      [
+       498,
+       1646
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nvi",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né à l’âge Commune de Préveranges (Cher) le Vingt deux Septembre Mil huit cent quatre Vingt treize",
+   "note": "Le 22 septembre 1893, comme dans son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       1096,
+       248
+      ],
+      [
+       1238,
+       247
+      ],
+      [
+       1238,
+       277
+      ],
+      [
+       1096,
+       278
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       471,
+       286
+      ],
+      [
+       1245,
+       284
+      ],
+      [
+       1245,
+       314
+      ],
+      [
+       471,
+       316
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       468,
+       324
+      ],
+      [
+       804,
+       323
+      ],
+      [
+       804,
+       353
+      ],
+      [
+       468,
+       354
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dom",
+   "type": "lieu",
+   "nom": "Où il vit",
+   "lu": "à Pommeroux, Commune de Genouillac, et avant au Mas Commune de Saint Dizier les Domaines",
+   "note": "Pommeroux, à Genouillac, dans la Creuse. Les parents de Victor ont donc quitté le Cher avec lui.",
+   "zones": [
+    {
+     "p": [
+      [
+       614,
+       359
+      ],
+      [
+       1248,
+       357
+      ],
+      [
+       1248,
+       387
+      ],
+      [
+       614,
+       389
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       464,
+       395
+      ],
+      [
+       934,
+       393
+      ],
+      [
+       934,
+       423
+      ],
+      [
+       464,
+       425
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Louis Auvity Cultivateur",
+   "note": "Louis Auvity, présent. Il ne sait pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1064,
+       394
+      ],
+      [
+       1235,
+       392
+      ],
+      [
+       1235,
+       422
+      ],
+      [
+       1064,
+       424
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       464,
+       428
+      ],
+      [
+       598,
+       427
+      ],
+      [
+       598,
+       457
+      ],
+      [
+       464,
+       458
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Catherine Dagois",
+   "note": "Catherine Dagois, présente. Elle ne sait pas signer non plus.",
+   "zones": [
+    {
+     "p": [
+      [
+       677,
+       428
+      ],
+      [
+       883,
+       427
+      ],
+      [
+       883,
+       457
+      ],
+      [
+       677,
+       458
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ern",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Angèle Ernestine Floquet",
+   "note": "Angèle Ernestine Floquet, 19 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       525,
+       544
+      ],
+      [
+       874,
+       541
+      ],
+      [
+       874,
+       571
+      ],
+      [
+       525,
+       574
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       166,
+       398
+      ],
+      [
+       338,
+       394
+      ],
+      [
+       338,
+       424
+      ],
+      [
+       166,
+       428
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       157,
+       435
+      ],
+      [
+       367,
+       432
+      ],
+      [
+       367,
+       462
+      ],
+      [
+       157,
+       465
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       654,
+       1693
+      ],
+      [
+       1033,
+       1697
+      ],
+      [
+       1033,
+       1727
+      ],
+      [
+       654,
+       1723
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ner",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "née à Villeveix Commune de la Cellette, le Vingt deux Septembre Mil Neuf Cent",
+   "note": "Le 22 septembre 1900, à La Cellette. Son acte est dans la partie Floquet.",
+   "zones": [
+    {
+     "p": [
+      [
+       1083,
+       543
+      ],
+      [
+       1251,
+       541
+      ],
+      [
+       1251,
+       571
+      ],
+      [
+       1083,
+       573
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       471,
+       583
+      ],
+      [
+       1254,
+       576
+      ],
+      [
+       1254,
+       606
+      ],
+      [
+       471,
+       613
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfl",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "Pierre Floquet Cultivateur",
+   "note": "Pierre Floquet, présent. Il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       585,
+       654
+      ],
+      [
+       937,
+       653
+      ],
+      [
+       937,
+       683
+      ],
+      [
+       585,
+       684
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mfl",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "Zélie Joffroy",
+   "note": "Marie Zélie Geoffroy. L’acte écrit « Joffroy », mais elle signe « Geoffroy ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1026,
+       652
+      ],
+      [
+       1200,
+       650
+      ],
+      [
+       1200,
+       680
+      ],
+      [
+       1026,
+       682
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       904,
+       1643
+      ],
+      [
+       1026,
+       1642
+      ],
+      [
+       1026,
+       1672
+      ],
+      [
+       904,
+       1673
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cher",
+   "type": "lieu",
+   "nom": "Où vivent les Floquet",
+   "lu": "à Chereix Commune de Chatelus Malvaleix",
+   "note": "Chéreix, à Châtelus-Malvaleix.",
+   "zones": [
+    {
+     "p": [
+      [
+       791,
+       621
+      ],
+      [
+       1257,
+       615
+      ],
+      [
+       1257,
+       645
+      ],
+      [
+       791,
+       651
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contrat",
+   "type": "lieu",
+   "nom": "Le contrat",
+   "lu": "qu’il n’a pas été fait de Contrat de mariage",
+   "note": "Pas de contrat devant notaire.",
+   "zones": [
+    {
+     "p": [
+      [
+       480,
+       885
+      ],
+      [
+       1134,
+       881
+      ],
+      [
+       1134,
+       911
+      ],
+      [
+       480,
+       915
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paul",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Paul Auvity, soldat au 78eme Régiment d’Infanterie à Guéret",
+   "note": "Sans doute Paul, le petit frère de Victor, né en 1898. Il a été fait prisonnier en juillet 1918 et il est rentré en janvier 1919. L’acte ne dit pas la parenté.",
+   "zones": [
+    {
+     "p": [
+      [
+       725,
+       1267
+      ],
+      [
+       1242,
+       1261
+      ],
+      [
+       1242,
+       1291
+      ],
+      [
+       725,
+       1297
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       477,
+       1303
+      ],
+      [
+       763,
+       1302
+      ],
+      [
+       763,
+       1332
+      ],
+      [
+       477,
+       1333
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gab",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Gabriel Floquet, Cultivateur à Villeveix",
+   "note": "Gabriel Floquet, de La Cellette. L’acte ne dit pas sa parenté.",
+   "zones": [
+    {
+     "p": [
+      [
+       799,
+       1298
+      ],
+      [
+       1222,
+       1296
+      ],
+      [
+       1222,
+       1326
+      ],
+      [
+       799,
+       1328
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       495,
+       1335
+      ],
+      [
+       609,
+       1334
+      ],
+      [
+       609,
+       1364
+      ],
+      [
+       495,
+       1365
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Jean Petit maire de Chatelus Malvaleix",
+   "note": "Jean Petit. Il ne s’est pas nommé en haut de l’acte et se rattrape en bas.",
+   "zones": [
+    {
+     "p": [
+      [
+       840,
+       1559
+      ],
+      [
+       1247,
+       1556
+      ],
+      [
+       1247,
+       1586
+      ],
+      [
+       840,
+       1589
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1058,
+       1707
+      ],
+      [
+       1158,
+       1693
+      ],
+      [
+       1158,
+       1723
+      ],
+      [
+       1058,
+       1737
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Le ",
+   {
+    "p": "date",
+    "t": "Vingt Sept Avril mil neuf cent vingt. quinze heures quarante"
+   },
+   ", devant Nous ont comparu publiquement en la maison commune : ",
+   {
+    "p": "victor",
+    "t": "Victor Marius Auvity, Cultivateur"
+   },
+   ", ",
+   {
+    "p": "nvi",
+    "t": "né à l’âge Commune de Préveranges (Cher) le Vingt deux Septembre Mil huit cent quatre Vingt treize"
+   },
+   ", Vingt Six ans, domicilié depuis moins de Six mois ",
+   {
+    "p": "dom",
+    "t": "à Pommeroux, Commune de Genouillac, et avant au Mas Commune de Saint Dizier les Domaines"
+   },
+   ", fils de ",
+   {
+    "p": "pere",
+    "t": "Louis Auvity Cultivateur"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "Catherine Dagois"
+   },
+   ", son épouse, Cultivatrice domiciliés à Pommeroux, Commune de Genouillac, présents et Consentants d’une part."
+  ],
+  [
+   "Et ",
+   {
+    "p": "ern",
+    "t": "Angèle Ernestine Floquet"
+   },
+   ", sans profession, ",
+   {
+    "p": "ner",
+    "t": "née à Villeveix Commune de la Cellette, le Vingt deux Septembre Mil Neuf Cent"
+   },
+   " dix Neuf ans, domiciliée ",
+   {
+    "p": "cher",
+    "t": "à Chereix Commune de Chatelus Malvaleix"
+   },
+   " fille de ",
+   {
+    "p": "pfl",
+    "t": "Pierre Floquet Cultivateur"
+   },
+   " et de ",
+   {
+    "p": "mfl",
+    "t": "Zélie Joffroy"
+   },
+   ", son épouse, Cultivatrice, domiciliés au dit lieu de Chereix en Cette Commune, présents et Consentants D’autre part"
+  ],
+  [
+   "Aucune opposition n’existant"
+  ],
+  [
+   "Les futurs époux, le père et la mère de l’épouse déclarent ",
+   {
+    "p": "contrat",
+    "t": "qu’il n’a pas été fait de Contrat de mariage"
+   },
+   " (…)"
+  ],
+  [
+   "en présence de ",
+   {
+    "p": "paul",
+    "t": "Paul Auvity, soldat au 78eme Régiment d’Infanterie à Guéret"
+   },
+   ", ",
+   {
+    "p": "gab",
+    "t": "Gabriel Floquet, Cultivateur à Villeveix"
+   },
+   " Commune de La Cellette, témoins majeurs qui Lecture faite, ont signé avec les époux, le père et la mère de l’épouse et nous ",
+   {
+    "p": "maire",
+    "t": "Jean Petit maire de Chatelus Malvaleix"
+   },
+   " Le père & la mère de l’époux ont dit ne savoir signer"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "victor",
+   "t": "Auvity Victor"
+  },
+  " — Floquet — ",
+  {
+   "p": "mfl",
+   "t": "Geoffroy"
+  },
+  " — Auvity — Floquet — ",
+  {
+   "p": "ern",
+   "t": "Angèle Ernestine Floquet"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Petit"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 27 avril 1920, à 15 h 40"
+  },
+  ", à Châtelus-Malvaleix, ont comparu ",
+  {
+   "p": "victor",
+   "t": "Victor Marius Auvity, cultivateur"
+  },
+  ", ",
+  {
+   "p": "nvi",
+   "t": "né à Préveranges le 22 septembre 1893"
+  },
+  ", demeurant ",
+  {
+   "p": "dom",
+   "t": "à Pommeroux, commune de Genouillac"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Louis Auvity"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Catherine Dagois"
+  },
+  ", et ",
+  {
+   "p": "ern",
+   "t": "Angèle Ernestine Floquet"
+  },
+  ", ",
+  {
+   "p": "ner",
+   "t": "née à La Cellette le 22 septembre 1900"
+  },
+  ", demeurant ",
+  {
+   "p": "cher",
+   "t": "à Chéreix"
+  },
+  ", fille de ",
+  {
+   "p": "pfl",
+   "t": "Pierre Floquet, cultivateur"
+  },
+  ", et de ",
+  {
+   "p": "mfl",
+   "t": "Zélie Geoffroy"
+  },
+  ". ",
+  {
+   "p": "contrat",
+   "t": "Il n’y a pas de contrat."
+  },
+  " Témoins : ",
+  {
+   "p": "paul",
+   "t": "Paul Auvity, soldat à Guéret"
+  },
+  ", et ",
+  {
+   "p": "gab",
+   "t": "Gabriel Floquet, cultivateur"
+  },
+  ". Devant ",
+  {
+   "p": "maire",
+   "t": "Jean Petit, maire"
+  },
+  ". Les parents de l’époux ne savent pas signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Victor est le fils de Louis Auvity et de Catherine Dagois : sa naissance est la même que dans l’acte de 1893."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Ernestine est la fille de Pierre Floquet et de Zélie Geoffroy."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

@@ -1,0 +1,844 @@
+{
+ "titre": "Naissance d’Auguste Velay",
+ "date": "21 février 1898",
+ "lieu": "Veynes (Hautes-Alpes)",
+ "cadre": [
+  30,
+  20,
+  1180,
+  760
+ ],
+ "resume": "Auguste naît à Veynes, où son père répare les machines du chemin de fer. Un chef de train est témoin. Il deviendra lui-même mécanicien au PLM. Son décès, en 1970, est noté dans la marge.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "PLM",
+   "La compagnie de chemin de fer Paris-Lyon-Méditerranée, avant la SNCF."
+  ],
+  [
+   "Mention marginale",
+   "Une note ajoutée plus tard à côté de l’acte."
+  ]
+ ],
+ "source": "Veynes (Hautes-Alpes), naissances de 1898, acte n° 14. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 7,
+ "image": "images/auguste-velay-1898.jpg",
+ "largeur": 1184,
+ "hauteur": 777,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "dix-huit et le vingt et un du mois de février",
+   "note": "Le 21 février 1898, à deux heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       746,
+       72
+      ],
+      [
+       1114,
+       74
+      ],
+      [
+       1114,
+       103
+      ],
+      [
+       746,
+       101
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       314,
+       95
+      ],
+      [
+       509,
+       99
+      ],
+      [
+       509,
+       128
+      ],
+      [
+       314,
+       124
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Auguste Court, Maire",
+   "note": "Auguste Court, maire de Veynes.",
+   "zones": [
+    {
+     "p": [
+      [
+       1008,
+       106
+      ],
+      [
+       1120,
+       106
+      ],
+      [
+       1120,
+       135
+      ],
+      [
+       1008,
+       135
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       314,
+       131
+      ],
+      [
+       467,
+       131
+      ],
+      [
+       467,
+       160
+      ],
+      [
+       314,
+       160
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       757,
+       689
+      ],
+      [
+       945,
+       684
+      ],
+      [
+       945,
+       713
+      ],
+      [
+       757,
+       718
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vey",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Veynes",
+   "note": "Veynes, un nœud du chemin de fer dans les Hautes-Alpes.",
+   "zones": [
+    {
+     "p": [
+      [
+       1062,
+       143
+      ],
+      [
+       1139,
+       144
+      ],
+      [
+       1139,
+       173
+      ],
+      [
+       1062,
+       172
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Jules Louis Velay, vingt-huit ans, ajusteur mécanicien",
+   "note": "Jules, 28 ans. Il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       307,
+       194
+      ],
+      [
+       547,
+       194
+      ],
+      [
+       547,
+       223
+      ],
+      [
+       307,
+       223
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       614,
+       195
+      ],
+      [
+       1082,
+       200
+      ],
+      [
+       1082,
+       229
+      ],
+      [
+       614,
+       224
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       377,
+       643
+      ],
+      [
+       477,
+       638
+      ],
+      [
+       477,
+       667
+      ],
+      [
+       377,
+       672
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "L’heure",
+   "lu": "ce jourd’hui à quatre heures du matin",
+   "note": "Né le jour même, dans la maison d’un certain Louis Colomb.",
+   "zones": [
+    {
+     "p": [
+      [
+       608,
+       259
+      ],
+      [
+       1149,
+       278
+      ],
+      [
+       1149,
+       307
+      ],
+      [
+       608,
+       288
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mai",
+   "type": "lieu",
+   "nom": "La maison",
+   "lu": "la maison de Louis Colomb",
+   "note": "La famille loge sans doute chez lui.",
+   "zones": [
+    {
+     "p": [
+      [
+       362,
+       290
+      ],
+      [
+       762,
+       298
+      ],
+      [
+       762,
+       327
+      ],
+      [
+       362,
+       319
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Marie Joséphine Pourchy",
+   "note": "Marie Joséphine Pourchy, 22 ans, couturière.",
+   "zones": [
+    {
+     "p": [
+      [
+       397,
+       323
+      ],
+      [
+       739,
+       326
+      ],
+      [
+       739,
+       355
+      ],
+      [
+       397,
+       352
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aug",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Auguste Claude Antoine",
+   "note": "Auguste, l’arrière-grand-père de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       112,
+       96
+      ],
+      [
+       198,
+       96
+      ],
+      [
+       198,
+       125
+      ],
+      [
+       112,
+       125
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       54,
+       133
+      ],
+      [
+       275,
+       133
+      ],
+      [
+       275,
+       162
+      ],
+      [
+       54,
+       162
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       106,
+       162
+      ],
+      [
+       230,
+       160
+      ],
+      [
+       230,
+       189
+      ],
+      [
+       106,
+       191
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       729,
+       399
+      ],
+      [
+       1085,
+       413
+      ],
+      [
+       1085,
+       442
+      ],
+      [
+       729,
+       428
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "François Roux, Adrien Illi",
+   "note": "Un chef de train de 54 ans et un propriétaire de 24 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       306,
+       454
+      ],
+      [
+       492,
+       457
+      ],
+      [
+       492,
+       486
+      ],
+      [
+       306,
+       483
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       306,
+       484
+      ],
+      [
+       492,
+       487
+      ],
+      [
+       492,
+       516
+      ],
+      [
+       306,
+       513
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       553,
+       638
+      ],
+      [
+       777,
+       618
+      ],
+      [
+       777,
+       647
+      ],
+      [
+       553,
+       667
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       431,
+       693
+      ],
+      [
+       563,
+       690
+      ],
+      [
+       563,
+       719
+      ],
+      [
+       431,
+       722
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marge",
+   "type": "lieu",
+   "nom": "La mention dans la marge",
+   "lu": "Décédé à Portes les Valence (Drôme) le 27 décembre 1970",
+   "note": "Auguste est mort à Portes-lès-Valence, une ville de cheminots, à 72 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       77,
+       232
+      ],
+      [
+       211,
+       230
+      ],
+      [
+       211,
+       259
+      ],
+      [
+       77,
+       261
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       61,
+       274
+      ],
+      [
+       269,
+       280
+      ],
+      [
+       269,
+       309
+      ],
+      [
+       61,
+       303
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       54,
+       316
+      ],
+      [
+       243,
+       317
+      ],
+      [
+       243,
+       346
+      ],
+      [
+       54,
+       345
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       51,
+       353
+      ],
+      [
+       253,
+       353
+      ],
+      [
+       253,
+       382
+      ],
+      [
+       51,
+       382
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quatre-vingt-",
+   {
+    "p": "date",
+    "t": "dix-huit et le vingt et un du"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "mois de février"
+   },
+   ", à deux heures du soir pardevant nous ",
+   {
+    "p": "maire",
+    "t": "Auguste"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Court, Maire"
+   },
+   " et officier de l’Etat-civil de la Commune de ",
+   {
+    "p": "vey",
+    "t": "Veynes"
+   },
+   ","
+  ],
+  [
+   "chef-lieu de canton, département des Hautes-Alpes, est comparu"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "Jules Louis Velay"
+   },
+   " âgé ",
+   {
+    "p": "pere",
+    "t": "de vingt-huit ans ajusteur mécanicien"
+   },
+   " domicilié"
+  ],
+  [
+   "à Veynes, lequel nous a présenté un enfant du sexe masculin qu’il"
+  ],
+  [
+   "nous a déclaré être né ",
+   {
+    "p": "naiss",
+    "t": "ce jourd’hui à quatre heures du matin"
+   }
+  ],
+  [
+   "dans ",
+   {
+    "p": "mai",
+    "t": "la maison de Louis Colomb"
+   },
+   " située à Veynes, de lui déclarant"
+  ],
+  [
+   "et de ",
+   {
+    "p": "mere",
+    "t": "Marie Joséphine Pourchy"
+   },
+   " âgée de vingt-deux ans, couturière"
+  ],
+  [
+   "domiciliée à Veynes, son épouse. Auquel enfant il a déclaré"
+  ],
+  [
+   "vouloir donner les prénoms de ",
+   {
+    "p": "aug",
+    "t": "Auguste Claude Antoine"
+   },
+   "."
+  ],
+  [
+   "Les dites déclaration et présentation faites en présence des sieurs"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "François Roux"
+   },
+   " âgé de cinquante-quatre ans chef de train et"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Adrien Illi"
+   },
+   " âgé de vingt-quatre ans propriétaire tous les deux"
+  ],
+  [
+   "domiciliés à Veynes. Et ont le déclarant et les témoins signé"
+  ],
+  [
+   "avec nous le présent acte de naissance après lecture à"
+  ],
+  [
+   "eux faite."
+  ],
+  [
+   "Dans la marge : ",
+   {
+    "p": "marge",
+    "t": "Décédé à Portes les Valence (Drôme) le 27 décembre 1970"
+   }
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "pere",
+   "t": "Velay"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Roux"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "A. Illi"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "A. Court"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 21 février 1898"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Auguste Court"
+  },
+  ", maire de ",
+  {
+   "p": "vey",
+   "t": "Veynes"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Jules Louis Velay, 28 ans, ajusteur mécanicien"
+  },
+  ", présente un garçon ",
+  {
+   "p": "naiss",
+   "t": "né le matin même à quatre heures"
+  },
+  ", dans ",
+  {
+   "p": "mai",
+   "t": "la maison de Louis Colomb"
+  },
+  ", de lui et de ",
+  {
+   "p": "mere",
+   "t": "Marie Joséphine Pourchy, 22 ans, couturière"
+  },
+  ". Il l’appelle ",
+  {
+   "p": "aug",
+   "t": "Auguste Claude Antoine"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "François Roux, chef de train, et Adrien Illi"
+  },
+  ". ",
+  {
+   "p": "marge",
+   "t": "Dans la marge : mort à Portes-lès-Valence le 27 décembre 1970."
+  }
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Auguste est le fils de Jules Velay et de Marie Joséphine Pourchy."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Son mariage avec Élise Volle, et le lien avec la génération suivante, viennent des informations de la famille. Les actes ne sont pas encore dans le dossier."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

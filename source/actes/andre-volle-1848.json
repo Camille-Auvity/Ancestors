@@ -1,0 +1,720 @@
+{
+ "titre": "Naissance d’André Volle",
+ "date": "16 août 1848",
+ "lieu": "Mézilhac (Ardèche)",
+ "cadre": [
+  1478,
+  335,
+  2790,
+  2040
+ ],
+ "resume": "Un fils qui porte le prénom de son père. André père a 41 ans, et le maire le dit maintenant cultivateur. Il ne sait pas signer.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Chef-lieu",
+   "Le village principal de la commune, par opposition aux mas et hameaux."
+  ]
+ ],
+ "source": "Mézilhac (Ardèche), naissances de 1848, acte n° 30. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/andre-volle-1848.jpg",
+ "largeur": 2956,
+ "hauteur": 2075,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "quarante huit, le dix sept du mois d’août",
+   "note": "Le 17 août 1848, à huit heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       2190,
+       519
+      ],
+      [
+       2282,
+       509
+      ],
+      [
+       2282,
+       547
+      ],
+      [
+       2190,
+       557
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2464,
+       519
+      ],
+      [
+       2674,
+       507
+      ],
+      [
+       2674,
+       545
+      ],
+      [
+       2464,
+       557
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1859,
+       562
+      ],
+      [
+       1962,
+       559
+      ],
+      [
+       1962,
+       597
+      ],
+      [
+       1859,
+       600
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jean pierre beydon maire",
+   "note": "Jean Pierre Beydon, maire, avec une très grande signature. En 1873, l’enfant épousera la fille d’un Jean Pierre Beydon. Rien ne prouve que ce soit le même homme.",
+   "zones": [
+    {
+     "p": [
+      [
+       1980,
+       605
+      ],
+      [
+       2403,
+       598
+      ],
+      [
+       2403,
+       636
+      ],
+      [
+       1980,
+       643
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1759,
+       644
+      ],
+      [
+       1884,
+       640
+      ],
+      [
+       1884,
+       678
+      ],
+      [
+       1759,
+       682
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1976,
+       1745
+      ],
+      [
+       2368,
+       1745
+      ],
+      [
+       2368,
+       1915
+      ],
+      [
+       1976,
+       1915
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "André volle, quarante un ans, cultivateur",
+   "note": "André Volle. L’acte lui donne 41 ans ; d’après son mariage, il en aurait environ 40.",
+   "zones": [
+    {
+     "p": [
+      [
+       1727,
+       769
+      ],
+      [
+       2019,
+       758
+      ],
+      [
+       2019,
+       796
+      ],
+      [
+       1727,
+       807
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1802,
+       813
+      ],
+      [
+       2033,
+       806
+      ],
+      [
+       2033,
+       844
+      ],
+      [
+       1802,
+       851
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2364,
+       801
+      ],
+      [
+       2645,
+       786
+      ],
+      [
+       2645,
+       824
+      ],
+      [
+       2364,
+       839
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chef",
+   "type": "lieu",
+   "nom": "Où ils vivent",
+   "lu": "au chef lieu de Mezilhac",
+   "note": "Au chef-lieu, c’est-à-dire au village même.",
+   "zones": [
+    {
+     "p": [
+      [
+       1873,
+       854
+      ],
+      [
+       2368,
+       841
+      ],
+      [
+       2368,
+       879
+      ],
+      [
+       1873,
+       892
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "le jour precedent à trois heure du matin",
+   "note": "Le 16 août 1848, à trois heures du matin. En 1873, l’acte de mariage dira le 17 par erreur.",
+   "zones": [
+    {
+     "p": [
+      [
+       1873,
+       932
+      ],
+      [
+       2168,
+       922
+      ],
+      [
+       2168,
+       960
+      ],
+      [
+       1873,
+       970
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2300,
+       930
+      ],
+      [
+       2371,
+       928
+      ],
+      [
+       2371,
+       966
+      ],
+      [
+       2300,
+       968
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2595,
+       930
+      ],
+      [
+       2759,
+       927
+      ],
+      [
+       2759,
+       965
+      ],
+      [
+       2595,
+       968
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1738,
+       982
+      ],
+      [
+       1933,
+       976
+      ],
+      [
+       1933,
+       1014
+      ],
+      [
+       1738,
+       1020
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "victoire sagnial",
+   "note": "Victoire Sanial, 36 ans, ménagère. Son nom est écrit « Sagnial ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1830,
+       1101
+      ],
+      [
+       2225,
+       1093
+      ],
+      [
+       2225,
+       1131
+      ],
+      [
+       1830,
+       1139
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1724,
+       1138
+      ],
+      [
+       2247,
+       1133
+      ],
+      [
+       2247,
+       1171
+      ],
+      [
+       1724,
+       1176
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enf",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "André",
+   "note": "André Volle, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1496,
+       571
+      ],
+      [
+       1631,
+       567
+      ],
+      [
+       1631,
+       605
+      ],
+      [
+       1496,
+       609
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1492,
+       640
+      ],
+      [
+       1645,
+       635
+      ],
+      [
+       1645,
+       673
+      ],
+      [
+       1492,
+       678
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1866,
+       1231
+      ],
+      [
+       2037,
+       1222
+      ],
+      [
+       2037,
+       1260
+      ],
+      [
+       1866,
+       1269
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "jean pierre delubac, jacques souche",
+   "note": "Deux voisins : Jean Pierre Delubac, 39 ans, cultivateur, et Jacques Souche, 35 ans, voiturier. Ils ne savent pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1734,
+       1309
+      ],
+      [
+       2126,
+       1300
+      ],
+      [
+       2126,
+       1338
+      ],
+      [
+       1734,
+       1347
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1812,
+       1428
+      ],
+      [
+       2147,
+       1421
+      ],
+      [
+       2147,
+       1459
+      ],
+      [
+       1812,
+       1466
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quarante-",
+   {
+    "p": "date",
+    "t": "huit"
+   },
+   ", le ",
+   {
+    "p": "date",
+    "t": "dix sept"
+   },
+   " du mois d’",
+   {
+    "p": "date",
+    "t": "août"
+   },
+   ", à huit heure du matin"
+  ],
+  [
+   "Par-devant nous ",
+   {
+    "p": "maire",
+    "t": "jean pierre beydon maire"
+   },
+   " Officier de l’état civil de la commune de Mezilhac canton d’antraigues département de l’Ardèche, est comparu :"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "André volle"
+   },
+   " âgé de ",
+   {
+    "p": "pere",
+    "t": "quarante un"
+   },
+   " ans, profession de ",
+   {
+    "p": "pere",
+    "t": "cultivateur"
+   },
+   " demeurant ",
+   {
+    "p": "chef",
+    "t": "au chef lieu de Mezilhac"
+   }
+  ],
+  [
+   "lequel nous a présenté un enfant du sexe masculin né le ",
+   {
+    "p": "naiss",
+    "t": "jour precedent"
+   },
+   " à ",
+   {
+    "p": "naiss",
+    "t": "trois"
+   },
+   " heure du ",
+   {
+    "p": "naiss",
+    "t": "matin"
+   },
+   " à ",
+   {
+    "p": "naiss",
+    "t": "Mezilhac"
+   },
+   " commune dud. Mezilhac"
+  ],
+  [
+   "enfant legitime de lui déclarant et de ",
+   {
+    "p": "mere",
+    "t": "victoire sagnial"
+   },
+   " son épouse ",
+   {
+    "p": "mere",
+    "t": "menagère agée de trente six ans"
+   },
+   " domiciliée avec son mari"
+  ],
+  [
+   "auquel enfant le dit comparant a déclaré donner les prénoms de ",
+   {
+    "p": "enf",
+    "t": "André"
+   }
+  ],
+  [
+   "Lesdites déclaration et présentation faites en présence de ",
+   {
+    "p": "tem",
+    "t": "jean pierre delubac"
+   },
+   " âgé de trente neuf ans, profession de cultivateur demeurant à Mezilhac voisin"
+  ],
+  [
+   "et de ",
+   {
+    "p": "tem",
+    "t": "jacques souche"
+   },
+   " âgé de trente cinq ans, profession de voiturier demeurant à Mezilhac voisin"
+  ],
+  [
+   "Et ont, les dit declarant et temoins déclaré ne savoir signer l’acte ci-dessus, après qu’il leur en a été fait lecture"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Beydon"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 17 août 1848"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Jean Pierre Beydon, maire"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "André Volle, 41 ans, cultivateur"
+  },
+  ", ",
+  {
+   "p": "chef",
+   "t": "qui vit au village de Mézilhac"
+  },
+  ", présente un garçon ",
+  {
+   "p": "naiss",
+   "t": "né la veille à trois heures du matin"
+  },
+  ", son fils et celui de ",
+  {
+   "p": "mere",
+   "t": "Victoire Sanial, 36 ans"
+  },
+  ". Il l’appelle ",
+  {
+   "p": "enf",
+   "t": "André"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Jean Pierre Delubac et Jacques Souche"
+  },
+  ". Aucun d’eux ne sait signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "André, né en 1848, est le fils d’André Volle et de Victoire Sanial."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

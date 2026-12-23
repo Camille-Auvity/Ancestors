@@ -1,0 +1,923 @@
+{
+ "titre": "Mariage de Jean Floquet et Françoise Blondet",
+ "date": "7 mars 1707",
+ "lieu": "Préveranges (Cher)",
+ "image": "images/floquet-blondet-1707.jpg",
+ "largeur": 2303,
+ "hauteur": 3188,
+ "cadre": [
+  150,
+  560,
+  2303,
+  1530
+ ],
+ "resume": "Jean Floquet, né vers 1682, se marie ici pour la première des quatre fois qu’on lui connaît. Il est l’ancêtre de Cam à la neuvième génération. Le bord gauche de la page est déchiré : le début de chaque ligne manque.",
+ "bases": {
+  "1": [
+   [
+    600,
+    717
+   ],
+   [
+    950,
+    703
+   ],
+   [
+    1250,
+    692
+   ],
+   [
+    1600,
+    678
+   ],
+   [
+    2220,
+    672
+   ]
+  ],
+  "2": [
+   [
+    595,
+    782
+   ],
+   [
+    760,
+    778
+   ],
+   [
+    960,
+    760
+   ],
+   [
+    1200,
+    747
+   ],
+   [
+    1450,
+    737
+   ],
+   [
+    1720,
+    736
+   ],
+   [
+    1900,
+    742
+   ],
+   [
+    2260,
+    747
+   ]
+  ],
+  "3": [
+   [
+    598,
+    842
+   ],
+   [
+    830,
+    837
+   ],
+   [
+    1090,
+    820
+   ],
+   [
+    1230,
+    817
+   ],
+   [
+    1480,
+    812
+   ],
+   [
+    1720,
+    805
+   ],
+   [
+    2250,
+    803
+   ]
+  ],
+  "4": [
+   [
+    280,
+    937
+   ],
+   [
+    440,
+    930
+   ],
+   [
+    640,
+    910
+   ],
+   [
+    830,
+    905
+   ],
+   [
+    1080,
+    897
+   ],
+   [
+    1250,
+    880
+   ],
+   [
+    1560,
+    877
+   ],
+   [
+    1800,
+    875
+   ],
+   [
+    2050,
+    865
+   ],
+   [
+    2215,
+    862
+   ]
+  ],
+  "5": [
+   [
+    275,
+    997
+   ],
+   [
+    450,
+    985
+   ],
+   [
+    620,
+    965
+   ],
+   [
+    940,
+    947
+   ],
+   [
+    1330,
+    935
+   ],
+   [
+    1650,
+    930
+   ],
+   [
+    1850,
+    924
+   ],
+   [
+    2240,
+    932
+   ]
+  ],
+  "6": [
+   [
+    235,
+    1078
+   ],
+   [
+    560,
+    1040
+   ],
+   [
+    800,
+    1020
+   ],
+   [
+    1000,
+    1002
+   ],
+   [
+    1330,
+    992
+   ],
+   [
+    1650,
+    987
+   ],
+   [
+    1950,
+    990
+   ],
+   [
+    2250,
+    992
+   ]
+  ],
+  "7": [
+   [
+    215,
+    1135
+   ],
+   [
+    420,
+    1105
+   ],
+   [
+    650,
+    1085
+   ],
+   [
+    870,
+    1075
+   ],
+   [
+    1100,
+    1052
+   ],
+   [
+    1500,
+    1045
+   ],
+   [
+    1620,
+    1034
+   ],
+   [
+    2200,
+    1030
+   ]
+  ],
+  "8": [
+   [
+    205,
+    1240
+   ],
+   [
+    370,
+    1205
+   ],
+   [
+    600,
+    1162
+   ],
+   [
+    900,
+    1128
+   ],
+   [
+    1200,
+    1112
+   ],
+   [
+    1480,
+    1102
+   ],
+   [
+    1700,
+    1090
+   ],
+   [
+    2260,
+    1090
+   ]
+  ],
+  "9": [
+   [
+    200,
+    1293
+   ],
+   [
+    420,
+    1260
+   ],
+   [
+    680,
+    1217
+   ],
+   [
+    960,
+    1187
+   ],
+   [
+    1190,
+    1180
+   ],
+   [
+    1350,
+    1170
+   ],
+   [
+    1795,
+    1143
+   ]
+  ],
+  "10": [
+   [
+    195,
+    1500
+   ],
+   [
+    560,
+    1474
+   ]
+  ]
+ },
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "septiesme jour de mars",
+   "zones": [
+    {
+     "l": 1,
+     "x": [
+      600,
+      1335
+     ]
+    },
+    {
+     "l": 10,
+     "x": [
+      195,
+      550
+     ]
+    }
+   ],
+   "note": "Le 7 mars. L’année est déchirée ici, mais l’acte suivant, daté du même jour, commence par « L’an 1707 »."
+  },
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Jean floquet",
+   "zones": [
+    {
+     "l": 2,
+     "x": [
+      1860,
+      2260
+     ]
+    }
+   ],
+   "note": "Ni son âge ni son métier ne sont donnés. D’après son inhumation en 1758, à environ 76 ans, il en a ici environ 25."
+  },
+  {
+   "id": "dechire",
+   "type": "doute",
+   "nom": "Le mot déchiré",
+   "lu": "[…]in floquet",
+   "zones": [
+    {
+     "l": 3,
+     "x": [
+      598,
+      900
+     ]
+    }
+   ],
+   "note": "Un mot finissant par « in », puis « Floquet ». Ce peut être une génération de plus, « fils de Sylvain Floquet, fils de Sylvain », ou un second nom. La déchirure ne permet pas de trancher."
+  },
+  {
+   "id": "silvain",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "Sylvang",
+   "zones": [
+    {
+     "l": 3,
+     "x": [
+      1145,
+      1395
+     ]
+    }
+   ],
+   "note": "Silvain Floquet. L’acte ne dit ni d’où il vient, ni son métier."
+  },
+  {
+   "id": "desbordes",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "margritte debordes",
+   "zones": [
+    {
+     "l": 3,
+     "x": [
+      1580,
+      2145
+     ]
+    }
+   ],
+   "note": "Marguerite Desbordes. Un couple très probablement identique fait baptiser deux filles à Vijon (Indre) en 1682 et 1685."
+  },
+  {
+   "id": "francoise",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Fran[ç]oise blondet",
+   "zones": [
+    {
+     "l": 4,
+     "x": [
+      400,
+      985
+     ]
+    }
+   ],
+   "note": "Françoise Blondet. Le haut de son prénom est rogné par la déchirure, mais il reste lisible."
+  },
+  {
+   "id": "gilbert",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "gilbert blondet",
+   "zones": [
+    {
+     "l": 4,
+     "x": [
+      1235,
+      1715
+     ]
+    }
+   ],
+   "note": "Gilbert Blondet."
+  },
+  {
+   "id": "valet",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "margritte […]valet",
+   "zones": [
+    {
+     "l": 4,
+     "x": [
+      1890,
+      2215
+     ]
+    },
+    {
+     "l": 5,
+     "x": [
+      275,
+      510
+     ]
+    }
+   ],
+   "note": "Marguerite, dont le nom de famille finit par « valet ». Le début est perdu dans la déchirure."
+  },
+  {
+   "id": "bussiere",
+   "type": "lieu",
+   "nom": "La paroisse de la mariée",
+   "lu": "busiere de st gorge",
+   "zones": [
+    {
+     "l": 5,
+     "x": [
+      1110,
+      1775
+     ]
+    }
+   ],
+   "note": "Bussière-Saint-Georges, dans la Creuse."
+  },
+  {
+   "id": "controle",
+   "type": "lieu",
+   "nom": "Le contrôle des actes",
+   "lu": "controlles par gessier en datte du sixiesme",
+   "zones": [
+    {
+     "l": 6,
+     "x": [
+      745,
+      2130
+     ]
+    }
+   ],
+   "note": "Les actes ont été contrôlés, c’est-à-dire enregistrés, par Gessier le 6 mars, la veille du mariage."
+  },
+  {
+   "id": "conge",
+   "type": "lieu",
+   "nom": "Le congé du curé",
+   "lu": "le congé de mr le curé de bussiere de st gorge",
+   "zones": [
+    {
+     "l": 7,
+     "x": [
+      850,
+      2205
+     ]
+    },
+    {
+     "l": 8,
+     "x": [
+      205,
+      555
+     ]
+    }
+   ],
+   "note": "La permission donnée par le curé de Bussière à sa paroissienne de se marier dans une autre paroisse."
+  },
+  {
+   "id": "robinet",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "maurise robinet",
+   "zones": [
+    {
+     "l": 8,
+     "x": [
+      935,
+      1490
+     ]
+    },
+    {
+     "p": [
+      [
+       1735,
+       1165
+      ],
+      [
+       2225,
+       1115
+      ],
+      [
+       2225,
+       1265
+      ],
+      [
+       1735,
+       1290
+      ]
+     ]
+    }
+   ],
+   "note": "Maurice Robinet. Sa signature est sous l’acte."
+  },
+  {
+   "id": "noel",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "gilbert noël",
+   "zones": [
+    {
+     "l": 8,
+     "x": [
+      1685,
+      2090
+     ]
+    },
+    {
+     "p": [
+      [
+       1285,
+       1225
+      ],
+      [
+       1420,
+       1172
+      ],
+      [
+       1725,
+       1150
+      ],
+      [
+       1725,
+       1225
+      ],
+      [
+       1300,
+       1295
+      ]
+     ]
+    }
+   ],
+   "note": "Gilbert Noël. Sa signature est sous l’acte."
+  },
+  {
+   "id": "pinon",
+   "type": "temoin",
+   "nom": "Troisième témoin",
+   "lu": "martin pinon",
+   "zones": [
+    {
+     "l": 9,
+     "x": [
+      200,
+      700
+     ]
+    }
+   ],
+   "note": "Martin Pinon. L’acte dit que les témoins ont signé, mais sa signature ne se voit pas sous celui-ci."
+  },
+  {
+   "id": "dupin",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Dupin",
+   "zones": [
+    {
+     "p": [
+      [
+       725,
+       1225
+      ],
+      [
+       1200,
+       1270
+      ],
+      [
+       1430,
+       1275
+      ],
+      [
+       1430,
+       1410
+      ],
+      [
+       725,
+       1370
+      ]
+     ]
+    }
+   ],
+   "note": "La signature de Dupin, le curé, et son paraphe."
+  }
+ ],
+ "lignes": [
+  [
+   "[…] ",
+   {
+    "p": "date",
+    "t": "septiesme jour de mars"
+   },
+   " a esté celebré le mariage"
+  ],
+  [
+   "[toutes ceremo]nies gardées et ordonances royause entre ",
+   {
+    "p": "jean",
+    "t": "Jean floquet"
+   }
+  ],
+  [
+   {
+    "p": "dechire",
+    "t": "[…]in floquet"
+   },
+   " filse de ",
+   {
+    "p": "silvain",
+    "t": "Sylvang"
+   },
+   " et de ",
+   {
+    "p": "desbordes",
+    "t": "margritte debordes"
+   },
+   " et"
+  ],
+  [
+   "[d’aut]re ",
+   {
+    "p": "francoise",
+    "t": "Fran[ç]oise blondet"
+   },
+   " fille de ",
+   {
+    "p": "gilbert",
+    "t": "gilbert blondet"
+   },
+   " et et ",
+   {
+    "p": "valet",
+    "t": "margritte"
+   }
+  ],
+  [
+   {
+    "p": "valet",
+    "t": "[…]valet"
+   },
+   " de la paroisse de ",
+   {
+    "p": "bussiere",
+    "t": "busiere de st gorge"
+   },
+   " toutes lese actes"
+  ],
+  [
+   "[es]tant diuement ",
+   {
+    "p": "controle",
+    "t": "controlles par gessier en datte du sixiesme"
+   },
+   " du"
+  ],
+  [
+   "[p]resant mois et veu ",
+   {
+    "p": "conge",
+    "t": "le congé de mr le curé de bussiere de"
+   }
+  ],
+  [
+   {
+    "p": "conge",
+    "t": "st gorge"
+   },
+   " en presance ",
+   {
+    "p": "robinet",
+    "t": "maurise robinet"
+   },
+   " et de ",
+   {
+    "p": "noel",
+    "t": "gilbert noël"
+   },
+   " et de"
+  ],
+  [
+   {
+    "p": "pinon",
+    "t": "martin pinon"
+   },
+   " lesquels se sont signes avec moy"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "dupin",
+   "t": "Dupin"
+  },
+  ", ",
+  {
+   "p": "noel",
+   "t": "G. Noël"
+  },
+  ", ",
+  {
+   "p": "robinet",
+   "t": "M. Robinet"
+  }
+ ],
+ "moderne": [
+  "Le ",
+  {
+   "p": "date",
+   "t": "7 mars 1707"
+  },
+  " a été célébré le mariage, toutes cérémonies gardées et selon les ordonnances royaux, entre ",
+  {
+   "p": "jean",
+   "t": "Jean Floquet"
+  },
+  ", ",
+  {
+   "p": "dechire",
+   "t": "[mot déchiré] Floquet"
+  },
+  ", fils de ",
+  {
+   "p": "silvain",
+   "t": "Silvain"
+  },
+  " et de ",
+  {
+   "p": "desbordes",
+   "t": "Marguerite Desbordes"
+  },
+  ", et ",
+  {
+   "p": "francoise",
+   "t": "Françoise Blondet"
+  },
+  ", fille de ",
+  {
+   "p": "gilbert",
+   "t": "Gilbert Blondet"
+  },
+  " et de ",
+  {
+   "p": "valet",
+   "t": "Marguerite [nom incomplet]"
+  },
+  ", de la paroisse de ",
+  {
+   "p": "bussiere",
+   "t": "Bussière-Saint-Georges"
+  },
+  ". Tous les actes ont été dûment ",
+  {
+   "p": "controle",
+   "t": "contrôlés par Gessier le 6 de ce mois"
+  },
+  ", et j’ai vu ",
+  {
+   "p": "conge",
+   "t": "le congé de M. le curé de Bussière-Saint-Georges"
+  },
+  ". En présence de ",
+  {
+   "p": "robinet",
+   "t": "Maurice Robinet"
+  },
+  ", de ",
+  {
+   "p": "noel",
+   "t": "Gilbert Noël"
+  },
+  " et de ",
+  {
+   "p": "pinon",
+   "t": "Martin Pinon"
+  },
+  ", qui ont signé avec moi, ",
+  {
+   "p": "dupin",
+   "t": "Dupin"
+  },
+  "."
+ ],
+ "mots": [
+  [
+   "Cérémonies gardées",
+   "Les règles de l’Église ont été respectées : publication des bans, présence des témoins."
+  ],
+  [
+   "Ordonnances royaux",
+   "Les lois du roi sur le mariage. Le curé écrit « royause »."
+  ],
+  [
+   "Contrôle",
+   "Enregistrement des actes auprès d’un commis, contre un droit à payer."
+  ],
+  [
+   "Congé",
+   "Permission écrite du curé, nécessaire pour se marier hors de sa paroisse."
+  ],
+  [
+   "Paraphe",
+   "Le trait enlacé ajouté à une signature pour la rendre difficile à imiter."
+  ]
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Un Jean Floquet épouse Françoise Blondet, de Bussière-Saint-Georges, fille de Gilbert Blondet et de Marguerite […]valet."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Ce Jean est bien l’ancêtre de Cam, mort à Préveranges en 1758. Ses quatre mariages s’enchaînent (Blondet, Maginaux, Laville, Devenat), et l’acte de 1718 le dit déjà veuf deux fois."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Ses parents sont Silvain Floquet et Marguerite Desbordes. L’index des mariages comprend l’acte de la même façon, mais le mot déchiré laisse une réserve."
+  },
+  {
+   "statut": "Non tranché",
+   "texte": "Le mot déchiré avant « Floquet », troisième ligne. L’acte de son mariage avec Marguerite Maginaux, entre 1707 et 1718, pourrait nommer ses parents ; il n’a pas été retrouvé."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam.",
+ "source": "Registre paroissial de Préveranges, premier acte de la page. Copie envoyée par la mairie le 23 décembre 2026. La page n’est pas en ligne et n’a pas de cote connue.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "personne": 0,
+ "lien": "",
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam"
+}

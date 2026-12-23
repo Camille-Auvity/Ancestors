@@ -1,0 +1,910 @@
+{
+ "titre": "Mariage de Jean-Baptiste Desjardins et Marie Françoise Avet",
+ "date": "9 février 1762",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  0,
+  0,
+  2108,
+  1236
+ ],
+ "resume": "Un ouvrier épouse une fileuse, fille de berger. Presque tout le village semble apparenté : un même homme, Gaspar Taine, est à la fois beau-frère et cousin de la mariée. Jean-Baptiste sait signer.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Bans",
+   "Les annonces du mariage, faites à la messe."
+  ],
+  [
+   "Garçon",
+   "Célibataire."
+  ]
+ ],
+ "source": "Archives départementales du Nord, Hordain, 5 Mi 050 R 018, vues 434 et 435.",
+ "personne": 1,
+ "image": "images/desjardins-avet-1762.jpg",
+ "largeur": 2108,
+ "hauteur": 1236,
+ "numeros": true,
+ "lien": "https://archivesdepartementales.lenord.fr/ark:/33518/vgkfbr27hql0/cdc14a7d-d5ed-434f-b087-0a6ebe50abae",
+ "aide": "L’acte commence en bas d’une page et finit en haut de la suivante. Les deux pages sont réunies ici sur une seule image.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cent soixante deux le neuf fevrier",
+   "note": "Le 9 février 1762.",
+   "zones": [
+    {
+     "p": [
+      [
+       303,
+       282
+      ],
+      [
+       994,
+       293
+      ],
+      [
+       994,
+       326
+      ],
+      [
+       303,
+       315
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       249,
+       339
+      ],
+      [
+       448,
+       335
+      ],
+      [
+       448,
+       368
+      ],
+      [
+       249,
+       372
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "jean baptiste desjardin",
+   "note": "Jean-Baptiste. Le curé avait écrit un « s » final, puis l’a couvert d’encre. Le marié signe « j b desjardins ».",
+   "zones": [
+    {
+     "p": [
+      [
+       423,
+       744
+      ],
+      [
+       858,
+       746
+      ],
+      [
+       858,
+       779
+      ],
+      [
+       423,
+       777
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1587,
+       331
+      ],
+      [
+       1832,
+       335
+      ],
+      [
+       1832,
+       368
+      ],
+      [
+       1587,
+       364
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "agé de vingt trois ans",
+   "note": "Il en a 22, presque 23 : il est né en août 1739.",
+   "zones": [
+    {
+     "p": [
+      [
+       852,
+       800
+      ],
+      [
+       971,
+       807
+      ],
+      [
+       971,
+       840
+      ],
+      [
+       852,
+       833
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       236,
+       850
+      ],
+      [
+       500,
+       847
+      ],
+      [
+       500,
+       880
+      ],
+      [
+       236,
+       883
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "jean françois desjardin ouvrier",
+   "note": "Jean François, ouvrier, encore vivant : les parents sont « consentans ».",
+   "zones": [
+    {
+     "p": [
+      [
+       802,
+       852
+      ],
+      [
+       978,
+       857
+      ],
+      [
+       978,
+       890
+      ],
+      [
+       802,
+       885
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       225,
+       899
+      ],
+      [
+       561,
+       897
+      ],
+      [
+       561,
+       930
+      ],
+      [
+       225,
+       932
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neve",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "marie margueritte neve",
+   "note": "Marie Marguerite Neve, comme au baptême de 1739.",
+   "zones": [
+    {
+     "p": [
+      [
+       669,
+       899
+      ],
+      [
+       980,
+       907
+      ],
+      [
+       980,
+       940
+      ],
+      [
+       669,
+       932
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       236,
+       949
+      ],
+      [
+       328,
+       949
+      ],
+      [
+       328,
+       982
+      ],
+      [
+       236,
+       982
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mf",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "marie françoise avet […] fileuse",
+   "note": "Marie Françoise Avet, 23 ans. Elle file la laine ou le lin.",
+   "zones": [
+    {
+     "p": [
+      [
+       825,
+       956
+      ],
+      [
+       967,
+       960
+      ],
+      [
+       967,
+       993
+      ],
+      [
+       825,
+       989
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       229,
+       999
+      ],
+      [
+       522,
+       999
+      ],
+      [
+       522,
+       1032
+      ],
+      [
+       229,
+       1032
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       491,
+       1050
+      ],
+      [
+       619,
+       1053
+      ],
+      [
+       619,
+       1086
+      ],
+      [
+       491,
+       1083
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "albert",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "albert avet berger",
+   "note": "Albert Avet, berger. Son fils Géry l’est aussi.",
+   "zones": [
+    {
+     "p": [
+      [
+       421,
+       1100
+      ],
+      [
+       802,
+       1111
+      ],
+      [
+       802,
+       1144
+      ],
+      [
+       421,
+       1133
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taine",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "marie magdeleine taine",
+   "note": "Marie Magdeleine Taine.",
+   "zones": [
+    {
+     "p": [
+      [
+       229,
+       1145
+      ],
+      [
+       687,
+       1154
+      ],
+      [
+       687,
+       1187
+      ],
+      [
+       229,
+       1178
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "gaspar taine ; gery avet berger ; antoine desjardin ; albert françois joseph avet",
+   "note": "Un beau-frère, deux frères de la mariée et un frère du marié, Antoine.",
+   "zones": [
+    {
+     "p": [
+      [
+       1816,
+       59
+      ],
+      [
+       2038,
+       62
+      ],
+      [
+       2038,
+       95
+      ],
+      [
+       1816,
+       92
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1554,
+       140
+      ],
+      [
+       1839,
+       142
+      ],
+      [
+       1839,
+       175
+      ],
+      [
+       1554,
+       173
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1361,
+       183
+      ],
+      [
+       1659,
+       186
+      ],
+      [
+       1659,
+       219
+      ],
+      [
+       1361,
+       216
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1814,
+       185
+      ],
+      [
+       2065,
+       186
+      ],
+      [
+       2065,
+       219
+      ],
+      [
+       1814,
+       218
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1329,
+       225
+      ],
+      [
+       1524,
+       229
+      ],
+      [
+       1524,
+       262
+      ],
+      [
+       1329,
+       258
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1318,
+       380
+      ],
+      [
+       1524,
+       380
+      ],
+      [
+       1524,
+       413
+      ],
+      [
+       1318,
+       413
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1545,
+       385
+      ],
+      [
+       1661,
+       385
+      ],
+      [
+       1661,
+       418
+      ],
+      [
+       1545,
+       418
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1801,
+       374
+      ],
+      [
+       2068,
+       374
+      ],
+      [
+       2068,
+       407
+      ],
+      [
+       1801,
+       407
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1444,
+       423
+      ],
+      [
+       1753,
+       425
+      ],
+      [
+       1753,
+       458
+      ],
+      [
+       1444,
+       456
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "J : a : a : Briast curé",
+   "note": "Le curé de Hordain.",
+   "zones": [
+    {
+     "p": [
+      [
+       1794,
+       427
+      ],
+      [
+       2088,
+       434
+      ],
+      [
+       2088,
+       467
+      ],
+      [
+       1794,
+       460
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cent soixante deux le"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "neuf fevrier"
+   },
+   " après la publication de trois bans"
+  ],
+  [
+   "faite en cette paroisse le trente un janvier"
+  ],
+  [
+   "le deux et sept de fevrier sans qu’aucun"
+  ],
+  [
+   "empêchement canonique ou civil eut eté"
+  ],
+  [
+   "opposé de part ou d’autre, ont etés par nous"
+  ],
+  [
+   "mariés après que nous eumes leur consen-"
+  ],
+  [
+   "tement mutuel et celui de leurs plus proches"
+  ],
+  [
+   "parens ayant recus de nous la benediction"
+  ],
+  [
+   "nuptialle ",
+   {
+    "p": "jb",
+    "t": "jean baptiste desjardin"
+   },
+   " garcon"
+  ],
+  [
+   "natif et habitant de cette paroisse ",
+   {
+    "p": "age",
+    "t": "agé de"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "vingt trois ans"
+   },
+   " ouvrier fils de ",
+   {
+    "p": "jean",
+    "t": "jean francois"
+   }
+  ],
+  [
+   {
+    "p": "jean",
+    "t": "desjardin ouvrier"
+   },
+   " et de ",
+   {
+    "p": "neve",
+    "t": "marie margueritte"
+   }
+  ],
+  [
+   {
+    "p": "neve",
+    "t": "neve"
+   },
+   " consentans d’une part. et ",
+   {
+    "p": "mf",
+    "t": "marie"
+   }
+  ],
+  [
+   {
+    "p": "mf",
+    "t": "francoise avet"
+   },
+   " native et habitante de"
+  ],
+  [
+   "cette paroisse ",
+   {
+    "p": "mf",
+    "t": "fileuse"
+   },
+   " agée de vingt trois"
+  ],
+  [
+   "ans fille ",
+   {
+    "p": "albert",
+    "t": "albert avet berger"
+   },
+   " et de"
+  ],
+  [
+   {
+    "p": "taine",
+    "t": "marie magdeleine taine"
+   },
+   " consentans"
+  ],
+  [
+   "d’autre parte assistés de ",
+   {
+    "p": "tem",
+    "t": "gaspar taine"
+   }
+  ],
+  [
+   "beau frere paternel et cousin germain maternel"
+  ],
+  [
+   "de l’epouse et ",
+   {
+    "p": "tem",
+    "t": "gery avet berger"
+   },
+   " frere soussignés"
+  ],
+  [
+   "et ",
+   {
+    "p": "tem",
+    "t": "antoine desjardin"
+   },
+   " frere et ",
+   {
+    "p": "tem",
+    "t": "albert francois"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "joseph avet"
+   },
+   " frere lesquels ont declarés ne"
+  ],
+  [
+   "scavoir ecrire ainsi que l’epouse ont apposés"
+  ],
+  [
+   "leur marques"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "jb",
+   "t": "j b desjardins"
+  },
+  " — marcq X de l’epouse — ",
+  {
+   "p": "tem",
+   "t": "g taine — g avet"
+  },
+  " — marcq X ",
+  {
+   "p": "tem",
+   "t": "d’antoine desjardin"
+  },
+  " — marcq X ",
+  {
+   "p": "tem",
+   "t": "d’albert fr : jos : avet"
+  },
+  " — ",
+  {
+   "p": "cure",
+   "t": "J : a : a : Briast curé"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 9 février 1762"
+  },
+  ", après trois annonces, ont été mariés ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste Desjardins"
+  },
+  ", ouvrier, ",
+  {
+   "p": "age",
+   "t": "23 ans"
+  },
+  ", fils de ",
+  {
+   "p": "jean",
+   "t": "Jean François Desjardins, ouvrier"
+  },
+  ", et de ",
+  {
+   "p": "neve",
+   "t": "Marie Marguerite Neve"
+  },
+  ", et ",
+  {
+   "p": "mf",
+   "t": "Marie Françoise Avet, fileuse"
+  },
+  ", 23 ans, fille d’",
+  {
+   "p": "albert",
+   "t": "Albert Avet, berger"
+  },
+  ", et de ",
+  {
+   "p": "taine",
+   "t": "Marie Magdeleine Taine"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Gaspar Taine, Géry Avet, Antoine Desjardins et Albert François Joseph Avet"
+  },
+  ". ",
+  {
+   "p": "cure",
+   "t": "Briast, curé"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean-Baptiste est le fils de Jean François Desjardins et de Marie Marguerite Neve."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marie Françoise est la fille d’Albert Avet et de Marie Magdeleine Taine."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

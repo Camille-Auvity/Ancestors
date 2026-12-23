@@ -1,0 +1,783 @@
+{
+ "titre": "Naissance de Jean Rapinat",
+ "date": "5 septembre 1854",
+ "lieu": "Châtelus-Malvaleix (Creuse)",
+ "cadre": [
+  85,
+  72,
+  1090,
+  552
+ ],
+ "resume": "Jean naît au Batteix à deux heures du matin. Le père n’est pas là : c’est Marie Rapinat qui déclare l’enfant, et elle donne au père le prénom de Silvain au lieu de Silvestre.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Demt",
+   "Abréviation de demeurant."
+  ]
+ ],
+ "source": "Registre de Châtelus-Malvaleix, 4E70/10, vue 15, naissances de 1854, acte n° 14. Archives départementales de la Creuse.",
+ "personne": 5,
+ "image": "images/jean-rapinat-1854.jpg",
+ "largeur": 2221,
+ "hauteur": 1590,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b35de2fe6879/5b35de2fec666.fiche=arko_fiche_60818838dc796.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le jour de la déclaration",
+   "lu": "six […] septembre",
+   "note": "Le 6 septembre 1854, à sept heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       686,
+       87
+      ],
+      [
+       731,
+       84
+      ],
+      [
+       731,
+       108
+      ],
+      [
+       686,
+       111
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       944,
+       91
+      ],
+      [
+       1051,
+       90
+      ],
+      [
+       1051,
+       114
+      ],
+      [
+       944,
+       115
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "joseph antoine Bussiere maire",
+   "note": "Joseph Antoine Bussière.",
+   "zones": [
+    {
+     "p": [
+      [
+       748,
+       116
+      ],
+      [
+       1000,
+       115
+      ],
+      [
+       1000,
+       139
+      ],
+      [
+       748,
+       140
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       394,
+       141
+      ],
+      [
+       467,
+       140
+      ],
+      [
+       467,
+       164
+      ],
+      [
+       394,
+       165
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       930,
+       514
+      ],
+      [
+       1059,
+       514
+      ],
+      [
+       1059,
+       538
+      ],
+      [
+       930,
+       538
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "chatelus",
+   "note": "Châtelus-Malvaleix.",
+   "zones": [
+    {
+     "p": [
+      [
+       809,
+       143
+      ],
+      [
+       896,
+       141
+      ],
+      [
+       896,
+       165
+      ],
+      [
+       809,
+       167
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decl",
+   "type": "temoin",
+   "nom": "La déclarante",
+   "lu": "marie Rapinat agée de trente cinq ans",
+   "note": "Marie Rapinat, 35 ans, du Batteix. L’acte ne dit pas sa parenté avec l’enfant.",
+   "zones": [
+    {
+     "p": [
+      [
+       964,
+       174
+      ],
+      [
+       1040,
+       174
+      ],
+      [
+       1040,
+       198
+      ],
+      [
+       964,
+       198
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       358,
+       192
+      ],
+      [
+       658,
+       192
+      ],
+      [
+       658,
+       216
+      ],
+      [
+       358,
+       216
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "le jour d’hier à Deux heures du matin",
+   "note": "Le 5 septembre 1854, à deux heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       826,
+       224
+      ],
+      [
+       975,
+       225
+      ],
+      [
+       975,
+       249
+      ],
+      [
+       826,
+       248
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       355,
+       252
+      ],
+      [
+       456,
+       253
+      ],
+      [
+       456,
+       277
+      ],
+      [
+       355,
+       276
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       492,
+       253
+      ],
+      [
+       619,
+       253
+      ],
+      [
+       619,
+       277
+      ],
+      [
+       492,
+       277
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batt",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "au village du Batein",
+   "note": "Le Batteix, à Châtelus.",
+   "zones": [
+    {
+     "p": [
+      [
+       658,
+       256
+      ],
+      [
+       910,
+       256
+      ],
+      [
+       910,
+       280
+      ],
+      [
+       658,
+       280
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "doute",
+   "nom": "Le père",
+   "lu": "silvain Rapinat macon agé de trente quatre ans",
+   "note": "C’est Silvestre, mais l’acte écrit « silvain ». L’âge aussi est faux : il a 28 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       397,
+       279
+      ],
+      [
+       902,
+       281
+      ],
+      [
+       902,
+       305
+      ],
+      [
+       397,
+       303
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "catherine megret",
+   "note": "Catherine Mégret, épousée en 1848.",
+   "zones": [
+    {
+     "p": [
+      [
+       961,
+       279
+      ],
+      [
+       1059,
+       279
+      ],
+      [
+       1059,
+       303
+      ],
+      [
+       961,
+       303
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       358,
+       301
+      ],
+      [
+       422,
+       301
+      ],
+      [
+       422,
+       325
+      ],
+      [
+       358,
+       325
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agem",
+   "type": "doute",
+   "nom": "L’âge de la mère",
+   "lu": "agée de trente quatre ans",
+   "note": "L’acte dit 34 ans. Née le 17 février 1826, elle en a 28.",
+   "zones": [
+    {
+     "p": [
+      [
+       821,
+       305
+      ],
+      [
+       1054,
+       302
+      ],
+      [
+       1054,
+       326
+      ],
+      [
+       821,
+       329
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "jean",
+   "note": "Jean Rapinat. Son nom entier est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       706,
+       339
+      ],
+      [
+       790,
+       338
+      ],
+      [
+       790,
+       362
+      ],
+      [
+       706,
+       363
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       102,
+       186
+      ],
+      [
+       332,
+       184
+      ],
+      [
+       332,
+       208
+      ],
+      [
+       102,
+       210
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "jean [aport ?] macon",
+   "note": "Jean Aport (lecture incertaine), 42 ans, maçon au Batteix.",
+   "zones": [
+    {
+     "p": [
+      [
+       809,
+       369
+      ],
+      [
+       983,
+       374
+      ],
+      [
+       983,
+       398
+      ],
+      [
+       809,
+       393
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Etienne Leonard finet Proprietaire",
+   "note": "Étienne Léonard Finet, 52 ans, de Châtelus. Il est le seul à signer avec le maire.",
+   "zones": [
+    {
+     "p": [
+      [
+       927,
+       394
+      ],
+      [
+       1073,
+       402
+      ],
+      [
+       1073,
+       426
+      ],
+      [
+       927,
+       418
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       358,
+       408
+      ],
+      [
+       529,
+       407
+      ],
+      [
+       529,
+       431
+      ],
+      [
+       358,
+       432
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       361,
+       514
+      ],
+      [
+       467,
+       519
+      ],
+      [
+       467,
+       543
+      ],
+      [
+       361,
+       538
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent cinquante-quatre, et le ",
+   {
+    "p": "date",
+    "t": "six"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "septembre"
+   },
+   " à sept heures du matin par-devant nous ",
+   {
+    "p": "maire",
+    "t": "joseph antoine Bussiere maire"
+   },
+   " Officier de l’état civil de la commune de ",
+   {
+    "p": "chat",
+    "t": "chatelus"
+   },
+   " canton de chatelus département de la Creuse, est comparue la nommée ",
+   {
+    "p": "decl",
+    "t": "marie Rapinat agée de trente cinq ans"
+   },
+   " sans Profession demeurant au lieu du Bateix"
+  ],
+  [
+   "Laquelle nous a présenté un enfant du sexe masculin né ",
+   {
+    "p": "naiss",
+    "t": "le jour d’hier"
+   },
+   " à ",
+   {
+    "p": "naiss",
+    "t": "Deux heures du matin"
+   },
+   " ",
+   {
+    "p": "batt",
+    "t": "au village du Batein"
+   },
+   " fils de ",
+   {
+    "p": "pere",
+    "t": "silvain Rapinat macon agé de trente quatre ans"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "catherine megret"
+   },
+   " demt au Batein cette derniere aussi ",
+   {
+    "p": "agem",
+    "t": "agée de trente quatre ans"
+   }
+  ],
+  [
+   "et auquel elle a déclaré donner le prénom de ",
+   {
+    "p": "jean",
+    "t": "jean"
+   }
+  ],
+  [
+   "lesdites déclaration et présentation faites en présence des sieurs ",
+   {
+    "p": "t1",
+    "t": "jean [aport ?] macon"
+   },
+   " agé de quarante deux ans demeurant au Batein Et du sr ",
+   {
+    "p": "t2",
+    "t": "Etienne Leonard finet Proprietaire"
+   },
+   " agé de cinquante deux ans demeurant en cette ville de chatelus tous amis de l’enfant"
+  ],
+  [
+   "et, lecture faite du présent acte la déclarante et les temoins ont dit ne savoir signer a l’exception du sr finet qui a signé avec nous."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "t2",
+   "t": "Finet"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Bussière"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 6 septembre 1854"
+  },
+  ", à sept heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "Joseph Antoine Bussière"
+  },
+  ", maire de ",
+  {
+   "p": "chat",
+   "t": "Châtelus"
+  },
+  ", ",
+  {
+   "p": "decl",
+   "t": "Marie Rapinat, 35 ans"
+  },
+  ", a présenté un garçon né ",
+  {
+   "p": "naiss",
+   "t": "la veille à deux heures du matin"
+  },
+  " ",
+  {
+   "p": "batt",
+   "t": "au village du Batteix"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Silvestre Rapinat, maçon (écrit « Silvain », 34 ans)"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "Catherine Mégret"
+  },
+  ", ",
+  {
+   "p": "agem",
+   "t": "34 ans"
+  },
+  ". Elle lui donne le prénom de ",
+  {
+   "p": "jean",
+   "t": "Jean"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Jean Aport"
+  },
+  ", maçon, et ",
+  {
+   "p": "t2",
+   "t": "Étienne Léonard Finet"
+  },
+  ", propriétaire, qui signe."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean naît au Batteix le 5 septembre 1854. Sa mère est Catherine Mégret."
+  },
+  {
+   "statut": "Très probable",
+   "texte": "Son père « Silvain » est Silvestre, le marié de 1848 : même femme, même métier, même village, et aucun autre mariage ne convient. En 1878, un troisième acte l’appelle Pierre."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Cam",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Cam."
+}

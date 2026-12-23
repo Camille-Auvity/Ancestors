@@ -1,0 +1,1232 @@
+{
+ "titre": "Mariage de Pierre Floquet et Madeleine Dumery",
+ "date": "10 août 1868",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  170,
+  80,
+  2440,
+  1660
+ ],
+ "resume": "Pierre a 27 ans et il lui a fallu l’accord d’un général pour se marier. Madeleine, 25 ans, est domestique et a perdu ses deux parents. Leur fils Pierre naît dix-sept jours plus tard.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Feu, défunte",
+   "Mort, morte."
+  ],
+  [
+   "Fils majeur",
+   "Il a l’âge de se marier sans dépendre de l’accord de ses parents."
+  ],
+  [
+   "Publications",
+   "L’annonce du mariage, affichée deux dimanches de suite."
+  ]
+ ],
+ "source": "État civil de Préveranges, mariages de 1868, acte n° 11. Archives départementales du Cher. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/floquet-dumery-1868.jpg",
+ "largeur": 2500,
+ "hauteur": 1752,
+ "numeros": false,
+ "lien": "",
+ "aide": "L’acte est un formulaire imprimé, rempli à la main, sur deux pages. Les phrases toutes faites sont abrégées par (…).",
+ "passages": [
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Pierre Floquet",
+   "note": "Pierre Floquet, célibataire, cultivateur à Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       466,
+       268
+      ],
+      [
+       735,
+       268
+      ],
+      [
+       735,
+       300
+      ],
+      [
+       466,
+       300
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       267,
+       255
+      ],
+      [
+       384,
+       255
+      ],
+      [
+       384,
+       287
+      ],
+      [
+       267,
+       287
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       216,
+       293
+      ],
+      [
+       362,
+       290
+      ],
+      [
+       362,
+       322
+      ],
+      [
+       216,
+       325
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1527,
+       636
+      ],
+      [
+       1828,
+       636
+      ],
+      [
+       1828,
+       668
+      ],
+      [
+       1527,
+       668
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Dix Août",
+   "note": "Le 10 août 1868, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       843,
+       106
+      ],
+      [
+       938,
+       106
+      ],
+      [
+       938,
+       138
+      ],
+      [
+       843,
+       138
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       431,
+       141
+      ],
+      [
+       596,
+       141
+      ],
+      [
+       596,
+       173
+      ],
+      [
+       431,
+       173
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Préveranges",
+   "note": "Préveranges, dans le Cher, où vivent les deux mariés.",
+   "zones": [
+    {
+     "p": [
+      [
+       833,
+       206
+      ],
+      [
+       1052,
+       206
+      ],
+      [
+       1052,
+       238
+      ],
+      [
+       833,
+       238
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "npi",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "Saint-Marien, vingt-six mars mil huit cent quarante-un",
+   "note": "Saint-Marien, le 26 mars 1841 : exactement ce que dit son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       821,
+       294
+      ],
+      [
+       1210,
+       294
+      ],
+      [
+       1210,
+       326
+      ],
+      [
+       821,
+       326
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       434,
+       324
+      ],
+      [
+       1128,
+       323
+      ],
+      [
+       1128,
+       355
+      ],
+      [
+       434,
+       356
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "Jean Floquet, présent et consentant",
+   "note": "Jean Floquet, cultivateur à Préveranges. Il est là et donne son accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       444,
+       383
+      ],
+      [
+       666,
+       381
+      ],
+      [
+       666,
+       413
+      ],
+      [
+       444,
+       415
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       675,
+       380
+      ],
+      [
+       1036,
+       380
+      ],
+      [
+       1036,
+       412
+      ],
+      [
+       675,
+       412
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "défunte Marie Furet",
+   "note": "Marie Furet. Elle est morte à Préveranges le 5 janvier 1868, sept mois avant le mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       463,
+       440
+      ],
+      [
+       875,
+       437
+      ],
+      [
+       875,
+       469
+      ],
+      [
+       463,
+       472
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       630,
+       1510
+      ],
+      [
+       1250,
+       1514
+      ],
+      [
+       1250,
+       1546
+      ],
+      [
+       630,
+       1542
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       395,
+       1541
+      ],
+      [
+       1278,
+       1548
+      ],
+      [
+       1278,
+       1580
+      ],
+      [
+       395,
+       1573
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mad",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Madeleine Dumery",
+   "note": "Madeleine Dumery, célibataire, domestique à Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       466,
+       684
+      ],
+      [
+       890,
+       684
+      ],
+      [
+       890,
+       716
+      ],
+      [
+       466,
+       716
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       200,
+       357
+      ],
+      [
+       381,
+       357
+      ],
+      [
+       381,
+       389
+      ],
+      [
+       200,
+       389
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       219,
+       388
+      ],
+      [
+       387,
+       388
+      ],
+      [
+       387,
+       420
+      ],
+      [
+       219,
+       420
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1903,
+       643
+      ],
+      [
+       2316,
+       643
+      ],
+      [
+       2316,
+       675
+      ],
+      [
+       1903,
+       675
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nma",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "Lavaufranche, douze octobre mil huit cent quarante-deux",
+   "note": "Lavaufranche, dans la Creuse, le 12 octobre 1842.",
+   "zones": [
+    {
+     "p": [
+      [
+       821,
+       715
+      ],
+      [
+       1198,
+       715
+      ],
+      [
+       1198,
+       747
+      ],
+      [
+       821,
+       747
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       434,
+       743
+      ],
+      [
+       1128,
+       745
+      ],
+      [
+       1128,
+       777
+      ],
+      [
+       434,
+       775
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pmad",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "feu Jean Dumery",
+   "note": "Jean Dumery, mort à Saint-Marien le 17 mai 1849. Madeleine avait six ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       457,
+       802
+      ],
+      [
+       792,
+       802
+      ],
+      [
+       792,
+       834
+      ],
+      [
+       457,
+       834
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       505,
+       1566
+      ],
+      [
+       1278,
+       1574
+      ],
+      [
+       1278,
+       1606
+      ],
+      [
+       505,
+       1598
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       392,
+       1599
+      ],
+      [
+       1225,
+       1606
+      ],
+      [
+       1225,
+       1638
+      ],
+      [
+       392,
+       1631
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mmad",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "défunte Gilberte Trompat",
+   "note": "Gilberte Trompat, morte à Boussac-Bourg le 2 décembre 1857.",
+   "zones": [
+    {
+     "p": [
+      [
+       466,
+       863
+      ],
+      [
+       957,
+       865
+      ],
+      [
+       957,
+       897
+      ],
+      [
+       466,
+       895
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1683,
+       121
+      ],
+      [
+       2345,
+       122
+      ],
+      [
+       2345,
+       154
+      ],
+      [
+       1683,
+       153
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1508,
+       152
+      ],
+      [
+       2382,
+       156
+      ],
+      [
+       2382,
+       188
+      ],
+      [
+       1508,
+       184
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1510,
+       180
+      ],
+      [
+       1771,
+       180
+      ],
+      [
+       1771,
+       212
+      ],
+      [
+       1510,
+       212
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sans",
+   "type": "lieu",
+   "nom": "Les biens",
+   "lu": "Sans contrat",
+   "note": "Pas de contrat de mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       1025,
+       1264
+      ],
+      [
+       1193,
+       1266
+      ],
+      [
+       1193,
+       1298
+      ],
+      [
+       1025,
+       1296
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gen",
+   "type": "lieu",
+   "nom": "L’accord de l’armée",
+   "lu": "autorisation à contracter mariage",
+   "note": "Pierre dépend encore de l’armée. Le général de la 21e division militaire l’autorise à se marier le 3 juillet 1868.",
+   "zones": [
+    {
+     "p": [
+      [
+       1623,
+       215
+      ],
+      [
+       2345,
+       215
+      ],
+      [
+       2345,
+       247
+      ],
+      [
+       1623,
+       247
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1518,
+       241
+      ],
+      [
+       2345,
+       241
+      ],
+      [
+       2345,
+       273
+      ],
+      [
+       1518,
+       273
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1524,
+       270
+      ],
+      [
+       2360,
+       272
+      ],
+      [
+       2360,
+       304
+      ],
+      [
+       1524,
+       302
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Nicolas Floquet, oncle du futur",
+   "note": "L’oncle de Pierre, 58 ans, de Bussière-Saint-Georges. Il était déjà témoin à sa naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       1602,
+       960
+      ],
+      [
+       2100,
+       960
+      ],
+      [
+       2100,
+       992
+      ],
+      [
+       1602,
+       992
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Antoine Floquet, cousin du futur",
+   "note": "Un cousin de Pierre, 33 ans, de Nouzerines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1604,
+       1046
+      ],
+      [
+       2153,
+       1044
+      ],
+      [
+       2153,
+       1076
+      ],
+      [
+       1604,
+       1078
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "temoin",
+   "nom": "Troisième témoin",
+   "lu": "Antoine Dumery, frère de la future",
+   "note": "Le frère de Madeleine, 31 ans, de Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1604,
+       1132
+      ],
+      [
+       2220,
+       1132
+      ],
+      [
+       2220,
+       1164
+      ],
+      [
+       1604,
+       1164
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "temoin",
+   "nom": "Quatrième témoin",
+   "lu": "Pierre Floquet, ami de la future",
+   "note": "Un autre Pierre Floquet, 23 ans. L’acte le dit ami de la mariée, sans donner de parenté avec le marié.",
+   "zones": [
+    {
+     "p": [
+      [
+       1630,
+       1214
+      ],
+      [
+       2184,
+       1213
+      ],
+      [
+       2184,
+       1245
+      ],
+      [
+       1630,
+       1246
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "François Hippolyte Vaillant",
+   "note": "François Hippolyte Vaillant, seul à signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       419,
+       174
+      ],
+      [
+       1074,
+       173
+      ],
+      [
+       1074,
+       205
+      ],
+      [
+       419,
+       206
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2124,
+       1419
+      ],
+      [
+       2356,
+       1414
+      ],
+      [
+       2356,
+       1446
+      ],
+      [
+       2124,
+       1451
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent soixante-huit, le ",
+   {
+    "p": "date",
+    "t": "Dix"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "Août"
+   },
+   " à dix heures du matin, par-devant Nous ",
+   {
+    "p": "maire",
+    "t": "françois Hippolyte Vaillant, maire"
+   },
+   ", officier de l’État Civil de la commune de ",
+   {
+    "p": "prev",
+    "t": "Préveranges"
+   },
+   ", canton de Châteaumeillant, département du Cher, sont comparus en la Maison Commune"
+  ],
+  [
+   "1° ",
+   {
+    "p": "pierre",
+    "t": "Pierre Floquet"
+   },
+   ", célibataire, âgé de vingt-sept ans, né à ",
+   {
+    "p": "npi",
+    "t": "Saint-Marien (creuse) le vingt-six mars mil huit cent quarante-un"
+   },
+   ", profession de cultivateur, demeurant à Préveranges, fils majeur de ",
+   {
+    "p": "pere",
+    "t": "Jean Floquet, présent et consentant"
+   },
+   ", profession de cultivateur, demeurant à Préveranges, et de ",
+   {
+    "p": "mere",
+    "t": "défunte Marie Furet"
+   }
+  ],
+  [
+   "2° ",
+   {
+    "p": "mad",
+    "t": "Madeleine Dumery"
+   },
+   ", célibataire, âgée de vingt-cinq ans, née à ",
+   {
+    "p": "nma",
+    "t": "Lavaufranche (creuse) le douze octobre mil huit cent quarante-deux"
+   },
+   ", profession de domestique, demeurant à Préveranges, fille majeure de ",
+   {
+    "p": "pmad",
+    "t": "feu Jean Dumery"
+   },
+   " et de ",
+   {
+    "p": "mmad",
+    "t": "défunte Gilberte Trompat"
+   }
+  ],
+  [
+   "Lesquels nous ont requis de procéder à la célébration du mariage (…) publications faites à Préveranges les dimanches dix-neuf et vingt-six Juillet dernier sans opposition. (…) Conditions civiles du présent mariage : ",
+   {
+    "p": "sans",
+    "t": "Sans contrat"
+   }
+  ],
+  [
+   "1° De l’acte de naissance du futur, né à Saint Marien le vingt-six mars mil huit cent quarante-un ;"
+  ],
+  [
+   "2° De l’acte de naissance de la future, née à Lavaufranche le douze octobre mil huit cent quarante-deux ;"
+  ],
+  [
+   "3° ",
+   {
+    "p": "mere",
+    "t": "De l’acte de décès de la mère du futur, décédée à Préveranges le cinq janvier mil huit cent soixante huit"
+   }
+  ],
+  [
+   "4° ",
+   {
+    "p": "pmad",
+    "t": "De l’acte de décès du père de la future, décédé à Saint-Marien, le dix-sept mai mil huit cent quarante-neuf"
+   },
+   " ;"
+  ],
+  [
+   "5° ",
+   {
+    "p": "mmad",
+    "t": "De l’acte de décès de la mère de la future, décédée à Boussac-Bourg (creuse) le deux décembre mil huit cent cinquante-sept"
+   },
+   " ;"
+  ],
+  [
+   "6° Et d’une ",
+   {
+    "p": "gen",
+    "t": "autorisation à contracter mariage délivrée au futur le trois juillet dernier par le Général commandant la 21e Division militaire"
+   }
+  ],
+  [
+   "(…) déclarons, au nom de la loi, que ",
+   {
+    "p": "pierre",
+    "t": "Pierre Floquet"
+   },
+   " et ",
+   {
+    "p": "mad",
+    "t": "Madeleine Dumery"
+   },
+   " sont unis par le Mariage."
+  ],
+  [
+   "1° ",
+   {
+    "p": "t1",
+    "t": "Nicolas Floquet, oncle du futur"
+   },
+   ", âgé de cinquante-huit ans, cultivateur, demeurant à Bussière St Georges (creuse)"
+  ],
+  [
+   "2° ",
+   {
+    "p": "t2",
+    "t": "Antoine Floquet, cousin du futur"
+   },
+   ", âgé de trente-trois ans, cultivateur, demeurant à Nouzerines (creuse)"
+  ],
+  [
+   "3° ",
+   {
+    "p": "t3",
+    "t": "Antoine Dumery, frère de la future"
+   },
+   ", âgé de trente-un ans, cultivateur, demeurant à Préveranges"
+  ],
+  [
+   "4° Et ",
+   {
+    "p": "t4",
+    "t": "Pierre Floquet, ami de la future"
+   },
+   ", âgé de vingt-trois ans, cultivateur, demeurant à Préveranges"
+  ],
+  [
+   "Lecture faite du présent acte, les parties comparantes et les témoins ont déclaré ne savoir signer."
+  ]
+ ],
+ "signatures": [
+  "Le Maire, ",
+  {
+   "p": "maire",
+   "t": "Vaillant"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 10 août 1868"
+  },
+  ", à dix heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "François Hippolyte Vaillant"
+  },
+  ", maire de ",
+  {
+   "p": "prev",
+   "t": "Préveranges"
+  },
+  ", se marient ",
+  {
+   "p": "pierre",
+   "t": "Pierre Floquet"
+  },
+  ", cultivateur, 27 ans, né à ",
+  {
+   "p": "npi",
+   "t": "Saint-Marien le 26 mars 1841"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Jean Floquet"
+  },
+  ", présent et d’accord, et de ",
+  {
+   "p": "mere",
+   "t": "Marie Furet, morte le 5 janvier 1868"
+  },
+  ", et ",
+  {
+   "p": "mad",
+   "t": "Madeleine Dumery"
+  },
+  ", domestique, 25 ans, née à ",
+  {
+   "p": "nma",
+   "t": "Lavaufranche le 12 octobre 1842"
+  },
+  ", fille de ",
+  {
+   "p": "pmad",
+   "t": "Jean Dumery, mort en 1849"
+  },
+  ", et de ",
+  {
+   "p": "mmad",
+   "t": "Gilberte Trompat, morte en 1857"
+  },
+  ". Ils n’ont ",
+  {
+   "p": "sans",
+   "t": "pas de contrat"
+  },
+  ". Pierre présente ",
+  {
+   "p": "gen",
+   "t": "l’autorisation du général commandant la 21e division militaire"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Nicolas Floquet"
+  },
+  ", oncle du marié, ",
+  {
+   "p": "t2",
+   "t": "Antoine Floquet"
+  },
+  ", cousin du marié, ",
+  {
+   "p": "t3",
+   "t": "Antoine Dumery"
+  },
+  ", frère de la mariée, et ",
+  {
+   "p": "t4",
+   "t": "Pierre Floquet"
+  },
+  ", ami de la mariée."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre est le fils de Jean Floquet et de Marie Furet, et Madeleine la fille de Jean Dumery et de Gilberte Trompat."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "L’acte donne trois décès précis : Marie Furet en 1868, Jean Dumery en 1849, Gilberte Trompat en 1857."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

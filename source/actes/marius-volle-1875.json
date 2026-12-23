@@ -1,0 +1,818 @@
+{
+ "titre": "Naissance de Marius Ernest Volle",
+ "date": "26 août 1875",
+ "lieu": "Mézilhac (Ardèche)",
+ "cadre": [
+  1590,
+  310,
+  2960,
+  1950
+ ],
+ "resume": "Ici le maire écrit « Ernest Marius ». Les actes suivants diront Marius Ernest. Son père signe : c’est la première signature d’un Volle de la lignée.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Mention marginale",
+   "Une note ajoutée plus tard à côté de l’acte, ici pour le mariage."
+  ],
+  [
+   "Mas",
+   "Une ferme, avec ses terres."
+  ]
+ ],
+ "source": "Mézilhac (Ardèche), naissances de 1875, acte n° 28. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/marius-volle-1875.jpg",
+ "largeur": 3000,
+ "hauteur": 2022,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "quinze, le vingt six du mois d’août",
+   "note": "Le 26 août 1875. L’acte est écrit le jour même, à quatre heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       2225,
+       494
+      ],
+      [
+       2397,
+       489
+      ],
+      [
+       2397,
+       530
+      ],
+      [
+       2225,
+       535
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2523,
+       501
+      ],
+      [
+       2709,
+       494
+      ],
+      [
+       2709,
+       535
+      ],
+      [
+       2523,
+       542
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1991,
+       536
+      ],
+      [
+       2121,
+       529
+      ],
+      [
+       2121,
+       570
+      ],
+      [
+       1991,
+       577
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jean pierre mathon maire",
+   "note": "Jean Pierre Mathon, le maire du mariage de 1873.",
+   "zones": [
+    {
+     "p": [
+      [
+       2225,
+       583
+      ],
+      [
+       2799,
+       578
+      ],
+      [
+       2799,
+       619
+      ],
+      [
+       2225,
+       624
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2220,
+       1814
+      ],
+      [
+       2685,
+       1791
+      ],
+      [
+       2685,
+       1832
+      ],
+      [
+       2220,
+       1855
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "André volle, vingt sept ans, cultivateur",
+   "note": "André Volle, 27 ans, cultivateur. Il signe en bas à gauche.",
+   "zones": [
+    {
+     "p": [
+      [
+       2397,
+       743
+      ],
+      [
+       2694,
+       736
+      ],
+      [
+       2694,
+       777
+      ],
+      [
+       2397,
+       784
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1909,
+       829
+      ],
+      [
+       2136,
+       824
+      ],
+      [
+       2136,
+       865
+      ],
+      [
+       1909,
+       870
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2438,
+       826
+      ],
+      [
+       2672,
+       821
+      ],
+      [
+       2672,
+       862
+      ],
+      [
+       2438,
+       867
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1822,
+       1758
+      ],
+      [
+       1946,
+       1743
+      ],
+      [
+       1946,
+       1784
+      ],
+      [
+       1822,
+       1799
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chef",
+   "type": "lieu",
+   "nom": "Où ils vivent",
+   "lu": "au chef lieu de la commune de Mezilhac",
+   "note": "Au village de Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       1987,
+       871
+      ],
+      [
+       2843,
+       866
+      ],
+      [
+       2843,
+       907
+      ],
+      [
+       1987,
+       912
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "L’heure de naissance",
+   "lu": "le même jour à un heure du matin",
+   "note": "Le jour même, à une heure du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1995,
+       959
+      ],
+      [
+       2307,
+       957
+      ],
+      [
+       2307,
+       998
+      ],
+      [
+       1995,
+       1000
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2460,
+       963
+      ],
+      [
+       2538,
+       963
+      ],
+      [
+       2538,
+       1004
+      ],
+      [
+       2460,
+       1004
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2717,
+       968
+      ],
+      [
+       2873,
+       970
+      ],
+      [
+       2873,
+       1011
+      ],
+      [
+       2717,
+       1009
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "eliza beydon, vingt huit ans",
+   "note": "Élisa Beydon, 28 ans, ménagère.",
+   "zones": [
+    {
+     "p": [
+      [
+       1950,
+       1118
+      ],
+      [
+       2272,
+       1113
+      ],
+      [
+       2272,
+       1154
+      ],
+      [
+       1950,
+       1159
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1841,
+       1160
+      ],
+      [
+       2242,
+       1154
+      ],
+      [
+       2242,
+       1195
+      ],
+      [
+       1841,
+       1201
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enf",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Erneste marius",
+   "note": "Ernest Marius. Son acte de mariage dira « Marius Ernest ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1605,
+       1038
+      ],
+      [
+       1792,
+       1030
+      ],
+      [
+       1792,
+       1071
+      ],
+      [
+       1605,
+       1079
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1909,
+       1253
+      ],
+      [
+       2261,
+       1250
+      ],
+      [
+       2261,
+       1291
+      ],
+      [
+       1909,
+       1294
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1616,
+       1087
+      ],
+      [
+       1766,
+       1081
+      ],
+      [
+       1766,
+       1122
+      ],
+      [
+       1616,
+       1128
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1624,
+       1133
+      ],
+      [
+       1792,
+       1125
+      ],
+      [
+       1792,
+       1166
+      ],
+      [
+       1624,
+       1174
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "louis mathon, jean vernet",
+   "note": "Louis Mathon, 38 ans, qui habite Laviolle, et Jean Vernet, 37 ans. Ils sont cultivateurs et ils signent.",
+   "zones": [
+    {
+     "p": [
+      [
+       1822,
+       1334
+      ],
+      [
+       2164,
+       1327
+      ],
+      [
+       2164,
+       1368
+      ],
+      [
+       1822,
+       1375
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1916,
+       1471
+      ],
+      [
+       2250,
+       1461
+      ],
+      [
+       2250,
+       1502
+      ],
+      [
+       1916,
+       1512
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1976,
+       1763
+      ],
+      [
+       2325,
+       1750
+      ],
+      [
+       2325,
+       1791
+      ],
+      [
+       1976,
+       1804
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2295,
+       1728
+      ],
+      [
+       2460,
+       1709
+      ],
+      [
+       2460,
+       1750
+      ],
+      [
+       2295,
+       1769
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marge",
+   "type": "doute",
+   "nom": "La mention dans la marge",
+   "lu": "10 août 1898 […] a contracté mariage avec Aimé Julie Mélanie Victoire",
+   "note": "Le greffier a noté le mariage à côté de la naissance. Il écrit « 10 août 1898 » ; l’acte de mariage, lui, est du 10 septembre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1597,
+       1215
+      ],
+      [
+       1728,
+       1215
+      ],
+      [
+       1728,
+       1935
+      ],
+      [
+       1597,
+       1935
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent soixante-",
+   {
+    "p": "date",
+    "t": "quinze"
+   },
+   ", le ",
+   {
+    "p": "date",
+    "t": "vingt six"
+   },
+   " du mois d’",
+   {
+    "p": "date",
+    "t": "août"
+   },
+   ", à quatre heures du soir"
+  ],
+  [
+   "Par devant nous soussigné ",
+   {
+    "p": "maire",
+    "t": "jean pierre mathon maire"
+   },
+   " Officier de l’état civil de la commune de Mezilhac canton d’antraigues département de l’Ardèche, est comparu :"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "André volle"
+   },
+   " âgé de ",
+   {
+    "p": "pere",
+    "t": "vingt sept"
+   },
+   " ans, profession de ",
+   {
+    "p": "pere",
+    "t": "cultivateur"
+   },
+   " demeurant ",
+   {
+    "p": "chef",
+    "t": "au chef lieu de la commune de Mezilhac"
+   }
+  ],
+  [
+   "lequel nous a présenté un enfant du sexe masculin né le ",
+   {
+    "p": "naiss",
+    "t": "même jour"
+   },
+   " à ",
+   {
+    "p": "naiss",
+    "t": "un"
+   },
+   " heure du ",
+   {
+    "p": "naiss",
+    "t": "matin"
+   },
+   " au chef lieu de la commune de Mezilhac"
+  ],
+  [
+   "enfant legitime de lui déclarant et de ",
+   {
+    "p": "mere",
+    "t": "eliza beydon"
+   },
+   " son épouse ",
+   {
+    "p": "mere",
+    "t": "agée de vingt huit ans"
+   },
+   " menagère domiciliée avec son mari"
+  ],
+  [
+   "auquel enfant le dit comparant a déclaré donner les prénoms de ",
+   {
+    "p": "enf",
+    "t": "Erneste marius"
+   }
+  ],
+  [
+   "Lesdites déclaration et présentation faites en présence de ",
+   {
+    "p": "tem",
+    "t": "louis mathon"
+   },
+   " âgé de trente huit ans, profession de cultivateur demeurant au mas du [Beynet ?] commune de la violle"
+  ],
+  [
+   "et de ",
+   {
+    "p": "tem",
+    "t": "jean vernet"
+   },
+   " âgé de trente sept ans, profession de cultivateur demeurant au mas de la pradale commune de Mezilhac"
+  ],
+  [
+   "Après lecture du présent acte, le comparant et les temoins ont signé avec nous maire"
+  ],
+  [
+   "Dans la marge : ",
+   {
+    "p": "marge",
+    "t": "Par acte en date du 10 août 1898 inscrit à la mairie de St Genest Lachamp, Volle Marius Ernest dont la naissance est constatée dans l’acte ci-contre a contracté mariage avec Aimé Julie Mélanie Victoire. Pour mention, le greffier"
+   }
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "pere",
+   "t": "volle"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Mathon"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Vernet"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Mathon mre"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 26 août 1875"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Jean Pierre Mathon, maire"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "André Volle, 27 ans, cultivateur"
+  },
+  ", ",
+  {
+   "p": "chef",
+   "t": "qui vit au village de Mézilhac"
+  },
+  ", présente un garçon ",
+  {
+   "p": "naiss",
+   "t": "né le jour même à une heure du matin"
+  },
+  ", son fils et celui de ",
+  {
+   "p": "mere",
+   "t": "Élisa Beydon, 28 ans"
+  },
+  ". Il l’appelle ",
+  {
+   "p": "enf",
+   "t": "Ernest Marius"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Louis Mathon et Jean Vernet"
+  },
+  ". ",
+  {
+   "p": "marge",
+   "t": "Dans la marge : son mariage de 1898 avec Julie Mélanie Victoire Aimé."
+  }
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Marius est le fils d’André Volle et d’Élisa Beydon."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "C’est bien lui qui épouse Julie Aimé : la mention dans la marge le dit."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

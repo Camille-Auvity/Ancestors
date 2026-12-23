@@ -1,0 +1,608 @@
+{
+ "titre": "Naissance d’Ernestine Floquet",
+ "date": "22 septembre 1900",
+ "lieu": "La Cellette (Creuse)",
+ "cadre": [
+  130,
+  80,
+  1175,
+  590
+ ],
+ "resume": "Ernestine naît à Villeveix, un village de La Cellette, chez ses parents. Son père déclare la naissance le lendemain et signe. Son mariage de 1920 est noté dans la marge.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Est comparu",
+   "S’est présenté devant le maire."
+  ],
+  [
+   "Ménagère",
+   "Femme qui tient la maison."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, La Cellette, 4E47/12 (1893-1902), vue 42, acte n° 15.",
+ "personne": 6,
+ "image": "images/ernestine-1900.jpg",
+ "largeur": 2221,
+ "hauteur": 1546,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b37868a0f3f3/5b37868a1908f.fiche=arko_fiche_60818822af231.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "vingt-trois du mois de septembre",
+   "note": "L’acte est écrit le 23 septembre 1900. Ernestine est née la veille.",
+   "zones": [
+    {
+     "p": [
+      [
+       693,
+       93
+      ],
+      [
+       1150,
+       95
+      ],
+      [
+       1150,
+       130
+      ],
+      [
+       693,
+       128
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "La Cellette",
+   "note": "La Cellette, dans le canton de Châtelus-Malvaleix.",
+   "zones": [
+    {
+     "p": [
+      [
+       866,
+       142
+      ],
+      [
+       1005,
+       142
+      ],
+      [
+       1005,
+       177
+      ],
+      [
+       866,
+       177
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Floquet Pierre",
+   "note": "Pierre Floquet, 32 ans, cultivateur. C’est lui qui déclare la naissance, et il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       1050,
+       167
+      ],
+      [
+       1150,
+       171
+      ],
+      [
+       1150,
+       206
+      ],
+      [
+       1050,
+       202
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       495,
+       181
+      ],
+      [
+       553,
+       183
+      ],
+      [
+       553,
+       218
+      ],
+      [
+       495,
+       216
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       540,
+       512
+      ],
+      [
+       680,
+       512
+      ],
+      [
+       680,
+       562
+      ],
+      [
+       540,
+       562
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vill",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "Villeveix",
+   "note": "Le village où vit la famille, à La Cellette.",
+   "zones": [
+    {
+     "p": [
+      [
+       1027,
+       189
+      ],
+      [
+       1112,
+       193
+      ],
+      [
+       1112,
+       228
+      ],
+      [
+       1027,
+       224
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "le jour d’hier",
+   "note": "Née « le jour d’hier », le 22 septembre, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       904,
+       230
+      ],
+      [
+       1056,
+       230
+      ],
+      [
+       1056,
+       265
+      ],
+      [
+       904,
+       265
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Joffroy Zélie",
+   "note": "Zélie Geoffroy, 27 ans, ménagère. Le maire écrit son nom « Joffroy ».",
+   "zones": [
+    {
+     "p": [
+      [
+       538,
+       276
+      ],
+      [
+       650,
+       276
+      ],
+      [
+       650,
+       311
+      ],
+      [
+       538,
+       311
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ern",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Angèle-Ernestine",
+   "note": "Angèle Ernestine Floquet. La famille l’a connue sous son second prénom, Ernestine.",
+   "zones": [
+    {
+     "p": [
+      [
+       835,
+       331
+      ],
+      [
+       1025,
+       333
+      ],
+      [
+       1025,
+       368
+      ],
+      [
+       835,
+       366
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       168,
+       128
+      ],
+      [
+       450,
+       126
+      ],
+      [
+       450,
+       161
+      ],
+      [
+       168,
+       163
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Pigois Jean",
+   "note": "Jean Pigois, sabotier, 29 ans, de la Maison-Neuve.",
+   "zones": [
+    {
+     "p": [
+      [
+       912,
+       358
+      ],
+      [
+       1006,
+       361
+      ],
+      [
+       1006,
+       396
+      ],
+      [
+       912,
+       393
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       690,
+       505
+      ],
+      [
+       825,
+       505
+      ],
+      [
+       825,
+       545
+      ],
+      [
+       690,
+       545
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Second témoin",
+   "lu": "Ramade Victor",
+   "note": "Victor Ramade, l’instituteur du bourg, 36 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1112,
+       390
+      ],
+      [
+       1155,
+       402
+      ],
+      [
+       1155,
+       437
+      ],
+      [
+       1112,
+       425
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       496,
+       393
+      ],
+      [
+       552,
+       397
+      ],
+      [
+       552,
+       432
+      ],
+      [
+       496,
+       428
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       492,
+       488
+      ],
+      [
+       625,
+       488
+      ],
+      [
+       625,
+       530
+      ],
+      [
+       492,
+       530
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marge",
+   "type": "parent",
+   "nom": "La mention de mariage",
+   "lu": "Mariée à Chatelus-Malvaleix le 27 avril 1920 avec Auvity Victor Marius",
+   "note": "Ajoutée vingt ans plus tard : le mariage d’Ernestine avec Victor Marius Auvity.",
+   "zones": [
+    {
+     "p": [
+      [
+       163,
+       250
+      ],
+      [
+       290,
+       196
+      ],
+      [
+       345,
+       222
+      ],
+      [
+       345,
+       305
+      ],
+      [
+       256,
+       352
+      ],
+      [
+       163,
+       388
+      ],
+      [
+       150,
+       342
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil neuf cent, et le ",
+   {
+    "p": "date",
+    "t": "vingt-trois du mois de septembre"
+   }
+  ],
+  [
+   "à sept heures du matin par-devant nous Vergnolat Annet"
+  ],
+  [
+   "Maire, Officier de l’état civil de la commune de ",
+   {
+    "p": "lieu",
+    "t": "La Cellette"
+   },
+   ", canton"
+  ],
+  [
+   "de Châtelus, département de la Creuse, est comparu le sieur ",
+   {
+    "p": "pere",
+    "t": "Floquet"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "Pierre"
+   },
+   ", cultivateur, âgé de trente-deux ans, domicilié à ",
+   {
+    "p": "vill",
+    "t": "Villeveix"
+   },
+   ", en"
+  ],
+  [
+   "cette commune de La Cellette, père de l’enfant"
+  ],
+  [
+   "Lequel nous a présenté un enfant du sexe féminin né ",
+   {
+    "p": "naiss",
+    "t": "le jour d’hier"
+   },
+   " à"
+  ],
+  [
+   "dix heures du matin à son domicile sus-indiqué fille de lui déclarant"
+  ],
+  [
+   "et de ",
+   {
+    "p": "mere",
+    "t": "Joffroy Zélie"
+   },
+   ", son épouse, ménagère, âgée de vingt-sept ans, domiciliés"
+  ],
+  [
+   "ensemble au susdit lieu de Villeveix"
+  ],
+  [
+   "et auquel il a déclaré donner les prénoms de ",
+   {
+    "p": "ern",
+    "t": "Angèle-Ernestine"
+   }
+  ],
+  [
+   "les dites déclaration et présentation faites en présence des sieurs ",
+   {
+    "p": "t1",
+    "t": "Pigois Jean"
+   },
+   ", sabotier, âgé de"
+  ],
+  [
+   "vingt-neuf ans, domicilié à la Maison-Neuve, en cette commune et ",
+   {
+    "p": "t2",
+    "t": "Ramade"
+   }
+  ],
+  [
+   {
+    "p": "t2",
+    "t": "Victor"
+   },
+   ", instituteur, âgé de trente-six ans, domicilié au bourg de La Cellette"
+  ],
+  [
+   "Et, lecture faite du présent acte, le déclarant et les témoins ont signé avec nous."
+  ],
+  [
+   "Dans la marge : ",
+   {
+    "p": "marge",
+    "t": "Mariée à Chatelus-Malvaleix le 27 avril 1920 avec Auvity Victor Marius"
+   }
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Ernestine est la fille de Pierre Floquet et de Zélie Geoffroy."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Elle a épousé Victor Marius Auvity à Châtelus-Malvaleix le 27 avril 1920."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

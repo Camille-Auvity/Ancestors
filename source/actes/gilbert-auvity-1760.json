@@ -1,0 +1,566 @@
+{
+ "titre": "Baptême de Gilbert Auvity",
+ "date": "28 août 1760",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  150,
+  530,
+  1165,
+  768
+ ],
+ "resume": "La famille est maintenant à Préveranges. Gilbert naît le 27 août à sept heures du soir et il est baptisé le lendemain. C’est le seul lien de la lignée qui repose sur une déduction, voir plus bas.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Labr",
+   "Abréviation de laboureur."
+  ],
+  [
+   "Interpellés",
+   "À qui on a posé la question : « savez-vous signer ? »"
+  ]
+ ],
+ "source": "Registre de Préveranges (Cher), 1744-1790. Photo du registre de la commune, publiée par des bénévoles.",
+ "personne": 2,
+ "image": "images/gilbert-auvity-1760.jpg",
+ "largeur": 2310,
+ "hauteur": 1732,
+ "numeros": true,
+ "lien": "http://180187.free.fr/1744-1790/1760/253vvf.jpg",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cents soixante le vingt huit aoust",
+   "note": "Le 28 août 1760.",
+   "zones": [
+    {
+     "p": [
+      [
+       340,
+       527
+      ],
+      [
+       910,
+       559
+      ],
+      [
+       910,
+       585
+      ],
+      [
+       340,
+       553
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gilbert",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "gilbert",
+   "note": "Gilbert Auvity. Son nom entier est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       633,
+       574
+      ],
+      [
+       741,
+       579
+      ],
+      [
+       741,
+       605
+      ],
+      [
+       633,
+       600
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       204,
+       640
+      ],
+      [
+       317,
+       638
+      ],
+      [
+       317,
+       664
+      ],
+      [
+       204,
+       666
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       199,
+       680
+      ],
+      [
+       300,
+       677
+      ],
+      [
+       300,
+       703
+      ],
+      [
+       199,
+       706
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hier",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né d’hier […] environ sept heures du soir",
+   "note": "Né la veille, 27 août, vers sept heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       743,
+       580
+      ],
+      [
+       859,
+       588
+      ],
+      [
+       859,
+       614
+      ],
+      [
+       743,
+       606
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       345,
+       584
+      ],
+      [
+       656,
+       603
+      ],
+      [
+       656,
+       629
+      ],
+      [
+       345,
+       610
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vil",
+   "type": "doute",
+   "nom": "Le village",
+   "lu": "au village de [moulins ?]",
+   "note": "Le nom du village se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       873,
+       589
+      ],
+      [
+       1127,
+       597
+      ],
+      [
+       1127,
+       623
+      ],
+      [
+       873,
+       615
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "pierre auvity labr",
+   "note": "Pierre Auvity, laboureur. Il a environ 50 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       983,
+       617
+      ],
+      [
+       1074,
+       619
+      ],
+      [
+       1074,
+       645
+      ],
+      [
+       983,
+       643
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       334,
+       613
+      ],
+      [
+       487,
+       621
+      ],
+      [
+       487,
+       647
+      ],
+      [
+       334,
+       639
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "jeanne perrot son epouse",
+   "note": "Jeanne Perrot, épousée en 1744.",
+   "zones": [
+    {
+     "p": [
+      [
+       853,
+       642
+      ],
+      [
+       1107,
+       651
+      ],
+      [
+       1107,
+       677
+      ],
+      [
+       853,
+       668
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       331,
+       644
+      ],
+      [
+       393,
+       646
+      ],
+      [
+       393,
+       672
+      ],
+      [
+       331,
+       670
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "parein gilbert perrot journal.",
+   "note": "Gilbert Perrot, journalier au même village. Il porte le nom de famille de la mère.",
+   "zones": [
+    {
+     "p": [
+      [
+       481,
+       651
+      ],
+      [
+       842,
+       671
+      ],
+      [
+       842,
+       697
+      ],
+      [
+       481,
+       677
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "mareine marguerite pinot",
+   "note": "Marguerite Pinot.",
+   "zones": [
+    {
+     "p": [
+      [
+       362,
+       674
+      ],
+      [
+       684,
+       698
+      ],
+      [
+       684,
+       724
+      ],
+      [
+       362,
+       700
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vic",
+   "type": "temoin",
+   "nom": "Le vicaire",
+   "lu": "Sacrot vic de preveranges",
+   "note": "Sacrot, vicaire de Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       515,
+       725
+      ],
+      [
+       887,
+       736
+      ],
+      [
+       887,
+       762
+      ],
+      [
+       515,
+       751
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cents soixante le vingt huit aoust"
+   },
+   " a eté Baptisé"
+  ],
+  [
+   "par moy vic. soussigné ",
+   {
+    "p": "gilbert",
+    "t": "gilbert"
+   },
+   " ",
+   {
+    "p": "hier",
+    "t": "né d’hier"
+   },
+   " ",
+   {
+    "p": "vil",
+    "t": "au village de [moulins ?]"
+   }
+  ],
+  [
+   {
+    "p": "hier",
+    "t": "environ sept heures du soir"
+   },
+   " du legitime mariage de ",
+   {
+    "p": "pere",
+    "t": "pierre"
+   }
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "auvity labr"
+   },
+   " demeurant au village et de ",
+   {
+    "p": "mere",
+    "t": "jeanne perrot son"
+   }
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "epouse"
+   },
+   " a eté ",
+   {
+    "p": "par",
+    "t": "parein gilbert perrot journal."
+   },
+   " au meme village"
+  ],
+  [
+   "et ",
+   {
+    "p": "mar",
+    "t": "mareine marguerite pinot"
+   },
+   " qui ont declarés ne savoir signer"
+  ],
+  [
+   "de ce interpellés"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "vic",
+   "t": "Sacrot vic de preveranges"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 28 août 1760"
+  },
+  " a été baptisé ",
+  {
+   "p": "gilbert",
+   "t": "Gilbert"
+  },
+  ", ",
+  {
+   "p": "hier",
+   "t": "né la veille vers sept heures du soir"
+  },
+  " ",
+  {
+   "p": "vil",
+   "t": "dans un village au nom peu lisible"
+  },
+  ", fils légitime de ",
+  {
+   "p": "pere",
+   "t": "Pierre Auvity, laboureur"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "Jeanne Perrot, son épouse"
+  },
+  ". Parrain : ",
+  {
+   "p": "par",
+   "t": "Gilbert Perrot, journalier"
+  },
+  ". Marraine : ",
+  {
+   "p": "mar",
+   "t": "Marguerite Pinot"
+  },
+  ". Ils ont déclaré ne pas savoir signer. ",
+  {
+   "p": "vic",
+   "t": "Sacrot, vicaire de Préveranges"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Ce Gilbert est le fils de Pierre Auvity et de Jeanne Perrot."
+  },
+  {
+   "statut": "Très probable",
+   "texte": "C’est le Gilbert qu’on retrouve à Mesples, le père de Denis. Aucun acte ne le dit. L’indice : en 1814, un témoin du mariage de Denis est son « cousin germain » Gilbert, 46 ans. Ce cousin est très probablement le fils de François, né en 1768. François et le père de Denis seraient donc frères, et l’enfant de 1760 est le seul fils Gilbert connu du couple."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

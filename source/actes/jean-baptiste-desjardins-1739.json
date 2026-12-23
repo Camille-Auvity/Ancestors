@@ -1,0 +1,473 @@
+{
+ "titre": "Baptême de Jean-Baptiste Desjardins",
+ "date": "14 août 1739",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  1160,
+  580,
+  2170,
+  1010
+ ],
+ "resume": "Le plus ancien acte des Desjardins. Le curé écrit le nom comme il l’entend : « Degardin ». Le parrain signe lui-même, d’une main lente, lettre après lettre.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Marcq",
+   "La marque, souvent une croix, de quelqu’un qui ne sait pas signer."
+  ]
+ ],
+ "source": "Archives départementales du Nord, Hordain, 5 Mi 050 R 018, vue 69.",
+ "personne": 1,
+ "image": "images/jean-baptiste-desjardins-1739.jpg",
+ "largeur": 2286,
+ "hauteur": 1806,
+ "numeros": true,
+ "lien": "https://archivesdepartementales.lenord.fr/ark:/33518/vgkfbr27hql0/e185783f-1848-410c-9b89-ad80a8ceb3b8",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cens trent neuf le quatorze aout […] né le treize",
+   "note": "Né le 13 août 1739, baptisé le lendemain.",
+   "zones": [
+    {
+     "p": [
+      [
+       1187,
+       642
+      ],
+      [
+       1973,
+       654
+      ],
+      [
+       1973,
+       689
+      ],
+      [
+       1187,
+       677
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1694,
+       697
+      ],
+      [
+       1897,
+       699
+      ],
+      [
+       1897,
+       734
+      ],
+      [
+       1694,
+       732
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Jean Baptiste degardin",
+   "note": "Jean-Baptiste, l’ancêtre de Cam. « Degardin » est la forme picarde de Desjardins.",
+   "zones": [
+    {
+     "p": [
+      [
+       1290,
+       694
+      ],
+      [
+       1658,
+       697
+      ],
+      [
+       1658,
+       732
+      ],
+      [
+       1290,
+       729
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Jean françois",
+   "note": "Jean François. Il est absent au baptême. Sa propre naissance n’a pas été trouvée.",
+   "zones": [
+    {
+     "p": [
+      [
+       2041,
+       694
+      ],
+      [
+       2135,
+       694
+      ],
+      [
+       2135,
+       729
+      ],
+      [
+       2041,
+       729
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1184,
+       737
+      ],
+      [
+       1300,
+       737
+      ],
+      [
+       1300,
+       772
+      ],
+      [
+       1184,
+       772
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neve",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "marie margtte neve",
+   "note": "Marie Marguerite Neve. Le prénom est abrégé.",
+   "zones": [
+    {
+     "p": [
+      [
+       1425,
+       740
+      ],
+      [
+       1788,
+       740
+      ],
+      [
+       1788,
+       775
+      ],
+      [
+       1425,
+       775
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "Jean françois margerin",
+   "note": "Il signe en grosses lettres détachées.",
+   "zones": [
+    {
+     "p": [
+      [
+       1311,
+       775
+      ],
+      [
+       1675,
+       779
+      ],
+      [
+       1675,
+       814
+      ],
+      [
+       1311,
+       810
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1184,
+       894
+      ],
+      [
+       1582,
+       894
+      ],
+      [
+       1582,
+       929
+      ],
+      [
+       1184,
+       929
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "marie philippe neve",
+   "note": "Elle porte le nom de la mère. L’acte ne dit pas leur parenté. Elle fait une marque, faute de savoir écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       1184,
+       821
+      ],
+      [
+       1542,
+       821
+      ],
+      [
+       1542,
+       856
+      ],
+      [
+       1184,
+       856
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1615,
+       952
+      ],
+      [
+       1932,
+       960
+      ],
+      [
+       1932,
+       995
+      ],
+      [
+       1615,
+       987
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Leclercq",
+   "note": "Le curé Leclercq.",
+   "zones": [
+    {
+     "p": [
+      [
+       1954,
+       960
+      ],
+      [
+       2122,
+       960
+      ],
+      [
+       2122,
+       995
+      ],
+      [
+       1954,
+       995
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cens trent neuf le quatorze aout"
+   },
+   " a ete"
+  ],
+  [
+   "batizé ",
+   {
+    "p": "jb",
+    "t": "Jean Baptiste degardin"
+   },
+   " ",
+   {
+    "p": "date",
+    "t": "né le treize"
+   },
+   " fils de ",
+   {
+    "p": "jean",
+    "t": "Jean"
+   }
+  ],
+  [
+   {
+    "p": "jean",
+    "t": "françois"
+   },
+   " et de ",
+   {
+    "p": "neve",
+    "t": "marie margtte neve"
+   },
+   " son epouse legitime"
+  ],
+  [
+   "parein ",
+   {
+    "p": "par",
+    "t": "Jean françois margerin"
+   },
+   " qui a signé, mareine"
+  ],
+  [
+   {
+    "p": "mar",
+    "t": "marie philippe neve"
+   },
+   " qui a mis sa marcq pour ne scavoir"
+  ],
+  [
+   "pas ecrire tous deux de cette paroisse le pere absent"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "par",
+   "t": "Jean françois margerin"
+  },
+  " — marcq de ",
+  {
+   "p": "mar",
+   "t": "marie philippe neve"
+  },
+  " — ",
+  {
+   "p": "cure",
+   "t": "Leclercq"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 14 août 1739"
+  },
+  " a été baptisé ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste Desjardins"
+  },
+  ", né la veille, fils de ",
+  {
+   "p": "jean",
+   "t": "Jean François"
+  },
+  " et de ",
+  {
+   "p": "neve",
+   "t": "Marie Marguerite Neve"
+  },
+  ". Parrain : ",
+  {
+   "p": "par",
+   "t": "Jean François Margerin"
+  },
+  ", qui a signé. Marraine : ",
+  {
+   "p": "mar",
+   "t": "Marie Philippe Neve"
+  },
+  ", qui a fait sa marque. Le père est absent. ",
+  {
+   "p": "cure",
+   "t": "Leclercq, curé"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean-Baptiste est le fils de Jean François et de Marie Marguerite Neve. Son mariage de 1762 nomme les mêmes parents."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Le mariage de ses parents et la naissance de Jean François n’ont pas été trouvés."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

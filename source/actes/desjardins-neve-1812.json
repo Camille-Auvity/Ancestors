@@ -1,0 +1,1061 @@
+{
+ "titre": "Mariage de Jean-Baptiste Desjardins et Albertine Nève",
+ "date": "30 décembre 1812",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  260,
+  80,
+  2080,
+  1390
+ ],
+ "resume": "Jean-Baptiste couvre les toits de paille. Il a vingt ans et sept mois, elle en a vingt-huit. Ils se marient un soir de décembre, à six heures, sous Napoléon.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Couvreur de paille",
+   "Artisan qui pose les toits de chaume."
+  ],
+  [
+   "Mineur",
+   "Un homme pouvait se marier sans l’accord de ses parents à partir de 25 ans."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/desjardins-neve-1812.jpg",
+ "largeur": 2152,
+ "hauteur": 1480,
+ "numeros": true,
+ "lien": "",
+ "aide": "L’acte commence en bas de la page de gauche et finit sur celle de droite. En fin d’acte, « les troisième » est une erreur du greffier : c’est le quatrième témoin qui ne sait pas signer.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent douze, le trente du mois de decembre a six heures du soir",
+   "note": "Le 30 décembre 1812, à dix-huit heures.",
+   "zones": [
+    {
+     "p": [
+      [
+       302,
+       835
+      ],
+      [
+       1076,
+       826
+      ],
+      [
+       1076,
+       862
+      ],
+      [
+       302,
+       871
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       305,
+       873
+      ],
+      [
+       402,
+       871
+      ],
+      [
+       402,
+       907
+      ],
+      [
+       305,
+       909
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "jean Baptiste Desjardin agé de vingt ans et sept mois, couvreur de paille",
+   "note": "Jean-Baptiste, né vers mai 1792. Il signe « jean baptiste desjardains ».",
+   "zones": [
+    {
+     "p": [
+      [
+       595,
+       926
+      ],
+      [
+       1063,
+       926
+      ],
+      [
+       1063,
+       962
+      ],
+      [
+       595,
+       962
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       305,
+       966
+      ],
+      [
+       764,
+       962
+      ],
+      [
+       764,
+       998
+      ],
+      [
+       305,
+       1002
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1437,
+       619
+      ],
+      [
+       1782,
+       606
+      ],
+      [
+       1782,
+       642
+      ],
+      [
+       1437,
+       655
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1316,
+       1102
+      ],
+      [
+       1614,
+       1088
+      ],
+      [
+       1614,
+       1124
+      ],
+      [
+       1316,
+       1138
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "albert",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "albert Desjardin son pere agé de quarante huit ans, journalier",
+   "note": "Albert, le marié de 1787. Il accompagne son fils encore mineur.",
+   "zones": [
+    {
+     "p": [
+      [
+       730,
+       997
+      ],
+      [
+       1072,
+       996
+      ],
+      [
+       1072,
+       1032
+      ],
+      [
+       730,
+       1033
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       305,
+       1036
+      ],
+      [
+       811,
+       1032
+      ],
+      [
+       811,
+       1068
+      ],
+      [
+       305,
+       1072
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jf",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "jeanne françoise françois sa mere, fileuse",
+   "note": "Jeanne Françoise François.",
+   "zones": [
+    {
+     "p": [
+      [
+       370,
+       1076
+      ],
+      [
+       973,
+       1076
+      ],
+      [
+       973,
+       1112
+      ],
+      [
+       370,
+       1112
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alb",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "albertine joseph neve agée de vingt huit ans, fileuse",
+   "note": "Albertine, née vers 1784. Joseph était un deuxième prénom courant pour les femmes du Nord.",
+   "zones": [
+    {
+     "p": [
+      [
+       300,
+       1119
+      ],
+      [
+       1076,
+       1112
+      ],
+      [
+       1076,
+       1148
+      ],
+      [
+       300,
+       1155
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1859,
+       600
+      ],
+      [
+       1993,
+       598
+      ],
+      [
+       1993,
+       634
+      ],
+      [
+       1859,
+       636
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1266,
+       658
+      ],
+      [
+       1425,
+       658
+      ],
+      [
+       1425,
+       694
+      ],
+      [
+       1266,
+       694
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mat",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "mathieu neve, journalier",
+   "note": "Mathieu Nève, présent.",
+   "zones": [
+    {
+     "p": [
+      [
+       982,
+       1151
+      ],
+      [
+       1076,
+       1151
+      ],
+      [
+       1076,
+       1187
+      ],
+      [
+       982,
+       1187
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       296,
+       1196
+      ],
+      [
+       530,
+       1195
+      ],
+      [
+       530,
+       1231
+      ],
+      [
+       296,
+       1232
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flo",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "florentine joseph Barbotin, fileuse, Décédée a hordaing",
+   "note": "Florentine Joseph Barbotin, morte avant ce mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       554,
+       1235
+      ],
+      [
+       1072,
+       1231
+      ],
+      [
+       1072,
+       1267
+      ],
+      [
+       554,
+       1271
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       294,
+       1280
+      ],
+      [
+       559,
+       1277
+      ],
+      [
+       559,
+       1313
+      ],
+      [
+       294,
+       1316
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "theodore dupas ; desjardin albert, frere de l’époux ; jean Baptiste neve, frere de l’épouse ; pierre simon, beau frere",
+   "note": "Le frère du marié est jardinier. C’est lui, ou leur père, qui signe « albert dejardin ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1675,
+       681
+      ],
+      [
+       1868,
+       674
+      ],
+      [
+       1868,
+       710
+      ],
+      [
+       1675,
+       717
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1762,
+       713
+      ],
+      [
+       1955,
+       706
+      ],
+      [
+       1955,
+       742
+      ],
+      [
+       1762,
+       749
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1684,
+       752
+      ],
+      [
+       1891,
+       747
+      ],
+      [
+       1891,
+       783
+      ],
+      [
+       1684,
+       788
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1943,
+       741
+      ],
+      [
+       2021,
+       738
+      ],
+      [
+       2021,
+       774
+      ],
+      [
+       1943,
+       777
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1262,
+       802
+      ],
+      [
+       1434,
+       799
+      ],
+      [
+       1434,
+       835
+      ],
+      [
+       1262,
+       838
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1943,
+       779
+      ],
+      [
+       2014,
+       778
+      ],
+      [
+       2014,
+       814
+      ],
+      [
+       1943,
+       815
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1262,
+       843
+      ],
+      [
+       1412,
+       840
+      ],
+      [
+       1412,
+       876
+      ],
+      [
+       1262,
+       879
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1525,
+       834
+      ],
+      [
+       1689,
+       832
+      ],
+      [
+       1689,
+       868
+      ],
+      [
+       1525,
+       870
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1521,
+       875
+      ],
+      [
+       1816,
+       865
+      ],
+      [
+       1816,
+       901
+      ],
+      [
+       1521,
+       911
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1521,
+       1060
+      ],
+      [
+       1791,
+       1055
+      ],
+      [
+       1791,
+       1091
+      ],
+      [
+       1521,
+       1096
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1807,
+       1063
+      ],
+      [
+       1973,
+       1061
+      ],
+      [
+       1973,
+       1097
+      ],
+      [
+       1807,
+       1099
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1680,
+       1098
+      ],
+      [
+       1921,
+       1095
+      ],
+      [
+       1921,
+       1131
+      ],
+      [
+       1680,
+       1134
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "fardel maire",
+   "note": "Le maire Fardel. Un autre Fardel sera maire en 1844.",
+   "zones": [
+    {
+     "p": [
+      [
+       1602,
+       1156
+      ],
+      [
+       1746,
+       1154
+      ],
+      [
+       1746,
+       1190
+      ],
+      [
+       1602,
+       1192
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1591,
+       1187
+      ],
+      [
+       1696,
+       1186
+      ],
+      [
+       1696,
+       1222
+      ],
+      [
+       1591,
+       1223
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent douze, le trente du mois de decembre a six heures"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "du soir"
+   },
+   ", pardevant nous Maire officier de l’état civil de la"
+  ],
+  [
+   "commune d’hordaing, canton de bouchain, departement du"
+  ],
+  [
+   "nord, sont comparus ",
+   {
+    "p": "jb",
+    "t": "jean Baptiste Desjardin agé de vingt"
+   }
+  ],
+  [
+   {
+    "p": "jb",
+    "t": "ans et sept mois, couvreur de paille"
+   },
+   ", né et domicilié à"
+  ],
+  [
+   "hordaing, fils mineur assisté d’",
+   {
+    "p": "albert",
+    "t": "albert Desjardin son pere"
+   }
+  ],
+  [
+   {
+    "p": "albert",
+    "t": "agé de quarante huit ans, journalier"
+   },
+   " domicilié à hordaing"
+  ],
+  [
+   "et de ",
+   {
+    "p": "jf",
+    "t": "jeanne françoise françois sa mere, fileuse"
+   },
+   ", et"
+  ],
+  [
+   {
+    "p": "alb",
+    "t": "albertine joseph neve agée de vingt huit ans, fileuse"
+   }
+  ],
+  [
+   "née et domiciliée à hordaing, fille majeure de ",
+   {
+    "p": "mat",
+    "t": "mathieu"
+   }
+  ],
+  [
+   {
+    "p": "mat",
+    "t": "neve, journalier"
+   },
+   " en la même résidence, ci présent et"
+  ],
+  [
+   "consentant, et de ",
+   {
+    "p": "flo",
+    "t": "florentine joseph Barbotin, fileuse,"
+   }
+  ],
+  [
+   {
+    "p": "flo",
+    "t": "Décédée à hordaing"
+   },
+   ", comme il est constaté par acte de"
+  ],
+  [
+   "décès de ladite commune, lesquels nous ont requis"
+  ],
+  [
+   "de proceder à la célébration du mariage projetté entre eux"
+  ],
+  [
+   "et dont les publications ont été faites devant la principale"
+  ],
+  [
+   "porte de notre maison commune, savoir, la premiere"
+  ],
+  [
+   "le dimanche vingt du mois de décembre, de l’an mil huit"
+  ],
+  [
+   "cent douze, à l’issue de la messe paroissiale et la"
+  ],
+  [
+   "seconde le dimanche vingt sept du même mois et année"
+  ],
+  [
+   "et même heure, aucune opposition au dit mariage ne"
+  ],
+  [
+   "nous ayant été signifiée, faisant droit à leur requisition"
+  ],
+  [
+   "après avoir donné lecture de toutes les pièces cidessus"
+  ],
+  [
+   "mentionnées et du chapitre VI du titre du code civil"
+  ],
+  [
+   "intitulé du mariage, avons demandé au futur époux"
+  ],
+  [
+   "et à la future épouse, s’ils veulent se prendre pour"
+  ],
+  [
+   "mari et pour femme, chacun d’eux ayant repondu"
+  ],
+  [
+   "séparément et affirmativement, declarons au nom de"
+  ],
+  [
+   "la loi que ",
+   {
+    "p": "jb",
+    "t": "jean Baptiste desjardin"
+   },
+   " et ",
+   {
+    "p": "alb",
+    "t": "albertine"
+   }
+  ],
+  [
+   {
+    "p": "alb",
+    "t": "joseph neve"
+   },
+   " sont unis par le mariage, de quoi"
+  ],
+  [
+   "avons dressé acte en presence, de ",
+   {
+    "p": "tem",
+    "t": "theodore dupas"
+   },
+   " agé de"
+  ],
+  [
+   "quarante deux ans, journalier, de ",
+   {
+    "p": "tem",
+    "t": "desjardin albert"
+   },
+   " agé"
+  ],
+  [
+   "de vingt cinq ans, jardinier ",
+   {
+    "p": "tem",
+    "t": "frere de l’époux"
+   },
+   ", de ",
+   {
+    "p": "tem",
+    "t": "jean"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Baptiste neve"
+   },
+   " agé de trente trois ans, journalier, ",
+   {
+    "p": "tem",
+    "t": "frere"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "de l’épouse"
+   },
+   ", et de ",
+   {
+    "p": "tem",
+    "t": "pierre simon"
+   },
+   " agé de trente trois ans,"
+  ],
+  [
+   "aussi journalier, ",
+   {
+    "p": "tem",
+    "t": "beau frere de l’épouse"
+   },
+   ", tous quatre"
+  ],
+  [
+   "domiciliés à hordaing ; lesquels après qu’il leur en a été"
+  ],
+  [
+   "ainsi donné lecture, les trois premiers temoins ont signé"
+  ],
+  [
+   "avec nous de même que l’époux, les troisieme ainsi que"
+  ],
+  [
+   "l’épouse ayant déclaré ne savoir signer"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "albert dejardin — j : b : neve"
+  },
+  " — ",
+  {
+   "p": "jb",
+   "t": "jean baptiste desjardains"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "theodore dupas"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "fardel maire"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 30 décembre 1812 à six heures du soir"
+  },
+  ", ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste Desjardins, couvreur en paille, 20 ans et 7 mois"
+  },
+  ", fils d’",
+  {
+   "p": "albert",
+   "t": "Albert Desjardins, journalier, 48 ans"
+  },
+  ", et de ",
+  {
+   "p": "jf",
+   "t": "Jeanne Françoise François, fileuse"
+  },
+  ", a épousé ",
+  {
+   "p": "alb",
+   "t": "Albertine Joseph Nève, fileuse, 28 ans"
+  },
+  ", fille de ",
+  {
+   "p": "mat",
+   "t": "Mathieu Nève, journalier"
+  },
+  ", et de ",
+  {
+   "p": "flo",
+   "t": "Florentine Joseph Barbotin, décédée"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Théodore Dupas, Albert Desjardins, frère du marié, Jean-Baptiste Nève, frère de la mariée, et Pierre Simon, son beau-frère"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "Fardel, maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean-Baptiste est le fils d’Albert Desjardins et de Jeanne Françoise François."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Albertine est la fille de Mathieu Nève et de Florentine Joseph Barbotin."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Marie Marguerite Neve, la grand-mère d’Albert le père, portait le même nom qu’Albertine. Aucun acte ne dit si les deux familles sont parentes."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

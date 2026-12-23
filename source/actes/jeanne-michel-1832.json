@@ -1,0 +1,810 @@
+{
+ "titre": "Décès de Jeanne Michel, veuve de Pierre Volle",
+ "date": "15 décembre 1832",
+ "lieu": "Mézilhac (Ardèche)",
+ "cadre": [
+  0,
+  340,
+  1183,
+  1520
+ ],
+ "resume": "Jeanne meurt moins de deux ans après Pierre, au même endroit. Sa mère s’appelle Jeanne Volle : deux familles qui se croisent sans doute depuis longtemps.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Ménagère",
+   "Femme qui tient la maison, souvent aussi la ferme."
+  ]
+ ],
+ "source": "Archives départementales de l’Ardèche, Mézilhac, NC 16391, vue 11, acte n° 18.",
+ "personne": 1,
+ "image": "images/jeanne-michel-1832.jpg",
+ "largeur": 1183,
+ "hauteur": 1696,
+ "numeros": false,
+ "lien": "https://archives.ardeche.fr/ark:/39673/vtad7be924203e3ad89/daogrp/0/11",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "mil huit cent trente deux, le seize du mois de decembre",
+   "note": "Le 16 décembre 1832, à onze heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       328,
+       371
+      ],
+      [
+       795,
+       362
+      ],
+      [
+       795,
+       396
+      ],
+      [
+       328,
+       405
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       865,
+       359
+      ],
+      [
+       959,
+       356
+      ],
+      [
+       959,
+       390
+      ],
+      [
+       865,
+       393
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       379,
+       406
+      ],
+      [
+       606,
+       400
+      ],
+      [
+       606,
+       434
+      ],
+      [
+       379,
+       440
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jacque aulagnier",
+   "note": "Jacques Aulagnier, qui avait déjà signé l’acte de Pierre.",
+   "zones": [
+    {
+     "p": [
+      [
+       486,
+       445
+      ],
+      [
+       915,
+       436
+      ],
+      [
+       915,
+       470
+      ],
+      [
+       486,
+       479
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       545,
+       1464
+      ],
+      [
+       900,
+       1450
+      ],
+      [
+       900,
+       1484
+      ],
+      [
+       545,
+       1498
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mez",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Mezilhac",
+   "note": "Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       467,
+       512
+      ],
+      [
+       701,
+       506
+      ],
+      [
+       701,
+       540
+      ],
+      [
+       467,
+       546
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dec",
+   "type": "temoin",
+   "nom": "Les déclarants",
+   "lu": "jean antoine [chastagnier ?], louis vialle",
+   "note": "Deux voisins de 38 ans, cultivateurs. Ils ne savent pas écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       309,
+       586
+      ],
+      [
+       839,
+       577
+      ],
+      [
+       839,
+       611
+      ],
+      [
+       309,
+       620
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       309,
+       706
+      ],
+      [
+       543,
+       701
+      ],
+      [
+       543,
+       735
+      ],
+      [
+       309,
+       740
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "epoux",
+   "nom": "La défunte",
+   "lu": "jeanne michel",
+   "note": "Jeanne Michel. La marge ajoute son second prénom, Marie.",
+   "zones": [
+    {
+     "p": [
+      [
+       669,
+       794
+      ],
+      [
+       934,
+       792
+      ],
+      [
+       934,
+       826
+      ],
+      [
+       669,
+       828
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       35,
+       397
+      ],
+      [
+       208,
+       394
+      ],
+      [
+       208,
+       428
+      ],
+      [
+       35,
+       431
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       32,
+       469
+      ],
+      [
+       196,
+       466
+      ],
+      [
+       196,
+       500
+      ],
+      [
+       32,
+       503
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       44,
+       513
+      ],
+      [
+       215,
+       512
+      ],
+      [
+       215,
+       546
+      ],
+      [
+       44,
+       547
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mari",
+   "type": "parent",
+   "nom": "Son mari",
+   "lu": "femme de feu pierre volle",
+   "note": "Pierre Volle, mort en mars 1831. Ces mots sont ajoutés devant la ligne.",
+   "zones": [
+    {
+     "p": [
+      [
+       196,
+       848
+      ],
+      [
+       625,
+       831
+      ],
+      [
+       625,
+       865
+      ],
+      [
+       196,
+       882
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "soixante",
+   "note": "Soixante ans. En 1809, un autre acte lui donne 40 ans : elle serait donc née entre 1769 et 1772.",
+   "zones": [
+    {
+     "p": [
+      [
+       735,
+       830
+      ],
+      [
+       953,
+       824
+      ],
+      [
+       953,
+       858
+      ],
+      [
+       735,
+       864
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "men",
+   "type": "lieu",
+   "nom": "Son métier",
+   "lu": "ménagère",
+   "note": "Ménagère. Le maire a barré un premier mot.",
+   "zones": [
+    {
+     "p": [
+      [
+       435,
+       870
+      ],
+      [
+       656,
+       864
+      ],
+      [
+       656,
+       898
+      ],
+      [
+       435,
+       904
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feu",
+   "type": "lieu",
+   "nom": "Où elle vit",
+   "lu": "la feuille",
+   "note": "La Feuille, comme Pierre.",
+   "zones": [
+    {
+     "p": [
+      [
+       827,
+       861
+      ],
+      [
+       1063,
+       857
+      ],
+      [
+       1063,
+       891
+      ],
+      [
+       827,
+       895
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu jacque michel",
+   "note": "Jacques Michel, déjà mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       421,
+       951
+      ],
+      [
+       953,
+       932
+      ],
+      [
+       953,
+       966
+      ],
+      [
+       421,
+       985
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "feu jeanne volle",
+   "note": "Jeanne Volle, déjà morte. Son lien avec la famille de Pierre n’est pas connu.",
+   "zones": [
+    {
+     "p": [
+      [
+       348,
+       1021
+      ],
+      [
+       848,
+       1010
+      ],
+      [
+       848,
+       1044
+      ],
+      [
+       348,
+       1055
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "quinze decembre, onze heures du soir",
+   "note": "Le 15 décembre 1832, à onze heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       470,
+       1097
+      ],
+      [
+       572,
+       1094
+      ],
+      [
+       572,
+       1128
+      ],
+      [
+       470,
+       1131
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       815,
+       1086
+      ],
+      [
+       1006,
+       1076
+      ],
+      [
+       1006,
+       1110
+      ],
+      [
+       815,
+       1120
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       279,
+       1136
+      ],
+      [
+       355,
+       1133
+      ],
+      [
+       355,
+       1167
+      ],
+      [
+       279,
+       1170
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       555,
+       1128
+      ],
+      [
+       638,
+       1126
+      ],
+      [
+       638,
+       1160
+      ],
+      [
+       555,
+       1162
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil huit cent trente deux"
+   },
+   ", le ",
+   {
+    "p": "date",
+    "t": "seize"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "decembre"
+   },
+   " à onze heure du matin"
+  ],
+  [
+   "Par-devant nous ",
+   {
+    "p": "maire",
+    "t": "jacque aulagnier"
+   },
+   ", Officier de l’état civil de la commune de ",
+   {
+    "p": "mez",
+    "t": "Mezilhac"
+   },
+   " canton d’antraigues, département de l’Ardèche, sont comparus :"
+  ],
+  [
+   "1° ",
+   {
+    "p": "dec",
+    "t": "jean antoine [chastagnier ?]"
+   },
+   " âgé de trente huit ans, profession de cultivateur demeurant à mezilhac, voisin de la défunte"
+  ],
+  [
+   "2° ",
+   {
+    "p": "dec",
+    "t": "louis vialle"
+   },
+   " âgé de trente huit ans, profession de cultivateur demeurant à [Sagne ?], voisin de la défunte"
+  ],
+  [
+   "Lesquels nous ont déclaré que ",
+   {
+    "p": "jeanne",
+    "t": "jeanne michel"
+   },
+   " ",
+   {
+    "p": "mari",
+    "t": "femme de feu pierre volle"
+   },
+   " âgé de ",
+   {
+    "p": "age",
+    "t": "soixante"
+   },
+   " ans, profession de ",
+   {
+    "p": "men",
+    "t": "ménagère"
+   },
+   " demeurant à ",
+   {
+    "p": "feu",
+    "t": "la feuille"
+   }
+  ],
+  [
+   "fille de ",
+   {
+    "p": "pere",
+    "t": "feu jacque michel"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "feu jeanne volle"
+   }
+  ],
+  [
+   "est décédé le ",
+   {
+    "p": "mort",
+    "t": "quinze"
+   },
+   " du mois de ",
+   {
+    "p": "mort",
+    "t": "decembre"
+   },
+   " à ",
+   {
+    "p": "mort",
+    "t": "onze"
+   },
+   " heure du ",
+   {
+    "p": "mort",
+    "t": "soir"
+   },
+   " dans maison située en la commune de mezilhac"
+  ],
+  [
+   "Et ont, les declarans ont [dit] etre illiteré ainsi que les temoins et nous aulagnier maire avons signé"
+  ],
+  [
+   "l’acte ci-dessus, après qu’il leur en a été fait lecture"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "aulagnier"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 16 décembre 1832"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Jacques Aulagnier"
+  },
+  ", maire de ",
+  {
+   "p": "mez",
+   "t": "Mézilhac"
+  },
+  ", ",
+  {
+   "p": "dec",
+   "t": "deux voisins"
+  },
+  " déclarent la mort de ",
+  {
+   "p": "jeanne",
+   "t": "Jeanne Michel"
+  },
+  ", ",
+  {
+   "p": "men",
+   "t": "ménagère"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "60 ans"
+  },
+  ", ",
+  {
+   "p": "mari",
+   "t": "veuve de Pierre Volle"
+  },
+  ", qui vivait ",
+  {
+   "p": "feu",
+   "t": "à La Feuille"
+  },
+  ". Elle était la fille de ",
+  {
+   "p": "pere",
+   "t": "feu Jacques Michel"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "feue Jeanne Volle"
+  },
+  ". Elle est morte ",
+  {
+   "p": "mort",
+   "t": "le 15 décembre à onze heures du soir"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jeanne Michel est la femme de Pierre Volle."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Ses parents sont Jacques Michel et Jeanne Volle."
+  },
+  {
+   "statut": "Non prouvé",
+   "texte": "Un lien de parenté entre Jeanne Volle et la famille de Pierre."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

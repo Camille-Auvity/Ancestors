@@ -1,0 +1,716 @@
+{
+ "titre": "Décès d’Antoine Roch Velay",
+ "date": "8 mai 1888",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  1515,
+  765,
+  2800,
+  1390
+ ],
+ "resume": "Antoine Roch meurt à 60 ans, chez lui. Le nom est maintenant « Velay » partout, même pour son père. Le surnom « Vellein » a disparu.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Fusterie",
+   "Dans le Midi, la rue des « fustiers », les charpentiers."
+  ]
+ ],
+ "source": "Orange (Vaucluse), décès de 1888, acte n° 91. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/antoine-roch-velay-1888.jpg",
+ "largeur": 3000,
+ "hauteur": 2134,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "huit et le Neuf Mai",
+   "note": "Le 9 mai 1888, à neuf heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       2220,
+       789
+      ],
+      [
+       2280,
+       789
+      ],
+      [
+       2280,
+       831
+      ],
+      [
+       2220,
+       831
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2379,
+       790
+      ],
+      [
+       2649,
+       790
+      ],
+      [
+       2649,
+       832
+      ],
+      [
+       2379,
+       832
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "Louis Laugier adjoint",
+   "note": "Louis Laugier, adjoint au maire.",
+   "zones": [
+    {
+     "p": [
+      [
+       2474,
+       831
+      ],
+      [
+       2769,
+       832
+      ],
+      [
+       2769,
+       874
+      ],
+      [
+       2474,
+       873
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2062,
+       1315
+      ],
+      [
+       2305,
+       1308
+      ],
+      [
+       2305,
+       1350
+      ],
+      [
+       2062,
+       1357
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les déclarants",
+   "lu": "Frédéric Barnavon, Calixte Berger",
+   "note": "Un armurier de 32 ans et un fabricant de 43 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2129,
+       914
+      ],
+      [
+       2484,
+       915
+      ],
+      [
+       2484,
+       957
+      ],
+      [
+       2129,
+       956
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1890,
+       952
+      ],
+      [
+       2294,
+       956
+      ],
+      [
+       2294,
+       998
+      ],
+      [
+       1890,
+       994
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1795,
+       1325
+      ],
+      [
+       2009,
+       1315
+      ],
+      [
+       2009,
+       1357
+      ],
+      [
+       1795,
+       1367
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2357,
+       1327
+      ],
+      [
+       2558,
+       1327
+      ],
+      [
+       2558,
+       1369
+      ],
+      [
+       2357,
+       1369
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roch",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Antoine Roch Velay",
+   "note": "Antoine Roch, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       2259,
+       998
+      ],
+      [
+       2776,
+       996
+      ],
+      [
+       2776,
+       1038
+      ],
+      [
+       2259,
+       1040
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1538,
+       989
+      ],
+      [
+       1728,
+       982
+      ],
+      [
+       1728,
+       1024
+      ],
+      [
+       1538,
+       1031
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1528,
+       1035
+      ],
+      [
+       1689,
+       1033
+      ],
+      [
+       1689,
+       1075
+      ],
+      [
+       1528,
+       1077
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "met",
+   "type": "lieu",
+   "nom": "Son métier et son âge",
+   "lu": "mécanicien, soixante ans",
+   "note": "60 ans : c’est exact.",
+   "zones": [
+    {
+     "p": [
+      [
+       1805,
+       1036
+      ],
+      [
+       1974,
+       1036
+      ],
+      [
+       1974,
+       1078
+      ],
+      [
+       1805,
+       1078
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2129,
+       1038
+      ],
+      [
+       2241,
+       1038
+      ],
+      [
+       2241,
+       1080
+      ],
+      [
+       2129,
+       1080
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu Esprit Antoine Velay",
+   "note": "Esprit, mort en 1860 sous le nom de Vellein.",
+   "zones": [
+    {
+     "p": [
+      [
+       2030,
+       1088
+      ],
+      [
+       2364,
+       1088
+      ],
+      [
+       2364,
+       1130
+      ],
+      [
+       2030,
+       1130
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "défunte Elisabeth Saumade",
+   "note": "Élisabeth Saumade, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       2445,
+       1090
+      ],
+      [
+       2786,
+       1090
+      ],
+      [
+       2786,
+       1132
+      ],
+      [
+       2445,
+       1132
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ros",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "époux en secondes noces de Rosalie Claudine Buisson",
+   "note": "Rosalie Buisson, sa seconde femme. Elle vivra encore au mariage de Jules, en 1896.",
+   "zones": [
+    {
+     "p": [
+      [
+       1925,
+       1128
+      ],
+      [
+       2611,
+       1132
+      ],
+      [
+       2611,
+       1174
+      ],
+      [
+       1925,
+       1170
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "hier à sept heures du soir",
+   "note": "Le 8 mai 1888. L’acte de mariage de Jules donne la même date.",
+   "zones": [
+    {
+     "p": [
+      [
+       2744,
+       1132
+      ],
+      [
+       2786,
+       1132
+      ],
+      [
+       2786,
+       1174
+      ],
+      [
+       2744,
+       1174
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1791,
+       1168
+      ],
+      [
+       1992,
+       1168
+      ],
+      [
+       1992,
+       1210
+      ],
+      [
+       1791,
+       1210
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "Rue grande fusterie N° trente cinq",
+   "note": "35, rue Grande-Fusterie.",
+   "zones": [
+    {
+     "p": [
+      [
+       2329,
+       1170
+      ],
+      [
+       2769,
+       1172
+      ],
+      [
+       2769,
+       1214
+      ],
+      [
+       2329,
+       1212
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quatre-vingt-",
+   {
+    "p": "date",
+    "t": "huit"
+   },
+   " et le ",
+   {
+    "p": "date",
+    "t": "Neuf Mai"
+   }
+  ],
+  [
+   "à neuf heures du matin par-devant Nous ",
+   {
+    "p": "maire",
+    "t": "Louis Laugier adjoint"
+   },
+   " au"
+  ],
+  [
+   "Maire de la ville d’Orange, délégué pour remplir les fonctions d’officier de l’Etat-civil,"
+  ],
+  [
+   "sont comparus les sieurs ",
+   {
+    "p": "tem",
+    "t": "Frédéric Barnavon, armurier"
+   },
+   " âgé de trente deux"
+  ],
+  [
+   "ans, et ",
+   {
+    "p": "tem",
+    "t": "Calixte Berger, fabricant [… ?]"
+   },
+   " âgé de quarante trois ans domiciliés"
+  ],
+  [
+   "à Orange. Lesquels nous ont déclaré que ",
+   {
+    "p": "roch",
+    "t": "Antoine Roch Velay"
+   }
+  ],
+  [
+   {
+    "p": "met",
+    "t": "mécanicien"
+   },
+   " âgé de ",
+   {
+    "p": "met",
+    "t": "soixante"
+   },
+   " ans, né et domicilié à"
+  ],
+  [
+   "orange, fils de ",
+   {
+    "p": "pere",
+    "t": "feu Esprit antoine Velay"
+   },
+   ", et de ",
+   {
+    "p": "mere",
+    "t": "défunte Elisabeth Saumade"
+   }
+  ],
+  [
+   "son épouse, ",
+   {
+    "p": "ros",
+    "t": "époux en secondes noces de Rosalie Claudine Buisson"
+   },
+   ", est décédé ",
+   {
+    "p": "mort",
+    "t": "hier"
+   }
+  ],
+  [
+   {
+    "p": "mort",
+    "t": "à sept heures du soir"
+   },
+   ", dans sa maison d’habitation, ",
+   {
+    "p": "rue",
+    "t": "Rue grande fusterie N° trente cinq"
+   }
+  ],
+  [
+   "Après nous être assuré du décès, avons dressé le présent acte que nous avons signé"
+  ],
+  [
+   "avec les comparants après lecture."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Barnavon"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Laugier adjt"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "C. Berger"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 9 mai 1888"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Louis Laugier"
+  },
+  ", ",
+  {
+   "p": "tem",
+   "t": "Frédéric Barnavon, armurier, et Calixte Berger, fabricant"
+  },
+  ", déclarent la mort d’",
+  {
+   "p": "roch",
+   "t": "Antoine Roch Velay"
+  },
+  ", ",
+  {
+   "p": "met",
+   "t": "mécanicien, 60 ans"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "feu Esprit Antoine"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "feue Élisabeth Saumade"
+  },
+  ", ",
+  {
+   "p": "ros",
+   "t": "mari de Rosalie Claudine Buisson"
+  },
+  ". Il est mort ",
+  {
+   "p": "mort",
+   "t": "hier à sept heures du soir"
+  },
+  ", ",
+  {
+   "p": "rue",
+   "t": "35, rue Grande-Fusterie"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Antoine Roch est le fils d’Esprit Velay et d’Élisabeth Saumade, et le mari de Rosalie Buisson."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

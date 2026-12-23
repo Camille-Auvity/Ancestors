@@ -1,0 +1,580 @@
+{
+ "titre": "Naissance de Théophile Desjardins",
+ "date": "5 mars 1844",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  1070,
+  800,
+  2070,
+  1390
+ ],
+ "resume": "Théophile naît sur la grande route de Bouchain à Cambrai, où son père est jardinier. Le greffier a une écriture à lui : ses « t » et ses « l » se ressemblent, et les noms importants sont tracés en lettres d’imprimerie.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Sise",
+   "Située."
+  ],
+  [
+   "Géry",
+   "Prénom fréquent à Hordain, d’après saint Géry, évêque de Cambrai."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/theophile-desjardins-1844.jpg",
+ "largeur": 2152,
+ "hauteur": 1496,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent quarante quatre, le six mars […] né hier, à dix heures du soir",
+   "note": "Né le 5 mars 1844 à vingt-deux heures.",
+   "zones": [
+    {
+     "p": [
+      [
+       1259,
+       818
+      ],
+      [
+       2037,
+       822
+      ],
+      [
+       2037,
+       859
+      ],
+      [
+       1259,
+       855
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1390,
+       982
+      ],
+      [
+       1731,
+       983
+      ],
+      [
+       1731,
+       1020
+      ],
+      [
+       1390,
+       1019
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theo",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "theophile",
+   "note": "Théophile, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1256,
+       1092
+      ],
+      [
+       1379,
+       1092
+      ],
+      [
+       1379,
+       1129
+      ],
+      [
+       1256,
+       1129
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1087,
+       899
+      ],
+      [
+       1221,
+       899
+      ],
+      [
+       1221,
+       936
+      ],
+      [
+       1087,
+       936
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1087,
+       927
+      ],
+      [
+       1234,
+       927
+      ],
+      [
+       1234,
+       964
+      ],
+      [
+       1087,
+       964
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "jean baptiste desjardin, agé de trente ans, jardinier",
+   "note": "Jean-Baptiste, né en 1813. Il est le seul à signer avec le maire.",
+   "zones": [
+    {
+     "p": [
+      [
+       1259,
+       926
+      ],
+      [
+       1925,
+       930
+      ],
+      [
+       1925,
+       967
+      ],
+      [
+       1259,
+       963
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1278,
+       1259
+      ],
+      [
+       1365,
+       1254
+      ],
+      [
+       1365,
+       1291
+      ],
+      [
+       1278,
+       1296
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "félicité caplier, agée de vingt cinq ans, fileuse",
+   "note": "Félicité Caplier, née vers 1819.",
+   "zones": [
+    {
+     "p": [
+      [
+       1445,
+       1037
+      ],
+      [
+       2034,
+       1039
+      ],
+      [
+       2034,
+       1076
+      ],
+      [
+       1445,
+       1074
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "route",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "grande route de bouchain à Cambrai",
+   "note": "La route qui traverse Hordain.",
+   "zones": [
+    {
+     "p": [
+      [
+       1663,
+       1010
+      ],
+      [
+       2040,
+       1011
+      ],
+      [
+       2040,
+       1048
+      ],
+      [
+       1663,
+       1047
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1251,
+       1037
+      ],
+      [
+       1365,
+       1037
+      ],
+      [
+       1365,
+       1074
+      ],
+      [
+       1251,
+       1074
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "philippe gerÿ jolÿ, journalier ; françois jolÿ, tisserand",
+   "note": "Deux Joly, 59 et 47 ans, qui ne savent pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1286,
+       1121
+      ],
+      [
+       1532,
+       1123
+      ],
+      [
+       1532,
+       1160
+      ],
+      [
+       1286,
+       1158
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1600,
+       1147
+      ],
+      [
+       1761,
+       1148
+      ],
+      [
+       1761,
+       1185
+      ],
+      [
+       1600,
+       1184
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Charles auguste fardel, maire",
+   "note": "Le maire Charles Auguste Fardel.",
+   "zones": [
+    {
+     "p": [
+      [
+       1540,
+       845
+      ],
+      [
+       1791,
+       849
+      ],
+      [
+       1791,
+       886
+      ],
+      [
+       1540,
+       882
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1780,
+       1291
+      ],
+      [
+       1901,
+       1287
+      ],
+      [
+       1901,
+       1324
+      ],
+      [
+       1780,
+       1328
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quarante quatre, le six mars, à dix heures du"
+   }
+  ],
+  [
+   "matin, pardevant nous ",
+   {
+    "p": "maire",
+    "t": "Charles auguste fardel"
+   },
+   ", maire officier de"
+  ],
+  [
+   "l’état civil de la commune d’hordain, canton de Bouchain,"
+  ],
+  [
+   "arrondissement de valenciennes, département du nord, a comparu"
+  ],
+  [
+   {
+    "p": "jb",
+    "t": "jean baptiste desjardin, agé de trente ans, jardinier"
+   },
+   ", domicilié"
+  ],
+  [
+   "en cette commune, lequel nous a présenté un enfant du sexe"
+  ],
+  [
+   "masculin, ",
+   {
+    "p": "date",
+    "t": "né hier, à dix heures du soir"
+   },
+   ", de lui declarant, en sa"
+  ],
+  [
+   "demeure, sise en cette commune, ",
+   {
+    "p": "route",
+    "t": "grande route de Bouchain à"
+   }
+  ],
+  [
+   {
+    "p": "route",
+    "t": "Cambrai"
+   },
+   ", et de ",
+   {
+    "p": "mere",
+    "t": "félicité caplier, agée de vingt cinq ans, fileuse"
+   },
+   ","
+  ],
+  [
+   "son épouse, et auquel il a déclaré vouloir donner le prénom de"
+  ],
+  [
+   {
+    "p": "theo",
+    "t": "theophile"
+   },
+   ", les dites déclaration et présentation faites en présence"
+  ],
+  [
+   "de ",
+   {
+    "p": "tem",
+    "t": "philippe gerÿ jolÿ"
+   },
+   ", agé de cinquante neuf ans, journalier do-"
+  ],
+  [
+   "micilier en cette commune, et ",
+   {
+    "p": "tem",
+    "t": "françois jolÿ"
+   },
+   ", agé de quarante sept"
+  ],
+  [
+   "ans, tisserand, domicilier en cette commune, le premier et second"
+  ],
+  [
+   "temoins ont déclaré ne pas savoir signer, le père seul a signé"
+  ],
+  [
+   "avec nous ; le tout après qu’il leur en a été fait lecture,"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "jb",
+   "t": "dejardin"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Fardel"
+  },
+  ". Dans la marge : N° 14, Naissance, ",
+  {
+   "p": "theo",
+   "t": "desjardin theophile"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 6 mars 1844 à dix heures du matin"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Charles Auguste Fardel, maire"
+  },
+  ", ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste Desjardins, jardinier, 30 ans"
+  },
+  ", a présenté un garçon ",
+  {
+   "p": "date",
+   "t": "né la veille à dix heures du soir"
+  },
+  ", chez lui, ",
+  {
+   "p": "route",
+   "t": "grande route de Bouchain à Cambrai"
+  },
+  ", qu’il a eu avec ",
+  {
+   "p": "mere",
+   "t": "Félicité Caplier, fileuse, 25 ans"
+  },
+  ". Il l’appelle ",
+  {
+   "p": "theo",
+   "t": "Théophile"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Philippe Géry Joly, journalier, et François Joly, tisserand"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Théophile est le fils de Jean-Baptiste Desjardins et de Félicité Caplier."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Le mariage de ses parents n’est pas dans le dossier de famille. Il donnerait les parents de Félicité."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

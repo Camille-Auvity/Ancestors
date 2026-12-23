@@ -1,0 +1,630 @@
+{
+ "titre": "Décès de Léonard Auvity, 4 ans",
+ "date": "10 mars 1799",
+ "lieu": "Mesples (Allier)",
+ "cadre": [
+  100,
+  250,
+  2270,
+  1700
+ ],
+ "resume": "Gilbert vient déclarer la mort de son fils Léonard. Cet acte explique une bizarrerie : quinze ans plus tard, un « Léonard », né en l’an III, se marie à Préveranges. Or il était mort à quatre ans. Le marié est très probablement son frère Denis, avec les papiers de Léonard.",
+ "cles": {
+  "epoux": "L’enfant mort",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Officier public",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Ventôse",
+   "Mois du calendrier républicain, de la mi-février à la mi-mars."
+  ],
+  [
+   "Agent",
+   "Sous le Directoire, l’agent municipal remplace le maire dans les petites communes."
+  ]
+ ],
+ "source": "Décès de Mesples, 1793-1894, 2 MI EC179/2, vue 29. Archives départementales de l’Allier.",
+ "personne": 2,
+ "image": "images/leonard-auvity-1799.jpg",
+ "largeur": 2310,
+ "hauteur": 1734,
+ "numeros": true,
+ "lien": "https://archives.allier.fr/ark:84133/1ebb483c9aa064c683010050568b525d.fiche=arko_fiche_5fd1fbd1d5de3.moteur=arko_default_5f992f52cfc55",
+ "aide": "L’acte commence tout en bas de la page de gauche et continue en haut de la page de droite.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "aujourd’hui vingt un ventose année Septieme de la Republique",
+   "note": "Le 21 ventôse an VII, soit le 11 mars 1799.",
+   "zones": [
+    {
+     "p": [
+      [
+       246,
+       1555
+      ],
+      [
+       1084,
+       1507
+      ],
+      [
+       1084,
+       1544
+      ],
+      [
+       246,
+       1592
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       246,
+       1589
+      ],
+      [
+       435,
+       1578
+      ],
+      [
+       435,
+       1615
+      ],
+      [
+       246,
+       1626
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’agent de la commune",
+   "lu": "marien thomas",
+   "note": "Marien Thomas, agent municipal de Mesples.",
+   "zones": [
+    {
+     "p": [
+      [
+       830,
+       1598
+      ],
+      [
+       1084,
+       1584
+      ],
+      [
+       1084,
+       1621
+      ],
+      [
+       830,
+       1635
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1899,
+       771
+      ],
+      [
+       2204,
+       729
+      ],
+      [
+       2204,
+       766
+      ],
+      [
+       1899,
+       808
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mesp",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Commune de Mesple",
+   "note": "Mesples, dans l’Allier, à la limite du Cher et de la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       407,
+       1641
+      ],
+      [
+       729,
+       1630
+      ],
+      [
+       729,
+       1667
+      ],
+      [
+       407,
+       1678
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gilbert",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Gilbert auvity",
+   "note": "Gilbert Auvity.",
+   "zones": [
+    {
+     "p": [
+      [
+       1567,
+       346
+      ],
+      [
+       1795,
+       334
+      ],
+      [
+       1795,
+       371
+      ],
+      [
+       1567,
+       383
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dom",
+   "type": "lieu",
+   "nom": "Où il vit",
+   "lu": "au lieu de domiere",
+   "note": "Domière, un hameau de Mesples.",
+   "zones": [
+    {
+     "p": [
+      [
+       1992,
+       326
+      ],
+      [
+       2225,
+       320
+      ],
+      [
+       2225,
+       357
+      ],
+      [
+       1992,
+       363
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1340,
+       385
+      ],
+      [
+       1464,
+       376
+      ],
+      [
+       1464,
+       413
+      ],
+      [
+       1340,
+       422
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "L’âge du père",
+   "lu": "agé de quarante deux ans",
+   "note": "42 ans, donc né vers 1757. L’enfant baptisé en 1760 en aurait 38. Les âges déclarés sont souvent approximatifs.",
+   "zones": [
+    {
+     "p": [
+      [
+       1951,
+       361
+      ],
+      [
+       2235,
+       351
+      ],
+      [
+       2235,
+       388
+      ],
+      [
+       1951,
+       398
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1337,
+       420
+      ],
+      [
+       1381,
+       418
+      ],
+      [
+       1381,
+       455
+      ],
+      [
+       1337,
+       457
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leonard",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Leonard auvity son fils",
+   "note": "Léonard Auvity.",
+   "zones": [
+    {
+     "p": [
+      [
+       1795,
+       549
+      ],
+      [
+       2152,
+       531
+      ],
+      [
+       2152,
+       568
+      ],
+      [
+       1795,
+       586
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1365,
+       667
+      ],
+      [
+       1617,
+       654
+      ],
+      [
+       1617,
+       691
+      ],
+      [
+       1365,
+       704
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quatre",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "agé de quatre ans",
+   "note": "Quatre ans, donc né vers 1795, en l’an III.",
+   "zones": [
+    {
+     "p": [
+      [
+       2152,
+       525
+      ],
+      [
+       2235,
+       518
+      ],
+      [
+       2235,
+       555
+      ],
+      [
+       2152,
+       562
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1334,
+       609
+      ],
+      [
+       1531,
+       596
+      ],
+      [
+       1531,
+       633
+      ],
+      [
+       1334,
+       646
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hier",
+   "type": "lieu",
+   "nom": "Sa mort",
+   "lu": "decedé hier vers les cinq heures du matin",
+   "note": "La veille, 20 ventôse, soit le 10 mars 1799.",
+   "zones": [
+    {
+     "p": [
+      [
+       1552,
+       596
+      ],
+      [
+       2189,
+       561
+      ],
+      [
+       2189,
+       598
+      ],
+      [
+       1552,
+       633
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "aujourd’hui vingt un ventose année Septieme de la"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "Republique"
+   },
+   " francoise une et indivisible, a l’heure de"
+  ],
+  [
+   "Neuf heures du matin par devant nous ",
+   {
+    "p": "maire",
+    "t": "marien thomas"
+   }
+  ],
+  [
+   "[agent de] la ",
+   {
+    "p": "mesp",
+    "t": "Commune de Mesple"
+   },
+   " faisant fonction d’officier"
+  ],
+  [
+   "public a l’effet de Constater et Recevoir les actes"
+  ],
+  [
+   "de Naissance et deces des Citoyens de Cette Commune"
+  ],
+  [
+   "est comparut ",
+   {
+    "p": "gilbert",
+    "t": "Gilbert auvity"
+   },
+   " Demeurant ",
+   {
+    "p": "dom",
+    "t": "au lieu de"
+   }
+  ],
+  [
+   {
+    "p": "dom",
+    "t": "domiere"
+   },
+   " sur la ditte Commune De mesple ",
+   {
+    "p": "age",
+    "t": "agé de quarante deux"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "ans"
+   },
+   " assisté de jean pinot proprietaire et de [Blaise ?] Mauguert"
+  ],
+  [
+   "aussi propr. demeurants audit lieu de domiere sur la ditte"
+  ],
+  [
+   "Commune, de Jeanne peyaudier femme redon demeurante"
+  ],
+  [
+   "au lieu de domiere sur la ditte Commune de Saint pallais"
+  ],
+  [
+   "lequel auvity m’a declaré que ",
+   {
+    "p": "leonard",
+    "t": "Leonard auvity son fils"
+   },
+   " ",
+   {
+    "p": "quatre",
+    "t": "agé"
+   }
+  ],
+  [
+   {
+    "p": "quatre",
+    "t": "de quatre ans"
+   },
+   " est ",
+   {
+    "p": "hier",
+    "t": "decedé hier vers les cinq heures du matin"
+   },
+   " en"
+  ],
+  [
+   "sa maison dudit auvity, M’estant assuré du deces dudit"
+  ],
+  [
+   {
+    "p": "leonard",
+    "t": "Leonard auvity"
+   },
+   ", D’apres quoy j’ai en consequence [fait ?]"
+  ],
+  [
+   "et dressé le present proces verbal en leur presence et ont"
+  ],
+  [
+   "declaré Ne savoir signer eux Enquis et interpellé."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Thomas agt"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 21 ventôse an VII"
+  },
+  ", à neuf heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "Marien Thomas"
+  },
+  ", agent de la ",
+  {
+   "p": "mesp",
+   "t": "commune de Mesples"
+  },
+  ", a comparu ",
+  {
+   "p": "gilbert",
+   "t": "Gilbert Auvity"
+  },
+  ", demeurant ",
+  {
+   "p": "dom",
+   "t": "à Domière"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "âgé de 42 ans"
+  },
+  ", avec Jean Pinot et un voisin nommé Mauguert, propriétaires, et Jeanne Peyaudier. Il a déclaré que ",
+  {
+   "p": "leonard",
+   "t": "Léonard Auvity, son fils"
+  },
+  ", ",
+  {
+   "p": "quatre",
+   "t": "âgé de 4 ans"
+  },
+  ", est mort ",
+  {
+   "p": "hier",
+   "t": "la veille vers cinq heures du matin"
+  },
+  " chez lui. Ils ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Léonard, fils de Gilbert Auvity, de Domière, est mort le 10 mars 1799."
+  },
+  {
+   "statut": "Très probable",
+   "texte": "Le marié de 1814, appelé Léonard, est donc son frère Denis."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

@@ -1,0 +1,536 @@
+{
+ "titre": "Baptême de René Beaujard",
+ "date": "mars 1734",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  1285,
+  1265,
+  2225,
+  1495
+ ],
+ "resume": "René naît à La Brosse, le hameau des Beaujard. L’encre est pâle et le jour ne se lit plus. Le nom de sa mère pose une question : ce n’est pas celui des autres actes.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Fils légitime",
+   "Né de parents mariés."
+  ],
+  [
+   "De ce enquis",
+   "Après qu’on le leur a demandé."
+  ]
+ ],
+ "source": "Registre de Bussière-Saint-Georges, 35Edépôt/GG3, vue 101. Archives départementales de la Creuse.",
+ "personne": 2,
+ "image": "images/rene-1734.jpg",
+ "largeur": 2422,
+ "hauteur": 1760,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3d45da33148/5b3d45da6f964.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "rene",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "rené",
+   "note": "René Beaujard. La marge dit « Renet Beaujard ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1518,
+       1320
+      ],
+      [
+       1747,
+       1304
+      ],
+      [
+       1747,
+       1339
+      ],
+      [
+       1518,
+       1355
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1294,
+       1355
+      ],
+      [
+       1395,
+       1344
+      ],
+      [
+       1395,
+       1379
+      ],
+      [
+       1294,
+       1390
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1294,
+       1323
+      ],
+      [
+       1363,
+       1315
+      ],
+      [
+       1363,
+       1350
+      ],
+      [
+       1294,
+       1358
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "L’année et le mois",
+   "lu": "mille sept cents trante quatre […] mars",
+   "note": "Mars 1734.",
+   "zones": [
+    {
+     "p": [
+      [
+       1355,
+       1301
+      ],
+      [
+       1739,
+       1277
+      ],
+      [
+       1739,
+       1312
+      ],
+      [
+       1355,
+       1336
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jour",
+   "type": "doute",
+   "nom": "Le jour",
+   "lu": "le [… ?] mars",
+   "note": "Le jour du mois est trop effacé pour être lu avec certitude.",
+   "zones": [
+    {
+     "p": [
+      [
+       1753,
+       1276
+      ],
+      [
+       1920,
+       1272
+      ],
+      [
+       1920,
+       1307
+      ],
+      [
+       1753,
+       1311
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "jean baujard",
+   "note": "Jean Beaujard.",
+   "zones": [
+    {
+     "p": [
+      [
+       1806,
+       1306
+      ],
+      [
+       1958,
+       1300
+      ],
+      [
+       1958,
+       1335
+      ],
+      [
+       1806,
+       1341
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "doute",
+   "nom": "La mère",
+   "lu": "francoise pagi[er ?]",
+   "note": "Les actes de 1720, 1722, 1738 et 1753 disent Merot. Ceux de 1730, 1734 et 1744 disent Pagier. C’est sans doute une seule femme, mais ce deuxième nom reste inexpliqué.",
+   "zones": [
+    {
+     "p": [
+      [
+       2033,
+       1296
+      ],
+      [
+       2198,
+       1286
+      ],
+      [
+       2198,
+       1321
+      ],
+      [
+       2033,
+       1331
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brosse",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "au village de la brosse",
+   "note": "La Brosse, à Bussière-Saint-Georges. René y mourra en 1800.",
+   "zones": [
+    {
+     "p": [
+      [
+       1622,
+       1340
+      ],
+      [
+       1929,
+       1329
+      ],
+      [
+       1929,
+       1364
+      ],
+      [
+       1622,
+       1375
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veille",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "le jour precedent",
+   "note": "Né la veille du baptême.",
+   "zones": [
+    {
+     "p": [
+      [
+       1400,
+       1351
+      ],
+      [
+       1609,
+       1340
+      ],
+      [
+       1609,
+       1375
+      ],
+      [
+       1400,
+       1386
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "type": "temoin",
+   "nom": "Le parrain",
+   "lu": "rené baujard",
+   "note": "René Beaujard, sans doute l’oncle de l’enfant, le tisserand mort en 1744.",
+   "zones": [
+    {
+     "p": [
+      [
+       1355,
+       1392
+      ],
+      [
+       1529,
+       1377
+      ],
+      [
+       1529,
+       1412
+      ],
+      [
+       1355,
+       1427
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "anne baujard",
+   "note": "Anne Beaujard, sans doute sa tante, la sœur de Jean.",
+   "zones": [
+    {
+     "p": [
+      [
+       1713,
+       1366
+      ],
+      [
+       1891,
+       1361
+      ],
+      [
+       1891,
+       1396
+      ],
+      [
+       1713,
+       1401
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "Deualloys",
+   "note": "Devalloys, curé de Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1467,
+       1445
+      ],
+      [
+       1705,
+       1429
+      ],
+      [
+       1705,
+       1464
+      ],
+      [
+       1467,
+       1480
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’",
+   {
+    "p": "date",
+    "t": "an mille sept cents trante quatre"
+   },
+   " ",
+   {
+    "p": "jour",
+    "t": "le [… ?] mars"
+   },
+   " en l’eglise de cette"
+  ],
+  [
+   "[paroisse a esté] baptisé ",
+   {
+    "p": "rene",
+    "t": "rené fils legitime"
+   },
+   " de ",
+   {
+    "p": "pere",
+    "t": "jean baujard"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "francoise pagi[er ?]"
+   }
+  ],
+  [
+   "[né] ",
+   {
+    "p": "veille",
+    "t": "le jour precedent"
+   },
+   " ",
+   {
+    "p": "brosse",
+    "t": "au village de la brosse"
+   },
+   " a esté son parain"
+  ],
+  [
+   {
+    "p": "par",
+    "t": "rené baujard"
+   },
+   " et sa maraine ",
+   {
+    "p": "mar",
+    "t": "anne baujard"
+   },
+   " qui ont declaré ne scavoir"
+  ],
+  [
+   "signer de ce enquis fait [a bussiere] ledit jour et an que"
+  ],
+  [
+   "dessus"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "Deualloys"
+  },
+  " curé de bussiere St george"
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "En mars 1734"
+  },
+  ", ",
+  {
+   "p": "jour",
+   "t": "un jour effacé"
+  },
+  ", dans l’église de cette paroisse, a été baptisé ",
+  {
+   "p": "rene",
+   "t": "René"
+  },
+  ", fils légitime de ",
+  {
+   "p": "pere",
+   "t": "Jean Beaujard"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Françoise « Pagier »"
+  },
+  ", né ",
+  {
+   "p": "veille",
+   "t": "la veille"
+  },
+  " ",
+  {
+   "p": "brosse",
+   "t": "au village de La Brosse"
+  },
+  ". Le parrain est ",
+  {
+   "p": "par",
+   "t": "René Beaujard"
+  },
+  " et la marraine ",
+  {
+   "p": "mar",
+   "t": "Anne Beaujard"
+  },
+  ". Ils ont déclaré ne pas savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "René est le fils de Jean Beaujard, de La Brosse."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Sa mère est Françoise Merot : l’acte de mariage de René, en 1753, la nomme ainsi."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

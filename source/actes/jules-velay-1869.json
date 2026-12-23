@@ -1,0 +1,647 @@
+{
+ "titre": "Naissance de Jules Louis Velay",
+ "date": "4 mai 1869",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  1495,
+  110,
+  2840,
+  1060
+ ],
+ "resume": "Jules naît rue des Arènes, à Orange. Son père Antoine Roch signe l’acte : c’est le premier père Velay de la lignée à le faire. Jules sera lui aussi au chemin de fer.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Du mois courant",
+   "De ce mois-ci."
+  ]
+ ],
+ "source": "Orange (Vaucluse), naissances de 1869, acte n° 91. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 6,
+ "image": "images/jules-velay-1869.jpg",
+ "largeur": 3000,
+ "hauteur": 2146,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "Soixante neuf, le Six Mai",
+   "note": "Le 6 mai 1869, à onze heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       2113,
+       154
+      ],
+      [
+       2490,
+       158
+      ],
+      [
+       2490,
+       205
+      ],
+      [
+       2113,
+       201
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "Jean Baptiste Laurent Barnoin",
+   "note": "Il avait déjà signé le décès d’Esprit, le grand-père, en 1860.",
+   "zones": [
+    {
+     "p": [
+      [
+       2113,
+       206
+      ],
+      [
+       2616,
+       211
+      ],
+      [
+       2616,
+       258
+      ],
+      [
+       2113,
+       253
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2431,
+       974
+      ],
+      [
+       2756,
+       980
+      ],
+      [
+       2756,
+       1027
+      ],
+      [
+       2431,
+       1021
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Antoine Roch Velay, mécanicien",
+   "note": "Antoine Roch, 41 ans. Il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       2379,
+       322
+      ],
+      [
+       2782,
+       326
+      ],
+      [
+       2782,
+       373
+      ],
+      [
+       2379,
+       369
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1770,
+       374
+      ],
+      [
+       1936,
+       374
+      ],
+      [
+       1936,
+       421
+      ],
+      [
+       1770,
+       421
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2316,
+       980
+      ],
+      [
+       2398,
+       978
+      ],
+      [
+       2398,
+       1025
+      ],
+      [
+       2316,
+       1027
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Rosalie Claudine Buisson",
+   "note": "Rosalie Buisson, 25 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2058,
+       429
+      ],
+      [
+       2509,
+       431
+      ],
+      [
+       2509,
+       478
+      ],
+      [
+       2058,
+       476
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "le quatre du mois courant, à trois heures du matin",
+   "note": "Le 4 mai 1869. Son acte de mariage donne la même date.",
+   "zones": [
+    {
+     "p": [
+      [
+       1969,
+       540
+      ],
+      [
+       2797,
+       540
+      ],
+      [
+       2797,
+       587
+      ],
+      [
+       1969,
+       587
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "rue des Arènes",
+   "note": "La famille a quitté la rue du Pont-Neuf.",
+   "zones": [
+    {
+     "p": [
+      [
+       2217,
+       595
+      ],
+      [
+       2479,
+       599
+      ],
+      [
+       2479,
+       646
+      ],
+      [
+       2217,
+       642
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jules",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Jules Louis",
+   "note": "Jules Louis, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1544,
+       267
+      ],
+      [
+       1670,
+       267
+      ],
+      [
+       1670,
+       314
+      ],
+      [
+       1544,
+       314
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1507,
+       318
+      ],
+      [
+       1666,
+       315
+      ],
+      [
+       1666,
+       362
+      ],
+      [
+       1507,
+       365
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2634,
+       647
+      ],
+      [
+       2793,
+       649
+      ],
+      [
+       2793,
+       696
+      ],
+      [
+       2634,
+       694
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Jean Auguste Chandron, Louis Dupont",
+   "note": "Deux maçons d’Orange, de 39 et 46 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2675,
+       702
+      ],
+      [
+       2771,
+       702
+      ],
+      [
+       2771,
+       749
+      ],
+      [
+       2675,
+       749
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1770,
+       758
+      ],
+      [
+       2050,
+       758
+      ],
+      [
+       2050,
+       805
+      ],
+      [
+       1770,
+       805
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2401,
+       758
+      ],
+      [
+       2601,
+       759
+      ],
+      [
+       2601,
+       806
+      ],
+      [
+       2401,
+       805
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1862,
+       982
+      ],
+      [
+       2028,
+       971
+      ],
+      [
+       2028,
+       1018
+      ],
+      [
+       1862,
+       1029
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2139,
+       985
+      ],
+      [
+       2287,
+       978
+      ],
+      [
+       2287,
+       1025
+      ],
+      [
+       2139,
+       1032
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit Cent ",
+   {
+    "p": "date",
+    "t": "Soixante neuf, le Six Mai"
+   },
+   ", à Onze heures du"
+  ],
+  [
+   "matin, par devant nous ",
+   {
+    "p": "maire",
+    "t": "Jean Baptiste Laurent Barnoin"
+   },
+   ", adjoint du"
+  ],
+  [
+   "Maire de la Ville d’Orange, délégué pour remplir les fonctions d’officier"
+  ],
+  [
+   "de l’Etat Civil, Est Comparu le Sieur ",
+   {
+    "p": "pere",
+    "t": "Antoine Roch Velay"
+   },
+   ","
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "mécanicien"
+   },
+   ", âgé de quarante un ans, domicilié à Orange ; Lequel"
+  ],
+  [
+   "nous a déclaré que ",
+   {
+    "p": "mere",
+    "t": "Rosalie Claudine Buisson"
+   },
+   ", son épouse, sans"
+  ],
+  [
+   "profession, âgée de Vingt Cinq ans, également domiciliée à Orange,"
+  ],
+  [
+   "est accouchée ",
+   {
+    "p": "naiss",
+    "t": "le quatre du mois Courant, à trois heures du matin"
+   }
+  ],
+  [
+   "dans sa maison d’habitation ",
+   {
+    "p": "rue",
+    "t": "rue des Arènes"
+   },
+   ", d’un enfant mâle"
+  ],
+  [
+   "qu’il nous a présenté et auquel il a donné les prénoms de ",
+   {
+    "p": "jules",
+    "t": "Jules Louis"
+   },
+   "."
+  ],
+  [
+   "Les dites déclaration et présentation faites en présence des Sieurs ",
+   {
+    "p": "tem",
+    "t": "Jean"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Auguste Chandron"
+   },
+   ", âgé de trente neuf ans, et ",
+   {
+    "p": "tem",
+    "t": "Louis Dupont"
+   },
+   ", âgé de qua-"
+  ],
+  [
+   "rante Six ans, tous deux maçons, domiciliés à Orange, qui ont signé avec nous"
+  ],
+  [
+   "le présent acte, après qu’il en a été donné lecture, ainsi que le père de l’enfant."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Dupont"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Chandron"
+  },
+  " — ",
+  {
+   "p": "pere",
+   "t": "Velay"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "B. Barnoin adjt"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 6 mai 1869"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "l’adjoint Barnoin"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Antoine Roch Velay, mécanicien, 41 ans"
+  },
+  ", déclare que sa femme ",
+  {
+   "p": "mere",
+   "t": "Rosalie Claudine Buisson, 25 ans"
+  },
+  ", a accouché ",
+  {
+   "p": "naiss",
+   "t": "le 4 mai à trois heures du matin"
+  },
+  ", ",
+  {
+   "p": "rue",
+   "t": "rue des Arènes"
+  },
+  ", d’un garçon, ",
+  {
+   "p": "jules",
+   "t": "Jules Louis"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Jean Auguste Chandron et Louis Dupont, maçons"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jules est le fils d’Antoine Roch Velay et de Rosalie Buisson."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

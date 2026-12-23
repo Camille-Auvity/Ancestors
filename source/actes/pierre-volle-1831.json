@@ -1,0 +1,889 @@
+{
+ "titre": "Décès de Pierre Volle",
+ "date": "24 mars 1831",
+ "lieu": "Mézilhac (Ardèche)",
+ "cadre": [
+  85,
+  325,
+  1183,
+  1650
+ ],
+ "resume": "Cet acte relie deux siècles. Pierre meurt à La Feuille, et son fils André vient le déclarer. Le maire note ses parents : Jacques Volle et Suzanne Chambonnet. L’encre est très pâle.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Voiturier",
+   "Celui qui transporte des marchandises."
+  ],
+  [
+   "Feu, feue",
+   "Mort, morte."
+  ]
+ ],
+ "source": "Archives départementales de l’Ardèche, Mézilhac, NC 16212, vue 4, acte n° 3.",
+ "personne": 1,
+ "image": "images/pierre-volle-1831.jpg",
+ "largeur": 1183,
+ "hauteur": 1738,
+ "numeros": false,
+ "lien": "https://archives.ardeche.fr/ark:/39673/vta201c6bdda82dd0b4/daogrp/0/4",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "mil huit cent trente un, le vingt huit du mois de mars",
+   "note": "Le 28 mars 1831, à onze heures du matin, quatre jours après la mort. Le « huit » se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       435,
+       450
+      ],
+      [
+       919,
+       438
+      ],
+      [
+       919,
+       471
+      ],
+      [
+       435,
+       483
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1005,
+       432
+      ],
+      [
+       1143,
+       432
+      ],
+      [
+       1143,
+       465
+      ],
+      [
+       1005,
+       465
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       530,
+       481
+      ],
+      [
+       610,
+       478
+      ],
+      [
+       610,
+       511
+      ],
+      [
+       530,
+       514
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jacques aulagnier",
+   "note": "Jacques Aulagnier, maire. Il signe seul.",
+   "zones": [
+    {
+     "p": [
+      [
+       600,
+       518
+      ],
+      [
+       1054,
+       516
+      ],
+      [
+       1054,
+       549
+      ],
+      [
+       600,
+       551
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       591,
+       1575
+      ],
+      [
+       1005,
+       1563
+      ],
+      [
+       1005,
+       1596
+      ],
+      [
+       591,
+       1608
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mez",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Mézilhac",
+   "note": "Mézilhac, dans le canton d’Antraigues.",
+   "zones": [
+    {
+     "p": [
+      [
+       533,
+       588
+      ],
+      [
+       692,
+       583
+      ],
+      [
+       692,
+       616
+      ],
+      [
+       533,
+       621
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chab",
+   "type": "temoin",
+   "nom": "Le premier déclarant",
+   "lu": "jean pierre chabrial",
+   "note": "Jean Pierre Chabrial, 40 ans environ, tisserand et voisin.",
+   "zones": [
+    {
+     "p": [
+      [
+       413,
+       664
+      ],
+      [
+       809,
+       661
+      ],
+      [
+       809,
+       694
+      ],
+      [
+       413,
+       697
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "and",
+   "type": "parent",
+   "nom": "Le fils, second déclarant",
+   "lu": "André volle, vingt trois ans, tailleur d’habits, fils",
+   "note": "André Volle, l’ancêtre de Cam. À 23 ans, il est déjà tailleur d’habits. Il serait donc né vers 1808.",
+   "zones": [
+    {
+     "p": [
+      [
+       389,
+       778
+      ],
+      [
+       649,
+       772
+      ],
+      [
+       649,
+       805
+      ],
+      [
+       389,
+       811
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       386,
+       809
+      ],
+      [
+       570,
+       806
+      ],
+      [
+       570,
+       839
+      ],
+      [
+       386,
+       842
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       818,
+       800
+      ],
+      [
+       1054,
+       797
+      ],
+      [
+       1054,
+       830
+      ],
+      [
+       818,
+       833
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       760,
+       843
+      ],
+      [
+       846,
+       840
+      ],
+      [
+       846,
+       873
+      ],
+      [
+       760,
+       876
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feu",
+   "type": "lieu",
+   "nom": "Où ils vivent",
+   "lu": "la feuille",
+   "note": "La Feuille, un lieu de Mézilhac. Le père et le fils y habitent.",
+   "zones": [
+    {
+     "p": [
+      [
+       380,
+       846
+      ],
+      [
+       588,
+       843
+      ],
+      [
+       588,
+       876
+      ],
+      [
+       380,
+       879
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       913,
+       940
+      ],
+      [
+       950,
+       940
+      ],
+      [
+       950,
+       973
+      ],
+      [
+       913,
+       973
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       364,
+       995
+      ],
+      [
+       502,
+       992
+      ],
+      [
+       502,
+       1025
+      ],
+      [
+       364,
+       1028
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "pierre volle",
+   "note": "Pierre Volle. La marge répète son nom.",
+   "zones": [
+    {
+     "p": [
+      [
+       104,
+       395
+      ],
+      [
+       214,
+       391
+      ],
+      [
+       214,
+       424
+      ],
+      [
+       104,
+       428
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       140,
+       441
+      ],
+      [
+       242,
+       440
+      ],
+      [
+       242,
+       473
+      ],
+      [
+       140,
+       474
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       337,
+       919
+      ],
+      [
+       588,
+       916
+      ],
+      [
+       588,
+       949
+      ],
+      [
+       337,
+       952
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "cinquante [trois ?]",
+   "note": "Sans doute 53 ans, mais le dernier chiffre se lit mal. Il serait né vers 1778.",
+   "zones": [
+    {
+     "p": [
+      [
+       864,
+       907
+      ],
+      [
+       1116,
+       903
+      ],
+      [
+       1116,
+       936
+      ],
+      [
+       864,
+       940
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "voit",
+   "type": "lieu",
+   "nom": "Son métier",
+   "lu": "voiturier",
+   "note": "Voiturier : il transporte des marchandises avec une charrette ou des bêtes.",
+   "zones": [
+    {
+     "p": [
+      [
+       490,
+       949
+      ],
+      [
+       717,
+       946
+      ],
+      [
+       717,
+       979
+      ],
+      [
+       490,
+       982
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu jacques volle",
+   "note": "Jacques Volle, déjà mort : celui des actes de 1777 et 1778.",
+   "zones": [
+    {
+     "p": [
+      [
+       490,
+       1035
+      ],
+      [
+       852,
+       1029
+      ],
+      [
+       852,
+       1062
+      ],
+      [
+       490,
+       1068
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "feue suzanne chambonnet",
+   "note": "Suzanne Chambonnet, déjà morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       413,
+       1121
+      ],
+      [
+       913,
+       1115
+      ],
+      [
+       913,
+       1148
+      ],
+      [
+       413,
+       1154
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "vingt quatre mars, huit heures du soir",
+   "note": "Le 24 mars 1831 à huit heures du soir, dans sa maison.",
+   "zones": [
+    {
+     "p": [
+      [
+       554,
+       1186
+      ],
+      [
+       790,
+       1179
+      ],
+      [
+       790,
+       1212
+      ],
+      [
+       554,
+       1219
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       974,
+       1176
+      ],
+      [
+       1085,
+       1173
+      ],
+      [
+       1085,
+       1206
+      ],
+      [
+       974,
+       1209
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       376,
+       1229
+      ],
+      [
+       447,
+       1225
+      ],
+      [
+       447,
+       1258
+      ],
+      [
+       376,
+       1262
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       646,
+       1219
+      ],
+      [
+       729,
+       1218
+      ],
+      [
+       729,
+       1251
+      ],
+      [
+       646,
+       1252
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil huit cent trente un"
+   },
+   ", le ",
+   {
+    "p": "date",
+    "t": "vingt huit"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "mars"
+   },
+   " à onze heure du matin"
+  ],
+  [
+   "Par-devant nous ",
+   {
+    "p": "maire",
+    "t": "jacques aulagnier"
+   },
+   ", Officier de l’état civil de la commune de ",
+   {
+    "p": "mez",
+    "t": "mezilhac"
+   },
+   " canton d’antraigues, département de l’Ardèche, sont comparus :"
+  ],
+  [
+   "1° ",
+   {
+    "p": "chab",
+    "t": "jean pierre chabrial"
+   },
+   " âgé de quarante ans, profession de tisserant demeurant au mas [… ?] voisin"
+  ],
+  [
+   "2° ",
+   {
+    "p": "and",
+    "t": "andré volle"
+   },
+   " âgé de ",
+   {
+    "p": "and",
+    "t": "vingt trois"
+   },
+   " ans, profession de ",
+   {
+    "p": "and",
+    "t": "tailleur d’habits"
+   },
+   " demeurant à ",
+   {
+    "p": "feu",
+    "t": "la feuille"
+   },
+   ", ",
+   {
+    "p": "and",
+    "t": "fils"
+   },
+   " du défunt"
+  ],
+  [
+   "Lesquels nous ont déclaré que ",
+   {
+    "p": "pierre",
+    "t": "pierre volle"
+   },
+   " âgé de ",
+   {
+    "p": "age",
+    "t": "cinquante [trois ?]"
+   },
+   " ans, profession de ",
+   {
+    "p": "voit",
+    "t": "voiturier"
+   },
+   " demeurant à ",
+   {
+    "p": "feu",
+    "t": "la feuille"
+   }
+  ],
+  [
+   "fils de ",
+   {
+    "p": "pere",
+    "t": "feu jacques volle"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "feu suzanne chambonnet"
+   }
+  ],
+  [
+   "est décédé le ",
+   {
+    "p": "mort",
+    "t": "vingt quatre"
+   },
+   " du mois de ",
+   {
+    "p": "mort",
+    "t": "mars"
+   },
+   " à ",
+   {
+    "p": "mort",
+    "t": "huit"
+   },
+   " heure du ",
+   {
+    "p": "mort",
+    "t": "soir"
+   },
+   " dans sa maison située en la commune de mezilhac"
+  ],
+  [
+   "Et ont, les d. declarants, ainsi que les témoins déclaré etre illiterés"
+  ],
+  [
+   "l’acte ci-dessus, après qu’il leur en a été fait lecture. Nous maire avons signé"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "aulagnier"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 28 mars 1831"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Jacques Aulagnier"
+  },
+  ", maire de ",
+  {
+   "p": "mez",
+   "t": "Mézilhac"
+  },
+  ", ",
+  {
+   "p": "chab",
+   "t": "Jean Pierre Chabrial, tisserand"
+  },
+  ", et ",
+  {
+   "p": "and",
+   "t": "André Volle, 23 ans, tailleur d’habits"
+  },
+  ", déclarent la mort de ",
+  {
+   "p": "pierre",
+   "t": "Pierre Volle"
+  },
+  ", ",
+  {
+   "p": "voit",
+   "t": "voiturier"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "53 ans environ"
+  },
+  ", qui vivait ",
+  {
+   "p": "feu",
+   "t": "à La Feuille"
+  },
+  ". Il était le fils de ",
+  {
+   "p": "pere",
+   "t": "feu Jacques Volle"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "feue Suzanne Chambonnet"
+  },
+  ". Il est mort ",
+  {
+   "p": "mort",
+   "t": "le 24 mars à huit heures du soir"
+  },
+  ". Personne ne sait écrire, sauf le maire."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre est le fils de Jacques Volle et de Suzanne Chambonnet."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "André, tailleur d’habits, est le fils de Pierre."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Le baptême de Pierre et son mariage avec Jeanne Michel restent introuvables. Une demande est partie aux archives de l’Ardèche."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

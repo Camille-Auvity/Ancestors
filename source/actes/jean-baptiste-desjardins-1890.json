@@ -1,0 +1,654 @@
+{
+ "titre": "Décès de Jean-Baptiste Desjardins",
+ "date": "19 septembre 1890",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  1570,
+  1370,
+  2760,
+  1960
+ ],
+ "resume": "Le jardinier, un temps cabaretier, meurt à 76 ans, à dix heures du soir. Deux de ses fils le déclarent, un facteur et un peintre. L’acte contient une erreur sur le prénom de sa mère, et sa fin est sur la page suivante.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "7bre",
+   "Septembre, le septième mois de l’ancien calendrier romain."
+  ],
+  [
+   "Facteur rural",
+   "Celui qui porte le courrier dans les villages, à pied."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/jean-baptiste-desjardins-1890.jpg",
+ "largeur": 3000,
+ "hauteur": 2202,
+ "numeros": true,
+ "lien": "",
+ "aide": "Le bas de la page coupe l’acte : la fin et les signatures manquent sur cette image.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent quatre vingt dix le vingt septembre […] hier à dix heures du soir",
+   "note": "Le 19 septembre 1890, à vingt-deux heures.",
+   "zones": [
+    {
+     "p": [
+      [
+       1899,
+       1379
+      ],
+      [
+       2717,
+       1409
+      ],
+      [
+       2717,
+       1450
+      ],
+      [
+       1899,
+       1420
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1873,
+       1424
+      ],
+      [
+       2189,
+       1440
+      ],
+      [
+       2189,
+       1481
+      ],
+      [
+       1873,
+       1465
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1915,
+       1757
+      ],
+      [
+       2389,
+       1766
+      ],
+      [
+       2389,
+       1807
+      ],
+      [
+       1915,
+       1798
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1664,
+       1606
+      ],
+      [
+       1773,
+       1598
+      ],
+      [
+       1773,
+       1639
+      ],
+      [
+       1664,
+       1647
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "Desjardins Jean Baptiste âgé de soixante dix sept ans",
+   "note": "Jean-Baptiste, né en novembre 1813 : il a en fait 76 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1606,
+       1492
+      ],
+      [
+       1825,
+       1492
+      ],
+      [
+       1825,
+       1533
+      ],
+      [
+       1606,
+       1533
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1609,
+       1547
+      ],
+      [
+       1828,
+       1550
+      ],
+      [
+       1828,
+       1591
+      ],
+      [
+       1609,
+       1588
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2405,
+       1766
+      ],
+      [
+       2659,
+       1775
+      ],
+      [
+       2659,
+       1816
+      ],
+      [
+       2405,
+       1807
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1870,
+       1796
+      ],
+      [
+       2505,
+       1809
+      ],
+      [
+       2505,
+       1850
+      ],
+      [
+       1870,
+       1837
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alfred",
+   "type": "temoin",
+   "nom": "Un fils",
+   "lu": "Desjardins Alfred âgé de trente deux ans facteur rural",
+   "note": "Alfred, facteur à Hordain.",
+   "zones": [
+    {
+     "p": [
+      [
+       2437,
+       1559
+      ],
+      [
+       2711,
+       1570
+      ],
+      [
+       2711,
+       1611
+      ],
+      [
+       2437,
+       1600
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1870,
+       1594
+      ],
+      [
+       2447,
+       1605
+      ],
+      [
+       2447,
+       1646
+      ],
+      [
+       1870,
+       1635
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pj",
+   "type": "temoin",
+   "nom": "Un autre fils",
+   "lu": "Desjardins Pierre Joseph […] quarante ans, peintre",
+   "note": "Pierre Joseph, déjà peintre et témoin au mariage de son frère Théophile.",
+   "zones": [
+    {
+     "p": [
+      [
+       2063,
+       1634
+      ],
+      [
+       2437,
+       1641
+      ],
+      [
+       2437,
+       1682
+      ],
+      [
+       2063,
+       1675
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1873,
+       1669
+      ],
+      [
+       2263,
+       1679
+      ],
+      [
+       2263,
+       1720
+      ],
+      [
+       1873,
+       1710
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Desjardins Jean Baptiste",
+   "note": "Jean-Baptiste, mort en 1868.",
+   "zones": [
+    {
+     "p": [
+      [
+       2292,
+       1846
+      ],
+      [
+       2698,
+       1862
+      ],
+      [
+       2698,
+       1903
+      ],
+      [
+       2292,
+       1887
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neve",
+   "type": "doute",
+   "nom": "Sa mère",
+   "lu": "Nève Catherine",
+   "note": "Une erreur : sa mère s’appelait Albertine. Son acte de naissance de 1813 et l’acte de décès de son père le disent.",
+   "zones": [
+    {
+     "p": [
+      [
+       1893,
+       1882
+      ],
+      [
+       2112,
+       1885
+      ],
+      [
+       2112,
+       1926
+      ],
+      [
+       1893,
+       1923
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fel",
+   "type": "parent",
+   "nom": "Son épouse",
+   "lu": "Félicité Capliez",
+   "note": "Félicité Caplier. Elle vit encore, sinon on aurait écrit « veuf ».",
+   "zones": [
+    {
+     "p": [
+      [
+       2282,
+       1888
+      ],
+      [
+       2476,
+       1896
+      ],
+      [
+       2476,
+       1937
+      ],
+      [
+       2282,
+       1929
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Auguste Oliviez, maire",
+   "note": "L’adjoint qui avait marié Théophile en 1871.",
+   "zones": [
+    {
+     "p": [
+      [
+       2534,
+       1440
+      ],
+      [
+       2685,
+       1447
+      ],
+      [
+       2685,
+       1488
+      ],
+      [
+       2534,
+       1481
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1873,
+       1469
+      ],
+      [
+       2134,
+       1472
+      ],
+      [
+       2134,
+       1513
+      ],
+      [
+       1873,
+       1510
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quatre vingt dix le vingt septembre"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "à dix heures du matin"
+   },
+   ", par devant nous ",
+   {
+    "p": "maire",
+    "t": "Auguste"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Oliviez, maire"
+   },
+   " officier de l’état civil de la commune"
+  ],
+  [
+   "d’hordain canton de Bouchain arrondissement de Valenciennes"
+  ],
+  [
+   "departement du Nord Ont comparu ",
+   {
+    "p": "alfred",
+    "t": "Desjardins Alfred"
+   }
+  ],
+  [
+   {
+    "p": "alfred",
+    "t": "âgé de trente deux ans facteur rural"
+   },
+   " demeurant à"
+  ],
+  [
+   "hordain et ",
+   {
+    "p": "pj",
+    "t": "Desjardins Pierre Joseph"
+   },
+   " y âgé de"
+  ],
+  [
+   {
+    "p": "pj",
+    "t": "quarante ans peintre"
+   },
+   " demeurant à Bouchain"
+  ],
+  [
+   "tous deux fils du défunt, lesquels nous ont déclaré"
+  ],
+  [
+   "qu’",
+   {
+    "p": "date",
+    "t": "hier à dix heures du soir"
+   },
+   " ",
+   {
+    "p": "jb",
+    "t": "Desjardins"
+   }
+  ],
+  [
+   {
+    "p": "jb",
+    "t": "Jean Baptiste âgé de soixante dix sept ans"
+   },
+   " née et domicilié"
+  ],
+  [
+   "en cette commune fils des feus ",
+   {
+    "p": "pere",
+    "t": "Desjardins Jean Baptiste"
+   }
+  ],
+  [
+   "et ",
+   {
+    "p": "neve",
+    "t": "Nève Catherine"
+   },
+   " époux de ",
+   {
+    "p": "fel",
+    "t": "Félicité Capliez"
+   },
+   " est décédé en"
+  ],
+  [
+   "[la suite est sur la page suivante]"
+  ]
+ ],
+ "signatures": [
+  "Dans la marge : N° 51, Décès de ",
+  {
+   "p": "jb",
+   "t": "Desjardins Jean Baptiste"
+  },
+  ", ",
+  {
+   "p": "date",
+   "t": "19 7bre"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 20 septembre 1890 à dix heures du matin"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Auguste Oliviez, maire"
+  },
+  ", ",
+  {
+   "p": "alfred",
+   "t": "Alfred Desjardins, facteur rural, 32 ans"
+  },
+  ", et ",
+  {
+   "p": "pj",
+   "t": "Pierre Joseph Desjardins, peintre, 40 ans"
+  },
+  ", ont déclaré que leur père ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste Desjardins, 77 ans"
+  },
+  ", était mort la veille à dix heures du soir. Il était le fils de ",
+  {
+   "p": "pere",
+   "t": "Jean-Baptiste Desjardins"
+  },
+  " et de ",
+  {
+   "p": "neve",
+   "t": "Catherine Nève"
+  },
+  ", et le mari de ",
+  {
+   "p": "fel",
+   "t": "Félicité Caplier"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Écart",
+   "texte": "L’acte nomme sa mère Catherine au lieu d’Albertine. Le mari, le nom de famille, l’âge et l’épouse correspondent : c’est bien le même homme."
+  },
+  {
+   "statut": "Manque",
+   "texte": "La page suivante du registre, avec la fin de l’acte."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

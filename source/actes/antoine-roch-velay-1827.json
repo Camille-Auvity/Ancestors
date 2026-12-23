@@ -1,0 +1,741 @@
+{
+ "titre": "Naissance d’Antoine Roch Velay",
+ "date": "16 août 1827",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  140,
+  840,
+  1470,
+  2110
+ ],
+ "resume": "Ici, le nom s’écrit « Velay ». Antoine Roch naît rue du Pont-Neuf, le jour de la Saint-Roch, ce qui explique son second prénom. Quand il se mariera, cet acte servira de preuve.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Greffier de la justice de paix",
+   "Le secrétaire du juge de paix, qui règle les petits conflits du canton."
+  ]
+ ],
+ "source": "Orange (Vaucluse), naissances de 1827, acte n° 204. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/antoine-roch-velay-1827.jpg",
+ "largeur": 3000,
+ "hauteur": 2150,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "vingt sept et le seize août",
+   "note": "Le 16 août 1827, à cinq heures du soir. Le 16 août est la fête de saint Roch.",
+   "zones": [
+    {
+     "p": [
+      [
+       812,
+       865
+      ],
+      [
+       1402,
+       850
+      ],
+      [
+       1402,
+       895
+      ],
+      [
+       812,
+       910
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "Philippe Jules Castan de St Privat",
+   "note": "L’adjoint au maire, avec sa signature à boucles.",
+   "zones": [
+    {
+     "p": [
+      [
+       1227,
+       905
+      ],
+      [
+       1405,
+       901
+      ],
+      [
+       1405,
+       946
+      ],
+      [
+       1227,
+       950
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       430,
+       970
+      ],
+      [
+       914,
+       964
+      ],
+      [
+       914,
+       1009
+      ],
+      [
+       430,
+       1015
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1034,
+       1962
+      ],
+      [
+       1380,
+       1938
+      ],
+      [
+       1380,
+       1983
+      ],
+      [
+       1034,
+       2007
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Esprit Antoine Velay, tisserand",
+   "note": "Esprit, 26 ans. Le secrétaire écrit « Velay », alors qu’il était « Vellein » à son mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       419,
+       1136
+      ],
+      [
+       1027,
+       1109
+      ],
+      [
+       1027,
+       1154
+      ],
+      [
+       419,
+       1181
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Elisabeth Saumade",
+   "note": "Élisabeth Saumade, 23 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       521,
+       1236
+      ],
+      [
+       900,
+       1216
+      ],
+      [
+       900,
+       1261
+      ],
+      [
+       521,
+       1281
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "L’heure",
+   "lu": "ce jourd’hui à trois heures du matin",
+   "note": "Né le jour même, à trois heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1034,
+       1261
+      ],
+      [
+       1413,
+       1254
+      ],
+      [
+       1413,
+       1299
+      ],
+      [
+       1034,
+       1306
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       419,
+       1349
+      ],
+      [
+       790,
+       1344
+      ],
+      [
+       790,
+       1389
+      ],
+      [
+       419,
+       1394
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "rue du pontneuf",
+   "note": "La rue où la famille vit depuis au moins 1797.",
+   "zones": [
+    {
+     "p": [
+      [
+       1278,
+       1316
+      ],
+      [
+       1420,
+       1311
+      ],
+      [
+       1420,
+       1356
+      ],
+      [
+       1278,
+       1361
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       427,
+       1406
+      ],
+      [
+       601,
+       1400
+      ],
+      [
+       601,
+       1445
+      ],
+      [
+       427,
+       1451
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roch",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "antoine Roch",
+   "note": "Antoine Roch, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1213,
+       1447
+      ],
+      [
+       1384,
+       1441
+      ],
+      [
+       1384,
+       1486
+      ],
+      [
+       1213,
+       1492
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       423,
+       1523
+      ],
+      [
+       536,
+       1523
+      ],
+      [
+       536,
+       1568
+      ],
+      [
+       423,
+       1568
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       186,
+       978
+      ],
+      [
+       376,
+       978
+      ],
+      [
+       376,
+       1023
+      ],
+      [
+       186,
+       1023
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       194,
+       1063
+      ],
+      [
+       346,
+       1061
+      ],
+      [
+       346,
+       1106
+      ],
+      [
+       194,
+       1108
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       194,
+       1130
+      ],
+      [
+       325,
+       1130
+      ],
+      [
+       325,
+       1175
+      ],
+      [
+       194,
+       1175
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Joseph Roure, Jean Pinguet",
+   "note": "Un greffier de la justice de paix, et Jean Pinguet, tisserand, déjà témoin du mariage des parents.",
+   "zones": [
+    {
+     "p": [
+      [
+       1031,
+       1570
+      ],
+      [
+       1344,
+       1556
+      ],
+      [
+       1344,
+       1601
+      ],
+      [
+       1031,
+       1615
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       423,
+       1758
+      ],
+      [
+       736,
+       1754
+      ],
+      [
+       736,
+       1799
+      ],
+      [
+       423,
+       1803
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       430,
+       1987
+      ],
+      [
+       685,
+       1985
+      ],
+      [
+       685,
+       2030
+      ],
+      [
+       430,
+       2032
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       740,
+       1974
+      ],
+      [
+       972,
+       1960
+      ],
+      [
+       972,
+       2005
+      ],
+      [
+       740,
+       2019
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ill",
+   "type": "parent",
+   "nom": "Le père ne signe pas",
+   "lu": "a dit ne savoir signer",
+   "note": "Esprit ne sait pas écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       747,
+       1901
+      ],
+      [
+       1165,
+       1901
+      ],
+      [
+       1165,
+       1946
+      ],
+      [
+       747,
+       1946
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent ",
+   {
+    "p": "date",
+    "t": "vingt sept et le seize août"
+   }
+  ],
+  [
+   "à cinq heures du soir, par devant nous ",
+   {
+    "p": "maire",
+    "t": "Philippe"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Jules Castan de St Privat"
+   },
+   " adjoint du maire de"
+  ],
+  [
+   "la ville d’Orange, délégué pour remplir les fonctions"
+  ],
+  [
+   "d’officier de l’Etat civil, Est comparu le sieur"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "Esprit Antoine Velay, tisserand"
+   },
+   ", domicilié à Orange,"
+  ],
+  [
+   "âgé de vingt six ans, lequel nous a déclaré"
+  ],
+  [
+   "qu’",
+   {
+    "p": "mere",
+    "t": "Elisabeth Saumade"
+   },
+   ", son épouse, âgée de"
+  ],
+  [
+   "vingt trois ans, est accouchée ",
+   {
+    "p": "naiss",
+    "t": "ce jourd’hui à trois"
+   }
+  ],
+  [
+   {
+    "p": "naiss",
+    "t": "heures du matin"
+   },
+   ", dans son domicile, ",
+   {
+    "p": "rue",
+    "t": "rue du"
+   }
+  ],
+  [
+   {
+    "p": "rue",
+    "t": "pontneuf"
+   },
+   ", d’un enfant mâle qu’il nous a présenté"
+  ],
+  [
+   "et auquel il a donné les prénoms d’",
+   {
+    "p": "roch",
+    "t": "antoine"
+   }
+  ],
+  [
+   {
+    "p": "roch",
+    "t": "Roch"
+   },
+   ". Les dites déclaration et présentation"
+  ],
+  [
+   "faites en présence des sieurs ",
+   {
+    "p": "tem",
+    "t": "Joseph Roure"
+   }
+  ],
+  [
+   "Greffier de la Justice de paix du canton"
+  ],
+  [
+   "d’Orange (est), âgé de soixante deux ans et"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Jean Pinguet"
+   },
+   ", tisserand, âgé de trente ans,"
+  ],
+  [
+   "domiciliés à Orange, qui ont signé avec nous le"
+  ],
+  [
+   "présent acte après qu’il en a été donné lecture, non"
+  ],
+  [
+   "le déclarant qui ",
+   {
+    "p": "ill",
+    "t": "a dit ne savoir signer"
+   },
+   "."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Jh Roure"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "pinguet"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "castan de St Privat adjt"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 16 août 1827"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Philippe Jules Castan de Saint-Privat"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Esprit Antoine Velay, tisserand, 26 ans"
+  },
+  ", déclare que sa femme ",
+  {
+   "p": "mere",
+   "t": "Élisabeth Saumade, 23 ans"
+  },
+  ", a accouché ",
+  {
+   "p": "naiss",
+   "t": "le matin même à trois heures"
+  },
+  ", ",
+  {
+   "p": "rue",
+   "t": "rue du Pont-Neuf"
+  },
+  ", d’un garçon, ",
+  {
+   "p": "roch",
+   "t": "Antoine Roch"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Joseph Roure et Jean Pinguet"
+  },
+  ". Le père ",
+  {
+   "p": "ill",
+   "t": "ne sait pas signer"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Antoine Roch est le fils d’Esprit Velay et d’Élisabeth Saumade."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

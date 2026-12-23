@@ -1,0 +1,759 @@
+{
+ "titre": "Remariage de Gilbert Auvity et Catherine Pasquet",
+ "date": "27 juin 1809",
+ "lieu": "Saint-Palais (Allier)",
+ "cadre": [
+  1145,
+  400,
+  2110,
+  1370
+ ],
+ "resume": "Veuf depuis un an, Gilbert se remarie à Saint-Palais, sous Napoléon. L’acte donne la date de la mort de sa première femme, Marie Martinat, l’ancêtre de Cam. Il ne nomme pas les parents de Gilbert.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Journalier",
+   "Ouvrier agricole payé à la journée."
+  ],
+  [
+   "J’aprouve les deux rature",
+   "Dans la marge, le maire confirme qu’il a bien voulu rayer ces mots."
+  ]
+ ],
+ "source": "Mariages de Saint-Palais, an IX-1820, 253 E-DEPOT 1E/6, vue 30. Archives départementales de l’Allier.",
+ "personne": 2,
+ "image": "images/auvity-pasquet-1809.jpg",
+ "largeur": 2310,
+ "hauteur": 1664,
+ "numeros": false,
+ "lien": "https://archives.allier.fr/ark:84133/1ebb15b102eb6ee089730050568b525d.fiche=arko_fiche_5fd1fa4f598eb.moteur=arko_default_5f992f52cfc55",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Le vingt septieme jour du mois de juin mil huit Cent neuf De Lempire francois",
+   "note": "Le 27 juin 1809.",
+   "zones": [
+    {
+     "p": [
+      [
+       1725,
+       466
+      ],
+      [
+       2086,
+       465
+      ],
+      [
+       2086,
+       495
+      ],
+      [
+       1725,
+       496
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1317,
+       478
+      ],
+      [
+       1794,
+       494
+      ],
+      [
+       1794,
+       524
+      ],
+      [
+       1317,
+       508
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pal",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "St pallais",
+   "note": "Saint-Palais, dans l’Allier.",
+   "zones": [
+    {
+     "p": [
+      [
+       1426,
+       425
+      ],
+      [
+       1545,
+       424
+      ],
+      [
+       1545,
+       454
+      ],
+      [
+       1426,
+       455
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gilbert",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "jilbert auvity",
+   "note": "Gilbert Auvity. Le maire écrit « jilbert ».",
+   "zones": [
+    {
+     "p": [
+      [
+       2022,
+       492
+      ],
+      [
+       2097,
+       490
+      ],
+      [
+       2097,
+       520
+      ],
+      [
+       2022,
+       522
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1158,
+       527
+      ],
+      [
+       1306,
+       517
+      ],
+      [
+       1306,
+       547
+      ],
+      [
+       1158,
+       557
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1163,
+       568
+      ],
+      [
+       1253,
+       564
+      ],
+      [
+       1253,
+       594
+      ],
+      [
+       1163,
+       598
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "agé De quarante sept an",
+   "note": "47 ans, donc né vers 1762. L’enfant baptisé en 1760 en aurait 48. C’est proche.",
+   "zones": [
+    {
+     "p": [
+      [
+       1391,
+       509
+      ],
+      [
+       1656,
+       527
+      ],
+      [
+       1656,
+       557
+      ],
+      [
+       1391,
+       539
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dom",
+   "type": "lieu",
+   "nom": "Son métier, son village",
+   "lu": "journaillier au vilage De dommaire psse De mesple",
+   "note": "Journalier à Domière, à Mesples. En 1799 il y vivait déjà.",
+   "zones": [
+    {
+     "p": [
+      [
+       1662,
+       529
+      ],
+      [
+       2086,
+       527
+      ],
+      [
+       2086,
+       557
+      ],
+      [
+       1662,
+       559
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1314,
+       542
+      ],
+      [
+       1380,
+       543
+      ],
+      [
+       1380,
+       573
+      ],
+      [
+       1314,
+       572
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "parent",
+   "nom": "Sa première femme",
+   "lu": "veufe De defunte marie martinat Décedé Le vingt Deux mars mil huit Cent huite",
+   "note": "Marie Martinat, morte le 22 mars 1808. C’est la mère de Denis.",
+   "zones": [
+    {
+     "p": [
+      [
+       1391,
+       546
+      ],
+      [
+       2086,
+       556
+      ],
+      [
+       2086,
+       586
+      ],
+      [
+       1391,
+       576
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1319,
+       571
+      ],
+      [
+       1423,
+       577
+      ],
+      [
+       1423,
+       607
+      ],
+      [
+       1319,
+       601
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cath",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Caterine paquet",
+   "note": "Catherine Pasquet, 44 ans selon l’acte, qui la dit née le 22 janvier 1763 à Soumans, dans la Creuse. Elle en a donc 46.",
+   "zones": [
+    {
+     "p": [
+      [
+       1471,
+       579
+      ],
+      [
+       1622,
+       589
+      ],
+      [
+       1622,
+       619
+      ],
+      [
+       1471,
+       609
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1158,
+       609
+      ],
+      [
+       1293,
+       604
+      ],
+      [
+       1293,
+       634
+      ],
+      [
+       1158,
+       639
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1160,
+       641
+      ],
+      [
+       1274,
+       636
+      ],
+      [
+       1274,
+       666
+      ],
+      [
+       1160,
+       671
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "pierre paquet […] francoise quéretard",
+   "note": "Pierre Pasquet et Françoise Quéretard, morts tous les deux. Le maire s’était trompé et a rayé deux passages.",
+   "zones": [
+    {
+     "p": [
+      [
+       1890,
+       573
+      ],
+      [
+       2033,
+       570
+      ],
+      [
+       2033,
+       600
+      ],
+      [
+       1890,
+       603
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1314,
+       663
+      ],
+      [
+       1518,
+       667
+      ],
+      [
+       1518,
+       697
+      ],
+      [
+       1314,
+       693
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jac",
+   "type": "temoin",
+   "nom": "Un témoin Auvity",
+   "lu": "jasque auvity agé De trente an",
+   "note": "Jacques Auvity, 30 ans, propriétaire à la Ville-Rémond, commune de Saint-Sauvier. Sa parenté n’est pas dite.",
+   "zones": [
+    {
+     "p": [
+      [
+       1471,
+       1067
+      ],
+      [
+       1794,
+       1077
+      ],
+      [
+       1794,
+       1107
+      ],
+      [
+       1471,
+       1097
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "floq",
+   "type": "temoin",
+   "nom": "Un témoin Floquet",
+   "lu": "pierre floquet agé De quarante huite an",
+   "note": "Pierre Floquet, 48 ans, propriétaire au Trent, à Saint-Palais. Rien ne dit qu’il est de la famille Floquet de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1991,
+       1136
+      ],
+      [
+       2089,
+       1133
+      ],
+      [
+       2089,
+       1163
+      ],
+      [
+       1991,
+       1166
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1304,
+       1154
+      ],
+      [
+       1656,
+       1166
+      ],
+      [
+       1656,
+       1196
+      ],
+      [
+       1304,
+       1184
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "blaise aumeusnier maire",
+   "note": "Blaise Aumeusnier. Il enterrera aussi Denis en 1837.",
+   "zones": [
+    {
+     "p": [
+      [
+       1999,
+       913
+      ],
+      [
+       2068,
+       911
+      ],
+      [
+       2068,
+       941
+      ],
+      [
+       1999,
+       943
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1330,
+       945
+      ],
+      [
+       1524,
+       942
+      ],
+      [
+       1524,
+       972
+      ],
+      [
+       1330,
+       975
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1709,
+       1329
+      ],
+      [
+       1861,
+       1327
+      ],
+      [
+       1861,
+       1357
+      ],
+      [
+       1709,
+       1359
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "mairie De ",
+   {
+    "p": "pal",
+    "t": "St pallais"
+   },
+   " arondissement Communal De montluçon département De Lallier. Aujourd’huit ",
+   {
+    "p": "date",
+    "t": "Le vingt septieme jour du mois de juin mil huit Cent neuf De Lempire francois"
+   },
+   " acte De mariage de ",
+   {
+    "p": "gilbert",
+    "t": "jilbert auvity"
+   },
+   " ",
+   {
+    "p": "age",
+    "t": "agé De quarante sept an"
+   },
+   " ",
+   {
+    "p": "dom",
+    "t": "journaillier au vilage De dommaire psse De mesple"
+   },
+   " ",
+   {
+    "p": "marie",
+    "t": "veufe De defunte marie martinat Décedé Le vingt Deux mars mil huit Cent huite"
+   }
+  ],
+  [
+   "et ",
+   {
+    "p": "cath",
+    "t": "Caterine paquet"
+   },
+   " fille majeur De défunt ",
+   {
+    "p": "pma",
+    "t": "pierre paquet"
+   },
+   " Decedé Le [rayé] treze pluviose L’an sept De La republique agé De soixante et quinze an et De défunte ",
+   {
+    "p": "pma",
+    "t": "francoise quéretard"
+   },
+   " Décédé Le vingt Cinq novembre mil sept Cent soixante et huite. Laditte Caterine paquet agé De quarante quatre an né Le vingt Deux janvier mil sept Cent soixante trois de La Commune De soument département De La Creuze (…)"
+  ],
+  [
+   "(…) tous Lesquel acte il a Eté Donné Lecture par mois ",
+   {
+    "p": "maire",
+    "t": "blaise aumeusnier maire"
+   },
+   " De La Commune De St. pallais (…) Les Dist Epoux présent ont Déclaré prendre en mariage, Ledits jilbert auvity prendre pour Epouze Caterine paquet et La Ditte Caterine paquet prendre pour Epoux jilbert auvity"
+  ],
+  [
+   "en présence De ",
+   {
+    "p": "jac",
+    "t": "jasque auvity agé De trente an"
+   },
+   " propriaitaire au vilage de Lavile rémon Commune De St sauvier et De pierre fromentaux agé De vingt huite ans journaillier au vilage De La forest Decette Commune et De ",
+   {
+    "p": "floq",
+    "t": "pierre floquet agé De quarante huite an"
+   },
+   " propriaitaire au vilage Du trent Decette Commune et De josephe Des fauchaire agé de trente un an (…) Commune De mesples Cultivateur"
+  ],
+  [
+   "(…) les partie et témoin Déclaré ne savoir signé"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Aumeusnier m.re"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 27 juin 1809"
+  },
+  ", à la mairie de ",
+  {
+   "p": "pal",
+   "t": "Saint-Palais"
+  },
+  ", ont été mariés ",
+  {
+   "p": "gilbert",
+   "t": "Gilbert Auvity"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "47 ans"
+  },
+  ", ",
+  {
+   "p": "dom",
+   "t": "journalier à Domière, commune de Mesples"
+  },
+  ", ",
+  {
+   "p": "marie",
+   "t": "veuf de Marie Martinat, morte le 22 mars 1808"
+  },
+  ", et ",
+  {
+   "p": "cath",
+   "t": "Catherine Pasquet"
+  },
+  ", 44 ans, née à Soumans, dans la Creuse, le 22 janvier 1763, fille de ",
+  {
+   "p": "pma",
+   "t": "feu Pierre Pasquet et de feue Françoise Quéretard"
+  },
+  ". Témoins : ",
+  {
+   "p": "jac",
+   "t": "Jacques Auvity"
+  },
+  ", Pierre Fromentaux, ",
+  {
+   "p": "floq",
+   "t": "Pierre Floquet"
+  },
+  " et Joseph Desfauchaire. Personne ne sait signer, sauf ",
+  {
+   "p": "maire",
+   "t": "le maire, Blaise Aumeusnier"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Gilbert Auvity, de Domière, est le veuf de Marie Martinat."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Les noms de ses parents. C’est pour cela que le lien avec le baptême de 1760 reste une déduction."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

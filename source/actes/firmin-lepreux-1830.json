@@ -1,0 +1,709 @@
+{
+ "titre": "Naissance de Firmin Théodore Lepreux",
+ "date": "6 mars 1830",
+ "lieu": "Dhuisy (Seine-et-Marne)",
+ "cadre": [
+  320,
+  60,
+  2720,
+  1700
+ ],
+ "resume": "Firmin naît à six heures du soir dans un village entre la Marne et l’Ourcq. Son père Michel conduit les charrettes et signe lui-même « Le Preux ». L’acte commence en bas de la page de gauche et finit en haut de celle de droite.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Charretier",
+   "Celui qui conduit les attelages, le plus souvent pour une ferme."
+  ],
+  [
+   "Cinquième",
+   "En haut de la page de droite : le numéro du feuillet, sans rapport avec l’acte."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 2,
+ "image": "images/firmin-lepreux-1830.jpg",
+ "largeur": 3000,
+ "hauteur": 1913,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "L’an mil huit cent trente, le sept Mars",
+   "note": "Le 7 mars 1830. L’enfant est né la veille.",
+   "zones": [
+    {
+     "p": [
+      [
+       623,
+       1233
+      ],
+      [
+       1467,
+       1232
+      ],
+      [
+       1467,
+       1281
+      ],
+      [
+       623,
+       1282
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "la Commune de Dhuisy",
+   "note": "Dhuisy, dans le canton de Lizy-sur-Ourcq.",
+   "zones": [
+    {
+     "p": [
+      [
+       942,
+       1378
+      ],
+      [
+       1342,
+       1371
+      ],
+      [
+       1342,
+       1420
+      ],
+      [
+       942,
+       1427
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marg",
+   "type": "epoux",
+   "nom": "La marge",
+   "lu": "No 8 naissance Lepreux",
+   "note": "L’acte porte le numéro 8 de l’année.",
+   "zones": [
+    {
+     "p": [
+      [
+       340,
+       1268
+      ],
+      [
+       581,
+       1259
+      ],
+      [
+       581,
+       1308
+      ],
+      [
+       340,
+       1317
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       359,
+       1339
+      ],
+      [
+       543,
+       1333
+      ],
+      [
+       543,
+       1382
+      ],
+      [
+       359,
+       1388
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "michel",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Michel Eléonore Lepreux, charretier",
+   "note": "Michel Éléonore, 35 ans d’après l’acte, donc né vers 1795. Éléonore était aussi un prénom d’homme.",
+   "zones": [
+    {
+     "p": [
+      [
+       2197,
+       186
+      ],
+      [
+       2535,
+       182
+      ],
+      [
+       2535,
+       231
+      ],
+      [
+       2197,
+       235
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1786,
+       251
+      ],
+      [
+       2184,
+       248
+      ],
+      [
+       2184,
+       297
+      ],
+      [
+       1786,
+       300
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "La naissance",
+   "lu": "né a Dhuisy, le six Mars present mois à six heures du soir",
+   "note": "Le 6 mars 1830, à dix-huit heures.",
+   "zones": [
+    {
+     "p": [
+      [
+       2290,
+       382
+      ],
+      [
+       2664,
+       372
+      ],
+      [
+       2664,
+       421
+      ],
+      [
+       2290,
+       431
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1781,
+       442
+      ],
+      [
+       2525,
+       442
+      ],
+      [
+       2525,
+       491
+      ],
+      [
+       1781,
+       491
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "marie madeleine fallet",
+   "note": "Marie Madeleine Fallet, 34 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2228,
+       506
+      ],
+      [
+       2594,
+       499
+      ],
+      [
+       2594,
+       548
+      ],
+      [
+       2228,
+       555
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firmin",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Firmin Théodore",
+   "note": "Firmin, l’ancêtre de Cam.",
+   "zones": [
+    {
+     "p": [
+      [
+       1773,
+       701
+      ],
+      [
+       2210,
+       690
+      ],
+      [
+       2210,
+       739
+      ],
+      [
+       1773,
+       750
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Jean Joseph frusot, garde champêtre ; françois Susset maçon",
+   "note": "Deux habitants de Dhuisy. Susset revient deux jours plus tard déclarer sa propre fille Célestine : c’est l’acte suivant.",
+   "zones": [
+    {
+     "p": [
+      [
+       1773,
+       820
+      ],
+      [
+       2437,
+       804
+      ],
+      [
+       2437,
+       853
+      ],
+      [
+       1773,
+       869
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2155,
+       864
+      ],
+      [
+       2545,
+       848
+      ],
+      [
+       2545,
+       897
+      ],
+      [
+       2155,
+       913
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2078,
+       1096
+      ],
+      [
+       2256,
+       1091
+      ],
+      [
+       2256,
+       1140
+      ],
+      [
+       2078,
+       1145
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1941,
+       1171
+      ],
+      [
+       2272,
+       1171
+      ],
+      [
+       2272,
+       1220
+      ],
+      [
+       1941,
+       1220
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signe",
+   "type": "parent",
+   "nom": "La signature du père",
+   "lu": "Le preux",
+   "note": "Michel sait signer. Il écrit son nom en deux mots, d’une main peu habituée.",
+   "zones": [
+    {
+     "p": [
+      [
+       2279,
+       1094
+      ],
+      [
+       2545,
+       1094
+      ],
+      [
+       2545,
+       1143
+      ],
+      [
+       2279,
+       1143
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adj",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "Pierre Louis Blavot, adjoint",
+   "note": "L’adjoint au maire, qui reçoit l’acte.",
+   "zones": [
+    {
+     "p": [
+      [
+       1203,
+       1310
+      ],
+      [
+       1474,
+       1304
+      ],
+      [
+       1474,
+       1353
+      ],
+      [
+       1203,
+       1359
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       594,
+       1381
+      ],
+      [
+       730,
+       1375
+      ],
+      [
+       730,
+       1424
+      ],
+      [
+       594,
+       1430
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2302,
+       1176
+      ],
+      [
+       2605,
+       1163
+      ],
+      [
+       2605,
+       1212
+      ],
+      [
+       2302,
+       1225
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent trente, le sept Mars"
+   }
+  ],
+  [
+   "heure de midi, pardevant nous ",
+   {
+    "p": "adj",
+    "t": "Pierre Louis"
+   }
+  ],
+  [
+   {
+    "p": "adj",
+    "t": "Blavot"
+   },
+   ", adjoint de ",
+   {
+    "p": "lieu",
+    "t": "la Commune de Dhuisy"
+   },
+   " Canton"
+  ],
+  [
+   "de Lisy, arrondissement de meaux, Département"
+  ],
+  [
+   "de seine et marne, officier de l’état civil de la"
+  ],
+  [
+   "dite commune spécialement délégué à cet effet"
+  ],
+  [
+   "est comparu le sieur ",
+   {
+    "p": "michel",
+    "t": "Michel Eléonore"
+   }
+  ],
+  [
+   {
+    "p": "michel",
+    "t": "Lepreux, charretier"
+   },
+   " âgé de trente cinq ans"
+  ],
+  [
+   "demeurant a Dhuisy, lequel nous a présenté un"
+  ],
+  [
+   "enfant du sexe masculin, ",
+   {
+    "p": "naiss",
+    "t": "né a Dhuisy, le six"
+   }
+  ],
+  [
+   {
+    "p": "naiss",
+    "t": "Mars présent mois à six heures du soir"
+   },
+   " de son"
+  ],
+  [
+   "légitime mariage avec ",
+   {
+    "p": "mere",
+    "t": "marie madeleine fallet"
+   },
+   ", sa"
+  ],
+  [
+   "femme âgée de trente quatre ans, auquel enfant"
+  ],
+  [
+   "il nous a déclaré donner les prénoms de"
+  ],
+  [
+   {
+    "p": "firmin",
+    "t": "Firmin Théodore"
+   },
+   " ; lesdites présentation et"
+  ],
+  [
+   "déclaration nous ont été faites en présence des sieurs"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Jean Joseph frusot, garde champêtre"
+   },
+   " âgé de cin-"
+  ],
+  [
+   "quante cinq ans et ",
+   {
+    "p": "tem",
+    "t": "françois Susset maçon"
+   },
+   " âgé de"
+  ],
+  [
+   "trente quatre ans, tous deux témoins majeurs demeu-"
+  ],
+  [
+   "rans à Dhuisy, lesquels ont, ainsi que le père de"
+  ],
+  [
+   "l’enfant, signé avec nous le présent acte, après"
+  ],
+  [
+   "lecture faite."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "Susset"
+  },
+  " — ",
+  {
+   "p": "signe",
+   "t": "Le preux"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Frusot"
+  },
+  " — ",
+  {
+   "p": "adj",
+   "t": "Blavot adjoint"
+  },
+  ". Dans la marge : ",
+  {
+   "p": "marg",
+   "t": "No 8 naissance, Lepreux"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 7 mars 1830"
+  },
+  " à midi, devant ",
+  {
+   "p": "adj",
+   "t": "Pierre Louis Blavot, adjoint"
+  },
+  " de ",
+  {
+   "p": "lieu",
+   "t": "Dhuisy"
+  },
+  ", ",
+  {
+   "p": "michel",
+   "t": "Michel Éléonore Lepreux, charretier"
+  },
+  ", 35 ans, a présenté un garçon ",
+  {
+   "p": "naiss",
+   "t": "né la veille à six heures du soir"
+  },
+  ", qu’il a eu avec ",
+  {
+   "p": "mere",
+   "t": "Marie Madeleine Fallet"
+  },
+  ", sa femme, 34 ans. Il l’appelle ",
+  {
+   "p": "firmin",
+   "t": "Firmin Théodore"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Jean Joseph Frusot, garde champêtre, et François Susset, maçon"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Firmin est le fils de Michel Éléonore Lepreux et de Marie Madeleine Fallet."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Le mariage de Michel et de Marie Madeleine n’a pas été trouvé."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

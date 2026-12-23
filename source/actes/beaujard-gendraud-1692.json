@@ -1,0 +1,534 @@
+{
+ "titre": "Mariage de Martin Beaujard et Jeanne Gendraud",
+ "date": "25 novembre 1692",
+ "lieu": "Bussière-Saint-Georges (Creuse)",
+ "cadre": [
+  1220,
+  905,
+  2130,
+  1420
+ ],
+ "resume": "Deux frères épousent deux sœurs le même jour. Martin et Gabriel Beaujard se marient avec deux sœurs Gendraud, qui s’appellent toutes les deux Jeanne. L’encre a presque disparu.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Prône",
+   "L’annonce faite par le curé pendant la messe du dimanche."
+  ],
+  [
+   "Par paroles de présent",
+   "Les mariés disent « je vous prends » : leur accord vaut tout de suite."
+  ]
+ ],
+ "source": "Registre de Bussière-Saint-Georges, 35Edépôt/GG2, vue 40. Archives départementales de la Creuse.",
+ "personne": 0,
+ "image": "images/beaujard-gendraud-1692.jpg",
+ "largeur": 2422,
+ "hauteur": 1688,
+ "numeros": true,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b431d1b34f3c/5b431d1b4c858.moteur=arko_default_6089614c0e9ed",
+ "aide": "Le contraste de cet acte a été renforcé pour le rendre lisible. Le reste de la page n’est pas retouché.",
+ "passages": [
+  {
+   "id": "martin",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "martin boia",
+   "note": "Martin Beaujard. Le curé écrit « boia » : le nom n’a pas encore sa forme d’aujourd’hui.",
+   "zones": [
+    {
+     "p": [
+      [
+       1478,
+       1141
+      ],
+      [
+       1683,
+       1138
+      ],
+      [
+       1683,
+       1184
+      ],
+      [
+       1478,
+       1187
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1228,
+       950
+      ],
+      [
+       1315,
+       950
+      ],
+      [
+       1315,
+       1005
+      ],
+      [
+       1228,
+       1005
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "vingt cinquieme novembre […] mil six cents quatre vingt douze",
+   "note": "Le 25 novembre 1692.",
+   "zones": [
+    {
+     "p": [
+      [
+       1450,
+       918
+      ],
+      [
+       1862,
+       920
+      ],
+      [
+       1862,
+       966
+      ],
+      [
+       1450,
+       964
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1354,
+       953
+      ],
+      [
+       1875,
+       950
+      ],
+      [
+       1875,
+       996
+      ],
+      [
+       1354,
+       999
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buss",
+   "type": "lieu",
+   "nom": "La paroisse",
+   "lu": "bussiere St George",
+   "note": "Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1561,
+       1107
+      ],
+      [
+       1872,
+       1104
+      ],
+      [
+       1872,
+       1150
+      ],
+      [
+       1561,
+       1153
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gab",
+   "type": "parent",
+   "nom": "Son frère, l’autre marié",
+   "lu": "gabriel boia freres",
+   "note": "Gabriel, le frère de Martin. Il se marie dans le même acte.",
+   "zones": [
+    {
+     "p": [
+      [
+       1726,
+       1138
+      ],
+      [
+       2039,
+       1143
+      ],
+      [
+       2039,
+       1189
+      ],
+      [
+       1726,
+       1184
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "jeanne gendraud",
+   "note": "Jeanne Gendraud. Les actes suivants écrivent aussi Gendros ou Andraud.",
+   "zones": [
+    {
+     "p": [
+      [
+       1412,
+       1171
+      ],
+      [
+       1690,
+       1168
+      ],
+      [
+       1690,
+       1214
+      ],
+      [
+       1412,
+       1217
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1228,
+       1015
+      ],
+      [
+       1318,
+       1015
+      ],
+      [
+       1318,
+       1062
+      ],
+      [
+       1228,
+       1062
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soeur",
+   "type": "parent",
+   "nom": "Sa sœur, l’autre mariée",
+   "lu": "et autre […] jeanne gendraud soeurs",
+   "note": "L’autre Jeanne Gendraud, qui épouse Gabriel.",
+   "zones": [
+    {
+     "p": [
+      [
+       1763,
+       1168
+      ],
+      [
+       2064,
+       1170
+      ],
+      [
+       2064,
+       1216
+      ],
+      [
+       1763,
+       1214
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1356,
+       1206
+      ],
+      [
+       1652,
+       1204
+      ],
+      [
+       1652,
+       1250
+      ],
+      [
+       1356,
+       1252
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "doute",
+   "nom": "Un témoin",
+   "lu": "gilbert de [… ?]",
+   "note": "Gilbert, dont le nom de famille ne se lit pas bien.",
+   "zones": [
+    {
+     "p": [
+      [
+       1559,
+       1309
+      ],
+      [
+       1847,
+       1305
+      ],
+      [
+       1847,
+       1351
+      ],
+      [
+       1559,
+       1355
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le curé",
+   "lu": "[Pouchol ?]",
+   "note": "La signature du curé, sans doute Pouchol.",
+   "zones": [
+    {
+     "p": [
+      [
+       1806,
+       1366
+      ],
+      [
+       1950,
+       1361
+      ],
+      [
+       1950,
+       1407
+      ],
+      [
+       1806,
+       1412
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Le ",
+   {
+    "p": "date",
+    "t": "vingt cinquieme novembre"
+   },
+   " de l’année"
+  ],
+  [
+   {
+    "p": "date",
+    "t": "mil six cents quatre vingt douze"
+   },
+   " apres les"
+  ],
+  [
+   "fiancailles et publications des bans de mariage"
+  ],
+  [
+   "faite aux prones des messes parroissialles"
+  ],
+  [
+   "trois jours de dimanche ne s’estant trouvé"
+  ],
+  [
+   "aucun empeschement je soussigné curé de la"
+  ],
+  [
+   "parroisse de ",
+   {
+    "p": "buss",
+    "t": "bussiere St George"
+   },
+   " en [ladite ?]"
+  ],
+  [
+   "eglise ",
+   {
+    "p": "martin",
+    "t": "martin boia"
+   },
+   " ",
+   {
+    "p": "gab",
+    "t": "gabriel boia freres"
+   }
+  ],
+  [
+   "et ",
+   {
+    "p": "jeanne",
+    "t": "jeanne gendraud"
+   },
+   " ",
+   {
+    "p": "soeur",
+    "t": "et autre [… ?] jeanne"
+   }
+  ],
+  [
+   {
+    "p": "soeur",
+    "t": "gendraud soeurs"
+   },
+   " tous de cette parroisse"
+  ],
+  [
+   "je les ay solemnellements conioints en mariage"
+  ],
+  [
+   "par parolles de present et ce en la presence de"
+  ],
+  [
+   "[…] ",
+   {
+    "p": "tem",
+    "t": "gilbert de [… ?]"
+   },
+   " et autres"
+  ],
+  [
+   "[qui n’]ont sceu signer de ce enquis"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "[Pouchol ?] curé"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 25 novembre 1692"
+  },
+  ", après les fiançailles et la publication des bans pendant trois dimanches, aucun empêchement ne s’étant trouvé, moi, ",
+  {
+   "p": "cure",
+   "t": "curé"
+  },
+  " de ",
+  {
+   "p": "buss",
+   "t": "Bussière-Saint-Georges"
+  },
+  ", j’ai marié solennellement dans l’église ",
+  {
+   "p": "martin",
+   "t": "Martin Beaujard"
+  },
+  " et ",
+  {
+   "p": "gab",
+   "t": "Gabriel Beaujard, frères"
+  },
+  ", avec ",
+  {
+   "p": "jeanne",
+   "t": "Jeanne Gendraud"
+  },
+  " et ",
+  {
+   "p": "soeur",
+   "t": "une autre Jeanne Gendraud, sœurs"
+  },
+  ", tous de cette paroisse. Cela en présence de ",
+  {
+   "p": "tem",
+   "t": "Gilbert [nom peu lisible]"
+  },
+  " et d’autres, qui n’ont pas su signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Martin Beaujard épouse Jeanne Gendraud, et Gabriel est son frère."
+  },
+  {
+   "statut": "Manque",
+   "texte": "L’acte ne nomme pas les parents. Le père des deux frères est très probablement Jean Boiat, inhumé en mars 1700 en présence de ses fils Gabriel et Jean."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}

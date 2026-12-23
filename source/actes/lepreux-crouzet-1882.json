@@ -1,0 +1,1663 @@
+{
+ "titre": "Mariage de Joseph Lepreux et Delphine Crouzet",
+ "date": "21 janvier 1882",
+ "lieu": "Lucy-le-Bocage (Aisne)",
+ "cadre": [
+  0,
+  0,
+  3394,
+  1640
+ ],
+ "resume": "Delphine vient de l’Aveyron et sert à Paris, rue Chaptal, quand elle épouse à dix-huit ans un domestique de l’Aisne. Ses parents, trop loin pour venir, envoient leur accord par un notaire.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Fille de service",
+   "Domestique dans une maison ou un hôtel."
+  ],
+  [
+   "Mineure",
+   "Moins de 21 ans pour une femme : il fallait l’accord des parents."
+  ],
+  [
+   "Garde champêtre",
+   "Agent de la commune qui surveille les champs et les récoltes."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 3,
+ "image": "images/lepreux-crouzet-1882.jpg",
+ "largeur": 3394,
+ "hauteur": 1640,
+ "numeros": true,
+ "lien": "",
+ "aide": "L’acte tient sur trois pages, réunies ici sur une seule image. Les deux signatures « Lepreux » du haut sont celles du père et du fils ; l’acte ne dit pas laquelle est à qui.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’An mil huit cent quatre vingt-deux, le Vingt-et-unième jour du mois de Janvier à midi",
+   "note": "Le 21 janvier 1882. C’est le premier acte de l’année dans le registre.",
+   "zones": [
+    {
+     "p": [
+      [
+       290,
+       920
+      ],
+      [
+       1060,
+       934
+      ],
+      [
+       1060,
+       977
+      ],
+      [
+       290,
+       963
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       267,
+       959
+      ],
+      [
+       927,
+       977
+      ],
+      [
+       927,
+       1020
+      ],
+      [
+       267,
+       1002
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joseph",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Joseph Théodore Lepreux, âgé de vingt-cinq ans, domestique",
+   "note": "Joseph, 25 ans et 24 jours : l’officier a compté les jours.",
+   "zones": [
+    {
+     "p": [
+      [
+       3,
+       1067
+      ],
+      [
+       242,
+       1070
+      ],
+      [
+       242,
+       1113
+      ],
+      [
+       3,
+       1110
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3,
+       1111
+      ],
+      [
+       94,
+       1111
+      ],
+      [
+       94,
+       1154
+      ],
+      [
+       3,
+       1154
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       735,
+       1208
+      ],
+      [
+       1056,
+       1217
+      ],
+      [
+       1056,
+       1260
+      ],
+      [
+       735,
+       1251
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       264,
+       1243
+      ],
+      [
+       566,
+       1252
+      ],
+      [
+       566,
+       1295
+      ],
+      [
+       264,
+       1286
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       911,
+       1254
+      ],
+      [
+       1056,
+       1265
+      ],
+      [
+       1056,
+       1308
+      ],
+      [
+       911,
+       1297
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2892,
+       690
+      ],
+      [
+       3241,
+       695
+      ],
+      [
+       3241,
+       738
+      ],
+      [
+       2892,
+       733
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2923,
+       1294
+      ],
+      [
+       3076,
+       1294
+      ],
+      [
+       3076,
+       1337
+      ],
+      [
+       2923,
+       1337
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "le Vingt-huit Décembre mil huit cent cinquante-six",
+   "note": "Le 28 décembre 1856, comme dans son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       930,
+       1298
+      ],
+      [
+       1046,
+       1307
+      ],
+      [
+       1046,
+       1350
+      ],
+      [
+       930,
+       1341
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       258,
+       1332
+      ],
+      [
+       977,
+       1354
+      ],
+      [
+       977,
+       1397
+      ],
+      [
+       258,
+       1375
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "firmin",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "Firmin Théodore Lepreux, cinquante-et-un ans, domestique",
+   "note": "Firmin, présent, 51 ans. Il signe à côté de son fils.",
+   "zones": [
+    {
+     "p": [
+      [
+       440,
+       1430
+      ],
+      [
+       855,
+       1442
+      ],
+      [
+       855,
+       1485
+      ],
+      [
+       440,
+       1473
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       258,
+       1473
+      ],
+      [
+       760,
+       1483
+      ],
+      [
+       760,
+       1526
+      ],
+      [
+       258,
+       1516
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3125,
+       1292
+      ],
+      [
+       3276,
+       1292
+      ],
+      [
+       3276,
+       1335
+      ],
+      [
+       3125,
+       1335
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zoe",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "Françoise Félicité Zoé Lepreux, quarante-huit ans",
+   "note": "Zoé, 48 ans. Trente ans après son mariage, elle signe encore « Zoé Lepreux ».",
+   "zones": [
+    {
+     "p": [
+      [
+       892,
+       1485
+      ],
+      [
+       1015,
+       1489
+      ],
+      [
+       1015,
+       1532
+      ],
+      [
+       892,
+       1528
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       251,
+       1521
+      ],
+      [
+       942,
+       1533
+      ],
+      [
+       942,
+       1576
+      ],
+      [
+       251,
+       1564
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2986,
+       1369
+      ],
+      [
+       3182,
+       1374
+      ],
+      [
+       3182,
+       1417
+      ],
+      [
+       2986,
+       1412
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delphine",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Delphine Crouzet, dix-huit ans, fille de service",
+   "note": "Delphine, bientôt 19 ans, domestique dans une maison parisienne.",
+   "zones": [
+    {
+     "p": [
+      [
+       132,
+       1158
+      ],
+      [
+       236,
+       1161
+      ],
+      [
+       236,
+       1204
+      ],
+      [
+       132,
+       1201
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3,
+       1202
+      ],
+      [
+       254,
+       1202
+      ],
+      [
+       254,
+       1245
+      ],
+      [
+       3,
+       1245
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1587,
+       161
+      ],
+      [
+       2226,
+       161
+      ],
+      [
+       2226,
+       204
+      ],
+      [
+       1587,
+       204
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1598,
+       204
+      ],
+      [
+       1988,
+       205
+      ],
+      [
+       1988,
+       248
+      ],
+      [
+       1598,
+       247
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2548,
+       728
+      ],
+      [
+       2831,
+       731
+      ],
+      [
+       2831,
+       774
+      ],
+      [
+       2548,
+       771
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2685,
+       1336
+      ],
+      [
+       2859,
+       1336
+      ],
+      [
+       2859,
+       1379
+      ],
+      [
+       2685,
+       1379
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "type": "lieu",
+   "nom": "Où elle habite",
+   "lu": "Paris, rue Chaptal numéro neuf",
+   "note": "Une rue du 9e arrondissement, au pied de Montmartre.",
+   "zones": [
+    {
+     "p": [
+      [
+       2222,
+       206
+      ],
+      [
+       2268,
+       213
+      ],
+      [
+       2268,
+       256
+      ],
+      [
+       2222,
+       249
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1507,
+       250
+      ],
+      [
+       1962,
+       252
+      ],
+      [
+       1962,
+       295
+      ],
+      [
+       1507,
+       293
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "olt",
+   "type": "lieu",
+   "nom": "Où elle est née",
+   "lu": "Saint Laurent d’Olt, département de l’Aveyron, le neuf février mil huit cent soixante-trois",
+   "note": "Saint-Laurent-d’Olt, dans la vallée du Lot, le 9 février 1863.",
+   "zones": [
+    {
+     "p": [
+      [
+       2099,
+       250
+      ],
+      [
+       2276,
+       263
+      ],
+      [
+       2276,
+       306
+      ],
+      [
+       2099,
+       293
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1507,
+       295
+      ],
+      [
+       2268,
+       300
+      ],
+      [
+       2268,
+       343
+      ],
+      [
+       1507,
+       338
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1507,
+       343
+      ],
+      [
+       1995,
+       343
+      ],
+      [
+       1995,
+       386
+      ],
+      [
+       1507,
+       386
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "Louis Crouzet, cinquante-et-un ans, garde-champêtre",
+   "note": "Louis Crouzet, garde champêtre, né vers 1830.",
+   "zones": [
+    {
+     "p": [
+      [
+       1804,
+       436
+      ],
+      [
+       2029,
+       436
+      ],
+      [
+       2029,
+       479
+      ],
+      [
+       1804,
+       479
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1507,
+       481
+      ],
+      [
+       1654,
+       483
+      ],
+      [
+       1654,
+       526
+      ],
+      [
+       1507,
+       524
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1691,
+       483
+      ],
+      [
+       1956,
+       482
+      ],
+      [
+       1956,
+       525
+      ],
+      [
+       1691,
+       526
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "doute",
+   "nom": "La mère de la mariée",
+   "lu": "Marie Kunglas",
+   "note": "Son nom touche la reliure et sa fin se devine. Kunglas n’est pas sûr : l’acte de naissance de Delphine, en 1863, permettrait de trancher.",
+   "zones": [
+    {
+     "p": [
+      [
+       2062,
+       481
+      ],
+      [
+       2270,
+       483
+      ],
+      [
+       2270,
+       526
+      ],
+      [
+       2062,
+       524
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1507,
+       531
+      ],
+      [
+       1958,
+       532
+      ],
+      [
+       1958,
+       575
+      ],
+      [
+       1507,
+       574
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "not",
+   "type": "temoin",
+   "nom": "Le consentement",
+   "lu": "un acte authentique de consentement […] pardevant Maître François Xavier Jules Léon […] notaire à Saint Laurent d’Olt",
+   "note": "Les parents ont signé chez le notaire du village le 16 décembre 1881. La fin de son nom est prise dans la reliure.",
+   "zones": [
+    {
+     "p": [
+      [
+       1873,
+       622
+      ],
+      [
+       2136,
+       622
+      ],
+      [
+       2136,
+       665
+      ],
+      [
+       1873,
+       665
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1507,
+       668
+      ],
+      [
+       2237,
+       668
+      ],
+      [
+       2237,
+       711
+      ],
+      [
+       1507,
+       711
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1507,
+       715
+      ],
+      [
+       2222,
+       711
+      ],
+      [
+       2222,
+       754
+      ],
+      [
+       1507,
+       758
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1594,
+       758
+      ],
+      [
+       2257,
+       758
+      ],
+      [
+       2257,
+       801
+      ],
+      [
+       1594,
+       801
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Emile Eugène Clément Senicourt ; Louis Laurent Leclert ; Antoine Alexandre Sajat ; Frédéric Crescent Léguillette",
+   "note": "Quatre cultivateurs de Lucy. Leclert est le cousin qui était témoin à la naissance de Joseph. Senicourt est né à Lucy la même année que le marié.",
+   "zones": [
+    {
+     "p": [
+      [
+       2555,
+       822
+      ],
+      [
+       3158,
+       829
+      ],
+      [
+       3158,
+       872
+      ],
+      [
+       2555,
+       865
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3158,
+       878
+      ],
+      [
+       3345,
+       888
+      ],
+      [
+       3345,
+       931
+      ],
+      [
+       3158,
+       921
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2548,
+       916
+      ],
+      [
+       2657,
+       916
+      ],
+      [
+       2657,
+       959
+      ],
+      [
+       2548,
+       959
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2824,
+       968
+      ],
+      [
+       3269,
+       975
+      ],
+      [
+       3269,
+       1018
+      ],
+      [
+       2824,
+       1011
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3027,
+       1015
+      ],
+      [
+       3304,
+       1020
+      ],
+      [
+       3304,
+       1063
+      ],
+      [
+       3027,
+       1058
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2548,
+       1054
+      ],
+      [
+       2718,
+       1054
+      ],
+      [
+       2718,
+       1097
+      ],
+      [
+       2548,
+       1097
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2803,
+       1386
+      ],
+      [
+       3038,
+       1395
+      ],
+      [
+       3038,
+       1438
+      ],
+      [
+       2803,
+       1429
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2643,
+       1414
+      ],
+      [
+       2786,
+       1414
+      ],
+      [
+       2786,
+       1457
+      ],
+      [
+       2643,
+       1457
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2798,
+       1435
+      ],
+      [
+       2956,
+       1435
+      ],
+      [
+       2956,
+       1478
+      ],
+      [
+       2798,
+       1478
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3003,
+       1459
+      ],
+      [
+       3243,
+       1459
+      ],
+      [
+       3243,
+       1502
+      ],
+      [
+       3003,
+       1502
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Moyat Louis Joseph, maire",
+   "note": "Le maire de Lucy.",
+   "zones": [
+    {
+     "p": [
+      [
+       936,
+       1026
+      ],
+      [
+       1052,
+       1029
+      ],
+      [
+       1052,
+       1072
+      ],
+      [
+       936,
+       1069
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       267,
+       1057
+      ],
+      [
+       569,
+       1064
+      ],
+      [
+       569,
+       1107
+      ],
+      [
+       267,
+       1100
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2885,
+       1520
+      ],
+      [
+       3140,
+       1520
+      ],
+      [
+       3140,
+       1563
+      ],
+      [
+       2885,
+       1563
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’An mil huit cent quatre vingt-deux, le Vingt-"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "et-unième jour du mois de Janvier à midi"
+   },
+   ". En la"
+  ],
+  [
+   "Mairie, publiquement, et pardevant nous ",
+   {
+    "p": "maire",
+    "t": "Moyat"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "Louis Joseph, maire"
+   },
+   " et officier de l’État civil de la"
+  ],
+  [
+   "commune de Lucy-le-Bocage canton de Charly"
+  ],
+  [
+   "arrondissement de Château-Thierry, département"
+  ],
+  [
+   "de l’Aisne, ont comparu ",
+   {
+    "p": "joseph",
+    "t": "Joseph Théodore Lepreux"
+   }
+  ],
+  [
+   {
+    "p": "joseph",
+    "t": "âgé de vingt-cinq ans"
+   },
+   " vingt-quatre jours, ",
+   {
+    "p": "joseph",
+    "t": "domestique"
+   }
+  ],
+  [
+   "domicilié à Lucy-le-Bocage où il est né ",
+   {
+    "p": "ne",
+    "t": "le Vingt-"
+   }
+  ],
+  [
+   {
+    "p": "ne",
+    "t": "huit Décembre mil huit cent cinquante-six"
+   },
+   ", ainsi"
+  ],
+  [
+   "qu’il résulte des registres de cette commune ; fils"
+  ],
+  [
+   "majeur de ",
+   {
+    "p": "firmin",
+    "t": "Firmin Théodore Lepreux"
+   },
+   " âgé de"
+  ],
+  [
+   {
+    "p": "firmin",
+    "t": "cinquante-et-un ans, domestique"
+   },
+   ", et de ",
+   {
+    "p": "zoe",
+    "t": "Françoise"
+   }
+  ],
+  [
+   {
+    "p": "zoe",
+    "t": "Félicité Zoé Lepreux âgée de quarante-huit ans"
+   },
+   ", sans"
+  ],
+  [
+   "profession, domiciliés ensemble audit Lucy-le-"
+  ],
+  [
+   "Bocage ici présents et consentants, d’une part ;"
+  ],
+  [
+   "Et ",
+   {
+    "p": "delphine",
+    "t": "Delphine Crouzet âgée de dix-huit ans"
+   },
+   " onze"
+  ],
+  [
+   "mois dix jours, ",
+   {
+    "p": "delphine",
+    "t": "fille de service"
+   },
+   ", domiciliée à ",
+   {
+    "p": "paris",
+    "t": "Paris"
+   }
+  ],
+  [
+   {
+    "p": "paris",
+    "t": "rue Chaptal numéro neuf"
+   },
+   ", née à ",
+   {
+    "p": "olt",
+    "t": "Saint Laurent"
+   }
+  ],
+  [
+   {
+    "p": "olt",
+    "t": "d’Olt, département de l’Aveyron, le neuf février"
+   }
+  ],
+  [
+   {
+    "p": "olt",
+    "t": "mil huit cent soixante-trois"
+   },
+   ", ainsi qu’il résulte"
+  ],
+  [
+   "de son acte de naissance qu’elle nous a représenté,"
+  ],
+  [
+   "fille mineure de ",
+   {
+    "p": "louis",
+    "t": "Louis Crouzet"
+   },
+   " âgé de ",
+   {
+    "p": "louis",
+    "t": "cinquante"
+   }
+  ],
+  [
+   {
+    "p": "louis",
+    "t": "et un ans, garde-champêtre"
+   },
+   " et de ",
+   {
+    "p": "marie",
+    "t": "Marie Kunglas"
+   }
+  ],
+  [
+   {
+    "p": "marie",
+    "t": "âgée de quarante quatre ans"
+   },
+   ", sans profession,"
+  ],
+  [
+   "domiciliés ensemble audit Saint Laurent d’Olt,"
+  ],
+  [
+   "ici représentés par un ",
+   {
+    "p": "not",
+    "t": "acte authentique"
+   },
+   " de"
+  ],
+  [
+   {
+    "p": "not",
+    "t": "consentement au mariage de leur fille, passé"
+   }
+  ],
+  [
+   {
+    "p": "not",
+    "t": "pardevant Maître François Xavier Jules Léon"
+   },
+   " [Lun… ?]"
+  ],
+  [
+   "de ",
+   {
+    "p": "not",
+    "t": "la Malène notaire à Saint Laurent d’Olt"
+   },
+   " le"
+  ],
+  [
+   "seize Décembre mil huit cent quatre vingt-un"
+  ],
+  [
+   "enregistré le dix neuf du même mois, d’autre"
+  ],
+  [
+   "part ; Lesquels nous ont requis de procéder à"
+  ],
+  [
+   "la célébration du mariage projeté entre eux"
+  ],
+  [
+   "et dont les publications ont été faites à Saint"
+  ],
+  [
+   "Laurent d’Olt les Dimanches quatre et onze"
+  ],
+  [
+   "Décembre mil huit cent quatre vingt-un, à"
+  ],
+  [
+   "Lucy-le-Bocage les Dimanches premier et huit"
+  ],
+  [
+   "Janvier courant, à Paris les Dimanches huit et"
+  ],
+  [
+   "quinze Janvier courant, ainsi qu’il appert des"
+  ],
+  [
+   "certificats délivrés par Messieurs les maires de"
+  ],
+  [
+   "Saint Laurent d’Olt et du neuvième arrondisse-"
+  ],
+  [
+   "ment de Paris, ainsi que du registre de publication"
+  ],
+  [
+   "de cette commune, lesquels nous ont été représentés"
+  ],
+  [
+   "et constatent qu’il n’y a pas eu d’opposition."
+  ],
+  [
+   "Nous avons demandé aux futurs époux, ainsi"
+  ],
+  [
+   "qu’aux personnes présentes ayant qualité pour"
+  ],
+  [
+   "autoriser le mariage s’il a été fait un"
+  ],
+  [
+   "contrat de mariage, ils nous ont déclaré qu’ils"
+  ],
+  [
+   "n’en avaient point fait. Aucune opposition"
+  ],
+  [
+   "audit mariage n’ayant été signifiée, faisant"
+  ],
+  [
+   "droit à la réquisition qui nous a été adressée,"
+  ],
+  [
+   "lecture faite, tant des actes représentés qui"
+  ],
+  [
+   "demeureront annexés au présent après avoir"
+  ],
+  [
+   "été paraphés par les parties et par nous, que"
+  ],
+  [
+   "du Chapitre Six du Titre du Code civil intitulé"
+  ],
+  [
+   "Du Mariage, avons demandé aux contractants"
+  ],
+  [
+   "s’ils veulent se prendre pour époux ; sur leur"
+  ],
+  [
+   "réponse séparée et affirmative, déclarons au"
+  ],
+  [
+   "nom de la loi que ",
+   {
+    "p": "joseph",
+    "t": "Joseph Théodore Lepreux"
+   },
+   " et"
+  ],
+  [
+   {
+    "p": "delphine",
+    "t": "Delphine Crouzet"
+   },
+   " sont unis par le mariage."
+  ],
+  [
+   "De quoi nous avons rédigé acte en présence de"
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Emile Eugène Clément Senicourt"
+   },
+   ", âgé de"
+  ],
+  [
+   "vingt-cinq ans, ami de l’époux ; de ",
+   {
+    "p": "tem",
+    "t": "Louis Laurent"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Leclert"
+   },
+   ", âgé de cinquante ans, cousin issu germain"
+  ],
+  [
+   "à l’époux ; de ",
+   {
+    "p": "tem",
+    "t": "Antoine Alexandre Sajat"
+   },
+   " âgé"
+  ],
+  [
+   "de quarante-cinq ans ; de ",
+   {
+    "p": "tem",
+    "t": "Frédéric Crescent"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Léguillette"
+   },
+   " âgé de soixante-et-un ans ces deux"
+  ],
+  [
+   "derniers amis de l’épouse ; tous quatre cultivateurs"
+  ],
+  [
+   "domiciliés à Lucy-le-Bocage ; et ont les comparants"
+  ],
+  [
+   "et les témoins signé avec nous le présent acte"
+  ],
+  [
+   "après lecture faite."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "joseph",
+   "t": "Lepreux"
+  },
+  " — ",
+  {
+   "p": "firmin",
+   "t": "Lepreux"
+  },
+  " — ",
+  {
+   "p": "delphine",
+   "t": "Crouzet"
+  },
+  " — ",
+  {
+   "p": "zoe",
+   "t": "Zoé Lepreux"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "E. Senicourt — Leclert — Sajat — Leguillette"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Moyat"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 21 janvier 1882 à midi"
+  },
+  ", à Lucy-le-Bocage, ",
+  {
+   "p": "joseph",
+   "t": "Joseph Théodore Lepreux, domestique, 25 ans"
+  },
+  ", ",
+  {
+   "p": "ne",
+   "t": "né le 28 décembre 1856"
+  },
+  ", fils de ",
+  {
+   "p": "firmin",
+   "t": "Firmin Théodore Lepreux, 51 ans"
+  },
+  ", et de ",
+  {
+   "p": "zoe",
+   "t": "Françoise Félicité Zoé Lepreux, 48 ans"
+  },
+  ", a épousé ",
+  {
+   "p": "delphine",
+   "t": "Delphine Crouzet, 18 ans, fille de service"
+  },
+  " à ",
+  {
+   "p": "paris",
+   "t": "Paris, 9 rue Chaptal"
+  },
+  ", née à ",
+  {
+   "p": "olt",
+   "t": "Saint-Laurent-d’Olt (Aveyron) le 9 février 1863"
+  },
+  ", fille de ",
+  {
+   "p": "louis",
+   "t": "Louis Crouzet, garde champêtre"
+  },
+  ", et de ",
+  {
+   "p": "marie",
+   "t": "Marie Kunglas"
+  },
+  ", qui ont donné leur ",
+  {
+   "p": "not",
+   "t": "accord devant notaire"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Senicourt, Leclert, Sajat et Léguillette, cultivateurs"
+  },
+  ". ",
+  {
+   "p": "maire",
+   "t": "Moyat, maire"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Joseph est le fils de Firmin et de Zoé ; Delphine est la fille de Louis Crouzet."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Le nom de la mère de Delphine. Son acte de naissance est à chercher aux archives de l’Aveyron, à Saint-Laurent-d’Olt, en février 1863."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Cam",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Cam, par son fils Maurice et sa petite-fille Monique."
+}

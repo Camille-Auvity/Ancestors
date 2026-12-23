@@ -1,0 +1,754 @@
+{
+ "titre": "Naissance de Louis Auvity",
+ "date": "17 janvier 1857",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  195,
+  105,
+  1265,
+  1092
+ ],
+ "resume": "Le jeune couple s’est installé à Mont, un hameau de Préveranges. Une journalière de 55 ans déclare l’enfant le lendemain.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Journalière",
+   "Ouvrière agricole payée à la journée."
+  ]
+ ],
+ "source": "État civil de Préveranges, naissances de 1857, acte n° 5. Archives départementales du Cher. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/louis-auvity-1857.jpg",
+ "largeur": 2500,
+ "hauteur": 1727,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le jour de la déclaration",
+   "lu": "dix huit […] Janvier",
+   "note": "Le 18 janvier 1857, à midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       799,
+       125
+      ],
+      [
+       977,
+       124
+      ],
+      [
+       977,
+       152
+      ],
+      [
+       799,
+       153
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1101,
+       127
+      ],
+      [
+       1231,
+       127
+      ],
+      [
+       1231,
+       155
+      ],
+      [
+       1101,
+       155
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "ferrasson Gilbert maire",
+   "note": "Gilbert Ferrasson. Un homme du même nom sera témoin au mariage de Louis en 1881.",
+   "zones": [
+    {
+     "p": [
+      [
+       982,
+       162
+      ],
+      [
+       1160,
+       159
+      ],
+      [
+       1160,
+       187
+      ],
+      [
+       982,
+       190
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       455,
+       198
+      ],
+      [
+       695,
+       190
+      ],
+      [
+       695,
+       218
+      ],
+      [
+       455,
+       226
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1060,
+       1003
+      ],
+      [
+       1240,
+       998
+      ],
+      [
+       1240,
+       1026
+      ],
+      [
+       1060,
+       1031
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Préveranges",
+   "note": "Préveranges, dans le Cher.",
+   "zones": [
+    {
+     "p": [
+      [
+       843,
+       253
+      ],
+      [
+       1068,
+       251
+      ],
+      [
+       1068,
+       279
+      ],
+      [
+       843,
+       281
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decl",
+   "type": "doute",
+   "nom": "La déclarante",
+   "lu": "Jeanne [pinon ?]",
+   "note": "Jeanne, 55 ans, journalière à Mont. Son nom de famille se lit mal.",
+   "zones": [
+    {
+     "p": [
+      [
+       384,
+       318
+      ],
+      [
+       704,
+       314
+      ],
+      [
+       704,
+       342
+      ],
+      [
+       384,
+       346
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mont",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "à mont en cette commune",
+   "note": "Mont, à Préveranges. Un ancêtre Floquet, Jean, y vivait à sa mort en 1758.",
+   "zones": [
+    {
+     "p": [
+      [
+       434,
+       445
+      ],
+      [
+       891,
+       441
+      ],
+      [
+       891,
+       469
+      ],
+      [
+       434,
+       473
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "dix sept […] Janvier […] une heure du soir",
+   "note": "Le 17 janvier 1857, à une heure de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       977,
+       445
+      ],
+      [
+       1148,
+       442
+      ],
+      [
+       1148,
+       470
+      ],
+      [
+       977,
+       473
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       517,
+       472
+      ],
+      [
+       665,
+       469
+      ],
+      [
+       665,
+       497
+      ],
+      [
+       517,
+       500
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1048,
+       475
+      ],
+      [
+       1119,
+       475
+      ],
+      [
+       1119,
+       503
+      ],
+      [
+       1048,
+       503
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       440,
+       502
+      ],
+      [
+       511,
+       501
+      ],
+      [
+       511,
+       529
+      ],
+      [
+       440,
+       530
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "gabriël auvity […] cultivateur",
+   "note": "Gabriel Auvity.",
+   "zones": [
+    {
+     "p": [
+      [
+       612,
+       502
+      ],
+      [
+       858,
+       501
+      ],
+      [
+       858,
+       529
+      ],
+      [
+       612,
+       530
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       588,
+       531
+      ],
+      [
+       754,
+       528
+      ],
+      [
+       754,
+       556
+      ],
+      [
+       588,
+       559
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "françoise Cotineau",
+   "note": "Françoise Cotineau, 22 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       485,
+       557
+      ],
+      [
+       831,
+       555
+      ],
+      [
+       831,
+       583
+      ],
+      [
+       485,
+       585
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Louis",
+   "note": "Louis Auvity. Son nom entier est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       861,
+       617
+      ],
+      [
+       982,
+       617
+      ],
+      [
+       982,
+       645
+      ],
+      [
+       861,
+       645
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       236,
+       271
+      ],
+      [
+       357,
+       267
+      ],
+      [
+       357,
+       295
+      ],
+      [
+       236,
+       299
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       224,
+       327
+      ],
+      [
+       324,
+       323
+      ],
+      [
+       324,
+       351
+      ],
+      [
+       224,
+       355
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "[autouet ?] martin",
+   "note": "Martin, 28 ans, maçon à Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       467,
+       702
+      ],
+      [
+       778,
+       701
+      ],
+      [
+       778,
+       729
+      ],
+      [
+       467,
+       730
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "aléxis Simon",
+   "note": "Alexis Simon, 60 ans, garde. L’acte dit qu’il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       562,
+       787
+      ],
+      [
+       834,
+       784
+      ],
+      [
+       834,
+       812
+      ],
+      [
+       562,
+       815
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       725,
+       903
+      ],
+      [
+       971,
+       902
+      ],
+      [
+       971,
+       930
+      ],
+      [
+       725,
+       931
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent cinquante-sept, le ",
+   {
+    "p": "date",
+    "t": "dix huit"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "Janvier"
+   },
+   " à midi heure du matin pardevant Nous, ",
+   {
+    "p": "maire",
+    "t": "ferrasson Gilbert maire"
+   },
+   " Officier de l’État-Civil de la commune de ",
+   {
+    "p": "prev",
+    "t": "Préveranges"
+   },
+   " canton de chateaumeillant département du Cher, est comparu ",
+   {
+    "p": "decl",
+    "t": "Jeanne [pinon ?]"
+   },
+   " âgé de cinquante cinq ans, profession de journalière demeurant à mont en cette commune"
+  ],
+  [
+   "laquelle nous à présenté un Enfant du sexe masculin qu’elle à déclaré être né ",
+   {
+    "p": "mont",
+    "t": "à mont en cette commune"
+   },
+   " le ",
+   {
+    "p": "ne",
+    "t": "dix sept"
+   },
+   " du mois de ",
+   {
+    "p": "ne",
+    "t": "Janvier"
+   },
+   " an mil huit cent cinquante-sept, à ",
+   {
+    "p": "ne",
+    "t": "une"
+   },
+   " heure du ",
+   {
+    "p": "ne",
+    "t": "soir"
+   },
+   " de ",
+   {
+    "p": "pere",
+    "t": "gabriël auvity"
+   },
+   " profession de ",
+   {
+    "p": "pere",
+    "t": "cultivateur"
+   },
+   " demeurant à mont en cette Commune et de ",
+   {
+    "p": "mere",
+    "t": "françoise Cotineau"
+   },
+   " profession de cultivatrice demeurant à mont en cette Commune auquel enfant il a été donné le prénom de ",
+   {
+    "p": "louis",
+    "t": "Louis"
+   }
+  ],
+  [
+   "Lesdites présentation et déclaration ont été faites en présence des deux témoins ci-après : 1° ",
+   {
+    "p": "t1",
+    "t": "[autouet ?] martin"
+   },
+   " âgé de vingt huit ans, profession de maçon demeurant à préveranges (cher) 2° Et de ",
+   {
+    "p": "t2",
+    "t": "aléxis Simon"
+   },
+   " âgé de soixante ans, profession de Garde demeurant à préveranges (cher)"
+  ],
+  [
+   "Lecture faite du présent acte, lesdits comparants et témoins ont déclaré ne savoir signer. Sauf ",
+   {
+    "p": "t2",
+    "t": "aléxis Simon"
+   },
+   " qui à signé avec nous maire"
+  ]
+ ],
+ "signatures": [
+  "Le maire ",
+  {
+   "p": "maire",
+   "t": "Ferrasson"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 18 janvier 1857"
+  },
+  ", à midi, devant ",
+  {
+   "p": "maire",
+   "t": "Gilbert Ferrasson"
+  },
+  ", maire de ",
+  {
+   "p": "prev",
+   "t": "Préveranges"
+  },
+  ", ",
+  {
+   "p": "decl",
+   "t": "Jeanne, journalière, 55 ans"
+  },
+  ", a présenté un garçon né ",
+  {
+   "p": "mont",
+   "t": "à Mont"
+  },
+  " ",
+  {
+   "p": "ne",
+   "t": "la veille à une heure de l’après-midi"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Gabriel Auvity, cultivateur"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "Françoise Cotineau"
+  },
+  ", nommé ",
+  {
+   "p": "louis",
+   "t": "Louis"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Martin, maçon"
+  },
+  ", et ",
+  {
+   "p": "t2",
+   "t": "Alexis Simon, garde"
+  },
+  ", qui signe."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Louis est le fils de Gabriel Auvity et de Françoise Cotineau."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

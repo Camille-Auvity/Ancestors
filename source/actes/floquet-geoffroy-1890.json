@@ -1,0 +1,737 @@
+{
+ "titre": "Mariage de Pierre Floquet et Zélie Geoffroy",
+ "date": "30 juin 1890",
+ "lieu": "Boussac-Bourg (Creuse)",
+ "cadre": [
+  1150,
+  80,
+  2160,
+  1540
+ ],
+ "resume": "Pierre a vingt et un ans, Zélie n’en a que seize. Les quatre parents sont là et donnent leur accord. Les deux mariés savent signer, comme le père de Zélie.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Mineure",
+   "Avant 21 ans, une fille ne pouvait pas se marier sans l’accord de ses parents."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Boussac-Bourg, 4E38/15 (1883-1892), vue 220, acte n° 7.",
+ "personne": 5,
+ "image": "images/floquet-geoffroy-1890.jpg",
+ "largeur": 2221,
+ "hauteur": 1559,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b3776a467995/5b3776a4d2620.fiche=arko_fiche_60818818125f7.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "trente Juin mil huit cent quatre-vingt-dix",
+   "note": "Le 30 juin 1890, à onze heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1443,
+       97
+      ],
+      [
+       1790,
+       97
+      ],
+      [
+       1790,
+       128
+      ],
+      [
+       1443,
+       128
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Floquet Pierre",
+   "note": "Pierre Floquet, 21 ans, cultivateur, né à Préveranges le 27 août 1868. Il est exempté du service militaire. Il signe l’acte.",
+   "zones": [
+    {
+     "p": [
+      [
+       1600,
+       153
+      ],
+      [
+       1795,
+       153
+      ],
+      [
+       1795,
+       184
+      ],
+      [
+       1600,
+       184
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1165,
+       167
+      ],
+      [
+       1395,
+       165
+      ],
+      [
+       1395,
+       196
+      ],
+      [
+       1165,
+       198
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1523,
+       1405
+      ],
+      [
+       1755,
+       1405
+      ],
+      [
+       1755,
+       1464
+      ],
+      [
+       1523,
+       1464
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pp",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "Floquet Pierre",
+   "note": "Il porte le même prénom que son fils. L’acte lui donne 48 ans, un de moins que son acte de naissance de 1841.",
+   "zones": [
+    {
+     "p": [
+      [
+       1818,
+       199
+      ],
+      [
+       1926,
+       199
+      ],
+      [
+       1926,
+       230
+      ],
+      [
+       1818,
+       230
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pm",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "Dumery Madeleine",
+   "note": "Madeleine Dumery, 47 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1484,
+       226
+      ],
+      [
+       1650,
+       225
+      ],
+      [
+       1650,
+       256
+      ],
+      [
+       1484,
+       257
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "type": "lieu",
+   "nom": "Le domicile du marié",
+   "lu": "Châtaigniers",
+   "note": "Les Châtaigniers, à Boussac-Bourg, où Pierre vit avec ses parents.",
+   "zones": [
+    {
+     "p": [
+      [
+       1523,
+       249
+      ],
+      [
+       1612,
+       247
+      ],
+      [
+       1612,
+       278
+      ],
+      [
+       1523,
+       280
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zelie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Geoffroy, Marie-Zélie",
+   "note": "Zélie Geoffroy, 16 ans, cultivatrice, née à Clugnat le 6 septembre 1873. L’acte la dit mineure. Elle signe « Zélie Geoffroy ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1451,
+       303
+      ],
+      [
+       1672,
+       299
+      ],
+      [
+       1672,
+       330
+      ],
+      [
+       1451,
+       334
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1180,
+       222
+      ],
+      [
+       1390,
+       222
+      ],
+      [
+       1390,
+       277
+      ],
+      [
+       1180,
+       277
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1784,
+       1412
+      ],
+      [
+       1950,
+       1412
+      ],
+      [
+       1950,
+       1468
+      ],
+      [
+       1784,
+       1468
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zp",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "Geoffroy Etienne",
+   "note": "Étienne Geoffroy, 44 ans, maçon. Il signe sous l’acte.",
+   "zones": [
+    {
+     "p": [
+      [
+       1959,
+       313
+      ],
+      [
+       2087,
+       310
+      ],
+      [
+       2087,
+       341
+      ],
+      [
+       1959,
+       344
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1970,
+       1406
+      ],
+      [
+       2132,
+       1406
+      ],
+      [
+       2132,
+       1462
+      ],
+      [
+       1970,
+       1462
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zm",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "Berthomier Marie",
+   "note": "Marie Berthomier, 38 ans, cultivatrice.",
+   "zones": [
+    {
+     "p": [
+      [
+       1739,
+       342
+      ],
+      [
+       1890,
+       338
+      ],
+      [
+       1890,
+       369
+      ],
+      [
+       1739,
+       373
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faye",
+   "type": "lieu",
+   "nom": "Le domicile de la mariée",
+   "lu": "la Faye-Chapon",
+   "note": "La Faye-Chapon, un village de Clugnat.",
+   "zones": [
+    {
+     "p": [
+      [
+       1749,
+       368
+      ],
+      [
+       1885,
+       366
+      ],
+      [
+       1885,
+       397
+      ],
+      [
+       1749,
+       399
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bb",
+   "type": "lieu",
+   "nom": "La commune du mariage",
+   "lu": "Boussac-Bourg",
+   "note": "Boussac-Bourg, où habite le marié.",
+   "zones": [
+    {
+     "p": [
+      [
+       1462,
+       1102
+      ],
+      [
+       1613,
+       1099
+      ],
+      [
+       1613,
+       1130
+      ],
+      [
+       1462,
+       1133
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Dumas Silvain",
+   "note": "Silvain Dumas, 32 ans, beau-frère du marié.",
+   "zones": [
+    {
+     "p": [
+      [
+       1452,
+       1230
+      ],
+      [
+       1581,
+       1226
+      ],
+      [
+       1581,
+       1257
+      ],
+      [
+       1452,
+       1261
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1926,
+       1470
+      ],
+      [
+       2034,
+       1470
+      ],
+      [
+       2034,
+       1508
+      ],
+      [
+       1926,
+       1508
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Floquet Ursin",
+   "note": "Un oncle paternel du marié, 74 ans. Le prénom se lit mal : Ursin est la lecture la plus probable.",
+   "zones": [
+    {
+     "p": [
+      [
+       1450,
+       1254
+      ],
+      [
+       1531,
+       1251
+      ],
+      [
+       1531,
+       1282
+      ],
+      [
+       1450,
+       1285
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "temoin",
+   "nom": "Troisième témoin",
+   "lu": "Dumery Pierre",
+   "note": "Pierre Dumery, 28 ans, cousin du marié du côté de sa mère.",
+   "zones": [
+    {
+     "p": [
+      [
+       1452,
+       1275
+      ],
+      [
+       1558,
+       1271
+      ],
+      [
+       1558,
+       1302
+      ],
+      [
+       1452,
+       1306
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1776,
+       1472
+      ],
+      [
+       1902,
+       1472
+      ],
+      [
+       1902,
+       1514
+      ],
+      [
+       1776,
+       1514
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "temoin",
+   "nom": "Quatrième témoin",
+   "lu": "Berthomier Jean",
+   "note": "Jean Berthomier, 28 ans, oncle de la mariée du côté de sa mère.",
+   "zones": [
+    {
+     "p": [
+      [
+       1457,
+       1298
+      ],
+      [
+       1589,
+       1292
+      ],
+      [
+       1589,
+       1323
+      ],
+      [
+       1457,
+       1329
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1410,
+       1448
+      ],
+      [
+       1776,
+       1448
+      ],
+      [
+       1776,
+       1526
+      ],
+      [
+       1410,
+       1526
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Du ",
+   {
+    "p": "date",
+    "t": "trente Juin mil huit cent quatre-vingt-dix"
+   },
+   ", à onze heures du matin"
+  ],
+  [
+   "Acte de mariage de sieur ",
+   {
+    "p": "pierre",
+    "t": "Floquet Pierre"
+   },
+   ", âgé de vingt-un ans, né à Préveranges, Cher, le vingt-sept août mil huit cent soixante-huit, exempté du service militaire, ainsi qu’il est à notre connaissance, cultivateur,"
+  ],
+  [
+   "fils majeur et légitime de ",
+   {
+    "p": "pp",
+    "t": "Floquet Pierre"
+   },
+   ", âgé de quarante-huit ans et de ",
+   {
+    "p": "pm",
+    "t": "Dumery Madeleine"
+   },
+   ", âgée de quarante-sept ans, cultivateurs, avec lesquels il demeure aux ",
+   {
+    "p": "chat",
+    "t": "Châtaigniers"
+   },
+   ", en cette commune, tous deux ici présents et consentants, d’une part ;"
+  ],
+  [
+   "et ",
+   {
+    "p": "zelie",
+    "t": "Geoffroy, Marie-Zélie"
+   },
+   ", âgée de seize ans, née à Clugnat, Creuse, le six septembre mil huit cent soixante-treize, cultivatrice,"
+  ],
+  [
+   "fille mineure et légitime de ",
+   {
+    "p": "zp",
+    "t": "Geoffroy Etienne"
+   },
+   ", âgé de quarante-quatre ans, maçon, et de ",
+   {
+    "p": "zm",
+    "t": "Berthomier Marie"
+   },
+   ", âgée de trente-huit ans, cultivatrice, avec lesquels elle demeure à ",
+   {
+    "p": "faye",
+    "t": "la Faye-Chapon"
+   },
+   ", commune de Clugnat, tous deux ici présents et consentants, d’autre part."
+  ],
+  [
+   "(…) Bourdeau François, Maire (…) de ",
+   {
+    "p": "bb",
+    "t": "Boussac-Bourg"
+   },
+   ", canton de Boussac (…) que Floquet Pierre et Geoffroy Marie-Zélie sont unis en mariage."
+  ],
+  [
+   "1° ",
+   {
+    "p": "t1",
+    "t": "Dumas Silvain"
+   },
+   ", âgé de trente-deux ans, beau-frère de l’époux ; 2° ",
+   {
+    "p": "t2",
+    "t": "Floquet [Ursin ?]"
+   },
+   ", âgé de soixante-quatorze ans, oncle paternel de l’époux ; 3° ",
+   {
+    "p": "t3",
+    "t": "Dumery Pierre"
+   },
+   ", âgé de vingt-huit ans, cousin maternel de l’époux ; 4° ",
+   {
+    "p": "t4",
+    "t": "Berthomier Jean"
+   },
+   ", âgé de vingt-huit ans, oncle maternel de l’épouse (…)"
+  ],
+  [
+   "Lecture faite, les époux, le père de l’épouse et les témoins Dumas, Dumery et Berthomier ont signé avec nous, les autres parties ont dit ne savoir."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre est le fils de Pierre Floquet et de Madeleine Dumery, et Zélie la fille d’Étienne Geoffroy et de Marie Berthomier."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

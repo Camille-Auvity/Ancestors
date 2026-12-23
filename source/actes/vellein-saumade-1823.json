@@ -1,0 +1,1096 @@
+{
+ "titre": "Mariage d’Esprit Vellein et Élisabeth Saumade",
+ "date": "19 novembre 1823",
+ "lieu": "Orange (Vaucluse)",
+ "cadre": [
+  205,
+  50,
+  2850,
+  2040
+ ],
+ "resume": "Une semaine après la mort de son grand-père Jacques, Esprit se marie. Élisabeth est couturière et fille de serrurier. Elle signe, son père aussi. Du côté Vellein, personne ne sait écrire.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Broquier",
+   "Mot du Midi pour un artisan du bois, sans doute un tonnelier."
+  ],
+  [
+   "Mineur",
+   "À l’époque, un homme avait besoin de l’accord de ses parents jusqu’à 25 ans, une femme jusqu’à 21."
+  ],
+  [
+   "Floréal",
+   "Le mois des fleurs, de fin avril à fin mai. An XII : 1804."
+  ]
+ ],
+ "source": "Orange (Vaucluse), mariages de 1823, acte n° 64. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/vellein-saumade-1823.jpg",
+ "largeur": 3000,
+ "hauteur": 2149,
+ "numeros": true,
+ "lien": "",
+ "aide": "L’acte commence en bas de la page de gauche et finit sur la page de droite.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "vingt trois et le dix neuf novembre",
+   "note": "Le 19 novembre 1823, à trois heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       799,
+       1654
+      ],
+      [
+       1373,
+       1640
+      ],
+      [
+       1373,
+       1687
+      ],
+      [
+       799,
+       1701
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "L’adjoint",
+   "lu": "Joseph henri Ravanier adjoint du maire",
+   "note": "Le même Ravanier qui a signé le décès de Jacques sept jours plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       1019,
+       1694
+      ],
+      [
+       1492,
+       1668
+      ],
+      [
+       1492,
+       1715
+      ],
+      [
+       1019,
+       1741
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       459,
+       1743
+      ],
+      [
+       604,
+       1741
+      ],
+      [
+       604,
+       1788
+      ],
+      [
+       459,
+       1790
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2534,
+       1458
+      ],
+      [
+       2789,
+       1449
+      ],
+      [
+       2789,
+       1496
+      ],
+      [
+       2534,
+       1505
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esp",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Esprit antoine Vellein tisserand",
+   "note": "Esprit Antoine, 22 ans, tisserand comme son père.",
+   "zones": [
+    {
+     "p": [
+      [
+       1373,
+       1791
+      ],
+      [
+       1474,
+       1780
+      ],
+      [
+       1474,
+       1827
+      ],
+      [
+       1373,
+       1838
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       448,
+       1844
+      ],
+      [
+       882,
+       1849
+      ],
+      [
+       882,
+       1896
+      ],
+      [
+       448,
+       1891
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       246,
+       1744
+      ],
+      [
+       369,
+       1743
+      ],
+      [
+       369,
+       1790
+      ],
+      [
+       246,
+       1791
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       246,
+       1791
+      ],
+      [
+       344,
+       1791
+      ],
+      [
+       344,
+       1838
+      ],
+      [
+       246,
+       1838
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       246,
+       1845
+      ],
+      [
+       365,
+       1845
+      ],
+      [
+       365,
+       1892
+      ],
+      [
+       246,
+       1892
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nesp",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né à orange le vingt huit germinal an neuf",
+   "note": "Le 18 avril 1801, la date de son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       892,
+       1851
+      ],
+      [
+       1499,
+       1830
+      ],
+      [
+       1499,
+       1877
+      ],
+      [
+       892,
+       1898
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       448,
+       1892
+      ],
+      [
+       582,
+       1892
+      ],
+      [
+       582,
+       1939
+      ],
+      [
+       448,
+       1939
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "antoine Vellein",
+   "note": "Antoine Jacques, présent.",
+   "zones": [
+    {
+     "p": [
+      [
+       1095,
+       1900
+      ],
+      [
+       1369,
+       1895
+      ],
+      [
+       1369,
+       1942
+      ],
+      [
+       1095,
+       1947
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "marguerite Gazet",
+   "note": "Marguerite Gazet, présente. Elle savait signer en 1797, mais l’acte la dit ici illettrée.",
+   "zones": [
+    {
+     "p": [
+      [
+       448,
+       1947
+      ],
+      [
+       755,
+       1950
+      ],
+      [
+       755,
+       1997
+      ],
+      [
+       448,
+       1994
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eli",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Elisabeth Saumade couturière",
+   "note": "Élisabeth Saumade, 19 ans, couturière.",
+   "zones": [
+    {
+     "p": [
+      [
+       2246,
+       80
+      ],
+      [
+       2812,
+       82
+      ],
+      [
+       2812,
+       129
+      ],
+      [
+       2246,
+       127
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       232,
+       1921
+      ],
+      [
+       376,
+       1921
+      ],
+      [
+       376,
+       1968
+      ],
+      [
+       232,
+       1968
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       239,
+       1968
+      ],
+      [
+       376,
+       1968
+      ],
+      [
+       376,
+       2015
+      ],
+      [
+       239,
+       2015
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1751,
+       1291
+      ],
+      [
+       2129,
+       1291
+      ],
+      [
+       2129,
+       1338
+      ],
+      [
+       1751,
+       1338
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neli",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "née à Orange le dix floreal an douze",
+   "note": "Le 10 floréal an XII, c’est-à-dire le 30 avril 1804.",
+   "zones": [
+    {
+     "p": [
+      [
+       1699,
+       113
+      ],
+      [
+       2291,
+       117
+      ],
+      [
+       2291,
+       164
+      ],
+      [
+       1699,
+       160
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "Jean Saumade serrurier",
+   "note": "Jean Saumade, serrurier. Il signe avec un grand paraphe.",
+   "zones": [
+    {
+     "p": [
+      [
+       1751,
+       161
+      ],
+      [
+       2197,
+       164
+      ],
+      [
+       2197,
+       211
+      ],
+      [
+       1751,
+       208
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2236,
+       1332
+      ],
+      [
+       2579,
+       1328
+      ],
+      [
+       2579,
+       1375
+      ],
+      [
+       2236,
+       1379
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "Jeanne Rouvier",
+   "note": "Jeanne Rouvier, présente.",
+   "zones": [
+    {
+     "p": [
+      [
+       2314,
+       168
+      ],
+      [
+       2618,
+       174
+      ],
+      [
+       2618,
+       221
+      ],
+      [
+       2314,
+       215
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "Jean Pinguet, florent arnoux, jean Esprit Barral, françois Gontier",
+   "note": "Jean Pinguet est tisserand : on le retrouve à la naissance d’Antoine Roch en 1827. Florent Arnoux, menuisier, déclarera la mort d’Esprit en 1860.",
+   "zones": [
+    {
+     "p": [
+      [
+       2540,
+       892
+      ],
+      [
+       2766,
+       892
+      ],
+      [
+       2766,
+       939
+      ],
+      [
+       2540,
+       939
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2230,
+       938
+      ],
+      [
+       2524,
+       938
+      ],
+      [
+       2524,
+       985
+      ],
+      [
+       2230,
+       985
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1990,
+       984
+      ],
+      [
+       2359,
+       986
+      ],
+      [
+       2359,
+       1033
+      ],
+      [
+       1990,
+       1031
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1906,
+       1035
+      ],
+      [
+       2197,
+       1039
+      ],
+      [
+       2197,
+       1086
+      ],
+      [
+       1906,
+       1082
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1971,
+       1339
+      ],
+      [
+       2146,
+       1336
+      ],
+      [
+       2146,
+       1383
+      ],
+      [
+       1971,
+       1386
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1771,
+       1436
+      ],
+      [
+       2133,
+       1433
+      ],
+      [
+       2133,
+       1480
+      ],
+      [
+       1771,
+       1483
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1738,
+       1339
+      ],
+      [
+       1900,
+       1339
+      ],
+      [
+       1900,
+       1386
+      ],
+      [
+       1738,
+       1386
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2217,
+       1438
+      ],
+      [
+       2482,
+       1436
+      ],
+      [
+       2482,
+       1483
+      ],
+      [
+       2217,
+       1485
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ill",
+   "type": "parent",
+   "nom": "Ceux qui ne signent pas",
+   "lu": "sa mère ni ses père et mère illitérés",
+   "note": "Le marié, ses parents et la mère de la mariée ne savent pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1699,
+       1184
+      ],
+      [
+       2236,
+       1186
+      ],
+      [
+       2236,
+       1233
+      ],
+      [
+       1699,
+       1231
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2469,
+       1187
+      ],
+      [
+       2598,
+       1187
+      ],
+      [
+       2598,
+       1234
+      ],
+      [
+       2469,
+       1234
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent ",
+   {
+    "p": "date",
+    "t": "vingt trois et le dix neuf novembre"
+   },
+   " à trois"
+  ],
+  [
+   "heures du soir, par devant nous ",
+   {
+    "p": "maire",
+    "t": "Joseph henri Ravanier adjoint"
+   }
+  ],
+  [
+   {
+    "p": "maire",
+    "t": "du maire"
+   },
+   " de la ville d’orange, délégué pour remplir les"
+  ],
+  [
+   "fonctions d’officier de l’Etat civil, sont comparus : ",
+   {
+    "p": "esp",
+    "t": "Esprit"
+   }
+  ],
+  [
+   {
+    "p": "esp",
+    "t": "antoine Vellein tisserand"
+   },
+   " ",
+   {
+    "p": "nesp",
+    "t": "né à orange le vingt huit germinal"
+   }
+  ],
+  [
+   {
+    "p": "nesp",
+    "t": "an neuf"
+   },
+   ", y domicilié, fils mineur d’",
+   {
+    "p": "pere",
+    "t": "antoine Vellein"
+   },
+   " et de"
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "marguerite Gazet"
+   },
+   " son épouse, domiciliés à orange, ici présens"
+  ],
+  [
+   "et consentant, d’une part — Et ",
+   {
+    "p": "eli",
+    "t": "Elisabeth Saumade couturière"
+   }
+  ],
+  [
+   {
+    "p": "neli",
+    "t": "née à Orange le dix floreal an douze"
+   },
+   ", y domiciliée, fille mineure"
+  ],
+  [
+   "de ",
+   {
+    "p": "pma",
+    "t": "Jean Saumade serrurier"
+   },
+   " et de ",
+   {
+    "p": "mma",
+    "t": "Jeanne Rouvier"
+   },
+   " son"
+  ],
+  [
+   "épouse aussi domiciliés à Orange, ici présens et consentant —"
+  ],
+  [
+   "Lesquelles parties nous ont réquis de procéder à la célébration"
+  ],
+  [
+   "du mariage projetté Entre elles et dont les publications ont été"
+  ],
+  [
+   "faites devant la porte principale de notre hôtel de ville à"
+  ],
+  [
+   "l’heure de midi, le deux et le neuf du mois courant, jours de"
+  ],
+  [
+   "dimanche — aucune opposition au dit mariage n’étant"
+  ],
+  [
+   "intervenue, nous adjoint du maire susdit, faisant droit à"
+  ],
+  [
+   "la réquisition des parties, après avoir donné lecture des pièces"
+  ],
+  [
+   "produites et du chapitre six titre du code civil relatif au"
+  ],
+  [
+   "mariage, avons demandé au futur époux et à la future"
+  ],
+  [
+   "épouse s’ils veulent se prendre pour mari et pour femme :"
+  ],
+  [
+   "chacun d’eux nous ayant répondu séparément et affirmativement,"
+  ],
+  [
+   "déclarons au nom de la Loi que le dit Esprit antoine Vellein"
+  ],
+  [
+   "et la dite Elisabeth Saumade, sont unis par le mariage —"
+  ],
+  [
+   "de quoi avons dressé acte en présence des sieurs ",
+   {
+    "p": "tem",
+    "t": "Jean Pinguet"
+   }
+  ],
+  [
+   "tisserand âgé de vingt sept ans, ",
+   {
+    "p": "tem",
+    "t": "florent arnoux"
+   },
+   " menuisier âgé"
+  ],
+  [
+   "de vingt cinq ans, ",
+   {
+    "p": "tem",
+    "t": "jean Esprit Barral"
+   },
+   " broquier âgé de trente"
+  ],
+  [
+   "huit ans, et ",
+   {
+    "p": "tem",
+    "t": "françois Gontier"
+   },
+   " menuisier âgé de vingt sept ans"
+  ],
+  [
+   "domiciliés à orange, lesquels après lecture faite du présent"
+  ],
+  [
+   "l’ont signé avec nous ainsi que l’épouse et son père, non"
+  ],
+  [
+   {
+    "p": "ill",
+    "t": "sa mère ni ses père et mère"
+   },
+   " [rayé], ",
+   {
+    "p": "ill",
+    "t": "illitérés"
+   },
+   ", ainsi qu’ils"
+  ],
+  [
+   "nous l’ont déclaré chacun séparément. [renvoi] l’époux,"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "eli",
+   "t": "Elisabet Saumade"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Baral"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "pinguet"
+  },
+  " — ",
+  {
+   "p": "pma",
+   "t": "Saumade"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "florent arnoux"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "gontier"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Ravanier adjt"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 19 novembre 1823"
+  },
+  ", ",
+  {
+   "p": "maire",
+   "t": "Joseph Henri Ravanier"
+  },
+  " marie ",
+  {
+   "p": "esp",
+   "t": "Esprit Antoine Vellein, tisserand"
+  },
+  ", ",
+  {
+   "p": "nesp",
+   "t": "né à Orange le 18 avril 1801"
+  },
+  ", fils d’",
+  {
+   "p": "pere",
+   "t": "Antoine Vellein"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Marguerite Gazet"
+  },
+  ", et ",
+  {
+   "p": "eli",
+   "t": "Élisabeth Saumade, couturière"
+  },
+  ", ",
+  {
+   "p": "neli",
+   "t": "née à Orange le 30 avril 1804"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "Jean Saumade, serrurier"
+  },
+  ", et de ",
+  {
+   "p": "mma",
+   "t": "Jeanne Rouvier"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "Jean Pinguet, Florent Arnoux, Jean Esprit Barral et François Gontier"
+  },
+  ". ",
+  {
+   "p": "ill",
+   "t": "Le marié, ses parents et la mère de la mariée ne savent pas signer."
+  }
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Esprit est le fils d’Antoine Vellein et de Marguerite Gazet."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Élisabeth est la fille de Jean Saumade et de Jeanne Rouvier."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Cam",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Cam."
+}

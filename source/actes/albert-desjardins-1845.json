@@ -1,0 +1,874 @@
+{
+ "titre": "Décès d’Albert François Desjardins",
+ "date": "29 novembre 1845",
+ "lieu": "Hordain (Nord)",
+ "cadre": [
+  0,
+  0,
+  1949,
+  1361
+ ],
+ "resume": "Né sous Louis XV, mort sous Louis-Philippe. L’acte donne son âge au jour près : quatre-vingt-un ans, un mois et dix jours. Le calcul depuis son baptême de 1764 tombe juste.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Erreur ou lecture incertaine"
+ },
+ "mots": [
+  [
+   "Ménager",
+   "Dans le Nord, petit paysan qui cultive quelques terres."
+  ],
+  [
+   "Feu, feue",
+   "Mort, morte."
+  ]
+ ],
+ "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 2,
+ "image": "images/albert-desjardins-1845.jpg",
+ "largeur": 1949,
+ "hauteur": 1361,
+ "numeros": true,
+ "lien": "",
+ "aide": "L’acte est à cheval sur deux feuillets. Les deux pages sont réunies ici sur une seule image.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "le trente novembre […] hier, à quatre heures du matin",
+   "note": "Mort le 29 novembre 1845 à quatre heures du matin, déclaré le lendemain.",
+   "zones": [
+    {
+     "p": [
+      [
+       174,
+       1011
+      ],
+      [
+       951,
+       1022
+      ],
+      [
+       951,
+       1056
+      ],
+      [
+       174,
+       1045
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       176,
+       1038
+      ],
+      [
+       369,
+       1041
+      ],
+      [
+       369,
+       1075
+      ],
+      [
+       176,
+       1072
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       510,
+       1254
+      ],
+      [
+       951,
+       1263
+      ],
+      [
+       951,
+       1297
+      ],
+      [
+       510,
+       1288
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "albert",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "albert françois desjardin",
+   "note": "Albert, dit cultivateur ici, ouvrier en 1787 et journalier en 1812.",
+   "zones": [
+    {
+     "p": [
+      [
+       174,
+       1279
+      ],
+      [
+       473,
+       1282
+      ],
+      [
+       473,
+       1316
+      ],
+      [
+       174,
+       1313
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       16,
+       1095
+      ],
+      [
+       147,
+       1095
+      ],
+      [
+       147,
+       1129
+      ],
+      [
+       16,
+       1129
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       0,
+       1125
+      ],
+      [
+       158,
+       1125
+      ],
+      [
+       158,
+       1159
+      ],
+      [
+       0,
+       1159
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "epoux",
+   "nom": "Son âge",
+   "lu": "agé de quatre vingt et un ans un mois et dix jours",
+   "note": "Exact : il était né le 19 octobre 1764.",
+   "zones": [
+    {
+     "p": [
+      [
+       484,
+       1282
+      ],
+      [
+       951,
+       1291
+      ],
+      [
+       951,
+       1325
+      ],
+      [
+       484,
+       1316
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1174,
+       11
+      ],
+      [
+       1302,
+       14
+      ],
+      [
+       1302,
+       48
+      ],
+      [
+       1174,
+       45
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jb",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu jean baptiste desjardin, en son vivant menager",
+   "note": "Jean-Baptiste, né en 1739. Il exploitait donc une petite terre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1383,
+       44
+      ],
+      [
+       1721,
+       48
+      ],
+      [
+       1721,
+       82
+      ],
+      [
+       1383,
+       78
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1821,
+       51
+      ],
+      [
+       1944,
+       52
+      ],
+      [
+       1944,
+       86
+      ],
+      [
+       1821,
+       85
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1167,
+       70
+      ],
+      [
+       1251,
+       71
+      ],
+      [
+       1251,
+       105
+      ],
+      [
+       1167,
+       104
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avet",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "feue marie françoise avet",
+   "note": "Marie Françoise Avet.",
+   "zones": [
+    {
+     "p": [
+      [
+       1665,
+       75
+      ],
+      [
+       1949,
+       83
+      ],
+      [
+       1949,
+       117
+      ],
+      [
+       1665,
+       109
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1172,
+       101
+      ],
+      [
+       1227,
+       101
+      ],
+      [
+       1227,
+       135
+      ],
+      [
+       1172,
+       135
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jf",
+   "type": "parent",
+   "nom": "Son épouse",
+   "lu": "feue jeanne françoise françois",
+   "note": "Jeanne Françoise François, morte avant lui.",
+   "zones": [
+    {
+     "p": [
+      [
+       1504,
+       136
+      ],
+      [
+       1921,
+       142
+      ],
+      [
+       1921,
+       176
+      ],
+      [
+       1504,
+       170
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Le lieu",
+   "lu": "Rue du Cullot",
+   "note": "La rue du Culot. Son fils Jean-Baptiste y mourra aussi, en 1868.",
+   "zones": [
+    {
+     "p": [
+      [
+       1670,
+       196
+      ],
+      [
+       1858,
+       202
+      ],
+      [
+       1858,
+       236
+      ],
+      [
+       1670,
+       230
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "jacques albert desjardin, cultivateur, fils du défunt ; françois testart, neveu par alliance",
+   "note": "Jacques Albert, 57 ans, s’était marié en novembre 1813. Testart signe « tetart ».",
+   "zones": [
+    {
+     "p": [
+      [
+       347,
+       1129
+      ],
+      [
+       933,
+       1142
+      ],
+      [
+       933,
+       1176
+      ],
+      [
+       347,
+       1163
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       168,
+       1157
+      ],
+      [
+       449,
+       1163
+      ],
+      [
+       449,
+       1197
+      ],
+      [
+       168,
+       1191
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       860,
+       1172
+      ],
+      [
+       951,
+       1173
+      ],
+      [
+       951,
+       1207
+      ],
+      [
+       860,
+       1206
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       168,
+       1188
+      ],
+      [
+       254,
+       1188
+      ],
+      [
+       254,
+       1222
+      ],
+      [
+       168,
+       1222
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       307,
+       1192
+      ],
+      [
+       951,
+       1202
+      ],
+      [
+       951,
+       1236
+      ],
+      [
+       307,
+       1226
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       545,
+       1224
+      ],
+      [
+       946,
+       1232
+      ],
+      [
+       946,
+       1266
+      ],
+      [
+       545,
+       1258
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1290,
+       320
+      ],
+      [
+       1369,
+       319
+      ],
+      [
+       1369,
+       353
+      ],
+      [
+       1290,
+       354
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1383,
+       324
+      ],
+      [
+       1507,
+       323
+      ],
+      [
+       1507,
+       357
+      ],
+      [
+       1383,
+       358
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Charles auguste fardel",
+   "note": "Le maire Fardel, le même qu’à la naissance de Théophile.",
+   "zones": [
+    {
+     "p": [
+      [
+       569,
+       1045
+      ],
+      [
+       812,
+       1052
+      ],
+      [
+       812,
+       1086
+      ],
+      [
+       569,
+       1079
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1695,
+       323
+      ],
+      [
+       1837,
+       321
+      ],
+      [
+       1837,
+       355
+      ],
+      [
+       1695,
+       357
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quarante cinq, le trente novembre, à huit"
+   }
+  ],
+  [
+   {
+    "p": "date",
+    "t": "heures du matin"
+   },
+   ", pardevant nous ",
+   {
+    "p": "maire",
+    "t": "Charles auguste fardel"
+   },
+   ", maire offi-"
+  ],
+  [
+   "cier de l’état civil de la commune d’hordain, canton de Bouc-"
+  ],
+  [
+   "hain, arrondissement de Valenciennes, département du nord,"
+  ],
+  [
+   "ont comparu ",
+   {
+    "p": "tem",
+    "t": "jacques albert desjardin"
+   },
+   ", agé de cinquante"
+  ],
+  [
+   "sept ans, ",
+   {
+    "p": "tem",
+    "t": "cultivateur"
+   },
+   ", domicilier en cette commune, ",
+   {
+    "p": "tem",
+    "t": "fils du"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "défunt"
+   },
+   ", et ",
+   {
+    "p": "tem",
+    "t": "françois testart"
+   },
+   ", agé de trente sept ans, cultivateur,"
+  ],
+  [
+   "domicilier en cette commune, ",
+   {
+    "p": "tem",
+    "t": "neveu par alliance du défunt"
+   }
+  ],
+  [
+   "lesquels nous ont déclaré qu’",
+   {
+    "p": "date",
+    "t": "hier, à quatre heures du matin"
+   },
+   ","
+  ],
+  [
+   {
+    "p": "albert",
+    "t": "albert françois desjardin"
+   },
+   ", ",
+   {
+    "p": "age",
+    "t": "agé de quatre vingt et un ans un mois"
+   }
+  ],
+  [
+   {
+    "p": "age",
+    "t": "et dix jours"
+   },
+   ", cultivateur, né et domicilier en cette commune,"
+  ],
+  [
+   "fils légitime de ",
+   {
+    "p": "jb",
+    "t": "feu jean baptiste desjardin, en son vivant me-"
+   }
+  ],
+  [
+   {
+    "p": "jb",
+    "t": "nager"
+   },
+   ", domicilier en cette commune, et de ",
+   {
+    "p": "avet",
+    "t": "feue marie françoise"
+   }
+  ],
+  [
+   {
+    "p": "avet",
+    "t": "avet"
+   },
+   ", en son vivant menagere, domicilier en cette commune,"
+  ],
+  [
+   "veuf en premiere noces de ",
+   {
+    "p": "jf",
+    "t": "feue jeanne françoise françois"
+   },
+   ", en"
+  ],
+  [
+   "son vivant menagere, domicilier en cette commune, est décédé"
+  ],
+  [
+   "en sa demeure, sise en cette commune, ",
+   {
+    "p": "rue",
+    "t": "Rue du Cullot"
+   },
+   ", ainsi"
+  ],
+  [
+   "que nous nous en somme assuré, le premier et second tem-"
+  ],
+  [
+   "oins ont signé avec nous le présent acte ; le tout après qu’il"
+  ],
+  [
+   "leur en a été fait lecture,"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "tem",
+   "t": "tetart — Dejardin"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Fardel"
+  },
+  ". Dans la marge : N° 69, Décès, ",
+  {
+   "p": "albert",
+   "t": "desjardin albert françois"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 30 novembre 1845"
+  },
+  ", ",
+  {
+   "p": "tem",
+   "t": "Jacques Albert Desjardins, cultivateur, son fils, et François Testart, son neveu par alliance"
+  },
+  ", ont déclaré à ",
+  {
+   "p": "maire",
+   "t": "Charles Auguste Fardel, maire"
+  },
+  ", qu’",
+  {
+   "p": "albert",
+   "t": "Albert François Desjardins"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "81 ans, un mois et dix jours"
+  },
+  ", cultivateur, était mort ",
+  {
+   "p": "date",
+   "t": "la veille à quatre heures du matin"
+  },
+  " chez lui, ",
+  {
+   "p": "rue",
+   "t": "rue du Culot"
+  },
+  ". Il était le fils de ",
+  {
+   "p": "jb",
+   "t": "Jean-Baptiste Desjardins, ménager"
+  },
+  ", et de ",
+  {
+   "p": "avet",
+   "t": "Marie Françoise Avet"
+  },
+  ", et le veuf de ",
+  {
+   "p": "jf",
+   "t": "Jeanne Françoise François"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Albert est bien l’enfant baptisé le 19 octobre 1764 : l’âge correspond au jour près."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Cam",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Cam, par sa fille Monique."
+}

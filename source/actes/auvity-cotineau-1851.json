@@ -1,0 +1,1096 @@
+{
+ "titre": "Mariage de Gabriel Auvity et Françoise Cotineau",
+ "date": "18 février 1851",
+ "lieu": "Saint-Palais (Allier)",
+ "cadre": [
+  0,
+  20,
+  2430,
+  2529
+ ],
+ "resume": "Gabriel, 23 ans, épouse Françoise Cotineau, fille du moulin du Paumier. Elle n’a que seize ans. Deux frères de Gabriel, Jean et François, sont témoins.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Mineure",
+   "Pas encore 21 ans : elle a besoin de l’accord de ses parents."
+  ],
+  [
+   "Interpellés",
+   "À qui on a posé la question : « savez-vous signer ? »"
+  ]
+ ],
+ "source": "État civil de Saint-Palais, mariages de 1851, acte n° 2. Archives départementales de l’Allier. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/auvity-cotineau-1851.jpg",
+ "largeur": 2500,
+ "hauteur": 2529,
+ "numeros": false,
+ "lien": "",
+ "aide": "L’acte est à cheval sur deux pages, que le dossier de famille a en deux images. Elles sont assemblées ici : le trait blanc marque le passage de l’une à l’autre.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent cinquante et un, le dix-huit du mois de Février",
+   "note": "Le 18 février 1851, à dix heures du matin. La date est aussi dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       771,
+       74
+      ],
+      [
+       2167,
+       85
+      ],
+      [
+       2167,
+       121
+      ],
+      [
+       771,
+       110
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       28,
+       213
+      ],
+      [
+       521,
+       193
+      ],
+      [
+       521,
+       229
+      ],
+      [
+       28,
+       249
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Pierre Auguste Dumayet, maire",
+   "note": "Pierre Auguste Dumayet.",
+   "zones": [
+    {
+     "p": [
+      [
+       1278,
+       124
+      ],
+      [
+       2056,
+       127
+      ],
+      [
+       2056,
+       163
+      ],
+      [
+       1278,
+       160
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1903,
+       2485
+      ],
+      [
+       2319,
+       2467
+      ],
+      [
+       2319,
+       2503
+      ],
+      [
+       1903,
+       2521
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pal",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Saint-Palais",
+   "note": "Saint-Palais, dans l’Allier.",
+   "zones": [
+    {
+     "p": [
+      [
+       986,
+       168
+      ],
+      [
+       1312,
+       171
+      ],
+      [
+       1312,
+       207
+      ],
+      [
+       986,
+       204
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gabriel",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Gabriël Auvity",
+   "note": "Gabriel Auvity, cultivateur, 23 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       979,
+       213
+      ],
+      [
+       1312,
+       216
+      ],
+      [
+       1312,
+       252
+      ],
+      [
+       979,
+       249
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       56,
+       318
+      ],
+      [
+       562,
+       280
+      ],
+      [
+       562,
+       316
+      ],
+      [
+       56,
+       354
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1875,
+       1930
+      ],
+      [
+       2361,
+       1930
+      ],
+      [
+       2361,
+       1966
+      ],
+      [
+       1875,
+       1966
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nga",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "né à Préveranges (Cher) le onze du mois de Novembre mil huit cent vingt-sept",
+   "note": "Le 11 novembre 1827, comme dans son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       1882,
+       218
+      ],
+      [
+       2465,
+       232
+      ],
+      [
+       2465,
+       268
+      ],
+      [
+       1882,
+       254
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       708,
+       266
+      ],
+      [
+       2104,
+       268
+      ],
+      [
+       2104,
+       304
+      ],
+      [
+       708,
+       302
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sim",
+   "type": "lieu",
+   "nom": "Où il vit",
+   "lu": "au Simonnet commune de Saint-Palais",
+   "note": "Le hameau que l’acte de 1837 appelle « les Simonnais ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1688,
+       355
+      ],
+      [
+       2472,
+       355
+      ],
+      [
+       2472,
+       391
+      ],
+      [
+       1688,
+       391
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       708,
+       402
+      ],
+      [
+       889,
+       402
+      ],
+      [
+       889,
+       438
+      ],
+      [
+       708,
+       438
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Denis Auvity, décédé au Simonnet […] le vingt-quatre décembre mil huit cent trente sept",
+   "note": "Denis Auvity. La date est celle de son acte de décès.",
+   "zones": [
+    {
+     "p": [
+      [
+       1319,
+       402
+      ],
+      [
+       2208,
+       405
+      ],
+      [
+       2208,
+       441
+      ],
+      [
+       1319,
+       438
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       944,
+       449
+      ],
+      [
+       2160,
+       449
+      ],
+      [
+       2160,
+       485
+      ],
+      [
+       944,
+       485
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Dame Françoise Amichaud, cultivatrice",
+   "note": "Françoise Amichaut, présente et d’accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       542,
+       649
+      ],
+      [
+       1562,
+       645
+      ],
+      [
+       1562,
+       681
+      ],
+      [
+       542,
+       685
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "franc",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Françoise Cotineau",
+   "note": "Françoise Cotineau.",
+   "zones": [
+    {
+     "p": [
+      [
+       2035,
+       691
+      ],
+      [
+       2299,
+       691
+      ],
+      [
+       2299,
+       727
+      ],
+      [
+       2035,
+       727
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       493,
+       747
+      ],
+      [
+       764,
+       738
+      ],
+      [
+       764,
+       774
+      ],
+      [
+       493,
+       783
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       28,
+       412
+      ],
+      [
+       639,
+       384
+      ],
+      [
+       639,
+       420
+      ],
+      [
+       28,
+       448
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       562,
+       1963
+      ],
+      [
+       1104,
+       1960
+      ],
+      [
+       1104,
+       1996
+      ],
+      [
+       562,
+       1999
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "âgée de seize ans",
+   "note": "Seize ans, dix-sept le mois suivant. La loi permet alors aux filles de se marier dès quinze ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       778,
+       740
+      ],
+      [
+       1264,
+       744
+      ],
+      [
+       1264,
+       780
+      ],
+      [
+       778,
+       776
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nfr",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "née au moulin du Paume, commune de Préveranger (Cher) le dix Mars mil huit cent trente-quatre",
+   "note": "Le 10 mars 1834, à Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1275,
+       744
+      ],
+      [
+       2368,
+       756
+      ],
+      [
+       2368,
+       792
+      ],
+      [
+       1275,
+       780
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       514,
+       794
+      ],
+      [
+       2326,
+       813
+      ],
+      [
+       2326,
+       849
+      ],
+      [
+       514,
+       830
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pfr",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "Vincent Cotineau et de Marguerite Touzet",
+   "note": "Vincent Cotineau et Marguerite Touzet, présents.",
+   "zones": [
+    {
+     "p": [
+      [
+       958,
+       974
+      ],
+      [
+       2375,
+       972
+      ],
+      [
+       2375,
+       1008
+      ],
+      [
+       958,
+       1010
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moul",
+   "type": "lieu",
+   "nom": "Où ils vivent",
+   "lu": "au lieu du moulin du Paumier",
+   "note": "Le moulin du Paumier, à Préveranges. L’acte ne donne pas leur métier.",
+   "zones": [
+    {
+     "p": [
+      [
+       1111,
+       1038
+      ],
+      [
+       2014,
+       1035
+      ],
+      [
+       2014,
+       1071
+      ],
+      [
+       1111,
+       1074
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contrat",
+   "type": "lieu",
+   "nom": "Le contrat",
+   "lu": "qu’il n’avait point été fait de contrat de mariage",
+   "note": "Pas de contrat devant notaire.",
+   "zones": [
+    {
+     "p": [
+      [
+       1681,
+       1546
+      ],
+      [
+       2410,
+       1546
+      ],
+      [
+       2410,
+       1582
+      ],
+      [
+       1681,
+       1582
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       535,
+       1609
+      ],
+      [
+       1458,
+       1602
+      ],
+      [
+       1458,
+       1638
+      ],
+      [
+       535,
+       1645
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Jean Auvity […] frère du futur",
+   "note": "Jean Auvity, 32 ans, cultivateur à Mesples : le frère aîné est resté dans la commune du grand-père.",
+   "zones": [
+    {
+     "p": [
+      [
+       1174,
+       2013
+      ],
+      [
+       1569,
+       2013
+      ],
+      [
+       1569,
+       2049
+      ],
+      [
+       1174,
+       2049
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       556,
+       2157
+      ],
+      [
+       1292,
+       2157
+      ],
+      [
+       1292,
+       2193
+      ],
+      [
+       556,
+       2193
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Auvity françois […] frère du futur",
+   "note": "François Auvity, 26 ans, cultivateur à Saint-Palais.",
+   "zones": [
+    {
+     "p": [
+      [
+       1785,
+       2068
+      ],
+      [
+       2278,
+       2066
+      ],
+      [
+       2278,
+       2102
+      ],
+      [
+       1785,
+       2104
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amis",
+   "type": "temoin",
+   "nom": "Les amis de la mariée",
+   "lu": "Pierre Dumontet […] Jean Lassaut […] amis de la future",
+   "note": "Pierre Dumontet, 36 ans, et Jean Lassaut, 38 ans, cultivateurs à Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1486,
+       2164
+      ],
+      [
+       1986,
+       2164
+      ],
+      [
+       1986,
+       2200
+      ],
+      [
+       1486,
+       2200
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       833,
+       2213
+      ],
+      [
+       1208,
+       2213
+      ],
+      [
+       1208,
+       2249
+      ],
+      [
+       833,
+       2249
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1132,
+       2316
+      ],
+      [
+       2090,
+       2318
+      ],
+      [
+       2090,
+       2354
+      ],
+      [
+       1132,
+       2352
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent cinquante et un, le dix-huit du mois de Février"
+   },
+   ", Heure de dix du matin, pardevant nous ",
+   {
+    "p": "maire",
+    "t": "Pierre Auguste Dumayet, maire"
+   },
+   ", officier de l’état civil dela commune de ",
+   {
+    "p": "pal",
+    "t": "Saint-Palais"
+   },
+   ", canton d’huriel (Allier) ; sont comparus en notre maison commune ",
+   {
+    "p": "gabriel",
+    "t": "Gabriël Auvity"
+   },
+   ", âgé de vingt-trois ans, ",
+   {
+    "p": "nga",
+    "t": "né à Préveranges (Cher) le onze du mois de Novembre mil huit cent vingt-sept"
+   },
+   ", comme il est constaté par l’acte de naissance délivré à Préveranges le treize Février mil huit cent cinquante-un, cultivateur ",
+   {
+    "p": "sim",
+    "t": "au Simonnet commune de Saint-Palais"
+   },
+   ", majeur, fils de ",
+   {
+    "p": "pere",
+    "t": "Denis Auvity, décédé au Simonnet, commune de St. Palais, le vingt-quatre décembre mil huit cent trente sept"
+   },
+   ", comme il est constaté par son acte de décès inscrit au registre de l’état civil de la commune sus-dite,"
+  ],
+  [
+   "et ",
+   {
+    "p": "mere",
+    "t": "Dame Françoise Amichaud, cultivatrice"
+   },
+   " au Simonnet, commune de Saint-Palais, ci-présente, et consentant ; et demoiselle ",
+   {
+    "p": "franc",
+    "t": "Françoise Cotineau"
+   },
+   ", ",
+   {
+    "p": "age",
+    "t": "âgée de seize ans"
+   },
+   ", ",
+   {
+    "p": "nfr",
+    "t": "née au moulin du Paume, commune de Préveranger (Cher) le dix Mars mil huit cent trente-quatre"
+   },
+   ", (…) fille mineure de ",
+   {
+    "p": "pfr",
+    "t": "Vincent Cotineau et de Marguerite Touzet"
+   },
+   " demeurant ensemble ",
+   {
+    "p": "moul",
+    "t": "au lieu du moulin du Paumier"
+   },
+   " commune de Préveranger (Cher), ci-présents et consentant ;"
+  ],
+  [
+   "(…) les publications ont été faites devant la porte de notre église, savoir : la première le dimanche deux du mois de février de l’an mil huit cent cinquante et un à l’heure de midi, et la seconde le dimanche neuf du même mois et à la même heure ; et à Préveranger (Cher) les mêmes jours et à la même heure (…)"
+  ],
+  [
+   "le futur époux et la future épouse ont déclaré ",
+   {
+    "p": "contrat",
+    "t": "qu’il n’avait point été fait de contrat de mariage"
+   },
+   " entre eux. (…)"
+  ],
+  [
+   "déclarons, au nom de la loi, que ",
+   {
+    "p": "gabriel",
+    "t": "Gabriël Auvity"
+   },
+   " et ",
+   {
+    "p": "franc",
+    "t": "Françoise Cotineau"
+   },
+   " sont unis par le mariage."
+  ],
+  [
+   "De quoi nous avons dressé acte en présence de ",
+   {
+    "p": "jean",
+    "t": "Jean Auvity"
+   },
+   ", âgé de trente-deux ans, cultivateur à Pierrefitte commune de Mesples (Allier) et ",
+   {
+    "p": "fr",
+    "t": "Auvity françois"
+   },
+   ", âgé de vingt-six ans cultivateur à [Chagnien ?], commune de St. Palais (Allier) ",
+   {
+    "p": "jean",
+    "t": "tous les deux frères du futur"
+   },
+   " ; et de ",
+   {
+    "p": "amis",
+    "t": "Pierre Dumontet"
+   },
+   ", âgé de trente-six ans et de ",
+   {
+    "p": "amis",
+    "t": "Jean Lassaut"
+   },
+   ", âgé de trente-huit ans, tous les deux cultivateurs, le premier à la Tamizière et le second au petit Boisse, commune de Préveranger (Cher) ",
+   {
+    "p": "amis",
+    "t": "tous les deux amis de la future"
+   },
+   " ; lesquels, après qu’il leur a été aussi donné lecture, ont déclaré, ainsi que les parties contractantes, ne savoir signer de ce interpellés."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "maire",
+   "t": "Dumayet"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 18 février 1851"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Pierre Auguste Dumayet"
+  },
+  ", maire de ",
+  {
+   "p": "pal",
+   "t": "Saint-Palais"
+  },
+  ", ont comparu ",
+  {
+   "p": "gabriel",
+   "t": "Gabriel Auvity"
+  },
+  ", 23 ans, ",
+  {
+   "p": "nga",
+   "t": "né à Préveranges le 11 novembre 1827"
+  },
+  ", cultivateur ",
+  {
+   "p": "sim",
+   "t": "aux Simonnais"
+  },
+  ", fils de ",
+  {
+   "p": "pere",
+   "t": "Denis Auvity, mort le 24 décembre 1837"
+  },
+  ", et de ",
+  {
+   "p": "mere",
+   "t": "Françoise Amichaut, présente"
+  },
+  ", et ",
+  {
+   "p": "franc",
+   "t": "Françoise Cotineau"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "16 ans"
+  },
+  ", ",
+  {
+   "p": "nfr",
+   "t": "née à Préveranges le 10 mars 1834"
+  },
+  ", fille de ",
+  {
+   "p": "pfr",
+   "t": "Vincent Cotineau et de Marguerite Touzet"
+  },
+  ", demeurant ",
+  {
+   "p": "moul",
+   "t": "au moulin du Paumier"
+  },
+  ". ",
+  {
+   "p": "contrat",
+   "t": "Il n’y a pas de contrat."
+  },
+  " Témoins : ",
+  {
+   "p": "jean",
+   "t": "Jean Auvity"
+  },
+  " et ",
+  {
+   "p": "fr",
+   "t": "François Auvity"
+  },
+  ", frères du marié, ",
+  {
+   "p": "amis",
+   "t": "Pierre Dumontet et Jean Lassaut, amis de la mariée"
+  },
+  ". Personne ne sait signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Gabriel est le fils de Denis Auvity et de Françoise Amichaut : naissance et décès du père ont les mêmes dates que dans leurs actes."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Il a deux frères, Jean, né vers 1819, et François, né vers 1825."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Cam",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Cam."
+}

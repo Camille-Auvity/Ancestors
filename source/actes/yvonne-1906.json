@@ -1,0 +1,903 @@
+{
+ "titre": "Naissance d’Yvonne Rapinat",
+ "date": "19 juillet 1906",
+ "lieu": "Saint-Dizier-les-Domaines (Creuse)",
+ "cadre": [
+  75,
+  75,
+  1095,
+  560
+ ],
+ "resume": "Yvonne naît à Puy-Maury à quatre heures du matin. Sa sœur Céline, 23 ans, était à l’accouchement et vient la déclarer. La marge donne son mariage avec Justin Beaujard en 1925 : c’est là que les deux familles se rejoignent.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Mention marginale",
+   "Une ligne ajoutée plus tard dans la marge, ici pour le mariage."
+  ],
+  [
+   "Du soir",
+   "De l’après-midi : on compte ainsi dès midi."
+  ]
+ ],
+ "source": "Registre de Saint-Dizier-les-Domaines, 4E209/15, vue 15, naissances de 1906, acte n° 9. Archives départementales de la Creuse.",
+ "personne": 6,
+ "image": "images/yvonne-1906.jpg",
+ "largeur": 2221,
+ "hauteur": 1607,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b406e0b57cdb/5b406e0b5ee0d.fiche=arko_fiche_60818bc3e0626.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "dix-neuf […] juillet",
+   "note": "Le 19 juillet 1906, à quatre heures de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       645,
+       86
+      ],
+      [
+       728,
+       85
+      ],
+      [
+       728,
+       108
+      ],
+      [
+       645,
+       109
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       954,
+       87
+      ],
+      [
+       1014,
+       86
+      ],
+      [
+       1014,
+       109
+      ],
+      [
+       954,
+       110
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Pierre Carcaud Maire",
+   "note": "Pierre Carcaud.",
+   "zones": [
+    {
+     "p": [
+      [
+       751,
+       108
+      ],
+      [
+       903,
+       107
+      ],
+      [
+       903,
+       130
+      ],
+      [
+       751,
+       131
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       425,
+       136
+      ],
+      [
+       491,
+       134
+      ],
+      [
+       491,
+       157
+      ],
+      [
+       425,
+       159
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       923,
+       509
+      ],
+      [
+       1054,
+       512
+      ],
+      [
+       1054,
+       535
+      ],
+      [
+       923,
+       532
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diz",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "St Dizier-les-Domaines",
+   "note": "Saint-Dizier-les-Domaines.",
+   "zones": [
+    {
+     "p": [
+      [
+       811,
+       134
+      ],
+      [
+       997,
+       134
+      ],
+      [
+       997,
+       157
+      ],
+      [
+       811,
+       157
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "celine",
+   "type": "parent",
+   "nom": "La déclarante",
+   "lu": "Rapinat Céline […] sœur de l’enfant, présente à l’accouchement",
+   "note": "Céline Rapinat, sa sœur, 23 ans, de Pradelette, à Clugnat. Elle signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       422,
+       180
+      ],
+      [
+       542,
+       180
+      ],
+      [
+       542,
+       203
+      ],
+      [
+       422,
+       203
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       519,
+       201
+      ],
+      [
+       900,
+       198
+      ],
+      [
+       900,
+       221
+      ],
+      [
+       519,
+       224
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       456,
+       503
+      ],
+      [
+       568,
+       503
+      ],
+      [
+       568,
+       526
+      ],
+      [
+       456,
+       526
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "aujourd’hui à quatre heures du matin",
+   "note": "Le jour même, à quatre heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       903,
+       225
+      ],
+      [
+       1006,
+       225
+      ],
+      [
+       1006,
+       248
+      ],
+      [
+       903,
+       248
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       413,
+       251
+      ],
+      [
+       496,
+       251
+      ],
+      [
+       496,
+       274
+      ],
+      [
+       413,
+       274
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       559,
+       251
+      ],
+      [
+       645,
+       250
+      ],
+      [
+       645,
+       273
+      ],
+      [
+       559,
+       274
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puy",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "à Puy-Maury",
+   "note": "Puy-Maury, à Saint-Dizier. Le frère d’Anne Guillot y vivait déjà en 1878.",
+   "zones": [
+    {
+     "p": [
+      [
+       725,
+       250
+      ],
+      [
+       808,
+       249
+      ],
+      [
+       808,
+       272
+      ],
+      [
+       725,
+       273
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       971,
+       293
+      ],
+      [
+       1066,
+       291
+      ],
+      [
+       1066,
+       314
+      ],
+      [
+       971,
+       316
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Rapinat Jean, macon, âgé de cinquante-deux ans",
+   "note": "Jean Rapinat. Né le 5 septembre 1854, il a encore 51 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       442,
+       273
+      ],
+      [
+       848,
+       271
+      ],
+      [
+       848,
+       294
+      ],
+      [
+       442,
+       296
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Guillot Anne son épouse",
+   "note": "Anne Guillot, épousée en 1878.",
+   "zones": [
+    {
+     "p": [
+      [
+       903,
+       273
+      ],
+      [
+       1054,
+       271
+      ],
+      [
+       1054,
+       294
+      ],
+      [
+       903,
+       296
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       425,
+       296
+      ],
+      [
+       471,
+       296
+      ],
+      [
+       471,
+       319
+      ],
+      [
+       425,
+       319
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agem",
+   "type": "doute",
+   "nom": "L’âge de la mère",
+   "lu": "âgée de quarante-sept ans",
+   "note": "Née le 25 octobre 1859, elle en a 46.",
+   "zones": [
+    {
+     "p": [
+      [
+       588,
+       294
+      ],
+      [
+       785,
+       293
+      ],
+      [
+       785,
+       316
+      ],
+      [
+       588,
+       317
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yvonne",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Yvonne",
+   "note": "Yvonne Rapinat. Son nom entier est dans la marge.",
+   "zones": [
+    {
+     "p": [
+      [
+       780,
+       330
+      ],
+      [
+       868,
+       328
+      ],
+      [
+       868,
+       351
+      ],
+      [
+       780,
+       353
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       104,
+       160
+      ],
+      [
+       270,
+       160
+      ],
+      [
+       270,
+       183
+      ],
+      [
+       104,
+       183
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Guillot Jean, cultivateur",
+   "note": "Jean Guillot, 53 ans. C’est peut-être le frère d’Anne.",
+   "zones": [
+    {
+     "p": [
+      [
+       871,
+       350
+      ],
+      [
+       1074,
+       350
+      ],
+      [
+       1074,
+       373
+      ],
+      [
+       871,
+       373
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       805,
+       506
+      ],
+      [
+       900,
+       502
+      ],
+      [
+       900,
+       525
+      ],
+      [
+       805,
+       529
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Vergne Louis, sabotier",
+   "note": "Louis Vergne, 59 ans, sabotier au bourg.",
+   "zones": [
+    {
+     "p": [
+      [
+       574,
+       401
+      ],
+      [
+       748,
+       400
+      ],
+      [
+       748,
+       423
+      ],
+      [
+       574,
+       424
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       616,
+       512
+      ],
+      [
+       757,
+       512
+      ],
+      [
+       757,
+       535
+      ],
+      [
+       616,
+       535
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "type": "lieu",
+   "nom": "Le mariage, dans la marge",
+   "lu": "Marié a Chatelus le 31 Janvier 1925 avec Beaujard Justin",
+   "note": "Le 31 janvier 1925, à Châtelus-Malvaleix, avec Justin Beaujard.",
+   "zones": [
+    {
+     "p": [
+      [
+       90,
+       241
+      ],
+      [
+       382,
+       233
+      ],
+      [
+       382,
+       256
+      ],
+      [
+       90,
+       264
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       87,
+       270
+      ],
+      [
+       408,
+       259
+      ],
+      [
+       408,
+       282
+      ],
+      [
+       87,
+       293
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil neuf cent six, et le ",
+   {
+    "p": "date",
+    "t": "dix-neuf"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "juillet"
+   },
+   " à quatre heures du soir par-devant nous ",
+   {
+    "p": "maire",
+    "t": "Pierre Carcaud Maire"
+   },
+   ", Officier de l’état civil de la commune de ",
+   {
+    "p": "diz",
+    "t": "St Dizier-les-Domaines"
+   },
+   ", canton de Châtelus, département de la Creuse, est comparu la nommée ",
+   {
+    "p": "celine",
+    "t": "Rapinat Céline"
+   },
+   ", sans profession, âgée de vingt-trois ans, domiciliée à Pradelette, commune de Clugnat, ",
+   {
+    "p": "celine",
+    "t": "sœur de l’enfant, présente à l’accouchement"
+   }
+  ],
+  [
+   "Laquelle nous a présenté un enfant du sexe féminin né ",
+   {
+    "p": "naiss",
+    "t": "aujourd’hui à quatre heures du matin"
+   },
+   " ",
+   {
+    "p": "puy",
+    "t": "à Puy-Maury"
+   },
+   ", en cette commune fille légitime de ",
+   {
+    "p": "pere",
+    "t": "Rapinat Jean, macon, âgé de cinquante-deux ans"
+   },
+   ", et de ",
+   {
+    "p": "mere",
+    "t": "Guillot Anne son épouse"
+   },
+   ", sans profession, ",
+   {
+    "p": "agem",
+    "t": "âgée de quarante-sept ans"
+   },
+   ", demeurant ensemble ",
+   {
+    "p": "puy",
+    "t": "à Puy-Maury"
+   },
+   " commune de St Dizier-les-Domaines"
+  ],
+  [
+   "et à laquelle elle a déclaré donner le prénom d’",
+   {
+    "p": "yvonne",
+    "t": "Yvonne"
+   }
+  ],
+  [
+   "les dites déclaration et présentation faites en présence des sieurs ",
+   {
+    "p": "t1",
+    "t": "Guillot Jean, cultivateur"
+   },
+   ", âgé de cinquante-trois ans, domicilié à Fromentaux, commune de St Dizier-les-Domaines, et ",
+   {
+    "p": "t2",
+    "t": "Vergne Louis, sabotier"
+   },
+   ", âgé de cinquante-neuf ans, domicilié au chef-lieu de la commune de St Dizier-les-Domaines."
+  ],
+  [
+   "Et, lecture faite du présent acte, la déclarante et les témoins ont signé avec nous."
+  ],
+  [
+   "Dans la marge : ",
+   {
+    "p": "mar",
+    "t": "Marié a Chatelus le 31 Janvier 1925 avec Beaujard Justin"
+   }
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "celine",
+   "t": "Rapinat"
+  },
+  " — ",
+  {
+   "p": "t2",
+   "t": "Vergne"
+  },
+  " — ",
+  {
+   "p": "t1",
+   "t": "Guillot"
+  },
+  " — Le Maire ",
+  {
+   "p": "maire",
+   "t": "P. Carcaud"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 19 juillet 1906"
+  },
+  ", à quatre heures de l’après-midi, devant ",
+  {
+   "p": "maire",
+   "t": "Pierre Carcaud"
+  },
+  ", maire de ",
+  {
+   "p": "diz",
+   "t": "Saint-Dizier-les-Domaines"
+  },
+  ", ",
+  {
+   "p": "celine",
+   "t": "Céline Rapinat"
+  },
+  ", 23 ans, sœur de l’enfant, a présenté une fille née ",
+  {
+   "p": "naiss",
+   "t": "le jour même à quatre heures du matin"
+  },
+  " ",
+  {
+   "p": "puy",
+   "t": "à Puy-Maury"
+  },
+  ", fille de ",
+  {
+   "p": "pere",
+   "t": "Jean Rapinat, maçon, 52 ans"
+  },
+  ", et ",
+  {
+   "p": "mere",
+   "t": "d’Anne Guillot"
+  },
+  ", ",
+  {
+   "p": "agem",
+   "t": "47 ans"
+  },
+  ", nommée ",
+  {
+   "p": "yvonne",
+   "t": "Yvonne"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Jean Guillot"
+  },
+  ", cultivateur, et ",
+  {
+   "p": "t2",
+   "t": "Louis Vergne"
+  },
+  ", sabotier. Tous signent. Dans la marge : ",
+  {
+   "p": "mar",
+   "t": "mariée à Châtelus le 31 janvier 1925 avec Justin Beaujard"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Yvonne est la fille de Jean Rapinat et d’Anne Guillot, et la femme de Justin Beaujard."
+  },
+  {
+   "statut": "Vérifié",
+   "texte": "Vingt-huit ans séparent le mariage des parents de cette naissance. Les âges restent possibles, et c’est le seul mariage Rapinat et Guillot de la commune."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Cam",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Cam."
+}

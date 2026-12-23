@@ -1,0 +1,632 @@
+{
+ "titre": "Naissance de Pierre Floquet",
+ "date": "27 août 1868",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  170,
+  100,
+  2400,
+  1670
+ ],
+ "resume": "Pierre naît à midi au Grand Boisse, dix-sept jours après le mariage de ses parents. Son père le déclare le jour même, à cinq heures du soir. L’acte commence en bas à gauche et finit en haut à droite.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Charron",
+   "Artisan qui fabrique et répare les charrettes et leurs roues."
+  ],
+  [
+   "De lui déclarant",
+   "L’homme qui fait la déclaration est le père."
+  ]
+ ],
+ "source": "État civil de Préveranges, naissances de 1868, acte n° 33. Archives départementales du Cher. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/floquet-pierre-1868.jpg",
+ "largeur": 2500,
+ "hauteur": 1752,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Pierre Floquet",
+   "note": "Pierre Floquet, du même prénom que son père.",
+   "zones": [
+    {
+     "p": [
+      [
+       195,
+       1326
+      ],
+      [
+       354,
+       1324
+      ],
+      [
+       354,
+       1356
+      ],
+      [
+       195,
+       1358
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       244,
+       1281
+      ],
+      [
+       354,
+       1281
+      ],
+      [
+       354,
+       1313
+      ],
+      [
+       244,
+       1313
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2003,
+       211
+      ],
+      [
+       2117,
+       211
+      ],
+      [
+       2117,
+       243
+      ],
+      [
+       2003,
+       243
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "Le jour de la déclaration",
+   "lu": "vingt-sept Août",
+   "note": "Le 27 août 1868, à cinq heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       778,
+       1144
+      ],
+      [
+       934,
+       1144
+      ],
+      [
+       934,
+       1176
+      ],
+      [
+       778,
+       1176
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1047,
+       1148
+      ],
+      [
+       1167,
+       1148
+      ],
+      [
+       1167,
+       1180
+      ],
+      [
+       1047,
+       1180
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prev",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Préveranges",
+   "note": "Préveranges, dans le Cher.",
+   "zones": [
+    {
+     "p": [
+      [
+       797,
+       1285
+      ],
+      [
+       1008,
+       1285
+      ],
+      [
+       1008,
+       1317
+      ],
+      [
+       797,
+       1317
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Pierre Floquet, père de l’enfant",
+   "note": "Pierre Floquet, cultivateur, 27 ans, né en 1841.",
+   "zones": [
+    {
+     "p": [
+      [
+       406,
+       1348
+      ],
+      [
+       1030,
+       1356
+      ],
+      [
+       1030,
+       1388
+      ],
+      [
+       406,
+       1380
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "Le lieu de naissance",
+   "lu": "au Grand Boisse",
+   "note": "Le Grand Boisse, à Préveranges, où vivent les parents.",
+   "zones": [
+    {
+     "p": [
+      [
+       394,
+       1419
+      ],
+      [
+       1008,
+       1428
+      ],
+      [
+       1008,
+       1460
+      ],
+      [
+       394,
+       1451
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       394,
+       1479
+      ],
+      [
+       1044,
+       1485
+      ],
+      [
+       1044,
+       1517
+      ],
+      [
+       394,
+       1511
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour et l’heure de naissance",
+   "lu": "le vingt-sept Août, à midi",
+   "note": "Le 27 août 1868, à midi. C’est la date reprise dans son acte de mariage de 1890.",
+   "zones": [
+    {
+     "p": [
+      [
+       1054,
+       1488
+      ],
+      [
+       1203,
+       1488
+      ],
+      [
+       1203,
+       1520
+      ],
+      [
+       1054,
+       1520
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       504,
+       1507
+      ],
+      [
+       610,
+       1507
+      ],
+      [
+       610,
+       1539
+      ],
+      [
+       504,
+       1539
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       999,
+       1516
+      ],
+      [
+       1075,
+       1516
+      ],
+      [
+       1075,
+       1548
+      ],
+      [
+       999,
+       1548
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Madeleine Dumery",
+   "note": "Madeleine Dumery, cultivatrice, 25 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       803,
+       1606
+      ],
+      [
+       1142,
+       1606
+      ],
+      [
+       1142,
+       1638
+      ],
+      [
+       803,
+       1638
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "temoin",
+   "nom": "Premier témoin",
+   "lu": "Martin Auroy",
+   "note": "Martin Auroy, maçon, 40 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1578,
+       287
+      ],
+      [
+       1862,
+       287
+      ],
+      [
+       1862,
+       319
+      ],
+      [
+       1578,
+       319
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "temoin",
+   "nom": "Deuxième témoin",
+   "lu": "Marien Gibard",
+   "note": "Marien Gibard, charron, 50 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1604,
+       375
+      ],
+      [
+       1849,
+       375
+      ],
+      [
+       1849,
+       407
+      ],
+      [
+       1604,
+       407
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Vaillant",
+   "note": "François Hippolyte Vaillant, le maire qui a marié les parents.",
+   "zones": [
+    {
+     "p": [
+      [
+       2084,
+       551
+      ],
+      [
+       2329,
+       543
+      ],
+      [
+       2329,
+       575
+      ],
+      [
+       2084,
+       583
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent soixante-huit, le ",
+   {
+    "p": "date",
+    "t": "vingt-sept"
+   },
+   " du mois d’",
+   {
+    "p": "date",
+    "t": "Août"
+   },
+   " à cinq heures du soir, par-devant Nous, françois Hippolyte Vaillant, maire, Officier de l’État Civil de la commune de ",
+   {
+    "p": "prev",
+    "t": "Préveranges"
+   },
+   ", canton de Châteaumeillant, département du Cher, est comparu"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "Pierre Floquet, père de l’enfant"
+   },
+   ", âgé de vingt-sept ans, profession de cultivateur, demeurant ",
+   {
+    "p": "lieu",
+    "t": "au Grand Boisse, commune de Préveranges"
+   },
+   ", lequel nous a présenté un Enfant du sexe masculin, qu’il a déclaré être né"
+  ],
+  [
+   {
+    "p": "lieu",
+    "t": "au Grand Boisse, commune de Préveranges"
+   },
+   ", ",
+   {
+    "p": "naiss",
+    "t": "le vingt-sept du mois d’Août"
+   },
+   " an mil huit cent soixante-huit, ",
+   {
+    "p": "naiss",
+    "t": "à midi"
+   },
+   ", de lui déclarant"
+  ],
+  [
+   "et de ",
+   {
+    "p": "mere",
+    "t": "Madeleine Dumery"
+   },
+   ", son épouse, âgée de vingt-cinq ans, profession de cultivatrice, demeurant au Grand Boisse"
+  ],
+  [
+   "auquel Enfant il a été donné le prénom de ",
+   {
+    "p": "pierre",
+    "t": "Pierre"
+   },
+   "."
+  ],
+  [
+   "Lesdites présentation et déclaration ont été faites en présence des deux témoins ci-après :"
+  ],
+  [
+   "1° ",
+   {
+    "p": "t1",
+    "t": "Martin Auroy"
+   },
+   ", âgé de quarante ans, profession de maçon, demeurant à Préveranges"
+  ],
+  [
+   "2° Et ",
+   {
+    "p": "t2",
+    "t": "Marien Gibard"
+   },
+   ", âgé de cinquante ans, profession de charron, demeurant à Préveranges"
+  ],
+  [
+   "Lecture faite du présent acte, lesdits comparants et témoins ont déclaré ne savoir signer."
+  ]
+ ],
+ "signatures": [
+  "Le Maire, ",
+  {
+   "p": "maire",
+   "t": "Vaillant"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 27 août 1868"
+  },
+  ", à cinq heures du soir, devant le maire de ",
+  {
+   "p": "prev",
+   "t": "Préveranges"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Pierre Floquet"
+  },
+  ", cultivateur, 27 ans, demeurant ",
+  {
+   "p": "lieu",
+   "t": "au Grand Boisse"
+  },
+  ", a présenté un garçon né chez lui ",
+  {
+   "p": "naiss",
+   "t": "le jour même à midi"
+  },
+  ", de lui et de ",
+  {
+   "p": "mere",
+   "t": "Madeleine Dumery"
+  },
+  ", son épouse, cultivatrice, 25 ans. L’enfant reçoit le prénom de ",
+  {
+   "p": "pierre",
+   "t": "Pierre"
+  },
+  ". Témoins : ",
+  {
+   "p": "t1",
+   "t": "Martin Auroy"
+  },
+  ", maçon, et ",
+  {
+   "p": "t2",
+   "t": "Marien Gibard"
+  },
+  ", charron. Ni le père ni les témoins ne savent signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Pierre est le fils de Pierre Floquet et de Madeleine Dumery."
+  },
+  {
+   "statut": "À savoir",
+   "texte": "L’acte juste au-dessus est celui d’un Joseph Floquet, né deux jours plus tôt à Préveranges, fils de Silvain. Sa parenté avec Pierre n’est pas établie."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

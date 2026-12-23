@@ -1,0 +1,907 @@
+{
+ "titre": "Décès d’André Volle, le tailleur",
+ "date": "10 juin 1893",
+ "lieu": "Mézilhac (Ardèche)",
+ "cadre": [
+  235,
+  240,
+  1590,
+  1950
+ ],
+ "resume": "Un acte à lire avec méfiance. Les parents d’André y sont faux : le maire écrit André Volle et Suzette Vialle, alors que son mariage de 1836 nomme Pierre Volle et Jeanne Marie Michel.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "De son vivant",
+   "Quand il ou elle vivait encore."
+  ]
+ ],
+ "source": "Mézilhac (Ardèche), décès de 1893, acte n° 15. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 2,
+ "image": "images/andre-volle-1893.jpg",
+ "largeur": 3000,
+ "hauteur": 2137,
+ "numeros": false,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "treize, le dix du mois de juin",
+   "note": "Le 10 juin 1893, à midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       958,
+       471
+      ],
+      [
+       1078,
+       467
+      ],
+      [
+       1078,
+       512
+      ],
+      [
+       958,
+       516
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1174,
+       466
+      ],
+      [
+       1275,
+       460
+      ],
+      [
+       1275,
+       505
+      ],
+      [
+       1174,
+       511
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       672,
+       525
+      ],
+      [
+       798,
+       518
+      ],
+      [
+       798,
+       563
+      ],
+      [
+       672,
+       570
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jean jacques chasson maire",
+   "note": "Jean Jacques Chasson, maire.",
+   "zones": [
+    {
+     "p": [
+      [
+       884,
+       556
+      ],
+      [
+       1450,
+       540
+      ],
+      [
+       1450,
+       585
+      ],
+      [
+       884,
+       601
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       854,
+       614
+      ],
+      [
+       1014,
+       611
+      ],
+      [
+       1014,
+       656
+      ],
+      [
+       854,
+       659
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       910,
+       1798
+      ],
+      [
+       1297,
+       1780
+      ],
+      [
+       1297,
+       1825
+      ],
+      [
+       910,
+       1843
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mez",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Mezilhac",
+   "note": "Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       720,
+       667
+      ],
+      [
+       1010,
+       661
+      ],
+      [
+       1010,
+       706
+      ],
+      [
+       720,
+       712
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fils",
+   "type": "parent",
+   "nom": "Le fils, premier déclarant",
+   "lu": "volle André fils, cinquante ans",
+   "note": "André, né en 1848. L’acte lui donne « cinquante » ans : il en a 44. Il signe.",
+   "zones": [
+    {
+     "p": [
+      [
+       568,
+       752
+      ],
+      [
+       999,
+       737
+      ],
+      [
+       999,
+       782
+      ],
+      [
+       568,
+       797
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       534,
+       787
+      ],
+      [
+       705,
+       784
+      ],
+      [
+       705,
+       829
+      ],
+      [
+       534,
+       832
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       594,
+       1702
+      ],
+      [
+       806,
+       1694
+      ],
+      [
+       806,
+       1739
+      ],
+      [
+       594,
+       1747
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chi",
+   "type": "temoin",
+   "nom": "Le second déclarant",
+   "lu": "chirossel regis",
+   "note": "Régis Chirossel, 60 ans, cultivateur et voisin.",
+   "zones": [
+    {
+     "p": [
+      [
+       594,
+       869
+      ],
+      [
+       1003,
+       856
+      ],
+      [
+       1003,
+       901
+      ],
+      [
+       594,
+       914
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       973,
+       1687
+      ],
+      [
+       1334,
+       1675
+      ],
+      [
+       1334,
+       1720
+      ],
+      [
+       973,
+       1732
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "and",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "volle André",
+   "note": "André Volle.",
+   "zones": [
+    {
+     "p": [
+      [
+       936,
+       976
+      ],
+      [
+       1342,
+       966
+      ],
+      [
+       1342,
+       1011
+      ],
+      [
+       936,
+       1021
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       262,
+       1186
+      ],
+      [
+       460,
+       1184
+      ],
+      [
+       460,
+       1229
+      ],
+      [
+       262,
+       1231
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       266,
+       1246
+      ],
+      [
+       463,
+       1236
+      ],
+      [
+       463,
+       1281
+      ],
+      [
+       266,
+       1291
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "Son âge",
+   "lu": "quatre-vingt-sept ans",
+   "note": "D’après son mariage et le décès de son père, il serait né vers 1808 : il aurait environ 85 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1144,
+       1005
+      ],
+      [
+       1461,
+       998
+      ],
+      [
+       1461,
+       1043
+      ],
+      [
+       1144,
+       1050
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tail",
+   "type": "lieu",
+   "nom": "Son métier",
+   "lu": "tailleur d’habits",
+   "note": "Toujours tailleur d’habits, comme à 23 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       702,
+       1050
+      ],
+      [
+       999,
+       1045
+      ],
+      [
+       999,
+       1090
+      ],
+      [
+       702,
+       1095
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "femme",
+   "type": "parent",
+   "nom": "Sa femme",
+   "lu": "veuf de defunte sanial victoire",
+   "note": "Victoire Sanial, déjà morte. C’est elle qui prouve qu’il s’agit du bon André.",
+   "zones": [
+    {
+     "p": [
+      [
+       549,
+       1136
+      ],
+      [
+       914,
+       1127
+      ],
+      [
+       914,
+       1172
+      ],
+      [
+       549,
+       1181
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       977,
+       1136
+      ],
+      [
+       1383,
+       1128
+      ],
+      [
+       1383,
+       1173
+      ],
+      [
+       977,
+       1181
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fauxp",
+   "type": "doute",
+   "nom": "Le nom de son père",
+   "lu": "feu volle André",
+   "note": "Faux. Son père est Pierre Volle : le mariage de 1836 le dit, et André a lui-même déclaré le décès de Pierre, son père, en 1831.",
+   "zones": [
+    {
+     "p": [
+      [
+       694,
+       1173
+      ],
+      [
+       1171,
+       1166
+      ],
+      [
+       1171,
+       1211
+      ],
+      [
+       694,
+       1218
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fauxm",
+   "type": "doute",
+   "nom": "Le nom de sa mère",
+   "lu": "defunte suzette vialle",
+   "note": "Faux aussi. Sa mère est Jeanne Marie Michel.",
+   "zones": [
+    {
+     "p": [
+      [
+       601,
+       1251
+      ],
+      [
+       1215,
+       1240
+      ],
+      [
+       1215,
+       1285
+      ],
+      [
+       601,
+       1296
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le jour et l’heure",
+   "lu": "le dix juin, à cinq heures du matin, au chef lieu",
+   "note": "Le 10 juin 1893 à cinq heures du matin, chez lui, au village.",
+   "zones": [
+    {
+     "p": [
+      [
+       754,
+       1331
+      ],
+      [
+       880,
+       1323
+      ],
+      [
+       880,
+       1368
+      ],
+      [
+       754,
+       1376
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1215,
+       1318
+      ],
+      [
+       1379,
+       1311
+      ],
+      [
+       1379,
+       1356
+      ],
+      [
+       1215,
+       1363
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       530,
+       1374
+      ],
+      [
+       627,
+       1367
+      ],
+      [
+       627,
+       1412
+      ],
+      [
+       530,
+       1419
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       843,
+       1361
+      ],
+      [
+       984,
+       1355
+      ],
+      [
+       984,
+       1400
+      ],
+      [
+       843,
+       1406
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1066,
+       1396
+      ],
+      [
+       1546,
+       1383
+      ],
+      [
+       1546,
+       1428
+      ],
+      [
+       1066,
+       1441
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent quatre-vingt ",
+   {
+    "p": "date",
+    "t": "treize"
+   },
+   ", le ",
+   {
+    "p": "date",
+    "t": "dix"
+   },
+   " du mois de ",
+   {
+    "p": "date",
+    "t": "juin"
+   },
+   ", à [l’]heure du midi"
+  ],
+  [
+   "Par-devant nous soussigné ",
+   {
+    "p": "maire",
+    "t": "jean jacques chasson maire"
+   },
+   " et Officier de l’état civil de la commune de ",
+   {
+    "p": "mez",
+    "t": "Mezilhac"
+   },
+   " canton d’antraigues département de l’Ardèche, sont comparus :"
+  ],
+  [
+   "1° ",
+   {
+    "p": "fils",
+    "t": "volle André fils"
+   },
+   " âgé de ",
+   {
+    "p": "fils",
+    "t": "cinquante"
+   },
+   " ans, profession de cultivateur demeurant à Mezilhac fils du défunt,"
+  ],
+  [
+   "2° ",
+   {
+    "p": "chi",
+    "t": "chirossel regis"
+   },
+   " âgé de soixante ans, profession de cultivateur demeurant à Mezilhac voisin du défunt,"
+  ],
+  [
+   "lesquels nous ont déclaré que ",
+   {
+    "p": "and",
+    "t": "volle André"
+   },
+   " âgé de ",
+   {
+    "p": "age",
+    "t": "quatre-vingt-sept"
+   },
+   " ans, profession de ",
+   {
+    "p": "tail",
+    "t": "tailleur d’habits"
+   },
+   " demeurant à Mezilhac né à Mezilhac"
+  ],
+  [
+   {
+    "p": "femme",
+    "t": "veuf de defunte sanial victoire"
+   }
+  ],
+  [
+   "fils de ",
+   {
+    "p": "fauxp",
+    "t": "feu volle André"
+   },
+   " profession de cultivateur demeurant à Mezilhac de son vivant"
+  ],
+  [
+   "et de ",
+   {
+    "p": "fauxm",
+    "t": "defunte suzette vialle"
+   },
+   " profession de menagère demeurant à Mezilhac de son vivant"
+  ],
+  [
+   "est décédé le ",
+   {
+    "p": "mort",
+    "t": "dix"
+   },
+   " du mois de ",
+   {
+    "p": "mort",
+    "t": "juin"
+   },
+   " à ",
+   {
+    "p": "mort",
+    "t": "cinq"
+   },
+   " heures du ",
+   {
+    "p": "mort",
+    "t": "matin"
+   },
+   " dans sa maison d’habitation située ",
+   {
+    "p": "mort",
+    "t": "au chef-lieu de la"
+   },
+   " commune de Mezilhac"
+  ],
+  [
+   "duquel décès nous nous sommes assuré."
+  ],
+  [
+   "Après lecture du présent acte, les témoins ont signé avec nous maire"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "fils",
+   "t": "volle"
+  },
+  " — ",
+  {
+   "p": "chi",
+   "t": "chirossel"
+  },
+  " — ",
+  {
+   "p": "maire",
+   "t": "Chasson"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 10 juin 1893 à midi"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Jean Jacques Chasson"
+  },
+  ", maire de ",
+  {
+   "p": "mez",
+   "t": "Mézilhac"
+  },
+  ", ",
+  {
+   "p": "fils",
+   "t": "André Volle, le fils"
+  },
+  ", et ",
+  {
+   "p": "chi",
+   "t": "Régis Chirossel, un voisin"
+  },
+  ", déclarent la mort d’",
+  {
+   "p": "and",
+   "t": "André Volle"
+  },
+  ", ",
+  {
+   "p": "tail",
+   "t": "tailleur d’habits"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "87 ans"
+  },
+  ", ",
+  {
+   "p": "femme",
+   "t": "veuf de Victoire Sanial"
+  },
+  ". Il est mort ",
+  {
+   "p": "mort",
+   "t": "le matin même à cinq heures, au village"
+  },
+  ". L’acte le dit fils de ",
+  {
+   "p": "fauxp",
+   "t": "feu André Volle"
+  },
+  " et de ",
+  {
+   "p": "fauxm",
+   "t": "feue Suzette Vialle"
+  },
+  ", ce qui est faux."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "C’est bien l’André du mariage de 1836 : même femme, même métier."
+  },
+  {
+   "statut": "Écart",
+   "texte": "Les parents écrits ici sont faux. Les actes de 1831 et de 1836 sont plus proches des faits et disent la même chose."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

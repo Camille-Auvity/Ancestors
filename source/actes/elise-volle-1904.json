@@ -1,0 +1,782 @@
+{
+ "titre": "Naissance d’Élise Volle",
+ "date": "22 octobre 1904",
+ "lieu": "Dunières (Haute-Loire)",
+ "cadre": [
+  20,
+  20,
+  930,
+  650
+ ],
+ "resume": "La famille a quitté l’Ardèche. Marius est devenu cantonnier, et il vit au lieu de la Gare, à Dunières. Élise y naît un matin d’octobre.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Cantonnier",
+   "Ouvrier qui entretient une portion de route ou de voie ferrée."
+  ],
+  [
+   "Charron",
+   "Artisan qui fabrique les charrettes et les roues."
+  ]
+ ],
+ "source": "Dunières (Haute-Loire), naissances de 1904, acte n° 92. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 5,
+ "image": "images/elise-volle-1904.jpg",
+ "largeur": 980,
+ "hauteur": 688,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "vingt-trois du mois d’octobre",
+   "note": "Le 23 octobre 1904, à deux heures du soir.",
+   "zones": [
+    {
+     "p": [
+      [
+       601,
+       97
+      ],
+      [
+       868,
+       99
+      ],
+      [
+       868,
+       126
+      ],
+      [
+       601,
+       124
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "Lemoyne de Vernon Joseph, maire",
+   "note": "Joseph Lemoyne de Vernon, maire de Dunières.",
+   "zones": [
+    {
+     "p": [
+      [
+       633,
+       131
+      ],
+      [
+       911,
+       131
+      ],
+      [
+       911,
+       158
+      ],
+      [
+       633,
+       158
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dun",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Dunières",
+   "note": "Dunières, en Haute-Loire, à une quarantaine de kilomètres au nord de Saint-Genest-Lachamp.",
+   "zones": [
+    {
+     "p": [
+      [
+       663,
+       166
+      ],
+      [
+       746,
+       166
+      ],
+      [
+       746,
+       193
+      ],
+      [
+       663,
+       193
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Marius Ernest Volle, vingt-neuf ans, cantonnier",
+   "note": "Marius Volle, 29 ans. Il est cantonnier : il entretient la route ou la voie ferrée. L’acte ne dit pas laquelle.",
+   "zones": [
+    {
+     "p": [
+      [
+       706,
+       199
+      ],
+      [
+       888,
+       202
+      ],
+      [
+       888,
+       229
+      ],
+      [
+       706,
+       226
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       370,
+       230
+      ],
+      [
+       631,
+       231
+      ],
+      [
+       631,
+       258
+      ],
+      [
+       370,
+       257
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       496,
+       603
+      ],
+      [
+       566,
+       601
+      ],
+      [
+       566,
+       628
+      ],
+      [
+       496,
+       630
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gare",
+   "type": "lieu",
+   "nom": "Où ils vivent",
+   "lu": "au lieu de la Gare",
+   "note": "Près de la gare.",
+   "zones": [
+    {
+     "p": [
+      [
+       866,
+       234
+      ],
+      [
+       891,
+       234
+      ],
+      [
+       891,
+       261
+      ],
+      [
+       866,
+       261
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       303,
+       263
+      ],
+      [
+       440,
+       264
+      ],
+      [
+       440,
+       291
+      ],
+      [
+       303,
+       290
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Le jour de naissance",
+   "lu": "vingt-deux octobre, à neuf heures du matin",
+   "note": "Élise est née la veille, le 22 octobre 1904.",
+   "zones": [
+    {
+     "p": [
+      [
+       363,
+       297
+      ],
+      [
+       538,
+       299
+      ],
+      [
+       538,
+       326
+      ],
+      [
+       363,
+       324
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       771,
+       300
+      ],
+      [
+       911,
+       303
+      ],
+      [
+       911,
+       330
+      ],
+      [
+       771,
+       327
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       303,
+       330
+      ],
+      [
+       370,
+       331
+      ],
+      [
+       370,
+       358
+      ],
+      [
+       303,
+       357
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Julie Mélanie Victoire Aimé, vingt-six ans",
+   "note": "Julie Aimé, 26 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       761,
+       336
+      ],
+      [
+       898,
+       336
+      ],
+      [
+       898,
+       363
+      ],
+      [
+       761,
+       363
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       300,
+       368
+      ],
+      [
+       453,
+       366
+      ],
+      [
+       453,
+       393
+      ],
+      [
+       300,
+       395
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       641,
+       367
+      ],
+      [
+       746,
+       369
+      ],
+      [
+       746,
+       396
+      ],
+      [
+       641,
+       394
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enf",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Elise Henria Julie",
+   "note": "Élise Henria Julie Volle. « Henria » est écrit avec un H très orné.",
+   "zones": [
+    {
+     "p": [
+      [
+       43,
+       205
+      ],
+      [
+       235,
+       205
+      ],
+      [
+       235,
+       232
+      ],
+      [
+       43,
+       232
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       783,
+       403
+      ],
+      [
+       916,
+       404
+      ],
+      [
+       916,
+       431
+      ],
+      [
+       783,
+       430
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       48,
+       169
+      ],
+      [
+       130,
+       168
+      ],
+      [
+       130,
+       195
+      ],
+      [
+       48,
+       196
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tem",
+   "type": "temoin",
+   "nom": "Les témoins",
+   "lu": "François Fayolle, Pierre Marie Largeron",
+   "note": "François Fayolle, 35 ans, charron, et Pierre Marie Largeron, 31 ans, scieur. Tous signent.",
+   "zones": [
+    {
+     "p": [
+      [
+       803,
+       433
+      ],
+      [
+       866,
+       433
+      ],
+      [
+       866,
+       460
+      ],
+      [
+       803,
+       460
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       285,
+       470
+      ],
+      [
+       358,
+       470
+      ],
+      [
+       358,
+       497
+      ],
+      [
+       285,
+       497
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       691,
+       468
+      ],
+      [
+       881,
+       471
+      ],
+      [
+       881,
+       498
+      ],
+      [
+       691,
+       495
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       573,
+       603
+      ],
+      [
+       668,
+       598
+      ],
+      [
+       668,
+       625
+      ],
+      [
+       573,
+       630
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       691,
+       608
+      ],
+      [
+       811,
+       611
+      ],
+      [
+       811,
+       638
+      ],
+      [
+       691,
+       635
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil neuf cent quatre, et le ",
+   {
+    "p": "date",
+    "t": "vingt-trois du mois d’octobre"
+   },
+   ", à"
+  ],
+  [
+   "deux heures du soir, par devant nous ",
+   {
+    "p": "maire",
+    "t": "Lemoyne de Vernon Joseph, maire"
+   },
+   ","
+  ],
+  [
+   "officier de l’état civil de la commune de ",
+   {
+    "p": "dun",
+    "t": "Dunières"
+   },
+   ", arrondissement"
+  ],
+  [
+   "d’Yssingeaux (Haute-Loire), a comparu ",
+   {
+    "p": "pere",
+    "t": "Marius Ernest Volle"
+   },
+   ","
+  ],
+  [
+   "âgé de ",
+   {
+    "p": "pere",
+    "t": "vingt-neuf ans, cantonnier"
+   },
+   ", domicilié en cette commune ",
+   {
+    "p": "gare",
+    "t": "au"
+   }
+  ],
+  [
+   {
+    "p": "gare",
+    "t": "lieu de la Gare"
+   },
+   ", lequel nous a présenté un enfant du sexe féminin,"
+  ],
+  [
+   "né le ",
+   {
+    "p": "naiss",
+    "t": "vingt-deux octobre"
+   },
+   " mil neuf cent quatre, ",
+   {
+    "p": "naiss",
+    "t": "à neuf heures du"
+   }
+  ],
+  [
+   {
+    "p": "naiss",
+    "t": "matin"
+   },
+   ", dans son domicile de lui déclarant et de ",
+   {
+    "p": "mere",
+    "t": "Julie Mélanie"
+   }
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "Victoire Aimé"
+   },
+   ", son épouse, âgée de ",
+   {
+    "p": "mere",
+    "t": "vingt-six ans"
+   },
+   ", ménagère, domiciliée"
+  ],
+  [
+   "au même lieu, auquel enfant on a donné les prénoms de ",
+   {
+    "p": "enf",
+    "t": "Elise Henria Julie"
+   },
+   "."
+  ],
+  [
+   "Les dites déclaration et présentations faites en présence de ",
+   {
+    "p": "tem",
+    "t": "François"
+   }
+  ],
+  [
+   {
+    "p": "tem",
+    "t": "Fayolle"
+   },
+   ", âgé de trente cinq ans, charron, et de ",
+   {
+    "p": "tem",
+    "t": "Pierre Marie Largeron"
+   },
+   ", âgé"
+  ],
+  [
+   "de trente un ans, scieur, tous deux domiciliés en cette commune, lesquels,"
+  ],
+  [
+   "ainsi que le déclarant, après lecture faite, ont signé avec nous."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "pere",
+   "t": "Volle"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Fayolle"
+  },
+  " — ",
+  {
+   "p": "tem",
+   "t": "Largeron"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 23 octobre 1904"
+  },
+  ", devant ",
+  {
+   "p": "maire",
+   "t": "Joseph Lemoyne de Vernon"
+  },
+  ", maire de ",
+  {
+   "p": "dun",
+   "t": "Dunières"
+  },
+  ", ",
+  {
+   "p": "pere",
+   "t": "Marius Ernest Volle, 29 ans, cantonnier"
+  },
+  ", ",
+  {
+   "p": "gare",
+   "t": "qui vit près de la gare"
+  },
+  ", présente une fille ",
+  {
+   "p": "naiss",
+   "t": "née la veille à neuf heures du matin"
+  },
+  ", de lui et de ",
+  {
+   "p": "mere",
+   "t": "Julie Mélanie Victoire Aimé, 26 ans"
+  },
+  ". On l’appelle ",
+  {
+   "p": "enf",
+   "t": "Élise Henria Julie"
+  },
+  ". Témoins : ",
+  {
+   "p": "tem",
+   "t": "François Fayolle et Pierre Marie Largeron"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Élise est la fille de Marius Volle et de Julie Aimé."
+  },
+  {
+   "statut": "À documenter",
+   "texte": "Le lien entre Élise et la génération suivante vient des informations de la famille. L’acte qui le prouve n’est pas encore dans le dossier."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

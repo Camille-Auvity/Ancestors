@@ -1,0 +1,536 @@
+{
+ "titre": "Baptême de Françoise Volle",
+ "date": "9 mai 1778",
+ "lieu": "Mézilhac (Ardèche)",
+ "cadre": [
+  0,
+  710,
+  858,
+  915
+ ],
+ "resume": "Françoise est la plus jeune enfant connue de Jacques Volle. Son frère Jean Pierre et sa sœur Jeanne sont parrain et marraine. Est-ce Pierre, l’ancêtre de Cam ? Rien ne le prouve.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Prieur",
+   "Le titre du curé dans certaines paroisses liées à un prieuré."
+  ],
+  [
+   "Enquis",
+   "À qui on a demandé (s’il savait signer)."
+  ]
+ ],
+ "source": "Archives départementales de l’Ardèche, Mézilhac, baptêmes, mariages, sépultures, 1764-1779, vue 236.",
+ "personne": 0,
+ "image": "images/francoise-1778.jpg",
+ "largeur": 885,
+ "hauteur": 1141,
+ "numeros": true,
+ "lien": "https://archives.ardeche.fr/ark:/39673/dec1775fd17499ec7edff183b25fdd25/daogrp/0/236",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mille sept cents soixante dix huit et le neufvieme may",
+   "note": "Le 9 mai 1778. L’enfant est née et baptisée ce jour-là.",
+   "zones": [
+    {
+     "p": [
+      [
+       105,
+       739
+      ],
+      [
+       758,
+       720
+      ],
+      [
+       758,
+       746
+      ],
+      [
+       105,
+       765
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "françoise volle",
+   "note": "Françoise Volle.",
+   "zones": [
+    {
+     "p": [
+      [
+       212,
+       763
+      ],
+      [
+       391,
+       758
+      ],
+      [
+       391,
+       784
+      ],
+      [
+       212,
+       789
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       21,
+       751
+      ],
+      [
+       98,
+       749
+      ],
+      [
+       98,
+       775
+      ],
+      [
+       21,
+       777
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       24,
+       773
+      ],
+      [
+       72,
+       771
+      ],
+      [
+       72,
+       797
+      ],
+      [
+       24,
+       799
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "jacques",
+   "note": "Jacques Volle, le même que dans l’acte de 1777.",
+   "zones": [
+    {
+     "p": [
+      [
+       553,
+       751
+      ],
+      [
+       634,
+       747
+      ],
+      [
+       634,
+       773
+      ],
+      [
+       553,
+       777
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "suzonne chambonnet",
+   "note": "Suzanne Chambonnet, écrite « suzonne ».",
+   "zones": [
+    {
+     "p": [
+      [
+       703,
+       749
+      ],
+      [
+       810,
+       745
+      ],
+      [
+       810,
+       771
+      ],
+      [
+       703,
+       775
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       102,
+       794
+      ],
+      [
+       236,
+       789
+      ],
+      [
+       236,
+       815
+      ],
+      [
+       102,
+       820
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mas",
+   "type": "lieu",
+   "nom": "Où vit la famille",
+   "lu": "mas de Combechaue",
+   "note": "Combechave, comme en 1777. Le prieur écrit u pour v.",
+   "zones": [
+    {
+     "p": [
+      [
+       343,
+       789
+      ],
+      [
+       591,
+       780
+      ],
+      [
+       591,
+       806
+      ],
+      [
+       343,
+       815
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jp",
+   "type": "doute",
+   "nom": "Le parrain",
+   "lu": "jean pierre volle son frere",
+   "note": "Jean Pierre, frère de l’enfant. Pour être parrain, il doit être déjà grand. Pierre, l’ancêtre de Cam, a environ 53 ans en 1831 : il serait trop jeune, sauf si son âge est faux. L’idée que ce soit le même homme reste donc fragile.",
+   "zones": [
+    {
+     "p": [
+      [
+       241,
+       820
+      ],
+      [
+       520,
+       811
+      ],
+      [
+       520,
+       837
+      ],
+      [
+       241,
+       846
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jea",
+   "type": "temoin",
+   "nom": "La marraine",
+   "lu": "jeanne volle sa soeur",
+   "note": "Jeanne Volle, sœur de l’enfant.",
+   "zones": [
+    {
+     "p": [
+      [
+       663,
+       808
+      ],
+      [
+       810,
+       799
+      ],
+      [
+       810,
+       825
+      ],
+      [
+       663,
+       834
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       95,
+       851
+      ],
+      [
+       186,
+       847
+      ],
+      [
+       186,
+       873
+      ],
+      [
+       95,
+       877
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "and",
+   "type": "temoin",
+   "nom": "Un témoin",
+   "lu": "andré chassons",
+   "note": "André Chasson, qui ne sait pas écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       276,
+       849
+      ],
+      [
+       441,
+       842
+      ],
+      [
+       441,
+       868
+      ],
+      [
+       276,
+       875
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pri",
+   "type": "temoin",
+   "nom": "Le prieur",
+   "lu": "Michel prieur",
+   "note": "Michel, le curé de Mézilhac, qui porte ici le titre de prieur.",
+   "zones": [
+    {
+     "p": [
+      [
+       195,
+       885
+      ],
+      [
+       424,
+       880
+      ],
+      [
+       424,
+       906
+      ],
+      [
+       195,
+       911
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mille sept cents soixante dix huit et le neufvieme may"
+   },
+   " est née"
+  ],
+  [
+   "et baptisée ",
+   {
+    "p": "fr",
+    "t": "françoise volle"
+   },
+   " fille legitime de ",
+   {
+    "p": "pere",
+    "t": "jacques"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "suzonne"
+   }
+  ],
+  [
+   {
+    "p": "mere",
+    "t": "chambonnet"
+   },
+   " habitants au ",
+   {
+    "p": "mas",
+    "t": "mas de Combechaue"
+   },
+   " parroisse de mesillac"
+  ],
+  [
+   "son parrain ",
+   {
+    "p": "jp",
+    "t": "jean pierre volle son frere"
+   },
+   " sa marraine ",
+   {
+    "p": "jea",
+    "t": "jeanne volle"
+   }
+  ],
+  [
+   {
+    "p": "jea",
+    "t": "sa soeur"
+   },
+   " present ",
+   {
+    "p": "and",
+    "t": "andré chassons"
+   },
+   " illiteré avec le parrain et la marraine"
+  ],
+  [
+   "enquis."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "pri",
+   "t": "Michel prieur"
+  }
+ ],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 9 mai 1778"
+  },
+  " est née et a été baptisée ",
+  {
+   "p": "fr",
+   "t": "Françoise Volle"
+  },
+  ", fille de ",
+  {
+   "p": "pere",
+   "t": "Jacques"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Suzanne Chambonnet"
+  },
+  ", qui habitent le ",
+  {
+   "p": "mas",
+   "t": "mas de Combechave"
+  },
+  ", à Mézilhac. Parrain : ",
+  {
+   "p": "jp",
+   "t": "Jean Pierre Volle, son frère"
+  },
+  ". Marraine : ",
+  {
+   "p": "jea",
+   "t": "Jeanne Volle, sa sœur"
+  },
+  ". Présent : ",
+  {
+   "p": "and",
+   "t": "André Chasson"
+  },
+  ". ",
+  {
+   "p": "pri",
+   "t": "Michel, prieur"
+  },
+  "."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jacques et Suzanne ont aussi Françoise, Jeanne et un Jean Pierre."
+  },
+  {
+   "statut": "Manque",
+   "texte": "Le baptême de Pierre n’a pas été trouvé. Les registres de 1764 à 1792 ont été lus en grande partie, et il y manque des images."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Cam",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Cam."
+}

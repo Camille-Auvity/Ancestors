@@ -1,0 +1,497 @@
+{
+ "titre": "Inhumation de Jean Floquet",
+ "date": "27 octobre 1758",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  100,
+  735,
+  1110,
+  985
+ ],
+ "resume": "Jean meurt au village de Mont à environ 76 ans, un bel âge pour l’époque. Il a été marié quatre fois. Son fils Claude, installé à Clugnat, est venu l’enterrer.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Psse",
+   "Abréviation de « paroisse »."
+  ],
+  [
+   "Lbr",
+   "Abréviation de « laboureur »."
+  ],
+  [
+   "Journalier",
+   "Ouvrier agricole payé à la journée."
+  ]
+ ],
+ "source": "Registre paroissial de Préveranges. Photo du registre de la commune, sans cote ni numéro de vue.",
+ "personne": 0,
+ "image": "images/jean-1758.jpg",
+ "largeur": 2308,
+ "hauteur": 1731,
+ "numeros": true,
+ "lien": "http://180187.free.fr/1744-1790/1758/227qxz.jpg",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "mil sept cens cinquante huit le vingt sept octobre",
+   "note": "Le 27 octobre 1758, jour de l’enterrement. Il est mort la veille.",
+   "zones": [
+    {
+     "p": [
+      [
+       250,
+       756
+      ],
+      [
+       793,
+       772
+      ],
+      [
+       793,
+       804
+      ],
+      [
+       250,
+       788
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "Le défunt",
+   "lu": "jean floquet",
+   "note": "Jean Floquet, journalier.",
+   "zones": [
+    {
+     "p": [
+      [
+       898,
+       778
+      ],
+      [
+       1059,
+       786
+      ],
+      [
+       1059,
+       818
+      ],
+      [
+       898,
+       810
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       125,
+       812
+      ],
+      [
+       235,
+       812
+      ],
+      [
+       235,
+       912
+      ],
+      [
+       125,
+       912
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "lieu",
+   "nom": "Son âge",
+   "lu": "d’environ soixante et seize ans",
+   "note": "Environ 76 ans, donc né vers 1682. L’âge donné dans un tel acte est souvent approximatif.",
+   "zones": [
+    {
+     "p": [
+      [
+       404,
+       796
+      ],
+      [
+       676,
+       806
+      ],
+      [
+       676,
+       838
+      ],
+      [
+       404,
+       828
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noce",
+   "type": "parent",
+   "nom": "Sa quatrième épouse",
+   "lu": "quatrième noce de jeanne donat",
+   "note": "Jeanne Devenat, épousée en 1730. Le vicaire écrit « donat ».",
+   "zones": [
+    {
+     "p": [
+      [
+       784,
+       812
+      ],
+      [
+       1085,
+       821
+      ],
+      [
+       1085,
+       853
+      ],
+      [
+       784,
+       844
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       249,
+       820
+      ],
+      [
+       312,
+       824
+      ],
+      [
+       312,
+       856
+      ],
+      [
+       249,
+       852
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mont",
+   "type": "lieu",
+   "nom": "Le village",
+   "lu": "village de mont",
+   "note": "Mont, un village de Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       446,
+       828
+      ],
+      [
+       650,
+       834
+      ],
+      [
+       650,
+       866
+      ],
+      [
+       446,
+       860
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cl",
+   "type": "parent",
+   "nom": "Son fils",
+   "lu": "claude floquet",
+   "note": "Claude Floquet, laboureur à Clugnat. Sa présence explique l’arrivée de la famille dans la Creuse : François s’y marie dix ans plus tard.",
+   "zones": [
+    {
+     "p": [
+      [
+       622,
+       860
+      ],
+      [
+       785,
+       867
+      ],
+      [
+       785,
+       899
+      ],
+      [
+       622,
+       892
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "doute",
+   "nom": "Un témoin",
+   "lu": "jean polivier",
+   "note": "Un journalier de la paroisse. Son nom de famille n’est pas sûr.",
+   "zones": [
+    {
+     "p": [
+      [
+       292,
+       885
+      ],
+      [
+       424,
+       892
+      ],
+      [
+       424,
+       924
+      ],
+      [
+       292,
+       917
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "doute",
+   "nom": "Un autre témoin",
+   "lu": "Etienne Nabaudes",
+   "note": "Un journalier de la paroisse. Son nom de famille n’est pas sûr.",
+   "zones": [
+    {
+     "p": [
+      [
+       465,
+       891
+      ],
+      [
+       652,
+       898
+      ],
+      [
+       652,
+       930
+      ],
+      [
+       465,
+       923
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cure",
+   "type": "temoin",
+   "nom": "Le vicaire",
+   "lu": "Heirel",
+   "note": "Le vicaire de Préveranges. Son nom se lit à peu près « Heirel ».",
+   "zones": [
+    {
+     "p": [
+      [
+       678,
+       926
+      ],
+      [
+       1000,
+       946
+      ],
+      [
+       1000,
+       978
+      ],
+      [
+       678,
+       958
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil sept cens cinquante huit le vingt sept octobre"
+   },
+   " Le Corps de ",
+   {
+    "p": "jean",
+    "t": "jean floquet"
+   }
+  ],
+  [
+   "journaillier agé ",
+   {
+    "p": "age",
+    "t": "d’environ soixante et seize ans"
+   },
+   " veuf en ",
+   {
+    "p": "noce",
+    "t": "quatrième noce de jeanne"
+   }
+  ],
+  [
+   {
+    "p": "noce",
+    "t": "donat"
+   },
+   " decede d’hier au ",
+   {
+    "p": "mont",
+    "t": "village de mont"
+   },
+   " de cette psse a été inhumé au Cimetiere"
+  ],
+  [
+   "par moi vicaire soussigné présents ",
+   {
+    "p": "cl",
+    "t": "claude floquet"
+   },
+   " Lbr de la psse de Clugnac son"
+  ],
+  [
+   "fils ",
+   {
+    "p": "t1",
+    "t": "jean [polivier ?]"
+   },
+   " et ",
+   {
+    "p": "t2",
+    "t": "Etienne [Nabaudes ?]"
+   },
+   " journailliers de cette psse, qui ont"
+  ],
+  [
+   "declaré ne scavoir signer de ce interpellés"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "cure",
+   "t": "[Heirel ?] vic. de Preveranges"
+  }
+ ],
+ "moderne": [
+  "L’an ",
+  {
+   "p": "date",
+   "t": "1758, le 27 octobre"
+  },
+  ", le corps de ",
+  {
+   "p": "jean",
+   "t": "Jean Floquet"
+  },
+  ", journalier, âgé ",
+  {
+   "p": "age",
+   "t": "d’environ 76 ans"
+  },
+  ", veuf en ",
+  {
+   "p": "noce",
+   "t": "quatrième noce de Jeanne Devenat"
+  },
+  ", décédé hier au ",
+  {
+   "p": "mont",
+   "t": "village de Mont"
+  },
+  ", de cette paroisse, a été inhumé au cimetière par moi, vicaire soussigné. Présents : ",
+  {
+   "p": "cl",
+   "t": "Claude Floquet"
+  },
+  ", laboureur de la paroisse de Clugnat, son fils, ",
+  {
+   "p": "t1",
+   "t": "Jean [nom incertain]"
+  },
+  " et ",
+  {
+   "p": "t2",
+   "t": "Étienne [nom incertain]"
+  },
+  ", journaliers de cette paroisse, qui ont déclaré ne savoir signer."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean Floquet, veuf de Jeanne Devenat, est mort à Mont le 26 octobre 1758. Il avait un fils, Claude, à Clugnat."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Le Jean Floquet marié en 1707, 1718 et 1730 est le même homme : la « quatrième noce » s’accorde avec ces actes."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

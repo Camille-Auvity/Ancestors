@@ -1,0 +1,429 @@
+{
+ "titre": "Mariage de Jean Floquet et Jeanne Devenat",
+ "date": "4 juillet 1730",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  120,
+  100,
+  2200,
+  1530
+ ],
+ "resume": "Le quatrième mariage de Jean, avec une veuve de Vigoulant. L’acte commence en bas de la page de gauche et continue en haut de celle de droite.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Congé",
+   "Permission écrite du curé, nécessaire pour se marier hors de sa paroisse."
+  ],
+  [
+   "Du courant",
+   "De ce mois-ci."
+  ],
+  [
+   "Ordonnances royaux",
+   "Les lois du roi sur le mariage."
+  ]
+ ],
+ "source": "Registre paroissial de Préveranges. Photo du registre de la commune, sans cote ni numéro de vue.",
+ "personne": 0,
+ "image": "images/floquet-devenat-1730.jpg",
+ "largeur": 2308,
+ "hauteur": 1731,
+ "numeros": false,
+ "lien": "http://180187.free.fr/1728-1743/1730/234yfq.jpg",
+ "aide": "Entre les deux passages, le vicaire annonce un second couple, puis rature et corrige entre les lignes. Cette partie et les noms des témoins se lisent trop mal pour être recopiés.",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil sept cent trente le quatre juillet",
+   "note": "Le 4 juillet 1730.",
+   "zones": [
+    {
+     "p": [
+      [
+       194,
+       1323
+      ],
+      [
+       598,
+       1349
+      ],
+      [
+       598,
+       1385
+      ],
+      [
+       194,
+       1359
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "jean floquet",
+   "note": "Jean Floquet, de Préveranges. Il a environ 48 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       823,
+       1420
+      ],
+      [
+       995,
+       1439
+      ],
+      [
+       995,
+       1475
+      ],
+      [
+       823,
+       1456
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lav",
+   "type": "parent",
+   "nom": "Sa précédente épouse",
+   "lu": "jeanne la villa",
+   "note": "Jeanne Laville, épousée en 1718.",
+   "zones": [
+    {
+     "p": [
+      [
+       402,
+       1418
+      ],
+      [
+       600,
+       1435
+      ],
+      [
+       600,
+       1471
+      ],
+      [
+       402,
+       1454
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "jeanne devenat",
+   "note": "Jeanne Devenat. C’est d’elle que descend la famille.",
+   "zones": [
+    {
+     "p": [
+      [
+       1429,
+       126
+      ],
+      [
+       1638,
+       124
+      ],
+      [
+       1638,
+       160
+      ],
+      [
+       1429,
+       162
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "che",
+   "type": "parent",
+   "nom": "Son premier mari",
+   "lu": "jean chezault",
+   "note": "Jean Chezault, mort avant 1730.",
+   "zones": [
+    {
+     "p": [
+      [
+       1790,
+       125
+      ],
+      [
+       1985,
+       125
+      ],
+      [
+       1985,
+       161
+      ],
+      [
+       1790,
+       161
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vig",
+   "type": "lieu",
+   "nom": "La paroisse de la mariée",
+   "lu": "vuigoullant",
+   "note": "Vigoulant, dans l’Indre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1321,
+       161
+      ],
+      [
+       1467,
+       158
+      ],
+      [
+       1467,
+       194
+      ],
+      [
+       1321,
+       197
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conge",
+   "type": "lieu",
+   "nom": "Le congé du curé",
+   "lu": "Congé de Mr le curé de vuigoullan en datte du deux du courant",
+   "note": "La permission du curé de Vigoulant, datée du 2 juillet, pour que Jeanne se marie à Préveranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1412,
+       342
+      ],
+      [
+       2162,
+       329
+      ],
+      [
+       2162,
+       365
+      ],
+      [
+       1412,
+       378
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1267,
+       380
+      ],
+      [
+       1405,
+       377
+      ],
+      [
+       1405,
+       413
+      ],
+      [
+       1267,
+       416
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dag",
+   "type": "temoin",
+   "nom": "Une signature",
+   "lu": "Dagoin",
+   "note": "Dagoin, curé, le seul des présents à signer avec le vicaire.",
+   "zones": [
+    {
+     "p": [
+      [
+       1836,
+       568
+      ],
+      [
+       2066,
+       568
+      ],
+      [
+       2066,
+       622
+      ],
+      [
+       1836,
+       622
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rob",
+   "type": "temoin",
+   "nom": "Le vicaire",
+   "lu": "Robert",
+   "note": "Robert, vicaire de Préveranges, qui célèbre le mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       1274,
+       622
+      ],
+      [
+       1486,
+       622
+      ],
+      [
+       1486,
+       684
+      ],
+      [
+       1274,
+       684
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil sept cent trente le quatre juillet"
+   },
+   " aprez les fiancailles et les publications des bans selon les statuts et decrets de ce dioceses et les ordonnances royaux (…)"
+  ],
+  [
+   "d’entre ",
+   {
+    "p": "jean",
+    "t": "jean floquet"
+   },
+   " veuf de deffunte ",
+   {
+    "p": "lav",
+    "t": "jeanne la villa"
+   },
+   " de cette paroisse d’une part"
+  ],
+  [
+   "et entre ",
+   {
+    "p": "dev",
+    "t": "jeanne devenat"
+   },
+   " veuve de ",
+   {
+    "p": "che",
+    "t": "jean chezault"
+   },
+   " de la paroisse de ",
+   {
+    "p": "vig",
+    "t": "vuigoullant"
+   },
+   " d’autre part"
+  ],
+  [
+   "(…) ausquelles publications nul ne s’est opposé et d’ailleurs ne connoissant aucun empeschement canonique ni civil et ayant en main le ",
+   {
+    "p": "conge",
+    "t": "Congé de Mr le curé de vuigoullan en datte du deux du courant"
+   },
+   " (…)"
+  ],
+  [
+   "j’ay vicaire soussigné ay receu lesdittes parties a la benediction nuptialle que je leur ay donné apres avoir pris d’elles leur mutuel consentement en presence de (…)"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "dag",
+   "t": "Dagoin"
+  },
+  ", ",
+  {
+   "p": "rob",
+   "t": "Robert vicaire de preveranges"
+  }
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Jean Floquet, veuf de Jeanne Laville, épouse Jeanne Devenat, veuve de Jean Chezault, de Vigoulant."
+  },
+  {
+   "statut": "Probable",
+   "texte": "C’est le même Jean que le marié de 1707 et de 1718 : chaque acte le dit veuf de l’épouse précédente connue."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean",
+   "vers 1682"
+  ],
+  [
+   "François",
+   "1736"
+  ],
+  [
+   "Michel",
+   "1775"
+  ],
+  [
+   "Jean",
+   "1813"
+  ],
+  [
+   "Pierre",
+   "1841"
+  ],
+  [
+   "Pierre",
+   "1868"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean Floquet à Cam",
+ "ligneeFin": "Ernestine Floquet est l’arrière-grand-mère de Cam."
+}

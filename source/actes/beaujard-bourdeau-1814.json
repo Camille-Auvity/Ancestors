@@ -1,0 +1,816 @@
+{
+ "titre": "Mariage de Gabriel Beaujard et Marie Bourdeau",
+ "date": "31 décembre 1814",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  1500,
+  850,
+  2680,
+  1860
+ ],
+ "resume": "Gabriel se marie le dernier jour de l’année. Sa sœur Marie épouse Clément Chatelin le même jour : son acte est juste avant, sur la même page. La fin de l’acte de Gabriel, avec les témoins, est sur la page suivante, que le dossier de famille n’a pas.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Colon",
+   "Paysan qui cultive la terre d’un autre et partage la récolte avec lui."
+  ],
+  [
+   "Ventôse",
+   "Mois du calendrier républicain, de la mi-février à la mi-mars."
+  ],
+  [
+   "Publications",
+   "Les annonces du mariage, faites devant la porte de la mairie."
+  ]
+ ],
+ "source": "État civil de Nouzerines, mariages de 1814. Archives départementales de la Creuse. Image du dossier de famille, sans cote ni numéro de vue notés.",
+ "personne": 4,
+ "image": "images/beaujard-bourdeau-1814.jpg",
+ "largeur": 2800,
+ "hauteur": 1945,
+ "numeros": true,
+ "lien": "",
+ "aide": "",
+ "passages": [
+  {
+   "id": "gabriel",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "gabriel Baujard",
+   "note": "Gabriel Beaujard. Le maire écrit « Baujard ».",
+   "zones": [
+    {
+     "p": [
+      [
+       2003,
+       1024
+      ],
+      [
+       2280,
+       1022
+      ],
+      [
+       2280,
+       1060
+      ],
+      [
+       2003,
+       1062
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2543,
+       1170
+      ],
+      [
+       2633,
+       1170
+      ],
+      [
+       2633,
+       1208
+      ],
+      [
+       2543,
+       1208
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1537,
+       1218
+      ],
+      [
+       1860,
+       1218
+      ],
+      [
+       1860,
+       1256
+      ],
+      [
+       1537,
+       1256
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "mil huit cent quatorze et le trente un du mois de décembre",
+   "note": "Le 31 décembre 1814, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1607,
+       877
+      ],
+      [
+       2643,
+       869
+      ],
+      [
+       2643,
+       907
+      ],
+      [
+       1607,
+       915
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maire",
+   "type": "temoin",
+   "nom": "Le maire",
+   "lu": "jean pignot maire",
+   "note": "Jean Pignot, maire de Nouzerines.",
+   "zones": [
+    {
+     "p": [
+      [
+       2000,
+       925
+      ],
+      [
+       2260,
+       922
+      ],
+      [
+       2260,
+       960
+      ],
+      [
+       2000,
+       963
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nouz",
+   "type": "lieu",
+   "nom": "La commune",
+   "lu": "Nouzerines",
+   "note": "Nouzerines, dans la Creuse.",
+   "zones": [
+    {
+     "p": [
+      [
+       2013,
+       972
+      ],
+      [
+       2160,
+       972
+      ],
+      [
+       2160,
+       1010
+      ],
+      [
+       2013,
+       1010
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "doute",
+   "nom": "L’âge du marié",
+   "lu": "agés de vingt un ans",
+   "note": "L’acte dit 21 ans, mais Gabriel en a vingt : il est né le 30 juillet 1794.",
+   "zones": [
+    {
+     "p": [
+      [
+       2303,
+       1022
+      ],
+      [
+       2643,
+       1015
+      ],
+      [
+       2643,
+       1053
+      ],
+      [
+       2303,
+       1060
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naiss",
+   "type": "lieu",
+   "nom": "Sa naissance",
+   "lu": "le douze thermidor de l’an deux",
+   "note": "Le 12 thermidor an II, soit le 30 juillet 1794. C’est bien la date de son acte de naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       1540,
+       1072
+      ],
+      [
+       2103,
+       1070
+      ],
+      [
+       2103,
+       1108
+      ],
+      [
+       1540,
+       1110
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père du marié",
+   "lu": "d’étienne Baujard",
+   "note": "Étienne Beaujard, colon au Puits, à Nouzerines.",
+   "zones": [
+    {
+     "p": [
+      [
+       1547,
+       1123
+      ],
+      [
+       1823,
+       1122
+      ],
+      [
+       1823,
+       1160
+      ],
+      [
+       1547,
+       1161
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère du marié",
+   "lu": "Marguerite Dusout",
+   "note": "Marguerite Dussous, écrite ici « Dusout ».",
+   "zones": [
+    {
+     "p": [
+      [
+       1963,
+       1122
+      ],
+      [
+       2267,
+       1119
+      ],
+      [
+       2267,
+       1157
+      ],
+      [
+       1963,
+       1160
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puis",
+   "type": "lieu",
+   "nom": "Où vit la famille",
+   "lu": "au lieux du puis",
+   "note": "Le Puits, un hameau de Nouzerines. La famille a quitté Bussière-Saint-Georges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1543,
+       1169
+      ],
+      [
+       2010,
+       1169
+      ],
+      [
+       2010,
+       1207
+      ],
+      [
+       1543,
+       1207
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Marie Bourdaux",
+   "note": "Marie Bourdeau. Elle meurt le 5 juin 1825.",
+   "zones": [
+    {
+     "p": [
+      [
+       2350,
+       1220
+      ],
+      [
+       2567,
+       1217
+      ],
+      [
+       2567,
+       1255
+      ],
+      [
+       2350,
+       1258
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2203,
+       1468
+      ],
+      [
+       2450,
+       1465
+      ],
+      [
+       2450,
+       1503
+      ],
+      [
+       2203,
+       1506
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nma",
+   "type": "doute",
+   "nom": "La naissance de la mariée",
+   "lu": "né le […] vantose de l’an deux",
+   "note": "Le jour est surchargé et ne se lit pas bien. Ventôse an II va du 19 février au 20 mars 1794.",
+   "zones": [
+    {
+     "p": [
+      [
+       1893,
+       1272
+      ],
+      [
+       2643,
+       1269
+      ],
+      [
+       2643,
+       1307
+      ],
+      [
+       1893,
+       1310
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pma",
+   "type": "parent",
+   "nom": "Le père de la mariée",
+   "lu": "deffunt jean Bourdaux",
+   "note": "Jean Bourdeau, mort à Bussière le 13 ventôse an XI, soit le 4 mars 1803.",
+   "zones": [
+    {
+     "p": [
+      [
+       2003,
+       1322
+      ],
+      [
+       2360,
+       1317
+      ],
+      [
+       2360,
+       1355
+      ],
+      [
+       2003,
+       1360
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2377,
+       1314
+      ],
+      [
+       2653,
+       1314
+      ],
+      [
+       2653,
+       1352
+      ],
+      [
+       2377,
+       1352
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1553,
+       1374
+      ],
+      [
+       2130,
+       1369
+      ],
+      [
+       2130,
+       1407
+      ],
+      [
+       1553,
+       1412
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "type": "parent",
+   "nom": "La mère de la mariée",
+   "lu": "d’antoinette Lacore",
+   "note": "Antoinette Lacore.",
+   "zones": [
+    {
+     "p": [
+      [
+       1550,
+       1412
+      ],
+      [
+       1827,
+       1410
+      ],
+      [
+       1827,
+       1448
+      ],
+      [
+       1550,
+       1450
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bet",
+   "type": "lieu",
+   "nom": "Où vit la mariée",
+   "lu": "au lieux de la Betouliere",
+   "note": "La Bétoulière, à Nouzerines. Son frère Antoine y vit encore en 1822.",
+   "zones": [
+    {
+     "p": [
+      [
+       2325,
+       1414
+      ],
+      [
+       2653,
+       1412
+      ],
+      [
+       2653,
+       1450
+      ],
+      [
+       2325,
+       1452
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an ",
+   {
+    "p": "date",
+    "t": "mil huit cent quatorze et le trente un du mois de décembre"
+   },
+   " a dix"
+  ],
+  [
+   "heures du matin par devant nous ",
+   {
+    "p": "maire",
+    "t": "jean pignot maire"
+   },
+   " fessant les fonctions d’officier"
+  ],
+  [
+   "de l’état civil de la commune de ",
+   {
+    "p": "nouz",
+    "t": "Nouzerines"
+   },
+   " canton de Boussac département"
+  ],
+  [
+   "de la Creuze ; sont comparus ",
+   {
+    "p": "gabriel",
+    "t": "gabriel Baujard"
+   },
+   " ",
+   {
+    "p": "age",
+    "t": "agés de vingt un ans"
+   }
+  ],
+  [
+   "né ",
+   {
+    "p": "naiss",
+    "t": "le douze thermidor de l’an deux"
+   },
+   " de la République francaise fils majeur"
+  ],
+  [
+   {
+    "p": "pere",
+    "t": "d’étienne Baujard"
+   },
+   " et de ",
+   {
+    "p": "mere",
+    "t": "Marguerite Dusout"
+   },
+   " ses perre et merre collon"
+  ],
+  [
+   "demeurant ",
+   {
+    "p": "puis",
+    "t": "au lieux du puis"
+   },
+   " de cette commune de nouzerine ; le dit ",
+   {
+    "p": "gabriel",
+    "t": "gabriel"
+   }
+  ],
+  [
+   {
+    "p": "gabriel",
+    "t": "Baujard"
+   },
+   " Baujard icy présent et consantant ; et ",
+   {
+    "p": "marie",
+    "t": "Marie Bourdaux"
+   },
+   " agé"
+  ],
+  [
+   "de vingt un ans ",
+   {
+    "p": "nma",
+    "t": "né le [… ?] vantose de l’an deux de la République"
+   }
+  ],
+  [
+   "francaise fille majeure de ",
+   {
+    "p": "pma",
+    "t": "déffunt jean Bourdaux décédé en la commune"
+   }
+  ],
+  [
+   {
+    "p": "pma",
+    "t": "de Bussiere le treize ventose de l’an onze"
+   },
+   " de la République francaise et"
+  ],
+  [
+   {
+    "p": "mma",
+    "t": "d’antoinette Lacore"
+   },
+   " ses perre et merre demeurant ",
+   {
+    "p": "bet",
+    "t": "au lieux de la Betouliere"
+   }
+  ],
+  [
+   "de cette commune de nouzerines, et laditte ",
+   {
+    "p": "marie",
+    "t": "Marie Bourdaux"
+   },
+   " icy présente"
+  ],
+  [
+   "et consantantes ; les quel nous ont requis de proceder à la célébrations"
+  ],
+  [
+   "du mariage projetté entre heux et dont les publiquations ont été faite"
+  ],
+  [
+   "devant les principal portes des maison commune de Bussiere et de nouzerines"
+  ],
+  [
+   "les vingt et vingt neuf du dit mois de décembre sans quil nous soit"
+  ],
+  [
+   "parvenus aucune oppositions nis empéchement aux dit mariage ne nous"
+  ],
+  [
+   "ayant été signiffiée et fessant droit a leurs réquisitions après (suite sur la page suivante)"
+  ]
+ ],
+ "signatures": [],
+ "moderne": [
+  {
+   "p": "date",
+   "t": "Le 31 décembre 1814"
+  },
+  ", à dix heures du matin, devant ",
+  {
+   "p": "maire",
+   "t": "Jean Pignot"
+  },
+  ", maire de ",
+  {
+   "p": "nouz",
+   "t": "Nouzerines"
+  },
+  ", ont comparu ",
+  {
+   "p": "gabriel",
+   "t": "Gabriel Beaujard"
+  },
+  ", ",
+  {
+   "p": "age",
+   "t": "21 ans"
+  },
+  ", né ",
+  {
+   "p": "naiss",
+   "t": "le 12 thermidor an II"
+  },
+  ", fils ",
+  {
+   "p": "pere",
+   "t": "d’Étienne Beaujard"
+  },
+  " et de ",
+  {
+   "p": "mere",
+   "t": "Marguerite Dussous"
+  },
+  ", colons ",
+  {
+   "p": "puis",
+   "t": "au Puits"
+  },
+  ", présent et d’accord, et ",
+  {
+   "p": "marie",
+   "t": "Marie Bourdeau"
+  },
+  ", 21 ans, ",
+  {
+   "p": "nma",
+   "t": "née en ventôse an II"
+  },
+  ", fille de ",
+  {
+   "p": "pma",
+   "t": "feu Jean Bourdeau, mort à Bussière le 13 ventôse an XI"
+  },
+  ", et ",
+  {
+   "p": "mma",
+   "t": "d’Antoinette Lacore"
+  },
+  ", demeurant ",
+  {
+   "p": "bet",
+   "t": "à la Bétoulière"
+  },
+  ". Ils ont demandé la célébration de leur mariage, annoncé les 20 et 29 décembre à Bussière et à Nouzerines, sans opposition."
+ ],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Gabriel est le fils d’Étienne Beaujard et de Marguerite Dussous : la date de naissance est la même que dans l’acte de 1794."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Marie est la fille de Jean Bourdeau, mort en 1803, et d’Antoinette Lacore."
+  },
+  {
+   "statut": "Manque",
+   "texte": "La fin de l’acte, avec les témoins."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Cam",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Cam."
+}
