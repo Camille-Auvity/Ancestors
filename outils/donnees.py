@@ -8,12 +8,12 @@ ICI=os.path.dirname(os.path.abspath(__file__));SRC=ICI+'/../source/';sys.path.in
 from histoires import PHOTOS,HISTOIRES
 from actes_personnes import ACTES
 ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
-SANS=lambda t:t.replace('il suit Alphonse avec Raymond (1929), tandis','il suit Alphonse, tandis').replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')      # question sur Maurice Auvity : sans Raymond, qui n'est pas publié
+SANS=lambda t:t.replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
-HORS=('raymondav',)      # frère de Maurice Auvity : Camille n'a demandé que Robert, Georges et Maurice (24/12/2026) ; Alphonse et Léonie suivent, comme parents de Maurice
+HORS=()      # personnes de l'Excel à ne pas publier
 for k in HORS:P.pop(k)
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
@@ -39,7 +39,8 @@ def cap(s):
     return re.sub(r"[A-ZÉÈÀÂÊÎÔÛÇÄËÏÖÜ'’-]{3,}",lambda m:f(m[0]),s)
 TYP=lambda s:re.sub(r"(\w)'(\w)",r'\1’\2',s).replace("'","’")
 # --- textes adressés à Camille, à réécrire pour la famille
-NOTE={'robertav':'À l’état civil : Pierre Robert. En 1926, 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec Camille Roger.',
+NOTE={'raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec son frère Maurice.',
+'robertav':'À l’état civil : Pierre Robert. En 1926, 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec Camille Roger.',
 'georgesav':'En 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères.',
 'mauriceav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, dans la même maison que Camille Roger.',
 'alphonse':'Peut-être le même homme qu’Alphonse Auvity, né le 13 janvier 1901 à Saint-Saturnin et marié à Léonie Floquet. Ce n’est pas encore prouvé.','alphonseav':'Victor Auvity, son beau-frère, avait un frère appelé Alphonse, né vers 1900 à Saint-Saturnin. C’est peut-être le même homme. Son acte de naissance le dira.','leonief':'Sœur d’Ernestine Floquet. Les deux sœurs ont épousé deux Auvity, Victor et Alphonse.',
@@ -50,7 +51,8 @@ NOTE={'robertav':'À l’état civil : Pierre Robert. En 1926, 1931 et 1936, il 
 'camille':'','elisev':'Née au lieu-dit de la Gare.','maurice':'','georgetted':'','lucied':'Tenait le restaurant Cabanel, devant la mairie de Portes-lès-Valence.',
 'furet':'L’année de naissance donnée par son acte de mariage ne correspond pas à son âge.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
 'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.'}
-PQ={'robertav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
+PQ={'raymondav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Cousin germain de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
+'robertav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'georgesav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'mauriceav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Cousin germain de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'camille':'Livret de famille.','suzannev':'Sœur d’Auguste, de Paul et de Marius, selon la famille. L’acte n’a pas encore été lu.','yvonne':'Acte de naissance et livret de famille.','justin':'Acte de naissance, avec mention du décès.',
@@ -119,7 +121,7 @@ def rel2(k):
     for q in(p['pere'],p['mere']):
         if q:return ('Fille' if F(k) else 'Fils')+f' {de(prenom(q))}'+(f' {nomf(q)}' if q not in VIV else '')
     return 'Famille Hardy, par alliance' if p['fam']=='Hardy' else 'Lien exact inconnu'
-rel2_=lambda k:{'robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
+rel2_=lambda k:{'robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','raymondav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
 nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1]).replace("Aujourd'Hui",'Aujourd’hui').replace("D'Allonville",'d’Allonville')
 def aff(k):
     if k in VIV:return prenom(k)
