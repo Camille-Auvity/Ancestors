@@ -9,7 +9,7 @@ michel-1775:michelf75 francoisf savignat
 floquet-chaumillat-1802:michelf75 chaumillat
 jean-1813:jeanf13 michelf75 chaumillat
 floquet-furet-1840:jeanf13 furet jeanfu brody
-floquet-pierre-1841:pierref41 jeanf13 furet
+floquet-pierre-1841:pierref41 jeanf13 furet nicolasf
 floquet-dumery-1868:pierref41 dumery jdumery trompat
 floquet-pierre-1868:pierref68 pierref41 dumery
 floquet-geoffroy-1890:pierref68 zelie etgeoffroy berthomier
@@ -23,10 +23,10 @@ beaujard-butte-1753:rene butte etienneb30
 beaujard-dussous-1776:etienneb dussous jdussous rapin
 gabriel-1794:gabrielb etienneb dussous
 rene-1800:rene
-beaujard-bourdeau-1814:gabrielb bourdeau jbourdeau lacore
+beaujard-bourdeau-1814:gabrielb bourdeau jbourdeau lacore marieb99
 etienne-1816:etienneb etienneb82
 antoine-1822:antoineb gabrielb bourdeau
-beaujard-ladet-1850:antoineb ladet bladet bord
+beaujard-ladet-1850:antoineb ladet bladet bord etienneb33
 silvain-1854:silvainb antoineb ladet
 beaujard-cholin-1876:silvainb cholin pcholin desbordesp
 jacques-1877:jacquesb silvainb cholin
@@ -43,7 +43,7 @@ pierre-rapinat-1838:pierrer86
 rapinat-megret-1848:silvestre megret smegret lauzanne
 jean-rapinat-1854:jeanr silvestre megret
 rapinat-guillot-1878:jeanr guillot pguillot mazurier
-yvonne-1906:yvonne jeanr guillot
+yvonne-1906:yvonne jeanr guillot celiner
 auvity-joanny-1734:pierrea joanny gilberta72 meardon
 gilbert-auvity-1736:gilberta72
 auvity-perrot-1744:pierrea perrot
@@ -82,7 +82,7 @@ esprite-berbiguier-1817:berbiguier jacquesv
 jacques-vellein-1823:jacquesv
 vellein-saumade-1823:esprit esaumade jsaumade rouvier
 antoine-roch-velay-1827:roch esprit esaumade
-antoine-vellein-1860:antoinev
+antoine-vellein-1860:antoinev coste
 esprit-vellein-1860:esprit
 velay-buisson-1864:roch rosalie cbuisson ssaumade
 jules-velay-1869:jules roch rosalie
@@ -97,20 +97,20 @@ joseph-lepreux-1856:josephl firmin zoe protais
 lepreux-crouzet-1882:josephl crouzet lcrouzet kunglas
 louis-lepreux-1884:louisl josephl crouzet
 firmin-lepreux-1899:firmin
-recensement-lepreux-1921:louisl lhermitte
+recensement-lepreux-1921:louisl lhermitte germainel
 jean-baptiste-desjardins-1739:jb1739 jfdesj mmneve
 desjardins-avet-1762:jb1739 avet jfdesj mmneve
 albert-desjardins-1764:albert jb1739 avet
 desjardins-francois-1787:albert francoisej ambroise dupas
-desjardins-neve-1812:jb1792 neve mneve barbotin
+desjardins-neve-1812:jb1792 neve mneve barbotin jacquesalb
 jean-baptiste-desjardins-1813:jb1813 jb1792 neve
 theophile-desjardins-1844:theophile jb1813 caplier
-albert-desjardins-1845:albert
+albert-desjardins-1845:albert jacquesalb
 jean-baptiste-desjardins-1868:jb1792 louisd
-desjardins-leblanc-1871:theophile leblanc vleblanc simon armand
+desjardins-leblanc-1871:theophile leblanc vleblanc simon armand pierrejd
 georges-desjardins-1886:georges theophile leblanc
-jean-baptiste-desjardins-1890:jb1813
-desjardins-telle-1909:georges telle mltelle marcellet
+jean-baptiste-desjardins-1890:jb1813 pierrejd alfredd
+desjardins-telle-1909:georges telle mltelle marcellet laured
 yvette-desjardins-1923:yvette georges telle
 dagois-rupon-1839:jdagois rupon cdagois cduplaix mrupon mretat
 marie-rupon-1873:rupon mrupon mretat jdagois

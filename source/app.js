@@ -57,7 +57,7 @@ const feuille=Object.fromEntries((FEUILLES||[]).map(f=>[f.id,f]));
 const carteActe=id=>{const a=acte[id];return`<a href="#acte-${id}"><span class="im"><img src="images/noms/${id}.jpg" alt="" loading="lazy"></span><b>${esc(a.titre)}</b><small>${esc([a.date,a.lieu].filter(Boolean).join(', '))}</small>${a.re?`<p>${esc(a.re)}</p>`:''}<span class="lien">Lire mot à mot</span></a>`};
 const vigFeuille=f=>`<a href="#actes-${f.id}" data-photo="${f.id}"><span class="im${f.n?'':' vide'}">${f.n?`<img src="images/feuilles/${f.id}-m.jpg" alt="" loading="lazy">`:`<span>${esc(f.l||f.t)}</span>`}</span><b>${esc(f.t)}</b><small>${esc([f.d,f.l].filter(Boolean).join(', '))}</small></a>`;
 const figFeuille=f=>`<a class="lire papier" href="#actes-${f.id}" data-photo="${f.id}">${f.n?`<img src="images/feuilles/${f.id}-m.jpg" alt="" loading="lazy">`:''}<span><b>${esc(f.t)}</b>${esc([f.d,f.l].filter(Boolean).join(', ')||'La page entière')}</span></a>`;
-const parAnnee=l=>[...l].sort((a,b)=>!a.n-!b.n||(a.a||9999)-(b.a||9999));
+const parAnnee=l=>[...l].sort((a,b)=>!a.n-!b.n||(a.g==='Table')-(b.g==='Table')||(a.a||9999)-(b.a||9999));
 const lesFeuilles=(l,t)=>l.length?`<h2>${t}</h2><p class="intro">Les pages telles qu’elles sont, pas encore recopiées mot à mot.</p><div class="vig">${parAnnee(l).map(vigFeuille).join('')}</div>`:'';
 const vigPhoto=id=>{const f=photo[id];return`<a href="#photos-${id}" data-photo="${id}"><span class="im"><img src="images/photos/${id}-m.jpg" alt="" loading="lazy"></span><b>${esc(f.t)}</b><small>${esc(f.d)}</small></a>`};
 const vigDoc=d=>`<a href="#document-${d.id}"><span class="im"><img src="documents/${d.id}-v.jpg" alt="" loading="lazy"></span><b>${esc(d.t)}</b><small>${esc(d.d)}</small></a>`;

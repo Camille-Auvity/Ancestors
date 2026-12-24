@@ -27,14 +27,14 @@ recensement-1926-chateau-thierry-barry-marcelle-desjardins|Recensement|Recenseme
 naissance-enfant-jean-baptiste-hardy|Naissance|Naissance de Julie Georgina Hardy|6 février 1857|La Chapelle-sur-Chézy (Aisne)|julieg|||||1
 naissance-enfant-jean-baptiste-hardy2|Naissance|Naissance d’un enfant de Jean-Baptiste Hardy|||jbh bourgogne|||||1
 deces-fils-emile-ernest-hardy|Décès|Décès de Roger Henri Hardi|29 février 1916|Saulchery (Aisne)|rogerh|||||1
-mariage-hardy-bourniche|Mariage|Mariage d’Émile Ernest Hardy et de Marie Zélia Bourniche|27 décembre 1890|Saulchery (Aisne)|emileh bourniche|||||1
+mariage-hardy-bourniche|Mariage|Mariage d’Émile Ernest Hardy et de Marie Zélia Bourniche|27 décembre 1890|Saulchery (Aisne)|emileh bourniche lbourniche legrand sosthene|||||1
 naissance-fille-emile-ernest-hardy|Naissance|Naissance d’Alice Yvonne Hardi|2 décembre 1896|Charly-sur-Marne (Aisne)|alicey|||||1
 naissance-fille2-emile-ernest-hardy|Naissance|Naissance de Rosa Henriette Hardi|6 mars 1899|Charly-sur-Marne (Aisne)|rosah|||||1
 naissance-hardy-i-ernest|Naissance|Naissance d’Émile Ernest Hardy|14 avril 1864|Blesmes (Aisne)|emileh|||||1
 table-decenale-deces-emile-hardi|Table|Table des décès : Émile Hardy|1921||emileh|L’acte lui-même n’est pas dans nos papiers.||||1
 mariage-hardy-michiel|Mariage|Mariage d’Henri Louis Hardy et d’Ernestine Julia Michiel|14 mars 1917|Saulchery (Aisne)|henrih michiel|||||2
 naissance-henri-hardy|Naissance|Naissance d’Henri Louis Hardy|9 juillet 1893|Charly-sur-Marne (Aisne)|henrih|||||2
-naissance-michiel-ernestine|Naissance|Naissance d’Ernestine Julia Michiel|8 janvier 1891|Saint-Cyr-sur-Morin (Seine-et-Marne)|michiel|||||1
+naissance-michiel-ernestine|Naissance|Naissance d’Ernestine Julia Michiel|8 janvier 1891|Saint-Cyr-sur-Morin (Seine-et-Marne)|michiel pmichiel crapart|||||1
 table-decenale-deces-henri-hardy|Table|Table des décès : Henri Hardy|1929||henrih|L’acte lui-même n’est pas dans nos papiers.||||1
 naissance-andre-hardy|Naissance|Naissance d’André Henri Hardy|4 janvier 1920|Château-Thierry (Aisne)|hardya|||||1
 recensement-1926-chateau-thierry-henri-ernestine-andre-hardy|Recensement|Recensement de Château-Thierry|1926|Château-Thierry|henrih michiel hardya|Henri, Ernestine et leur fils André, au 27, Village Saint-Martin.|Château-Thierry, recensement de 1926, E-dépôt 534, 1F22|230|https://archives.aisne.fr/ark:/63271/2311541.2615014/daogrp/0/230|1
@@ -42,13 +42,13 @@ recensement-1931-chateau-thierry-ernestine-andre-hardy|Recensement|Recensement d
 recensement-pop-hardy-1906|Recensement|Recensement de la famille Hardy|1906||emileh bourniche henrih alicey rosah andreh05|Émile, sa femme et leurs enfants.||||1
 registre-matricule-hardy-louis|Armée|Fiche militaire d’Henri Louis Hardy|||henrih|||||1
 bapteme-jean-antoine-hardy-1747-09-18-pavant|Naissance|Baptême de Jean Antoine Hardy|18 septembre 1747|Pavant (Aisne)|jeananth||Pavant, 1692-1779|86|https://archives.aisne.fr/ark:/63271/vtaefccf36f0344ab7a/daogrp/0/86|1
-mariage-hardy-mauclere-1773-01-11-nogent-l-artaud|Mariage|Mariage de Jean Antoine Hardy et de Marie Catherine Mauclère|11 janvier 1773|Nogent-l’Artaud (Aisne)|jeananth mauclere||Nogent-l’Artaud, 1759-1773|265|https://archives.aisne.fr/ark:/63271/1792875.1862593/daogrp/0/265|2
-mariage-hardy-garnier-1812-09-30-nogent-l-artaud|Mariage|Mariage de Louis Germain Hardy et de Victoire Léocade Garnier|30 septembre 1812|Nogent-l’Artaud (Aisne)|louisgerm garnier||Nogent-l’Artaud, 5Mi1040|196|https://archives.aisne.fr/ark:/63271/vta20317fc0f614d9e7/daogrp/0/196|2
+mariage-hardy-mauclere-1773-01-11-nogent-l-artaud|Mariage|Mariage de Jean Antoine Hardy et de Marie Catherine Mauclère|11 janvier 1773|Nogent-l’Artaud (Aisne)|jeananth mauclere louismaucl guerin||Nogent-l’Artaud, 1759-1773|265|https://archives.aisne.fr/ark:/63271/1792875.1862593/daogrp/0/265|2
+mariage-hardy-garnier-1812-09-30-nogent-l-artaud|Mariage|Mariage de Louis Germain Hardy et de Victoire Léocade Garnier|30 septembre 1812|Nogent-l’Artaud (Aisne)|louisgerm garnier antgarnier bedel claudeanth||Nogent-l’Artaud, 5Mi1040|196|https://archives.aisne.fr/ark:/63271/vta20317fc0f614d9e7/daogrp/0/196|2
 deces-louis-germain-gabriel-hardy-1846-08-07-la-chapelle-sur|Décès|Décès de Louis Germain Gabriel Hardy|7 août 1846|Château-Thierry (Aisne)|lggh||La Chapelle-sur-Chézy, 5Mi1020|156|https://archives.aisne.fr/ark:/63271/vtae8d2e59c73f174dd/daogrp/0/156|1
 mariage-victoire-eleonore-hardy-bourgeois-1846-10-14-la-chap|Mariage|Mariage de François Gustave Bourgeois et de Victoire Éléonore Hardy|14 octobre 1846|La Chapelle-sur-Chézy (Aisne)|bourgeoisf victoireh||La Chapelle-sur-Chézy, 5Mi1020|157|https://archives.aisne.fr/ark:/63271/vtae8d2e59c73f174dd/daogrp/0/157|1
 fiche-croix-rouge-henri-hardy-index|Armée|Croix-Rouge : fiche d’Henri Hardy|1917 et 1918||henrih|La Croix-Rouge cherchait les disparus. Cette fiche renvoie aux listes de prisonniers où il figure.|Croix-Rouge, fiche d’index||https://grandeguerre.icrc.org/fr/File/Details/4441993/6/2/|1
 journal-248e-ri-1917-10-29|Armée|Journal du 248e régiment|29 octobre 1917||henrih|Le jour où Henri est porté disparu, à Verdun.|SHD, 26 N 727/10|63|https://www.memoiredeshommes.defense.gouv.fr/_recherche-images/show/45819/image/23129/62?size=full|2
-mariage-hardy-mangon-1745-01-12-pavant|Mariage|Mariage de Pierre Antoine Hardy et de Marie Françoise Mangon|12 janvier 1745|Pavant (Aisne)|pierreanth mangon||Pavant, 1692-1779|74|https://archives.aisne.fr/ark:/63271/vtaefccf36f0344ab7a/daogrp/0/74|2
+mariage-hardy-mangon-1745-01-12-pavant|Mariage|Mariage de Pierre Antoine Hardy et de Marie Françoise Mangon|12 janvier 1745|Pavant (Aisne)|pierreanth mangon jacquesmang pierreh valle||Pavant, 1692-1779|74|https://archives.aisne.fr/ark:/63271/vtaefccf36f0344ab7a/daogrp/0/74|2
 sepulture-antoine-jacques-hardy-1746-10-01-pavant|Décès|Enterrement d’Antoine Jacques Hardy|1er octobre 1746|Pavant (Aisne)|antjacqh||Pavant, 1692-1779|82|https://archives.aisne.fr/ark:/63271/vtaefccf36f0344ab7a/daogrp/0/82|1
 registre-matricule-edmond-lepreux-frere-joseph|Armée|Fiche militaire d’Edmond Joseph Ernest Lepreux|||edmondl|||||1
 registre-matricule-louis-lepreux|Armée|Fiche militaire de Louis Théodore Lepreux|||louisl|||||1
@@ -191,4 +191,63 @@ naissance-genevieve-solem-1744|Naissance|Baptême de Geneviève Solem|11 mai 174
 naissance-marie-louise-thibauville-1825|Naissance|Naissance de Marie Louise Franceline Thibauville|11 septembre 1825|Ham (Somme)|mlthib||Ham, naissances 1821-1831|79|https://archives.somme.fr/ark:/58483/zqftxdb1570g/2f772b11-59af-4c05-bd4b-e48de995e9cc|0
 naissance-pierre-francois-telle-1781|Naissance|Baptême de Pierre François Telle|29 juin 1781|Fins (Somme)|pftelle0||Fins, 1700-1782|492|https://archives.somme.fr/ark:/58483/bqrjkt34gpwc/29618ebf-7287-459e-9740-bdca542e949e|0
 naissance-pierre-francois-telle-1823|Naissance|Naissance de Pierre François Telle|6 juillet 1823|Fins (Somme)|pftelle||Fins, 1823-1852|3|https://archives.somme.fr/ark:/58483/nvtm6f2sgzx9/e203ca90-2f00-4e2b-9ecf-4178c219fe5a|0
+tabledecenale-mariage-desjardins-neve|Table|Table des mariages : Jean-Baptiste Desjardins et Albertine Nève|30 décembre 1812|Hordain (Nord)|jb1792 neve|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-jean-baptiste1-deces|Table|Table des décès : Jean-Baptiste Desjardins|19 septembre 1890|Hordain (Nord)|jb1813|La liste de la commune, avec la date de l’acte.||||1
+tabledecenale-naissance-desjardins-jeanbaptiste1813|Table|Table des naissances : Jean-Baptiste Desjardins|24 novembre 1813|Hordain (Nord)|jb1813|La liste de la commune, avec la date de l’acte.||||1
+tabledecenale-mariage-desjardins-leblanc|Table|Table des mariages : Théophile Desjardins et Marie Adolphine Leblanc|10 juillet 1871|Hordain (Nord)|theophile leblanc|La liste des mariages de la commune, avec la date de l’acte.||||1
+tabledecenale-theophile-desjardins-naissance|Table|Table des naissances : Théophile Desjardins|5 mars 1844|Hordain (Nord)|theophile|La liste de la commune, avec la date de l’acte.||||1
+tabledecenale-mariage-desjardins-telle|Table|Table des mariages : Georges Desjardins et Marie Philomène Telle|3 novembre 1909|Celles-sur-Aisne (Aisne)|georges telle|La liste des mariages de la commune, avec la date de l’acte.||||1
+tabledecenale-naissance-george-desjardins|Table|Table des naissances : Georges Desjardins|15 avril 1886|Celles-sur-Aisne (Aisne)|georges|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-hardy-bourniche|Table|Table des mariages : Émile Hardy et Marie Zélia Bourniche|27 décembre 1890|Saulchery (Aisne)|emileh bourniche|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-esnest-hardy|Table|Table des naissances : Émile Hardy|14 avril 1864|Blesmes (Aisne)|emileh|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-henri-hardy|Table|Table des mariages : Henri Louis Hardy et Ernestine Michiel|14 mars 1917|Saulchery (Aisne)|henrih michiel|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-henri-louis-hardy-hardi|Table|Table des naissances : Henri Louis Hardy|9 juillet 1893|Charly-sur-Marne (Aisne)|henrih|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-deces-michel-lepreux|Table|Table des décès : Michel Lepreux|9 juillet 1849|Germigny-sous-Coulombs (Seine-et-Marne)|michell|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-deces-firmin-lepreux|Table|Table des décès : Firmin Lepreux|26 août 1899|Lucy-le-Bocage (Aisne)|firmin|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-lepreux-francoise-zoe-felicite-mariage|Table|Table des mariages : Firmin Lepreux et Zoé Lepreux|30 décembre 1852|Lucy-le-Bocage (Aisne)|firmin zoe|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-firmin-lepreux-dhaisy|Table|Table des naissances : Firmin Lepreux|6 mars 1830|Dhuisy (Seine-et-Marne)|firmin|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-joseph-lepreux-lucylebocage|Table|Table des naissances : Joseph Lepreux|28 décembre 1856|Lucy-le-Bocage (Aisne)|josephl|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-lepreux-joseph|Table|Table des mariages : Joseph Lepreux et Delphine Crouzet|21 janvier 1882|Lucy-le-Bocage (Aisne)|josephl crouzet|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-louis-lepreux-naissance-lucy-le-bocage|Table|Table des naissances : Louis Lepreux|25 avril 1884|Lucy-le-Bocage (Aisne)|louisl|La liste de la commune, avec la date de l’acte.||||1
+tabledecenale-lepreux-lhermite|Table|Table des mariages et des décès : Lepreux et Lhermitte|20 janvier 1908||louisl lhermitte renelouisl|Elle donne la date du mariage de Louis et Angèle. L’acte lui-même est demandé.||||1
+table-decenale-deces-jacques-velay-vellein|Table|Table des décès : Jacques Vellein|12 novembre 1823|Orange (Vaucluse)|jacquesv|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-antoine-velay-naissance-vellein|Table|Table des naissances : Antoine Jacques Vellein|1er juin 1780|Orange (Vaucluse)|antoinev|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-deces-antoine-velay-vellein|Table|Table des décès : Antoine Jacques Vellein et Esprit Velay|1860|Orange (Vaucluse)|antoinev esprit|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-antoine-velay-vellein-gazet|Table|Table des mariages : Antoine Jacques Vellein et Anne Gazet|31 décembre 1797|Orange (Vaucluse)|antoinev gazet|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-velay-saumade-vellein|Table|Table des mariages : Esprit Velay et Elisabeth Saumade|19 novembre 1823|Orange (Vaucluse)|esprit esaumade|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-esprit-velay-vellein|Table|Table des naissances : Esprit Velay|18 avril 1801|Orange (Vaucluse)|esprit|La liste de la commune, avec la date de l’acte.||||1
+naissance-antoine-velay-orange-detail|Naissance|Naissance d’Antoine Roch Velay, vue de près|16 août 1827|Orange (Vaucluse)|roch|La même page de registre, photographiée de plus près.||||1
+table-decenale-deces-antoine-roch-velay|Table|Table des décès : Antoine Roch Velay|8 mai 1888|Orange (Vaucluse)|roch|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-antoine-velay-orange|Table|Table des naissances : Antoine Roch Velay|16 août 1827|Orange (Vaucluse)|roch|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-jules-velay-orange|Table|Table des naissances : Jules Velay|4 mai 1869|Orange (Vaucluse)|jules|La liste de la commune, avec la date de l’acte.||||1
+table-publications-velay-pourchy-1896|Table|Table des annonces : Velay et Pourchy|1896||jules pourchy|La liste des mariages annoncés cette année-là.||||1
+tabledecenale-deces-andre-volle-1893|Table|Table des décès : André Volle|10 juin 1893|Mézilhac (Ardèche)|andrev08|La liste de la commune, avec la date de l’acte.||||1
+tabledecenale-andrevolle-naissance|Table|Table des naissances : André Volle|16 août 1848|Mézilhac (Ardèche)|andrev48|La liste de la commune, avec la date de l’acte.||||1
+tabledecenale-mariage-andre-volle-1873|Table|Table des mariages : André Volle et Marie Henriette Beydon|10 février 1873|Mézilhac (Ardèche)|andrev48 beydon|La liste des mariages de la commune, avec la date de l’acte.||||1
+tabledecenale-volle-marius-ernest-naissance|Table|Table des naissances : Marius Volle|26 août 1875|Mézilhac (Ardèche)|marius|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-deces-auvitit-denis|Table|Table des décès : Denis Auvity|24 décembre 1837|Saint-Palais (Allier)|denis|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-deces-gabriel-auvity|Table|Table des décès : Gabriel Auvity|4 mars 1895|Préveranges (Cher)|gabriela|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-gabriel-auvity|Table|Table des naissances : Gabriel Auvity|11 novembre 1827|Préveranges (Cher)|gabriela|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-auvity-dagois|Table|Table des mariages : Louis Auvity et Catherine Dagois|8 novembre 1881|Préveranges (Cher)|louisa dagois|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-louis-auvity|Table|Table des naissances : Louis Auvity|17 janvier 1857|Préveranges (Cher)|louisa|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-beaujard-etienne|Table|Table des décès : Étienne Beaujard|16 mai 1816|Nouzerines (Creuse)|etienneb|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-beaujard-bourdeau|Table|Table des mariages : Gabriel Beaujard et Marie Bourdeau|31 décembre 1814|Nouzerines (Creuse)|gabrielb bourdeau marieb99|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-deces-gabriel-beaujard|Table|Table des décès : Gabriel Beaujard|9 juillet 1878|Nouzerines (Creuse)|gabrielb|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-beaujard-ladet|Table|Table des mariages : Antoine Beaujard et Jeanne Ladet|25 juin 1850|Nouzerines (Creuse)|antoineb ladet|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-antoine-beaujard|Table|Table des naissances : Antoine Beaujard|24 avril 1822|Nouzerines (Creuse)|antoineb|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-cholin-beaujard|Table|Table des mariages : Silvain Beaujard et Anne Cholin|28 février 1876|Nouzerines (Creuse)|silvainb cholin|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-silvain-beaujard|Table|Table des naissances : Silvain Beaujard|13 août 1854|Tercillat (Creuse)|silvainb|La liste de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-beaujard-jannot|Table|Table des mariages : Jacques Beaujard et Marie Honorine Jannot|23 décembre 1899|Nouzerines (Creuse)|jacquesb jannot|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-mariage-floquet-dumery|Table|Table des mariages : Pierre Floquet et Madeleine Dumery|10 août 1868|Préveranges (Cher)|pierref41 dumery|La liste des mariages de la commune, avec la date de l’acte.||||1
+table-decenale-naissance-pierre-floquet|Table|Table des naissances : Pierre Floquet|27 août 1868|Préveranges (Cher)|pierref68|La liste de la commune, avec la date de l’acte.||||1
+tabledecenale-naissance-floquet-ernestine|Table|Table des naissances : Ernestine Floquet|22 septembre 1900|La Cellette (Creuse)|ernestine|La liste de la commune, avec la date de l’acte.||||1
+table-naissances-auvity-preveranges-1863-1872|Table|Table des naissances : les Auvity de Préveranges|1863 à 1872|Préveranges (Cher)|gabriela|Dix-sept Auvity naissent à Préveranges en dix ans. On ne sait pas encore lesquels sont de notre branche.|Préveranges, 3E 20922|2||1
+naissance-marie-beaujard-1696|Naissance|Baptême de Marie, fille de Gabriel Beaujard|21 décembre 1696|Bussière-Saint-Georges (Creuse)|gabrielboiat martin|Son oncle Martin est le parrain.|Bussière-Saint-Georges, 35Edépôt/GG2 (1675-1702)|||1
+naissance-simon-beaujard-1699|Naissance|Baptême de Simon, fils de Gabriel Beaujard|28 janvier 1699|Bussière-Saint-Georges (Creuse)|gabrielboiat||Bussière-Saint-Georges, 35Edépôt/GG2 (1675-1702)|||1
+naissance-jean-beaujard-1738-fils-etienne|Naissance|Baptême de Jean, fils d’Étienne Beaujard|15 janvier 1738|Bussière-Saint-Georges (Creuse)|etienneb10 jeanb anneb|Son père est tisserand. Le parrain est Jean Beaujard, laboureur, et la marraine Anne Beaujard, tous deux de La Brosse.|Bussière-Saint-Georges, 35Edépôt/GG3|||1
+naissance-jean-beaujard-1738-frere-rene|Naissance|Baptême de Jean Beaujard|11 novembre 1738|Bussière-Saint-Georges (Creuse)|jeanb38 jeanb merot|Le petit frère de René. Sa mère, Françoise Merot, est enterrée quinze jours plus tard.|Bussière-Saint-Georges, 35Edépôt/GG3|||1
+deces-jean-beaujard-1738-frere-rene|Décès|Enterrement de Jean Beaujard, 2 mois|30 décembre 1738|Bussière-Saint-Georges (Creuse)|jeanb38 jeanb merot|L’acte le dit fils de Jean et de « défunte Françoise Merot ».|Bussière-Saint-Georges, 35Edépôt/GG3|||1
+bulletin-naissance-antoine-rapinat|Naissance|Bulletin de naissance d’Antoine Rapinat|10 octobre 1893|Saint-Dizier-les-Domaines (Creuse)|antoiner jeanr guillot|Copie faite par la mairie en 1961 pour sa Légion d’honneur. Elle nomme ses parents, Jean Rapinat, maçon, et Anne Guillot.|Base Léonore, 19800035/1217/40550||https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/313487|1
+certificat-deces-antoine-rapinat|Décès|Certificat de décès d’Antoine Rapinat|1974||antoiner|Le Trésor prévient la Légion d’honneur, pour arrêter son traitement.|Base Léonore, 19800035/1217/40550||https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/313487|1
+dossier-legion-honneur-antoine-rapinat-autres-pages|Armée|Légion d’honneur d’Antoine Rapinat : le reste du dossier|1961 à 1974||antoiner|La couverture et le carnet de paiement. Il touche 10, puis 20 francs par an.|Base Léonore, 19800035/1217/40550||https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/313487|7
 '''.strip().split('\n')]
