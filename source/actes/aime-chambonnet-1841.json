@@ -1,0 +1,593 @@
+{
+ "titre": "Mariage de Jean Pierre Aimé et Jeanne Chambonnet",
+ "date": "22 février 1841",
+ "lieu": "Saint-Genest-Lachamp (Ardèche)",
+ "cadre": [
+  40,
+  60,
+  1330,
+  1800
+ ],
+ "resume": "Les deux familles habitent le même hameau, Magnanoux, dans la montagne. Jean Pierre y épouse sa voisine. Ce sont les arrière-grands-parents d’Élise Volle.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Ménagère",
+   "Elle s’occupe de la maison et de la ferme."
+  ],
+  [
+   "Illettré",
+   "Qui ne sait ni lire ni écrire."
+  ],
+  [
+   "Mineure",
+   "Avant 21 ans, une femme ne pouvait pas se marier sans accord."
+  ]
+ ],
+ "source": "Archives départementales de l’Ardèche, Saint-Genest-Lachamp, NC 16983, vues 3 et 4, acte 2. Deux pages assemblées.",
+ "personne": -1,
+ "image": "images/aime-chambonnet-1841.jpg",
+ "largeur": 2932,
+ "hauteur": 2059,
+ "numeros": false,
+ "lien": "https://archives.ardeche.fr/ark:/39673/vtaf57912ad4f477248/daogrp/0/3",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent quarante un le vingt-deux du mois de février",
+   "note": "À huit heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       345,
+       500
+      ],
+      [
+       1150,
+       505
+      ],
+      [
+       1150,
+       547
+      ],
+      [
+       345,
+       542
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       309,
+       540
+      ],
+      [
+       631,
+       540
+      ],
+      [
+       631,
+       582
+      ],
+      [
+       309,
+       582
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanp",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Aimé jean-pierre",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       367,
+       755
+      ],
+      [
+       770,
+       755
+      ],
+      [
+       770,
+       797
+      ],
+      [
+       367,
+       797
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "epoux",
+   "nom": "Son âge",
+   "lu": "vingt-neuf ans",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       345,
+       786
+      ],
+      [
+       600,
+       786
+      ],
+      [
+       600,
+       828
+      ],
+      [
+       345,
+       828
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gluiras",
+   "type": "lieu",
+   "nom": "Où il est né",
+   "lu": "de la commune de Gluiras",
+   "note": "Un village voisin.",
+   "zones": [
+    {
+     "p": [
+      [
+       309,
+       829
+      ],
+      [
+       739,
+       829
+      ],
+      [
+       739,
+       871
+      ],
+      [
+       309,
+       871
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magnanoux",
+   "type": "lieu",
+   "nom": "Le hameau du marié",
+   "lu": "magnanoux de St geneyst",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       761,
+       829
+      ],
+      [
+       1325,
+       840
+      ],
+      [
+       1325,
+       882
+      ],
+      [
+       761,
+       871
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "autre jean pierre (…) jeanne Berthiaud",
+   "note": "Le père s’appelle aussi Jean Pierre, d’où « autre ».",
+   "zones": [
+    {
+     "p": [
+      [
+       573,
+       873
+      ],
+      [
+       922,
+       879
+      ],
+      [
+       922,
+       921
+      ],
+      [
+       573,
+       915
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       403,
+       957
+      ],
+      [
+       739,
+       961
+      ],
+      [
+       739,
+       1003
+      ],
+      [
+       403,
+       999
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "jeanne Chambonnet",
+   "note": "Elle a 20 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       385,
+       1351
+      ],
+      [
+       850,
+       1351
+      ],
+      [
+       850,
+       1393
+      ],
+      [
+       385,
+       1393
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pjeanne",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "jean pierre Chambonnet (…) Suzanne Collange",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       609,
+       1478
+      ],
+      [
+       810,
+       1478
+      ],
+      [
+       810,
+       1520
+      ],
+      [
+       609,
+       1520
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       882,
+       1491
+      ],
+      [
+       1097,
+       1491
+      ],
+      [
+       1097,
+       1533
+      ],
+      [
+       882,
+       1533
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       376,
+       1563
+      ],
+      [
+       698,
+       1565
+      ],
+      [
+       698,
+       1607
+      ],
+      [
+       376,
+       1605
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "memes",
+   "type": "lieu",
+   "nom": "Le même hameau",
+   "lu": "dit magnanoux",
+   "note": "Les quatre parents habitent à Magnanoux.",
+   "zones": [
+    {
+     "p": [
+      [
+       913,
+       1521
+      ],
+      [
+       1182,
+       1534
+      ],
+      [
+       1182,
+       1576
+      ],
+      [
+       913,
+       1563
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unis",
+   "type": "lieu",
+   "nom": "Le oui",
+   "lu": "Aimé Jean pierre Dit Testier et jeanne Chambonnet sont unis en mariage",
+   "note": "« Dit Testier » : un surnom, pour ne pas confondre les Aimé entre eux (lecture probable).",
+   "zones": [
+    {
+     "p": [
+      [
+       2466,
+       862
+      ],
+      [
+       2881,
+       854
+      ],
+      [
+       2881,
+       896
+      ],
+      [
+       2466,
+       904
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1915,
+       899
+      ],
+      [
+       2861,
+       901
+      ],
+      [
+       2861,
+       943
+      ],
+      [
+       1915,
+       941
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signer",
+   "type": "doute",
+   "nom": "Qui signe ?",
+   "lu": "ont dit illitérés ainsi que leurs père et mère",
+   "note": "Les mariés et leurs parents ne savent ni lire ni écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       2466,
+       1649
+      ],
+      [
+       2842,
+       1644
+      ],
+      [
+       2842,
+       1686
+      ],
+      [
+       2466,
+       1691
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1896,
+       1697
+      ],
+      [
+       2330,
+       1695
+      ],
+      [
+       2330,
+       1737
+      ],
+      [
+       1896,
+       1739
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quarante un le vingt-deux du mois de février"
+   },
+   " à huit heures du matin par-devant nous jean-paul Moullas maire (…) sont comparus :"
+  ],
+  [
+   "1.° ",
+   {
+    "p": "jeanp",
+    "t": "Aimé jean-pierre"
+   },
+   " âgé de ",
+   {
+    "p": "age",
+    "t": "vingt-neuf ans"
+   },
+   ", profession de cultivateur natif ",
+   {
+    "p": "gluiras",
+    "t": "de la commune de Gluiras"
+   },
+   " domicilié à ",
+   {
+    "p": "magnanoux",
+    "t": "magnanoux de St geneyst"
+   },
+   " fils majeur d’",
+   {
+    "p": "pere",
+    "t": "autre jean pierre profession de cultivateur (…) et de jeanne Berthiaud"
+   },
+   " (…) ici présents"
+  ],
+  [
+   "2.° ",
+   {
+    "p": "jeanne",
+    "t": "jeanne Chambonnet"
+   },
+   " âgée de vingt ans, profession de ménagère native de cette commune domiciliée à dit lieu de magnanoux fille mineure de ",
+   {
+    "p": "pjeanne",
+    "t": "jean pierre Chambonnet profession de cultivateur"
+   },
+   " domicilié à ",
+   {
+    "p": "memes",
+    "t": "dit magnanoux"
+   },
+   " et de Suzanne Collange (…) ici présents."
+  ],
+  [
+   "déclarons, au nom de la loi, que lesdits ",
+   {
+    "p": "unis",
+    "t": "Aimé Jean pierre Dit Testier et jeanne Chambonnet sont unis en mariage"
+   },
+   "."
+  ],
+  [
+   "(…) les parties contractantes ",
+   {
+    "p": "signer",
+    "t": "ont dit illitérés ainsi que leurs père et mère"
+   },
+   " Chastagner et Besson."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Jean Pierre Aimé et ceux de Jeanne Chambonnet."
+  },
+  {
+   "statut": "Probable",
+   "texte": "La lecture du surnom « Testier »."
+  }
+ ],
+ "lignee": [
+  [
+   "Joachim",
+   "mort avant 1807"
+  ],
+  [
+   "Jean Pierre",
+   "vers 1785"
+  ],
+  [
+   "Jean Pierre",
+   "vers 1812"
+  ],
+  [
+   "Henri",
+   "1855"
+  ],
+  [
+   "Julie",
+   "1878"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Joachim Aimé à Camille",
+ "ligneeFin": "Julie Aimé est l’arrière-arrière-grand-mère de Camille."
+}

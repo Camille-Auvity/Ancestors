@@ -1,0 +1,668 @@
+{
+ "titre": "Mariage de Charles Dagois et Catherine Duplaix",
+ "date": "24 novembre 1812",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  0,
+  480,
+  1290,
+  1640
+ ],
+ "resume": "Charles est tisserand et il a 21 ans. Catherine en a 16. Tous deux ont perdu leur père. Ils ne le savent peut-être pas, mais ils ont une ancêtre commune, Martine Julien, mariée deux fois à Préveranges.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Laboureur",
+   "Un paysan qui possède une charrue et des bêtes pour la tirer."
+  ],
+  [
+   "Floréal an quatre",
+   "Le calendrier de la Révolution. Le 25 floréal an IV, c’est le 14 mai 1796."
+  ],
+  [
+   "Mineure",
+   "Avant 21 ans, une femme ne pouvait pas se marier sans accord."
+  ]
+ ],
+ "source": "Archives départementales du Cher, Préveranges, 3E 705, vues 246 et 247, acte 81. Deux pages assemblées.",
+ "personne": -1,
+ "image": "images/dagois-duplaix-1812.jpg",
+ "largeur": 2580,
+ "hauteur": 1727,
+ "numeros": false,
+ "lien": "https://www.archives18.fr/ark:41383/s00512b7c6ea46a0/512b7c723eee5",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’An mil huit cent douze le vingt quatre Novembre",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       215,
+       496
+      ],
+      [
+       1105,
+       498
+      ],
+      [
+       1105,
+       541
+      ],
+      [
+       215,
+       539
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "charles",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Charles Dagoix tisserand agé de vingt un ans",
+   "note": "Charles Dagois, né à Préveranges le 16 octobre 1791.",
+   "zones": [
+    {
+     "p": [
+      [
+       290,
+       718
+      ],
+      [
+       1083,
+       702
+      ],
+      [
+       1083,
+       745
+      ],
+      [
+       290,
+       761
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "michel",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Défunt michel Dagoix Laboureur",
+   "note": "Michel Dagois est mort. Il était laboureur : il travaillait la terre avec ses propres bêtes.",
+   "zones": [
+    {
+     "p": [
+      [
+       711,
+       792
+      ],
+      [
+       1079,
+       784
+      ],
+      [
+       1079,
+       827
+      ],
+      [
+       711,
+       835
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       184,
+       855
+      ],
+      [
+       508,
+       843
+      ],
+      [
+       508,
+       886
+      ],
+      [
+       184,
+       898
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thomas",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "françoise Thomas",
+   "note": "Elle est là, et elle est d’accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       602,
+       886
+      ],
+      [
+       934,
+       874
+      ],
+      [
+       934,
+       917
+      ],
+      [
+       602,
+       929
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "catherine",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Catherine Duplaix agée de seize ans",
+   "note": "Née à Préveranges le 14 mai 1796.",
+   "zones": [
+    {
+     "p": [
+      [
+       966,
+       923
+      ],
+      [
+       1118,
+       923
+      ],
+      [
+       1118,
+       966
+      ],
+      [
+       966,
+       966
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       160,
+       991
+      ],
+      [
+       563,
+       980
+      ],
+      [
+       563,
+       1023
+      ],
+      [
+       160,
+       1034
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Défunt Jean Duplaix Laboureur",
+   "note": "Il est mort en 1797. Catherine n’avait pas un an.",
+   "zones": [
+    {
+     "p": [
+      [
+       813,
+       1023
+      ],
+      [
+       1087,
+       1023
+      ],
+      [
+       1087,
+       1066
+      ],
+      [
+       813,
+       1066
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       160,
+       1083
+      ],
+      [
+       575,
+       1073
+      ],
+      [
+       575,
+       1116
+      ],
+      [
+       160,
+       1126
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moutat",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "anne Moutat",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       469,
+       1118
+      ],
+      [
+       848,
+       1107
+      ],
+      [
+       848,
+       1150
+      ],
+      [
+       469,
+       1161
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unis",
+   "type": "lieu",
+   "nom": "Le oui",
+   "lu": "charles Dagoix et Catherine Duplaix sont unis par le mariage",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1649,
+       441
+      ],
+      [
+       2511,
+       408
+      ],
+      [
+       2511,
+       451
+      ],
+      [
+       1649,
+       484
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1649,
+       492
+      ],
+      [
+       2053,
+       473
+      ],
+      [
+       2053,
+       516
+      ],
+      [
+       1649,
+       535
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freres",
+   "type": "temoin",
+   "nom": "Les frères du marié",
+   "lu": "Jean Dagoix (…) Pierre Dagoix agé de vingt trois ans tous les deux tisserants (…) et freres de l’Epoux",
+   "note": "Trois frères, trois tisserands.",
+   "zones": [
+    {
+     "p": [
+      [
+       1853,
+       535
+      ],
+      [
+       2515,
+       503
+      ],
+      [
+       2515,
+       546
+      ],
+      [
+       1853,
+       578
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1693,
+       590
+      ],
+      [
+       2424,
+       553
+      ],
+      [
+       2424,
+       596
+      ],
+      [
+       1693,
+       633
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1649,
+       691
+      ],
+      [
+       1998,
+       676
+      ],
+      [
+       1998,
+       719
+      ],
+      [
+       1649,
+       734
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oncle",
+   "type": "temoin",
+   "nom": "L’oncle de la mariée",
+   "lu": "antoine Saunier Laboureur",
+   "note": "De Saint-Saturnin, le village voisin.",
+   "zones": [
+    {
+     "p": [
+      [
+       2013,
+       673
+      ],
+      [
+       2533,
+       660
+      ],
+      [
+       2533,
+       703
+      ],
+      [
+       2013,
+       716
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2038,
+       774
+      ],
+      [
+       2391,
+       763
+      ],
+      [
+       2391,
+       806
+      ],
+      [
+       2038,
+       817
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cousin",
+   "type": "temoin",
+   "nom": "Son cousin",
+   "lu": "michel Duplaix",
+   "note": "Cousin germain de Catherine.",
+   "zones": [
+    {
+     "p": [
+      [
+       1671,
+       843
+      ],
+      [
+       2071,
+       829
+      ],
+      [
+       2071,
+       872
+      ],
+      [
+       1671,
+       886
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1671,
+       960
+      ],
+      [
+       2075,
+       938
+      ],
+      [
+       2075,
+       981
+      ],
+      [
+       1671,
+       1003
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signer",
+   "type": "doute",
+   "nom": "Personne ne signe",
+   "lu": "ne savoir signer",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1660,
+       1116
+      ],
+      [
+       1984,
+       1102
+      ],
+      [
+       1984,
+       1145
+      ],
+      [
+       1660,
+       1159
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’An mil huit cent douze le vingt quatre Novembre"
+   },
+   " Pardevant Nous Charles Després adjoint demissionnaire et non remplacé de la commune de préveranger (…) sont comparus a dix heures Du matin"
+  ],
+  [
+   {
+    "p": "charles",
+    "t": "Charles Dagoix tisserand agé de vingt un ans"
+   },
+   " né en cette Commune le seize octobre mil sept cent quatre vingt onze fils majeur de ",
+   {
+    "p": "michel",
+    "t": "Défunt michel Dagoix Laboureur"
+   },
+   " décédé a Préveranger (…) et de ",
+   {
+    "p": "thomas",
+    "t": "françoise Thomas"
+   },
+   " domiciliée en cette Commune ici présente et consentante"
+  ],
+  [
+   "et ",
+   {
+    "p": "catherine",
+    "t": "catherine Duplaix agée de seize ans"
+   },
+   " née en cette Commune le vingt cinq floréal an quatre fille Mineure de ",
+   {
+    "p": "jean",
+    "t": "Défunt Jean Duplaix Laboureur"
+   },
+   " décédé à Préveranger le premier floréal an cinq et d’",
+   {
+    "p": "moutat",
+    "t": "anne Moutat"
+   },
+   " domiciliée en cette Commune ici présente et consentante (…)"
+  ],
+  [
+   "déclarons au nom de la loi que ",
+   {
+    "p": "unis",
+    "t": "charles Dagoix et Catherine Duplaix sont unis par le mariage"
+   }
+  ],
+  [
+   "de tout ce avons dressé acte en présence de ",
+   {
+    "p": "freres",
+    "t": "Jean Dagoix (…) de Pierre Dagoix agé de Vingt trois ans tous les deux tisserants domiciliés en cette Commune et freres de l’Epoux"
+   },
+   " ",
+   {
+    "p": "oncle",
+    "t": "d’antoine Saunier Laboureur"
+   },
+   " (…) agé de cinquante ans oncle de l’Epouse et de ",
+   {
+    "p": "cousin",
+    "t": "michel Duplaix laboureur"
+   },
+   " (…) Cousin Germain de l’Epouse"
+  ],
+  [
+   "lesquels témoins (…) ont déclaré ainsi que les parties contractantes ",
+   {
+    "p": "signer",
+    "t": "ne savoir signer"
+   },
+   "."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Charles Dagois et ceux de Catherine Duplaix."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Leur ancêtre commune, Martine Julien : l’acte n’en parle pas, elle vient de registres plus anciens."
+  }
+ ],
+ "lignee": [
+  [
+   "Denis",
+   "vers 1722"
+  ],
+  [
+   "Michel",
+   "1748"
+  ],
+  [
+   "Charles",
+   "1791"
+  ],
+  [
+   "Jean",
+   "1814"
+  ],
+  [
+   "Catherine",
+   "1859"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Denis Dagois à Camille",
+ "ligneeFin": "Catherine Dagois est l’arrière-arrière-grand-mère de Camille."
+}

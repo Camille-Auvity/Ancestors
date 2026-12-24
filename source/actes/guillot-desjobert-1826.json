@@ -1,0 +1,635 @@
+{
+ "titre": "Mariage de Louis Guillot et Jeanne Desjobert",
+ "date": "27 février 1826",
+ "lieu": "Saint-Dizier-les-Domaines (Creuse)",
+ "cadre": [
+  0,
+  960,
+  1290,
+  1820
+ ],
+ "resume": "Louis est domestique dans une ferme de Châtelus. Dans la marge, l’adjoint au maire s’est trompé : il a donné à la mariée le nom de sa mère, Maldant. Le texte, lui, dit son vrai nom.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Domestique",
+   "Un ouvrier de ferme, logé et nourri par son patron."
+  ],
+  [
+   "Brumaire an sept",
+   "Le calendrier de la Révolution. Le 10 brumaire an VII, c’est le 31 octobre 1798."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Saint-Dizier-les-Domaines, 4E209/7, vues 82 et 83, acte 3. Deux pages assemblées.",
+ "personne": -1,
+ "image": "images/guillot-desjobert-1826.jpg",
+ "largeur": 2870,
+ "hauteur": 1910,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b4b8e6c678c6/5b4b8e6d13f69.fiche=arko_fiche_60818959c9456.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an Mil huit cent vingt six, le vingt septième jour du mois de février",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       376,
+       1011
+      ],
+      [
+       1209,
+       992
+      ],
+      [
+       1209,
+       1033
+      ],
+      [
+       376,
+       1052
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       201,
+       1045
+      ],
+      [
+       474,
+       1050
+      ],
+      [
+       474,
+       1091
+      ],
+      [
+       201,
+       1086
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Louis Guillot, cultivateur, domestique à Châtelus",
+   "note": "Il a 27 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       573,
+       1142
+      ],
+      [
+       1141,
+       1139
+      ],
+      [
+       1141,
+       1180
+      ],
+      [
+       573,
+       1183
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silvain",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu Silvain décédé vingt un messidor an neuf",
+   "note": "Mort le 10 juillet 1801. Louis avait 2 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       201,
+       1197
+      ],
+      [
+       726,
+       1195
+      ],
+      [
+       726,
+       1236
+      ],
+      [
+       201,
+       1238
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lacoste",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Marie Lacoste Présente",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       244,
+       1252
+      ],
+      [
+       517,
+       1249
+      ],
+      [
+       517,
+       1290
+      ],
+      [
+       244,
+       1293
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theil",
+   "type": "lieu",
+   "nom": "Leur village",
+   "lu": "village du Theil",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       842,
+       1242
+      ],
+      [
+       1064,
+       1243
+      ],
+      [
+       1064,
+       1284
+      ],
+      [
+       842,
+       1283
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "jeanne Déjaubert née le quinze Floréal an neuf",
+   "note": "Jeanne Desjobert, née le 5 mai 1801. Elle a 24 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       748,
+       1302
+      ],
+      [
+       1209,
+       1297
+      ],
+      [
+       1209,
+       1338
+      ],
+      [
+       748,
+       1343
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       56,
+       1383
+      ],
+      [
+       158,
+       1370
+      ],
+      [
+       158,
+       1411
+      ],
+      [
+       56,
+       1424
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puymaury",
+   "type": "lieu",
+   "nom": "Son village",
+   "lu": "village de Puymaury",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       231,
+       1374
+      ],
+      [
+       500,
+       1361
+      ],
+      [
+       500,
+       1402
+      ],
+      [
+       231,
+       1415
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psilvain",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu Silvain décédé au même lieu",
+   "note": "Mort en avril 1824, moins de deux ans avant la noce.",
+   "zones": [
+    {
+     "p": [
+      [
+       739,
+       1350
+      ],
+      [
+       1107,
+       1343
+      ],
+      [
+       1107,
+       1384
+      ],
+      [
+       739,
+       1391
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maldant",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "jeanne Maldant Présente",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       645,
+       1413
+      ],
+      [
+       957,
+       1402
+      ],
+      [
+       957,
+       1443
+      ],
+      [
+       645,
+       1454
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "erreur",
+   "type": "doute",
+   "nom": "Une erreur",
+   "lu": "jeanne Maldant",
+   "note": "La mariée s’appelle Desjobert. Maldant est le nom de sa mère, écrit ici et dans la marge par erreur.",
+   "zones": [
+    {
+     "p": [
+      [
+       2122,
+       324
+      ],
+      [
+       2400,
+       324
+      ],
+      [
+       2400,
+       365
+      ],
+      [
+       2122,
+       365
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       25,
+       1155
+      ],
+      [
+       180,
+       1150
+      ],
+      [
+       180,
+       1191
+      ],
+      [
+       25,
+       1196
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "martin",
+   "type": "temoin",
+   "nom": "L’oncle du marié",
+   "lu": "Martin Rapin (…) oncle audit Guillot",
+   "note": "Un maçon de 50 ans, à Fromentaud. Son nom ressemble à Rapinat, celui du futur mari d’Anne Guillot. Est-ce la même famille ? On ne le sait pas.",
+   "zones": [
+    {
+     "p": [
+      [
+       2511,
+       405
+      ],
+      [
+       2777,
+       405
+      ],
+      [
+       2777,
+       446
+      ],
+      [
+       2511,
+       446
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1830,
+       453
+      ],
+      [
+       2697,
+       473
+      ],
+      [
+       2697,
+       514
+      ],
+      [
+       1830,
+       494
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gabriel",
+   "type": "temoin",
+   "nom": "Son beau-frère",
+   "lu": "Gabriel Bergeron âgé de trente huit ans, maçon",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2721,
+       477
+      ],
+      [
+       2826,
+       477
+      ],
+      [
+       2826,
+       518
+      ],
+      [
+       2721,
+       518
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1830,
+       509
+      ],
+      [
+       2608,
+       522
+      ],
+      [
+       2608,
+       563
+      ],
+      [
+       1830,
+       550
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signer",
+   "type": "doute",
+   "nom": "Personne ne signe",
+   "lu": "déclaré ne savoir signer",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2491,
+       751
+      ],
+      [
+       2757,
+       763
+      ],
+      [
+       2757,
+       804
+      ],
+      [
+       2491,
+       792
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an Mil huit cent vingt six, le vingt septième jour du mois de février"
+   },
+   ", Pardevant nous Defreneix françois adjoint au Maire de la Commune de Saint-Dizier-les-Domaines (…) Sont comparus,"
+  ],
+  [
+   {
+    "p": "louis",
+    "t": "Louis Guillot, cultivateur, domestique à Châtelus"
+   },
+   ", fils de ",
+   {
+    "p": "silvain",
+    "t": "feu Silvain décédé vingt un messidor an neuf"
+   },
+   " au lieu de la Prugne commune de Châtelus et de ",
+   {
+    "p": "lacoste",
+    "t": "Marie Lacoste Présente"
+   },
+   " et consentante demeurant au ",
+   {
+    "p": "theil",
+    "t": "village du Theil"
+   },
+   " de cette commune, né le dix Brumaire an sept en cette commune,"
+  ],
+  [
+   "et ",
+   {
+    "p": "jeanne",
+    "t": "jeanne Déjaubert née le quinze Floréal an neuf"
+   },
+   " au ",
+   {
+    "p": "puymaury",
+    "t": "village de Puymaury"
+   },
+   " en cette Commune de ",
+   {
+    "p": "psilvain",
+    "t": "feu Silvain décédé au même lieu"
+   },
+   " le dixneuf avril Mil huit cent vingt quatre et de ",
+   {
+    "p": "maldant",
+    "t": "jeanne Maldant Présente"
+   },
+   " et consentante (…)"
+  ],
+  [
+   "déclarons au nom de la loi que Louis Guillot et ",
+   {
+    "p": "erreur",
+    "t": "jeanne Maldant"
+   },
+   " sont unis Par le mariage."
+  ],
+  [
+   "De quoi avons dressé acte, en Présence de ",
+   {
+    "p": "martin",
+    "t": "Martin Rapin âgé de cinquante ans maçon demeurant à Fromentaud, oncle audit Guillot"
+   },
+   ", ",
+   {
+    "p": "gabriel",
+    "t": "Gabriel Bergeron âgé de trente huit ans, maçon"
+   },
+   ", beau-frère à l’époux (…) jean Bougeraud (…) cousin à l’épouse, maçon et de jean Bigue (…)"
+  ],
+  [
+   "les quels (…) ont ainsi que les Parties contractantes ",
+   {
+    "p": "signer",
+    "t": "déclaré ne savoir signer"
+   },
+   "."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Louis Guillot et ceux de Jeanne Desjobert."
+  },
+  {
+   "statut": "Pas prouvé",
+   "texte": "Un lien entre l’oncle Martin et les Rapinat."
+  }
+ ],
+ "lignee": [
+  [
+   "Silvain",
+   "mort en 1801"
+  ],
+  [
+   "Louis",
+   "1798"
+  ],
+  [
+   "Pierre",
+   "1827"
+  ],
+  [
+   "Anne",
+   "1859"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Silvain Guillot à Camille",
+ "ligneeFin": "Anne Guillot est l’arrière-arrière-grand-mère de Camille."
+}

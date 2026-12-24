@@ -1,0 +1,635 @@
+{
+ "titre": "Mariage de Sébastien et Léonarde Berthomier",
+ "date": "25 avril 1848",
+ "lieu": "Clugnat (Creuse)",
+ "cadre": [
+  180,
+  130,
+  1400,
+  1850
+ ],
+ "resume": "Sébastien et Léonarde portent le même nom avant de se marier. Ils sont cousins germains : leurs pères sont deux frères, maçons aux Courtiaux. Léonarde a 16 ans. Ce sont les grands-parents de Zélie Geoffroy.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Feue",
+   "Déjà morte."
+  ],
+  [
+   "Carrier",
+   "L’ouvrier qui sort la pierre de la carrière."
+  ],
+  [
+   "Cousins germains",
+   "Ils ont deux grands-parents en commun."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Clugnat, 4E77/12, vue 263, acte 16.",
+ "personne": -1,
+ "image": "images/berthomier-berthomier-1848.jpg",
+ "largeur": 1410,
+ "hauteur": 1889,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/1eccd1f9b0df6c3eb4560050568b525d.fiche=arko_fiche_60818845c9685.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent quarante-huit, et le vingt cinq du mois d’avril",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       526,
+       163
+      ],
+      [
+       1262,
+       155
+      ],
+      [
+       1262,
+       188
+      ],
+      [
+       526,
+       196
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sebastien",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Berthomier sebastien, cultivateur, âgé de vingt-huit ans",
+   "note": "Né à Clugnat le 9 mars 1820.",
+   "zones": [
+    {
+     "p": [
+      [
+       502,
+       324
+      ],
+      [
+       1329,
+       315
+      ],
+      [
+       1329,
+       348
+      ],
+      [
+       502,
+       357
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clement",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "Berthomier Clément et de feue Brunet anne",
+   "note": "Sa mère, Anne Brunet, est morte quand il avait 2 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       502,
+       391
+      ],
+      [
+       1298,
+       382
+      ],
+      [
+       1298,
+       415
+      ],
+      [
+       502,
+       424
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "type": "lieu",
+   "nom": "Leur village",
+   "lu": "au lieu du courtiaux",
+   "note": "Les Courtiaux, à Clugnat. Le marié et la mariée y vivent tous les deux.",
+   "zones": [
+    {
+     "p": [
+      [
+       888,
+       462
+      ],
+      [
+       1325,
+       462
+      ],
+      [
+       1325,
+       495
+      ],
+      [
+       888,
+       495
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       699,
+       713
+      ],
+      [
+       1329,
+       713
+      ],
+      [
+       1329,
+       746
+      ],
+      [
+       699,
+       746
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       506,
+       748
+      ],
+      [
+       652,
+       748
+      ],
+      [
+       652,
+       781
+      ],
+      [
+       506,
+       781
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leonarde",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Berthomier Léonarde (…) âgé de seize ans",
+   "note": "Née à Malleret le 9 juillet 1831.",
+   "zones": [
+    {
+     "p": [
+      [
+       746,
+       494
+      ],
+      [
+       1089,
+       494
+      ],
+      [
+       1089,
+       527
+      ],
+      [
+       746,
+       527
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       510,
+       529
+      ],
+      [
+       754,
+       525
+      ],
+      [
+       754,
+       558
+      ],
+      [
+       510,
+       562
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "Berthomier jean et vernaudon Gilberte",
+   "note": "Jean est le frère de Clément, le père du marié.",
+   "zones": [
+    {
+     "p": [
+      [
+       1152,
+       642
+      ],
+      [
+       1321,
+       642
+      ],
+      [
+       1321,
+       675
+      ],
+      [
+       1152,
+       675
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       514,
+       671
+      ],
+      [
+       904,
+       683
+      ],
+      [
+       904,
+       716
+      ],
+      [
+       514,
+       704
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unis",
+   "type": "lieu",
+   "nom": "Le oui",
+   "lu": "Berthomier Sébastien et Berthomier Léonarde sont unis par le Mariage",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1065,
+       1248
+      ],
+      [
+       1321,
+       1243
+      ],
+      [
+       1321,
+       1276
+      ],
+      [
+       1065,
+       1281
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       522,
+       1288
+      ],
+      [
+       864,
+       1284
+      ],
+      [
+       864,
+       1317
+      ],
+      [
+       522,
+       1321
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "charles",
+   "type": "temoin",
+   "nom": "Un frère",
+   "lu": "Berthomier Charles, frère du marié, tailleur de pierres",
+   "note": "34 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1069,
+       1321
+      ],
+      [
+       1329,
+       1321
+      ],
+      [
+       1329,
+       1354
+      ],
+      [
+       1069,
+       1354
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       510,
+       1361
+      ],
+      [
+       927,
+       1361
+      ],
+      [
+       927,
+       1394
+      ],
+      [
+       510,
+       1394
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rene",
+   "type": "temoin",
+   "nom": "Un autre frère",
+   "lu": "Berthomier réné frère du marié, carrier",
+   "note": "32 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       951,
+       1390
+      ],
+      [
+       1290,
+       1390
+      ],
+      [
+       1290,
+       1423
+      ],
+      [
+       951,
+       1423
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       506,
+       1421
+      ],
+      [
+       679,
+       1421
+      ],
+      [
+       679,
+       1454
+      ],
+      [
+       506,
+       1454
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oncle",
+   "type": "temoin",
+   "nom": "L’oncle de la mariée",
+   "lu": "auxiètre pierre, oncle maternel par alliance de la mariée",
+   "note": "Il vient du Teix, le village de la mère de Léonarde.",
+   "zones": [
+    {
+     "p": [
+      [
+       1117,
+       1449
+      ],
+      [
+       1329,
+       1449
+      ],
+      [
+       1329,
+       1482
+      ],
+      [
+       1117,
+       1482
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       506,
+       1481
+      ],
+      [
+       1042,
+       1481
+      ],
+      [
+       1042,
+       1514
+      ],
+      [
+       506,
+       1514
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signer",
+   "type": "doute",
+   "nom": "Qui signe ?",
+   "lu": "ont tous déclaré ne savoir signer excepté aufort",
+   "note": "Un seul ami, Jean Auffort, sait écrire son nom.",
+   "zones": [
+    {
+     "p": [
+      [
+       529,
+       1646
+      ],
+      [
+       1355,
+       1650
+      ],
+      [
+       1355,
+       1683
+      ],
+      [
+       529,
+       1679
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quarante-huit, et le vingt cinq du mois d’avril"
+   },
+   ", à onze heures du Matin par-devant nous Montagne pierre Maire (…) sont comparus à la mairie pour contracter mariage"
+  ],
+  [
+   {
+    "p": "sebastien",
+    "t": "Berthomier sebastien, cultivateur, âgé de vingt-huit ans"
+   },
+   " né à Clugnat le neuf mars mil huit cent vingt, fils majeur de ",
+   {
+    "p": "clement",
+    "t": "Berthomier Clément et de feue Brunet anne"
+   },
+   " décédée à Clugnat le trente août mil huit cent vingt deux, demeurant avec son père ",
+   {
+    "p": "lieu",
+    "t": "au lieu du courtiaux"
+   },
+   ", commune de Clugnat ;"
+  ],
+  [
+   "Et ",
+   {
+    "p": "leonarde",
+    "t": "Berthomier Léonarde sans profession, âgé de seize ans"
+   },
+   " née à Malleret le neuf juillet mil huit cent trente un (…) fille mineure de ",
+   {
+    "p": "jean",
+    "t": "Berthomier jean et vernaudon Gilberte"
+   },
+   ", ici présents et consentant au dit Mariage (…)"
+  ],
+  [
+   "nous déclarons, au nom de la loi, que ",
+   {
+    "p": "unis",
+    "t": "Berthomier Sébastien et Berthomier Léonarde sont unis par le Mariage"
+   },
+   "."
+  ],
+  [
+   "De quoi avons dressé acte publiquement, en présence des sieurs ",
+   {
+    "p": "charles",
+    "t": "Berthomier Charles, frère du marié, tailleur de pierres"
+   },
+   ", âgé de trente quatre ans (…) ",
+   {
+    "p": "rene",
+    "t": "Berthomier réné frère du marié, carrier"
+   },
+   ", âgé de trente deux ans (…) de ",
+   {
+    "p": "oncle",
+    "t": "auxiètre pierre, oncle maternel par alliance de la mariée"
+   },
+   " (…) et de aufort jean ami de la mariée"
+  ],
+  [
+   "ils ",
+   {
+    "p": "signer",
+    "t": "ont tous déclaré ne savoir signer excepté aufort"
+   },
+   " qui a signé avec nous Maire."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Sébastien et ceux de Léonarde."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Le cousinage : les mariages de 1810 et de 1827 donnent aux deux pères les mêmes parents, Jean Berthomier et Jeanne Galland."
+  }
+ ],
+ "lignee": [
+  [
+   "Charles",
+   "mort en 1807"
+  ],
+  [
+   "Pierre",
+   "vers 1772"
+  ],
+  [
+   "Charles",
+   "1814"
+  ],
+  [
+   "Étienne",
+   "1844"
+  ],
+  [
+   "Zélie",
+   "1873"
+  ],
+  [
+   "Ernestine",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Charles Geoffroy à Camille",
+ "ligneeFin": "Zélie Geoffroy est l’arrière-arrière-grand-mère de Camille."
+}

@@ -25,6 +25,15 @@ FAMILLES={"Floquet":(A,[["Jean","vers 1682"],["François","1736"],["Michel","177
  "Velay":(VE,[["Louis","vivant en 1722"],["Claude","marié en 1738"],["Jacques","1745"],["Antoine","1780"],["Esprit","1801"],["Antoine Roch","1827"],["Jules","1869"],["Auguste","1898"]],"La lignée, de Louis Velay à Camille","Auguste Velay est l’arrière-grand-père de Camille."),
  "Lepreux":(LE,[["François","mort avant 1849"],["Michel","vers 1793"],["Firmin","1830"],["Joseph","1856"],["Louis","1884"]],"La lignée, de François Lepreux à Camille","Louis Lepreux est l’arrière-arrière-grand-père de Camille, par son fils Maurice et sa petite-fille Monique."),
  "Desjardins":(DJ,[["Jean François","vivant en 1762"],["Jean-Baptiste","1739"],["Albert","1764"],["Jean-Baptiste","vers 1792"],["Jean-Baptiste","1813"],["Théophile","1844"],["Georges","1886"],["Yvette","1923"]],"La lignée, de Jean François Desjardins à Camille","Yvette Desjardins est l’arrière-grand-mère de Camille, par sa fille Monique.")}
+# Lignée affichée sous les actes des familles des épouses (epouses.py), rangée par famille du mari
+EPOUSES={"Auvity":("Denis Dagois","Catherine Dagois",[["Denis","vers 1722"],["Michel","1748"],["Charles","1791"],["Jean","1814"],["Catherine","1859"],["Victor","1893"]]),
+ "Floquet":("Charles Geoffroy","Zélie Geoffroy",[["Charles","mort en 1807"],["Pierre","vers 1772"],["Charles","1814"],["Étienne","1844"],["Zélie","1873"],["Ernestine","1900"]]),
+ "Beaujard":("Marien Jannot","Marie Honorine Jannot",[["Marien","parti avant 1804"],["Étienne","1800"],["Barthélemy","1835"],["Marie Honorine","1879"],["Justin","1900"]]),
+ "Rapinat":("Silvain Guillot","Anne Guillot",[["Silvain","mort en 1801"],["Louis","1798"],["Pierre","1827"],["Anne","1859"],["Yvonne","1906"]]),
+ "Volle":("Joachim Aimé","Julie Aimé",[["Joachim","mort avant 1807"],["Jean Pierre","vers 1785"],["Jean Pierre","vers 1812"],["Henri","1855"],["Julie","1878"],["Élise","1904"]]),
+ "Velay":("Joseph Pourchy","Marie Joséphine Pourchy",[["Joseph","vivant en 1832"],["Pierre Michel","1805"],["Jean Auguste","1841"],["Marie Joséphine","1875"],["Auguste","1898"]]),
+ "Lepreux":("François Lhermitte","Angèle Lhermitte",[["François","vers 1766"],["Victor Bonaventure","1807"],["Victor Émile","1838"],["Angèle","1886"]]),
+ "Desjardins":("Martin Telle","Marie Philomène Telle",[["Martin","marié en 1736"],["François","1737"],["Pierre François","1781"],["Pierre François","1823"],["Marie Louise","1846, très probable"],["Marie Philomène","1887"],["Yvette","1923"]])}
 def bande(img,pts,nom,marge=.28):
     X=[p[0] for p in pts];Y=[p[1] for p in pts];m=(max(Y)-min(Y))*marge
     b=img.crop((int(min(X)-m),int(min(Y)-m),int(max(X)+m),int(max(Y)+m)));r=150/b.height
@@ -33,6 +42,7 @@ os.makedirs(S+'images/noms',exist_ok=True)
 liste=[]
 for famille,a in [(n,a) for n,v in FAMILLES.items() for a in v[0]+EP.get(n,[])]:
     _,LIGNEE,TITRE,FIN=FAMILLES[famille]
+    if a in EP.get(famille,[]):d,e,LIGNEE=EPOUSES[famille];TITRE=f'La lignée, de {d} à Camille'.replace('de A','d’A');FIN=f'{e} est l’arrière-arrière-grand-mère de Camille.'
     src=a.get('dossier',P)+a['fichier']+'.jpg';img=Image.open(src).convert('RGB');shutil.copy(src,S+f"images/{a['id']}.jpg")
     ids={p[0] for p in a['passages']}
     o={k:a[k] for k in('titre','date','lieu','cadre','resume','cles','mots','source','personne')}

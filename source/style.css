@@ -76,6 +76,9 @@ dialog::backdrop{background:rgba(42,33,27,.45)}
 .fam .encre{height:92px;overflow:hidden;background:#ddd}.fam .encre img{width:100%;height:100%;object-fit:cover;object-position:left center;display:block}
 .fam div{padding:14px 16px 18px}.fam b{display:block;font:700 28px/1.05 var(--titre);margin-bottom:6px}.fam:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .fam span{display:block;line-height:1.38;font-size:17px}
+.fam .qui{font-weight:600;margin-bottom:6px}.familles.seule{max-width:420px;grid-template-columns:1fr}
+.faits{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 40px;margin:18px 0 34px}.faits h3{font:700 22px/1.2 var(--titre);margin:14px 0 6px}.faits p{margin:0}
+@media(max-width:860px){.faits{grid-template-columns:1fr}}
 .cote-t{display:flex;align-items:baseline;gap:14px;margin:36px 0 14px;font:700 24px/1.1 var(--titre)}
 .deux{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px 56px;align-items:start}
 .deux>aside{position:sticky;top:calc(var(--haut) + 20px)}

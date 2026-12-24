@@ -122,4 +122,11 @@ julie-aime-1878:aime haime monteil
 marie-josephine-pourchy-1875:pourchy jpourchy uzet
 angele-lhermitte-1886:lhermitte evlher aprevost
 marie-louise-philomene-1846:mltelle mlthib
-telle-thibauville-1846:pftelle mlthib pftelle0 pcaze ftelle gsolem fcaze mmrobert pfthib maherb'''.split('\n')}
+telle-thibauville-1846:pftelle mlthib pftelle0 pcaze ftelle gsolem fcaze mmrobert pfthib maherb
+dagois-duplaix-1812:cdagois cduplaix midagois fthomas jduplaix amoutat
+berthomier-berthomier-1848:sberth lberth clberth abrunet jberth94 gvernaudon
+jannot-thomas-1825:ejannot mthomas majannot lgendreau anthomas jejannot
+guillot-desjobert-1826:lguillot jdesjobert siguillot mlacoste sidesjobert jmaldant
+aime-chambonnet-1841:jpaime jchamb jpaime0 jberthiaud jpchamb scollange
+pourchy-pinet-1832:pmpourchy mpinet jopourchy faubepin japinet mbonnet
+lhermitte-prevost-1864:evlher aprevost vblher ffdugue ptprevost alefevre jlprevost mmbricoteau anlefevre magadiot'''.split('\n')}

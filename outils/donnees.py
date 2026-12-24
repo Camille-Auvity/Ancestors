@@ -12,6 +12,8 @@ lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
+HORS=('robertav','georgesav','mauriceav','raymondav','alphonseav','leonief')      # frères et cousins de Camille Roger : actes de naissance pas encore lus, Camille n'a pas demandé de les publier
+for k in HORS:P.pop(k)
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
 VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh'}
@@ -69,7 +71,7 @@ SOSA={}
 for n,k in SO.items():SOSA.setdefault(k,n)
 F=lambda k:P[k]['s']=='F'
 prenom=lambda k:{'cam':'Camille','marielouisel':'Marie Louise'}.get(k) or (P[k]['pre'].split()[0] if k in VIV else USU.get(k,P[k]['pre'].split(' (')[0].split()[0]))
-USU={'ernestine':'Ernestine','zelie':'Zélie','roch':'Antoine Roch','telle':'Marie Philomène','esprit':'Esprit','mariusj':'Marius','jb1739':'Jean-Baptiste','georgetted':'Georgette','marcellet':'Marcelle','marielouisel':'Marie Louise'}
+USU={'vchaurs':'Henriette','evlher':'Victor Émile','pfthib':'Pierre François','ernestine':'Ernestine','zelie':'Zélie','roch':'Antoine Roch','telle':'Marie Philomène','esprit':'Esprit','mariusj':'Marius','jb1739':'Jean-Baptiste','georgetted':'Georgette','marcellet':'Marcelle','marielouisel':'Marie Louise'}
 def rel(k):
     if k=='cam':return 'C’est Camille, le point de départ de l’arbre'
     f=F(k);n=SOSA.get(k)
@@ -110,11 +112,11 @@ def rel2(k):
         if q:return ('Fille' if F(k) else 'Fils')+f' {de(prenom(q))}'+(f' {nomf(q)}' if q not in VIV else '')
     return 'Famille Hardy, par alliance' if p['fam']=='Hardy' else 'Lien exact inconnu'
 rel2_=lambda k:{'claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
-nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1])
+nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1]).replace("Aujourd'Hui",'Aujourd’hui').replace("D'Allonville",'d’Allonville')
 def aff(k):
     if k in VIV:return prenom(k)
-    p=P[k];x=USU.get(k) or p['pre']
-    return f'{x} {nomf(k)}'
+    p=P[k];x=USU.get(k) or p['pre'];m=re.match(r'(.*?)( \(.*\))$',x)      # « (père) » se met après le nom
+    return f'{m[1]} {nomf(k)}{m[2]}' if m else f'{x} {nomf(k)}'
 def slug(s):
     s=unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower();return re.sub(r'[^a-z0-9]+','-',s).strip('-')
 SL={}
@@ -180,7 +182,7 @@ for k,p in P.items():
 # --- questions ouvertes
 Q=[]
 for t,ks,q,pour,contre,tr,sol in lig(ns['L']):
-    if ks in('gabrielf','leoniev','gilbertd'):continue
+    if ks in('gabrielf','leoniev','gilbertd')+HORS:continue
     if ks in VIV:
         x={'claudev':('Claude et ses parents','C’est le maillon qui relie Camille aux Velay et aux Volle.'),'monique':('Monique et ses parents','C’est le maillon qui relie Camille aux Lepreux et aux Desjardins.')}[ks]
         Q.append(dict(t=x[0],k=SL[ks],q=x[1],pour='La filiation est donnée par la famille, et rien ne la contredit.',contre='Aucun acte n’a encore été lu.',tr='Son acte de naissance, demandé à la mairie.',s='En attente'));continue
@@ -190,6 +192,8 @@ OUT=SRC+'donnees/';os.makedirs(OUT,exist_ok=True);os.makedirs(SRC+'images/photos
 ec=lambda n,o:open(OUT+n,'w').write(json.dumps(o,ensure_ascii=False,separators=(',',':')))
 for a in LISTE:a['p']=[SL[k] for k in ACTES[a['id']].split()]
 json.dump(LISTE,open(SRC+'actes/liste.json','w'),ensure_ascii=False,indent=1)
+from alliees import alliees
+ec('alliees.json',alliees(SL,SRC))
 # --- images
 def tire(src,dst,w,q=80,boite=None,ratio=None):
     if os.path.exists(dst) and '--images' not in sys.argv:return Image.open(dst).size

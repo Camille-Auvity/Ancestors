@@ -1,0 +1,597 @@
+{
+ "titre": "Mariage de Pierre Michel Pourchy et Marie Pinet",
+ "date": "10 janvier 1832",
+ "lieu": "Agnielles (Hautes-Alpes)",
+ "cadre": [
+  20,
+  820,
+  1300,
+  1940
+ ],
+ "resume": "C’est le premier acte du registre de l’année, dans un petit village de montagne. Pierre Michel signe son nom. Son père, sa femme et sa belle-mère ne savent pas écrire. Ce sont les grands-parents de Marie Joséphine Pourchy.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Floréal an treize",
+   "Le calendrier de la Révolution : mai 1805."
+  ],
+  [
+   "Agnielles",
+   "Un ancien village des Hautes-Alpes, entre Veynes et Aspres."
+  ]
+ ],
+ "source": "Archives départementales des Hautes-Alpes, Agnielles, naissances, mariages et décès 1828-1832, vues 13 et 14, acte 1. Deux pages assemblées.",
+ "personne": -1,
+ "image": "images/pourchy-pinet-1832.jpg",
+ "largeur": 3040,
+ "hauteur": 2027,
+ "numeros": false,
+ "lien": "https://archives.hautes-alpes.fr/ark:/23599/vtac7be57fd6e0d55e7/daogrp/0/13",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mill huit cens trente Deux Le dix du mois de janvier",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       250,
+       853
+      ],
+      [
+       870,
+       856
+      ],
+      [
+       870,
+       897
+      ],
+      [
+       250,
+       894
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "pourchi pierre michel agé de vingt Sept ans",
+   "note": "L’acte écrit « pourchi ». Il a en fait 26 ans : le maire compte l’année commencée.",
+   "zones": [
+    {
+     "p": [
+      [
+       743,
+       965
+      ],
+      [
+       1286,
+       967
+      ],
+      [
+       1286,
+       1008
+      ],
+      [
+       743,
+       1006
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "epoux",
+   "nom": "Sa naissance",
+   "lu": "treize floreal an treize",
+   "note": "Le 3 mai 1805.",
+   "zones": [
+    {
+     "p": [
+      [
+       281,
+       1012
+      ],
+      [
+       583,
+       1012
+      ],
+      [
+       583,
+       1053
+      ],
+      [
+       281,
+       1053
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joseph",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "pourchi joseph Cultivateur",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       278,
+       1063
+      ],
+      [
+       626,
+       1070
+      ],
+      [
+       626,
+       1111
+      ],
+      [
+       278,
+       1104
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aubepin",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "d’aubeypin francoise décédée",
+   "note": "Françoise Aubépin.",
+   "zones": [
+    {
+     "p": [
+      [
+       281,
+       1118
+      ],
+      [
+       641,
+       1121
+      ],
+      [
+       641,
+       1162
+      ],
+      [
+       281,
+       1159
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "pinet marie agée de vingt quatre ans",
+   "note": "Née à Agnielles le 20 octobre 1808. Elle a 23 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       680,
+       1125
+      ],
+      [
+       1177,
+       1133
+      ],
+      [
+       1177,
+       1174
+      ],
+      [
+       680,
+       1166
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       450,
+       1176
+      ],
+      [
+       895,
+       1184
+      ],
+      [
+       895,
+       1225
+      ],
+      [
+       450,
+       1217
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jacques",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "pinet jaique décédé Le vingt deux mai mille huit cens vingt",
+   "note": "Marie avait 11 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1102,
+       1194
+      ],
+      [
+       1286,
+       1194
+      ],
+      [
+       1286,
+       1235
+      ],
+      [
+       1102,
+       1235
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       254,
+       1232
+      ],
+      [
+       868,
+       1243
+      ],
+      [
+       868,
+       1284
+      ],
+      [
+       254,
+       1273
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonnet",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Bonnet marguerite",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       934,
+       1246
+      ],
+      [
+       1200,
+       1246
+      ],
+      [
+       1200,
+       1287
+      ],
+      [
+       934,
+       1287
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frere",
+   "type": "temoin",
+   "nom": "Un frère",
+   "lu": "pinet jaique agé de trente un an (…) frere de Lepouse",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2330,
+       80
+      ],
+      [
+       2757,
+       85
+      ],
+      [
+       2757,
+       126
+      ],
+      [
+       2330,
+       121
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2273,
+       133
+      ],
+      [
+       2470,
+       137
+      ],
+      [
+       2470,
+       178
+      ],
+      [
+       2273,
+       174
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "berger",
+   "type": "temoin",
+   "nom": "Un frère berger",
+   "lu": "pinet joseph aussi frere de Lepouse agé de vingt Sept ans Berger",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2500,
+       143
+      ],
+      [
+       2990,
+       140
+      ],
+      [
+       2990,
+       181
+      ],
+      [
+       2500,
+       184
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2017,
+       180
+      ],
+      [
+       2250,
+       180
+      ],
+      [
+       2250,
+       221
+      ],
+      [
+       2017,
+       221
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signer",
+   "type": "doute",
+   "nom": "Qui signe ?",
+   "lu": "avec nous Lepoux Et non Lepouse ni sa mere non plus que Le pere de Lepoux",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2577,
+       347
+      ],
+      [
+       2995,
+       357
+      ],
+      [
+       2995,
+       398
+      ],
+      [
+       2577,
+       388
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2017,
+       387
+      ],
+      [
+       2437,
+       393
+      ],
+      [
+       2437,
+       434
+      ],
+      [
+       2017,
+       428
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "type": "epoux",
+   "nom": "Sa signature",
+   "lu": "pierre michel pourchi",
+   "note": "Écrit de sa main.",
+   "zones": [
+    {
+     "p": [
+      [
+       2027,
+       443
+      ],
+      [
+       2343,
+       450
+      ],
+      [
+       2343,
+       491
+      ],
+      [
+       2027,
+       484
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mill huit cens trente Deux Le dix du mois de janvier"
+   },
+   " pardevant nous aubert joseph maire (…) de la Commune dagnielle Canton daspres departement des hautes alpes Sont Comparus"
+  ],
+  [
+   {
+    "p": "pierre",
+    "t": "pourchi pierre michel agé de vingt Sept ans"
+   },
+   " né Le ",
+   {
+    "p": "ne",
+    "t": "treize floreal an treize"
+   },
+   " dans Cette Commune Cultivateur y domicilié majeur fils de ",
+   {
+    "p": "joseph",
+    "t": "pourchi joseph Cultivateur"
+   },
+   " domicilié dans Cette Commune ici present Et Consentant Et ",
+   {
+    "p": "aubepin",
+    "t": "d’aubeypin francoise décédée"
+   }
+  ],
+  [
+   "Et ",
+   {
+    "p": "marie",
+    "t": "pinet marie agée de vingt quatre ans"
+   },
+   " née dans Cette Commune Le vingt octobre mille huit Cens huit fille majeure de ",
+   {
+    "p": "jacques",
+    "t": "pinet jaique décédé Le vingt deux mai mille huit cens vingt"
+   },
+   " Et de ",
+   {
+    "p": "bonnet",
+    "t": "Bonnet marguerite"
+   },
+   " Cultivateurs de Cette Commune ici presente Et Consentante (…)"
+  ],
+  [
+   "declarons, au nom de La loi que pourchi pierre michel Et pinet marie Sont unis par Le mariage"
+  ],
+  [
+   "de quoi avons dressé acte En presence de ",
+   {
+    "p": "frere",
+    "t": "pinet jaique agé de trente un an Cultivateur (…) frere de Lepouse"
+   },
+   " de ",
+   {
+    "p": "berger",
+    "t": "pinet joseph aussi frere de Lepouse agé de vingt Sept ans Berger"
+   },
+   " (…)"
+  ],
+  [
+   "Lesquels, Lorsque Lecture Leur En a Eté faite Lont signé ",
+   {
+    "p": "signer",
+    "t": "avec nous Lepoux Et non Lepouse ni sa mere non plus que Le pere de Lepoux"
+   },
+   " pour ne savoir"
+  ],
+  [
+   {
+    "p": "main",
+    "t": "pierre michel pourchi"
+   }
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Pierre Michel Pourchy et ceux de Marie Pinet."
+  }
+ ],
+ "lignee": [
+  [
+   "Joseph",
+   "vivant en 1832"
+  ],
+  [
+   "Pierre Michel",
+   "1805"
+  ],
+  [
+   "Jean Auguste",
+   "1841"
+  ],
+  [
+   "Marie Joséphine",
+   "1875"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Joseph Pourchy à Camille",
+ "ligneeFin": "Marie Joséphine Pourchy est l’arrière-arrière-grand-mère de Camille."
+}

@@ -1,0 +1,694 @@
+{
+ "titre": "Mariage d’Étienne Jannot et Marie Thomas",
+ "date": "8 février 1825",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  0,
+  880,
+  1290,
+  1860
+ ],
+ "resume": "Le père du marié n’est pas là. Marien Jannot est parti à l’armée plus de vingt et un ans plus tôt, et personne n’a jamais eu de ses nouvelles. Deux hommes âgés du village viennent le jurer devant l’adjoint au maire.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Acte de notoriété",
+   "Un papier signé devant un juge : des témoins disent ce que tout le monde sait, quand l’acte manque."
+  ],
+  [
+   "Frimaire an neuf",
+   "Le calendrier de la Révolution : décembre 1800."
+  ],
+  [
+   "Le service militaire",
+   "Les armées de la République, puis de Napoléon."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Nouzerines, 4E170/5, vues 75 et 76, acte 1. Deux pages assemblées.",
+ "personne": -1,
+ "image": "images/jannot-thomas-1825.jpg",
+ "largeur": 2870,
+ "hauteur": 1906,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/ark:22575/s005b362f803db8f/5b362f805aa0f.fiche=arko_fiche_6081890808479.moteur=arko_default_6089614c0e9ed",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent vingt cinq, le huit février",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       64,
+       885
+      ],
+      [
+       795,
+       902
+      ],
+      [
+       795,
+       943
+      ],
+      [
+       64,
+       926
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etienne",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "étienne jannot propriétaire",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       923,
+       990
+      ],
+      [
+       1188,
+       998
+      ],
+      [
+       1188,
+       1039
+      ],
+      [
+       923,
+       1031
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       30,
+       1032
+      ],
+      [
+       231,
+       1032
+      ],
+      [
+       231,
+       1073
+      ],
+      [
+       30,
+       1073
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "epoux",
+   "nom": "Sa naissance",
+   "lu": "vingt frimaire an neuf",
+   "note": "Le 11 décembre 1800.",
+   "zones": [
+    {
+     "p": [
+      [
+       295,
+       1028
+      ],
+      [
+       658,
+       1030
+      ],
+      [
+       658,
+       1071
+      ],
+      [
+       295,
+       1069
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notoriete",
+   "type": "doute",
+   "nom": "Pas d’acte de naissance",
+   "lu": "tel quil résulte de L’acte de notoriété",
+   "note": "Son acte de naissance manquait. Un juge a écouté des témoins, en 1823, et a fixé la date.",
+   "zones": [
+    {
+     "p": [
+      [
+       671,
+       1030
+      ],
+      [
+       1197,
+       1045
+      ],
+      [
+       1197,
+       1086
+      ],
+      [
+       671,
+       1071
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marien",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "fils de marien jannot",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       30,
+       1188
+      ],
+      [
+       316,
+       1182
+      ],
+      [
+       316,
+       1223
+      ],
+      [
+       30,
+       1229
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parti",
+   "type": "parent",
+   "nom": "Le soldat disparu",
+   "lu": "est parti pour le service militaire depuis plus de vingt et un ans et du quel on a jamais reçu de nouvelles",
+   "note": "Il est donc parti avant 1804. Étienne avait 3 ans au plus. On ne sait ni où, ni quand Marien est mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       697,
+       1319
+      ],
+      [
+       1214,
+       1297
+      ],
+      [
+       1214,
+       1338
+      ],
+      [
+       697,
+       1360
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       30,
+       1408
+      ],
+      [
+       1038,
+       1349
+      ],
+      [
+       1038,
+       1390
+      ],
+      [
+       30,
+       1449
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louise",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Louise gendreau avec la quelle il habite",
+   "note": "Louise a élevé son fils sans son mari.",
+   "zones": [
+    {
+     "p": [
+      [
+       30,
+       1464
+      ],
+      [
+       269,
+       1455
+      ],
+      [
+       269,
+       1496
+      ],
+      [
+       30,
+       1505
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "village",
+   "type": "lieu",
+   "nom": "Leur village",
+   "lu": "vilage du Bois-chevron",
+   "note": "À Nouzerines (lecture probable).",
+   "zones": [
+    {
+     "p": [
+      [
+       697,
+       1417
+      ],
+      [
+       1026,
+       1393
+      ],
+      [
+       1026,
+       1434
+      ],
+      [
+       697,
+       1458
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "marie Thomas",
+   "note": "Elle a 18 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       103,
+       1528
+      ],
+      [
+       316,
+       1517
+      ],
+      [
+       316,
+       1558
+      ],
+      [
+       103,
+       1569
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pmarie",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "antoine son père et de jeanne jannot sa mère",
+   "note": "Ils se sont mariés le 29 janvier 1793, une heure après le frère de Jeanne, dans la même mairie.",
+   "zones": [
+    {
+     "p": [
+      [
+       359,
+       1567
+      ],
+      [
+       1094,
+       1526
+      ],
+      [
+       1094,
+       1567
+      ],
+      [
+       359,
+       1608
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chinaud",
+   "type": "lieu",
+   "nom": "Son village",
+   "lu": "vilage de la chinaud",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       389,
+       1626
+      ],
+      [
+       714,
+       1596
+      ],
+      [
+       714,
+       1637
+      ],
+      [
+       389,
+       1667
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unis",
+   "type": "lieu",
+   "nom": "Le oui",
+   "lu": "étienne jannot et marie thomas, sont unis par le mariage",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2467,
+       390
+      ],
+      [
+       2826,
+       395
+      ],
+      [
+       2826,
+       436
+      ],
+      [
+       2467,
+       431
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1652,
+       438
+      ],
+      [
+       2402,
+       451
+      ],
+      [
+       2402,
+       492
+      ],
+      [
+       1652,
+       479
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jacques",
+   "type": "temoin",
+   "nom": "L’oncle du marié",
+   "lu": "jacques gendreau âgé de quarante huit ans",
+   "note": "Le nom de sa mère, Gendreau : c’est de ce côté que viennent les oncles.",
+   "zones": [
+    {
+     "p": [
+      [
+       1995,
+       507
+      ],
+      [
+       2688,
+       503
+      ],
+      [
+       2688,
+       544
+      ],
+      [
+       1995,
+       548
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2233,
+       555
+      ],
+      [
+       2454,
+       555
+      ],
+      [
+       2454,
+       596
+      ],
+      [
+       2233,
+       596
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "temoin",
+   "nom": "L’oncle de la mariée",
+   "lu": "pierre jannot âgé de quarante huit ans (…) oncle à la future",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2398,
+       663
+      ],
+      [
+       2826,
+       665
+      ],
+      [
+       2826,
+       706
+      ],
+      [
+       2398,
+       704
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1657,
+       713
+      ],
+      [
+       1769,
+       713
+      ],
+      [
+       1769,
+       754
+      ],
+      [
+       1657,
+       754
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2553,
+       713
+      ],
+      [
+       2818,
+       711
+      ],
+      [
+       2818,
+       752
+      ],
+      [
+       2553,
+       754
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent vingt cinq, le huit février"
+   },
+   ", pardevant nous pierre antoine Beaufils adjoint au maire (…) sont comparus ",
+   {
+    "p": "etienne",
+    "t": "étienne jannot propriétaire"
+   },
+   ", né le ",
+   {
+    "p": "ne",
+    "t": "vingt frimaire an neuf"
+   },
+   ", ",
+   {
+    "p": "notoriete",
+    "t": "tel quil résulte de L’acte de notoriété"
+   },
+   ", fait devant monsieur le juge de paix du canton de Boussac, le trois juillet mil huit cent vingt trois (…)"
+  ],
+  [
+   "majeur, ",
+   {
+    "p": "marien",
+    "t": "fils de marien jannot"
+   },
+   ", le quel marien jannot d’après la déclaration des nommés antoine pignot âgé de soixante trois ans (…) et de françois larigauderie âgé de soixante et dix ans (…)"
+  ],
+  [
+   {
+    "p": "parti",
+    "t": "est parti pour le service militaire depuis plus de vingt et un ans et du quel on a jamais reçu de nouvelles"
+   },
+   ", et fils de ",
+   {
+    "p": "louise",
+    "t": "Louise gendreau avec la quelle il habite"
+   },
+   " le ",
+   {
+    "p": "village",
+    "t": "vilage du Bois-chevron"
+   },
+   " en cette commune."
+  ],
+  [
+   "et ",
+   {
+    "p": "marie",
+    "t": "marie Thomas"
+   },
+   " née en la commune de nouzerines le onze avril mil huit cent six, mineure, assistée D’",
+   {
+    "p": "pmarie",
+    "t": "antoine son père et de jeanne jannot sa mère"
+   },
+   ", propriétaires demeurans tous ensemble au ",
+   {
+    "p": "chinaud",
+    "t": "vilage de la chinaud"
+   },
+   " (…)"
+  ],
+  [
+   "déclarons au nom de La Loi que, ",
+   {
+    "p": "unis",
+    "t": "étienne jannot et marie thomas, sont unis par le mariage"
+   },
+   ". De tout ce avons dréssé acte en présence de ",
+   {
+    "p": "jacques",
+    "t": "jacques gendreau âgé de quarante huit ans"
+   },
+   " (…) oncle au futur et de Sylvain gendreau (…) aussi oncle au futur, en présence de ",
+   {
+    "p": "pierre",
+    "t": "pierre jannot âgé de quarante huit ans (…) oncle à la future"
+   },
+   " (…)"
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents d’Étienne Jannot et ceux de Marie Thomas."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Le départ de Marien à l’armée, avant 1804."
+  },
+  {
+   "statut": "À chercher",
+   "texte": "Son régiment et sa mort."
+  }
+ ],
+ "lignee": [
+  [
+   "Marien",
+   "parti avant 1804"
+  ],
+  [
+   "Étienne",
+   "1800"
+  ],
+  [
+   "Barthélemy",
+   "1835"
+  ],
+  [
+   "Marie Honorine",
+   "1879"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Marien Jannot à Camille",
+ "ligneeFin": "Marie Honorine Jannot est l’arrière-arrière-grand-mère de Camille."
+}

@@ -3,7 +3,7 @@
 Site de famille statique : arbre, familles, carte, histoires, photos, actes transcrits.
 
 - `source/` : le site. Aucun outil à installer. Pour l'ouvrir chez soi : `cd source && python3 -m http.server`, puis http://localhost:8000.
-- `outils/construire.py` : fabrique les actes (images, transcriptions, zones surlignées).
+- `outils/construire.py` : fabrique les actes (images, transcriptions, zones surlignées). Les actes des familles des épouses sont dans `outils/epouses.py`. Les pages des huit familles d’épouses (Dagois, Geoffroy, Jannot, Guillot, Pourchy, Aimé, Lhermitte, Telle) sont écrites dans `outils/alliees.py`.
 - `outils/donnees.py` : fabrique l'arbre, la carte, les histoires et les photos.
 - `outils/histoires.py` : textes des histoires et légendes des photos.
 - `outils/pieces.py` : documents surlignés et transcrits montrés dans les histoires.

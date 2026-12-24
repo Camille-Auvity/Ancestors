@@ -122,7 +122,7 @@
    "type": "parent",
    "nom": "Ses parents",
    "lu": "Charles Dagois propriétaire cultivateur et de Catherine Duplaix",
-   "note": "Charles Dagois et Catherine Duplaix sont là, et ils sont d’accord. Le nom Duplaix reste à confirmer.",
+   "note": "Charles Dagois et Catherine Duplaix sont là, et ils sont d’accord. Leur mariage, en 1812, confirme le nom Duplaix.",
    "zones": [
     {
      "p": [
@@ -582,39 +582,35 @@
   },
   {
    "statut": "Probable",
-   "texte": "Les lectures « Buzé » et « Duplaix »."
+   "texte": "La lecture « Buzé »."
   }
  ],
  "lignee": [
   [
-   "Gilbert",
-   "vers 1672"
-  ],
-  [
-   "Pierre",
-   "vers 1710"
-  ],
-  [
-   "Gilbert",
-   "1760, très probable"
-  ],
-  [
    "Denis",
-   "vers 1790"
+   "vers 1722"
   ],
   [
-   "Gabriel",
-   "1827"
+   "Michel",
+   "1748"
   ],
   [
-   "Louis",
-   "1857"
+   "Charles",
+   "1791"
+  ],
+  [
+   "Jean",
+   "1814"
+  ],
+  [
+   "Catherine",
+   "1859"
   ],
   [
    "Victor",
    "1893"
   ]
  ],
- "ligneeTitre": "La lignée, de Gilbert Auvity à Camille",
- "ligneeFin": "Victor Auvity est l’arrière-grand-père de Camille."
+ "ligneeTitre": "La lignée, de Denis Dagois à Camille",
+ "ligneeFin": "Catherine Dagois est l’arrière-arrière-grand-mère de Camille."
 }

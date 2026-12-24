@@ -1,0 +1,764 @@
+{
+ "titre": "Mariage de Victor Émile Lhermitte et Angélique Prévost",
+ "date": "9 juillet 1864",
+ "lieu": "Nanteuil-Vichel, aujourd’hui Vichel-Nanteuil (Aisne)",
+ "cadre": [
+  90,
+  1040,
+  1760,
+  2560
+ ],
+ "resume": "Il est domestique, elle est couturière et n’a plus ses parents. L’acte remonte jusqu’à ses quatre grands-parents : une seule page donne trois générations. Vingt-deux ans plus tard naîtra leur fille Angèle.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Manouvrier",
+   "Un homme qui travaille de ses mains, payé à la journée."
+  ],
+  [
+   "Domestique",
+   "Un ouvrier logé et nourri chez son patron."
+  ]
+ ],
+ "source": "Archives départementales de l’Aisne, Nanteuil-Vichel, 5Mi1235, 1863-1882, vues 14 et 15, acte 10. Trois pages assemblées.",
+ "personne": -1,
+ "image": "images/lhermitte-prevost-1864.jpg",
+ "largeur": 5320,
+ "hauteur": 2856,
+ "numeros": false,
+ "lien": "https://archives.aisne.fr/ark:/63271/vta200bc0af8dc43e09/daogrp/0/14",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’An mil huit cent soixante quatre, le neuvième jour du mois de Juillet",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       556,
+       1092
+      ],
+      [
+       1744,
+       1102
+      ],
+      [
+       1744,
+       1172
+      ],
+      [
+       556,
+       1162
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       505,
+       1164
+      ],
+      [
+       1089,
+       1164
+      ],
+      [
+       1089,
+       1234
+      ],
+      [
+       505,
+       1234
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "victor",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Victor Emile Lhermitte, domestique âgé de vingt six ans",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       930,
+       1548
+      ],
+      [
+       1744,
+       1558
+      ],
+      [
+       1744,
+       1628
+      ],
+      [
+       930,
+       1618
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       505,
+       1615
+      ],
+      [
+       1002,
+       1615
+      ],
+      [
+       1002,
+       1685
+      ],
+      [
+       505,
+       1685
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sommelans",
+   "type": "lieu",
+   "nom": "Où il est né",
+   "lu": "né à Sommelans",
+   "note": "Les registres de Sommelans ont été détruits pendant la guerre de 14-18, puis recopiés en 1930.",
+   "zones": [
+    {
+     "p": [
+      [
+       1007,
+       1615
+      ],
+      [
+       1396,
+       1615
+      ],
+      [
+       1396,
+       1685
+      ],
+      [
+       1007,
+       1685
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Victor Bonaventure Lhermitte, âgé de cinquante six ans, manouvrier",
+   "note": "Il louait ses bras à la journée.",
+   "zones": [
+    {
+     "p": [
+      [
+       1519,
+       1815
+      ],
+      [
+       1744,
+       1818
+      ],
+      [
+       1744,
+       1888
+      ],
+      [
+       1519,
+       1885
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       505,
+       1881
+      ],
+      [
+       1744,
+       1883
+      ],
+      [
+       1744,
+       1953
+      ],
+      [
+       505,
+       1951
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       505,
+       1943
+      ],
+      [
+       592,
+       1943
+      ],
+      [
+       592,
+       2013
+      ],
+      [
+       505,
+       2013
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Françoise Félicité Dugué",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       761,
+       1943
+      ],
+      [
+       1452,
+       1943
+      ],
+      [
+       1452,
+       2013
+      ],
+      [
+       761,
+       2013
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angelique",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Angélique Prévost, couturière",
+   "note": "Elle a 21 ans. Elle est née au village le 1er février 1843.",
+   "zones": [
+    {
+     "p": [
+      [
+       945,
+       2135
+      ],
+      [
+       1739,
+       2140
+      ],
+      [
+       1739,
+       2210
+      ],
+      [
+       945,
+       2205
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prevost",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Pierre Théodore Prévost",
+   "note": "Mort en 1851. Angélique avait 8 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2206,
+       318
+      ],
+      [
+       2720,
+       320
+      ],
+      [
+       2720,
+       390
+      ],
+      [
+       2206,
+       388
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anastasie",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Anastasie Lefèvre, décédée à Clermont (Oise)",
+   "note": "Morte le 20 janvier 1862, à 80 kilomètres de chez elle. On ne sait pas pourquoi elle était là-bas.",
+   "zones": [
+    {
+     "p": [
+      [
+       2312,
+       517
+      ],
+      [
+       3270,
+       517
+      ],
+      [
+       3270,
+       587
+      ],
+      [
+       2312,
+       587
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gp",
+   "type": "parent",
+   "nom": "Du côté de son père",
+   "lu": "Jean Louis Prévost (…) Marie Madeleine Bricoteau",
+   "note": "Ses grands-parents, morts en 1810 et en 1813.",
+   "zones": [
+    {
+     "p": [
+      [
+       2711,
+       845
+      ],
+      [
+       3162,
+       845
+      ],
+      [
+       3162,
+       915
+      ],
+      [
+       2711,
+       915
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2711,
+       973
+      ],
+      [
+       3396,
+       973
+      ],
+      [
+       3396,
+       1043
+      ],
+      [
+       2711,
+       1043
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gm",
+   "type": "parent",
+   "nom": "Du côté de sa mère",
+   "lu": "Antoine Lefèvre (…) Marie Anne Gadiot",
+   "note": "Ses autres grands-parents, morts en 1846 et en 1832.",
+   "zones": [
+    {
+     "p": [
+      [
+       2259,
+       1231
+      ],
+      [
+       2635,
+       1231
+      ],
+      [
+       2635,
+       1301
+      ],
+      [
+       2259,
+       1301
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3335,
+       1309
+      ],
+      [
+       3454,
+       1309
+      ],
+      [
+       3454,
+       1379
+      ],
+      [
+       3335,
+       1379
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2197,
+       1364
+      ],
+      [
+       2560,
+       1364
+      ],
+      [
+       2560,
+       1434
+      ],
+      [
+       2197,
+       1434
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unis",
+   "type": "lieu",
+   "nom": "Le oui",
+   "lu": "Victor Emile Lhermitte et Angelique Prévost sont unis par le Mariage",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       4210,
+       825
+      ],
+      [
+       5318,
+       832
+      ],
+      [
+       5318,
+       902
+      ],
+      [
+       4210,
+       895
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       4081,
+       893
+      ],
+      [
+       4797,
+       893
+      ],
+      [
+       4797,
+       963
+      ],
+      [
+       4081,
+       963
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frere",
+   "type": "temoin",
+   "nom": "Le frère du marié",
+   "lu": "Eugène Félix Lhermitte âgé de vingt trois ans",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       5202,
+       965
+      ],
+      [
+       5318,
+       965
+      ],
+      [
+       5318,
+       1035
+      ],
+      [
+       5202,
+       1035
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       4068,
+       1019
+      ],
+      [
+       4999,
+       1029
+      ],
+      [
+       4999,
+       1099
+      ],
+      [
+       4068,
+       1089
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oncle",
+   "type": "temoin",
+   "nom": "Son oncle",
+   "lu": "Louis Joseph Cahanier",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       4572,
+       1091
+      ],
+      [
+       5089,
+       1091
+      ],
+      [
+       5089,
+       1161
+      ],
+      [
+       4572,
+       1161
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signer",
+   "type": "doute",
+   "nom": "Qui ne signe pas ?",
+   "lu": "excepté l’Epouse et la mère de l’Epoux",
+   "note": "Les deux femmes n’ont pas appris à écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       4599,
+       1608
+      ],
+      [
+       5318,
+       1612
+      ],
+      [
+       5318,
+       1682
+      ],
+      [
+       4599,
+       1678
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       4072,
+       1667
+      ],
+      [
+       5193,
+       1667
+      ],
+      [
+       5193,
+       1737
+      ],
+      [
+       4072,
+       1737
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’An mil huit cent soixante quatre, le neuvième jour du mois de Juillet"
+   },
+   " à onze heures du matin (…)"
+  ],
+  [
+   "Ont comparu ",
+   {
+    "p": "victor",
+    "t": "Victor Emile Lhermitte, domestique âgé de vingt six ans"
+   },
+   ", ",
+   {
+    "p": "sommelans",
+    "t": "né à Sommelans"
+   },
+   " le trois Février mil huit cent trente huit (…) fils majeur de ",
+   {
+    "p": "pere",
+    "t": "Victor Bonaventure Lhermitte, âgé de cinquante six ans, manouvrier"
+   },
+   ", et de ",
+   {
+    "p": "mere",
+    "t": "Françoise Félicité Dugué"
+   },
+   ", âgée de cinquante et un ans (…) ici présents et consentants, d’une part"
+  ],
+  [
+   "Et demoiselle ",
+   {
+    "p": "angelique",
+    "t": "Angélique Prévost, couturière"
+   },
+   ", âgée de vingt et un ans, née à Nanteuil-Vichel (…) fille majeure de ",
+   {
+    "p": "prevost",
+    "t": "Pierre Théodore Prévost"
+   },
+   " décédé à Nanteuil Vichel, le huit Mai mil huit cent cinquante et un (…) et de ",
+   {
+    "p": "anastasie",
+    "t": "Anastasie Lefèvre, décédée à Clermont (Oise)"
+   },
+   " le vingt Janvier mil huit cent soixante deux (…)"
+  ],
+  [
+   "petite fille du côté paternel de ",
+   {
+    "p": "gp",
+    "t": "Jean Louis Prévost (…) et de Marie Madeleine Bricoteau"
+   },
+   " (…) et du coté maternel, petite fille de ",
+   {
+    "p": "gm",
+    "t": "Antoine Lefèvre (…) et de Marie Anne Gadiot"
+   },
+   " (…)"
+  ],
+  [
+   "déclarons au nom de la Loi que ",
+   {
+    "p": "unis",
+    "t": "Victor Emile Lhermitte et Angelique Prévost sont unis par le Mariage"
+   }
+  ],
+  [
+   "De quoi nous avons rédigé acte en présence de ",
+   {
+    "p": "frere",
+    "t": "Eugène Félix Lhermitte âgé de vingt trois ans"
+   },
+   ", domestique frère de l’époux et ",
+   {
+    "p": "oncle",
+    "t": "Louis Joseph Cahanier"
+   },
+   " âgé de quarante neuf ans domestique oncle de l’époux (…)"
+  ],
+  [
+   "et ont les témoins et les comparants signé avec nous le présent acte, ",
+   {
+    "p": "signer",
+    "t": "excepté l’Epouse et la mère de l’Epoux"
+   },
+   " qui ont déclaré ne savoir signer."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Victor Émile, ceux d’Angélique, et ses quatre grands-parents à elle."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "vers 1766"
+  ],
+  [
+   "Victor Bonaventure",
+   "1807"
+  ],
+  [
+   "Victor Émile",
+   "1838"
+  ],
+  [
+   "Angèle",
+   "1886"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lhermitte à Camille",
+ "ligneeFin": "Angèle Lhermitte est l’arrière-arrière-grand-mère de Camille."
+}

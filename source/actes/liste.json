@@ -141,6 +141,22 @@
  },
  {
   "famille": "Floquet",
+  "id": "berthomier-berthomier-1848",
+  "titre": "Mariage de Sébastien et Léonarde Berthomier",
+  "date": "25 avril 1848",
+  "lieu": "Clugnat (Creuse)",
+  "annee": 1848,
+  "p": [
+   "sebastien-berthomier-1820",
+   "leonarde-berthomier-1831",
+   "clement-berthomier-1781",
+   "anne-brunet-1790",
+   "jean-berthomier-1794",
+   "gilberte-vernaudon-1794"
+  ]
+ },
+ {
+  "famille": "Floquet",
   "id": "floquet-dumery-1868",
   "titre": "Mariage de Pierre Floquet et Madeleine Dumery",
   "date": "10 août 1868",
@@ -176,10 +192,10 @@
   "p": [
    "etienne-geoffroy-1844",
    "marie-berthomier-1851",
-   "charles-geoffroy",
-   "jeanne-demaison",
-   "sebastien-berthomier",
-   "leonarde-berthomier"
+   "charles-geoffroy-1814",
+   "jeanne-demaison-1823",
+   "sebastien-berthomier-1820",
+   "leonarde-berthomier-1831"
   ]
  },
  {
@@ -363,6 +379,22 @@
  },
  {
   "famille": "Beaujard",
+  "id": "jannot-thomas-1825",
+  "titre": "Mariage d’Étienne Jannot et Marie Thomas",
+  "date": "8 février 1825",
+  "lieu": "Nouzerines (Creuse)",
+  "annee": 1825,
+  "p": [
+   "etienne-jannot-1800",
+   "marie-thomas-1806",
+   "marien-jannot",
+   "louise-gendreau",
+   "antoine-thomas",
+   "jeanne-jannot"
+  ]
+ },
+ {
+  "famille": "Beaujard",
   "id": "beaujard-ladet-1850",
   "titre": "Mariage d’Antoine Beaujard et Jeanne Ladet",
   "date": "25 juin 1850",
@@ -398,10 +430,10 @@
   "p": [
    "barthelemy-jannot-1835",
    "anne-aussanaire-1840",
-   "etienne-jannot",
-   "marie-thomas",
-   "silvain-aussanaire",
-   "elisabeth-darquet"
+   "etienne-jannot-1800",
+   "marie-thomas-1806",
+   "silvain-aussanaire-1795",
+   "elisabeth-darquet-1804"
   ]
  },
  {
@@ -548,6 +580,22 @@
  },
  {
   "famille": "Rapinat",
+  "id": "guillot-desjobert-1826",
+  "titre": "Mariage de Louis Guillot et Jeanne Desjobert",
+  "date": "27 février 1826",
+  "lieu": "Saint-Dizier-les-Domaines (Creuse)",
+  "annee": 1826,
+  "p": [
+   "louis-guillot-1798",
+   "jeanne-desjobert-1801",
+   "silvain-guillot",
+   "marie-lacoste",
+   "silvain-desjobert",
+   "jeanne-maldant"
+  ]
+ },
+ {
+  "famille": "Rapinat",
   "id": "pierre-rapinat-1838",
   "titre": "Décès de Pierre Rapinat",
   "date": "25 janvier 1838",
@@ -581,8 +629,8 @@
   "p": [
    "pierre-guillot-1827",
    "anne-mazurier-1828",
-   "louis-guillot",
-   "jeanne-desjobert",
+   "louis-guillot-1798",
+   "jeanne-desjobert-1801",
    "marie-mazurier"
   ]
  },
@@ -727,6 +775,22 @@
  },
  {
   "famille": "Auvity",
+  "id": "dagois-duplaix-1812",
+  "titre": "Mariage de Charles Dagois et Catherine Duplaix",
+  "date": "24 novembre 1812",
+  "lieu": "Préveranges (Cher)",
+  "annee": 1812,
+  "p": [
+   "charles-dagois-1791",
+   "catherine-duplaix-1796",
+   "michel-dagois-1748",
+   "francoise-thomas-1753",
+   "jean-duplaix-1761",
+   "anne-moutat-1760"
+  ]
+ },
+ {
+  "famille": "Auvity",
   "id": "auvity-amichaut-1814",
   "titre": "Mariage de Denis Auvity, sous le nom de Léonard, et Françoise Amichaut",
   "date": "26 juillet 1814",
@@ -775,10 +839,10 @@
   "p": [
    "jean-dagois-1814",
    "marie-rupon-1821",
-   "charles-dagois",
-   "catherine-duplaix",
-   "michel-rupon",
-   "marie-retat"
+   "charles-dagois-1791",
+   "catherine-duplaix-1796",
+   "michel-rupon-1785",
+   "marie-retat-1794"
   ]
  },
  {
@@ -817,8 +881,8 @@
   "annee": 1873,
   "p": [
    "marie-rupon-1821",
-   "michel-rupon",
-   "marie-retat",
+   "michel-rupon-1785",
+   "marie-retat-1794",
    "jean-dagois-1814"
   ]
  },
@@ -942,6 +1006,22 @@
  },
  {
   "famille": "Volle",
+  "id": "aime-chambonnet-1841",
+  "titre": "Mariage de Jean Pierre Aimé et Jeanne Chambonnet",
+  "date": "22 février 1841",
+  "lieu": "Saint-Genest-Lachamp (Ardèche)",
+  "annee": 1841,
+  "p": [
+   "jean-aime-1812",
+   "jeanne-chambonnet-1820",
+   "jean-aime-1785",
+   "jeanne-berthiaud-1781",
+   "jean-chambonnet-1776",
+   "suzanne-collange-1778"
+  ]
+ },
+ {
+  "famille": "Volle",
   "id": "andre-volle-1848",
   "titre": "Naissance d’André Volle",
   "date": "16 août 1848",
@@ -990,10 +1070,10 @@
   "p": [
    "henri-aime-1855",
    "julie-monteil-1857",
-   "jean-aime",
-   "jeanne-chambonnet",
+   "jean-aime-1812",
+   "jeanne-chambonnet-1820",
    "jacques-monteil-1829",
-   "victoire-chaursabel"
+   "henriette-chaussabel-1828"
   ]
  },
  {
@@ -1180,6 +1260,22 @@
  },
  {
   "famille": "Velay",
+  "id": "pourchy-pinet-1832",
+  "titre": "Mariage de Pierre Michel Pourchy et Marie Pinet",
+  "date": "10 janvier 1832",
+  "lieu": "Agnielles (Hautes-Alpes)",
+  "annee": 1832,
+  "p": [
+   "pierre-pourchy-1805",
+   "marie-pinet-1808",
+   "joseph-pourchy",
+   "francoise-aubepin",
+   "jacques-pinet",
+   "marguerite-bonnet"
+  ]
+ },
+ {
+  "famille": "Velay",
   "id": "antoine-vellein-1860",
   "titre": "Décès d’Antoine Jacques Vellein",
   "date": "13 février 1860",
@@ -1237,7 +1333,7 @@
   "p": [
    "marie-pourchy-1875",
    "jean-pourchy-1841",
-   "thercide-uzet-1847"
+   "thercide-uzet-1848"
   ]
  },
  {
@@ -1262,7 +1358,7 @@
    "jules-velay-1869",
    "marie-pourchy-1875",
    "jean-pourchy-1841",
-   "thercide-uzet-1847"
+   "thercide-uzet-1848"
   ]
  },
  {
@@ -1352,6 +1448,26 @@
  },
  {
   "famille": "Lepreux",
+  "id": "lhermitte-prevost-1864",
+  "titre": "Mariage de Victor Émile Lhermitte et Angélique Prévost",
+  "date": "9 juillet 1864",
+  "lieu": "Nanteuil-Vichel, aujourd’hui Vichel-Nanteuil (Aisne)",
+  "annee": 1864,
+  "p": [
+   "victor-emile-lhermitte-1838",
+   "angelique-prevost-1843",
+   "victor-lhermitte-1807",
+   "francoise-dugue-1812",
+   "pierre-prevost-1795",
+   "anastasie-lefevre-1804",
+   "jean-prevost",
+   "marie-bricoteau",
+   "antoine-lefevre",
+   "marie-gadiot"
+  ]
+ },
+ {
+  "famille": "Lepreux",
   "id": "lepreux-crouzet-1882",
   "titre": "Mariage de Joseph Lepreux et Delphine Crouzet",
   "date": "21 janvier 1882",
@@ -1386,7 +1502,7 @@
   "annee": 1886,
   "p": [
    "angele-lhermitte-1886",
-   "emile-lhermitte-1838",
+   "victor-emile-lhermitte-1838",
    "angelique-prevost-1843"
   ]
  },
@@ -1540,14 +1656,14 @@
   "p": [
    "pierre-telle-1823",
    "marie-thibauville-1825",
-   "pierre-telle",
+   "pierre-telle-1781",
    "philippine-caze",
-   "francois-telle",
-   "genevieve-solem",
+   "francois-telle-1737",
+   "genevieve-solem-1744",
    "fidele-caze",
    "marie-robert",
-   "pierre-thibauville",
-   "marie-herbaud-1789"
+   "pierre-francois-thibauville-1780",
+   "marie-herbaud-1788"
   ]
  },
  {

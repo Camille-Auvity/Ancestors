@@ -2,12 +2,12 @@
 import {P,SOSA as TOUS,HA,esc,ico,annees,coul,enfants,fratrie,STATUT} from './app.js';
 const NF=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins'];
 const gen=n=>31-Math.clz32(n),usage=p=>p.v?['',p.n]:[p.n.split(' ').length>1?nomDe(p):'',p.c];
-const nomDe=p=>p.n.startsWith(p.c)?p.n.slice(p.c.length).trim().split(' ').pop():p.n.split(' ').pop();
+const nomDe=q=>{const p={...q,n:q.n.replace(/ \(.*\)$/,'')};return p.n.startsWith(p.c)?p.n.slice(p.c.length).trim().split(' ').pop():p.n.split(' ').pop()};
 const ton=n=>{const g=gen(n);if(g===0)return'#fff';if(g<3){const a=n<<(3-g),f=NF.slice(a-8,a-8+(1<<(3-g)));return`color-mix(in oklab,var(--${f[0]}) 42%,color-mix(in oklab,var(--${f[f.length-1]}) 38%,#fff))`.replace('42%',g===1?'30%':'34%')}
  const f=NF[(n>>(g-3))-8];return`color-mix(in srgb,var(--${f}) ${Math.max(20,52-(g-3)*7+(n&1?0:5))}%,#fff)`};
 
-export function eventail({gens,petit,nu,entier,hardy}){
- const SOSA=hardy?HA:TOUS,serre=entier||hardy,teinte=hardy?n=>`color-mix(in srgb,var(--Hardy) ${52-gen(n)*6+(n&1?0:7)}%,#fff)`:ton;
+export function eventail({gens,petit,nu,entier,hardy,part:sien,couleur}){
+ if(sien)hardy=1;const SOSA=sien||(hardy?HA:TOUS),serre=entier||hardy,teinte=hardy?n=>`color-mix(in srgb,var(--${couleur||'Hardy'}) ${52-gen(n)*6+(n&1?0:7)}%,#fff)`:ton;
  const h=entier?170:petit?0:0,R=entier?[95,...Array.from({length:gens},(_,i)=>95+(i+1)*165)]:petit?[78,190,330,500]:nu?[60,140,220,300,380,460]:gens>4?[72,166,262,356,456,576]:[74,168,268,378,520];
  const poids={},calc=n=>poids[n]=gen(n)>=gens||(!SOSA[2*n]&&!SOSA[2*n+1])?1:(SOSA[2*n]?calc(2*n):0)+(SOSA[2*n+1]?calc(2*n+1):0);if(serre)calc(1);
  const o=[],t=[],pt=(r,a)=>`${(r*Math.cos(a)).toFixed(1)} ${(r*Math.sin(a)).toFixed(1)}`;let id=0;
@@ -23,7 +23,7 @@ export function eventail({gens,petit,nu,entier,hardy}){
   if(pa)part(2*n,a,c);if(ma)part(2*n+1,c,b)};
  const Z=R[gens];
  if(entier)part(1,Math.PI/2,Math.PI*2.5);else part(1,Math.PI,2*Math.PI);
- const coeur=nu?`<circle r="${R[0]}" fill="var(--parent)"/>`:`<a href="#arbre-${SOSA[1]}" aria-label="${P[SOSA[1]].c}, le point de départ"><circle r="${R[0]-3}" fill="var(--parent)"/><text class="gros" y="${entier?12:-R[0]*.3}" text-anchor="middle" font-size="${entier?40:petit?34:29}">${P[SOSA[1]].c}</text></a>`;
+ const coeur=nu?`<circle r="${R[0]}" fill="var(--parent)"/>`:`<a href="#arbre-${SOSA[1]}" aria-label="${P[SOSA[1]].c}, le point de départ"><circle r="${R[0]-3}" fill="var(--parent)"/><text class="gros" y="${entier?12:-R[0]*.3}" text-anchor="middle" font-size="${Math.min(entier?40:petit?34:29,R[0]*3.7/P[SOSA[1]].c.length)}">${P[SOSA[1]].c}</text></a>`;
  return`<svg class="eventail" viewBox="${-Z-4} ${-Z-4} ${2*Z+8} ${entier?2*Z+8:Z+6}"${nu?' preserveAspectRatio="xMidYMax slice" aria-hidden="true"':' role="group" aria-label="Arbre en éventail"'}><defs>${t.join('')}</defs><clipPath id="demi${hardy?2:petit?1:0}"><rect x="${-Z-4}" y="${-Z-4}" width="${2*Z+8}" height="${Z+4}"/></clipPath>${o.join('')}${entier?coeur:`<g clip-path="url(#demi${hardy?2:petit?1:0})">${coeur}</g>`}</svg>`}
 
 const tete=(quoi)=>`<div class="arbre-tete"><h1>L’arbre</h1><div class="choix"><a href="#arbre-cam"${quoi?'':' aria-current="page"'}>De proche en proche</a><a href="#arbre-tout"${quoi?' aria-current="page"':''}>Vue d’ensemble</a></div></div>`;
