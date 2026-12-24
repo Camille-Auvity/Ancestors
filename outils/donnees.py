@@ -20,6 +20,7 @@ for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
 VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh'}
+VIV-={'maurice'}      # décès inconnu, publié avec l'accord de Camille (24/12/2026)
 MOIS='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
 def date(s,mort=False):
     if not s:return ''
@@ -101,7 +102,8 @@ def rel(k):
         if fr:return ('Sœur' if f else 'Frère')+(' de Camille' if fr[0]=='cam' else f' {de(prenom(fr[0]))}, {rel(fr[0])[0].lower()+rel(fr[0])[1:]}')
     return None
 de=lambda n:('d’' if n[0] in 'AEIOUÉHY' else 'de ')+n
-M=lig(ns['M']);CPL={}
+M=[x for x in lig(ns['M']) if x[:3]!=['maurice','','1948-02-23']]      # sa seconde femme, peut-être vivante, n'est pas nommée
+CPL={}
 for r in M:
     for a,b in((r[0],r[1]),(r[1],r[0])):
         if a in P:CPL.setdefault(a,[]).append((b if b in P else '',r))
@@ -312,6 +314,7 @@ for e in D['E']:
     if e[2] not in CP or (k,str(e[0])) in PRV:continue
     d=e[5] or ''
     if k=='auguste' and (e[0]==1935):continue
+    if k=='maurice' and 'Second mariage' in d:d='Second mariage'
     if any(b in VIV and e[3]=='Mariage' for b,_ in CPL.get(k,[])):continue
     e=list(e);e[1]=clair(str(e[1])) if e[1] else 'Date inconnue';e[5]=clair(re.sub(r'\s*\((dit par|témoignage)[^)]*\)','',d));E.append(e)
 use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}

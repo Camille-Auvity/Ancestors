@@ -107,7 +107,8 @@ Il a six enfants. En octobre 1917, l'armée le détache dans une ferme de Bétê
 Exempté à 20 ans, Pierre Gabriel est repris par l'armée en mars 1917, malgré un coude droit bloqué. On l'envoie dans l'artillerie, puis on le détache dans une ferme de La Cellette en décembre de la même année.
 Un Gabriel Floquet, cultivateur à La Cellette, est témoin au mariage d'Ernestine en 1920. C'est peut-être lui.
 @francoisf79
-François fait son service en Algérie, de décembre 1900 à janvier 1903. Il en revient avec un certificat de bonne conduite.
+À 16 ans, le 27 octobre 1895, François est condamné à un an de prison pour vol par la cour d'assises de la Creuse. Il sort plus tôt, en liberté conditionnelle, en 1896.
+Il fait son service en Algérie, de décembre 1900 à janvier 1903, au 1er bataillon d'infanterie légère d'Afrique. L'armée y envoyait les jeunes gens qui avaient été condamnés. Il en revient avec un certificat de bonne conduite. Le 4 novembre 1903, la cour d'appel d'Agen le réhabilite.
 Il devient facteur à Bétête. En juin 1917, l'armée se sert de son métier : il distribue le courrier des soldats, au service du Trésor et postes.
 @jeanf13
 Jean naît à Bussière-Saint-Georges. Son acte de mariage le dit né en 1816, à tort : son acte de naissance est de 1813. Il vit ensuite aux Coussières, à Saint-Marien.
@@ -279,6 +280,10 @@ Jacques vit au mas de Combechave, à Mézilhac. Il a au moins sept enfants avec 
 Louis naît à Lucy-le-Bocage, dans l'Aisne. Il mesure 1,73 m et fait son service au 67e régiment d'infanterie, de 1905 à 1907.
 Il entre à la Compagnie de l'Est. En 1912, il est lampiste : il s'occupe des lampes des gares et des trains. Pendant toute la guerre, l'armée le laisse au chemin de fer.
 La famille suit ses postes. Ses filles naissent à Provins, à Aÿ, à Villiers-Saint-Georges. En 1921, il est employé de gare à Magenta, dans la Marne, et loge 27 rue de l'École-Maternelle. Il meurt à 88 ans.
+@maurice
+Maurice naît 27 rue de l'École-Maternelle, à Magenta, le 23 avril 1920. Son père est employé au chemin de fer, comme les deux témoins de l'acte.
+Il épouse Yvette Desjardins le 21 avril 1941, deux jours avant ses 21 ans. Le tribunal de Château-Thierry dissout le mariage le 23 mai 1946. Maurice se remarie en février 1948, à Chierry.
+On ne sait pas ce qu'il est devenu ensuite.
 @lhermitte
 Angèle est la dernière d'une famille de domestiques et de manouvriers de l'Aisne. Son père a 47 ans à sa naissance, sa mère bientôt 43. Son frère Félix Émile est né vingt ans avant elle.
 Elle épouse Louis Lepreux en 1908 et le suit de gare en gare. Elle met au monde au moins six enfants. L'un d'eux, René Louis, est probablement mort tout petit, en 1910.
@@ -321,7 +326,7 @@ Elle meurt à Béziers à 99 ans. Leur mère avait atteint 105 ans, et Marcelle 
 Roger est le dernier enfant de Georges et de Marie Philomène. Il a 9 ans quand son père meurt et 14 ans quand la guerre commence. Il meurt à Bordeaux à 84 ans.
 @yvette
 Yvette naît à Celles-sur-Aisne, sixième des sept enfants de Georges et de Marie Philomène. Elle a 11 ans quand son père meurt.
-Elle se marie une première fois, puis, en 1947, elle épouse André Hardy à Saint-Étienne.
+Le 21 avril 1941, elle épouse Maurice Lepreux à Étampes-sur-Marne. Le mariage est dissous en mai 1946. En 1947, elle épouse André Hardy à Saint-Étienne.
 Sa sœur Lucie, installée à Portes-lès-Valence, l'attire dans la vallée du Rhône. À Cruas, Yvette tient « Les Coopérateurs », un commerce d'alimentation. Elle meurt à Valence le 6 juin 1996, à 73 ans.
 @theophile
 Théophile quitte Hordain, le village des Desjardins depuis plus d'un siècle, pour Celles-sur-Aisne, à 120 kilomètres au sud. Son fils aîné, Armand, était né avant son mariage. L'acte de 1871 le reconnaît.
