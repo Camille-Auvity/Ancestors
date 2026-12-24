@@ -307,6 +307,7 @@ passages=[
 ("date","lieu","La date","L’An mil huit cent douze le vingt quatre Novembre","",[[215,528,1105,530]]),
 ("charles","epoux","Le marié","Charles Dagoix tisserand agé de vingt un ans","Charles Dagois, né à Préveranges le 16 octobre 1791.",[[290,750,1083,734]]),
 ("michel","parent","Son père","Défunt michel Dagoix Laboureur","Michel Dagois est mort. Il était laboureur : il travaillait la terre avec ses propres bêtes.",[[711,824,1079,816],[184,887,508,875]]),
+("mort","doute","Une erreur d’un an","le Douze frimaire an cinq","Le maire écrit an cinq, donc le 2 décembre 1796. L’acte de décès de Michel dit an six : il est mort le 2 décembre 1797, chez lui, à Louze.",[[922,862,1075,857],[188,930,465,918]]),
 ("thomas","parent","Sa mère","françoise Thomas","Elle est là, et elle est d’accord.",[[602,918,934,906]]),
 ("catherine","epoux","La mariée","Catherine Duplaix agée de seize ans","Née à Préveranges le 14 mai 1796.",[[966,955,1118,955],[160,1023,563,1012]]),
 ("jean","parent","Son père","Défunt Jean Duplaix Laboureur","Il est mort en 1797. Catherine n’avait pas un an.",[[813,1055,1087,1055],[160,1115,575,1105]]),
@@ -317,13 +318,13 @@ passages=[
 ("cousin","temoin","Son cousin","michel Duplaix","Cousin germain de Catherine.",[[1671,875,2071,861],[1671,992,2075,970]]),
 ("signer","doute","Personne ne signe","ne savoir signer","",[[1660,1148,1984,1134]])],
 lignes=["{date|L’An mil huit cent douze le vingt quatre Novembre} Pardevant Nous Charles Després adjoint demissionnaire et non remplacé de la commune de préveranger (…) sont comparus a dix heures Du matin",
-"{charles|Charles Dagoix tisserand agé de vingt un ans} né en cette Commune le seize octobre mil sept cent quatre vingt onze fils majeur de {michel|Défunt michel Dagoix Laboureur} décédé a Préveranger (…) et de {thomas|françoise Thomas} domiciliée en cette Commune ici présente et consentante",
+"{charles|Charles Dagoix tisserand agé de vingt un ans} né en cette Commune le seize octobre mil sept cent quatre vingt onze fils majeur de {michel|Défunt michel Dagoix Laboureur} décédé a Préveranger {mort|le Douze frimaire an cinq} et de {thomas|françoise Thomas} domiciliée en cette Commune ici présente et consentante",
 "et {catherine|catherine Duplaix agée de seize ans} née en cette Commune le vingt cinq floréal an quatre fille Mineure de {jean|Défunt Jean Duplaix Laboureur} décédé à Préveranger le premier floréal an cinq et d’{moutat|anne Moutat} domiciliée en cette Commune ici présente et consentante (…)",
 "déclarons au nom de la loi que {unis|charles Dagoix et Catherine Duplaix sont unis par le mariage}",
 "de tout ce avons dressé acte en présence de {freres|Jean Dagoix (…) de Pierre Dagoix agé de Vingt trois ans tous les deux tisserants domiciliés en cette Commune et freres de l’Epoux} {oncle|d’antoine Saunier Laboureur} (…) agé de cinquante ans oncle de l’Epouse et de {cousin|michel Duplaix laboureur} (…) Cousin Germain de l’Epouse",
 "lesquels témoins (…) ont déclaré ainsi que les parties contractantes {signer|ne savoir signer}."],
 mots=[["Laboureur","Un paysan qui possède une charrue et des bêtes pour la tirer."],["Floréal an quatre","Le calendrier de la Révolution. Le 25 floréal an IV, c’est le 14 mai 1796."],["Mineure",MARI]],
-apports=[["Prouvé","Les parents de Charles Dagois et ceux de Catherine Duplaix."],["Probable","Leur ancêtre commune, Martine Julien : l’acte n’en parle pas, elle vient de registres plus anciens."]],
+apports=[["Prouvé","Les parents de Charles Dagois et ceux de Catherine Duplaix."],["Corrigé","La mort de Michel Dagois : 1797, et non 1796 comme écrit ici (acte de décès, Préveranges, 3E 702, vues 290 et 291)."],["Probable","Leur ancêtre commune, Martine Julien : l’acte n’en parle pas, elle vient de registres plus anciens."]],
 source=CHER+"3E 705, vues 246 et 247, acte 81. Deux pages assemblées.",lien="https://www.archives18.fr/ark:41383/s00512b7c6ea46a0/512b7c723eee5")
 
 haut('Floquet',id="berthomier-berthomier-1848",fichier="Mariage-Berthomier-Berthomier-1848",h=(24,9),nomEcrit="sebastien",

@@ -147,6 +147,55 @@
    ]
   },
   {
+   "id": "mort",
+   "type": "doute",
+   "nom": "Une erreur d’un an",
+   "lu": "le Douze frimaire an cinq",
+   "note": "Le maire écrit an cinq, donc le 2 décembre 1796. L’acte de décès de Michel dit an six : il est mort le 2 décembre 1797, chez lui, à Louze.",
+   "zones": [
+    {
+     "p": [
+      [
+       922,
+       830
+      ],
+      [
+       1075,
+       825
+      ],
+      [
+       1075,
+       868
+      ],
+      [
+       922,
+       873
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       188,
+       898
+      ],
+      [
+       465,
+       886
+      ],
+      [
+       465,
+       929
+      ],
+      [
+       188,
+       941
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "thomas",
    "type": "parent",
    "nom": "Sa mère",
@@ -566,7 +615,12 @@
     "p": "michel",
     "t": "Défunt michel Dagoix Laboureur"
    },
-   " décédé a Préveranger (…) et de ",
+   " décédé a Préveranger ",
+   {
+    "p": "mort",
+    "t": "le Douze frimaire an cinq"
+   },
+   " et de ",
    {
     "p": "thomas",
     "t": "françoise Thomas"
@@ -631,6 +685,10 @@
   {
    "statut": "Prouvé",
    "texte": "Les parents de Charles Dagois et ceux de Catherine Duplaix."
+  },
+  {
+   "statut": "Corrigé",
+   "texte": "La mort de Michel Dagois : 1797, et non 1796 comme écrit ici (acte de décès, Préveranges, 3E 702, vues 290 et 291)."
   },
   {
    "statut": "Probable",
