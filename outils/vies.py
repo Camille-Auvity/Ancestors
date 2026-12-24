@@ -129,8 +129,8 @@ Justin naît à La Forge, à Bussière-Saint-Georges. Il a 16 ans quand son pèr
 Il part au service en mars 1920, au 121e régiment d'infanterie. Un mois plus tard, il est à l'hôpital de Montluçon : son genou droit est infecté. Il en sort avec le genou bloqué et une jambe raccourcie de près de 6 cm. L'armée le garde deux ans, puis lui verse une pension de 60 %.
 Il épouse Yvonne Rapinat en 1925 et s'installe à Genouillac. En mars 1939, l'armée le note « non récupérable ». Il n'a donc très probablement pas été mobilisé. Il meurt le 19 novembre 1965, à 65 ans.
 @yvonne
-Yvonne naît à Puy-Maury, à Saint-Dizier-les-Domaines. Son père a 51 ans et sa mère 46. Ses trois frères ont vingt ans de plus qu'elle, ou presque.
-Elle a 8 ans quand ils partent tous les trois à la guerre. Félix en revient malade des poumons. Jean disparaît en 1915. Antoine reste dans l'armée et part pour l'Afrique et l'Asie.
+Yvonne naît à Puy-Maury, à Saint-Dizier-les-Domaines. Son père a 51 ans et sa mère 46. Elle est la dernière de sept enfants. Antoine, le plus jeune avant elle, a déjà 12 ans, et Céline en a 23.
+Elle a 8 ans quand ses trois frères partent à la guerre. Félix en revient malade des poumons. Jean disparaît en 1915. Antoine reste dans l'armée et part pour l'Afrique et l'Asie.
 Ses parents sont morts quand elle se marie, à 18 ans, avec Justin Beaujard. Elle meurt le 23 mai 1994, à 87 ans.
 @jacquesb
 Jacques naît au Verger, à Nouzerines. Il a 8 ans quand il perd, la même quinzaine, son petit frère Jean et son père Silvain. « Fils aîné de veuve », il ne fait qu'un an de service.
@@ -176,25 +176,33 @@ René est tisserand. Il se marie en février 1743 et meurt en juin 1744, un an a
 @jeanr
 Jean naît au Batteix, à Châtelus-Malvaleix, le village des Rapinat depuis au moins 1785. Il est maçon et mesure 1,59 m.
 Il fait six mois de service en 1875 et 1876. L'armée le réforme en 1888 pour des rhumatismes.
-Il épouse Anne Guillot en 1878. Vingt-huit ans séparent leur mariage de la naissance d'Yvonne, leur dernière fille connue. Il voit partir ses trois fils en 1914. Il meurt avant 1925.
+Il épouse Anne Guillot en 1878. Ils ont sept enfants en vingt-six ans, de Pierre, en 1880, à Yvonne, en 1906. Pierre meurt à 2 ans. Jean voit partir ses trois fils en 1914. Il meurt avant 1925.
 @guillot
 Anne perd sa mère à 5 ans et son père à 10 ans. Son père, Pierre, maçon, meurt loin de chez lui, à Tantonville, en Lorraine.
-Elle se marie à 18 ans et a sa dernière fille, Yvonne, à 46 ans. Elle meurt avant 1925.
+Elle se marie à 18 ans. Elle a sept enfants : le premier, Pierre, meurt à 2 ans, et la dernière, Yvonne, naît quand elle a 46 ans. Elle meurt avant 1925.
 @felixr
-Félix est maçon. Il fait son service de 1906 à 1908 au 78e régiment d'infanterie, comme soutien de famille.
-Il repart le 3 août 1914, rejoint le front en octobre, et en revient malade des bronches en mars 1915. En octobre 1917, il travaille dans un atelier militaire de Vincennes. Il est libéré en mars 1919.
+Félix naît à Villeveix, à La Cellette. Il est maçon. Il fait son service de 1906 à 1908 au 78e régiment d'infanterie, comme soutien de famille.
+Il épouse Antoinette Françoise Perrot le 10 janvier 1914. Il repart le 3 août, rejoint le front en octobre, et en revient malade des bronches en mars 1915. En octobre 1917, il travaille dans un atelier militaire de Vincennes. Il est libéré en mars 1919.
 Ses poumons ne guérissent pas. L'armée le réforme et lui verse une pension, qui devient définitive en 1931. Il reste vivre à Vincennes.
 @jeanr87
-Jean naît à La Cellette. Il est maçon comme son père. Il fait son service au 28e bataillon de chasseurs, en 1908. En 1911, il habite Montreuil, près de Paris.
+Jean naît à Villeveix, à La Cellette. Dans les recensements, sa famille l'appelle très probablement Julien. Il est maçon comme son père. Il fait son service au 28e bataillon de chasseurs, en 1908. En 1911, il habite Montreuil, près de Paris.
 En août 1914, il rejoint le 7e régiment d'infanterie coloniale. Il disparaît le 15 mai 1915, à Ville-sur-Tourbe, dans la Marne, le soir où trois mines allemandes explosent sous la tranchée. Il avait 27 ans.
 Il faut attendre le 8 juillet 1921 pour qu'un tribunal, à Chambon, fixe la date de sa mort. Il est « Mort pour la France ».
 @antoiner
-Antoine est le dernier des trois fils. Il est maçon, puis soldat pendant presque trente ans, campagnes comprises.
+Antoine est le dernier des fils. Au recensement de 1911, il est très probablement le garçon appelé Alphonse. Il est maçon, puis soldat pendant presque trente ans, campagnes comprises.
 Il est blessé quatre fois : à Sarrebourg en août 1914, à Ypres en décembre, à Aubérive en avril 1917 et à Ambleny en juin 1918. Il est cité deux fois, puis rejoint les chars d'assaut.
 Après la guerre, il choisit de rester. L'armée l'envoie à Wiesbaden, à Tombouctou, à Haïphong, puis à Shanghai, où il débarque le 16 avril 1927. Il prend sa retraite en novembre 1928 et s'installe à Pons, en Charente-Maritime.
 Il épouse Marie Louise Henriette Drouillard et lui survit. En 1961, le maire de Pons lui remet la Légion d'honneur. Il meurt treize ans après, jour pour jour, au 60 de la rue Émile-Combes.
 @celiner
-Céline a 23 ans quand sa sœur Yvonne naît. Elle vit alors à Pradelette, à Clugnat. Sa naissance n'a été trouvée ni à Saint-Dizier-les-Domaines ni à Châtelus-Malvaleix.
+Céline est son prénom de tous les jours. À l'état civil, elle s'appelle Antoinette. Elle naît à Villeveix, à La Cellette.
+Elle se marie à 17 ans, en 1901, avec Jean Gabriel Danton, un maçon de Clugnat. Ils vivent à Pradelette.
+En 1906, à 23 ans, elle est présente à la naissance de sa sœur Yvonne et va la déclarer à la mairie. En 1911, elle est chez ses parents le jour du recensement.
+@pierrer80
+Pierre est l'aîné des sept enfants. Il naît à Villeveix, à La Cellette, le lendemain de Noël 1880.
+Il meurt à 2 ans, en août 1883. L'acte de décès l'appelle Jean Baptiste, mais c'est très probablement le même enfant.
+@marier89
+Marie naît à Villeveix, à La Cellette. Dans la famille, on l'appelle Mélanie, comme dans les recensements de 1901, 1906 et 1911.
+Elle est domestique à Châtelus-Malvaleix quand elle épouse Jean Prosper Pinet, un cultivateur, en avril 1913. Elle meurt à Châtelus-Malvaleix en 1977, à 87 ans.
 @silvestre
 Il s'appelle Silvestre à sa naissance et à son mariage. En 1854, l'acte de son fils l'appelle Silvain. En 1878, un autre l'appelle Pierre. C'est pourtant le même homme : même femme, même village, et un seul mariage possible.
 Il est maçon. Avant de se marier, il habite Roches, à quelques kilomètres du Batteix.

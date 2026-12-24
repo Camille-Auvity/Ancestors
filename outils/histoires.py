@@ -337,7 +337,7 @@ dict(id='macons',titre='Les maçons de la Creuse',quand='1808-1960',fam=['Rapina
  ('t','Pierre Guillot, maçon à Puymaury, perd sa femme juste avant Noël 1864. Il reste avec une petite Anne de 5 ans. En avril 1870, il meurt à Tantonville, près de Nancy, à plus de 400 kilomètres. Anne a 10 ans.'),
  ('a','guillot-mazurier-1851'),
  ('h','De père en fils'),
- ('t','Anne épouse un maçon, Jean Rapinat, fils de maçon. Leurs trois garçons apprennent le métier. Félix s’installe à Vincennes, Jean à Montreuil, près de Paris. Antoine habite un moment la Somme, puis devient soldat.'),
+ ('t','Anne épouse un maçon, Jean Rapinat, fils de maçon. Trois de leurs garçons apprennent le métier. Félix s’installe à Vincennes, Jean à Montreuil, près de Paris. Antoine habite un moment la Somme, puis devient soldat.'),
  ('a','rapinat-guillot-1878'),
  ('t','Chez les Auvity, Jules est maçon avant la Grande Guerre. Un siècle et demi après Pierre Geoffroy, Camille Roger, le grand-père de Camille, est encore maçon.')],
  sur='Les métiers et les lieux de décès sont écrits dans les actes et les fiches militaires.',suppose='Que Pierre Geoffroy et Pierre Guillot soient morts sur un chantier est une déduction. Aucun acte ne dit pourquoi ils étaient là.'),
