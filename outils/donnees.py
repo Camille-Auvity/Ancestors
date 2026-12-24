@@ -8,11 +8,12 @@ ICI=os.path.dirname(os.path.abspath(__file__));SRC=ICI+'/../source/';sys.path.in
 from histoires import PHOTOS,HISTOIRES
 from actes_personnes import ACTES
 ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
+SANS=lambda t:t.replace('il suit Alphonse avec Raymond (1929), tandis','il suit Alphonse, tandis').replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')      # question sur Maurice Auvity : sans Raymond, qui n'est pas publié
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
-HORS=('robertav','georgesav','mauriceav','raymondav','alphonseav','leonief')      # frères et cousins de Camille Roger : actes de naissance pas encore lus, Camille n'a pas demandé de les publier
+HORS=('raymondav',)      # frère de Maurice Auvity : Camille n'a demandé que Robert, Georges et Maurice (24/12/2026) ; Alphonse et Léonie suivent, comme parents de Maurice
 for k in HORS:P.pop(k)
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
@@ -38,14 +39,21 @@ def cap(s):
     return re.sub(r"[A-ZÉÈÀÂÊÎÔÛÇÄËÏÖÜ'’-]{3,}",lambda m:f(m[0]),s)
 TYP=lambda s:re.sub(r"(\w)'(\w)",r'\1’\2',s).replace("'","’")
 # --- textes adressés à Camille, à réécrire pour la famille
-NOTE={'auguste':'La famille raconte qu’il a perdu son poste à cause des grèves, puis travaillé à l’usine d’engrais Nitard, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
+NOTE={'robertav':'À l’état civil : Pierre Robert. En 1926, 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec Camille Roger.',
+'georgesav':'En 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères.',
+'mauriceav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, dans la même maison que Camille Roger.',
+'alphonse':'Peut-être le même homme qu’Alphonse Auvity, né le 13 janvier 1901 à Saint-Saturnin et marié à Léonie Floquet. Ce n’est pas encore prouvé.','alphonseav':'Victor Auvity, son beau-frère, avait un frère appelé Alphonse, né vers 1900 à Saint-Saturnin. C’est peut-être le même homme. Son acte de naissance le dira.','leonief':'Sœur d’Ernestine Floquet. Les deux sœurs ont épousé deux Auvity, Victor et Alphonse.',
+'auguste':'La famille raconte qu’il a perdu son poste à cause des grèves, puis travaillé à l’usine d’engrais Nitard, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
 'yvette':'Descendue à Cruas, en Ardèche, grâce à sa sœur Lucie. Elle y tenait « Les Coopérateurs », un commerce d’alimentation.',
 'kunglas':'Nom difficile à lire, peut-être Kungles.','etienneb':'Son baptême n’a pas été retrouvé. En octobre 1756, c’est son frère Gilbert qui naît.',
 'suzannev':'Son acte de naissance n’a pas encore été lu.','victor':'Né au hameau de L’Âge. Blessé à l’épaule en octobre 1914.','ernestine':'Née à Villeveix.',
 'camille':'','elisev':'Née au lieu-dit de la Gare.','maurice':'','georgetted':'','lucied':'Tenait le restaurant Cabanel, devant la mairie de Portes-lès-Valence.',
 'furet':'L’année de naissance donnée par son acte de mariage ne correspond pas à son âge.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
 'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.'}
-PQ={'camille':'Livret de famille.','suzannev':'Sœur d’Auguste, de Paul et de Marius, selon la famille. L’acte n’a pas encore été lu.','yvonne':'Acte de naissance et livret de famille.','justin':'Acte de naissance, avec mention du décès.',
+PQ={'robertav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
+'georgesav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
+'mauriceav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Cousin germain de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
+'camille':'Livret de famille.','suzannev':'Sœur d’Auguste, de Paul et de Marius, selon la famille. L’acte n’a pas encore été lu.','yvonne':'Acte de naissance et livret de famille.','justin':'Acte de naissance, avec mention du décès.',
 'georgetted':'Selon la famille. La fiche militaire de son père donne le bon nombre d’enfants. L’acte n’a pas encore été lu.','lucied':'Selon la famille. La fiche militaire de son père donne le bon nombre d’enfants. L’acte n’a pas encore été lu.'}
 ABR=[(r'\bRI de ligne','régiment d’infanterie de ligne'),(r'\bRI coloniale','régiment d’infanterie coloniale'),(r'\bRIT\b','régiment territorial'),(r'\bRI\b','régiment d’infanterie'),(r'\bBCP\b','bataillon de chasseurs à pied'),(r'\bBCA\b','bataillon de chasseurs alpins'),(r'\bRA\b','régiment d’artillerie'),(r'PLM','chemin de fer PLM')]
 def clair(s):
@@ -71,7 +79,7 @@ SOSA={}
 for n,k in SO.items():SOSA.setdefault(k,n)
 F=lambda k:P[k]['s']=='F'
 prenom=lambda k:{'cam':'Camille','marielouisel':'Marie Louise'}.get(k) or (P[k]['pre'].split()[0] if k in VIV else USU.get(k,P[k]['pre'].split(' (')[0].split()[0]))
-USU={'vchaurs':'Henriette','evlher':'Victor Émile','pfthib':'Pierre François','ernestine':'Ernestine','zelie':'Zélie','roch':'Antoine Roch','telle':'Marie Philomène','esprit':'Esprit','mariusj':'Marius','jb1739':'Jean-Baptiste','georgetted':'Georgette','marcellet':'Marcelle','marielouisel':'Marie Louise'}
+USU={'robertav':'Robert','vchaurs':'Henriette','evlher':'Victor Émile','pfthib':'Pierre François','ernestine':'Ernestine','zelie':'Zélie','roch':'Antoine Roch','telle':'Marie Philomène','esprit':'Esprit','mariusj':'Marius','jb1739':'Jean-Baptiste','georgetted':'Georgette','marcellet':'Marcelle','marielouisel':'Marie Louise'}
 def rel(k):
     if k=='cam':return 'C’est Camille, le point de départ de l’arbre'
     f=F(k);n=SOSA.get(k)
@@ -111,7 +119,7 @@ def rel2(k):
     for q in(p['pere'],p['mere']):
         if q:return ('Fille' if F(k) else 'Fils')+f' {de(prenom(q))}'+(f' {nomf(q)}' if q not in VIV else '')
     return 'Famille Hardy, par alliance' if p['fam']=='Hardy' else 'Lien exact inconnu'
-rel2_=lambda k:{'claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
+rel2_=lambda k:{'robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
 nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1]).replace("Aujourd'Hui",'Aujourd’hui').replace("D'Allonville",'d’Allonville')
 def aff(k):
     if k in VIV:return prenom(k)
@@ -186,7 +194,7 @@ for t,ks,q,pour,contre,tr,sol in lig(ns['L']):
     if ks in VIV:
         x={'claudev':('Claude et ses parents','C’est le maillon qui relie Camille aux Velay et aux Volle.'),'monique':('Monique et ses parents','C’est le maillon qui relie Camille aux Lepreux et aux Desjardins.')}[ks]
         Q.append(dict(t=x[0],k=SL[ks],q=x[1],pour='La filiation est donnée par la famille, et rien ne la contredit.',contre='Aucun acte n’a encore été lu.',tr='Son acte de naissance, demandé à la mairie.',s='En attente'));continue
-    fam=lambda s:clair(s).replace('C’est toi qui donnes','La famille donne').replace('Cam confirme','La famille confirme').replace('Monique confirme que ce sont ses tantes','La famille confirme').replace('Monique','La famille')
+    fam=lambda s:clair(SANS(s)).replace('C’est toi qui donnes','La famille donne').replace('Cam confirme','La famille confirme').replace('Monique confirme que ce sont ses tantes','La famille confirme').replace('Monique','La famille')
     Q.append(dict(t=TYP(t),k=SL[ks],q=fam(q),pour=fam(pour),contre=fam(contre),tr=TYP(tr),s=sol.replace('À documenter','En attente')))
 OUT=SRC+'donnees/';os.makedirs(OUT,exist_ok=True);os.makedirs(SRC+'images/photos',exist_ok=True)
 ec=lambda n,o:open(OUT+n,'w').write(json.dumps(o,ensure_ascii=False,separators=(',',':')))
@@ -248,7 +256,7 @@ for e in D['E']:
 use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}
 for e in E:e[4]=new[e[4]]
 CD=dict(D,P=CP,E=E,L=[D['L'][o] for o in sorted(use)],lig=[[x for x in l if x in CP] for l in D['lig']],liens={k:v for k,v in D['liens'].items() if k in CP})
-CD['liens']={k:[[TYP(re.sub(r'\bCam confirme','La famille confirme',str(y))) for y in x] for x in v] for k,v in CD['liens'].items()}
+CD['liens']={k:[[TYP(re.sub(r'\bCam confirme','La famille confirme',SANS(str(y)))) for y in x] for x in v] for k,v in CD['liens'].items()}
 nd={str(l[1]) for l in CD['L']};CD['nd']={k:v for k,v in D['nd'].items() if k in nd};CD['pays']=[[n,alleger(d,2.2)] for n,d in D['pays']]
 ec('carte.json',CD)
 nb={x:sum(1 for k,o in S.items() if o['st']==x) for x in ST.values()}

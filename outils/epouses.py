@@ -393,7 +393,7 @@ passages=[
 ("psilvain","parent","Son père","feu Silvain décédé au même lieu","Mort en avril 1824, moins de deux ans avant la noce.",[[739,1380,1107,1373]]),
 ("maldant","parent","Sa mère","jeanne Maldant Présente","",[[645,1443,957,1432]]),
 ("erreur","doute","Une erreur","jeanne Maldant","La mariée s’appelle Desjobert. Maldant est le nom de sa mère, écrit ici et dans la marge par erreur.",[[2122,354,2400,354],[25,1185,180,1180]]),
-("martin","temoin","L’oncle du marié","Martin Rapin (…) oncle audit Guillot","Un maçon de 50 ans, à Fromentaud. Son nom ressemble à Rapinat, celui du futur mari d’Anne Guillot. Est-ce la même famille ? On ne le sait pas.",[[2511,435,2777,435],[1830,483,2697,503]]),
+("martin","temoin","L’oncle du marié","Martin Rapin (…) oncle audit Guillot","Un maçon de 50 ans, à Fromentaud. Son nom ressemble à Rapinat, celui du futur mari d’Anne Guillot, mais rien ne le relie à cette famille.",[[2511,435,2777,435],[1830,483,2697,503]]),
 ("gabriel","temoin","Son beau-frère","Gabriel Bergeron âgé de trente huit ans, maçon","",[[2721,507,2826,507],[1830,539,2608,552]]),
 ("signer","doute","Personne ne signe","déclaré ne savoir signer","",[[2491,781,2757,793]])],
 lignes=["{date|L’an Mil huit cent vingt six, le vingt septième jour du mois de février}, Pardevant nous Defreneix françois adjoint au Maire de la Commune de Saint-Dizier-les-Domaines (…) Sont comparus,",
