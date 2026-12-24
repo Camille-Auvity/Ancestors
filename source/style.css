@@ -149,6 +149,13 @@ dialog::backdrop{background:rgba(42,33,27,.45)}
 .vie-ligne{list-style:none;margin:0;padding:0}
 .vie-ligne li{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:13px 0;border-top:1px solid var(--trait)}
 .vie-ligne time::first-letter{text-transform:uppercase}.vie-ligne time{display:block;font:700 20px/1.25 var(--titre)}.vie-ligne b{font-weight:700}.vie-ligne p{margin:4px 0 0;color:var(--doux);line-height:1.42;max-width:60ch}
+.vie-ligne time small{display:block;font:400 16px/1.3 var(--corps,inherit);color:var(--doux)}
+.vie-ligne .autour{padding:8px 0;border-top-style:dotted}.vie-ligne .autour time{font-weight:500;font-size:17px;color:var(--doux)}.vie-ligne .autour b{font-weight:400}
+.recit-vie p{margin:0 0 14px;max-width:62ch;line-height:1.55}.recit-vie p:first-child{font-size:1.1em}.frise-t{margin:30px 0 10px}
+.reste{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 48px}.ecart{border-top:1px solid var(--trait);padding:14px 0}.ecart h3{margin:0 0 6px}.ecart p,.ecart ul{margin:0 0 6px;max-width:60ch}.ecart ul{padding-left:20px}
+.vig.res{grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:30px 26px}.vig.res p{margin:6px 0 4px;font-size:17px;line-height:1.42}.vig.res .lien{text-decoration:underline;text-underline-offset:4px;font-size:16px}
+.vig .vide{display:grid;place-items:center;border:1px dashed var(--trait);text-align:center;font:500 21px/1.2 var(--titre);color:var(--doux);padding:10px}
+#photo .cadre img+img{margin-top:18px}#photo .sans{max-width:34ch;text-align:center;font:500 24px/1.35 var(--titre)}
 .preuve{--s:#1c7446;display:grid;grid-template-columns:40px 1fr;gap:6px 14px;border:2px solid var(--s);border-radius:8px;padding:18px 20px;margin-top:0}
 .preuve .ico{width:36px;height:36px;color:var(--s);grid-row:1/3}.preuve b{font:700 23px/1.15 var(--titre);color:var(--s)}.preuve p{margin:0;line-height:1.42}
 .probable{--s:#8a5200}.incertain{--s:#b3261e}.attente{--s:#4a5a85}
@@ -221,7 +228,7 @@ footer{border-top:1px solid var(--trait);padding:28px max(4vw,18px) 40px;color:v
  .rang{gap:7px}.gp{align-items:stretch}.gp .p:has(.plus) b{padding:0}.gp .p{padding:8px 6px;border-left-width:4px}.gp .p b{font-size:16px;overflow-wrap:anywhere;hyphens:auto}.gp .p small{font-size:14px}.gp .p .plus,.gp .p .doute{display:none}.p.vide{font-size:14px;padding:8px 3px}
  .enf{grid-template-columns:1fr 1fr}.foyer h2{font-size:29px}
  .actes a{grid-template-columns:60px minmax(0,1fr)}.actes time{font-size:23px}.actes .mot{height:58px}.actes a>span:last-child{grid-column:2}
- .vig{grid-template-columns:1fr 1fr;gap:18px 12px}.vig .im{height:110px}
+ .vig{grid-template-columns:1fr 1fr;gap:18px 12px}.vig.res{grid-template-columns:1fr}.vig .im{height:110px}
  .lire{grid-template-columns:1fr}.question summary{flex-direction:column;gap:2px}
  .legende-f{font-size:14px;gap:0 12px;padding:8px 10px}
 }

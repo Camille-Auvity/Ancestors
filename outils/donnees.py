@@ -7,6 +7,8 @@ Image.MAX_IMAGE_PIXELS=None
 ICI=os.path.dirname(os.path.abspath(__file__));SRC=ICI+'/../source/';sys.path.insert(0,ICI)
 from histoires import PHOTOS,HISTOIRES
 from actes_personnes import ACTES
+from vies import vies
+from feuilles import FEUILLES
 ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
 SANS=lambda t:t.replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
@@ -145,6 +147,49 @@ actp={}
 for i,ks in ACTES.items():
     for k in ks.split():
         assert k in P,(i,k);actp.setdefault(k,[]).append(i)
+# --- la famille proche dans la frise, les âges, les contradictions, ce qu'on cherche encore
+VIES=vies(P);PROCHE='·'
+plein=lambda d:len(d or '')==10
+def age(ne,d):
+    if not ne or not d or ne[0] in'<>' or d[0] in'<>' or not an(ne):return ''
+    a=an(d)-an(ne)
+    if a<1 or a>107:return ''
+    if plein(ne) and plein(d):
+        a-=d[5:]<ne[5:];return f'à {a} an'+'s'*(a>1) if a else ''
+    return f'vers {a} ans'
+def famille(k,e):
+    """Naissances et mariages des enfants, décès des proches, s'ils tombent pendant la vie de la personne et ne sont pas déjà dits."""
+    p=P[k];o=[];enf=[c for c in P if k in(P[c]['pere'],P[c]['mere']) and c not in VIV];pren=lambda c:P[c]['pre'].split()[0].split('(')[0].strip()
+    dates=[an(x[0]) for x in e if an(x[0]) and x[0][0]!='<'];fin=an(p['de']) if p['de'] and p['de'][0] not in'<' else None
+    fin=fin or max(dates,default=0);deja=' '.join(x[1]+(x[3] or '') for x in e)
+    def met(d,q,l,qui,large=0):
+        if not d or d[0] in'<>' or not an(d):return
+        if not large and an(d)>fin or p['de'] and p['de'][0]!='>' and d.lstrip('~')>p['de'].lstrip('~<')[:len(d.lstrip('~'))]:return
+        if any(an(x[0])==an(d) and any(w in x[1]+(x[3] or '') for w in P[qui]['pre'].split() if len(w)>3) for x in e):return
+        o.append((d,q,l,PROCHE))
+    for c in enf:
+        f=P[c]['s']=='F';nc=aff(c) if P[c]['nom']!=P[k]['nom'] else TYP(' '.join(P[c]['pre'].split()))
+        met(P[c]['ne'],f"Naissance de {'sa fille' if f else 'son fils'} {nc}",P[c]['nel'],c,1)
+        met(P[c]['de'],f"Mort de {'sa fille' if f else 'son fils'} {nc}",P[c]['del_'],c)
+        for b,r in CPL.get(c,[]):
+            if b not in VIV and r[2]:met(r[2],f"Mariage de {'sa fille' if f else 'son fils'} {nc}"+(f' avec {aff(b)}' if b else ''),r[3],c)
+    for q,m in(('pere','Mort de son père'),('mere','Mort de sa mère')):
+        c=p[q]
+        if c in P and c not in VIV and (not p['ne'] or P[c]['de'] and an(P[c]['de']) and an(p['ne']) and an(P[c]['de'])>=an(p['ne'])):met(P[c]['de'],f'{m}, {aff(c)}',P[c]['del_'],c)
+    for b,r in CPL.get(k,[]):
+        if b and b not in VIV:met(P[b]['de'],f"Mort de {'sa femme' if P[b]['s']=='F' else 'son mari'}, {aff(b)}",P[b]['del_'],b)
+    vu=[];return [x for x in o if not(x in vu or vu.append(x))]
+JMA=lambda t:re.sub(r'(\d\d)/(\d\d)/(\d{4})',lambda m:date(f'{m[3]}-{m[2]}-{m[1]}'),t).replace('Dossier','dossier')
+ECARTS={}
+for k,q,a,b,g in lig(ns['D']):
+    if 'Ton dossier' in a+b or k not in P or k in VIV:continue
+    ECARTS.setdefault(k,[]).append([TYP(JMA(x)) for x in(q,a,b,g)])
+CHERCHE={}
+AUSSI={'pierref41':['silvestre'],'georgetted':['lucied'],'mauriceav':['georgesav'],'suzannev':['mariusj'],'jules':['auguste','louisl'],'auguste':[]}
+for q,pour,_,etat,k in lig(ns['T']):
+    if k not in P or k in VIV or any(re.search(r'\b'+P[v]['pre'].split()[0]+r'\b',q+pour) for v in('claudev','monique')):continue
+    s_='Demandé, on attend la réponse.' if re.search('attendue|mois au moins',etat) else 'Cherché, pas encore trouvé.' if re.search('non trouvé|Absent|Cherché dans',etat) else 'Reste à chercher.'
+    for x in [k]+AUSSI.get(k,[]):CHERCHE.setdefault(x,[]).append([TYP(re.sub(r'(\d\d)/(\d\d)/(\d{4})',lambda m:date(f'{m[3]}-{m[2]}-{m[1]}'),t)) for t in(q,pour)]+[s_])
 LISTE=json.load(open(SRC+'actes/liste.json'))
 assert {a['id'] for a in LISTE}==set(ACTES),{a['id'] for a in LISTE}^set(ACTES)
 rang={a['id']:a['annee'] for a in LISTE}
@@ -183,10 +228,15 @@ for k,p in P.items():
     if k in G and k not in('alphonse','auguste','mariusj','husson'):
         g=G[k];e.append((re.match(r'\d*',g[1])[0],'Armée : '+g[2] if g[2] not in('Inconnue','Inconnu','Aucun','Aucun régiment') else 'Armée',None,(g[3]+' '+g[4]+('.' if g[4] and g[4][-1]!='.' else '')) ))
     if p['de'] and p['de'][0]!='>' :e.append((p['de'],'Décès',p['del_'],''))
+    e+=famille(k,e)
     fin=an(p['de']) or 9999
     clef=lambda x:(an(x[0]) or fin)+({'Naissance':-.5,'Décès':.6}.get(x[1],0))+(int(x[0].lstrip('~<>')[5:7] or 0)/100 if len(x[0].lstrip('~<>'))>=7 else 0)
     e.sort(key=clef)
-    o['e']=[{x:y for x,y in dict(a=date(a),q=clair(cap(q)),l=lieu(l) if l else '',p=ou(l) if l else None,d=clair(d)).items() if y not in('',None)} for a,q,l,d in e]
+    o['e']=[{x:y for x,y in dict(a=date(a),q=clair(cap(q)),l=lieu(l) if l else '',p=ou(l) if l else None,d=clair(d),g=age(p['ne'],a) if q!='Naissance' else '',x=1 if d is PROCHE else '').items() if y not in('',None)} for a,q,l,d in e]
+    for x in o['e']:
+        if x.get('x'):x.pop('d',None)
+    if k in VIES:o['re']=[TYP(t) for t in VIES[k]];o['no']=''
+    o['ec']=ECARTS.get(k,[]);o['ch']=CHERCHE.get(k,[])
     o['ac']=sorted(actp.get(k,[]),key=rang.get)
     o['ph']=[x[0] for x in PHOTOS if k in x[6].split()]
     o['hi']=[h['id'] for h in HISTOIRES if k in h['qui'].split()]
@@ -202,8 +252,13 @@ for t,ks,q,pour,contre,tr,sol in lig(ns['L']):
     Q.append(dict(t=TYP(t),k=SL[ks],q=fam(q),pour=fam(pour),contre=fam(contre),tr=TYP(tr),s=sol.replace('À documenter','En attente')))
 OUT=SRC+'donnees/';os.makedirs(OUT,exist_ok=True);os.makedirs(SRC+'images/photos',exist_ok=True)
 ec=lambda n,o:open(OUT+n,'w').write(json.dumps(o,ensure_ascii=False,separators=(',',':')))
-for a in LISTE:a['p']=[SL[k] for k in ACTES[a['id']].split()]
+for a in LISTE:a['p']=[SL[k] for k in ACTES[a['id']].split()];a['re']=json.load(open(f"{SRC}actes/{a['id']}.json"))['resume']
 json.dump(LISTE,open(SRC+'actes/liste.json','w'),ensure_ascii=False,indent=1)
+fe=[]
+for i,g,t,d,l,ks,no,cote,vue,li,n in FEUILLES:
+    assert not set(ks.split())&VIV,('pièce avec une personne vivante',i)
+    fe.append({x:y for x,y in dict(id=i,g=g,t=t,d=d,l=l,p=[SL[k] for k in ks.split() if k in SL],no=no,s=', '.join(filter(None,(cote,f'vue {vue}' if vue else ''))),li=li,n=int(n),a=an(d)).items() if y or x=='n'})
+ec('feuilles.json',fe)
 from alliees import alliees
 ec('alliees.json',alliees(SL,SRC))
 # --- images
@@ -232,7 +287,7 @@ for h in HISTOIRES:
     im=h['img']
     if im[0]=='@':
         a=json.load(open(f'{SRC}actes/{im[1:]}.json'));x0,y0,x1,y1=a['cadre'];tire(f'{SRC}{a["image"]}',f'{SRC}images/photos/acte-{im[1:]}-m.jpg',900,78,(x0,y0,x1,y1),1.5);im='acte-'+im[1:]
-    for t,v in h['corps']:assert t in('t','h') or (t=='v' and v=='antoine') or (t=='d' and v in DOC) or (t=='a' and v in ACTES) or (t=='i' and any(x[0]==v for x in PHOTOS)),(h['id'],v)
+    for t,v in h['corps']:assert t in('t','h') or (t=='v' and v=='antoine') or (t=='d' and v in DOC) or (t=='f' and any(x[0]==v for x in FEUILLES)) or (t=='a' and v in ACTES) or (t=='i' and any(x[0]==v for x in PHOTOS)),(h['id'],v)
     hi.append(dict(h,img=im,qui=[SL[k] for k in h['qui'].split()]))
 # --- fonds de carte légers (France) et carte complète filtrée
 def alleger(d,pas):
