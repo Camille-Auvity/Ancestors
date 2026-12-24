@@ -48,7 +48,7 @@ PQ={'camille':'Livret de famille.','suzannev':'Sœur d’Auguste, de Paul et de 
 ABR=[(r'\bRI de ligne','régiment d’infanterie de ligne'),(r'\bRI coloniale','régiment d’infanterie coloniale'),(r'\bRIT\b','régiment territorial'),(r'\bRI\b','régiment d’infanterie'),(r'\bBCP\b','bataillon de chasseurs à pied'),(r'\bBCA\b','bataillon de chasseurs alpins'),(r'\bRA\b','régiment d’artillerie'),(r'PLM','chemin de fer PLM')]
 def clair(s):
     s=re.sub(r'(\d\d)/(\d\d)/(\d{4})',lambda m:date(f'{m[3]}-{m[2]}-{m[1]}'),s)
-    s=re.sub(r'(\d\d)/(\d\d)\b',lambda m:f"{int(m[1])} {MOIS[int(m[2])-1]}",s)
+    s=re.sub(r'(?<!\w)(\d\d)/(0[1-9]|1[0-2])\b',lambda m:f"{int(m[1])} {MOIS[int(m[2])-1]}",s)
     for a,b in ABR:s=re.sub(a,b,s)
     return TYP(s.replace('chemin de fer chemin de fer','chemin de fer'))
 def propre(s):
@@ -199,18 +199,24 @@ def tire(src,dst,w,q=80,boite=None,ratio=None):
         W,H=im.size;h=min(H,int(W/ratio));im=im.crop((0,0,W,h))
     if im.width>w:im=im.resize((w,round(im.height*w/im.width)),Image.LANCZOS)
     im.save(dst,quality=q,progressive=True);return im.size
+from pieces import pieces
+DOCS=pieces(SRC,SL,'--images' in sys.argv);DOC={x['id'] for x in DOCS}
+# Carte du voyage d'Antoine : dépend d'un gros fond de carte, donc refaite seulement si le fond est là
+FOND_MONDE=ICI+'/../../carte/source/ne_10m_admin_0_countries.geojson'
+if os.path.exists(FOND_MONDE):
+    from voyage import voyage;ec('voyage-antoine.json',voyage(FOND_MONDE))
 ph=[]
 for i,f,t,l,c,d,qui,so,li in PHOTOS:
     b=None
     if i in('zossen','schneidemuhl'):w_,h_=Image.open(f).size;b=(24,22,w_-24,h_-24)      # cadre noir de la numérisation
     W,H=tire(f,f'{SRC}images/photos/{i}.jpg',2000,82,b);tire(f'{SRC}images/photos/{i}.jpg',f'{SRC}images/photos/{i}-m.jpg',760,78)
-    ph.append(dict(id=i,t=t,l=l,c=c,d=d,p=[SL[k] for k in qui.split()],s=so,li=li,w=W,h=H))
+    dl=[x['id'] for x in DOCS if x['f']==os.path.basename(f)];ph.append(dict(id=i,**({'do':dl[0]} if dl else {}),t=t,l=l,c=c,d=d,p=[SL[k] for k in qui.split()],s=so,li=li,w=W,h=H))
 hi=[]
 for h in HISTOIRES:
     im=h['img']
     if im[0]=='@':
         a=json.load(open(f'{SRC}actes/{im[1:]}.json'));x0,y0,x1,y1=a['cadre'];tire(f'{SRC}{a["image"]}',f'{SRC}images/photos/acte-{im[1:]}-m.jpg',900,78,(x0,y0,x1,y1),1.5);im='acte-'+im[1:]
-    for t,v in h['corps']:assert t=='t' or (t=='a' and v in ACTES) or (t=='i' and any(x[0]==v for x in PHOTOS)),(h['id'],v)
+    for t,v in h['corps']:assert t in('t','h') or (t=='v' and v=='antoine') or (t=='d' and v in DOC) or (t=='a' and v in ACTES) or (t=='i' and any(x[0]==v for x in PHOTOS)),(h['id'],v)
     hi.append(dict(h,img=im,qui=[SL[k] for k in h['qui'].split()]))
 # --- fonds de carte légers (France) et carte complète filtrée
 def alleger(d,pas):
@@ -242,12 +248,12 @@ CD['liens']={k:[[TYP(re.sub(r'\bCam confirme','La famille confirme',str(y))) for
 nd={str(l[1]) for l in CD['L']};CD['nd']={k:v for k,v in D['nd'].items() if k in nd};CD['pays']=[[n,alleger(d,2.2)] for n,d in D['pays']]
 ec('carte.json',CD)
 nb={x:sum(1 for k,o in S.items() if o['st']==x) for x in ST.values()}
-ec('arbre.json',dict(p=list(S.values()),q=Q,nb=nb));ec('histoires.json',hi);ec('photos.json',ph)
+ec('arbre.json',dict(p=list(S.values()),q=Q,nb=nb));ec('histoires.json',hi);ec('photos.json',ph);ec('documents.json',DOCS)
 # --- contrôle : rien sur les vivants
 # interdits.json : mots à ne jamais laisser passer (lieux de personnes vivantes). Gardé hors du repo.
 INTERDITS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'interdits.json')))
 def verifier():
-    t={f:open(OUT+f).read() for f in os.listdir(OUT) if f.endswith('.json')};mal=[]
+    t={f:open(d+f).read() for d in(OUT,SRC+'documents/') for f in os.listdir(d) if f.endswith('.json')};mal=[]
     for k in VIV:
         p=P[k];fl=[]
         if p['ne'] and len(p['ne'])>=10:fl+=[date(p['ne']),p['ne'],'/'.join(p['ne'].split('-')[::-1])]

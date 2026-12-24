@@ -6,6 +6,8 @@ Site de famille statique : arbre, familles, carte, histoires, photos, actes tran
 - `outils/construire.py` : fabrique les actes (images, transcriptions, zones surlignées).
 - `outils/donnees.py` : fabrique l'arbre, la carte, les histoires et les photos.
 - `outils/histoires.py` : textes des histoires et légendes des photos.
+- `outils/pieces.py` : documents surlignés et transcrits montrés dans les histoires.
+- `outils/voyage.py` : carte du voyage d'Antoine Rapinat.
 
 Règle : une personne vivante n'apparaît que par son prénom et son lien de parenté. `donnees.py` s'arrête si une donnée passe.
 

@@ -289,3 +289,39 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
 }
 @media(max-height:560px){.table{position:relative;height:auto}.vue{min-height:300px}}
 @media(prefers-reduced-motion:reduce){*,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){transition:none!important;animation:none!important}}
+
+/* document et carte dans un récit */
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 34px}
+.sommaire button{min-height:44px;padding:0 17px;border:1px solid #9b938c;border-radius:22px;background:#fff}.sommaire button:hover{background:var(--papier)}
+.recit>h2{scroll-margin-top:12px}
+.doc{--l:min(1160px,calc(100vw - 44px));width:var(--l);margin:40px calc((100% - var(--l))/2) 56px;background:var(--papier);border-radius:8px;padding:clamp(18px,2.6vw,34px)}
+.doc header{max-width:68ch;margin:0 0 20px}.doc h3{font:700 clamp(25px,2.4vw,32px)/1.12 var(--titre);margin:0 0 4px}.doc header p{margin:8px 0 0;font-size:19px;line-height:1.48}.doc header .quand{margin:0;color:var(--doux);font-size:17px}
+.doc-c{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:start}
+.doc-im{position:sticky;top:calc(var(--haut) + 16px);background:#fff;border-radius:4px;overflow:hidden;width:min(100%,calc((100dvh - var(--haut) - 48px)*var(--r)));margin:0 auto;aspect-ratio:var(--r)}
+.doc-im svg{display:block;width:100%;height:100%}
+.doc-im polygon{mix-blend-mode:multiply}
+.tout-voir{display:none;position:absolute;right:8px;bottom:8px;min-height:44px;padding:0 16px;font-size:17px;border:0;border-radius:22px;background:var(--encre);color:#fff}.choisi .tout-voir{display:block}
+.doc-t{list-style:none;margin:0;padding:0}.doc-t .aide{margin:0 0 6px;font-size:16px}
+.passe{display:block;width:100%;text-align:left;border:0;border-top:1px solid #d3d0cc;background:none;padding:13px 10px 14px;margin:0}
+.passe:hover{background:#eceeec}.passe.actif{background:#fff}
+.passe b{display:block;font:700 19px/1.25 "Alegreya Sans",sans-serif}.passe>span{display:block;font:500 20px/1.42 var(--titre);margin:3px 0 0}.passe small{display:block;font-size:17px;line-height:1.4;color:#574d46;margin-top:5px}
+.doc details{margin:20px 0 0;border-top:1px solid #d3d0cc}.doc summary{cursor:pointer;padding:14px 0;min-height:44px;font:700 20px/1.2 var(--titre)}.doc summary:hover{text-decoration:underline;text-underline-offset:4px}
+.mot-a-mot{max-width:72ch}.mot-a-mot>p{font:20px/1.62 var(--titre);margin:0 0 16px}.mot-a-mot .aide{font:16px/1.45 "Alegreya Sans",sans-serif}.mot-a-mot dl{margin:0}.mot-a-mot dl div{padding:9px 0;border-top:1px solid #d3d0cc}.mot-a-mot dt{font-weight:700}.mot-a-mot dd{margin:0;line-height:1.42}
+.doc-p{display:flex;flex-wrap:wrap;gap:6px 26px;margin:6px 0 0;font-size:16px;color:var(--doux)}.doc-p a{color:var(--encre);font-size:18px}
+.terre{fill:#fbfbf9;stroke:#c3c9c6;stroke-width:calc(.9*var(--k,1))}
+.route{fill:none;stroke-width:calc(3*var(--k,1));stroke-dasharray:calc(9*var(--k,1)) calc(6*var(--k,1));stroke-linejoin:round;stroke-linecap:round}.r1{stroke:#cf6420}.r2{stroke:#6b5bb5}
+.pt[data-p]{cursor:pointer}.pt circle{fill:var(--encre);stroke:#fff;stroke-width:2}.pt .petit{fill:#c23a55}
+.pt text{font:700 16px "Alegreya Sans",sans-serif;fill:var(--encre)}.pt .no{fill:#fff;text-anchor:middle;font-size:15px}.pt .nom{stroke:#fff;stroke-width:4;paint-order:stroke}
+.loin .petit,.loin .petit~.nom,.petite.loin .nom{display:none}
+.voyage .doc-c{grid-template-columns:1fr;gap:16px}.voyage .doc-im{position:relative;top:0;width:100%}
+.voyage .doc-t{display:grid;grid-template-columns:repeat(4,1fr);gap:0 18px}.voyage .passe{height:100%;display:flex;flex-direction:column}
+.voyage i{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:var(--encre);color:#fff;font-style:normal;font-size:16px;margin-right:8px}
+.voyage .passe>span{font:500 17px/1.35 "Alegreya Sans",sans-serif;color:var(--doux)}
+@media(max-width:1000px){.voyage .doc-t{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .doc{--l:100vw;border-radius:0;padding:22px 18px}
+ .doc-c{grid-template-columns:1fr;gap:14px}
+ .doc-im,.voyage .doc-im{position:sticky;top:var(--haut);z-index:2;width:min(100%,calc(46svh*var(--r)));box-shadow:0 0 0 14px var(--papier)}
+ .passe{scroll-margin-top:52svh}
+}
+@media(max-width:560px){.voyage .doc-t{grid-template-columns:1fr}}

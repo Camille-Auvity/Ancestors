@@ -10,7 +10,7 @@ hote.innerHTML=`<div class="lecteur">
   <p class="note" id="note"></p></div>
 </section>
 <article>
- <nav><a href="#/actes">Tous les actes</a><span><a id="precedent">Acte précédent</a><a id="suivant">Acte suivant</a></span></nav>
+ <nav><a href="#actes">Tous les actes</a><span><a id="precedent">Acte précédent</a><a id="suivant">Acte suivant</a></span></nav>
  <h1 id="titre">Lecture de l’acte</h1><p class="quand" id="quand"></p><p id="resume"></p>
  <ul class="cles" id="cles"></ul>
  <h2>Ce qu’on lit</h2>
@@ -18,8 +18,8 @@ hote.innerHTML=`<div class="lecteur">
  <p class="aide" id="aide"></p>
  <p class="aide">L’orthographe est celle de l’acte. […] : texte perdu. (…) : passage non recopié. Entre crochets : lettres complétées, ou lecture incertaine quand il y a un point d’interrogation. Touchez un passage surligné pour le voir sur l’image.</p>
  <h2 id="titreModerne">En français d’aujourd’hui</h2><p class="courant" id="moderne"></p>
- <h2>Les mots anciens</h2><dl class="apports mots" id="mots"></dl>
- <h2>Ce que l’acte nous apprend</h2><dl class="apports" id="apports"></dl>
+ <h2 id="titreMots">Les mots anciens</h2><dl class="apports mots" id="mots"></dl>
+ <h2 id="titreApports">Ce que l’acte nous apprend</h2><dl class="apports" id="apports"></dl>
  <div id="gens"></div>
  <h2 id="titreLignee"></h2><ol class="lignee" id="lignee"></ol><p id="ligneeFin"></p>
  <h2>Source</h2><p id="source"></p><p><a id="lien">Voir la page en ligne</a></p>
@@ -65,6 +65,8 @@ const demarrer=()=>{
  vider('svg','lignes','signatures','moderne','apports','mots','lignee','cles');
  Object.entries(A.cles).forEach(([t,n])=>{if(!A.passages.some(p=>p.type===t))return;const li=el('li');li.append(el('i',t),n);$('cles').append(li)});
  $('lignes').className='lignes'+(A.numeros===false?' sans':'');$('aide').textContent=A.aide||'';$('aide').hidden=!A.aide;
+ if(A.doc){$('acte').textContent='Le passage';$('titreApports').textContent='Ce que ce document nous apprend';$('titreMots').textContent='Les mots à connaître'}
+ $('titreMots').hidden=!A.mots.length;$('titreLignee').hidden=!A.lignee.length;$('titreApports').hidden=!A.apports.length;
  $('titreModerne').hidden=!A.moderne.length;$('lien').parentElement.hidden=!A.lien;if(A.lien)$('lien').href=A.lien;
  $('titre').textContent=A.titre;$('quand').textContent=`${A.date}, ${A.lieu}`;$('resume').textContent=A.resume;$('source').textContent=A.source;$('ligneeFin').textContent=A.ligneeFin;$('titreLignee').textContent=A.ligneeTitre;
  feuille.style.width=A.largeur+'px';feuille.style.height=A.hauteur+'px';$('img').src=A.image;$('img').alt=`Page du registre : ${A.titre}, ${A.date}`;
