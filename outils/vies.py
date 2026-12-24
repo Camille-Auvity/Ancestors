@@ -258,8 +258,19 @@ Il habite rue des Sept-Cantons et meurt à 78 ans.
 @berbiguier
 Esprite est née à Orange, d'après son acte de décès. Elle y meurt à 71 ans. Ses parents ne sont pas nommés.
 @claudevel
-Claude est vigneron à Vienne, paroisse Saint-Sévère. On le surnomme « Pourret ». Il épouse Pernette Rossillion en janvier 1738. Six ans plus tard, son frère Philibert épouse Anne Rossillion : encore deux frères dans la même famille.
-Son père Louis est le parrain de sa première fille.
+Claude est vigneron à Vienne, paroisse Saint-Sévère. On le surnomme « Pourret ». Il épouse Pernette Rossillion en janvier 1738. Six ans plus tard, son frère Philibert épouse Anne Rossillion, la sœur de Pernette : deux frères ont donc épousé deux sœurs.
+Quatre enfants sont connus : Françoise en 1739, Louise en 1740, Claudine en 1743 et Jacques en 1745. La famille se retrouve autour des berceaux. Louis, le grand-père, est le parrain de Françoise, et l'oncle Philibert celui de Claudine.
+D'un acte à l'autre, le même curé écrit Vellay, Vellet, Velley ou Vellein.
+@philibertv
+Philibert est vigneron à Vienne, comme son père Louis et son frère Claude. En février 1743, il est le parrain de sa nièce Claudine.
+Le 14 janvier 1744, il épouse Anne Rossillion, la sœur de sa belle-sœur Pernette. Claude est présent. Les mariés ne savent pas signer.
+@annerossi
+Anne est la sœur de Pernette. Elle est veuve de Jean Guillot, vigneron, quand elle épouse Philibert Vellay, en janvier 1744. Son premier mari est très probablement le Jean Guillot qui était le parrain de la petite Louise Vellay, en 1740.
+@barbier
+Françoise est veuve en février 1739, quand elle devient la marraine de sa petite-fille Françoise. Elle vit encore en janvier 1744, au mariage de sa fille Anne.
+On lui connaît trois filles : Pernette, Anne et Louise. Louise est la marraine de sa nièce Louise Vellay, en 1740.
+@jrossillion
+Jean est dit laboureur en 1738 et vigneron en 1739. Il est mort avant le 5 février 1739, jour où sa femme est dite veuve.
 @louisv
 Louis est le plus ancien Velay connu. Il vit à Vienne dès 1722. Cette année-là, sa fille Marguerite naît le 12 septembre et meurt deux jours après. Il est laboureur, puis vigneron.
 Le nom de Vellein existe dans plusieurs paroisses de Vienne à la même époque. Aucun lien n'est prouvé.

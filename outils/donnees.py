@@ -14,9 +14,6 @@ SANS=lambda t:t.replace('Le père de Camille l\'a confirmé','La famille l\'a co
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
-# dates lues dans les registres après la dernière version de l'Excel
-for k,d_ in dict(suzannevo='1772-02-12',jacquesant='1774-01-14',jeanvo='1775-06-17',marievo='1775-06-17',jeanantmi='1773-08-04').items():P[k]['ne']=d_
-for k,t_ in dict(fredericha='Acte de naissance n° 60 (Nogent-l\'Artaud, 5Mi1040, vue 20).',marieh51='Acte de naissance n° 253 (Château-Thierry, 5Mi1070, vues 368 et 369).').items():P[k]['pq']=t_
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
 HORS=()      # personnes de l'Excel à ne pas publier
 for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
