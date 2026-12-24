@@ -14,7 +14,7 @@ BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.spl
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
 HORS=()      # personnes de l'Excel à ne pas publier
-for k in HORS:P.pop(k)
+for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
 VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh'}
@@ -39,11 +39,11 @@ def cap(s):
     return re.sub(r"[A-ZÉÈÀÂÊÎÔÛÇÄËÏÖÜ'’-]{3,}",lambda m:f(m[0]),s)
 TYP=lambda s:re.sub(r"(\w)'(\w)",r'\1’\2',s).replace("'","’")
 # --- textes adressés à Camille, à réécrire pour la famille
-NOTE={'raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec son frère Maurice.',
+NOTE={'raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec son frère Maurice. Son père était le frère de Victor et sa mère la sœur d’Ernestine : il était cousin de Camille Roger des deux côtés.',
 'robertav':'À l’état civil : Pierre Robert. En 1926, 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec Camille Roger.',
 'georgesav':'En 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères.',
-'mauriceav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, dans la même maison que Camille Roger.',
-'alphonse':'Peut-être le même homme qu’Alphonse Auvity, né le 13 janvier 1901 à Saint-Saturnin et marié à Léonie Floquet. Ce n’est pas encore prouvé.','alphonseav':'Victor Auvity, son beau-frère, avait un frère appelé Alphonse, né vers 1900 à Saint-Saturnin. C’est peut-être le même homme. Son acte de naissance le dira.','leonief':'Sœur d’Ernestine Floquet. Les deux sœurs ont épousé deux Auvity, Victor et Alphonse.',
+'mauriceav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, dans la même maison que Camille Roger. Leurs pères étaient frères et leurs mères étaient sœurs : ils étaient cousins des deux côtés.',
+'alphonse':'Petit frère de Victor. Les deux frères ont épousé deux sœurs, Ernestine et Léonie Floquet. En 1929 et en 1937, il habite Chereix, à Châtelus-Malvaleix.','leonief':'Sœur d’Ernestine Floquet. Les deux sœurs ont épousé deux frères, Victor et Alphonse Auvity.',
 'auguste':'La famille raconte qu’il a perdu son poste à cause des grèves, puis travaillé à l’usine d’engrais Nitard, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
 'yvette':'Descendue à Cruas, en Ardèche, grâce à sa sœur Lucie. Elle y tenait « Les Coopérateurs », un commerce d’alimentation.',
 'kunglas':'Nom difficile à lire, peut-être Kungles.','etienneb':'Son baptême n’a pas été retrouvé. En octobre 1756, c’est son frère Gilbert qui naît.',
@@ -51,7 +51,8 @@ NOTE={'raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-p
 'camille':'','elisev':'Née au lieu-dit de la Gare.','maurice':'','georgetted':'','lucied':'Tenait le restaurant Cabanel, devant la mairie de Portes-lès-Valence.',
 'furet':'L’année de naissance donnée par son acte de mariage ne correspond pas à son âge.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
 'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.'}
-PQ={'raymondav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Cousin germain de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
+PQ={'alphonse':'Acte de naissance n° 4 de Saint-Saturnin (3E 6812, vue 99), avec son décès noté en marge, et fiche matricule n° 975 de la classe 1921 (Guéret). Les deux nomment ses parents.',
+'raymondav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Cousin germain de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'robertav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'georgesav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'mauriceav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Cousin germain de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
@@ -178,7 +179,8 @@ for k,p in P.items():
     for r in R:
         if r[0]==k and (k,r[1]) not in PRV and 'Naissance de Claude' not in r[3] and 'selon la famille' not in r[3]:
             e.append((r[1],re.sub(r'\s*\((dit par|témoignage)[^)]*\)','',r[3]),r[2],''))
-    if k in G and k not in('auguste','mariusj','husson'):
+    if k=='alphonse':e+=[('1921-04-08','Armée : 12e régiment du génie',None,'Sapeur, il part avec les troupes françaises en Allemagne, dans les pays rhénans. Il rentre chez lui le 29 mai 1923.'),('1940-02-24','Rappelé à l’armée',None,'En mars 1940, il est classé comme cultivateur et renvoyé à sa ferme.')]
+    if k in G and k not in('alphonse','auguste','mariusj','husson'):
         g=G[k];e.append((re.match(r'\d*',g[1])[0],'Armée : '+g[2] if g[2] not in('Inconnue','Inconnu','Aucun','Aucun régiment') else 'Armée',None,(g[3]+' '+g[4]+('.' if g[4] and g[4][-1]!='.' else '')) ))
     if p['de'] and p['de'][0]!='>' :e.append((p['de'],'Décès',p['del_'],''))
     fin=an(p['de']) or 9999
@@ -248,6 +250,8 @@ CP={i:dict(v) for i,v in D['P'].items() if i in ID and ID[i] not in VIV}
 for i,v in CP.items():
     k=ID[i];v.update(k=SL[k],c={'pere':'Papa','mere':'Maman'}.get(S[k].get('co'),v['c']),ro=S[k]['r'],ne=S[k]['vie'][0],de=S[k]['vie'][2],pq=S[k].get('pq',''),m=S[k].get('m',''));v.pop('lien',None)
 E=[]
+if 'alphonse' in P and P['alphonse']['id']=='P029':      # la carte du 24/12 compte encore Alphonse Auvity deux fois (P029 et P375)
+    D['E']=[[*e[:2],'P029',*e[3:]] if e[2]=='P375' else e for e in D['E'] if e[2]!='P029']
 for e in D['E']:
     k=ID.get(e[2])
     if e[2] not in CP or (k,str(e[0])) in PRV:continue
