@@ -168,6 +168,22 @@
  },
  {
   "famille": "Floquet",
+  "id": "geoffroy-berthomier-1873",
+  "titre": "Mariage d’Étienne Geoffroy et Marie Berthomier",
+  "date": "15 avril 1873",
+  "lieu": "Clugnat (Creuse)",
+  "annee": 1873,
+  "p": [
+   "etienne-geoffroy-1844",
+   "marie-berthomier-1851",
+   "charles-geoffroy",
+   "jeanne-demaison",
+   "sebastien-berthomier",
+   "leonarde-berthomier"
+  ]
+ },
+ {
+  "famille": "Floquet",
   "id": "floquet-geoffroy-1890",
   "titre": "Mariage de Pierre Floquet et Zélie Geoffroy",
   "date": "30 juin 1890",
@@ -374,6 +390,22 @@
  },
  {
   "famille": "Beaujard",
+  "id": "jannot-aussanaire-1864",
+  "titre": "Mariage de Barthélemy Jannot et Anne Aussanaire",
+  "date": "25 avril 1864",
+  "lieu": "Nouzerines (Creuse)",
+  "annee": 1864,
+  "p": [
+   "barthelemy-jannot-1835",
+   "anne-aussanaire-1840",
+   "etienne-jannot",
+   "marie-thomas",
+   "silvain-aussanaire",
+   "elisabeth-darquet"
+  ]
+ },
+ {
+  "famille": "Beaujard",
   "id": "beaujard-cholin-1876",
   "titre": "Mariage de Silvain Beaujard et Anne Cholin",
   "date": "28 février 1876",
@@ -537,6 +569,21 @@
    "catherine-megret-1826",
    "silvain-megret",
    "jeanne-lauzanne"
+  ]
+ },
+ {
+  "famille": "Rapinat",
+  "id": "guillot-mazurier-1851",
+  "titre": "Mariage de Pierre Guillot et Anne Mazurier",
+  "date": "3 mars 1851",
+  "lieu": "Saint-Dizier-les-Domaines (Creuse)",
+  "annee": 1851,
+  "p": [
+   "pierre-guillot-1827",
+   "anne-mazurier-1828",
+   "louis-guillot",
+   "jeanne-desjobert",
+   "marie-mazurier"
   ]
  },
  {
@@ -720,6 +767,22 @@
  },
  {
   "famille": "Auvity",
+  "id": "dagois-rupon-1839",
+  "titre": "Mariage de Jean Dagois et Marie Rupon",
+  "date": "11 février 1839",
+  "lieu": "Préveranges (Cher)",
+  "annee": 1839,
+  "p": [
+   "jean-dagois-1814",
+   "marie-rupon-1821",
+   "charles-dagois",
+   "catherine-duplaix",
+   "michel-rupon",
+   "marie-retat"
+  ]
+ },
+ {
+  "famille": "Auvity",
   "id": "auvity-cotineau-1851",
   "titre": "Mariage de Gabriel Auvity et Françoise Cotineau",
   "date": "18 février 1851",
@@ -743,6 +806,20 @@
    "louis-auvity-1857",
    "gabriel-auvity-1827",
    "francoise-cotineau-1834"
+  ]
+ },
+ {
+  "famille": "Auvity",
+  "id": "marie-rupon-1873",
+  "titre": "Décès de Marie Rupon",
+  "date": "20 juillet 1873",
+  "lieu": "Préveranges (Cher)",
+  "annee": 1873,
+  "p": [
+   "marie-rupon-1821",
+   "michel-rupon",
+   "marie-retat",
+   "jean-dagois-1814"
   ]
  },
  {
@@ -901,6 +978,35 @@
    "marius-volle-1875",
    "andre-volle-1848",
    "marie-beydon-1847"
+  ]
+ },
+ {
+  "famille": "Volle",
+  "id": "aime-monteil-1877",
+  "titre": "Mariage d’Henri Aimé et Julie Monteil",
+  "date": "5 février 1877",
+  "lieu": "Marcols (Ardèche)",
+  "annee": 1877,
+  "p": [
+   "henri-aime-1855",
+   "julie-monteil-1857",
+   "jean-aime",
+   "jeanne-chambonnet",
+   "jacques-monteil-1829",
+   "victoire-chaursabel"
+  ]
+ },
+ {
+  "famille": "Volle",
+  "id": "julie-aime-1878",
+  "titre": "Naissance de Julie Aimé",
+  "date": "11 mai 1878",
+  "lieu": "Saint-Genest-Lachamp (Ardèche)",
+  "annee": 1878,
+  "p": [
+   "julie-aime-1878",
+   "henri-aime-1855",
+   "julie-monteil-1857"
   ]
  },
  {
@@ -1123,6 +1229,19 @@
  },
  {
   "famille": "Velay",
+  "id": "marie-josephine-pourchy-1875",
+  "titre": "Naissance de Marie Joséphine Pourchy",
+  "date": "24 août 1875",
+  "lieu": "Veynes (Hautes-Alpes)",
+  "annee": 1875,
+  "p": [
+   "marie-pourchy-1875",
+   "jean-pourchy-1841",
+   "thercide-uzet-1847"
+  ]
+ },
+ {
+  "famille": "Velay",
   "id": "antoine-roch-velay-1888",
   "titre": "Décès d’Antoine Roch Velay",
   "date": "8 mai 1888",
@@ -1260,6 +1379,19 @@
  },
  {
   "famille": "Lepreux",
+  "id": "angele-lhermitte-1886",
+  "titre": "Naissance d’Angèle Lhermitte",
+  "date": "14 janvier 1886",
+  "lieu": "Vichel-Nanteuil (Aisne)",
+  "annee": 1886,
+  "p": [
+   "angele-lhermitte-1886",
+   "emile-lhermitte-1838",
+   "angelique-prevost-1843"
+  ]
+ },
+ {
+  "famille": "Lepreux",
   "id": "firmin-lepreux-1899",
   "titre": "Décès de Firmin Théodore Lepreux",
   "date": "26 août 1899",
@@ -1384,6 +1516,38 @@
   "annee": 1845,
   "p": [
    "albert-desjardins-1764"
+  ]
+ },
+ {
+  "famille": "Desjardins",
+  "id": "marie-louise-philomene-1846",
+  "titre": "Naissance de Marie Louise Philomène",
+  "date": "26 avril 1846",
+  "lieu": "Saint-Quentin (Aisne)",
+  "annee": 1846,
+  "p": [
+   "marie-telle-1846",
+   "marie-thibauville-1825"
+  ]
+ },
+ {
+  "famille": "Desjardins",
+  "id": "telle-thibauville-1846",
+  "titre": "Mariage de Pierre François Telle et Marie Louise Thibauville",
+  "date": "15 septembre 1846",
+  "lieu": "Saint-Quentin (Aisne)",
+  "annee": 1846,
+  "p": [
+   "pierre-telle-1823",
+   "marie-thibauville-1825",
+   "pierre-telle",
+   "philippine-caze",
+   "francois-telle",
+   "genevieve-solem",
+   "fidele-caze",
+   "marie-robert",
+   "pierre-thibauville",
+   "marie-herbaud-1789"
   ]
  },
  {

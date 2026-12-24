@@ -1,0 +1,620 @@
+{
+ "titre": "Mariage de Jean Dagois et Marie Rupon",
+ "date": "11 février 1839",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  1290,
+  40,
+  2480,
+  1520
+ ],
+ "resume": "Ce sont les parents de Catherine Dagois, la mère des six frères Auvity. Marie est encore mineure, et elle a perdu ses deux parents : une assemblée de famille a dû l’autoriser à se marier.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Mineure",
+   "Avant 21 ans, une femme ne pouvait pas se marier sans accord."
+  ],
+  [
+   "Conseil de famille",
+   "Des parents réunis devant un juge pour décider à la place des parents morts."
+  ],
+  [
+   "Curateur ad hoc",
+   "La personne choisie pour une seule tâche : ici, donner l’accord au mariage."
+  ]
+ ],
+ "source": "Archives départementales du Cher, Préveranges, 3E 3320, vue 256, acte 8.",
+ "personne": -1,
+ "image": "images/dagois-rupon-1839.jpg",
+ "largeur": 2500,
+ "hauteur": 1678,
+ "numeros": false,
+ "lien": "https://www.archives18.fr/ark:41383/s00512b7c736c158/512b7c73c4a35",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent trente neuf le onze fevrier",
+   "note": "Le 11 février 1839, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1477,
+       43
+      ],
+      [
+       2023,
+       38
+      ],
+      [
+       2023,
+       69
+      ],
+      [
+       1477,
+       74
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Jean Dagois tisserand né en cette commune le onze Juillet mil huit cent quatorze",
+   "note": "Jean Dagois, tisserand, 24 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1499,
+       127
+      ],
+      [
+       2375,
+       114
+      ],
+      [
+       2375,
+       145
+      ],
+      [
+       1499,
+       158
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1499,
+       149
+      ],
+      [
+       1572,
+       148
+      ],
+      [
+       1572,
+       179
+      ],
+      [
+       1499,
+       180
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pjean",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "Charles Dagois propriétaire cultivateur et de Catherine Duplaix",
+   "note": "Charles Dagois et Catherine Duplaix sont là, et ils sont d’accord. Le nom Duplaix reste à confirmer.",
+   "zones": [
+    {
+     "p": [
+      [
+       1503,
+       187
+      ],
+      [
+       2236,
+       180
+      ],
+      [
+       2236,
+       211
+      ],
+      [
+       1503,
+       218
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buze",
+   "type": "lieu",
+   "nom": "Où ils vivent",
+   "lu": "au lieu de Buzé",
+   "note": "Buzé, à Préveranges (lecture probable).",
+   "zones": [
+    {
+     "p": [
+      [
+       1939,
+       202
+      ],
+      [
+       2163,
+       200
+      ],
+      [
+       2163,
+       231
+      ],
+      [
+       1939,
+       233
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Marie Ripon sans profession demeurant à la brande de Saint Marien",
+   "note": "Marie Rupon. Son nom est écrit Ripon ici, et Rupon à sa mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       1525,
+       266
+      ],
+      [
+       2357,
+       259
+      ],
+      [
+       2357,
+       290
+      ],
+      [
+       1525,
+       297
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1466,
+       292
+      ],
+      [
+       1583,
+       292
+      ],
+      [
+       1583,
+       323
+      ],
+      [
+       1466,
+       323
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "michel",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "défunt Michel Ripon vivant journalier",
+   "note": "Michel Rupon, qui louait ses bras à la journée. Il est mort le 8 décembre 1838, deux mois avant le mariage.",
+   "zones": [
+    {
+     "p": [
+      [
+       2210,
+       287
+      ],
+      [
+       2390,
+       285
+      ],
+      [
+       2390,
+       316
+      ],
+      [
+       2210,
+       318
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1459,
+       319
+      ],
+      [
+       1807,
+       318
+      ],
+      [
+       1807,
+       349
+      ],
+      [
+       1459,
+       350
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retat",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "défunte Marie Reytat",
+   "note": "Marie Rétat, morte le 8 mars 1833. Marie Rupon avait environ 12 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2236,
+       340
+      ],
+      [
+       2320,
+       338
+      ],
+      [
+       2320,
+       369
+      ],
+      [
+       2236,
+       371
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1459,
+       369
+      ],
+      [
+       1657,
+       369
+      ],
+      [
+       1657,
+       400
+      ],
+      [
+       1459,
+       400
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cotineau",
+   "type": "temoin",
+   "nom": "Son curateur",
+   "lu": "assistée et autorisée de gilbert cotineau propriétaire cultivateur",
+   "note": "Gilbert Cotineau parle au nom de la famille. Le conseil de famille l’a nommé quatre jours plus tôt, devant le juge de paix de Boussac.",
+   "zones": [
+    {
+     "p": [
+      [
+       1572,
+       446
+      ],
+      [
+       2397,
+       446
+      ],
+      [
+       2397,
+       477
+      ],
+      [
+       1572,
+       477
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1462,
+       468
+      ],
+      [
+       1701,
+       470
+      ],
+      [
+       1701,
+       501
+      ],
+      [
+       1462,
+       499
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unis",
+   "type": "lieu",
+   "nom": "Le oui",
+   "lu": "sont unis par le mariage",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1701,
+       984
+      ],
+      [
+       2097,
+       979
+      ],
+      [
+       2097,
+       1010
+      ],
+      [
+       1701,
+       1015
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "temoin",
+   "nom": "L’oncle du marié",
+   "lu": "Pierre Dagois propriétaire cultivateur agé de cinquante ans",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1543,
+       1065
+      ],
+      [
+       2397,
+       1057
+      ],
+      [
+       2397,
+       1088
+      ],
+      [
+       1543,
+       1096
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "temoin",
+   "nom": "Le cousin de la mariée",
+   "lu": "Louis Ripon maçon agé de trente cinq ans",
+   "note": "Cousin germain de Marie.",
+   "zones": [
+    {
+     "p": [
+      [
+       1525,
+       1183
+      ],
+      [
+       2170,
+       1176
+      ],
+      [
+       2170,
+       1207
+      ],
+      [
+       1525,
+       1214
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signer",
+   "type": "doute",
+   "nom": "Personne ne signe",
+   "lu": "ont déclaré ne savoir signer",
+   "note": "Seul le maire, Chambraud, signe l’acte.",
+   "zones": [
+    {
+     "p": [
+      [
+       1488,
+       1389
+      ],
+      [
+       2067,
+       1392
+      ],
+      [
+       2067,
+       1423
+      ],
+      [
+       1488,
+       1420
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent trente neuf le onze fevrier"
+   },
+   " à dix heures du matin, Pardevant nous françois auguste Chambraud maire officier de l’état civil de la commune de Préveranges département du Cher Sont comparus à la mairie de cette Commune"
+  ],
+  [
+   "1° ",
+   {
+    "p": "jean",
+    "t": "Jean Dagois tisserand né en cette commune le onze Juillet mil huit cent quatorze"
+   },
+   " (…) fils majeur de ",
+   {
+    "p": "pjean",
+    "t": "Charles Dagois propriétaire cultivateur et de Catherine Duplaix"
+   },
+   " ici présents et consentants avec lesquels il demeure ",
+   {
+    "p": "buze",
+    "t": "au lieu de Buzé"
+   },
+   " dite commune de Préveranges d’une part."
+  ],
+  [
+   "2° ",
+   {
+    "p": "marie",
+    "t": "Marie Ripon sans profession demeurant à la brande de Saint Marien"
+   },
+   " commune du même nom (Creuse) fille mineure de ",
+   {
+    "p": "michel",
+    "t": "défunt Michel Ripon vivant journalier"
+   },
+   " décédé en la dite commune de Saint Marien le huit décembre mil huit cent trente huit et de ",
+   {
+    "p": "retat",
+    "t": "défunte Marie Reytat"
+   },
+   " décédée en la même Commune le huit mars mil huit cent trente trois (…)"
+  ],
+  [
+   "la dite Marie Ripon ",
+   {
+    "p": "cotineau",
+    "t": "assistée et autorisée de gilbert cotineau propriétaire cultivateur"
+   },
+   " (…) son curateur ad hoc nommé par délibération du conseil de famille (…) sous la présidence de Monsieur le juge de paix du canton de Boussac (Creuse) (…)"
+  ],
+  [
+   "déclarons au nom de la loi que Jean Dagois et Marie Ripon ",
+   {
+    "p": "unis",
+    "t": "sont unis par le mariage"
+   }
+  ],
+  [
+   "1° ",
+   {
+    "p": "pierre",
+    "t": "Pierre Dagois propriétaire Cultivateur agé de Cinquante ans"
+   },
+   " (…) oncle de l’époux 2° Blaize Morand (…) ami des parties. 3° ",
+   {
+    "p": "louis",
+    "t": "Louis Ripon maçon agé de trente cinq ans"
+   },
+   " (…) cousin Germain de l’Epouse 4° Pierre Lecoq maçon (…) voisin de l’Epouse."
+  ],
+  [
+   "Lecture faite du présent acte les parties et témoins ",
+   {
+    "p": "signer",
+    "t": "ont déclaré ne savoir signer"
+   },
+   "."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Jean Dagois et ceux de Marie Rupon."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Les dates de mort des deux parents de Marie."
+  },
+  {
+   "statut": "Probable",
+   "texte": "Les lectures « Buzé » et « Duplaix »."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Camille",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Camille."
+}

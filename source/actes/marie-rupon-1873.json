@@ -1,0 +1,446 @@
+{
+ "titre": "Décès de Marie Rupon",
+ "date": "20 juillet 1873",
+ "lieu": "Préveranges (Cher)",
+ "cadre": [
+  1290,
+  650,
+  2400,
+  1580
+ ],
+ "resume": "Marie Rupon est la mère de Catherine Dagois. Elle meurt à 52 ans, un soir de juillet, à Villeneuve. L’acte redonne les noms de ses parents : c’est ce qui confirme son mariage de 1839.",
+ "cles": {
+  "epoux": "Le défunt",
+  "parent": "Sa famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et prêtre",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Défunts",
+   "Déjà morts."
+  ]
+ ],
+ "source": "Archives départementales du Cher, Préveranges, 3E 4513, vue 45, acte 22.",
+ "personne": -1,
+ "image": "images/marie-rupon-1873.jpg",
+ "largeur": 2500,
+ "hauteur": 1759,
+ "numeros": false,
+ "lien": "https://www.archives18.fr/ark:41383/s00512b7c79764c9/512b7c7981a6d",
+ "aide": "",
+ "passages": [
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La défunte",
+   "lu": "Rupon Marie née a St Marien (creuse)",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1823,
+       1088
+      ],
+      [
+       2370,
+       1082
+      ],
+      [
+       2370,
+       1119
+      ],
+      [
+       1823,
+       1125
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1478,
+       1127
+      ],
+      [
+       1586,
+       1125
+      ],
+      [
+       1586,
+       1162
+      ],
+      [
+       1478,
+       1164
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parents",
+   "type": "parent",
+   "nom": "Ses parents",
+   "lu": "fille des défunts Michel Rupon et Marie Rétat",
+   "note": "Les mêmes noms qu’à son mariage, trente-quatre ans plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       1611,
+       1129
+      ],
+      [
+       2311,
+       1131
+      ],
+      [
+       2311,
+       1168
+      ],
+      [
+       1611,
+       1166
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1499,
+       1176
+      ],
+      [
+       1638,
+       1176
+      ],
+      [
+       1638,
+       1213
+      ],
+      [
+       1499,
+       1213
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mari",
+   "type": "parent",
+   "nom": "Son mari",
+   "lu": "épouse de Jean Dagois",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1666,
+       1180
+      ],
+      [
+       2078,
+       1180
+      ],
+      [
+       2078,
+       1217
+      ],
+      [
+       1666,
+       1217
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "epoux",
+   "nom": "Son âge et son métier",
+   "lu": "cinquante deux ans, profession de cultivatrice",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1586,
+       1220
+      ],
+      [
+       1813,
+       1219
+      ],
+      [
+       1813,
+       1256
+      ],
+      [
+       1586,
+       1257
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1889,
+       1220
+      ],
+      [
+       2203,
+       1219
+      ],
+      [
+       2203,
+       1256
+      ],
+      [
+       1889,
+       1257
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "type": "lieu",
+   "nom": "Le moment",
+   "lu": "est décédé à Villeneuve le vingt du mois de juillet (…) à onze heures du soir",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1492,
+       1279
+      ],
+      [
+       2311,
+       1277
+      ],
+      [
+       2311,
+       1314
+      ],
+      [
+       1492,
+       1316
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1492,
+       1309
+      ],
+      [
+       1625,
+       1309
+      ],
+      [
+       1625,
+       1346
+      ],
+      [
+       1492,
+       1346
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2119,
+       1309
+      ],
+      [
+       2311,
+       1309
+      ],
+      [
+       2311,
+       1346
+      ],
+      [
+       2119,
+       1346
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1492,
+       1338
+      ],
+      [
+       1600,
+       1338
+      ],
+      [
+       1600,
+       1375
+      ],
+      [
+       1492,
+       1375
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cousin",
+   "type": "temoin",
+   "nom": "Un cousin",
+   "lu": "Dagois Jean cousin de la décédée",
+   "note": "Un autre Jean Dagois, maçon, 58 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       1520,
+       908
+      ],
+      [
+       2119,
+       897
+      ],
+      [
+       2119,
+       934
+      ],
+      [
+       1520,
+       945
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beau",
+   "type": "temoin",
+   "nom": "Un beau-frère",
+   "lu": "Aubrun Jean beau frère de la décédée",
+   "note": "Tisserand, 49 ans, à Épiranges.",
+   "zones": [
+    {
+     "p": [
+      [
+       1548,
+       998
+      ],
+      [
+       2161,
+       990
+      ],
+      [
+       2161,
+       1027
+      ],
+      [
+       1548,
+       1035
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’AN MIL HUIT CENT SOIXANTE-TREIZE, le vingt deux du mois de juillet à onze heures du matin par-devant Nous, Jean Baptiste Ruchon Maire Officier de l’État Civil de la commune de préveranges (…)"
+  ],
+  [
+   "1° ",
+   {
+    "p": "cousin",
+    "t": "Dagois Jean cousin de la décédée"
+   },
+   " âgé de cinquante huit ans, profession de maçon (…) 2° ",
+   {
+    "p": "beau",
+    "t": "Aubrun Jean beau frère de la décédée"
+   },
+   " âgé de quarante neuf ans, profession de tisserand demeurant à Epiranges en cette commune"
+  ],
+  [
+   "Lesquels nous ont déclaré que ",
+   {
+    "p": "marie",
+    "t": "Rupon Marie née a St Marien (creuse)"
+   },
+   " ",
+   {
+    "p": "parents",
+    "t": "fille des défunts Michel Rupon et Marie Rétat"
+   },
+   " ",
+   {
+    "p": "mari",
+    "t": "épouse de Jean Dagois"
+   },
+   " âgé de ",
+   {
+    "p": "age",
+    "t": "cinquante deux ans, profession de cultivatrice"
+   },
+   " demeurant à Villeneuve en cette commune"
+  ],
+  [
+   {
+    "p": "mort",
+    "t": "est décédé à Villeneuve le vingt du mois de juillet mil huit cent soixante-treize, à onze heures du soir"
+   },
+   " (…) Et ont, lesdits témoins, après lecture à eux faite du présent acte, déclaré ne savoir signer."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Marie Rupon est la fille de Michel Rupon et de Marie Rétat."
+  }
+ ],
+ "lignee": [
+  [
+   "Gilbert",
+   "vers 1672"
+  ],
+  [
+   "Pierre",
+   "vers 1710"
+  ],
+  [
+   "Gilbert",
+   "1760, très probable"
+  ],
+  [
+   "Denis",
+   "vers 1790"
+  ],
+  [
+   "Gabriel",
+   "1827"
+  ],
+  [
+   "Louis",
+   "1857"
+  ],
+  [
+   "Victor",
+   "1893"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Gilbert Auvity à Camille",
+ "ligneeFin": "Victor Auvity est l’arrière-grand-père de Camille."
+}

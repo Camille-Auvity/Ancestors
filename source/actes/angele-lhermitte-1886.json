@@ -1,0 +1,501 @@
+{
+ "titre": "Naissance d’Angèle Lhermitte",
+ "date": "14 janvier 1886",
+ "lieu": "Vichel-Nanteuil (Aisne)",
+ "cadre": [
+  0,
+  0,
+  2070,
+  2950
+ ],
+ "resume": "Angèle est la femme de Louis Lepreux. Elle naît chez ses parents, dans un hameau de l’Aisne. Son mariage est ajouté dans la marge, vingt-deux ans plus tard.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Domestique",
+   "Il est employé dans une ferme ou une maison."
+  ],
+  [
+   "Manouvrier",
+   "Il loue ses bras à la journée."
+  ],
+  [
+   "Cabaretier",
+   "Il tient un café."
+  ]
+ ],
+ "source": "Archives départementales de l’Aisne, Vichel, 1 E 881/2, vues 250 et 251, acte 1. Les deux pages sont mises côte à côte.",
+ "personne": -1,
+ "image": "images/angele-lhermitte-1886.jpg",
+ "largeur": 4100,
+ "hauteur": 2950,
+ "numeros": false,
+ "lien": "https://archives.aisne.fr/ark:/63271/1809184.1880698/daogrp/0/250",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "L’an mil huit cent quatre-vingt six, le quinzième jour du mois de janvier",
+   "note": "Le 15 janvier 1886, le lendemain de la naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       815,
+       1232
+      ],
+      [
+       2051,
+       1232
+      ],
+      [
+       2051,
+       1306
+      ],
+      [
+       815,
+       1306
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       627,
+       1320
+      ],
+      [
+       2057,
+       1320
+      ],
+      [
+       2057,
+       1394
+      ],
+      [
+       627,
+       1394
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Emile-Victor Lhermitte, âgé de quarante-sept ans, domestique",
+   "note": "Émile Victor Lhermitte, qui travaille au service de quelqu’un d’autre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1016,
+       1941
+      ],
+      [
+       2014,
+       1941
+      ],
+      [
+       2014,
+       2015
+      ],
+      [
+       1016,
+       2015
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       627,
+       2035
+      ],
+      [
+       1819,
+       2035
+      ],
+      [
+       1819,
+       2109
+      ],
+      [
+       627,
+       2109
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "La naissance",
+   "lu": "né audit Vichel, hier quatorze janvier, à une heure du soir",
+   "note": "Le 14 janvier 1886, à une heure de l’après-midi.",
+   "zones": [
+    {
+     "p": [
+      [
+       797,
+       2305
+      ],
+      [
+       1982,
+       2305
+      ],
+      [
+       1982,
+       2379
+      ],
+      [
+       797,
+       2379
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       590,
+       2387
+      ],
+      [
+       1631,
+       2387
+      ],
+      [
+       1631,
+       2461
+      ],
+      [
+       590,
+       2461
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Angélique Prévost, âgée de quarante deux ans, sans profession",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       803,
+       2487
+      ],
+      [
+       2070,
+       2487
+      ],
+      [
+       2070,
+       2561
+      ],
+      [
+       803,
+       2561
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       608,
+       2568
+      ],
+      [
+       1468,
+       2568
+      ],
+      [
+       1468,
+       2642
+      ],
+      [
+       608,
+       2642
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angele",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Angèle-Lucie",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1361,
+       2744
+      ],
+      [
+       1951,
+       2744
+      ],
+      [
+       1951,
+       2818
+      ],
+      [
+       1361,
+       2818
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mariage",
+   "type": "lieu",
+   "nom": "Ajouté en marge",
+   "lu": "20 janvier 1908 (…) Lepreux Louis Théodore",
+   "note": "Son mariage avec Louis Lepreux, à Vichel-Nanteuil, écrit en travers de la page.",
+   "zones": [
+    {
+     "p": [
+      [
+       80,
+       2110
+      ],
+      [
+       128,
+       2110
+      ],
+      [
+       128,
+       2543
+      ],
+      [
+       80,
+       2543
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       226,
+       1765
+      ],
+      [
+       268,
+       1765
+      ],
+      [
+       268,
+       2392
+      ],
+      [
+       226,
+       2392
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boivin",
+   "type": "temoin",
+   "nom": "Un voisin",
+   "lu": "François Boivin, âgé de cinquante-quatre ans, manouvrier",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2645,
+       271
+      ],
+      [
+       3197,
+       271
+      ],
+      [
+       3197,
+       345
+      ],
+      [
+       2645,
+       345
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guery",
+   "type": "temoin",
+   "nom": "Un autre voisin",
+   "lu": "Florent Guéry, âgé de quarante-huit ans, cabaretier",
+   "note": "Il tient le café du village.",
+   "zones": [
+    {
+     "p": [
+      [
+       3385,
+       356
+      ],
+      [
+       3888,
+       356
+      ],
+      [
+       3888,
+       430
+      ],
+      [
+       3385,
+       430
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signe",
+   "type": "parent",
+   "nom": "La signature du père",
+   "lu": "Lhermitte",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       3003,
+       980
+      ],
+      [
+       3361,
+       980
+      ],
+      [
+       3361,
+       1054
+      ],
+      [
+       3003,
+       1054
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent quatre-vingt six, le quinzième jour du mois de janvier"
+   },
+   " à onze heures du matin. Pardevant nous Jean-Clovis Lorget, Maire et officier de l’état civil de la Commune de Nanteuil-sur-Ourcq et Vichel (…)"
+  ],
+  [
+   "A comparu ",
+   {
+    "p": "pere",
+    "t": "Emile-Victor Lhermitte, âgé de quarante-sept ans, domestique"
+   },
+   ", domicilié à Vichel, de cette commune, lequel nous a présenté un enfant du sexe féminin, ",
+   {
+    "p": "ne",
+    "t": "né audit Vichel, hier quatorze janvier, à une heure du soir"
+   },
+   ","
+  ],
+  [
+   "de lui (Déclarant) et de ",
+   {
+    "p": "mere",
+    "t": "Angélique Prévost, âgée de quarante deux ans, sans profession"
+   },
+   ", son épouse, en sa demeure, auquel enfant il a été donné les prénoms de ",
+   {
+    "p": "angele",
+    "t": "Angèle-Lucie"
+   },
+   "."
+  ],
+  [
+   "Le présent acte a été rédigé en présence de ",
+   {
+    "p": "boivin",
+    "t": "François Boivin"
+   },
+   ", âgé de cinquante-quatre ans, manouvrier, et ",
+   {
+    "p": "guery",
+    "t": "Florent Guéry"
+   },
+   ", âgé de quarante-huit ans, cabaretier, tous deux (…) voisins du père de l’enfant, et ont les témoins et le comparant signé (…)"
+  ],
+  [
+   "En marge : mariage à Vichel-Nanteuil le ",
+   {
+    "p": "mariage",
+    "t": "20 janvier 1908 (…) Lepreux Louis Théodore"
+   },
+   "."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "signe",
+   "t": "Lhermitte"
+  }
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Angèle est la fille d’Émile Victor Lhermitte et d’Angélique Prévost."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "La date et le lieu de son mariage avec Louis Lepreux."
+  }
+ ],
+ "lignee": [
+  [
+   "François",
+   "mort avant 1849"
+  ],
+  [
+   "Michel",
+   "vers 1793"
+  ],
+  [
+   "Firmin",
+   "1830"
+  ],
+  [
+   "Joseph",
+   "1856"
+  ],
+  [
+   "Louis",
+   "1884"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de François Lepreux à Camille",
+ "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Camille, par son fils Maurice et sa petite-fille Monique."
+}

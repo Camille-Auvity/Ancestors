@@ -1,0 +1,349 @@
+{
+ "titre": "Naissance de Marie Louise Philomène",
+ "date": "26 avril 1846",
+ "lieu": "Saint-Quentin (Aisne)",
+ "cadre": [
+  500,
+  1150,
+  1900,
+  2130
+ ],
+ "resume": "C’est très probablement la mère de Marie Philomène Telle. Elle naît à l’hôpital, avant le mariage de ses parents, et porte d’abord le nom de sa mère.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Festonneuse",
+   "Elle brode les bords des tissus, en petites vagues."
+  ],
+  [
+   "Enfant naturel",
+   "Né de parents qui ne sont pas mariés."
+  ],
+  [
+   "Hôtel-Dieu",
+   "L’ancien nom de l’hôpital."
+  ]
+ ],
+ "source": "Archives départementales de l’Aisne, Saint-Quentin, 5Mi1264, vue 75, acte 284.",
+ "personne": -1,
+ "image": "images/marie-louise-philomene-1846.jpg",
+ "largeur": 3736,
+ "hauteur": 2440,
+ "numeros": false,
+ "lien": "https://archives.aisne.fr/ark:/63271/vtaa07985379b5d3dba/daogrp/0/75",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "vingt sept avril mil huit cent quarante six",
+   "note": "Le lendemain de la naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       924,
+       1208
+      ],
+      [
+       1777,
+       1226
+      ],
+      [
+       1777,
+       1271
+      ],
+      [
+       924,
+       1253
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Marie Louise Franceline Thibeauville, festonneuse, agée de vingt un ans, née à Ham",
+   "note": "Marie Louise Franceline Thibauville. Elle brode des bords de tissu. Elle a 20 ans en fait.",
+   "zones": [
+    {
+     "p": [
+      [
+       1357,
+       1471
+      ],
+      [
+       1790,
+       1481
+      ],
+      [
+       1790,
+       1526
+      ],
+      [
+       1357,
+       1516
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       742,
+       1505
+      ],
+      [
+       1747,
+       1532
+      ],
+      [
+       1747,
+       1577
+      ],
+      [
+       742,
+       1550
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rue",
+   "type": "lieu",
+   "nom": "Où elle vit",
+   "lu": "demeurant à Saint Quentin, rue du Colombier",
+   "note": "Le marié de septembre donnera la même rue.",
+   "zones": [
+    {
+     "p": [
+      [
+       733,
+       1550
+      ],
+      [
+       1425,
+       1570
+      ],
+      [
+       1425,
+       1615
+      ],
+      [
+       733,
+       1595
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "La naissance",
+   "lu": "à l’hôtel dieu de cette ville, hier à dix heures et demie du matin",
+   "note": "L’hôtel-Dieu est l’hôpital de la ville.",
+   "zones": [
+    {
+     "p": [
+      [
+       733,
+       1602
+      ],
+      [
+       1781,
+       1634
+      ],
+      [
+       1781,
+       1679
+      ],
+      [
+       733,
+       1647
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       738,
+       1651
+      ],
+      [
+       848,
+       1652
+      ],
+      [
+       848,
+       1697
+      ],
+      [
+       738,
+       1696
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mlp",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Marie Louise Philomène",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       941,
+       1763
+      ],
+      [
+       1548,
+       1778
+      ],
+      [
+       1548,
+       1823
+      ],
+      [
+       941,
+       1808
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marge",
+   "type": "doute",
+   "nom": "Pas de père nommé",
+   "lu": "Enfant nl",
+   "note": "« Enfant naturel » : ses parents ne sont pas mariés. Ils se marient cinq mois plus tard.",
+   "zones": [
+    {
+     "p": [
+      [
+       517,
+       1358
+      ],
+      [
+       704,
+       1360
+      ],
+      [
+       704,
+       1405
+      ],
+      [
+       517,
+       1403
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "Cejourd’hui ",
+   {
+    "p": "date",
+    "t": "vingt sept avril mil huit cent quarante six"
+   },
+   ", à une heure après midi, pardevant nous Charles Lemaire, premier membre du conseil municipal (…) faisant les fonctions de maire de la ville de Saint Quentin, est comparu Antoine Victor Edouard Delanchy [?], préposé de l’hospice, agé de trente trois ans,"
+  ],
+  [
+   "lequel nous a déclaré que ",
+   {
+    "p": "mere",
+    "t": "Marie Louise Franceline Thibeauville, festonneuse, agée de vingt un ans, née à Ham"
+   },
+   ", ",
+   {
+    "p": "rue",
+    "t": "demeurant à Saint Quentin, rue du Colombier"
+   },
+   ", est accouchée ",
+   {
+    "p": "ne",
+    "t": "à l’hôtel dieu de cette ville, hier à dix heures et demie du matin"
+   },
+   ", d’un enfant qu’il nous a présenté (…) du sexe féminin,"
+  ],
+  [
+   "auquel enfant il a donné pour prénoms ceux de ",
+   {
+    "p": "mlp",
+    "t": "Marie Louise Philomène"
+   },
+   ". (…) en présence des sieurs César hyacinthe Cens [?], portier, agé de cinquante neuf ans, et Jean baptiste françois Joseph Gaudefroy (…) agé de soixante quatre ans (…)"
+  ],
+  [
+   "En marge : Marie Louise Philomène Thibeauville, ",
+   {
+    "p": "marge",
+    "t": "Enfant nl"
+   },
+   " [naturel]."
+  ]
+ ],
+ "signatures": [],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Une Marie Louise Philomène est née à Saint-Quentin en 1846, de Marie Louise Franceline Thibauville."
+  },
+  {
+   "statut": "Probable",
+   "texte": "C’est bien elle, et non sa sœur Marie Louise née à Ham en 1843, qui est la mère de Marie Philomène Telle. Les parents sont les mêmes."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Camille",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Camille, par sa fille Monique."
+}

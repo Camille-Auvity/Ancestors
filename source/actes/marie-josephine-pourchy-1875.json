@@ -1,0 +1,365 @@
+{
+ "titre": "Naissance de Marie Joséphine Pourchy",
+ "date": "24 août 1875",
+ "lieu": "Veynes (Hautes-Alpes)",
+ "cadre": [
+  100,
+  770,
+  1230,
+  1690
+ ],
+ "resume": "Marie Joséphine est la femme de Jules Velay et la mère d’Auguste, de Paul et de Marius. Son père travaille au chemin de fer, comme plus tard son mari et son fils Auguste.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Ménagère",
+   "Elle tient la maison."
+  ],
+  [
+   "Négociant",
+   "Il fait du commerce."
+  ]
+ ],
+ "source": "Archives départementales des Hautes-Alpes, Veynes, 2 E 184/16, vue 16, acte 51.",
+ "personne": -1,
+ "image": "images/marie-josephine-pourchy-1875.jpg",
+ "largeur": 2400,
+ "hauteur": 1749,
+ "numeros": false,
+ "lien": "https://archives.hautes-alpes.fr/ark:/23599/vtad0df56560f6f127a/daogrp/0/16",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date de l’acte",
+   "lu": "L’an mil huit Cent Soixante quinze et le vingt cinq Août",
+   "note": "L’acte est écrit le lendemain de la naissance.",
+   "zones": [
+    {
+     "p": [
+      [
+       394,
+       832
+      ],
+      [
+       1185,
+       832
+      ],
+      [
+       1185,
+       867
+      ],
+      [
+       394,
+       867
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       381,
+       860
+      ],
+      [
+       466,
+       860
+      ],
+      [
+       466,
+       895
+      ],
+      [
+       381,
+       895
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Pourchy Jean Auguste agé de trente quatre ans employé au chemin de fer",
+   "note": "Jean Auguste Pourchy vient déclarer sa fille à la mairie.",
+   "zones": [
+    {
+     "p": [
+      [
+       713,
+       967
+      ],
+      [
+       1199,
+       967
+      ],
+      [
+       1199,
+       1002
+      ],
+      [
+       713,
+       1002
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       384,
+       1004
+      ],
+      [
+       1069,
+       1004
+      ],
+      [
+       1069,
+       1039
+      ],
+      [
+       384,
+       1039
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "type": "lieu",
+   "nom": "La naissance",
+   "lu": "né hier à une heure du matin dans sa maison située à Veynes",
+   "note": "Le 24 août 1875.",
+   "zones": [
+    {
+     "p": [
+      [
+       848,
+       1067
+      ],
+      [
+       1209,
+       1067
+      ],
+      [
+       1209,
+       1102
+      ],
+      [
+       848,
+       1102
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       381,
+       1104
+      ],
+      [
+       959,
+       1104
+      ],
+      [
+       959,
+       1139
+      ],
+      [
+       381,
+       1139
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Thercide Uzel agée de vingt huit ans ménagère",
+   "note": "Thercide Uzet. Son nom est écrit Uzel ici.",
+   "zones": [
+    {
+     "p": [
+      [
+       470,
+       1140
+      ],
+      [
+       1209,
+       1140
+      ],
+      [
+       1209,
+       1175
+      ],
+      [
+       470,
+       1175
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mj",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "Marie Joséphine",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       874,
+       1213
+      ],
+      [
+       1151,
+       1213
+      ],
+      [
+       1151,
+       1248
+      ],
+      [
+       874,
+       1248
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signe",
+   "type": "parent",
+   "nom": "La signature du père",
+   "lu": "Pourchi",
+   "note": "Il signe avec un i, l’acte l’écrit avec un y.",
+   "zones": [
+    {
+     "p": [
+      [
+       959,
+       1449
+      ],
+      [
+       1120,
+       1449
+      ],
+      [
+       1120,
+       1484
+      ],
+      [
+       959,
+       1484
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit Cent Soixante quinze et le vingt cinq Août"
+   },
+   " à huit heures du matin par devant nous Casimir Bernard Maire (…) de Veynes (…) est comparu ",
+   {
+    "p": "pere",
+    "t": "Pourchy Jean Auguste agé de trente quatre ans employé au chemin de fer"
+   },
+   " domicilié à Veynes,"
+  ],
+  [
+   "lequel nous a présenté un enfant du sexe féminin qu’il nous a déclaré être ",
+   {
+    "p": "ne",
+    "t": "né hier à une heure du matin dans sa maison située à Veynes"
+   },
+   ", de lui déclarant et de ",
+   {
+    "p": "mere",
+    "t": "Thercide Uzel agée de vingt huit ans ménagère"
+   },
+   " domiciliée à Veynes, son épouse"
+  ],
+  [
+   "auquel enfant il a déclaré donner les prénoms de ",
+   {
+    "p": "mj",
+    "t": "Marie Joséphine"
+   },
+   "."
+  ],
+  [
+   "Les dites présentation et déclaration faites en présence des sieurs Pierre Platel agé de quarante trois ans et Auguste Court agé de trente sept ans tous les deux négociants domiciliés à Veynes. Et ont les témoins et le père de l’enfant signé avec nous (…)"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "signe",
+   "t": "Pourchi"
+  },
+  ", P. Platel, A. Court"
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Marie Joséphine est la fille de Jean Auguste Pourchy et de Thercide Uzet."
+  },
+  {
+   "statut": "À chercher",
+   "texte": "Le mariage de ses parents, introuvable à Veynes de 1863 à 1882."
+  }
+ ],
+ "lignee": [
+  [
+   "Louis",
+   "vivant en 1722"
+  ],
+  [
+   "Claude",
+   "marié en 1738"
+  ],
+  [
+   "Jacques",
+   "1745"
+  ],
+  [
+   "Antoine",
+   "1780"
+  ],
+  [
+   "Esprit",
+   "1801"
+  ],
+  [
+   "Antoine Roch",
+   "1827"
+  ],
+  [
+   "Jules",
+   "1869"
+  ],
+  [
+   "Auguste",
+   "1898"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Louis Velay à Camille",
+ "ligneeFin": "Auguste Velay est l’arrière-grand-père de Camille."
+}

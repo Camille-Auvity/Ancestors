@@ -1,0 +1,851 @@
+{
+ "titre": "Mariage de Pierre François Telle et Marie Louise Thibauville",
+ "date": "15 septembre 1846",
+ "lieu": "Saint-Quentin (Aisne)",
+ "cadre": [
+  0,
+  0,
+  1530,
+  2150
+ ],
+ "resume": "Un seul acte, et dix ancêtres d’un coup : les mariés, leurs parents et les quatre grands-parents du marié. Le couple en profite pour donner son nom à une petite fille de trois ans, née avant le mariage.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Charretier",
+   "Il conduit une charrette tirée par des chevaux."
+  ],
+  [
+   "Festonneuse",
+   "Elle brode les bords des tissus, en petites vagues."
+  ],
+  [
+   "Légitimer",
+   "Donner à un enfant né avant le mariage les mêmes droits que les autres."
+  ]
+ ],
+ "source": "Archives départementales de l’Aisne, Saint-Quentin, 5Mi1269, vues 149 et 150, acte 152. Les pages sont mises côte à côte.",
+ "personne": -1,
+ "image": "images/telle-thibauville-1846.jpg",
+ "largeur": 4520,
+ "hauteur": 2150,
+ "numeros": false,
+ "lien": "https://archives.aisne.fr/ark:/63271/vtad6eea1ca2567daaf/daogrp/0/149",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "Aujourdhui quinze septembre mil huit cent quarante six",
+   "note": "Le 15 septembre 1846, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       341,
+       58
+      ],
+      [
+       1428,
+       86
+      ],
+      [
+       1428,
+       130
+      ],
+      [
+       341,
+       102
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "pierre françois Telle, charetier, agé de vingt trois ans deux mois, né à fins",
+   "note": "Il conduit une charrette. Il est né à Fins, dans la Somme, le 6 juillet 1823.",
+   "zones": [
+    {
+     "p": [
+      [
+       644,
+       322
+      ],
+      [
+       1377,
+       338
+      ],
+      [
+       1377,
+       382
+      ],
+      [
+       644,
+       366
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       303,
+       354
+      ],
+      [
+       1381,
+       389
+      ],
+      [
+       1381,
+       433
+      ],
+      [
+       303,
+       398
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pere",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "défunt pierre françois Telle décédé à Sorel (Somme) le cinq novembre mil huit cent trente deux",
+   "note": "Son père portait les mêmes prénoms. Le marié avait 9 ans à sa mort.",
+   "zones": [
+    {
+     "p": [
+      [
+       565,
+       567
+      ],
+      [
+       1405,
+       594
+      ],
+      [
+       1405,
+       638
+      ],
+      [
+       565,
+       611
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       280,
+       611
+      ],
+      [
+       1428,
+       653
+      ],
+      [
+       1428,
+       697
+      ],
+      [
+       280,
+       655
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       261,
+       665
+      ],
+      [
+       383,
+       669
+      ],
+      [
+       383,
+       713
+      ],
+      [
+       261,
+       709
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Josephine cunégonde Cazé sa femme décédée à Saint quentin, le trois octobre mil huit cent trente huit",
+   "note": "Morte quand il avait 15 ans. Ailleurs dans l’acte, elle est appelée Philippine Cunégonde.",
+   "zones": [
+    {
+     "p": [
+      [
+       994,
+       686
+      ],
+      [
+       1381,
+       700
+      ],
+      [
+       1381,
+       744
+      ],
+      [
+       994,
+       730
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       266,
+       716
+      ],
+      [
+       1409,
+       749
+      ],
+      [
+       1409,
+       793
+      ],
+      [
+       266,
+       760
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       266,
+       762
+      ],
+      [
+       765,
+       777
+      ],
+      [
+       765,
+       821
+      ],
+      [
+       266,
+       806
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gparents",
+   "type": "parent",
+   "nom": "Ses grands-parents Telle",
+   "lu": "françois Telle et Geneviève Solem",
+   "note": "Morts à Fins en 1826 et en 1823.",
+   "zones": [
+    {
+     "p": [
+      [
+       728,
+       824
+      ],
+      [
+       1409,
+       854
+      ],
+      [
+       1409,
+       898
+      ],
+      [
+       728,
+       868
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cazes",
+   "type": "parent",
+   "nom": "Ses grands-parents Cazé",
+   "lu": "fidel Cazé et marie magdeleine Robert",
+   "note": "Morts à Sorel en 1825 et en 1832.",
+   "zones": [
+    {
+     "p": [
+      [
+       509,
+       1134
+      ],
+      [
+       1321,
+       1166
+      ],
+      [
+       1321,
+       1210
+      ],
+      [
+       509,
+       1178
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "marie Louise Thibauville, festonneuse, agée de vingt un ans née à ham, le onze septembre mil huit cent vingt cinq",
+   "note": "Elle a eu 21 ans quatre jours plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       495,
+       1330
+      ],
+      [
+       1400,
+       1370
+      ],
+      [
+       1400,
+       1414
+      ],
+      [
+       495,
+       1374
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       252,
+       1364
+      ],
+      [
+       1395,
+       1418
+      ],
+      [
+       1395,
+       1462
+      ],
+      [
+       252,
+       1408
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       252,
+       1416
+      ],
+      [
+       336,
+       1420
+      ],
+      [
+       336,
+       1464
+      ],
+      [
+       252,
+       1460
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pthib",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "pierre françois Thibauville décédé à ham le quatre juillet mil huit cent trente neuf",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       919,
+       1554
+      ],
+      [
+       1391,
+       1572
+      ],
+      [
+       1391,
+       1616
+      ],
+      [
+       919,
+       1598
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       243,
+       1582
+      ],
+      [
+       1353,
+       1624
+      ],
+      [
+       1353,
+       1668
+      ],
+      [
+       243,
+       1626
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "herbaud",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "marie augustine herbaud",
+   "note": "Elle a 57 ans. Elle est là et donne son accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       821,
+       1654
+      ],
+      [
+       1297,
+       1675
+      ],
+      [
+       1297,
+       1719
+      ],
+      [
+       821,
+       1698
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unis",
+   "type": "lieu",
+   "nom": "Le oui",
+   "lu": "sont unis en mariage",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2075,
+       601
+      ],
+      [
+       2602,
+       601
+      ],
+      [
+       2602,
+       645
+      ],
+      [
+       2075,
+       645
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "erreurs",
+   "type": "doute",
+   "nom": "Des prénoms à corriger",
+   "lu": "c’est à tort et par erreur",
+   "note": "Les vieux actes se trompaient sur les prénoms de ses parents. La famille et les témoins les corrigent.",
+   "zones": [
+    {
+     "p": [
+      [
+       2572,
+       700
+      ],
+      [
+       2956,
+       702
+      ],
+      [
+       2956,
+       746
+      ],
+      [
+       2572,
+       744
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enfant",
+   "type": "epoux",
+   "nom": "Leur petite fille",
+   "lu": "reconnaissent pour leur enfant (…) Marie Louise née à ham le premier Juillet mil huit cent quarante trois",
+   "note": "Elle a trois ans. En se mariant, ses parents font d’elle leur fille légitime. L’acte ne dit rien de sa petite sœur, née cinq mois plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       1877,
+       1718
+      ],
+      [
+       2699,
+       1726
+      ],
+      [
+       2699,
+       1770
+      ],
+      [
+       1877,
+       1762
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2488,
+       1826
+      ],
+      [
+       2876,
+       1827
+      ],
+      [
+       2876,
+       1871
+      ],
+      [
+       2488,
+       1870
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1903,
+       1872
+      ],
+      [
+       2956,
+       1880
+      ],
+      [
+       2956,
+       1924
+      ],
+      [
+       1903,
+       1916
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1894,
+       1923
+      ],
+      [
+       2867,
+       1929
+      ],
+      [
+       2867,
+       1973
+      ],
+      [
+       1894,
+       1967
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "julien",
+   "type": "temoin",
+   "nom": "Le frère du marié",
+   "lu": "sieur Julien Telle charretier âgé de vingt trois ans",
+   "note": "Le même métier que son frère.",
+   "zones": [
+    {
+     "p": [
+      [
+       4117,
+       233
+      ],
+      [
+       4423,
+       245
+      ],
+      [
+       4423,
+       289
+      ],
+      [
+       4117,
+       277
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3296,
+       256
+      ],
+      [
+       3991,
+       282
+      ],
+      [
+       3991,
+       326
+      ],
+      [
+       3296,
+       300
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signe",
+   "type": "epoux",
+   "nom": "La signature de la mariée",
+   "lu": "Thibauville",
+   "note": "Elle sait signer. Son mari et sa mère, non.",
+   "zones": [
+    {
+     "p": [
+      [
+       1625,
+       380
+      ],
+      [
+       1840,
+       384
+      ],
+      [
+       1840,
+       428
+      ],
+      [
+       1625,
+       424
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "Aujourdhui quinze septembre mil huit cent quarante six"
+   },
+   ", dix heures du matin, en l’hôtel de la mairie. Pardevant nous auguste quentin frédéric Gaved [?], avocat, second membre du Conseil municipal (…) faisant les fonctions de maire de la ville de Saint quentin (…)"
+  ],
+  [
+   "Sont comparus, ",
+   {
+    "p": "pierre",
+    "t": "pierre françois Telle, charetier, agé de vingt trois ans deux mois, né à fins"
+   },
+   " (Somme) le six Juillet mil huit cent vingt trois (…) domicilié à Saint quentin rue du Colombier"
+  ],
+  [
+   "fils majeur de ",
+   {
+    "p": "pere",
+    "t": "défunt pierre françois Telle décédé à Sorel (Somme) le cinq novembre mil huit cent trente deux"
+   },
+   " (…) et ",
+   {
+    "p": "mere",
+    "t": "Josephine cunégonde Cazé sa femme décédée à Saint quentin, le trois octobre mil huit cent trente huit"
+   },
+   " (…)"
+  ],
+  [
+   "petit fils de défunts ",
+   {
+    "p": "gparents",
+    "t": "françois Telle et Geneviève Solem"
+   },
+   " sa femme, ses ayeux paternels, décédés au dit fins, les vingt un Janvier mil huit cent vingt six, et trois Janvier mil huit cent vingt trois (…)"
+  ],
+  [
+   "et de défunts ",
+   {
+    "p": "cazes",
+    "t": "fidel Cazé et marie magdeleine Robert"
+   },
+   ", sa femme, ses ayeux maternels, décédés à Sorel, les dix neuf août mil huit cent vingt cinq, et seize mai mil huit cent trente deux (…) d’une part,"
+  ],
+  [
+   "et ",
+   {
+    "p": "marie",
+    "t": "marie Louise Thibauville, festonneuse, agée de vingt un ans née à ham, le onze septembre mil huit cent vingt cinq"
+   },
+   " (…) résidant à Saint quentin, rue du Colombier, fille mineure de défunt ",
+   {
+    "p": "pthib",
+    "t": "pierre françois Thibauville décédé à ham le quatre Juillet mil huit cent trente neuf"
+   },
+   " (…) et de ",
+   {
+    "p": "herbaud",
+    "t": "marie augustine herbaud"
+   },
+   ", sa femme demeurant au dit ham agée de cinquante sept ans présente, et consentante, d’autre part (…)"
+  ],
+  [
+   "déclarons au nom de la loi et publiquement, que le dit pierre françois Telle, et la dite marie Louise Thibauville, ",
+   {
+    "p": "unis",
+    "t": "sont unis en mariage"
+   },
+   "."
+  ],
+  [
+   "les Epoux, la mère de l’épouse, et les témoins (…) nous ont déclaré, que ",
+   {
+    "p": "erreurs",
+    "t": "c’est à tort et par erreur"
+   },
+   " (…) [suivent les prénoms corrigés, d’après le mariage des parents de l’époux] en date à Sorel, du dix sept février mil huit cent treize (…)"
+  ],
+  [
+   "à l’instant les Epoux nous ont déclaré (…) qu’ils ",
+   {
+    "p": "enfant",
+    "t": "reconnaissent pour leur enfant"
+   },
+   " procréé de leur fait, et entendent les légitimer par le présent ",
+   {
+    "p": "enfant",
+    "t": "Marie Louise née à ham le premier Juillet mil huit cent quarante trois"
+   },
+   " (…)"
+  ],
+  [
+   "en présence (…) du ",
+   {
+    "p": "julien",
+    "t": "sieur Julien Telle charretier âgé de vingt trois ans"
+   },
+   " (…) son frère, et du sieur Jean Baptiste Commont, manouvrier (…) son ami. Et du côté de l’Epouse du sieur françois Besse, manouvrier (…) et du sieur (…) Drouard, couvreur (…) ses amis (…)"
+  ],
+  [
+   "Et ont les Comparants et témoins (…) signé avec nous, à l’exception de l’Epoux, de la mère de l’Epouse et des témoins Telle et Besse qui ont déclaré ne le savoir (…)"
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "signe",
+   "t": "Thibauville"
+  },
+  ", Commont, Drouard, Gaved [?]"
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Pierre François Telle et ses quatre grands-parents."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Marie Louise Thibauville."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Le mariage des parents Telle, le 17 février 1813 à Sorel."
+  }
+ ],
+ "lignee": [
+  [
+   "Jean François",
+   "vivant en 1762"
+  ],
+  [
+   "Jean-Baptiste",
+   "1739"
+  ],
+  [
+   "Albert",
+   "1764"
+  ],
+  [
+   "Jean-Baptiste",
+   "vers 1792"
+  ],
+  [
+   "Jean-Baptiste",
+   "1813"
+  ],
+  [
+   "Théophile",
+   "1844"
+  ],
+  [
+   "Georges",
+   "1886"
+  ],
+  [
+   "Yvette",
+   "1923"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jean François Desjardins à Camille",
+ "ligneeFin": "Yvette Desjardins est l’arrière-grand-mère de Camille, par sa fille Monique."
+}

@@ -1,0 +1,533 @@
+{
+ "titre": "Mariage de Pierre Guillot et Anne Mazurier",
+ "date": "3 mars 1851",
+ "lieu": "Saint-Dizier-les-Domaines (Creuse)",
+ "cadre": [
+  1400,
+  140,
+  2670,
+  1850
+ ],
+ "resume": "Ce sont les grands-parents maternels d’Yvonne Rapinat. Pierre est maçon, et orphelin. Anne n’a que sa mère : l’acte dit « de père inconnu ».",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Feu, défunt",
+   "Déjà mort."
+  ],
+  [
+   "De père inconnu",
+   "L’enfant est né hors mariage, et aucun homme ne l’a reconnu."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Saint-Dizier-les-Domaines, 4E209/9, vue 140, acte 5.",
+ "personne": -1,
+ "image": "images/guillot-mazurier-1851.jpg",
+ "largeur": 2800,
+ "hauteur": 1895,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/_recherche-images/show/10336/image/100477/139/full/full/0/default.jpg",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent cinquante-un, et le troisième jours, du mois de Mars",
+   "note": "Le 3 mars 1851, à dix heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1734,
+       196
+      ],
+      [
+       2488,
+       201
+      ],
+      [
+       2488,
+       238
+      ],
+      [
+       1734,
+       233
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pierre",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Guillot pierre maçon agé de vingt trois ans",
+   "note": "Né le 16 juillet 1827. Il mourra en 1870 à Tantonville, en Lorraine, loin de chez lui.",
+   "zones": [
+    {
+     "p": [
+      [
+       2059,
+       328
+      ],
+      [
+       2587,
+       328
+      ],
+      [
+       2587,
+       365
+      ],
+      [
+       2059,
+       365
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louis",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu Guillot Louis, cultivateur décédé le sept février Mil huit cent quarante neuf",
+   "note": "Mort deux ans plus tôt.",
+   "zones": [
+    {
+     "p": [
+      [
+       1989,
+       424
+      ],
+      [
+       2612,
+       425
+      ],
+      [
+       2612,
+       462
+      ],
+      [
+       1989,
+       461
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1693,
+       457
+      ],
+      [
+       2039,
+       458
+      ],
+      [
+       2039,
+       495
+      ],
+      [
+       1693,
+       494
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "défunt Desjobert jeanne sa femme, décédé le deux avril Mil huit cent trente deux",
+   "note": "Pierre avait 4 ans quand elle est morte.",
+   "zones": [
+    {
+     "p": [
+      [
+       2270,
+       501
+      ],
+      [
+       2616,
+       508
+      ],
+      [
+       2616,
+       545
+      ],
+      [
+       2270,
+       538
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1684,
+       524
+      ],
+      [
+       2344,
+       541
+      ],
+      [
+       2344,
+       578
+      ],
+      [
+       1684,
+       561
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Mazuirier anne sans profession, agé de vingt deux ans",
+   "note": "Née le 9 mai 1828.",
+   "zones": [
+    {
+     "p": [
+      [
+       1738,
+       607
+      ],
+      [
+       2368,
+       625
+      ],
+      [
+       2368,
+       662
+      ],
+      [
+       1738,
+       644
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marie",
+   "type": "parent",
+   "nom": "Sa mère, seule",
+   "lu": "de père, inconnu et de Mazuirier Marie ici présente",
+   "note": "Marie Mazurier a élevé sa fille sans mari. Elle est là, et elle donne son accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       2039,
+       689
+      ],
+      [
+       2640,
+       718
+      ],
+      [
+       2640,
+       755
+      ],
+      [
+       2039,
+       726
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "puimaury",
+   "type": "lieu",
+   "nom": "Leur hameau",
+   "lu": "au même lieu de puimaury",
+   "note": "Puimaury (lecture probable). Les mariés sont voisins.",
+   "zones": [
+    {
+     "p": [
+      [
+       2200,
+       737
+      ],
+      [
+       2496,
+       747
+      ],
+      [
+       2496,
+       784
+      ],
+      [
+       2200,
+       774
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contrat",
+   "type": "temoin",
+   "nom": "Un contrat",
+   "lu": "un contrat de mariage (…) le quinze février dernier",
+   "note": "Signé chez maître Gallard, notaire à Châtelus.",
+   "zones": [
+    {
+     "p": [
+      [
+       2232,
+       1146
+      ],
+      [
+       2550,
+       1133
+      ],
+      [
+       2550,
+       1170
+      ],
+      [
+       2232,
+       1183
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2076,
+       1168
+      ],
+      [
+       2307,
+       1162
+      ],
+      [
+       2307,
+       1199
+      ],
+      [
+       2076,
+       1205
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oncle",
+   "type": "temoin",
+   "nom": "Un oncle du marié",
+   "lu": "coulaudon jean cultivateur agé de trente neuf ans, oncle du côté maternelle",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2039,
+       1323
+      ],
+      [
+       2620,
+       1335
+      ],
+      [
+       2620,
+       1372
+      ],
+      [
+       2039,
+       1360
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1721,
+       1356
+      ],
+      [
+       1998,
+       1361
+      ],
+      [
+       1998,
+       1398
+      ],
+      [
+       1721,
+       1393
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signe",
+   "type": "doute",
+   "nom": "Pierre ne signe pas",
+   "lu": "à l’exception du sieur coulaudon et du future époux",
+   "note": "Les autres témoins savent écrire, pas lui.",
+   "zones": [
+    {
+     "p": [
+      [
+       1734,
+       1583
+      ],
+      [
+       2418,
+       1599
+      ],
+      [
+       2418,
+       1636
+      ],
+      [
+       1734,
+       1620
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent cinquante-un, et le troisième jours, du mois de Mars"
+   },
+   ", à dix heures du Matin par-devant nous Jean Duchez, Maire (…)"
+  ],
+  [
+   "sont comparus ",
+   {
+    "p": "pierre",
+    "t": "Guillot pierre maçon agé de vingt trois ans"
+   },
+   " né en cette commune de St Diziers les Domaines, le seize juillet Mil huit cent vingt sept (…) fils majeur de ",
+   {
+    "p": "louis",
+    "t": "feu Guillot Louis, cultivateur décédé le sept février Mil huit cent quarante neuf"
+   },
+   " (…) et de ",
+   {
+    "p": "jeanne",
+    "t": "défunt Desjobert jeanne, sa femme, décédé le deux avril Mil huit cent trente deux"
+   },
+   " (…) d’une part,"
+  ],
+  [
+   "et ",
+   {
+    "p": "anne",
+    "t": "Mazuirier anne sans profession, agé de vingt deux ans"
+   },
+   ", né le neuf Mai Mil huit cent vingt huit (…) fille majeur ",
+   {
+    "p": "marie",
+    "t": "de père, inconnu et de Mazuirier Marie ici présente"
+   },
+   " et consantante audit Mariage demeurant tous ",
+   {
+    "p": "puimaury",
+    "t": "au même lieu de puimaury"
+   },
+   ", en cette même commune (…)"
+  ],
+  [
+   "les parties et futurs époux, ont déclaré (…) qu’il a été passé ",
+   {
+    "p": "contrat",
+    "t": "un contrat de mariage"
+   },
+   " entre les futurs époux, devant le notaire susnommé, ",
+   {
+    "p": "contrat",
+    "t": "le quinze février dernier"
+   },
+   " (…)"
+  ],
+  [
+   "en présence des sieurs Lauzanne Guillaume, cultivateur (…) voisin et ami de l’époux, et ",
+   {
+    "p": "oncle",
+    "t": "coulaudon jean cultivateur agé de trente neuf ans, oncle du côté maternelle"
+   },
+   " de l’époux, et Jean Baptiste Lacoste (…) et Bouchonnet, maçon (…)"
+  ],
+  [
+   "tous les témoins, ",
+   {
+    "p": "signe",
+    "t": "à l’exception du sieur coulaudon et du future époux"
+   },
+   ", ont déclaré savoir signer"
+  ]
+ ],
+ "signatures": [
+  "Bouchonnet, Lauzanne, Lacoste, Duchez"
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les parents de Pierre, et la mère d’Anne."
+  },
+  {
+   "statut": "Prouvé",
+   "texte": "Le métier de Pierre : maçon."
+  },
+  {
+   "statut": "Fin de piste",
+   "texte": "Le père d’Anne ne sera sans doute jamais connu par les registres."
+  }
+ ],
+ "lignee": [
+  [
+   "Pierre",
+   "vivant en 1785"
+  ],
+  [
+   "Léonard",
+   "vivant en 1792"
+  ],
+  [
+   "Léonard",
+   "vers 1764"
+  ],
+  [
+   "Pierre",
+   "1786"
+  ],
+  [
+   "Silvestre",
+   "1826"
+  ],
+  [
+   "Jean",
+   "1854"
+  ],
+  [
+   "Yvonne",
+   "1906"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Pierre Rapinat à Camille",
+ "ligneeFin": "Yvonne Rapinat est l’arrière-grand-mère de Camille."
+}

@@ -1,0 +1,385 @@
+{
+ "titre": "Naissance de Julie Aimé",
+ "date": "11 mai 1878",
+ "lieu": "Saint-Genest-Lachamp (Ardèche)",
+ "cadre": [
+  2130,
+  30,
+  4090,
+  2830
+ ],
+ "resume": "Julie est la femme de Marius Volle et la mère d’Élise. Elle naît dans un mas de montagne. Son mariage est ajouté en travers de la page, vingt ans plus tard.",
+ "cles": {
+  "epoux": "L’enfant",
+  "parent": "Ses parents",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins, parrains, officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Mas",
+   "Une ferme isolée, dans le sud de la France."
+  ]
+ ],
+ "source": "Archives départementales de l’Ardèche, Saint-Genest-Lachamp, NC 17103, vue 8, acte 14.",
+ "personne": -1,
+ "image": "images/julie-aime-1878.jpg",
+ "largeur": 4280,
+ "hauteur": 3000,
+ "numeros": false,
+ "lien": "https://archives.ardeche.fr/ark:/39673/vtaa8166bc2827f249b/daogrp/0/8",
+ "aide": "",
+ "passages": [
+  {
+   "id": "henri",
+   "type": "parent",
+   "nom": "Le père",
+   "lu": "Aimé henri, âgé de vingt trois ans, profession de cultivateur",
+   "note": "Henri Aimé vient lui-même à la mairie avec le bébé.",
+   "zones": [
+    {
+     "p": [
+      [
+       2482,
+       1168
+      ],
+      [
+       2995,
+       1162
+      ],
+      [
+       2995,
+       1228
+      ],
+      [
+       2482,
+       1234
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2433,
+       1226
+      ],
+      [
+       3669,
+       1214
+      ],
+      [
+       3669,
+       1280
+      ],
+      [
+       2433,
+       1292
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mas",
+   "type": "lieu",
+   "nom": "Où ils habitent",
+   "lu": "mas de Combe de mars commune de St Genest la champ",
+   "note": "Lecture probable.",
+   "zones": [
+    {
+     "p": [
+      [
+       2680,
+       1285
+      ],
+      [
+       3978,
+       1273
+      ],
+      [
+       3978,
+       1339
+      ],
+      [
+       2680,
+       1351
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jour",
+   "type": "lieu",
+   "nom": "La naissance",
+   "lu": "le jour précédent à cinq heures du soir",
+   "note": "L’acte est du 12 mai, Julie est donc née le 11.",
+   "zones": [
+    {
+     "p": [
+      [
+       2625,
+       1412
+      ],
+      [
+       3057,
+       1412
+      ],
+      [
+       3057,
+       1478
+      ],
+      [
+       2625,
+       1478
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3317,
+       1402
+      ],
+      [
+       3873,
+       1387
+      ],
+      [
+       3873,
+       1453
+      ],
+      [
+       3317,
+       1468
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mere",
+   "type": "parent",
+   "nom": "La mère",
+   "lu": "Monteil julie victoire Mélanie (…) agée de vingt ans, ménagère",
+   "note": "Vingt et un ans, en fait.",
+   "zones": [
+    {
+     "p": [
+      [
+       2587,
+       1659
+      ],
+      [
+       3682,
+       1647
+      ],
+      [
+       3682,
+       1713
+      ],
+      [
+       2587,
+       1725
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2482,
+       1721
+      ],
+      [
+       3737,
+       1702
+      ],
+      [
+       3737,
+       1768
+      ],
+      [
+       2482,
+       1787
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "julie",
+   "type": "epoux",
+   "nom": "L’enfant",
+   "lu": "julie Mélanie victoire",
+   "note": "Les trois prénoms de sa mère, dans un autre ordre.",
+   "zones": [
+    {
+     "p": [
+      [
+       2557,
+       1838
+      ],
+      [
+       3298,
+       1830
+      ],
+      [
+       3298,
+       1896
+      ],
+      [
+       2557,
+       1904
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mariage",
+   "type": "lieu",
+   "nom": "Ajouté en marge",
+   "lu": "mariage à St Genest la champ le dix septembre 1898 avec Volle Marius Ernest",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2353,
+       754
+      ],
+      [
+       2995,
+       37
+      ],
+      [
+       3107,
+       93
+      ],
+      [
+       2538,
+       742
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signe",
+   "type": "parent",
+   "nom": "La signature du père",
+   "lu": "aimé",
+   "note": "L’année d’avant, à son mariage, l’acte disait qu’il ne savait pas signer.",
+   "zones": [
+    {
+     "p": [
+      [
+       2625,
+       2549
+      ],
+      [
+       2909,
+       2518
+      ],
+      [
+       2909,
+       2584
+      ],
+      [
+       2625,
+       2615
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   "L’an mil huit cent soixante-dix huit, le douze du mois de mai, à cinq heures du soir Par devant nous soussigné Soullier Ladreyt maire Officier de l’état civil de la commune de St Genest la champ (…) est comparu :"
+  ],
+  [
+   {
+    "p": "henri",
+    "t": "Aimé henri, âgé de vingt trois ans, profession de cultivateur"
+   },
+   " demeurant à ",
+   {
+    "p": "mas",
+    "t": "mas de Combe de mars commune de St Genest la champ"
+   },
+   " lequel nous a présenté un enfant du sexe féminin né ",
+   {
+    "p": "jour",
+    "t": "le jour précédent à cinq heures du soir"
+   },
+   " à dit mas de Combe de mars (…) enfant légitime de lui déclarant et de ",
+   {
+    "p": "mere",
+    "t": "Monteil julie victoire Mélanie son épouse agée de vingt ans ménagère"
+   },
+   " à Combe de mars"
+  ],
+  [
+   "auquel enfant le dit comparant a déclaré donner les prénoms de ",
+   {
+    "p": "julie",
+    "t": "julie Mélanie victoire"
+   }
+  ],
+  [
+   "en présence de Carle [?] jean Pierre (…) cultivateur (…) et de Duplan jean Louis (…) cultivateur (…) le déclarant a signé avec nous et les témoins ont déclaré ne savoir signer."
+  ],
+  [
+   "En marge : La dénommée ci-contre a contracté ",
+   {
+    "p": "mariage",
+    "t": "mariage à St Genest la champ le dix septembre 1898 avec Volle Marius Ernest"
+   },
+   "."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "signe",
+   "t": "aimé"
+  },
+  ", Soullier maire"
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Julie est la fille d’Henri Aimé et de Julie Monteil."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Camille",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Camille."
+}

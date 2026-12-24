@@ -1,0 +1,809 @@
+{
+ "titre": "Mariage d’Henri Aimé et Julie Monteil",
+ "date": "5 février 1877",
+ "lieu": "Marcols (Ardèche)",
+ "cadre": [
+  0,
+  60,
+  1950,
+  2640
+ ],
+ "resume": "Ce sont les parents de Julie Aimé, la femme de Marius Volle. La mariée travaille la soie. Le jour de ses noces, on s’aperçoit que sa naissance n’a jamais été inscrite à la mairie : il a fallu un jugement.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Voiturier",
+   "Il transporte des marchandises avec une charrette."
+  ],
+  [
+   "Jugement sur requête",
+   "Une décision du tribunal qui remplace l’acte manquant."
+  ],
+  [
+   "Ménagère",
+   "Elle tient la maison."
+  ]
+ ],
+ "source": "Archives départementales de l’Ardèche, Marcols, NC 17102, vues 5 et 6, acte 3. Les deux pages sont mises côte à côte.",
+ "personne": -1,
+ "image": "images/aime-monteil-1877.jpg",
+ "largeur": 4010,
+ "hauteur": 2640,
+ "numeros": false,
+ "lien": "https://archives.ardeche.fr/ark:/39673/vta3079af179e6069c4/daogrp/0/5",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent soixante-dix-sept, le cinq du mois de février à cinq heures du soir",
+   "note": "Le 5 février 1877.",
+   "zones": [
+    {
+     "p": [
+      [
+       312,
+       242
+      ],
+      [
+       1365,
+       254
+      ],
+      [
+       1365,
+       322
+      ],
+      [
+       312,
+       310
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       275,
+       303
+      ],
+      [
+       820,
+       297
+      ],
+      [
+       820,
+       365
+      ],
+      [
+       275,
+       371
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       906,
+       312
+      ],
+      [
+       1628,
+       319
+      ],
+      [
+       1628,
+       387
+      ],
+      [
+       906,
+       380
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "henri",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Henri Aimé, profession de cultivateur, né le 13 juin 1855",
+   "note": "Né à Saint-Genest-Lachamp. Il a 21 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       349,
+       670
+      ],
+      [
+       1010,
+       668
+      ],
+      [
+       1010,
+       736
+      ],
+      [
+       349,
+       738
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       257,
+       732
+      ],
+      [
+       937,
+       722
+      ],
+      [
+       937,
+       790
+      ],
+      [
+       257,
+       800
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1169,
+       754
+      ],
+      [
+       1787,
+       756
+      ],
+      [
+       1787,
+       824
+      ],
+      [
+       1169,
+       822
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jean",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu jean Pierre Aimé",
+   "note": "Mort le 4 juillet 1864. Henri avait 9 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       869,
+       872
+      ],
+      [
+       1751,
+       885
+      ],
+      [
+       1751,
+       953
+      ],
+      [
+       869,
+       940
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jeanne",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Jeanne Chambonnet, profession de ménagère",
+   "note": "Elle est là et donne son accord.",
+   "zones": [
+    {
+     "p": [
+      [
+       380,
+       982
+      ],
+      [
+       1555,
+       989
+      ],
+      [
+       1555,
+       1057
+      ],
+      [
+       380,
+       1050
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       251,
+       1046
+      ],
+      [
+       992,
+       1056
+      ],
+      [
+       992,
+       1124
+      ],
+      [
+       251,
+       1114
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "julie",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "Julie Victoire Monteil, profession de ouvrière en soie, née le 2 février 1857",
+   "note": "Elle vient d’avoir 20 ans. Née à La Roche (lecture probable), à Mézilhac.",
+   "zones": [
+    {
+     "p": [
+      [
+       557,
+       1474
+      ],
+      [
+       1518,
+       1490
+      ],
+      [
+       1518,
+       1558
+      ],
+      [
+       557,
+       1542
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       245,
+       1523
+      ],
+      [
+       924,
+       1542
+      ],
+      [
+       924,
+       1610
+      ],
+      [
+       245,
+       1591
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1157,
+       1539
+      ],
+      [
+       1855,
+       1548
+      ],
+      [
+       1855,
+       1616
+      ],
+      [
+       1157,
+       1607
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jacques",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "Jacques Monteil, profession de cultivateur",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       992,
+       1670
+      ],
+      [
+       1849,
+       1674
+      ],
+      [
+       1849,
+       1742
+      ],
+      [
+       992,
+       1738
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       245,
+       1711
+      ],
+      [
+       1010,
+       1719
+      ],
+      [
+       1010,
+       1787
+      ],
+      [
+       245,
+       1779
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "victoire",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "Victoire Chaursabel",
+   "note": "L’orthographe reste à confirmer.",
+   "zones": [
+    {
+     "p": [
+      [
+       410,
+       1774
+      ],
+      [
+       1469,
+       1799
+      ],
+      [
+       1469,
+       1867
+      ],
+      [
+       410,
+       1842
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oubli",
+   "type": "doute",
+   "nom": "Une naissance oubliée",
+   "lu": "La future n’étant pas portée sur les registres de l’état civil, elle nous a fourni un jugement",
+   "note": "Personne n’avait déclaré sa naissance. Le tribunal de Privas l’a établie par un jugement.",
+   "zones": [
+    {
+     "p": [
+      [
+       777,
+       1964
+      ],
+      [
+       1836,
+       1997
+      ],
+      [
+       1836,
+       2065
+      ],
+      [
+       777,
+       2032
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       220,
+       2025
+      ],
+      [
+       1800,
+       2058
+      ],
+      [
+       1800,
+       2126
+      ],
+      [
+       220,
+       2093
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       220,
+       2099
+      ],
+      [
+       1010,
+       2099
+      ],
+      [
+       1010,
+       2167
+      ],
+      [
+       220,
+       2167
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contrat",
+   "type": "temoin",
+   "nom": "Un contrat",
+   "lu": "Me Emile Blanchenay, notaire à St Pierreville, le 15 janvier 1877",
+   "note": "Trois semaines avant la noce. Le nom du notaire est difficile à lire.",
+   "zones": [
+    {
+     "p": [
+      [
+       3101,
+       651
+      ],
+      [
+       3701,
+       649
+      ],
+      [
+       3701,
+       717
+      ],
+      [
+       3101,
+       719
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2365,
+       690
+      ],
+      [
+       3499,
+       696
+      ],
+      [
+       3499,
+       764
+      ],
+      [
+       2365,
+       758
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joseph",
+   "type": "temoin",
+   "nom": "L’oncle de la mariée",
+   "lu": "Joseph Monteil (…) voiturier (…) oncle de l’épouse",
+   "note": "Il conduit des attelages. Il a 52 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2490,
+       1500
+      ],
+      [
+       3196,
+       1503
+      ],
+      [
+       3196,
+       1571
+      ],
+      [
+       2490,
+       1568
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3137,
+       1559
+      ],
+      [
+       3636,
+       1559
+      ],
+      [
+       3636,
+       1627
+      ],
+      [
+       3137,
+       1627
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3125,
+       1616
+      ],
+      [
+       3802,
+       1610
+      ],
+      [
+       3802,
+       1678
+      ],
+      [
+       3125,
+       1684
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anselme",
+   "type": "temoin",
+   "nom": "L’instituteur",
+   "lu": "Anselme Chambonnet, instituteur",
+   "note": "Il porte le nom de la mère du marié, mais l’acte précise « non parent ».",
+   "zones": [
+    {
+     "p": [
+      [
+       2561,
+       1682
+      ],
+      [
+       3547,
+       1682
+      ],
+      [
+       3547,
+       1750
+      ],
+      [
+       2561,
+       1750
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       3149,
+       1745
+      ],
+      [
+       3612,
+       1741
+      ],
+      [
+       3612,
+       1809
+      ],
+      [
+       3149,
+       1813
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signe",
+   "type": "temoin",
+   "nom": "La signature de l’oncle",
+   "lu": "Monteil",
+   "note": "De grosses lettres hésitantes, d’un homme qui écrivait rarement.",
+   "zones": [
+    {
+     "p": [
+      [
+       3357,
+       2068
+      ],
+      [
+       3903,
+       2026
+      ],
+      [
+       3903,
+       2094
+      ],
+      [
+       3357,
+       2136
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent soixante-dix-sept, le cinq du mois de février à cinq heures du soir"
+   },
+   " par-devant nous soussigné Léon Salomon Colombier maire et Officier de l’état civil de la commune de Marcols (…) sont comparus publiquement et dans la maison commune :"
+  ],
+  [
+   "1° ",
+   {
+    "p": "henri",
+    "t": "Henri Aimé, profession de cultivateur, né le 13 juin 1855"
+   },
+   " à St Genest la Champ, domicilié à Marcols, fils majeur et légitime de ",
+   {
+    "p": "jean",
+    "t": "feu jean Pierre Aimé"
+   },
+   " et de ",
+   {
+    "p": "jeanne",
+    "t": "Jeanne Chambonnet, profession de ménagère"
+   },
+   " domiciliée à Marcols, ledit comparant ayant le consentement de sa mère ici présente, son père étant décédé à St Genest la Champ le quatre juillet mil huit cent soixante quatre (…)"
+  ],
+  [
+   "2° Et ",
+   {
+    "p": "julie",
+    "t": "Julie Victoire Monteil, profession de ouvrière en soie, née le 2 février 1857"
+   },
+   " à la Roche [?] commune de Mézilhac, domiciliée à Marcols, fille mineure et légitime de ",
+   {
+    "p": "jacques",
+    "t": "Jacques Monteil, profession de cultivateur"
+   },
+   " domicilié à Marcols et de ",
+   {
+    "p": "victoire",
+    "t": "Victoire Chaursabel"
+   },
+   " profession de ménagère (…)"
+  ],
+  [
+   {
+    "p": "oubli",
+    "t": "La future n’étant pas portée sur les registres de l’état civil, elle nous a fourni un jugement"
+   },
+   " sur requête extrait des minutes du greffe du tribunal civil de première instance séant à Privas (Ardèche) (…)"
+  ],
+  [
+   "leur contrat a été reçu par ",
+   {
+    "p": "contrat",
+    "t": "Me Emile Blanchenay [?], notaire à St Pierreville, le 15 janvier 1877"
+   },
+   " (…)"
+  ],
+  [
+   "en présence des témoins ci-après : Louis Serre, (…) expert géomètre (…) Emmanuel Serre, (…) chapelier (…) ",
+   {
+    "p": "joseph",
+    "t": "Joseph Monteil"
+   },
+   " âgé de cinquante deux ans, profession de ",
+   {
+    "p": "joseph",
+    "t": "voiturier"
+   },
+   " domicilié à Marcols, ",
+   {
+    "p": "joseph",
+    "t": "oncle de l’épouse"
+   },
+   ", et de ",
+   {
+    "p": "anselme",
+    "t": "Anselme Chambonnet"
+   },
+   " âgé de vingt deux ans, profession d’",
+   {
+    "p": "anselme",
+    "t": "instituteur"
+   },
+   " domicilié à Marcols, non parent."
+  ],
+  [
+   "les témoins ont signé avec nous, à l’exception des parties qui ont déclaré ne savoir signer."
+  ]
+ ],
+ "signatures": [
+  "Serre, E. Serre, ",
+  {
+   "p": "signe",
+   "t": "Monteil"
+  },
+  ", Chambonnet, Salomon Colombier maire"
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les quatre grands-parents de Julie Aimé."
+  },
+  {
+   "statut": "Incertain",
+   "texte": "L’orthographe de « Chaursabel »."
+  }
+ ],
+ "lignee": [
+  [
+   "Jacques",
+   "vivant en 1778"
+  ],
+  [
+   "Pierre",
+   "vers 1778"
+  ],
+  [
+   "André",
+   "vers 1808"
+  ],
+  [
+   "André",
+   "1848"
+  ],
+  [
+   "Marius",
+   "1875"
+  ],
+  [
+   "Élise",
+   "1904"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Jacques Volle à Camille",
+ "ligneeFin": "Élise Volle est l’arrière-grand-mère de Camille."
+}

@@ -1,0 +1,701 @@
+{
+ "titre": "Mariage de Barthélemy Jannot et Anne Aussanaire",
+ "date": "25 avril 1864",
+ "lieu": "Nouzerines (Creuse)",
+ "cadre": [
+  1385,
+  110,
+  2650,
+  1870
+ ],
+ "resume": "Ce sont les parents de Marie Honorine Jannot, la femme de Jacques Beaujard. Trois des quatre parents des mariés sont déjà morts : l’acte donne la date de chaque décès.",
+ "cles": {
+  "epoux": "Les mariés",
+  "parent": "Leur famille",
+  "lieu": "Dates et lieux",
+  "temoin": "Témoins et officiant",
+  "doute": "Lecture incertaine"
+ },
+ "mots": [
+  [
+   "Feu, feue",
+   "Déjà mort, déjà morte."
+  ]
+ ],
+ "source": "Archives départementales de la Creuse, Nouzerines, 4E170/9, vue 81, acte 7.",
+ "personne": -1,
+ "image": "images/jannot-aussanaire-1864.jpg",
+ "largeur": 2800,
+ "hauteur": 1949,
+ "numeros": false,
+ "lien": "https://archives.creuse.fr/_recherche-images/show/9714/image/99836/80/full/full/0/default.jpg",
+ "aide": "",
+ "passages": [
+  {
+   "id": "date",
+   "type": "lieu",
+   "nom": "La date",
+   "lu": "L’an mil huit cent soixante-quatre et le vingt cinq du mois d’avril",
+   "note": "Le 25 avril 1864, à neuf heures du matin.",
+   "zones": [
+    {
+     "p": [
+      [
+       1678,
+       145
+      ],
+      [
+       2435,
+       134
+      ],
+      [
+       2435,
+       169
+      ],
+      [
+       1678,
+       180
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barth",
+   "type": "epoux",
+   "nom": "Le marié",
+   "lu": "Barthélemy Jannot, né en cette commune le quatre juin mil huit cent trente cinq, propriétaire cultivateur",
+   "note": "Il a 28 ans et cultive sa propre terre.",
+   "zones": [
+    {
+     "p": [
+      [
+       1664,
+       314
+      ],
+      [
+       2596,
+       301
+      ],
+      [
+       2596,
+       336
+      ],
+      [
+       1664,
+       349
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1659,
+       345
+      ],
+      [
+       2439,
+       330
+      ],
+      [
+       2439,
+       365
+      ],
+      [
+       1659,
+       380
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bois",
+   "type": "lieu",
+   "nom": "Son hameau",
+   "lu": "Boischevron",
+   "note": "Lecture probable.",
+   "zones": [
+    {
+     "p": [
+      [
+       1854,
+       376
+      ],
+      [
+       2064,
+       367
+      ],
+      [
+       2064,
+       402
+      ],
+      [
+       1854,
+       411
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etienne",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu étienne Jannot, décédé en cette commune le cinq octobre, mil huit cent cinquante huit",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1656,
+       414
+      ],
+      [
+       2575,
+       376
+      ],
+      [
+       2575,
+       411
+      ],
+      [
+       1656,
+       449
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1654,
+       446
+      ],
+      [
+       2266,
+       419
+      ],
+      [
+       2266,
+       454
+      ],
+      [
+       1654,
+       481
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thomas",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "feue marie thomas, aussi décédée en cette commune le vingt quatre juillet mil huit cent quarante neuf",
+   "note": "Barthélemy avait 14 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2377,
+       415
+      ],
+      [
+       2588,
+       404
+      ],
+      [
+       2588,
+       439
+      ],
+      [
+       2377,
+       450
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1652,
+       485
+      ],
+      [
+       2612,
+       429
+      ],
+      [
+       2612,
+       464
+      ],
+      [
+       1652,
+       520
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1650,
+       512
+      ],
+      [
+       2109,
+       484
+      ],
+      [
+       2109,
+       519
+      ],
+      [
+       1650,
+       547
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anne",
+   "type": "epoux",
+   "nom": "La mariée",
+   "lu": "anne aussannaire, sans profession, née en la commune de Bétête le douze juillet mil huit cent quarante",
+   "note": "Anne Aussanaire, 23 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2171,
+       479
+      ],
+      [
+       2583,
+       458
+      ],
+      [
+       2583,
+       493
+      ],
+      [
+       2171,
+       514
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1648,
+       540
+      ],
+      [
+       2579,
+       487
+      ],
+      [
+       2579,
+       522
+      ],
+      [
+       1648,
+       575
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1648,
+       571
+      ],
+      [
+       2002,
+       543
+      ],
+      [
+       2002,
+       578
+      ],
+      [
+       1648,
+       606
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silvain",
+   "type": "parent",
+   "nom": "Son père",
+   "lu": "feu silvain aussannaire, décédé en la commune de Bétête le dix septembre, mil huit cent cinquante",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1829,
+       604
+      ],
+      [
+       2600,
+       557
+      ],
+      [
+       2600,
+       592
+      ],
+      [
+       1829,
+       639
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1640,
+       645
+      ],
+      [
+       2361,
+       587
+      ],
+      [
+       2361,
+       622
+      ],
+      [
+       1640,
+       680
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "darquet",
+   "type": "parent",
+   "nom": "Sa mère",
+   "lu": "élisabeth Darquet, cultivatrice",
+   "note": "La seule des quatre parents encore en vie. Elle est présente.",
+   "zones": [
+    {
+     "p": [
+      [
+       1949,
+       666
+      ],
+      [
+       2344,
+       648
+      ],
+      [
+       2344,
+       683
+      ],
+      [
+       1949,
+       701
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bracons",
+   "type": "lieu",
+   "nom": "Leur hameau",
+   "lu": "au lieu des Bracons, commune de Bétête",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       1644,
+       705
+      ],
+      [
+       2233,
+       678
+      ],
+      [
+       2233,
+       713
+      ],
+      [
+       1644,
+       740
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frere",
+   "type": "temoin",
+   "nom": "Le frère du marié",
+   "lu": "Jean Baptiste Jannot, (…) frère à l’époux",
+   "note": "Cultivateur, 33 ans.",
+   "zones": [
+    {
+     "p": [
+      [
+       2027,
+       1406
+      ],
+      [
+       2348,
+       1393
+      ],
+      [
+       2348,
+       1428
+      ],
+      [
+       2027,
+       1441
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       2097,
+       1453
+      ],
+      [
+       2287,
+       1442
+      ],
+      [
+       2287,
+       1477
+      ],
+      [
+       2097,
+       1488
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oncle",
+   "type": "temoin",
+   "nom": "L’oncle de la mariée",
+   "lu": "Jean Darques, (…) oncle à l’épouse",
+   "note": "Le maire écrit « Darques », mais lui signe « Darquet ». C’est le seul témoin qui sait écrire.",
+   "zones": [
+    {
+     "p": [
+      [
+       2159,
+       1510
+      ],
+      [
+       2357,
+       1502
+      ],
+      [
+       2357,
+       1537
+      ],
+      [
+       2159,
+       1545
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       1986,
+       1571
+      ],
+      [
+       2212,
+       1560
+      ],
+      [
+       2212,
+       1595
+      ],
+      [
+       1986,
+       1606
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "signe",
+   "type": "temoin",
+   "nom": "Sa signature",
+   "lu": "Darquet",
+   "note": "",
+   "zones": [
+    {
+     "p": [
+      [
+       2241,
+       1797
+      ],
+      [
+       2353,
+       1793
+      ],
+      [
+       2353,
+       1828
+      ],
+      [
+       2241,
+       1832
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lignes": [
+  [
+   {
+    "p": "date",
+    "t": "L’an mil huit cent soixante-quatre et le vingt cinq du mois d’avril"
+   },
+   " à neuf heures du matin par-devant nous pierre antoine Beaufils, maire Officier de l’état civil de la commune de nouzerines, canton de Boussac (…) sont comparus en notre maison commune"
+  ],
+  [
+   {
+    "p": "barth",
+    "t": "Barthélemy Jannot, né en cette commune le quatre juin, mil huit cent trente cinq, propriétaire cultivateur"
+   },
+   " demeurant au lieu du ",
+   {
+    "p": "bois",
+    "t": "Boischevron"
+   },
+   ", en cette commune, fils majeur de ",
+   {
+    "p": "etienne",
+    "t": "feu étienne Jannot, décédé en cette commune le cinq octobre, mil huit cent cinquante huit"
+   },
+   " et de ",
+   {
+    "p": "thomas",
+    "t": "feue marie thomas, aussi décédée en cette commune le vingt quatre juillet, mil huit cent quarante neuf"
+   },
+   ","
+  ],
+  [
+   "et ",
+   {
+    "p": "anne",
+    "t": "anne aussannaire, sans profession, née en la commune de Bétête le douze juillet mil huit cent quarante"
+   },
+   " (…) fille majeure de ",
+   {
+    "p": "silvain",
+    "t": "feu silvain aussannaire, décédé en la commune de Bétête le dix septembre, mil huit cent cinquante"
+   },
+   " (…) et de ",
+   {
+    "p": "darquet",
+    "t": "élisabeth Darquet, cultivatrice"
+   },
+   " demeurant ensemble, ",
+   {
+    "p": "bracons",
+    "t": "au lieu des Bracons, commune de Bétête"
+   },
+   ", et ici présente et consentante ; (…)"
+  ],
+  [
+   "en présence des sieurs ",
+   {
+    "p": "frere",
+    "t": "Jean Baptiste Jannot"
+   },
+   ", agé de trente trois ans (…) ",
+   {
+    "p": "frere",
+    "t": "frère à l’époux"
+   },
+   " et de silvain gendreau, agé de soixante douze ans (…) oncle à l’époux et en présence de ",
+   {
+    "p": "oncle",
+    "t": "Jean Darques"
+   },
+   ", agé de cinquante un ans (…) ",
+   {
+    "p": "oncle",
+    "t": "oncle à l’épouse"
+   },
+   " et de françois Larigauderie (…) ami à l’épouse ;"
+  ],
+  [
+   "ils ont déclaré ne savoir signer, excepté Jean Darques, qui a signé avec nous."
+  ]
+ ],
+ "signatures": [
+  {
+   "p": "signe",
+   "t": "Darquet"
+  },
+  ", Beaufils maire"
+ ],
+ "moderne": [],
+ "apports": [
+  {
+   "statut": "Prouvé",
+   "texte": "Les quatre grands-parents de Marie Honorine Jannot, et la date de mort de trois d’entre eux."
+  },
+  {
+   "statut": "Probable",
+   "texte": "L’orthographe « Darquet », d’après la signature de l’oncle."
+  }
+ ],
+ "lignee": [
+  [
+   "Martin",
+   "vers 1665"
+  ],
+  [
+   "Jean",
+   "1700"
+  ],
+  [
+   "René",
+   "1734"
+  ],
+  [
+   "Étienne",
+   "vers 1755"
+  ],
+  [
+   "Gabriel",
+   "1794"
+  ],
+  [
+   "Antoine",
+   "1822"
+  ],
+  [
+   "Silvain",
+   "1854"
+  ],
+  [
+   "Jacques",
+   "1877"
+  ],
+  [
+   "Justin",
+   "1900"
+  ]
+ ],
+ "ligneeTitre": "La lignée, de Martin Beaujard à Camille",
+ "ligneeFin": "Justin Beaujard est l’arrière-grand-père de Camille."
+}

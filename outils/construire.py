@@ -9,6 +9,7 @@ from volle import VO
 from velay import VE
 from lepreux import LE
 from desjardins import DJ
+from epouses import EP
 S='../source/';P='/mnt/project-files/floquet/'
 def morceaux(t):
     return [({"p":m[0],"t":m[1]} if isinstance(m,tuple) else m) for m in
@@ -30,7 +31,7 @@ def bande(img,pts,nom,marge=.28):
     b.resize((int(b.width*r),150),3).save(S+f'images/noms/{nom}.jpg',quality=88)
 os.makedirs(S+'images/noms',exist_ok=True)
 liste=[]
-for famille,a in [(n,a) for n,v in FAMILLES.items() for a in v[0]]:
+for famille,a in [(n,a) for n,v in FAMILLES.items() for a in v[0]+EP.get(n,[])]:
     _,LIGNEE,TITRE,FIN=FAMILLES[famille]
     src=a.get('dossier',P)+a['fichier']+'.jpg';img=Image.open(src).convert('RGB');shutil.copy(src,S+f"images/{a['id']}.jpg")
     ids={p[0] for p in a['passages']}

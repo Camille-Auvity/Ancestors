@@ -111,4 +111,15 @@ desjardins-leblanc-1871:theophile leblanc vleblanc simon armand
 georges-desjardins-1886:georges theophile leblanc
 jean-baptiste-desjardins-1890:jb1813
 desjardins-telle-1909:georges telle mltelle marcellet
-yvette-desjardins-1923:yvette georges telle'''.split('\n')}
+yvette-desjardins-1923:yvette georges telle
+dagois-rupon-1839:jdagois rupon cdagois cduplaix mrupon mretat
+marie-rupon-1873:rupon mrupon mretat jdagois
+geoffroy-berthomier-1873:etgeoffroy berthomier cgeoffroy jdemaison sberth lberth
+guillot-mazurier-1851:pguillot mazurier lguillot jdesjobert mmazurier
+jannot-aussanaire-1864:bjannot aussanaire ejannot mthomas saussan edarquet
+aime-monteil-1877:haime monteil jpaime jchamb jmonteil vchaurs
+julie-aime-1878:aime haime monteil
+marie-josephine-pourchy-1875:pourchy jpourchy uzet
+angele-lhermitte-1886:lhermitte evlher aprevost
+marie-louise-philomene-1846:mltelle mlthib
+telle-thibauville-1846:pftelle mlthib pftelle0 pcaze ftelle gsolem fcaze mmrobert pfthib maherb'''.split('\n')}
