@@ -5,25 +5,27 @@ TEXTE='''
 Victor naît au hameau de L'Âge, à Préveranges, dans une famille de cultivateurs. Il a cinq frères soldats pendant la Grande Guerre.
 Il commence son service en novembre 1913, au 152e régiment d'infanterie. Neuf mois plus tard, c'est la guerre. Le 31 octobre 1914, près de Saint-Dié, une balle lui casse l'omoplate gauche. Des éclats restent dans sa poitrine. Il est soigné à Saint-Dié, puis à Lons-le-Saunier jusqu'au 18 janvier 1915.
 Il ne retourne pas dans l'infanterie. L'armée le met à l'artillerie, dans les bureaux d'un état-major, puis au service automobile. En juillet 1917, elle l'envoie en Orient. Il rentre le 13 avril 1919 avec le paludisme et reçoit une pension.
-Un an après son retour, il épouse Ernestine Floquet. En 1926, le couple vit à Chereix, chez les parents d'Ernestine, avec le petit frère de Victor, Alphonse, qui a épousé la sœur d'Ernestine. En 1931 et en 1936, leurs fils sont toujours à Chereix, mais eux n'y sont plus inscrits. On ne sait pas où ils habitent alors.
-En septembre 1939, à presque 46 ans, il est rappelé trois jours, du 6 au 8, à Châtelus, pour la réquisition des chevaux. Il meurt avant septembre 1954 : l'acte de mariage de son fils le dit déjà décédé.
+Un an après son retour, il épouse Ernestine Floquet. En 1926, le couple vit à Chereix, chez les parents d'Ernestine, avec le petit frère de Victor, Alphonse, qui a épousé la sœur d'Ernestine. Ernestine meurt en février 1929, à 28 ans. Victor en a 35. En 1931 et en 1936, leurs trois fils grandissent toujours à Chereix, chez leurs grands-parents, mais lui n'y est plus inscrit. On ne sait pas où il habite alors.
+En septembre 1939, à presque 46 ans, il est rappelé trois jours, du 6 au 8, à Châtelus, pour la réquisition des chevaux. Il meurt avant septembre 1954 : l'acte de mariage de son fils le dit déjà décédé. On cherche encore où et quand.
 @ernestine
 Ernestine naît à Villeveix, un hameau de La Cellette. À l'état civil, elle s'appelle Angèle Ernestine, et le recensement de 1926 l'appelle Angèle.
 Elle a 13 ans quand son frère Michel part à la guerre. Il sera prisonnier en Allemagne pendant presque trois ans. Elle épouse Victor Auvity à 19 ans. Sa sœur Léonie épousera Alphonse, le frère de Victor.
-En 1926, elle vit à Chereix, chez ses parents. Elle est absente de la maison en 1931 et en 1936, alors que ses fils y sont. Elle meurt avant septembre 1954.
+En 1926, elle vit à Chereix, chez ses parents, avec Victor et leurs fils.
+Elle meurt à Chereix le 4 février 1929, à 28 ans. Elle laisse trois fils connus : Robert a 7 ans, Camille Roger en a 4 et Georges n'a pas encore 2 ans. Leurs grands-parents les élèvent. L'acte ne dit pas de quoi elle est morte. C'est Alphonse, le frère de Victor, qui va le déclarer à la mairie.
 @camille
 Camille Roger naît à Genouillac et grandit à Chereix, un hameau de Châtelus-Malvaleix, dans la maison de ses grands-parents Floquet. Les recensements de 1926, 1931 et 1936 l'y trouvent à chaque fois.
 La maison est pleine. Deux sœurs Floquet y ont épousé deux frères Auvity. Camille Roger y grandit avec ses frères Robert et Georges, et avec Maurice et Raymond, ses cousins par leur père et par leur mère. Tous sont inscrits comme « petits-fils ».
+Il a 4 ans quand sa mère Ernestine meurt, en février 1929. Ses grands-parents continuent de l'élever.
 En 1946, il a 21 ans et vit toujours à Chereix, chez son oncle Alphonse. Il est manœuvre.
 Il devient maçon, comme beaucoup d'hommes de la Creuse, et vit ensuite à Montluçon. Il y meurt le 1er avril 2011, à 86 ans.
 On ne sait pas encore ce qu'il a fait pendant la guerre de 1939-1945. Il avait 15 ans à son début.
 @robertav
 À l'état civil, il s'appelle Pierre Robert. Les recensements hésitent : il est Robert en 1926 et en 1936, Pierre en 1931. Il naît treize mois après le mariage de Victor et d'Ernestine : c'est leur fils aîné connu.
-Il grandit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères et ses cousins. Il meurt à Bonnat, à une vingtaine de kilomètres de là, à 92 ans.
+Il a 7 ans quand sa mère meurt. Il grandit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères et ses cousins. Il meurt à Bonnat, à une vingtaine de kilomètres de là, à 92 ans.
 Son nom n'apparaît dans aucune liste de soldats, de résistants ou de déportés de Mémoire des hommes.
 @georgesav
 Georges est le plus jeune des trois frères connus. En 1931, le recensement le dit né en 1928. Le fichier des décès donne le 10 février 1927, et la table des naissances de Châtelus-Malvaleix le confirme.
-Il grandit à Chereix chez ses grands-parents Floquet. En 1946, il est cultivateur chez son oncle Alphonse. Il quitte ensuite la Creuse pour la Lorraine : il meurt à Longwy, à 95 ans. La famille se souvient que des frères étaient partis « vers Longwy ».
+Il n'a pas encore 2 ans quand sa mère Ernestine meurt. Il grandit à Chereix chez ses grands-parents Floquet. En 1946, il est cultivateur chez son oncle Alphonse. Il quitte ensuite la Creuse pour la Lorraine : il meurt à Longwy, à 95 ans. La famille se souvient que des frères étaient partis « vers Longwy ».
 @mauriceav
 La famille l'a d'abord cru frère de Camille Roger, parce qu'ils ont grandi sous le même toit, à Chereix, chez leurs grands-parents Floquet. C'était son cousin. Le recensement de 1946 le prouve : il y est écrit « fils » d'Alphonse Auvity, alors que Camille et Georges sont écrits « neveu ». Il a 20 ans et travaille la terre avec son père.
 Alphonse et Léonie s'étaient mariés le 20 décembre 1924. Maurice naît neuf mois plus tard. Le père de Maurice était le frère de Victor, et sa mère la sœur d'Ernestine : il était donc cousin de Camille Roger des deux côtés.
@@ -34,13 +36,14 @@ Son père était le frère de Victor et sa mère la sœur d'Ernestine : il étai
 @alphonse
 Alphonse est le dernier garçon connu de Louis Auvity et de Catherine Dagois. Il a 13 ans quand ses six grands frères partent à la guerre. Trop jeune pour elle, il fait son service juste après.
 Il entre au 12e régiment du génie le 8 avril 1921 et part avec les troupes françaises dans les pays rhénans, en Allemagne. Il rentre le 29 mai 1923.
-En décembre 1924, il épouse Léonie Floquet. Son frère Victor avait épousé Ernestine, la sœur de Léonie, quatre ans plus tôt. Les deux couples vivent chez leurs beaux-parents, à Chereix. Alphonse est ouvrier agricole, puis cultivateur.
+En décembre 1924, il épouse Léonie Floquet. Son frère Victor avait épousé Ernestine, la sœur de Léonie, quatre ans plus tôt. Les deux couples vivent chez leurs beaux-parents, à Chereix. Alphonse est ouvrier agricole, puis cultivateur. En février 1929, c'est lui qui va déclarer à la mairie la mort d'Ernestine, sa belle-sœur.
 L'armée le rappelle le 24 février 1940. Il a 39 ans et deux enfants. Moins d'un mois après, le 19 mars, elle le renvoie travailler la terre, à Châtelus-Malvaleix. Il est donc très probablement resté cultivateur à Chereix pendant l'Occupation, mais aucun papier ne le dit année par année.
 En 1946, il est chef de ménage à Chereix. Il vit avec Léonie, leurs fils Maurice et Raymond, et deux neveux, Camille Roger et Georges.
 @leonief
 Léonie est la petite sœur d'Ernestine. Elle épouse Alphonse Auvity, le frère du mari de sa sœur. En 1936, le recensement l'écrit « Auvity-Floquet Léonie ».
-Elle vit à Chereix, chez ses parents, avec son mari, ses deux fils et les trois fils de sa sœur. En 1931 et en 1936, Ernestine n'est plus dans la maison.
+Elle vit à Chereix, chez ses parents, avec son mari, ses deux fils et les trois fils de sa sœur. Ernestine est morte dans cette maison en 1929. Léonie avait 25 ans.
 En 1946, Léonie est cultivatrice. Elle et Alphonse ont leur propre foyer, avec leurs deux fils et deux de leurs neveux. Ses parents habitent juste à côté.
+Elle meurt à Guéret le 5 décembre 1994, à 91 ans.
 @louisa
 Louis naît au hameau de Mont, à Préveranges. À 20 ans, il est tisserand et mesure 1,57 m. Au tirage au sort de février 1878, à Châteaumeillant, il tire le numéro 3. Un petit numéro envoie à l'armée, mais on le trouve trop faible. Il est ajourné deux ans de suite, puis versé dans le service auxiliaire. Aucun régiment ne l'appellera.
 Il épouse Catherine Dagois en 1881 et devient cultivateur. La famille passe de Préveranges à Saint-Saturnin, où naît Alphonse, puis dans la Creuse. En 1911, elle est au Mas, à Saint-Dizier-les-Domaines, avec huit enfants à la maison.
@@ -67,8 +70,10 @@ En 1940, on le rappelle, mais pour travailler : il est affecté à une usine d'a
 Paul est le plus jeune des six frères de la Grande Guerre. Il part en mai 1917, à 18 ans.
 Le 25 juillet 1918, au Plessier-Huleu, dans l'Aisne, son bataillon est submergé. Les hommes « ne dormaient pas depuis plus de 7 nuits », écrit un officier. Le bataillon perd 4 tués, 27 blessés et 120 disparus. Paul est dans la liste des disparus, à son nom, ce qui est rare pour un simple soldat.
 Il était prisonnier. Il rentre le 24 janvier 1919, un jour après son frère Jean. L'année suivante, il est témoin au mariage de Victor et d'Ernestine. Rappelé en 1939, il est renvoyé à la terre en avril 1940.
+Il meurt à Limoges le 3 février 1981, à 82 ans.
 @edoxie
-Edoxie vit chez ses parents au Mas, à Saint-Dizier-les-Domaines, en 1911. Le recensement la dit née en 1893, mais Victor est né en septembre de la même année : l'âge est sans doute faux d'un an ou deux.
+Eudoxie vit chez ses parents au Mas, à Saint-Dizier-les-Domaines, en 1911. Le recensement la dit née en 1893, mais il se trompe : elle est née le 1er décembre 1891, à Préveranges.
+Elle meurt à Issoudun, dans l'Indre, le 15 avril 1977, à 85 ans.
 @gabriela
 Gabriel a 10 ans quand son père Denis meurt. Sa mère se remarie avec Louis Debize, et en 1846 il vit avec eux au Simonnet, à Saint-Palais, dans l'Allier.
 Il se marie le 18 février 1851 avec Françoise Cotineau, qui a 16 ans. Sa sœur Marie épouse un sabotier, Antoine Laplanche, le même jour.
@@ -93,9 +98,10 @@ Pierre naît au Grand Boisse, à Préveranges. L'armée l'exempte à 20 ans, à 
 Il épouse Zélie Geoffroy en 1890. La famille change souvent de ferme : Tercillat en 1893, Villeveix, à La Cellette, en 1900, puis Chereix, à Châtelus-Malvaleix.
 En décembre 1914, l'armée le reprend dans le service auxiliaire, à 46 ans. Son fils Michel est alors au front.
 Dans les années 1920 et 1930, sa maison de Chereix abrite trois générations. Ses filles Ernestine et Léonie y vivent avec leurs maris, Victor et Alphonse Auvity, et cinq petits-fils y grandissent.
+Il a vu mourir trois des siens à Chereix : son père en 1914, sa mère en 1923 et sa fille Ernestine en 1929.
 @zelie
 Son nom s'écrit Geoffroy ou Joffroy. Son père, Étienne, vient d'une famille de maçons de Clugnat. Ses grands-parents maternels, Sébastien et Léonarde Berthomier, étaient cousins germains.
-Zélie se marie à 16 ans. À Chereix, elle élève avec Pierre cinq petits-fils, dont Camille Roger. Trois d'entre eux n'ont plus leurs parents dans la maison en 1931 et en 1936.
+Zélie se marie à 16 ans. À Chereix, elle élève avec Pierre cinq petits-fils, dont Camille Roger. Trois d'entre eux ont perdu leur mère : Ernestine, la fille de Zélie, meurt à Chereix en février 1929, à 28 ans.
 @michelf93
 Michel est le frère aîné d'Ernestine. Il entre au 78e régiment d'infanterie en novembre 1913 et devient caporal en octobre 1915.
 Le 9 avril 1916, il est à Verdun, à la côte du Poivre. Les obus tombent dès 5 h 30, l'assaut arrive à 18 heures. Son régiment perd 211 disparus ce jour-là, et il en fait partie. Il est prisonnier.
@@ -103,6 +109,7 @@ Les listes de la Croix-Rouge le suivent à Giessen, puis à Gardelegen, puis à 
 @pierref41
 Pierre naît aux Coussières, à Saint-Marien. Quand il se marie, en 1868, il a 27 ans et dépend toujours de l'armée : l'acte cite l'autorisation du général de la 21e division, donnée le 3 juillet. Son régiment n'est pas connu.
 Il s'installe au Grand Boisse, à Préveranges. Ses quatre fils connus ont eu affaire à l'armée pendant la guerre de 1914, tous à l'arrière.
+Il finit sa vie à Chereix, à Châtelus-Malvaleix. Il y meurt le 20 juin 1914, à 73 ans, six semaines avant la guerre.
 @michelf74
 Michel fait trois ans de service au 107e régiment d'infanterie, de 1895 à 1898. Rappelé le 13 août 1914, à 40 ans, il passe par l'infanterie territoriale, le train, puis l'École de pyrotechnie de Bourges, où l'on fabrique des munitions.
 Il a six enfants. En octobre 1917, l'armée le détache dans une ferme de Bétête. Il rentre à Tercillat en décembre 1918.
@@ -134,13 +141,15 @@ Il épouse Yvonne Rapinat en 1925 et s'installe à Genouillac. En mars 1939, l'a
 @yvonne
 Yvonne naît à Puy-Maury, à Saint-Dizier-les-Domaines. Son père a 51 ans et sa mère 46. Elle est la dernière de sept enfants. Antoine, le plus jeune avant elle, a déjà 12 ans, et Céline en a 23.
 Elle a 8 ans quand ses trois frères partent à la guerre. Félix en revient malade des poumons. Jean disparaît en 1915. Antoine reste dans l'armée et part pour l'Afrique et l'Asie.
-Ses parents sont morts quand elle se marie, à 18 ans, avec Justin Beaujard. Elle meurt le 23 mai 1994, à 87 ans.
+Elle a 13 ans quand sa mère meurt et 16 quand elle perd son père. Elle se marie à 18 ans avec Justin Beaujard. Elle meurt le 23 mai 1994, à 87 ans.
 @jacquesb
 Jacques naît au Verger, à Nouzerines. Il a 8 ans quand il perd, la même quinzaine, son petit frère Jean et son père Silvain. « Fils aîné de veuve », il ne fait qu'un an de service.
 En 1914, il a 37 ans et l'armée le rappelle. Il change quatre fois de régiment. Le 28 juin 1916, devant l'ouvrage de Thiaumont, à Verdun, un éclat lui casse le tibia droit. Son régiment perd ce jour-là 68 tués, 184 blessés et 12 disparus. En une semaine, il perd près de 1 200 hommes.
 Il repart pourtant aux armées en octobre 1917. Libéré le 31 janvier 1919, il se retire à Genouillac.
+Il y perd sa femme, Marie Honorine, en décembre 1937. Il meurt quatre mois et demi plus tard, le 29 avril 1938, au hameau de Beaufonds. Il a 61 ans.
 @jannot
 Marie Honorine descend d'un soldat jamais revenu. Son arrière-grand-père Marien Jannot est parti à l'armée vers 1803, et sa famille n'a plus eu de nouvelles.
+Elle épouse Jacques Beaujard en décembre 1899. Elle meurt le 13 décembre 1937, à 58 ans, à Beaufonds, un hameau de Genouillac. Jacques lui survit quatre mois et demi.
 @silvainb
 Silvain naît à Viviers, à Tercillat. Il a 12 ans au recensement de 1866 et vit au Verger, à Nouzerines, avec ses parents, sa sœur Élisabeth et son grand-père Gabriel, 71 ans.
 Il épouse Anne Cholin en 1876. En 1885, leur fils Jean meurt à 10 mois. Silvain meurt onze jours après, à 30 ans.
@@ -179,10 +188,12 @@ René est tisserand. Il se marie en février 1743 et meurt en juin 1744, un an a
 @jeanr
 Jean naît au Batteix, à Châtelus-Malvaleix, le village des Rapinat depuis au moins 1785. Il est maçon et mesure 1,59 m.
 Il fait six mois de service en 1875 et 1876. L'armée le réforme en 1888 pour des rhumatismes.
-Il épouse Anne Guillot en 1878. Ils ont sept enfants en vingt-six ans, de Pierre, en 1880, à Yvonne, en 1906. Pierre meurt à 2 ans. Jean voit partir ses trois fils en 1914. Il meurt avant 1925.
+Il épouse Anne Guillot en 1878. Ils ont sept enfants en vingt-six ans, de Pierre, en 1880, à Yvonne, en 1906. Pierre meurt à 2 ans. Jean voit partir ses trois fils en 1914.
+Il perd Anne en 1919. Il meurt trois ans après, le 2 octobre 1922, à 68 ans, à Pradelette, le hameau de Clugnat où vit sa fille Céline.
 @guillot
 Anne perd sa mère à 5 ans et son père à 10 ans. Son père, Pierre, maçon, meurt loin de chez lui, à Tantonville, en Lorraine.
-Elle se marie à 18 ans. Elle a sept enfants : le premier, Pierre, meurt à 2 ans, et la dernière, Yvonne, naît quand elle a 46 ans. Elle meurt avant 1925.
+Elle se marie à 18 ans. Elle a sept enfants : le premier, Pierre, meurt à 2 ans, et la dernière, Yvonne, naît quand elle a 46 ans.
+Elle meurt à Puy-Maury le 7 octobre 1919, à 59 ans. Yvonne n'a que 13 ans. Le tribunal n'a pas encore reconnu la mort de son fils Jean, disparu en 1915.
 @felixr
 Félix naît à Villeveix, à La Cellette. Il est maçon. Il fait son service de 1906 à 1908 au 78e régiment d'infanterie, comme soutien de famille.
 Il épouse Antoinette Françoise Perrot le 10 janvier 1914. Il repart le 3 août, rejoint le front en octobre, et en revient malade des bronches en mars 1915. En octobre 1917, il travaille dans un atelier militaire de Vincennes. Il est libéré en mars 1919.
@@ -199,7 +210,7 @@ Il épouse Marie Louise Henriette Drouillard et lui survit. En 1961, le maire de
 @celiner
 Céline est son prénom de tous les jours. À l'état civil, elle s'appelle Antoinette. Elle naît à Villeveix, à La Cellette.
 Elle se marie à 17 ans, en 1901, avec Jean Gabriel Danton, un maçon de Clugnat. Ils vivent à Pradelette.
-En 1906, à 23 ans, elle est présente à la naissance de sa sœur Yvonne et va la déclarer à la mairie. En 1911, elle est chez ses parents le jour du recensement.
+En 1906, à 23 ans, elle est présente à la naissance de sa sœur Yvonne et va la déclarer à la mairie. En 1911, elle est chez ses parents le jour du recensement. En 1922, son père meurt à Pradelette, et c'est son mari qui va le déclarer.
 @pierrer80
 Pierre est l'aîné des sept enfants. Il naît à Villeveix, à La Cellette, le lendemain de Noël 1880.
 Il meurt à 2 ans, en août 1883. L'acte de décès l'appelle Jean Baptiste, mais c'est très probablement le même enfant.
@@ -209,6 +220,8 @@ Elle est domestique à Châtelus-Malvaleix quand elle épouse Jean Prosper Pinet
 @silvestre
 Il s'appelle Silvestre à sa naissance et à son mariage. En 1854, l'acte de son fils l'appelle Silvain. En 1878, un autre l'appelle Pierre. C'est pourtant le même homme : même femme, même village, et un seul mariage possible.
 Il est maçon. Avant de se marier, il habite Roches, à quelques kilomètres du Batteix.
+En 1859, il a à son nom une petite grange au Batteix. En 1862, c'est devenu une maison, qu'il a sans doute bâtie lui-même. En 1866, ils y sont huit.
+Il meurt au Batteix le 17 juin 1882, à 56 ans. Son fils Jean va le déclarer.
 @pierrer86
 Pierre naît au Batteix. Sa grand-mère, Jeanne Capton, est sa marraine. Il a 6 ans quand son père meurt.
 Il se marie deux fois, avec Thérèse Aureille puis, en 1825, avec Marie Guitard. En 1826, il est « colon » à Bétête : il cultive une terre qui n'est pas à lui et partage la récolte avec le propriétaire.
@@ -305,7 +318,7 @@ La famille suit ses postes. Ses filles naissent à Provins, à Aÿ, à Villiers-
 @maurice
 Maurice naît 27 rue de l'École-Maternelle, à Magenta, le 23 avril 1920. Son père est employé au chemin de fer, comme les deux témoins de l'acte.
 Il épouse Yvette Desjardins le 21 avril 1941, deux jours avant ses 21 ans. Le tribunal de Château-Thierry dissout le mariage le 23 mai 1946. Maurice se remarie en février 1948, à Chierry.
-On ne sait pas ce qu'il est devenu ensuite.
+Il meurt à Château-Thierry le 26 mai 2013, à 93 ans.
 @lhermitte
 Angèle est la dernière d'une famille de domestiques et de manouvriers de l'Aisne. Son père a 47 ans à sa naissance, sa mère bientôt 43. Son frère Félix Émile est né vingt ans avant elle.
 Elle épouse Louis Lepreux en 1908 et le suit de gare en gare. Elle met au monde au moins six enfants. L'un d'eux, René Louis, est probablement mort tout petit, en 1910.
@@ -397,14 +410,18 @@ Marie perd sa mère en 1833 et son père en décembre 1838. Deux mois après, el
 Michel est domestique, puis journalier. Il meurt à la Loge de Chaumont, à Saint-Marien. Son père, Louis, couvreur, était mort lui aussi dans une « loge », celle du Grand Bougnat.
 @etgeoffroy
 Étienne vient de La Faye-Chapon, à Clugnat. Les hommes de sa famille y sont maçons depuis au moins 1808. Il sait signer.
+Il perd sa femme, Marie Berthomier, en 1916. Il meurt à La Faye-Chapon le 29 novembre 1927, à 83 ans.
 @cgeoffroy
 Charles a un an et demi quand son père, maçon, meurt à Saulzais-le-Potier, dans le Cher, à une soixantaine de kilomètres. Il devient maçon lui aussi, puis cultivateur.
+Il meurt à La Faye-Chapon le 21 avril 1880, à 65 ans.
 @pgeoffroy
 Pierre est maçon à La Faye-Chapon. Il épouse Catherine Adenis, servante, en 1808. Il meurt loin de chez lui, à Saulzais-le-Potier, dans le Cher, sans doute sur un chantier.
 @sberth
 Sébastien perd sa mère à 2 ans. En 1848, il épouse sa cousine germaine Léonarde : leurs pères, Clément et Jean, sont frères, tous deux maçons aux Courtiaux.
+Il meurt aux Courtiaux le 30 janvier 1886, à 65 ans.
 @lberth
 Léonarde a 16 ans quand elle épouse Sébastien. Son père et celui de son mari sont frères. Le couple vit aux Courtiaux, le hameau des Berthomier depuis au moins 1781.
+Veuve à 54 ans, elle vit encore trente ans. En mars 1916, elle perd sa fille Marie. Elle meurt le 26 octobre de la même année, au même hameau, à 85 ans.
 @majannot
 Marien est le soldat disparu de la famille. En 1825, au mariage de son fils Étienne, l'acte dit qu'il est « parti pour le service militaire depuis plus de vingt et un ans » et qu'on n'a « jamais reçu de nouvelles ». Il est donc parti vers 1803, au temps de Bonaparte.
 On ne sait ni dans quel régiment il a servi ni où il est mort.
@@ -414,6 +431,7 @@ On ne sait ni dans quel régiment il a servi ni où il est mort.
 Antoine et Jeanne Jannot se marient le 29 janvier 1793, huit jours après la mort de Louis XVI. Ils sont mineurs tous les deux. Une heure plus tôt, le frère de Jeanne, Pierre, avait épousé Marie Thomas, elle aussi de La Chinaud.
 @bjannot
 Barthélemy porte le prénom de son grand-oncle. Il vit à Bois-Chevron, à Nouzerines, quand il se marie. Son frère Jean-Baptiste, 33 ans, est témoin.
+Il y meurt le 6 septembre 1910, à 75 ans. Son gendre Jacques Beaujard va le déclarer.
 @pguillot
 Pierre est maçon, à Puymaury. Il perd sa femme en décembre 1864, avec une petite Anne de 5 ans. Il meurt en avril 1870 à Tantonville, près de Nancy, à plus de 400 kilomètres. Les maçons de la Creuse partaient chaque année sur les chantiers. C'est sans doute pour cela qu'il était là.
 @mazurier
@@ -422,6 +440,7 @@ Anne est « enfant naturelle » : sa mère Marie n'est pas mariée, et l'acte di
 Louis perd son père à 2 ans. À 27 ans, il est domestique à Châtelus. Il épouse Jeanne Desjobert, qui meurt en 1832, quand leur fils Pierre est encore petit.
 @haime
 Henri naît à Magnanoux, à 2 heures du matin. Il a 9 ans quand son père meurt. Il cultive la terre au mas de Combe de Mars, à Saint-Genest-Lachamp.
+Il y meurt le 15 avril 1916, à 60 ans.
 @monteil
 Julie est ouvrière en soie. Au moment de se marier, on découvre que sa naissance n'a jamais été inscrite. Il faut un jugement du tribunal de Privas pour lui donner un état civil. Ses parents s'étaient mariés quatre mois avant qu'elle naisse.
 @jpaime
@@ -451,6 +470,33 @@ Angélique est couturière. Elle a 8 ans quand son père meurt et bientôt 19 qu
 Victor Bonaventure est valet de charrue, puis manouvrier. Il assiste au mariage de son fils en 1864, à 57 ans.
 @ptprevost
 Pierre Théodore est manouvrier. Il perd sa première femme, Marie Angélique Darré, le 29 juillet 1836. Il se remarie deux mois après, avec Anastasie Lefèvre.
+@dumery
+Madeleine naît à Lavaufranche en 1842. Elle est domestique, puis cultivatrice. Elle épouse Pierre Floquet à Préveranges, en août 1868.
+Elle reste veuve presque neuf ans. Elle meurt chez elle, à Chereix, le 27 février 1923, à 80 ans.
+@megret
+Catherine naît en 1826. Elle épouse Silvestre Rapinat en février 1848, trois jours avant ses 22 ans.
+Elle est veuve à 56 ans et le reste vingt-huit ans. En 1906, elle vit seule au Batteix. Elle y meurt le 29 septembre 1910, à 84 ans.
+@marier29
+Marie est la sœur de Silvestre Rapinat. Elle est veuve de Jean-Baptiste Autixier (nom difficile à lire). Elle meurt à Châtelus-Malvaleix le 28 janvier 1893, à environ 64 ans.
+@berthomier
+Marie est la fille de Sébastien et de Léonarde, deux cousins germains. Elle épouse Étienne Geoffroy en avril 1873. Zélie, leur fille, naît en septembre.
+Elle meurt à La Faye-Chapon le 3 mars 1916, à 64 ans. Sa mère est encore en vie.
+@jdemaison
+Jeanne naît et meurt au même endroit, à La Faye-Chapon. Elle épouse Charles Geoffroy en 1843, à 19 ans.
+Veuve en 1880, elle meurt le 15 août 1896, à 72 ans. Un carrier du hameau, Jean Jannet, va le déclarer.
+@clberth
+Clément naît aux Courtiaux en 1781 et y reste toute sa vie. Il est maçon. Il épouse Anne Brunet en 1810 et la perd en 1822. Leur fils Sébastien a 2 ans.
+En 1848, Sébastien épouse Léonarde, la fille de son frère Jean.
+Clément meurt le 14 mars 1860, à 79 ans. L'acte le dit « rentier » : il a de quoi vivre sans travailler.
+@gvernaudon
+Gilberte épouse Jean Berthomier, maçon aux Courtiaux, en février 1827. En 1848, elle est présente quand sa fille Léonarde se marie.
+Elle meurt le 6 juin 1858, à 63 ans.
+@henriv
+Henri naît à Dunières, en Haute-Loire, et grandit à Saint-Fortunat-sur-Eyrieux. Il y est très probablement mort le 7 avril 1972, à 65 ans : le fichier des décès donne le même nom et le même lieu de naissance.
+@marcelv
+Marcel naît à Saint-Fortunat-sur-Eyrieux. Il est très probablement mort à Avignon le 28 avril 1973, à 61 ans : le fichier des décès donne le même nom, la même commune et la même année de naissance.
+@reneel
+Renée naît à Provins. Elle est très probablement morte à Château-Thierry le 30 septembre 1998, à 86 ans : le fichier des décès donne le même nom et le même lieu de naissance.
 '''
 def vies(P):
     o={};k=None

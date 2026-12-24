@@ -12,10 +12,11 @@ from feuilles import FEUILLES
 ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
 SANS=lambda t:t.replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
+ns={k:(v.replace(' ; absente en 1931 et 1936','') if isinstance(v,str) else v) for k,v in ns.items()}      # elle est morte en 1929
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
-HORS=()      # personnes de l'Excel à ne pas publier
+HORS=('reneevand','georgesvand','ernestmich','cesarvand','lainel','jzlegrand','polvand')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
 for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
@@ -53,7 +54,8 @@ NOTE={'raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-p
 'suzannev':'Son acte de naissance n’a pas encore été lu.','victor':'Né au hameau de L’Âge. Blessé à l’épaule en octobre 1914.','ernestine':'Née à Villeveix.',
 'camille':'','elisev':'Née au lieu-dit de la Gare.','maurice':'','georgetted':'','lucied':'Tenait le restaurant Cabanel, devant la mairie de Portes-lès-Valence.',
 'furet':'L’année de naissance donnée par son acte de mariage ne correspond pas à son âge.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
-'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.'}
+'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.','michiel':'Son acte de mariage la dit née le 30 janvier 1891.','claudeh':'',
+'pierref41':'Né aux Coussières. Encore soumis à l’armée à 27 ans. Mort à Chereix.','lberth':'Cousine germaine de son mari : leurs pères, Jean et Clément, sont frères.'}
 PQ={'alphonse':'Acte de naissance n° 4 de Saint-Saturnin (3E 6812, vue 99), avec son décès noté en marge, et fiche matricule n° 975 de la classe 1921 (Guéret). Les deux nomment ses parents.',
 'raymondav':'Recensement de 1946, qui le dit fils d’Alphonse Auvity, dont Léonie Floquet est l’épouse. La famille le confirme. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'robertav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
@@ -102,7 +104,7 @@ def rel(k):
         if fr:return ('Sœur' if f else 'Frère')+(' de Camille' if fr[0]=='cam' else f' {de(prenom(fr[0]))}, {rel(fr[0])[0].lower()+rel(fr[0])[1:]}')
     return None
 de=lambda n:('d’' if n[0] in 'AEIOUÉHY' else 'de ')+n
-M=[x for x in lig(ns['M']) if x[:3]!=['maurice','','1948-02-23']]      # sa seconde femme, peut-être vivante, n'est pas nommée
+M=[x for x in lig(ns['M']) if x[:3]!=['maurice','','1948-02-23'] and not {*x[:2]}&{*HORS}]      # sa seconde femme, peut-être vivante, n'est pas nommée
 CPL={}
 for r in M:
     for a,b in((r[0],r[1]),(r[1],r[0])):
