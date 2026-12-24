@@ -14,6 +14,7 @@ En 1926, elle vit à Chereix, chez ses parents. Elle est absente de la maison en
 @camille
 Camille Roger naît à Genouillac et grandit à Chereix, un hameau de Châtelus-Malvaleix, dans la maison de ses grands-parents Floquet. Les recensements de 1926, 1931 et 1936 l'y trouvent à chaque fois.
 La maison est pleine. Deux sœurs Floquet y ont épousé deux frères Auvity. Camille Roger y grandit avec ses frères Robert et Georges, et avec Maurice et Raymond, ses cousins par leur père et par leur mère. Tous sont inscrits comme « petits-fils ».
+En 1946, il a 21 ans et vit toujours à Chereix, chez son oncle Alphonse. Il est manœuvre.
 Il devient maçon, comme beaucoup d'hommes de la Creuse, et vit ensuite à Montluçon. Il y meurt le 1er avril 2011, à 86 ans.
 On ne sait pas encore ce qu'il a fait pendant la guerre de 1939-1945. Il avait 15 ans à son début.
 @robertav
@@ -22,22 +23,24 @@ Il grandit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, 
 Son nom n'apparaît dans aucune liste de soldats, de résistants ou de déportés de Mémoire des hommes.
 @georgesav
 Georges est le plus jeune des trois frères connus. En 1931, le recensement le dit né en 1928. Le fichier des décès donne le 10 février 1927, et la table des naissances de Châtelus-Malvaleix le confirme.
-Il grandit à Chereix chez ses grands-parents Floquet. Il quitte ensuite la Creuse pour la Lorraine : il meurt à Longwy, à 95 ans. La famille se souvient que des frères étaient partis « vers Longwy ».
+Il grandit à Chereix chez ses grands-parents Floquet. En 1946, il est cultivateur chez son oncle Alphonse. Il quitte ensuite la Creuse pour la Lorraine : il meurt à Longwy, à 95 ans. La famille se souvient que des frères étaient partis « vers Longwy ».
 @mauriceav
-La famille l'a d'abord cru frère de Camille Roger, parce qu'ils ont grandi sous le même toit, à Chereix, chez leurs grands-parents Floquet. Les recensements font plutôt penser à un cousin : en 1931, Maurice est inscrit juste après Alphonse Auvity, avec Raymond, et à part de Robert, Camille et Georges.
+La famille l'a d'abord cru frère de Camille Roger, parce qu'ils ont grandi sous le même toit, à Chereix, chez leurs grands-parents Floquet. C'était son cousin. Le recensement de 1946 le prouve : il y est écrit « fils » d'Alphonse Auvity, alors que Camille et Georges sont écrits « neveu ». Il a 20 ans et travaille la terre avec son père.
 Alphonse et Léonie s'étaient mariés le 20 décembre 1924. Maurice naît neuf mois plus tard. Le père de Maurice était le frère de Victor, et sa mère la sœur d'Ernestine : il était donc cousin de Camille Roger des deux côtés.
 Il meurt à Guéret, à 93 ans.
 @raymondav
-Raymond est le petit frère de Maurice. Il naît et il meurt à Châtelus-Malvaleix. En 1931, à 2 ans, il est inscrit à Chereix, dans la maison de ses grands-parents Floquet, où vivent aussi ses parents et ses cousins.
+Raymond est le petit frère de Maurice. Il naît et il meurt à Châtelus-Malvaleix. En 1931, à 2 ans, il est inscrit à Chereix, dans la maison de ses grands-parents Floquet, où vivent aussi ses parents et ses cousins. En 1946, il est cultivateur avec son père. La liste l'appelle « fils » d'Alphonse.
 Son père était le frère de Victor et sa mère la sœur d'Ernestine : il était cousin de Camille Roger des deux côtés.
 @alphonse
 Alphonse est le dernier garçon connu de Louis Auvity et de Catherine Dagois. Il a 13 ans quand ses six grands frères partent à la guerre. Trop jeune pour elle, il fait son service juste après.
 Il entre au 12e régiment du génie le 8 avril 1921 et part avec les troupes françaises dans les pays rhénans, en Allemagne. Il rentre le 29 mai 1923.
 En décembre 1924, il épouse Léonie Floquet. Son frère Victor avait épousé Ernestine, la sœur de Léonie, quatre ans plus tôt. Les deux couples vivent chez leurs beaux-parents, à Chereix. Alphonse est ouvrier agricole, puis cultivateur.
-L'armée le rappelle le 24 février 1940. Il a 39 ans et deux enfants. Moins d'un mois après, le 19 mars, elle le renvoie travailler la terre.
+L'armée le rappelle le 24 février 1940. Il a 39 ans et deux enfants. Moins d'un mois après, le 19 mars, elle le renvoie travailler la terre, à Châtelus-Malvaleix. Il est donc très probablement resté cultivateur à Chereix pendant l'Occupation, mais aucun papier ne le dit année par année.
+En 1946, il est chef de ménage à Chereix. Il vit avec Léonie, leurs fils Maurice et Raymond, et deux neveux, Camille Roger et Georges.
 @leonief
 Léonie est la petite sœur d'Ernestine. Elle épouse Alphonse Auvity, le frère du mari de sa sœur. En 1936, le recensement l'écrit « Auvity-Floquet Léonie ».
 Elle vit à Chereix, chez ses parents, avec son mari, ses deux fils et les trois fils de sa sœur. En 1931 et en 1936, Ernestine n'est plus dans la maison.
+En 1946, Léonie est cultivatrice. Elle et Alphonse ont leur propre foyer, avec leurs deux fils et deux de leurs neveux. Ses parents habitent juste à côté.
 @louisa
 Louis naît au hameau de Mont, à Préveranges. À 20 ans, il est tisserand et mesure 1,57 m. Au tirage au sort de février 1878, à Châteaumeillant, il tire le numéro 3. Un petit numéro envoie à l'armée, mais on le trouve trop faible. Il est ajourné deux ans de suite, puis versé dans le service auxiliaire. Aucun régiment ne l'appellera.
 Il épouse Catherine Dagois en 1881 et devient cultivateur. La famille passe de Préveranges à Saint-Saturnin, où naît Alphonse, puis dans la Creuse. En 1911, elle est au Mas, à Saint-Dizier-les-Domaines, avec huit enfants à la maison.
