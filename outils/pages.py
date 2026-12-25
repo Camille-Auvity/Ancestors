@@ -549,3 +549,63 @@ page('mont-1861','recensement-pop-preverange-1866',SI+'recensement-pop-preverang
   ('marie','temoin','Une petite fille',"Rivière Marie, 4 ans","Elle n'est pas de la famille. Après « fille de », on lit peut-être « Noël Gilberte ».",[b(1226,462,1795,462,18)])],
  ["Suite et fin de Mont. Maison 22, ménage 22. {gabriel|1. Auvity Gabriel, cultivateur, 33 ans.} {francoise|2. Cotineau Françoise, sa femme, 26 ans.} {freres|3. Auvity Vincent, leur fils, 10 ans. 4. Auvity Jean, id., 7 ans.} {louis|5. Auvity Louis, id., 5 ans.} {claire|6. Thomas Claire, domestique, 24 ans.} {marie|7. Rivière Marie, fille de [Noël Gilberte ?], 4 ans.}"],
  lieu='Préveranges (Cher)',cote='Archives départementales du Cher, 6 M 0009',apports=[['Lu',"Les sept personnes de la maison 22."],['À noter',"Louis a 4 ans, pas 5 : les âges des recensements sont souvent approximatifs."]])
+
+RA=F+'auvity/maisons/registres/'
+page('age-1872','recensement-1872-l-age',RA+'Recensement-1872-Auvity-L-Age-6M0064-vue27.jpg',"Le recensement de 1872 : Gabriel métayer",[1465,455,2730,1000],
+ "La famille a quitté Mont pour L'Âge, un hameau voisin de la même commune. Louis a 15 ans.",
+ [('gabriel','epoux','Gabriel',"Auvity Gabriel, métayer, 44 ans, Allier","La liste le dit né dans l'Allier. Son acte de naissance dit Préveranges, dans le Cher.",[b(1765,512,2570,512,22)]),
+  ('francoise','epoux','Sa femme',"Cotineau Françoise, sa femme, 36 ans, Cher","",[b(1765,570,2570,570,24)]),
+  ('louis','parent','Louis',"Auvity Louis, son fils, 15 ans","L'ancêtre de Camille.",[b(1765,741,2570,741,22)]),
+  ('freres','epoux','Les autres enfants',"Vincent, 19 ans, Jean, 18 ans, Auguste et Louise, 9 ans, François, 5 ans","Auguste et Louise ont le même âge : peut-être des jumeaux.",[b(1765,627,2570,627,22),b(1765,687,2570,687,22),b(1765,802,2570,802,22),b(1765,860,2570,860,22),b(1765,917,2570,917,22)]),
+  ('bonne','temoin','La domestique',"Rabret [?] Françoise, domestique, 25 ans","",[b(1765,973,2570,973,20)]),
+  ('age','lieu','Le hameau',"L'Âge : maison 5, ménage 5","Cinq maisons en tout.",[b(1602,745,1690,745,32)])],
+ ["{age|L'Âge (fin). Maison 5, ménage 5.} {gabriel|18. Auvity Gabriel, métayer, 44 ans, Allier.} {francoise|19. Cotineau Françoise, sa femme, 36 ans, Cher.} {freres|20. Auvity Vincent, son fils, 19 ans, Allier. 21. Auvity Jean, id., 18 ans, Cher.} {louis|22. Auvity Louis, id., 15 ans, id.} {freres|23. Auvity Auguste, id., 9 ans, id. 24. Auvity Louise, sa fille, 9 ans, id. 25. Auvity François, son fils, 5 ans, id.} {bonne|26. Rabret [?] Françoise, domestique, 25 ans, id.}"],
+ mots=[['Métayer',"Il cultive la ferme d'un autre et partage la récolte avec lui."]],apports=[['Lu',"Les neuf personnes, leurs âges et le métier de Gabriel."],['Lecture incertaine',"Le nom de la domestique."]])
+P91,a0,a1=montage('Recensement-1891-L-Age-montage.jpg',[(RA+'Recensement-1891-Auvity-L-Age-6M0108-vue31.jpg',(100,1312,1330,1538)),(RA+'Recensement-1891-Auvity-L-Age-6M0108-vue31.jpg',(1465,285,2695,668))])
+page('age-1891','recensement-1891-l-age',P91,"Le recensement de 1891 : le père et le fils",[0,0,1230,625],
+ "Près de vingt ans plus tard, Gabriel est toujours à L'Âge. Louis a maintenant sa propre maison dans le hameau.",
+ [('gabriel','epoux','Gabriel et Françoise',"Auvity Gabriel, 63 ans, cult[ivateu]r, chef ; Cotineau Françoise, 56 ans, sa femme","Maison 1. Il n'est plus dit métayer.",[a0(395,1343,1190,1340,25),a0(395,1398,1190,1395,25)]),
+  ('ferrasson','temoin','Le pensionnaire',"Ferrasson Gilbert, 70 ans, rentier, son pensionnaire","Il paie pour être logé et nourri. Il porte le nom du maire de 1857, mais rien ne dit que ce soit lui.",[a0(395,1455,1215,1452,24)]),
+  ('bonne','temoin','La domestique',"Boulade Clara, 14 ans, sa domestique","",[a0(395,1509,1230,1506,24)]),
+  ('louis','parent','Louis et Catherine',"Auvity Louis, 34 ans, cult[ivateu]r, chef ; Dagois Catherine, 32 ans, sa femme","Maison 4. Mariés depuis dix ans.",[a1(1745,318,2545,316,25),a1(1745,370,2545,368,25)]),
+  ('enfants','epoux','Leurs enfants',"Gilbert, 8 ans, Gabriel, 7 ans, Jean, 4 ans, Ferdinand, 3 ans, et Marie, 1 an","Victor n'est pas encore né : il arrive deux ans plus tard, dans ce hameau.",[a1(1745,423,2545,421,25),a1(1745,477,2545,475,25),a1(1745,533,2545,531,25),a1(1745,587,2545,585,25),a1(1745,640,2545,640,24)])],
+ ["L'Âge. Maison 1, ménage 1. {gabriel|1. Auvity Gabriel, 63 ans, cultivateur, chef. 2. Cotineau Françoise, 56 ans, sa femme.} {ferrasson|3. Ferrasson Gilbert, 70 ans, rentier, son pensionnaire.} {bonne|4. Boulade Clara, 14 ans, sa domestique.}","Maison 4, ménage 4. {louis|12. Auvity Louis, 34 ans, cultivateur, chef. 13. Dagois Catherine, 32 ans, sa femme.} {enfants|14. Auvity Gilbert, 8 ans, son fils. 15. Auvity Gabriel, 7 ans, id. 16. Auvity Jean, 4 ans, id. 17. Auvity Ferdinand, 3 ans, id. 18. Auvity Marie, 1 an, sa fille.}"],
+ mots=[['Rentier',"Quelqu'un qui vit de son argent, sans travailler."]],apports=[['Lu',"Les deux maisons et leurs onze habitants."]],aide="Deux morceaux de la même double page. La page entière est dans « Actes ».")
+page('mallet-1901','recensement-1901-petit-mallet',RA+'Recensement-1901-Auvity-Le-Petit-Mallet-6M0137-vue18.jpg',"Le recensement de 1901 : huit enfants au Petit Mallet",[1420,1105,2720,1665],
+ "Louis a pris une ferme en location. Ses huit enfants à la maison ont de trois mois à seize ans.",
+ [('louis','epoux','Louis',"Auvity Louis, 44 ans, chef, fermier, patron","Fermier : il paie un loyer fixe. Son père, lui, partageait la récolte.",[b(1735,1140,2690,1140,22)]),
+  ('catherine','epoux','Catherine',"Dagois Catherine, 40 ans, femme","",[b(1735,1196,2530,1196,24)]),
+  ('victor','parent','Victor',"Auvity Victor, 7 ans, fils","L'ancêtre de Camille.",[b(1735,1455,2530,1455,24)]),
+  ('alphonse','temoin','Alphonse',"Auvity Alphonse, 3 mois, fils","Le dernier. Plus tard, Victor et lui épouseront deux sœurs, Ernestine et Léonie Floquet.",[b(1735,1624,2530,1624,23)]),
+  ('gabriel','lieu','L\'aîné à la maison',"Auvity Gabriel, 16 ans, fils, ouvrier agricole chez Auvity","À 16 ans, il travaille pour son père.",[b(1735,1246,2690,1246,22)]),
+  ('autres','epoux','Les autres',"Ferdinand, 14 ans, Marie, 12 ans, Eudoxie, 10 ans, Jules, 5 ans, et Paul, 3 ans","Pour Marie et Eudoxie, le mot « fils » a été corrigé.",[b(1735,1302,2530,1302,22),b(1735,1357,2530,1357,22),b(1735,1408,2530,1408,22),b(1735,1512,2530,1512,23),b(1735,1568,2530,1568,22)])],
+ ["Petit Mallet. Maison 5, ménage 5. {louis|1006. Auvity Louis, 44 ans, chef, fermier, patron.} {catherine|1007. Dagois Catherine, 40 ans, femme.} {gabriel|1008. Auvity Gabriel, 16 ans, fils, ouvrier agricole, Auvity.} {autres|1009. Auvity Ferdinand, 14 ans, fils. 1010. Auvity Marie, 12 ans, fille. 1011. Auvity Eudoxie, 10 ans, fille.} {victor|1012. Auvity Victor, 7 ans, fils.} {autres|1013. Auvity Jules, 5 ans, fils. 1014. Auvity Paul, 3 ans, fils.} {alphonse|1015. Auvity Alphonse, 3 mois, fils.}"],
+ mots=[['Fermier',"Il loue la ferme et garde toute la récolte."],['Patron',"Il travaille à son compte."]],apports=[['Lu',"Les dix personnes, leurs âges et leurs métiers."]])
+PLM,l0=montage('Plan-Le-Mas.jpg',[(RA+'Cadastre-plan-Le-Mas-3P1926-vue3.jpg',(5700,3900,6500,4460))])
+page('mas-plan','cadastre-le-mas-plan',PLM,"Le plan du Mas",[0,0,800,560],
+ "Deux bâtiments et une cour, seuls au milieu des champs. Les Auvity y arrivent bien après ce dessin.",
+ [('nom','lieu','Le hameau',"Le Mas","",[R_(l0,6070,4095,6312,4158)]),
+  ('maison','parent','La maison probable',"165, le petit bâtiment","Il touche le jardin appelé « de maison ». Le petit rond sur le côté est peut-être un four à pain.",[Q(l0,5960,4198,6002,4198,6026,4262,5964,4270)]),
+  ('grange','temoin','La grange probable',"165, le long bâtiment","",[Q(l0,5996,3962,6038,3982,5966,4106,5934,4090)]),
+  ('jardin','epoux','Le jardin',"166","",[R_(l0,5960,4274,6012,4304)])],
+ ["{nom|Le Mas}. Parcelles : {maison|165}, maison ; {grange|165}, grange, écurie et cour ; {jardin|166}, jardin ; 167, pâture."],
+ apports=[['Lu',"Le plan et les numéros."],['Probable',"Lequel des deux bâtiments est la maison."],['Supposé',"Le four à pain."]],aide="Un morceau de la feuille. La feuille entière est dans « Actes ».")
+PLE,e0=montage('Parcelles-Le-Mas.jpg',[(RA+'Etats-de-section-Le-Mas-3P1670-vue8.jpg',(2815,745,4540,1215))])
+page('mas-parcelles','cadastre-le-mas-parcelles',PLE,"Les parcelles du Mas",[0,0,1725,470],
+ "La liste qui va avec le plan. Au XIXe siècle, la ferme est à une dame Guérin, qui y habite.",
+ [('nom','temoin','La propriétaire',"Guerin, la dame, au Mas","",[R_(e0,2835,770,3215,845)]),
+  ('maison','parent','La maison',"165, Le Mas, m[ais]on, g[rang]e, écurie et cour","La seule maison du hameau.",[R_(e0,3270,770,3760,865)]),
+  ('jardin','epoux','Le jardin',"166, de maison, jardin","C'est ce nom qui permet de reconnaître la maison sur le plan.",[R_(e0,3270,1005,3740,1085)]),
+  ('pature','lieu','La pâture',"167, le Signer [?], pâture","",[R_(e0,3270,1115,3755,1190)])],
+ ["{nom|Guerin, la dame, au Mas}. {maison|165, le Mas, maison, grange, écurie et cour}. {jardin|166, de maison, jardin}. {pature|167, le Signer [?], pâture}."],
+ apports=[['Lu',"La propriétaire et les parcelles."],['Lecture incertaine',"Le nom de la pâture."]])
+PLX,x0_,x1_,x2_,x3_=montage('Maisons-Le-Mas.jpg',[(RA+'Matrice-batiments-1882-1911-ferme-du-Mas-3P1667-vue28.jpg',(2060,500,3560,650)),(RA+'Matrice-batiments-1882-1911-ferme-du-Mas-3P1667-vue28.jpg',(2060,880,3560,1045)),(RA+'Matrice-batiments-apres-1911-ferme-du-Mas-3P2556-vue17.jpg',(2090,1630,3590,1732)),(RA+'Matrice-batiments-apres-1911-ferme-du-Mas-3P2556-vue17.jpg',(2090,1950,3590,2015))])
+page('mas-maisons','cadastre-le-mas-maisons',PLX,"À qui est la ferme du Mas ?",[0,0,1500,512],
+ "Deux registres se suivent, avant et après 1911. Les Auvity n'y sont pas : ils louent la ferme à une veuve de Chereix.",
+ [('veuve','temoin','La propriétaire avant 1911',"Favaillon Marie Louise, v[eu]ve Appert, à Chereix (Châtelus)","« Appert » est écrit au-dessus d'un nom barré.",[x0_(2150,612,3490,585,42)]),
+  ('mas82','parent','La maison du Mas',"A 165, Le Mas, maison","Entrée en 1882. Huit ouvertures.",[x1_(2085,945,2660,928,27)]),
+  ('apres','temoin','La propriétaire après 1911',"Appert Louis, veuve née Favillon, Marie, à Chereix","La même personne : elle était veuve de Louis Appert.",[x2_(2235,1692,3170,1692,32)]),
+  ('mas11','parent','La même maison',"A 165, Le Mas, maison","",[x3_(2435,1983,2915,1983,24)])],
+ ["Registre de 1882 à 1911, case 77. {veuve|Favaillon Marie Louise, veuve Appert, à Chereix (Châtelus)}. {mas82|A 165, Le Mas, maison}, 1882. Une autre maison est barrée : elle sort en 1891.","Registre d'après 1911, case 2. {apres|Appert Louis, veuve née Favillon, Marie, à Chereix}. {mas11|A 165, Le Mas, maison}."],
+ mots=[['Ouvertures',"Les portes et les fenêtres, sur lesquelles on payait un impôt."]]+MC,
+ apports=[['Lu',"Les noms, le numéro et le hameau."],['Pas établi',"Le lien exact avec l'autre veuve Appert, celle de la ferme des Floquet."]],aide="Quatre morceaux de deux pages. Les pages entières sont dans « Actes ».")

@@ -9,7 +9,7 @@ from histoires import PHOTOS,HISTOIRES
 from actes_personnes import ACTES
 from vies import vies
 from feuilles import FEUILLES
-ns={};exec(open('/mnt/project-files/excel/source/data.py').read().replace('gabriela|1866|','gabriela|1861|').replace('gabriela|Recensement de 1866|','gabriela|Recensement de 1861|'),ns)   # page vérifiée : c'est le recensement de 1861
+ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
 SANS=lambda t:t.replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
 ns={k:(v.replace(' ; absente en 1931 et 1936','') if isinstance(v,str) else v) for k,v in ns.items()}      # elle est morte en 1929
