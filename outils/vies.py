@@ -413,17 +413,19 @@ Ils ne le savaient peut-être pas : tous deux descendent d'une même femme, Mart
 @cduplaix
 Catherine perd son père avant ses 11 mois. Elle se marie à 16 ans. Son oncle Antoine Saunier et Michel Duplaix sont témoins.
 @jdagois
-Jean est tisserand à Buzé, à Préveranges, où il vit avec ses parents. Il ne sait pas signer. En 1839, il épouse une orpheline, Marie Rupon. Il est encore vivant en 1881, au mariage de sa fille Catherine.
+Jean est tisserand à Buzé, à Préveranges, où il vit avec ses parents. Il ne sait pas signer. En 1839, il épouse une orpheline, Marie Rupon. Il est encore vivant en 1891. Il a 77 ans et habite Villeneuve, chez son fils Gilbert.
 @rupon
 Marie perd sa mère en 1833 et son père en décembre 1838. Deux mois après, elle se marie. Comme elle est mineure et orpheline, un conseil de famille se réunit à Boussac et lui donne un curateur, Gilbert Cotineau. Elle meurt à Villeneuve à 52 ans environ.
 @mrupon
 Michel est domestique, puis journalier. Il meurt à la Loge de Chaumont, à Saint-Marien. Son père, Louis, couvreur, était mort lui aussi dans une « loge », celle du Grand Bougnat.
+Tout journalier qu'il est, il possède sa maison, la loge de la Lande, et un peu plus de 5 hectares.
 @etgeoffroy
 Étienne vient de La Faye-Chapon, à Clugnat. Les hommes de sa famille y sont maçons depuis au moins 1808. Il sait signer.
 Il perd sa femme, Marie Berthomier, en 1916. Il meurt à La Faye-Chapon le 29 novembre 1927, à 83 ans.
 @cgeoffroy
 Charles a un an et demi quand son père, maçon, meurt à Saulzais-le-Potier, dans le Cher, à une soixantaine de kilomètres. Il devient maçon lui aussi, puis cultivateur.
 Il meurt à La Faye-Chapon le 21 avril 1880, à 65 ans.
+En 1858, le cadastre met une maison de La Faye-Chapon à son nom.
 @pgeoffroy
 Pierre est maçon à La Faye-Chapon. Il épouse Catherine Adenis, servante, en 1808. Il meurt loin de chez lui, à Saulzais-le-Potier, dans le Cher, sans doute sur un chantier.
 @sberth
@@ -451,20 +453,24 @@ Louis perd son père à 2 ans. À 27 ans, il est domestique à Châtelus. Il ép
 @haime
 Henri naît à Magnanoux, à 2 heures du matin. Il a 9 ans quand son père meurt. Il cultive la terre au mas de Combe de Mars, à Saint-Genest-Lachamp.
 Il y meurt le 15 avril 1916, à 60 ans.
+En 1861, il vit déjà dans cette maison, la seule du lieu. Il y est encore en 1911, avec son fils et une petite-fille.
 @monteil
 Julie est ouvrière en soie. Au moment de se marier, on découvre que sa naissance n'a jamais été inscrite. Il faut un jugement du tribunal de Privas pour lui donner un état civil. Ses parents s'étaient mariés quatre mois avant qu'elle naisse.
 @jpaime
 Jean Pierre et sa femme Jeanne Chambonnet vivaient dans le même hameau, Magnanoux, avant de se marier. Ni eux ni leurs parents ne savaient écrire.
 @jpourchy
-Jean Auguste signe « Pourchi ». Il naît à Agnielles, un village des Hautes-Alpes aujourd'hui rattaché à La Faurie. Il quitte la montagne pour le chemin de fer. En 1875, il est employé à Veynes, en 1896 il habite Reillanne, en 1911 il est concierge à Avignon, à près de 70 ans.
+Jean Auguste signe « Pourchi ». Il naît à Agnielles, un village des Hautes-Alpes aujourd'hui dans la commune d'Aspres-sur-Buëch. Il quitte la montagne pour le chemin de fer. En 1875, il est employé à Veynes, en 1896 il habite Reillanne, en 1911 il est concierge à Avignon, à près de 70 ans.
 @uzet
 Son mariage et sa naissance restent à trouver. En 1911, elle est concierge à Avignon avec son mari, et le recensement l'appelle Angéline.
 @pmpourchy
 Pierre Michel est cultivateur à Agnielles. Il sait signer, « pierre pourchi », quand son père ne sait pas.
+Il possède une maison sous l'église d'Agnielles et plus de 6 hectares. Il meurt entre 1851 et 1856, d'après les recensements.
 @mltelle
 Marie Louise Philomène naît à l'Hôtel-Dieu de Saint-Quentin, cinq mois avant le mariage de ses parents. Elle est manouvrière à Ham. À 41 ans, elle a une fille, Marie Philomène, sans être mariée. Elle attend 1909 pour la reconnaître, un mois avant que sa fille se marie.
+À Ham, on la retrouve rue Saint-Martin à 5 ans, rue des Cordeliers en 1906, puis rue de la Gendarmerie, chez une autre de ses filles. Elle y vit encore en 1931, à 85 ans.
 @pftelle
 Pierre François est charretier. Il naît à Fins et travaille à Ham. Sa femme est festonneuse : elle brode le bord des tissus.
+En 1851, il est manouvrier et habite rue Saint-Martin, avec quatre enfants. En 1881, à 58 ans, il est journalier rue du Grenier à Sel.
 @pftelle0
 À son baptême, son parrain s'appelle Pierre Alexis Langrené. Plus tard, deux actes l'appellent Pierre Alexis, lui aussi. Il est journalier.
 @ftelle
@@ -474,8 +480,10 @@ Il est tisseur en coton, puis journalier, et meurt à l'hospice de Ham. Son acte
 @evlher
 Victor Émile est domestique de ferme. Il sait signer. En 1864, il épouse Angélique Prévost, couturière et orpheline.
 Son village, Sommelans, a perdu ses registres pendant la Grande Guerre. Ils ont été recopiés en 1930, à la machine.
+De 1876 à 1881, il vit au hameau de Nanteuil, à côté de l'instituteur. En 1896, il est manouvrier à Vichel, à 58 ans. Il meurt avant 1901, sans doute en 1898.
 @aprevost
 Angélique est couturière. Elle a 8 ans quand son père meurt et bientôt 19 quand elle perd sa mère, morte à Clermont, dans l'Oise. Elle a sa dernière fille, Angèle, à presque 43 ans.
+Les recensements l'appellent souvent Félicité. Celui de 1901 donne son vrai prénom et sa date de naissance. Elle est alors veuve et journalière. En 1911, elle vit chez sa fille Angèle, à Vichel.
 @vblher
 Victor Bonaventure est valet de charrue, puis manouvrier. Il assiste au mariage de son fils en 1864, à 57 ans.
 @ptprevost
