@@ -135,28 +135,30 @@ Il est enterré en octobre 1758, à environ 76 ans. Le curé écrit « veuf en q
 @silvainf
 Silvain est connu par un seul acte, le mariage de Jean en 1707. Le bord de la page est déchiré juste avant son nom. Un couple aux mêmes noms, Silvain et Marguerite Desbordes, fait baptiser deux filles à Vijon, dans l'Indre, en 1682 et en 1685. C'est très probablement le même.
 @justin
-Justin naît à La Forge, à Bussière-Saint-Georges. Il a 16 ans quand son père est blessé à Verdun.
+Justin naît à La Forge, à Bussière-Saint-Georges. Il a deux petits frères, Jean, né en 1901, et Maurice, né en 1904. Il a 16 ans quand son père est blessé à Verdun.
 Il part au service en mars 1920, au 121e régiment d'infanterie. Un mois plus tard, il est à l'hôpital de Montluçon : son genou droit est infecté. Il en sort avec le genou bloqué et une jambe raccourcie de près de 6 cm. L'armée le garde deux ans, puis lui verse une pension de 60 %.
-Il épouse Yvonne Rapinat en 1925 et s'installe à Genouillac. En mars 1939, l'armée le note « non récupérable ». Il n'a donc très probablement pas été mobilisé. Il meurt le 19 novembre 1965, à 65 ans.
+Il épouse Yvonne Rapinat en 1925. L'année suivante, ils vivent à Beaufonds, à Genouillac, avec ses parents. En mars 1939, l'armée le note « non récupérable ». Il n'a donc très probablement pas été mobilisé. Il meurt le 19 novembre 1965, à 65 ans.
 @yvonne
 Yvonne naît à Puy-Maury, à Saint-Dizier-les-Domaines. Son père a 51 ans et sa mère 46. Elle est la dernière de sept enfants. Antoine, le plus jeune avant elle, a déjà 12 ans, et Céline en a 23.
 Elle a 8 ans quand ses trois frères partent à la guerre. Félix en revient malade des poumons. Jean disparaît en 1915. Antoine reste dans l'armée et part pour l'Afrique et l'Asie.
 Elle a 13 ans quand sa mère meurt et 16 quand elle perd son père. Elle se marie à 18 ans avec Justin Beaujard. Elle meurt le 23 mai 1994, à 87 ans.
 @jacquesb
 Jacques naît au Verger, à Nouzerines. Il a 8 ans quand il perd, la même quinzaine, son petit frère Jean et son père Silvain. « Fils aîné de veuve », il ne fait qu'un an de service.
+Il se marie en décembre 1899. En 1901, à La Forge, il est à la tête d'une maison de treize personnes : sa femme, son fils Justin, sa mère, son grand-père, ses sœurs Marie et Élisabeth, son frère Auguste, un beau-frère et quatre neveux et nièces. En 1904, une maison de Bois-Chevron passe à son nom : c'est la part de sa femme. En 1911, il vit à Beaufonds, à Genouillac.
 En 1914, il a 37 ans et l'armée le rappelle. Il change quatre fois de régiment. Le 28 juin 1916, devant l'ouvrage de Thiaumont, à Verdun, un éclat lui casse le tibia droit. Son régiment perd ce jour-là 68 tués, 184 blessés et 12 disparus. En une semaine, il perd près de 1 200 hommes.
-Il repart pourtant aux armées en octobre 1917. Libéré le 31 janvier 1919, il se retire à Genouillac.
+Il repart pourtant aux armées en octobre 1917. Libéré le 31 janvier 1919, il se retire à Genouillac. En 1921, il est « fermier » à Beaufonds : il loue sa ferme.
 Il y perd sa femme, Marie Honorine, en décembre 1937. Il meurt quatre mois et demi plus tard, le 29 avril 1938, au hameau de Beaufonds. Il a 61 ans.
 @jannot
 Marie Honorine descend d'un soldat jamais revenu. Son arrière-grand-père Marien Jannot est parti à l'armée vers 1803, et sa famille n'a plus eu de nouvelles.
 Elle épouse Jacques Beaujard en décembre 1899. Elle meurt le 13 décembre 1937, à 58 ans, à Beaufonds, un hameau de Genouillac. Jacques lui survit quatre mois et demi.
 @silvainb
-Silvain naît à Viviers, à Tercillat. Il a 12 ans au recensement de 1866 et vit au Verger, à Nouzerines, avec ses parents, sa sœur Élisabeth et son grand-père Gabriel, 71 ans.
+Silvain naît à Viviers, à Tercillat. Il a 12 ans au recensement de 1866 et vit au Verger, à Nouzerines, dans une maison qui n'est pas à la famille, avec ses parents, sa sœur Élisabeth et son grand-père Gabriel, 71 ans.
 Il épouse Anne Cholin en 1876. En 1885, leur fils Jean meurt à 10 mois. Silvain meurt onze jours après, à 30 ans.
 @jeanb84
 Jean n'a vécu que dix mois. Son père meurt onze jours après lui.
 @antoineb
 Antoine naît au Puits, à Nouzerines. Il vit à Viviers, à Tercillat, puis au Verger, où son vieux père habite avec lui en 1866.
+Il vit encore en 1901. Il habite alors La Forge, à Bussière-Saint-Georges, avec son petit-fils Jacques et son arrière-petit-fils Justin, un bébé de 7 mois. Ils sont treize dans la maison.
 @gabrielb
 Gabriel naît au lieu-dit La Bourse, à Bussière-Saint-Georges, le 12 thermidor an II. Robespierre est tombé trois jours plus tôt.
 Il se marie le 31 décembre 1814 avec Marie Bourdeau. Le même jour, sa sœur Marie épouse Clément Chatelin. Veuf, il se remarie en 1830 avec Anne Bebon.

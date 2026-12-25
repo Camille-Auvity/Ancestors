@@ -18,6 +18,8 @@ P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
 HORS=('reneevand','georgesvand','ernestmich','cesarvand','lainel','jzlegrand','polvand')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
 for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
+if P['antoineb']['de']=='>1866':P['antoineb']['de']='>1901'      # recensement de 1901, La Forge
+if P['ladet']['de']=='>1866':P['ladet']['de']='>1891'      # recensement de 1891, Le Verger
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
 VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh'}

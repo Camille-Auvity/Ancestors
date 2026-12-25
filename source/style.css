@@ -335,3 +335,5 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
  .passe{scroll-margin-top:52svh}
 }
 @media(max-width:560px){.voyage .doc-t{grid-template-columns:1fr}}
+
+.lire.papier:not(:has(img)){grid-template-columns:1fr}
