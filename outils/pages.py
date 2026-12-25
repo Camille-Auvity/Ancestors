@@ -609,3 +609,95 @@ page('mas-maisons','cadastre-le-mas-maisons',PLX,"À qui est la ferme du Mas ?",
  ["Registre de 1882 à 1911, case 77. {veuve|Favaillon Marie Louise, veuve Appert, à Chereix (Châtelus)}. {mas82|A 165, Le Mas, maison}, 1882. Une autre maison est barrée : elle sort en 1891.","Registre d'après 1911, case 2. {apres|Appert Louis, veuve née Favillon, Marie, à Chereix}. {mas11|A 165, Le Mas, maison}."],
  mots=[['Ouvertures',"Les portes et les fenêtres, sur lesquelles on payait un impôt."]]+MC,
  apports=[['Lu',"Les noms, le numéro et le hameau."],['Pas établi',"Le lien exact avec l'autre veuve Appert, celle de la ferme des Floquet."]],aide="Quatre morceaux de deux pages. Les pages entières sont dans « Actes ».")
+
+# ---------- Maisons des Volle
+RV=F+'volle/maisons/registres/';SF=F+'site/source/images/feuilles/'
+page('suzanne-1772','naissance-suzanne-volle-1772',SF+'naissance-suzanne-volle-1772-1.jpg',"Le baptême de Suzanne, à Combechave",[120,1255,1510,1660],
+ "Suzanne est une sœur de Pierre, l'ancêtre de Camille. Six ans plus tard, un autre baptême nomme encore le même mas.",
+ [('date','lieu','La date',"le douzième février est née, et baptisée le treize","1772.",[b(882,1342,1449,1291,24),b(342,1439,655,1407,24)]),
+  ('suzanne','epoux','Suzanne',"Susanne Volle, fille légitime","",[b(667,1402,1190,1356,24)]),
+  ('parents','parent','Ses parents',"de Jacques et de Susanne Chambonnet","Les plus anciens Volle de l'arbre.",[b(1192,1354,1419,1334,24),b(342,1492,682,1456,24)]),
+  ('mas','lieu','Où ils vivent',"habitants à Combechave, paroisse de Mézilhac","Un mas : une ferme isolée, avec ses terres.",[b(690,1456,1495,1390,24)]),
+  ('parrain','temoin','Le parrain',"Gabriel Volle","Il est aussi témoin au mariage de Jacques, le frère, en 1777.",[b(342,1556,832,1498,24)]),
+  ('marraine','epoux','La marraine',"Françoise Volle, sa sœur","",[b(840,1497,1442,1440,24),b(342,1615,422,1608,24)])],
+ ["B. Susanne Volle. L'an mil sept [cent] soixante-douze et {date|le douzième février est née et baptisée le treize} {suzanne|Susanne Volle, fille légitime} {parents|de Jacques et de Susanne Chambonnet}, {mas|habitants à Combechave, paroisse de Mézilhac}. {parrain|Son parrain a été Gabriel Volle} et {marraine|sa marraine Françoise Volle, sa sœur}. Présents : Claude Chassons et Jean Pierre Chassons, illitérés avec le parrain et la marraine. Michel, prieur."],
+ mots=[['Illitéré',"Qui ne sait pas écrire."],['Prieur',"Le curé de cette paroisse."]],apports=[['Lu',"La famille vit à Combechave en 1772."]])
+PCB,k0=montage('Plan-Combechave.jpg',[(RV+'Cadastre-plan-1843-Mezilhac-La-Feuille-Combechave-3P2630-17.jpg',(3850,2680,4650,3240))])
+page('combechave-plan','cadastre-mezilhac-plan',PCB,"Le plan de Combechave",[0,0,800,560],
+ "Un seul bâtiment, entre deux ruisseaux. Le plan date de 1843, soixante-cinq ans après le dernier baptême. Sur cette feuille, le nord est à gauche.",
+ [('nom','lieu','Le mas',"Combe-Chave","",[R_(k0,4000,2885,4195,2928),R_(k0,4035,3065,4500,3150)]),
+  ('maison','parent','La maison',"189","Le seul bâtiment du mas : c'est très probablement leur maison, ou celle qui l'a remplacée.",[Q(k0,4072,2921,4113,2928,4104,2995,4062,2987)])],
+ ["{nom|Combe-Chave}. Parcelle {maison|189}, un bâtiment. Autour : 186, 187 et 188."],
+ lieu='Mézilhac (Ardèche)',apports=[['Lu',"Le nom et le numéro."],['Très probable',"Que ce soit la maison de Jacques et de Suzanne."]],aide="Un morceau de la feuille. La feuille entière est dans « Actes ».")
+PLF,k1=montage('Plan-La-Feuille.jpg',[(RV+'Cadastre-plan-1843-Mezilhac-La-Feuille-Combechave-3P2630-17.jpg',(4500,90,5320,480))])
+page('feuille-plan','cadastre-mezilhac-plan',PLF,"Le plan de La Feuille",[0,0,820,390],
+ "Trois bâtiments au bord du chemin, douze ans après la mort de Pierre. Sur cette feuille, le nord est à gauche.",
+ [('nom','lieu','Le hameau',"La Feuille","",[R_(k1,5003,215,5185,285)]),
+  ('b166','parent','Un bâtiment',"166","L'une de ces trois maisons était la leur. On ne sait pas laquelle.",[Q(k1,4854,303,4911,289,4925,334,4868,336)]),
+  ('b168','parent','Le deuxième',"168","",[Q(k1,4919,291,4970,279,4982,308,4931,323)]),
+  ('b169','parent','Le troisième',"169","Il est un peu à l'écart, au bord du chemin.",[Q(k1,5189,171,5241,163,5247,185,5196,195)])],
+ ["{nom|La Feuille}. Bâtiments : {b166|166}, {b168|168} et {b169|169}."],
+ lieu='Mézilhac (Ardèche)',apports=[['Lu',"Le nom et les numéros."],['Pas établi',"Lequel des trois était la maison de Pierre."]],aide="Un morceau de la feuille. La feuille entière est dans « Actes ».")
+page('feuille-1846','recensement-1846-la-feuille',RV+'Recensement-1846-Mezilhac-La-Feuille-vue8.jpg',"Le recensement de 1846 : trois maisons à La Feuille",[190,880,1660,1960],
+ "Pierre et Jeanne sont morts, et leur fils André n'est plus là. Un autre Volle habite encore le hameau.",
+ [('nom','lieu','Le hameau',"La Feuille, mas","",[[295,880,540,985]]),
+  ('un','temoin','La première maison',"La famille Chastagnier","Neuf personnes.",[[765,935,1650,1525]]),
+  ('antoine','epoux','La deuxième maison',"Valle Antoine, cultivateur, chef de ménage, 50 ans, et Chastagnier Henriette, sa femme, 41 ans","« Valle » pour Volle, sans doute. Son lien avec Pierre n'est pas connu.",[b(765,1562,1650,1566,28),b(765,1634,1650,1636,28)]),
+  ('veuve','epoux','Avec eux',"Valle veuve Rieu, Magdeleine, et Rieu Henriette, sa fille","",[b(765,1700,1650,1706,28),b(765,1768,1650,1772,28)]),
+  ('trois','temoin','La troisième maison',"Souche Henri, cultivateur, chef de ménage, 45 ans, et sa femme Françoise","",[b(765,1832,1650,1838,28),b(765,1902,1650,1908,28)])],
+ ["{nom|La Feuille, mas.} {un|Maison 1. 6 à 14. Chastagnier Jean Pierre, cultivateur, chef de ménage, sa femme et leurs sept enfants.}","{antoine|Maison 2. 15. Valle Antoine, cultivateur, chef de ménage, 50 ans. 16. Chastagnier Henriette, femme Valle, sa femme, 41 ans.} {veuve|17. Valle veuve Rieu, Magdeleine, cultivatrice. 18. Rieu Henriette, cultivatrice, sa fille.}","{trois|Maison 3. 19. Souche Henri, cultivateur, chef de ménage, 45 ans. 20. Ferratier [?] femme Souche, Françoise, sa femme.}"],
+ apports=[['Lu',"Les trois maisons et leurs habitants."],['Pas établi',"Le lien entre Antoine et Pierre. Antoine a 50 ans : il est né vers 1796."]])
+page('mezilhac-1851','recensementpop-1851-volle',SF+'recensementpop-1851-volle-1.jpg',"Le recensement de 1851 : le tailleur devenu cabaretier",[170,230,1420,720],
+ "André a quitté La Feuille pour le village de Mézilhac. Il tient un cabaret avec sa femme.",
+ [('maison','lieu','La maison',"Maison 21, ménage 27","Le numéro est celui de la liste, pas celui du plan : on ne sait donc pas où elle était.",[b(275,462,375,460,20)]),
+  ('andre','epoux','André',"Volle André, cabaretier, 40 ans","Tailleur en 1831, cultivateur en 1848, cabaretier ici. Son décès le dira de nouveau tailleur.",[b(435,460,1205,452,20)]),
+  ('victoire','epoux','Victoire',"Sanial, femme Volle, Victoire, sa femme, même profession, 38 ans [?]","Elle tient le cabaret avec lui.",[b(435,512,1205,504,22)]),
+  ('filles','epoux','Leurs filles',"Victoire, 14 ans, et Rosalie, 10 ans","",[b(435,564,1205,556,20),b(435,615,1205,608,20)]),
+  ('fils','parent','Leur fils',"Volle André, 3 ans","L'ancêtre de Camille.",[b(435,667,1205,660,20)])],
+ ["{maison|Maison 21, ménage 27.} {andre|125. Volle André, cabaretier, 40 ans.} {victoire|126. Sanial fe Volle, Victoire, sa fe, même profession, 38 ans [?].} {filles|127. Volle Victoire, leur fille, 14 ans. 128. Volle Rosalie, leur fille, 10 ans.} {fils|129. Volle André, leur fils, 3 ans.}"],
+ lieu='Mézilhac (Ardèche)',cote="Archives départementales de l'Ardèche, recensement de Mézilhac, 1851",mots=[['Cabaretier',"Il sert à boire, souvent dans la salle de sa propre maison."]],apports=[['Lu',"Les cinq personnes et le métier des parents."]])
+page('mezilhac-1911','recensementpop-1911-volle',SF+'recensementpop-1911-volle-1.jpg',"Le recensement de 1911 : toujours cabaretiers",[1040,1130,1920,1360],
+ "Soixante ans après, le petit André de 1851 tient à son tour le cabaret du village.",
+ [('andre','epoux','André',"Volle André, chef de ménage, cabaretier","Il a 62 ans.",[b(1240,1167,1870,1163,15)]),
+  ('elisa','epoux','Élisa',"Volle Élisa, sa femme, ménagère","Élisa Beydon.",[b(1240,1209,1870,1206,15)]),
+  ('enfants','epoux','Trois enfants',"Eugène, 1878, son fils, cult[ivateu]r ; Élise, 1881, sa fille ; Aimé, 1888, son fils, boulanger","Marius, l'ancêtre de Camille, est déjà parti.",[b(1240,1249,1870,1246,15),b(1240,1290,1870,1287,15),b(1240,1330,1870,1327,15)]),
+  ('lieu','lieu','Où',"Chef-lieu de Mézilhac","",[Q(lambda x,y,*z:[x,y],1072,565,1105,565,1105,965,1072,965)])],
+ ["{lieu|Chef-lieu de Mézilhac.} {andre|53. Volle André, 1847, chef de ménage, cabaretier.} {elisa|54. Volle Élisa, 1846 [?], sa femme, ménagère.} {enfants|55. Volle Eugène, 1878, son fils, cultivateur. 56. Volle Élise, 1881, sa fille. 57. Volle Aimé, 1888, son fils, boulanger.}"],
+ lieu='Mézilhac (Ardèche)',cote="Archives départementales de l'Ardèche, recensement de Mézilhac, 1911",mots=MR,apports=[['Lu',"Les cinq personnes et leurs métiers."],['À noter',"André est né en 1848, pas en 1847."]])
+page('menets-1911','recensement-1911-les-menets',RV+'Recensement-1911-Volle-Les-Menets-Saint-Fortunat-vue18.jpg',"Le recensement de 1911 : Marius au chemin de fer",[220,2870,2440,3395],
+ "La même année, Marius vit aux Menets, à Saint-Fortunat, avec sa femme et trois enfants. Les lieux de naissance racontent leurs déménagements.",
+ [('lieu','lieu','Le hameau',"Les Menêts : maison 1, ménage 1","Une maison de la liste. On ne sait pas laquelle c'était sur place.",[b(240,3160,630,3160,40)]),
+  ('marius','epoux','Marius',"Volle Marius, 35 ans, né à Mézilhac, chef de m[énage], poseur, Cie CFD","Il pose et entretient les rails des Chemins de fer départementaux, une ligne à voie étroite.",[b(720,2935,2410,2930,40)]),
+  ('julie','epoux','Julie',"Julie, 33 ans, née à S[ain]t-Genest-L[achamp], épouse","",[b(720,3042,2410,3042,40)]),
+  ('elise','parent','Élise',"Élise, 6 ans, née à Dunières (Haute-Loire), enfant","L'arrière-grand-mère de Camille.",[b(720,3250,2410,3248,40)]),
+  ('fils','epoux','Ses frères',"Marius, 11 ans, né à Gluiras, et Henri, 4 ans, né à Dunières","Henri reprendra la ferme du Puy.",[b(720,3147,2410,3145,40),b(720,3352,2410,3352,40)])],
+ ["{lieu|Les Menêts. Maison 1, ménage 1.} {marius|1. Volle Marius, 35, Mézilhac, id., chef de m., poseur, Cie CFD.} {julie|2. id. Julie, 33, St Genest L., id., épouse.} {fils|3. id. Marius, 11, Gluiras, id., enfant.} {elise|4. id. Élise, 6, Dunières (Hte L.), id., id.} {fils|5. id. Henri, 4, id., id., id.}"],
+ mots=[['Poseur',"L'ouvrier qui pose et entretient les rails."],['Cie CFD',"La Compagnie des chemins de fer départementaux."]]+MR,apports=[['Lu',"Les cinq personnes, leurs âges et le métier de Marius."]])
+PP1,k2=montage('Plan-Le-Puy-1812.jpg',[(RV+'Cadastre-plan-1812-Saint-Fortunat-Le-Puy-3P2680-15.jpg',(8150,2700,8850,3190))])
+page('puy-1812','cadastre-le-puy-plan-1812',PP1,"Le Puy en 1812",[0,0,700,490],
+ "Un siècle avant l'arrivée des Volle, la maison est déjà là. Elle est dessinée en rose.",
+ [('nom','lieu','Le lieu',"Peu","C'est ainsi que le géomètre écrit « Le Puy ».",[R_(k2,8510,2900,8605,2965)]),
+  ('maison','parent','La maison',"15","",[Q(k2,8424,2911,8482,2915,8478,3018,8414,3004)]),
+  ('a14','temoin','À côté',"14","Une autre parcelle, avec un bâtiment accolé.",[R_(k2,8505,2945,8545,2982)]),
+  ('terres','epoux','Autour',"16 et 18, « T » et « L » ; 12, « V »","Des lettres disent l'usage du sol : sans doute T pour terre, L pour lande et V pour vigne.",[R_(k2,8315,2990,8410,3058),R_(k2,8315,2835,8365,2910),R_(k2,8685,2770,8790,2850)])],
+ ["{nom|Peu}. Parcelles {maison|15}, {a14|14}, {terres|12 V, 16 T, 18 L}, 17 L, 533, 532 V."],
+ lieu='Saint-Fortunat-sur-Eyrieux (Ardèche)',apports=[['Lu',"Le nom, les numéros et les lettres."],['Déduit',"Le sens des lettres."]],aide="Un morceau de la feuille. La feuille entière est dans « Actes ».")
+PP3,q0_,q1_=montage('Recensements-Le-Puy.jpg',[(RV+'Recensement-1931-Volle-Le-Puy-Saint-Fortunat-vue10.jpg',(400,1905,2510,2350)),(RV+'Recensement-1936-Volle-Le-Puy-Saint-Fortunat-vue17.jpg',(2620,2140,4730,2425))],[(0,785,2183,2510,2350)])
+page('puy-1931','recensement-le-puy-1931-1936',PP3,"Le Puy en 1931 et en 1936 : du père au fils",[0,0,2110,745],
+ "Marius est maintenant chez lui : le recensement le dit « propriétaire exploitant ». Cinq ans plus tard, c'est son fils Henri.",
+ [('puy','lieu','Le lieu',"Le Puy : maison 1, ménage 1","Une seule maison. On sait donc laquelle était la leur.",[R_(q0_,420,2085,520,2330),q0_(540,2145,735,2140,38),R_(q1_,2680,2220,2762,2422),q1_(2790,2320,2950,2316,35)]),
+  ('marius','parent','Marius en 1931',"Volle Marius, 55, né à Mézilhac, ch[ef] de mén[age], prop[riétaire] expl[oitant], patron","L'ancien poseur de rails a sa ferme.",[q0_(790,1965,2500,1968,35)]),
+  ('julie','epoux','Julie en 1931',"Volle-Aimé Julie, 52, épouse, néant","« Néant » : l'agent ne lui note pas de métier.",[q0_(790,2042,2500,2050,33)]),
+  ('henri','epoux','Henri',"1931 : Volle Henri, 24, enfant, ouv[rier] agricole. 1936 : Volle Henri, 28, chef de ménage, prop[riétaire] exp[loitant], patron","En cinq ans, le fils a pris la place du père.",[q0_(790,2140,2500,2145,33),q1_(3010,2192,4700,2205,32)]),
+  ('jeanne','temoin','Sa femme',"Volle Borie [?] Jeanne, 30, née à Saint-Fortunat, épouse","",[q1_(3010,2290,4700,2305,32)]),
+  ('mere','epoux','Julie en 1936',"Volle-Aimé Julie, 58, mère","Marius n'est plus dans la maison. Le recensement de 1946 dit Julie veuve : elle vit toujours au Puy.",[q1_(3010,2386,4700,2396,30)])],
+ ["1931. {puy|Le Puy. Maison 1, ménage 1.} {marius|1. Volle Marius, 55, Mézilhac, ch. de mén., prop. expl., patron.} {julie|2. Volle-Aimé Julie, 52, St Genest Lachamp, épouse, néant.} {henri|3. Volle Henri, 24, Dunières (H. L.), enfant, ouv. agricole, Volle.} Deux autres enfants, floutés.","1936. {puy|Le Puy. Maison 1, ménage 1.} {henri|1. Volle Henri, 28, Dunières (Hte Loire), chef de ménage, prop. exp., patron.} {jeanne|2. Volle Borie [?] Jeanne, 30, St Fortunat, épouse, néant.} {mere|3. Volle Aimé Julie, 58, St Genest Lachamp, mère, id.}"],
+ mots=MR,apports=[['Lu',"Les noms, les âges et les métiers."],['Pas trouvé',"L'acte d'achat de la ferme et le décès de Marius."]],aide="Seulement les lignes de la famille. Deux enfants sont floutés, car ils sont peut-être encore en vie.")
+PP2,k3=montage('Plan-Le-Puy-1952.jpg',[(RV+'Cadastre-plan-1952-Saint-Fortunat-Le-Puy-3P2680-39.jpg',(2400,2480,3200,3000))])
+page('puy-1952','cadastre-le-puy-plan-1952',PP2,"Le Puy en 1952",[0,0,800,520],
+ "La maison est au même endroit qu'en 1812. Six ans plus tôt, Henri et sa mère vivaient encore ici.",
+ [('nom','lieu','Le lieu',"Le Puy","",[R_(k3,2405,2895,2755,2958)]),
+  ('maison','parent','La maison',"564 et 565, les bâtiments hachurés","Ils sont serrés autour d'une petite cour.",[Q(k3,2882,2624,2952,2638,2968,2732,2864,2748)]),
+  ('vergers','epoux','Les cultures',"563 et 529, « Vg. »","Une abréviation du cadastre : vigne ou verger, on ne sait pas lequel.",[R_(k3,2838,2738,2935,2850),R_(k3,3000,2830,3075,2915)])],
+ ["{nom|Le Puy}. Bâtiments : {maison|564 et 565}. {vergers|563 et 529, Vg.} 562, Pz."],
+ lieu='Saint-Fortunat-sur-Eyrieux (Ardèche)',apports=[['Lu',"Le nom, les numéros et les bâtiments."],['Pas établi',"Le sens de « Vg. »."]],aide="Un morceau de la feuille. La feuille entière est dans « Actes ».")
