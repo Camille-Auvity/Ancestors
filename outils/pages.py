@@ -952,3 +952,26 @@ page('hardy-1931','recensement-1931-chateau-thierry-ernestine-andre-hardy',H31,"
   ('andre','parent','Le fils',"Hardy André, 1920, Château-Thierry, enfant","Il a 11 ans.",[R_(g0,322,1549,935,1582)])],
  ["{rue|Village St-Martin.} Maison {num|27}. Ménage 2483. {ernestine|7199. Hardy née Michel Ernestine, 1891, St Cyr, do, chef, ménagère.} {andre|7200. do André, 1920, Ch[âteau]-Thierry, do, enfant.}"],
  mots=MR,apports=[['Lu',"L'adresse et les deux personnes."]],aide="Les lignes des voisins sont floutées, car certains sont peut-être encore en vie.")
+HR=F+'hardy/maisons/registres/'
+H21=HR+'Recensement-1921-Hardi-Saulchery-Grande-Rue-vue5.jpg'
+S21,_,s1=montage('Recensement-1921-Hardy-Saulchery.jpg',[(H21,(310,330,2370,518)),(H21,(310,1125,2370,1750))])
+page('saulchery-1921','recensement-1921-saulchery',S21,"Le recensement de 1921 : la dernière maison d'Émile",[0,0,2060,827],
+ "Émile est redevenu vigneron, à son compte. C'est le dernier recensement où il est inscrit.",
+ [('maison','lieu','La maison',"73","L'agent n'écrit pas de rue. On la déduit de l'ordre des voisins.",[R_(s1,330,1265,510,1355)]),
+  ('emile','epoux','Émile',"Hardi Émile Ernest, 14 avril 1864, Blesmes, chef, vigneron, patron","« Patron » veut dire qu'il travaille à son compte. L'agent écrit « Hardi » avec un i.",[R_(s1,520,1140,2350,1222)]),
+  ('zelia','parent','Marie Zélia',"née Bourniche, Marie Zélia, 20 juillet 1873, Charly, épouse, sans profession","",[R_(s1,520,1226,2350,1318)]),
+  ('andre','parent','André Robert',"André Robert, 1 mai 1905, Saulchery, fils","Il a 15 ans.",[R_(s1,520,1322,2350,1416)]),
+  ('rene','parent','René Lucien',"René Lucien, 23 juillet 1909, Montmirail, fils","Il a 11 ans. La famille est donc passée par Montmirail, dans la Marne, vers 1909.",[R_(s1,520,1420,2350,1512)]),
+  ('baron','temoin','Les voisins',"Baron Albert Léopold, vigneron, patron","Leur maison aide à placer celle des Hardy sur le plan de 1887.",[R_(s1,520,1520,2350,1715)])],
+ ["Maison {maison|73}, ménage 73. {emile|187. Hardi Émile Ernest, 14 avril 1864, Blesmes, chef, vigneron, patron.} {zelia|188. do née Bourniche Marie Zélia, 20 juillet 1873, Charly, épouse, sans.} {andre|189. do André Robert, 1 mai 1905, Saulchery, fils, do.} {rene|190. do René Lucien, 23 juillet 1909, Montmirail, fils, do.}","Maison 74, ménage 74. {baron|191. Baron Albert Léopold, 1863, chef, vigneron, patron. 192. Née Bedel Louise Félicie, 1865, Saulchery, épouse, sans.}"],
+ mots=MR,apports=[['Lu',"Les quatre personnes, leur date de naissance et le métier d'Émile."],['Pas dit',"Le nom de la rue."]],aide="L'en-tête du tableau et les lignes de la famille sont mis bout à bout.")
+H31S=HR+'Recensement-1931-Hardi-Bourniche-Saulchery-rue-Haute-vue9.jpg'
+S31,r0,r1,r2=montage('Recensement-1931-Hardy-Saulchery.jpg',[(F+'hardy/maisons/source/Marge-1931-rue-Haute.jpg',(0,0,1200,240)),(H31S,(590,3085,2540,3310)),(H31S,(3015,955,4830,1185))],cache=[(1,860,3192,2520,3275),(2,3130,1075,4800,1185)])
+page('saulchery-1931','recensement-1931-saulchery',S31,"Le recensement de 1931 : Marie Zélia, nourrice",[0,0,1950,723],
+ "Dix ans plus tard, Marie Zélia est veuve. Elle garde des enfants chez elle.",
+ [('rue','lieu','La rue',"Le Pont, Rue Haute, n[umér]os pairs","Le Pont est le hameau où la famille vivait déjà en 1906.",[R_(r0,40,20,1160,225)]),
+  ('maison','lieu','La maison',"68","",[R_(r1,620,3200,700,3275)]),
+  ('zelia','parent','Marie Zélia',"Vve Hardi née Bourniche, Marie Zélia, 1873, Charly, chef, nourrice","Elle a cinq nourrissons chez elle, nés entre 1926 et 1930. Leurs noms ne sont pas montrés.",[R_(r1,860,3095,2250,3188)]),
+  ('rene','epoux','René',"Hardi René, 1909, Montmirail, chef, mécanicien","L'enfant de 1921 a grandi. Il vit avec sa femme dans la même maison que sa mère.",[R_(r2,3130,968,4820,1070)])],
+ ["{rue|Le Pont. Rue Haute, n[umér]os pairs.} Maison {maison|68}. Ménage 61. {zelia|449. Vve Hardi née Bourniche, Marie Zélia, 1873, Charly, do, chef, nourrice.} (…)","Ménage 62. {rene|455. Hardi René, 1909, Montmirail, do, chef, mécanicien.} (…)"],
+ mots=MR+[['Nourrice',"Une femme payée pour garder et nourrir chez elle les enfants des autres. Beaucoup venaient de Paris."]],apports=[['Lu',"La rue, la maison et les deux métiers."],['Pas dit',"Qui possède la maison."]],aide="Le nom de la rue est écrit de bas en haut dans la marge : il est tourné ici pour être lu. Les autres lignes sont floutées, car ces personnes sont peut-être encore en vie.")
