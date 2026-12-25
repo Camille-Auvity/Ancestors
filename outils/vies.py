@@ -325,8 +325,12 @@ Il entre à la Compagnie de l'Est. En 1912, il est lampiste : il s'occupe des la
 La famille suit ses postes. Ses filles naissent à Provins, à Aÿ, à Villiers-Saint-Georges. En 1921, il est employé de gare à Magenta, dans la Marne, et loge 27 rue de l'École-Maternelle. Il meurt à 88 ans.
 @maurice
 Maurice naît 27 rue de l'École-Maternelle, à Magenta, le 23 avril 1920. Son père est employé au chemin de fer, comme les deux témoins de l'acte.
-Il épouse Yvette Desjardins le 21 avril 1941, deux jours avant ses 21 ans. Le tribunal de Château-Thierry dissout le mariage le 23 mai 1946. Maurice se remarie en février 1948, à Chierry.
+Il épouse Yvette Desjardins le 21 avril 1941, deux jours avant ses 21 ans. Le tribunal de Château-Thierry dissout le mariage le 23 mai 1946. Le 23 février 1948, Maurice se remarie à Chierry avec Denise Germaine Rosalie Noël.
 Il meurt à Château-Thierry le 26 mai 2013, à 93 ans.
+@denisenoel
+Denise épouse Maurice Lepreux à Chierry, près de Château-Thierry, le 23 février 1948. Elle a 21 ans, lui 27. C'est la mention écrite en marge de l'acte de naissance de Maurice qui donne son nom complet.
+Le fichier des décès de l'Insee connaît une Denise Germaine Rosalie Noël, née à Château-Thierry le 17 juillet 1926 et morte dans la même ville le 21 avril 2009, à 82 ans. Les trois prénoms, le nom et la ville concordent : c'est très probablement elle. Son acte de naissance le confirmerait et donnerait ses parents.
+Maurice meurt quatre ans après elle, à Château-Thierry lui aussi.
 @lhermitte
 Angèle est la dernière d'une famille de domestiques et de manouvriers de l'Aisne. Son père a 47 ans à sa naissance, sa mère bientôt 43. Son frère Félix Émile est né vingt ans avant elle.
 Elle épouse Louis Lepreux en 1908 et le suit de gare en gare. Elle met au monde au moins six enfants. L'un d'eux, René Louis, est probablement mort tout petit, en 1910.

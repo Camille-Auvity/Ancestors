@@ -107,7 +107,7 @@ def rel(k):
         if fr:return ('Sœur' if f else 'Frère')+(' de Camille' if fr[0]=='cam' else f' {de(prenom(fr[0]))}, {rel(fr[0])[0].lower()+rel(fr[0])[1:]}')
     return None
 de=lambda n:('d’' if n[0] in 'AEIOUÉHY' else 'de ')+n
-M=[x for x in lig(ns['M']) if x[:3]!=['maurice','','1948-02-23'] and not {*x[:2]}&{*HORS}]      # sa seconde femme, peut-être vivante, n'est pas nommée
+M=[x for x in lig(ns['M']) if not {*x[:2]}&{*HORS}]
 CPL={}
 for r in M:
     for a,b in((r[0],r[1]),(r[1],r[0])):
@@ -131,7 +131,7 @@ def rel2(k):
     for q in(p['pere'],p['mere']):
         if q:return ('Fille' if F(k) else 'Fils')+f' {de(prenom(q))}'+(f' {nomf(q)}' if q not in VIV else '')
     return 'Famille Hardy, par alliance' if p['fam']=='Hardy' else 'Lien exact inconnu'
-rel2_=lambda k:{'robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','raymondav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
+rel2_=lambda k:{'denisenoel':'Seconde femme de Maurice, arrière-grand-père de Camille','robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','raymondav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
 nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1]).replace("Aujourd'Hui",'Aujourd’hui').replace("D'Allonville",'d’Allonville')
 def aff(k):
     if k in VIV:return prenom(k)
@@ -184,7 +184,7 @@ def famille(k,e):
         c=p[q]
         if c in P and c not in VIV and (not p['ne'] or P[c]['de'] and an(P[c]['de']) and an(p['ne']) and an(P[c]['de'])>=an(p['ne'])):met(P[c]['de'],f'{m}, {aff(c)}',P[c]['del_'],c)
     for b,r in CPL.get(k,[]):
-        if b and b not in VIV:met(P[b]['de'],f"Mort de {'sa femme' if P[b]['s']=='F' else 'son mari'}, {aff(b)}",P[b]['del_'],b)
+        if b and b not in VIV and not r[5].startswith('Dissous'):met(P[b]['de'],f"Mort de {'sa femme' if P[b]['s']=='F' else 'son mari'}, {aff(b)}",P[b]['del_'],b)
     vu=[];return [x for x in o if not(x in vu or vu.append(x))]
 JMA=lambda t:re.sub(r'(\d\d)/(\d\d)/(\d{4})',lambda m:date(f'{m[3]}-{m[2]}-{m[1]}'),t).replace('Dossier','dossier')
 ECARTS={}
@@ -328,7 +328,7 @@ for e in D['E']:
     if e[2] not in CP or (k,str(e[0])) in PRV:continue
     d=e[5] or ''
     if k=='auguste' and (e[0]==1935):continue
-    if k=='maurice' and 'Second mariage' in d:d='Second mariage'
+    if k=='maurice' and 'Second mariage' in d:d='Avec Denise Germaine Rosalie NOËL'
     if any(b in VIV and e[3]=='Mariage' for b,_ in CPL.get(k,[])):continue
     e=list(e);e[1]=clair(str(e[1])) if e[1] else 'Date inconnue';e[5]=clair(re.sub(r'\s*\((dit par|témoignage)[^)]*\)','',d));E.append(e)
 # Les Hardy, neuvième famille de la carte : leur lignée jusqu'à André, et les étapes que la carte du 24/12 n'a pas
@@ -360,6 +360,9 @@ for a,q,k,t,l,x in [
  (1954,'vers 1954','yvette','Souvenir de famille','Roubaix','Rue Galvani, vers 1954-1958. Aucun document ne le prouve'),
  *[(1958,'vers 1958',k,'Souvenir de famille','Cruas','Reprise des « Coopérateurs », un commerce d’alimentation') for k in('hardya','yvette')]]:
     E.append([a,q,P[k]['id'],t,LIEU[l],x]+([None,1] if t[0]=='S' else []))
+# Denise Noël, seconde femme de Maurice Lepreux (demande de Camille, 25/12/2026)
+_i=P['denisenoel']['id'];_s=S['denisenoel'];CP[_i]=dict(n='Denise Germaine Rosalie NOËL',s=0,c='Maman',b='Lepreux',ro=_s['r'],ne=_s['vie'][0],de=_s['vie'][2],st='Probable',pq=_s['pq'],m='',k=SL['denisenoel'])
+E+=[[1926,'17 juillet 1926',_i,'Naissance',LIEU['Château-Thierry'],''],[1948,'23 février 1948',_i,'Mariage',LIEU['Chierry'],'Avec Maurice Marcel LEPREUX'],[2009,'21 avril 2009',_i,'Décès',LIEU['Château-Thierry'],'']]
 E.sort(key=lambda e:e[0] or 9999)
 D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL]]
 use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}
