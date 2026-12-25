@@ -2,7 +2,8 @@
 import {P,SOSA as TOUS,HA,esc,ico,annees,coul,enfants,fratrie,STATUT,fiche,accueilVolet} from './app.js';
 import {faits,vivants} from './faits.js';
 const NF=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins'];
-const gen=n=>31-Math.clz32(n),usage=p=>p.v?['',p.n]:[p.n.split(' ').length>1?nomDe(p):'',p.c];
+const gen=n=>31-Math.clz32(n);
+export const usage=p=>p.v?['',p.n]:[p.n.split(' ').length>1?nomDe(p):'',p.c];
 const nomDe=q=>{const p={...q,n:q.n.replace(/ \(.*\)$/,'')};return p.n.startsWith(p.c)?p.n.slice(p.c.length).trim().split(' ').pop():p.n.split(' ').pop()};
 const ton=n=>{const g=gen(n);if(g===0)return'#fff';if(g<3){const a=n<<(3-g),f=NF.slice(a-8,a-8+(1<<(3-g)));return`color-mix(in oklab,var(--${f[0]}) 42%,color-mix(in oklab,var(--${f[f.length-1]}) 38%,#fff))`.replace('42%',g===1?'30%':'34%')}
  const f=NF[(n>>(g-3))-8];return`color-mix(in srgb,var(--${f}) ${Math.max(20,52-(g-3)*7+(n&1?0:5))}%,#fff)`};
@@ -31,7 +32,12 @@ export function eventail({gens,petit,nu,entier,hardy,part:sien,couleur}){
  const coeur=nu?`<circle r="${R[0]}" fill="var(--parent)"/>`:`<a href="#arbre${entier?'-tout':''}-${SOSA[1]}"${entier?` data-id="${SOSA[1]}" data-s="1"`:''} aria-label="${P[SOSA[1]].c}, le point de départ"><circle r="${R[0]-3}" fill="var(--parent)"/><text class="gros" y="${entier?12:-R[0]*.3}" text-anchor="middle" font-size="${Math.min(entier?50:petit?34:29,R[0]*3.7/P[SOSA[1]].c.length)}">${P[SOSA[1]].c}</text></a>`;
  return`<svg class="eventail" viewBox="${-Z-4} ${-Z-4} ${2*Z+8} ${entier?2*Z+8:Z+6}"${nu?' preserveAspectRatio="xMidYMax slice" aria-hidden="true"':' role="group" aria-label="Arbre en éventail"'}><defs>${t.join('')}</defs><clipPath id="demi${hardy?2:petit?1:0}"><rect x="${-Z-4}" y="${-Z-4}" width="${2*Z+8}" height="${Z+4}"/></clipPath>${o.join('')}${entier?coeur:`<g clip-path="url(#demi${hardy?2:petit?1:0})">${coeur}</g>`}</svg>`}
 
-const tete=(quoi)=>`<div class="arbre-tete"><h1>L’arbre</h1><div class="choix"><a href="#arbre-cam"${quoi?'':' aria-current="page"'}>De proche en proche</a><a href="#accueil"${quoi?' aria-current="page"':''}>L’arbre entier</a></div></div>`;
+// Les trois façons de regarder l'arbre
+export const vues=ici=>`<nav class="choix vues" aria-label="Façons de voir l’arbre">${[['accueil','En cercle'],['arbre-entier','Arbre entier'],['arbre-cam','De proche en proche']].map(([h,t])=>`<a href="#${h}"${ici===h.replace('arbre-','')?' aria-current="page"':''}>${t}</a>`).join('')}</nav>`;
+const tete=()=>`<div class="arbre-tete"><h1>L’arbre</h1>${vues('cam')}</div>`;
+// La fiche s'ouvre en bas : onglets et bouton pour l'agrandir
+export const brancheVolet=(vo,racine)=>vo.addEventListener('click',e=>{const g=e.target.closest('[data-grand]');if(g){const h=racine.classList.toggle('haute');g.setAttribute('aria-pressed',h);g.lastChild.textContent=h?'Réduire':'Agrandir';return}
+ const t=e.target.closest('[data-onglet]');if(!t)return;vo.querySelectorAll('[data-onglet]').forEach(q=>q.setAttribute('aria-selected',q===t));vo.querySelectorAll('[data-pan]').forEach(q=>q.hidden=q.dataset.pan!==t.dataset.onglet)});
 let vus=new Set();
 const carte=(id,cl='')=>{const p=P[id],nom=vus.has(id)?'none':'p-'+id;vus.add(id);return`<a class="p ${cl}" data-id="${id}" data-st="${p.st}" style="${coul(p)};view-transition-name:${nom}" href="#arbre-${id}"><b>${esc(p.n)}</b><small>${esc(annees(p)||p.r)}</small>${cl&&(p.pe||p.me)?ico('haut').replace('ico','ico plus'):''}${p.st==='prouve'||p.v?'':`<span class="doute">${STATUT[p.st]}</span>`}</a>`};
 
@@ -61,17 +67,17 @@ function traits(s,p){const svg=s.querySelector('svg'),B=s.getBoundingClientRect(
  svg.innerHTML=o.join('')}
 
 
-// L'arbre entier, vivant : on zoome, on allume un fait ou une année, on ouvre une fiche à côté.
+// L'arbre entier, vivant : on zoome, on allume un fait ou une année, on ouvre une fiche en bas.
 let ouvert=0;
 const doux=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 export function arbreVivant(x0){
  const FAITS=faits(),g=Math.max(...Object.keys(TOUS).map(n=>gen(+n)));
- const h=`<div class="vivant"><header class="v-titre"><h1>Les murmures du passé</h1><p class="sous">L’histoire des familles Auvity et Velay</p><p class="compte"></p></header>
+ const h=`<div class="vivant"><header class="v-titre"><h1>Les murmures du passé</h1><p class="sous">L’histoire des familles Auvity et Velay</p><p class="compte"></p>${vues('accueil')}</header>
  <div class="tout">${eventail({gens:g,entier:1})}<div class="zoom"><button data-z="1.6" aria-label="Agrandir">+</button><output aria-label="Zoom">100 %</output><button data-z=".625" aria-label="Réduire">−</button><button data-z="0" aria-label="Voir tout l’arbre">${ico('tout')}</button><button data-plein aria-label="Plein écran">${ico('plein')}</button></div><div id="bulle" hidden></div></div>
- <div class="v-barre"><div class="v-chips" role="group" aria-label="Allumer dans l’arbre">${FAITS.map(f=>`<a class="chip" data-f="${f.id}" href="#arbre-fait-${f.id}">${f.nom} <b>${f.ids.length}</b></a>`).join('')}</div></div>
- <label class="v-an"><span>En vie en <output>1850</output></span><input type="range" min="1650" max="2000" value="1850" aria-label="Allumer les ancêtres en vie cette année-là"></label>
- <section class="volet" aria-live="polite"></section></div>`;
- const vue={t:'',plein:1,h};
+ <div class="v-barre"><div class="v-chips" role="group" aria-label="Allumer dans l’arbre">${FAITS.map(f=>`<a class="chip" data-f="${f.id}" href="#arbre-fait-${f.id}">${f.nom} <b>${f.ids.length}</b></a>`).join('')}</div>
+ <label class="v-an"><span>En vie en <output>1850</output></span><input type="range" min="1650" max="2000" value="1850" aria-label="Allumer les ancêtres en vie cette année-là"></label></div>
+ <section class="volet" aria-live="polite"></section><div class="v-cote">${accueilVolet()}</div></div>`;
+ const vue={t:'',plein:1,h,prend:(r,x)=>!r||r==='arbre'&&/^(tout|fait-|en-\d)/.test(x)};
  vue.apres=r=>{
   const racine=r.querySelector('.vivant'),b=r.querySelector('.tout'),s=b.querySelector('svg'),bu=b.querySelector('#bulle'),vo=r.querySelector('.volet'),T=s.viewBox.baseVal.width,pct=b.querySelector('output'),cel=[...s.querySelectorAll('a[data-id]')],an=r.querySelector('.v-an input'),anT=r.querySelector('.v-an output');
   const tx=[...s.querySelectorAll('text')].map(e=>({e,f:+e.getAttribute('font-size')||+e.parentNode.getAttribute('font-size'),an:e.classList.contains('an'),v:1}));
@@ -91,12 +97,12 @@ export function arbreVivant(x0){
    if(id){const v=[];for(let n=centres[id].n;n>=1;n>>=1)v.push(TOUS[n]);allume(v,'voie');vo.innerHTML=fiche(id)}
    else if(f){allume(f.ids);vo.innerHTML=voletFait(f.titre,f.texte,f.ids,f.lien)}
    else if(y){annee(y);an.value=y}
-   else{allume(null);vo.innerHTML=accueilVolet()}
+   else{allume(null);vo.innerHTML=''}
    vo.scrollTop=0;if(tel()&&x!=='')scrollTo(0,0);
-   W=b.clientWidth;H=b.clientHeight;id?vers(id):!repos||k!==base()?tout():pose();
+   W=b.clientWidth;H=b.clientHeight;k0=base();id?vers(id):!repos||k!==k0?tout():pose();
    return id?P[id].n:f?f.titre:y?'En vie en '+y:''};
   const annee=y=>{anT.textContent=y;const l=vivants(y);allume(l);racine.dataset.mode='an';r.querySelector('.v-an').classList.add('actif');r.querySelectorAll('.chip.actif').forEach(a=>{a.classList.remove('actif');a.href='#arbre-fait-'+a.dataset.f});vo.innerHTML=voletFait(l.length?`${l.length>1?l.length+' ancêtres':'Un ancêtre'} en vie en ${y}`:`En ${y}, personne de connu`,l.length?'On ne compte que ceux dont on connaît la naissance et la mort. Il y en avait donc d’autres.':'Aucun ancêtre dont on connaisse à la fois la naissance et la mort ne vivait cette année-là.',l,'',y)};
-  an.oninput=()=>{annee(+an.value);if(!repos)tout(300)};an.onchange=()=>history.replaceState(null,'','#arbre-en-'+an.value);
+  an.oninput=()=>{const o=racine.dataset.mode;annee(+an.value);if(o!=='an'||!repos){W=b.clientWidth;H=b.clientHeight;tout(300)}};an.onchange=()=>history.replaceState(null,'','#arbre-en-'+an.value);
   vue.maj=maj;vue.la=()=>b.isConnected;
   b.querySelector('.zoom').onclick=e=>{const q=e.target.closest('button');if(!q)return;if('plein'in q.dataset)return document.fullscreenElement?document.exitFullscreen():racine.requestFullscreen?.();const z=+q.dataset.z;z?zoom(z,W/2,H/2,1):tout()};
   if(!racine.requestFullscreen)b.querySelector('[data-plein]').hidden=true;
@@ -111,11 +117,11 @@ export function arbreVivant(x0){
   addEventListener('keydown',e=>{if(!b.isConnected)return fin.abort();if(e.target.matches('input,textarea')||document.querySelector('dialog[open]'))return;if(e.key==='Escape'&&racine.dataset.mode&&!document.fullscreenElement)location.hash='accueil';if(e.key==='+'||e.key==='=')zoom(1.6,W/2,H/2,1);if(e.key==='-')zoom(.625,W/2,H/2,1);if(e.key==='0')tout()},opt);
   new ResizeObserver(()=>{if(!b.isConnected||W===b.clientWidth&&H===b.clientHeight)return;W=b.clientWidth;H=b.clientHeight;const r0=repos;k0=base();r0?tout(1):pose()}).observe(b);
   r.querySelector('.compte').innerHTML=`<b data-n="${cel.length-1}">${cel.length-1}</b> ancêtres, <b data-n="${g}">${g}</b> générations avant Camille, depuis <b>1625</b> environ`;
-  vo.addEventListener('click',e=>{const t=e.target.closest('[data-onglet]');if(!t)return;vo.querySelectorAll('[data-onglet]').forEach(q=>q.setAttribute('aria-selected',q===t));vo.querySelectorAll('[data-pan]').forEach(q=>q.hidden=q.dataset.pan!==t.dataset.onglet)});
+  brancheVolet(vo,racine);
   k0=base();cx=B.x+B.width/2;cy=B.y+B.height/2;k=k0;
   // Première visite : on part de Camille, puis l'arbre se découvre en entier
   if(!ouvert&&!x0&&!doux()){cx=cy=0;k=k0*3.2;pose();s.classList.add('pousse');setTimeout(()=>{if(b.isConnected&&!racine.dataset.mode&&repos)tout(1900)},700);setTimeout(()=>s.classList.remove('pousse'),2600)}else pose();
-  ouvert=1;const init=x0||'';if(init||!s.classList.contains('pousse'))maj(init);else{vo.innerHTML=accueilVolet()}
+  ouvert=1;const init=x0||'';if(init||!s.classList.contains('pousse'))maj(init);
   vue.titre=init?1:0};
  return vue}
-const voletFait=(t,x,ids,lien,y)=>`<div class="v-fait"><a class="v-ferme" href="#accueil">${ico('ferme')}Tout rallumer</a><h2>${esc(t)}</h2><p>${esc(x)}</p>${lien?`<p><a class="b" href="#histoire-${lien[0]}">${esc(lien[1])}</a></p>`:''}<ol class="v-noms">${ids.map(i=>P[i]).sort((a,b)=>(b.a||b.z||0)-(a.a||a.z||0)).map(p=>`<li><a style="${coul(p)}" href="#arbre-tout-${p.id}"><b>${esc(p.n)}</b><small>${esc([annees(p),y?(y-p.a>0?`${y-p.a} ans environ`:'')||'naît cette année-là':p.m].filter(Boolean).join(', '))}</small></a></li>`).join('')}</ol></div>`;
+const voletFait=(t,x,ids,lien,y)=>`<div class="v-fait"><div class="v-dit"><a class="v-ferme" href="#accueil">${ico('ferme')}Tout rallumer</a><h2>${esc(t)}</h2><p>${esc(x)}</p>${lien?`<p><a class="b" href="#histoire-${lien[0]}">${esc(lien[1])}</a></p>`:''}</div><ol class="v-noms">${ids.map(i=>P[i]).sort((a,b)=>(b.a||b.z||0)-(a.a||a.z||0)).map(p=>`<li><a style="${coul(p)}" href="#arbre-tout-${p.id}"><b>${esc(p.n)}</b><small>${esc([annees(p),y?(y-p.a>0?`${y-p.a} an${y-p.a>1?"s":""} environ`:'')||'naît cette année-là':p.m].filter(Boolean).join(', '))}</small></a></li>`).join('')}</ol></div>`;
