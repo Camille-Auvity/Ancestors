@@ -297,6 +297,7 @@ for h in HISTOIRES:
     im=h['img']
     if im[0]=='@':
         a=json.load(open(f'{SRC}actes/{im[1:]}.json'));x0,y0,x1,y1=a['cadre'];tire(f'{SRC}{a["image"]}',f'{SRC}images/photos/acte-{im[1:]}-m.jpg',900,78,(x0,y0,x1,y1),1.5);im='acte-'+im[1:]
+    if im[0]=='%':tire(f'{SRC}documents/{im[1:]}-v.jpg',f'{SRC}images/photos/doc-{im[1:]}-m.jpg',900,78,None,1.5);im='doc-'+im[1:]
     for t,v in h['corps']:assert t in('t','h') or (t=='v' and v=='antoine') or (t=='d' and v in DOC) or (t=='f' and any(x[0]==v for x in FEUILLES)) or (t=='a' and v in ACTES) or (t=='i' and any(x[0]==v for x in PHOTOS)),(h['id'],v)
     hi.append(dict(h,img=im,qui=[SL[k] for k in h['qui'].split()]))
 # --- fonds de carte légers (France) et carte complète filtrée

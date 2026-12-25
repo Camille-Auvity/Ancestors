@@ -1356,3 +1356,47 @@ page('colombier-plan','cadastre-rue-colombier-plan',F+'telle/maisons/registres/P
   ('aumale','temoin','Un indice de date',"Rue d'Aumale","Le duc d'Aumale est un fils du roi Louis-Philippe. Le plan daterait donc de son règne, entre 1830 et 1848 : le temps où Philomène est née.",[[6600,1928,6835,1965]])],
  ["{rue|Rue du Colombé.} {aumale|Rue d'Aumale.} {place|Place de Foy.} Maisons {coin|2370, 2371}, 2372…"],
  mots=[['Supplément',"Une feuille ajoutée au plan quand la ville a grandi et que de nouvelles rues sont nées."]],apports=[LU("Les noms des rues et de la place."),['Très probable',"Que « Colombé » soit le Colombier des actes."],['Pas connu',"Le numéro de la maison."]],aide="Les parties hachurées sont les bâtiments.")
+
+# ---------- Les maçons : trois fiches militaires
+MT=F+'metiers/Registre-Matricule-';CS='Archives départementales de la Creuse, registre matricule, ';h=lambda y,x0,x1,d=17:(x0,y-d,x1,y+d)
+page('pierre62-condamne','registre-matricule-pierre-rapinat-1862',MT+'Pierre-Rapinat-1862(fils-Silvestre)-1R394-vue146.jpg',"La fiche militaire de Pierre : deux condamnations",[240,1610,1110,2360],
+ "L'armée suit chaque homme pendant vingt-cinq ans. Elle note ses périodes d'exercices, et aussi ses ennuis avec la justice.",
+ [('nice','parent','Première condamnation',"Condamné le 22 mai 1891 par le tribunal correctionnel de Nice à la peine de 8 jours de prison pour vol","Il a 28 ans. Il habite Nice depuis le 1er mars, au quartier Saint-Isidore.",[h(1720,335,1090),h(1754,322,955)]),
+  ('absent','temoin',"Il ne vient pas","N'a pas répondu à la convocation pour sa 2e période d'exercices de réserviste","Tous les réservistes devaient revenir quelques semaines à la caserne.",[h(1860,322,1085),h(1896,322,1090)]),
+  ('insoumis','parent','Insoumis',"Déclaré insoumis le 3 novembre 1893","L'armée ne sait plus où il est, ou il refuse de venir. La fiche ne dit pas lequel des deux.",[h(1963,350,980)]),
+  ('nimes','parent','Seconde condamnation',"Condamné le 21 avril 1904 par la cour d'appel de Nîmes à cinq mois de prison pour vol, outrages et violences à main armée envers la gendarmerie","Il a 41 ans. La fiche ne raconte pas la scène : il faudrait lire l'arrêt.",[h(2078,328,1096),h(2116,322,1090),h(2154,322,1080),h(2188,318,692)]),
+  ('mort','lieu','Sa mort',"Décédé à Alais (Gard) le 18 juin 1908","Alais est l'ancienne façon d'écrire Alès. Il a 45 ans.",[h(2186,696,1092,22),h(2224,318,612,20)]),
+  ('libere','temoin','Libéré après sa mort',"Libéré du service militaire le 1er octobre 1908","Le tampon a été mis trois mois et demi après son décès.",[h(2332,362,1048)])],
+ ["A accompli une période d'exercices dans le 78e d'infanterie du 7 au 31 octobre 1889. {nice|Condamné le 22 mai 1891 par le tribunal correctionnel de Nice à la peine de 8 jours de prison pour vol}. A accompli une période d'exercices dans le 78e régiment d'infanterie du… [la date n'est pas remplie]",
+  "{absent|N'a pas répondu à la convocation pour sa 2e période d'exercices de réserviste} (première fois, art. 75 de la loi du 15 juillet 1889). {insoumis|Déclaré insoumis le 3 novembre 1893}. Passé dans l'armée territoriale le 1er novembre 1896.",
+  "{nimes|Condamné le 21 avril 1904 par arrêt contradictoire de la cour d'appel de Nîmes à cinq mois de prison pour vol, outrages et violences à main armée envers la gendarmerie}. {mort|Décédé à Alais (Gard) le 18 juin 1908}.",
+  "Passé dans la réserve de l'armée territoriale le 1er octobre 1902. {libere|Libéré du service militaire le 1er octobre 1908}."],
+ date='1889-1908',lieu='Guéret (Creuse)',cote=CS+'1 R 394, matricule 639',
+ mots=[['Insoumis',"Homme qui ne se présente pas quand l'armée le convoque."],['Arrêt contradictoire',"Décision rendue en présence de l'accusé, qui a pu se défendre."],['Armée territoriale',"L'armée des hommes plus âgés, après la réserve."]],
+ apports=[['Lu',"Les deux condamnations, avec le tribunal, la date, la peine et le motif."],['À lire',"Le jugement de Nice et l'arrêt de Nîmes. Eux seuls peuvent dire ce qui s'est passé."]])
+page('pierre62-adresses','registre-matricule-pierre-rapinat-1862',MT+'Pierre-Rapinat-1862(fils-Silvestre)-1R394-vue146.jpg',"Où Pierre travaillait",[1205,1395,1770,1760],
+ "Un homme encore soldat de réserve devait dire à la gendarmerie où il habitait. Cinq adresses en six ans, de la Loire à la Méditerranée.",
+ [('thore','lieu','1886',"Thoré, région de Blois","Le 22 avril : le printemps, quand partent les maçons.",[h(1560,1210,1755,20)]),
+  ('loiret','lieu','1889',"Poilly, région de Montargis, puis La Madeleine, région de Fontainebleau","Deux chantiers la même année, en mai et en juillet.",[h(1598,1210,1755),h(1634,1210,1755)]),
+  ('nice','lieu','1891',"Nice, quartier Saint-Isidore","À près de 700 kilomètres du Batteix.",[h(1669,1210,1755)]),
+  ('firminy','lieu','1892',"Firminy, rue de la Paix","Une ville de mines et d'usines, près de Saint-Étienne. C'est sa dernière adresse connue de l'armée.",[(1210,1686,1755,1742)])],
+ ["Localités successives habitées. {thore|22 avril 1886, Thoré, Blois}. {loiret|6 mai 1889, Poilly, Montargis. 15 juillet 1889, La Madeleine, Fontainebleau}. {nice|1er mars 1891, Nice, « Saint-Isidore », Antibes}. {firminy|16 août 1892, Firminy, rue de la Paix, 3 [numéro peu lisible], Montbrison}."],
+ date='1886-1892',lieu='Guéret (Creuse)',cote=CS+'1 R 394, matricule 639',mots=[['Subdivision de région',"Le bureau militaire dont dépend la commune, dans la troisième colonne."]],
+ apports=[['Lu',"Les dates et les communes."],['Supposé',"Qu'il y soit allé pour des chantiers. Il est maçon, mais la fiche ne dit pas pourquoi il déménage."]])
+page('jean58-tunisie','registre-matricule-jean-rapinat-1858',MT+'Jean-Rapinat-1858(fils-Silvestre)-1R374-vue376.jpg',"La fiche militaire de Jean : la Tunisie",[280,1100,1245,1400],
+ "Jean est le frère de Pierre et de l'ancêtre, qui s'appelle Jean lui aussi. Il part soldat pour quatre ans.",
+ [('depart','lieu','Le départ',"Parti de Guéret le 7 novembre 1879","Il a 21 ans.",[h(1192,360,795)]),
+  ('casse','parent','Trois mois soldat de première classe',"Soldat de 1re classe le 21 mai 1881, soldat de 2e classe le 18 août 1881 ayant été cassé ledit jour","Cassé : il perd son grade par punition. La fiche ne donne pas la raison.",[h(1227,365,1230),h(1262,365,500)]),
+  ('tunisie','lieu','La Tunisie',"En Tunisie, du 17 octobre 1881 au 4 juin 1883","La France vient d'occuper le pays. Il y reste près de vingt mois.",[h(1300,553,1190)]),
+  ('refuse','parent','Pas de certificat',"Certificat de bonne conduite refusé","Presque tous les soldats le recevaient en partant.",[h(1335,365,722)])],
+ ["{depart|Parti de Guéret le 7 novembre 1879}. Arrivé au corps le 8 dudit. {casse|Soldat de 1re classe le 21 mai 1881, soldat de 2e classe le 18 août 1881 ayant été cassé ledit jour}. Envoyé en congé le 24 septembre 1883 en attendant son passage dans la réserve de l'armée active.",
+  "Campagnes : {tunisie|en Tunisie, du 17 octobre 1881 au 4 juin 1883}. {refuse|Certificat de bonne conduite refusé}. Passé dans la réserve de l'armée active le 1er juillet 1884."],
+ date='1879-1884',lieu='Guéret (Creuse)',cote=CS+'1 R 374, matricule 367',apports=[['Lu',"Les dates, la Tunisie, la punition et le refus du certificat."]])
+page('danton-vincennes','registre-matricule-jean-gabriel-danton-1874',MT+'Jean-Gabriel-Danton-1874(mari-Celine-Rapinat)-matricule619.jpg',"Danton s'installe à Vincennes",[1255,1485,1945,1965],
+ "Jean Gabriel Danton est maçon, né à Clugnat. En 1901, il épouse Céline Rapinat, la sœur d'Yvonne.",
+ [('rue7','lieu','Juin 1898',"Vincennes, rue de Paris, n° 7","",[(1265,1640,1800,1716)]),
+  ('rue74','lieu','28 juin 1898',"Vincennes, rue de Paris, 74","Il change d'adresse dans la même rue, le même mois.",[(1265,1716,1800,1788)]),
+  ('retour','lieu','1903',"Vincennes, 74 rue de Paris","Il est marié depuis deux ans, et revient à la même adresse.",[(1265,1828,1800,1886)]),
+  ('clugnat','parent','La guerre',"Clugnat, village de Pradelette, 9 septembre 1914","Un mois après la mobilisation, il est rentré au pays. L'artillerie l'appelle en novembre, à 40 ans.",[(1265,1894,1800,1955)])],
+ ["Localités successives habitées. {rue7|Juin 1898, Vincennes, rue de Paris, n° 7}. {rue74|28 juin 1898, Vincennes, rue de Paris, 74}. Mai 1900, [commune peu lisible], Chalon-sur-Saône. {retour|10 mai 1903, Vincennes, 74, rue de Paris}. {clugnat|9 septembre 1914, Clugnat, village Pradelette}."],
+ date='1898-1914',lieu='Guéret (Creuse)',cote=CS+'classe 1894, matricule 619',apports=[['Lu',"Les adresses et les dates."],['Recoupé',"Félix et Jean Rapinat, ses beaux-frères, habitent Vincennes et Saint-Mandé à partir de 1912."]])

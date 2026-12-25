@@ -515,6 +515,15 @@ Henri naît à Dunières, en Haute-Loire, et grandit à Saint-Fortunat-sur-Eyrie
 Marcel naît à Saint-Fortunat-sur-Eyrieux. Il est très probablement mort à Avignon le 28 avril 1973, à 61 ans : le fichier des décès donne le même nom, la même commune et la même année de naissance.
 @reneel
 Renée naît à Provins. Elle est très probablement morte à Château-Thierry le 30 septembre 1998, à 86 ans : le fichier des décès donne le même nom et le même lieu de naissance.
+@pierrer63
+Pierre est le plus jeune fils de Silvestre. L'armée le dispense de service, parce qu'il a un frère soldat. Il est maçon, comme son père et ses deux frères.
+Il déclare cinq adresses en six ans : Thoré, Poilly, La Madeleine, Nice, puis Firminy.
+Sa fiche militaire note deux condamnations. Le 22 mai 1891, à Nice, huit jours de prison pour vol. Le 21 avril 1904, à la cour d'appel de Nîmes, cinq mois de prison pour vol, outrages et violences à main armée envers la gendarmerie. Entre les deux, il est déclaré insoumis, en 1893.
+Il meurt à Alès, dans le Gard, à 45 ans.
+@jeanr58
+Ce Jean porte le même prénom que son frère aîné, l'ancêtre de Camille. Il est maçon lui aussi.
+Il part soldat en novembre 1879. Il est en Tunisie du 17 octobre 1881 au 4 juin 1883. Il avait gagné le rang de soldat de première classe, et l'a perdu trois mois après par punition. L'armée lui refuse le certificat de bonne conduite.
+En 1884, il habite Fresne, dans la région de Reims, puis Menetou-Salon, dans le Cher, en juin 1885. Il rentre au pays en août.
 '''
 def vies(P):
     o={};k=None
