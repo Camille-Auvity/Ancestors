@@ -342,12 +342,14 @@ Il s'installe ensuite à Levallois-Perret en 1894, puis à Paris, rue de Berri, 
 @hvaime
 Henri Victor est cultivateur, comme son père. Il fait trois ans de service à cheval, de 1902 à 1905.
 Il est aux armées du 7 août 1914 à l'armistice, dans le train des équipages, qui transporte les vivres, les munitions et les blessés. Le 2 septembre 1918, il est gazé et passe une semaine à l'hôpital. En février 1919, il rentre à Combe de Mars.
+Après la guerre, il dit souffrir encore du gaz. L'armée lui refuse deux fois une pension, en 1920 et en 1921, puis en propose une de 10 % en 1928 et en 1930, pour ses yeux. Il reçoit son certificat de combattant en 1929.
 @augusted
 Auguste est le fils de Gilbert Dagois, le cadet. Il est cultivateur à Préveranges et mesure 1,60 mètre. Comme soutien de famille, il ne fait que dix mois de service.
 Il est aux armées dès le 4 août 1914. À partir d'octobre 1915, il transporte les munitions de l'artillerie. Il rentre à Préveranges en février 1919 et reçoit deux médailles. En 1923, il a deux enfants.
 @augustepo
 Pierre Auguste est l'aîné de sept enfants. Il quitte Agnielles pour la Provence : Salon, Pierrevert, Manosque, Lurs.
 Il a 44 ans quand la guerre commence. Il garde des voies ferrées à Montélimar, puis travaille à la poudrerie de Saint-Chamas. En 1917, on le renvoie à sa ferme, puis on le rappelle au 141e d'infanterie. Il rentre pour de bon en novembre 1918, à 48 ans.
+En septembre 1920, la commission de réforme de Marseille le propose pour une pension temporaire de 20 %, pour des troubles de la digestion.
 @pierrepo
 Pierre est l'aîné de Jean Auguste. Il est cultivateur à Agnielles et ne sait ni lire ni écrire. À 20 ans, l'armée le juge trop faible. Veuf en 1866, il est remarié avant 1872.
 @gilbertd40
