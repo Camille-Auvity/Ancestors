@@ -349,6 +349,7 @@ for a,q,k,t,l,x in [
  (1919,'1919-1920','henrih','Résidence','Château-Thierry','12, rue de Fère'),(1920,'1920','michiel','Résidence','Château-Thierry','12, rue de Fère, à la naissance d’André'),
  (1921,'1921','emileh','Résidence','Saulchery','Dans la Grande Rue, vigneron'),(1921,'1921','bourniche','Résidence','Saulchery','Dans la Grande Rue, avec son mari'),(1921,'1921','renelh','Résidence','Saulchery','Dans la Grande Rue, chez ses parents'),
  (1931,'1931','bourniche','Résidence','Saulchery','Au Pont, rue Haute, veuve, nourrice'),(1931,'1931','renelh','Résidence','Saulchery','Au Pont, rue Haute, mécanicien, chez sa mère'),
+ (0,'Date inconnue','hardya','Souvenir de famille','Château-Thierry','Coiffeur, époque inconnue. Aucun document ne le prouve'),
  (1954,'vers 1954','hardya','Souvenir de famille','Roubaix','Rue Galvani, vers 1954-1958. Aucun document ne le prouve')]:
     E.append([a,q,P[k]['id'],t,LIEU[l],x]+([None,1] if t[0]=='S' else []))
 E.sort(key=lambda e:e[0] or 9999)

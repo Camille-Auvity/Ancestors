@@ -388,7 +388,7 @@ Il fait dix campagnes : les côtes de l'Océan, l'Allemagne, la Prusse, la Polog
 Il meurt le 3 décembre 1866, à 87 ans. Le lieu n'est pas écrit.
 @hardya
 André est le second mari d'Yvette. Il a 9 ans quand son père meurt. Il devient pupille de la Nation en 1933, ce qui aide les enfants touchés par la guerre.
-Fils unique, il grandit au 27, Village Saint-Martin, à Château-Thierry. Marcelle Desjardins, la sœur d'Yvette, habitait la même rue.
+Fils unique, il grandit au 27, Village Saint-Martin, à Château-Thierry. Marcelle Desjardins, la sœur d'Yvette, habitait la même rue. D’après la famille, André a été coiffeur à Château-Thierry. On ne sait pas à quelle époque, et aucun document ne le dit encore.
 En 1940, il est soldat de 2e classe. Il est fait prisonnier par les Allemands : son nom est dans la liste officielle du 20 août 1940, avec sa date et son lieu de naissance. D'après la famille, il serait resté cinq ans en Allemagne. On ne sait pas encore dans quel camp.
 Il épouse Yvette en 1947, à Saint-Étienne, et meurt à Valence, à 67 ans.
 @henrih
