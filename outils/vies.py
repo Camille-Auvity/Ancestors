@@ -67,7 +67,7 @@ Il rentre le 23 janvier 1919, après plus de quatre ans de captivité, et s'inst
 @ferdinand
 Ferdinand est rappelé le 3 août 1914. Le 2 septembre, l'armée le renvoie chez lui pour une bronchite chronique. Elle le réexamine en 1915 et confirme sa décision. Des six frères, c'est le seul qui n'ait pas fait la guerre au front.
 @jules95
-Jules est maçon. Il entre à l'armée en décembre 1914, à 19 ans, passe au 416e régiment d'infanterie, puis au 4e génie comme maître ouvrier.
+Jules est cultivateur chez son père. Il entre à l'armée en décembre 1914, à 19 ans, passe au 416e régiment d'infanterie, puis au 4e génie comme maître ouvrier.
 Le 5 mars 1917, à Nanteuil, une balle lui traverse la poitrine. Il survit. Un mois après, il est cité à l'ordre du régiment. L'armée lui verse une pension de 25 %.
 En 1940, on le rappelle, mais pour travailler : il est affecté à une usine d'avions, à Suresnes.
 @paula

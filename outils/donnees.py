@@ -351,7 +351,12 @@ def verifier():
                     mal.append((k,f,x,c))
     for x in INTERDITS:
         for f,s in t.items():
-            if x in s:mal.append(('texte',f,x,s[max(0,s.index(x)-60):s.index(x)+60]))
+            for m in re.finditer(re.escape(x),s):
+                # un fait daté d'avant 1915, écrit juste avant dans le même enregistrement, ne peut pas concerner un vivant
+                av=s[max(0,m.start()-60):m.start()].rsplit('{',1)[-1]
+                an=re.findall(r'"(1[5-9]\d\d)(?:-\d\d)*"',av)
+                if an and max(map(int,an))<1915:continue
+                mal.append(('texte',f,x,s[max(0,m.start()-60):m.end()+60]))
     return mal
 mal=verifier()
 print('vivants',sorted(VIV));print(len(S),'personnes',nb,len(SOSA),'ancêtres directs',{f:os.path.getsize(OUT+f)//1024 for f in os.listdir(OUT)})
