@@ -413,7 +413,7 @@ Ils ne le savaient peut-être pas : tous deux descendent d'une même femme, Mart
 @cduplaix
 Catherine perd son père avant ses 11 mois. Elle se marie à 16 ans. Son oncle Antoine Saunier et Michel Duplaix sont témoins.
 @jdagois
-Jean est tisserand à Buzé, à Préveranges, où il vit avec ses parents. Il ne sait pas signer. En 1839, il épouse une orpheline, Marie Rupon. Il est encore vivant en 1891. Il a 77 ans et habite Villeneuve, chez son fils Gilbert.
+Jean est tisserand à Buzé, à Préveranges, où il vit avec ses parents. Il ne sait pas signer. En 1839, il épouse une orpheline, Marie Rupon. Il est encore vivant en 1891. Il a 77 ans et habite Villeneuve, chez le plus jeune de ses deux fils appelés Gilbert.
 @rupon
 Marie perd sa mère en 1833 et son père en décembre 1838. Deux mois après, elle se marie. Comme elle est mineure et orpheline, un conseil de famille se réunit à Boussac et lui donne un curateur, Gilbert Cotineau. Elle meurt à Villeneuve à 52 ans environ.
 @mrupon
@@ -464,7 +464,7 @@ Jean Auguste signe « Pourchi ». Il naît à Agnielles, un village des Hautes-A
 Son mariage et sa naissance restent à trouver. En 1911, elle est concierge à Avignon avec son mari, et le recensement l'appelle Angéline.
 @pmpourchy
 Pierre Michel est cultivateur à Agnielles. Il sait signer, « pierre pourchi », quand son père ne sait pas.
-Il possède une maison sous l'église d'Agnielles et plus de 6 hectares. Il meurt entre 1851 et 1856, d'après les recensements.
+Il possède une maison sous l'église d'Agnielles et plus de 6 hectares. Il vit encore en 1851. Le cadastre passe au nom de ses héritiers en 1856.
 @mltelle
 Marie Louise Philomène naît à l'Hôtel-Dieu de Saint-Quentin, cinq mois avant le mariage de ses parents. Elle est manouvrière à Ham. À 41 ans, elle a une fille, Marie Philomène, sans être mariée. Elle attend 1909 pour la reconnaître, un mois avant que sa fille se marie.
 À Ham, on la retrouve rue Saint-Martin à 5 ans, rue des Cordeliers en 1906, puis rue de la Gendarmerie, chez une autre de ses filles. Elle y vit encore en 1931, à 85 ans.
