@@ -1561,3 +1561,18 @@ page('auguste-pourchy-fiche','registre-matricule-pierre-auguste-pourchy-1869',f,
   "Localités successives habitées : {adresses|1896, Salon ; 7 janvier 1899, Pierrevert ; 30 septembre 1899, Manosque ; octobre 1901, Lurs, camp[agne] de la G[ran]de Bastide ; 22 mai 1910, Pierrevert ; 23 juin 1913, Salon, q[uart]ier de Richebois}."],
  date='1889-1918',lieu='Gap (Hautes-Alpes)',mots=[['G.V.C.',"Garde des voies de communication."],['Régiment territorial',"Un régiment d'hommes de 34 à 49 ans."]],
  apports=[['Lu',"Ses affectations, ses adresses et ses parents."],['Lecture incertaine',"Quelques jours et la date de 1913."]],aide="Des notes médicales d'après-guerre sont floutées.")
+
+# ---------- La blanchisserie de Maurice Lepreux, Étampes-sur-Marne (photos aériennes IGN, itinéraire de la grand-mère de Camille)
+_ig='IGN, photos aériennes historiques, Remonter le temps';_li='https://remonterletemps.ign.fr'
+d('blanchisserie-itineraire',F+'site/planches/Blanchisserie-Etampes-itineraire-annees-1950.jpg',"Le chemin de la blanchisserie",'Années 1950','Étampes-sur-Marne (Aisne)','maurice',[0,0,1121,996],
+ "Une photo prise d'avion. Le trait rouge suit l'itinéraire donné de mémoire par la grand-mère de Camille.",
+ [('pont','lieu','Le petit pont',"On vient de Château-Thierry et on passe au-dessus de la voie ferrée.","C'est l'avenue de Montmirail.",[[660,245,750,340]]),
+  ('rue','temoin','À droite',"La première rue à droite : la rue de la Prairie.","Environ 240 mètres après le pont.",[[765,705,865,805]]),
+  ('maison','epoux','La blanchisserie',"Une maison avec ses dépendances, sur la droite.","Environ 200 mètres après le virage. Plus loin, il n'y a plus de maison de ce côté jusqu'à la voie ferrée.",[[370,695,480,800]])],
+ ["{pont|1. Le pont au-dessus de la voie ferrée.} {rue|2. La rue de la Prairie, à droite.} {maison|3. La maison, dans le cercle rouge.}","Le trait, les numéros et le cercle rouges ont été ajoutés sur la photo. Les distances sont mesurées à l'œil."],_ig,_li)
+d('blanchisserie-avant-apres',F+'site/planches/Blanchisserie-Etampes-avant-apres-1971-1975-1992.jpg',"La maison, le chantier, la route",'1971-1992','Étampes-sur-Marne (Aisne)','maurice',[0,0,1840,600],
+ "Le même endroit, vu d'avion à trois dates. Le cercle rouge entoure toujours l'emplacement de la maison.",
+ [('a71','epoux','1971',"La maison est là, avec ses dépendances.","Autour, des champs et des jardins. La route n'existe pas.",[[362,332,490,460]]),
+  ('a75','temoin','25 novembre 1975',"Le chantier s'arrête contre la maison.","La bande blanche, c'est la route en construction. La maison est encore debout.",[[620,365,1025,545]]),
+  ('a92','lieu','31 octobre 1992',"La maison a disparu.","La route passe exactement à sa place.",[[1580,210,1710,340]])],
+ ["{a71|1971.} {a75|1975.} {a92|1992.}","Les cercles rouges et les dates ont été ajoutés sur les photos."],_ig+', missions 2613-0111, 93PHQ6041 et 94PHQ4961',_li)

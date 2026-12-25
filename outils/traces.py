@@ -47,7 +47,7 @@ for i,pg,cadre,y,n,e,k,no in HARDY:
     sg.append(dict(a=y,n=ty(n),e=e,k=k,f='Hardy',no=ty(no),im=fi,w=w,h=h,ac='',fe=i,t=x['t'],d=x.get('d') or '',l=x.get('l') or '',s='',li=''))
 sg.sort(key=lambda s:s['a'])
 T={r['id']:r for r in lire('tailles.csv')};tl=[]
-SUP={'P528':('Jean Rapinat',1858),'P530':('Pierre Rapinat',1862),'P514':('Jean Gabriel Danton',1874),'P563':('Charles Geoffroy',1878),
+SUP={'P609':('François Cotineau',1840),'P528':('Jean Rapinat',1858),'P530':('Pierre Rapinat',1862),'P514':('Jean Gabriel Danton',1874),'P563':('Charles Geoffroy',1878),
  'P584':('Henri Victor Aimé',1881),'P601':('Auguste Dagois',1882),'P594':('Pierre Auguste Pourchy',1869),'P596':('Félix Émile Lhermitte',1866),'P296':('Émile Ernest Hardy',1864),'P568':('François Telle',1851),'P361':('Pierre François Telle',1823),'P571':('Gilbert Dagois',1840),'P575':('Jean Dagois',1849)}
 FE={os.path.basename(x['f']) if 'f' in x else x['id']:x for x in J('donnees/feuilles.json')}
 for l in data.TA.strip().split('\n'):

@@ -326,6 +326,7 @@ La famille suit ses postes. Ses filles naissent à Provins, à Aÿ, à Villiers-
 @maurice
 Maurice naît 27 rue de l'École-Maternelle, à Magenta, le 23 avril 1920. Son père est employé au chemin de fer, comme les deux témoins de l'acte.
 Il épouse Yvette Desjardins le 21 avril 1941, deux jours avant ses 21 ans. Le tribunal de Château-Thierry dissout le mariage le 23 mai 1946. Le 23 février 1948, Maurice se remarie à Chierry avec Denise Germaine Rosalie Noël.
+Il tient une blanchisserie à Étampes-sur-Marne, rue de la Prairie, d'après sa famille. Elle a été démolie après 1975 pour laisser passer une grande route.
 Il meurt à Château-Thierry le 26 mai 2013, à 93 ans.
 @denisenoel
 Denise épouse Maurice Lepreux à Chierry, près de Château-Thierry, le 23 février 1948. Elle a 21 ans, lui 27. C'est la mention écrite en marge de l'acte de naissance de Maurice qui donne son nom complet.
