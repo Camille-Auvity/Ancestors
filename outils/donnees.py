@@ -16,7 +16,7 @@ ns={k:(v.replace(' ; absente en 1931 et 1936','') if isinstance(v,str) else v) f
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
-HORS=('reneevand','georgesvand','ernestmich','cesarvand','lainel','jzlegrand','polvand')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
+HORS=('reneevand','georgesvand','ernestmich','cesarvand','lainel','jzlegrand','polvand','evandelet','jeminy')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
 for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
 if P['antoineb']['de']=='>1866':P['antoineb']['de']='>1901'      # recensement de 1901, La Forge
 if P['ladet']['de']=='>1866':P['ladet']['de']='>1891'      # recensement de 1891, Le Verger
@@ -26,6 +26,7 @@ VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'
 VIV-={'maurice'}      # décès inconnu, publié avec l'accord de Camille (24/12/2026)
 MOIS='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
 def date(s,mort=False):
+    if s and re.fullmatch(r'\d{4}-\d{4}',s):return f'de {s[:4]} à {s[5:]}'
     if not s:return ''
     m=re.match(r'([~<>]?)(\d{4})(?:-(\d\d))?(?:-(\d\d))?$',s);q,a,mo,j=m.groups()
     if q=='<':return 'avant '+(a if (mo or '12')!='01' else a)
@@ -264,6 +265,9 @@ fe=[]
 for i,g,t,d,l,ks,no,cote,vue,li,n in FEUILLES:
     assert not set(ks.split())&VIV,('pièce avec une personne vivante',i)
     fe.append({x:y for x,y in dict(id=i,g=g,t=t,d=d,l=l,p=[SL[k] for k in ks.split() if k in SL],no=no,s=', '.join(filter(None,(cote,f'vue {vue}' if vue else ''))),li=li,n=int(n),a=an(d)).items() if y or x=='n'})
+from pages import PAPIER
+for x in fe:
+    if x['id'] in PAPIER:x['do']=PAPIER[x['id']]
 ec('feuilles.json',fe)
 from alliees import alliees
 ec('alliees.json',alliees(SL,SRC))

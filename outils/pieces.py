@@ -443,7 +443,12 @@ d('vellein-registre',F+'velay/guerres/Registre-Matricule-Antoine-Vellein-1813-9e
   "1 B[ataillon] 2 C[ompagnie]. Fusilier. {sortie|Rayé des Contrôles le 31 Juillet 1814 étant à l'hôp. du 24 mars}."],
  MDH+"registre du 9e régiment d'infanterie de ligne, GR 21 YC 84, vue 203",IMG('90413/image/45722',202),3010/1306,mots=[['Fusilier',"Le simple soldat à pied."],['Rayé des contrôles',"Retiré des listes du régiment."]],apports=[['Lu',"Son portrait, son arrivée et sa sortie."]])
 
+# ---------- Pages de registres (cadastre, recensements)
+import pages
+
 # ---------- Fabrication
+# 4 nombres = rectangle ; 5 = bande penchée (x0,y0,x1,y1,demi-hauteur) ; 8 = quatre coins
+coins=lambda q:[list(q[i:i+2]) for i in(0,2,4,6)] if len(q)==8 else [[q[0],q[1]-q[4]],[q[2],q[3]-q[4]],[q[2],q[3]+q[4]],[q[0],q[1]+q[4]]] if len(q)==5 else [[q[0],q[1]],[q[2],q[1]],[q[2],q[3]],[q[0],q[3]]]
 CLES={'epoux':'La personne','parent':'Le moment fort','lieu':'Dates et lieux','temoin':'Le régiment, le contexte'}
 ap=lambda o:re.sub(r' (?=[:;?!»])|(?<=«) ','\u00a0',o.replace("'",'’')) if isinstance(o,str) else [ap(x) for x in o] if isinstance(o,(list,tuple)) else {k:ap(v) for k,v in o.items()} if isinstance(o,dict) else o
 def pieces(src,SL,refaire=False):
@@ -459,7 +464,7 @@ def pieces(src,SL,refaire=False):
         if refaire or not os.path.exists(v):
             c=[round(x*a['k']) for x in a['cadre']];im=Image.open(a['fichier']).convert('RGB').crop(c);im.thumbnail((1600,2400));im.save(v,quality=80,progressive=True)
         z=lambda b:[round(v*k) for v in b]
-        ps=[dict(id=i,type=t,nom=ap(nm),lu=ap(lu),note=ap(no),zones=[{'p':[[q[0],q[1]],[q[2],q[1]],[q[2],q[3]],[q[0],q[3]]]} for q in map(z,zs)]) for i,t,nm,lu,no,zs in a['passages']]
+        ps=[dict(id=i,type=t,nom=ap(nm),lu=ap(lu),note=ap(no),zones=[{'p':coins(q)} for q in map(z,zs)]) for i,t,nm,lu,no,zs in a['passages']]
         ids={p['id'] for p in ps};vus=set();ln=[]
         for t in a['lignes']:
             m=[]
