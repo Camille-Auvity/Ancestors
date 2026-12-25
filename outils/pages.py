@@ -731,16 +731,16 @@ page('pontneuf-1861','recensement-1861-orange',RO+'Recensement-1861-Orange-rue-d
   ('arnoux','temoin','Dans la maison d’après',"Arnoux Florent, menuisier, 63 ans","En 1860, un Florent Arnoux, menuisier, est venu déclarer la mort d'Esprit. C'était très probablement ce voisin.",[b(350,952,1950,950,44)])],
  ["{rue|Rue du Pont-Neuf.}","{milon|Ménage 734. 2522. Milon Victoire, v[euv]e Saumade, couturière, 27.} {eli|Ménage 735. 2523. Saumade Élisabeth, v[euv]e Velay, id., 56.} {arnoux|Maison 560, ménage 736. 2524. Arnoux Florent, menuisier, 63.}"],
  mots=MR[:1],apports=[['Lu',"Les trois voisins, leurs métiers et leurs âges."],['Très probable',"Que Florent Arnoux soit le témoin de 1860 : même nom, même métier, un âge qui correspond."]])
-page('arenes-1872','recensement-1872-orange',RO+'Recensement-1872-Orange-famille-Roch-VELAY.jpg',"Le recensement de 1872 : cinq à la maison",[740,480,3860,5560],
- "Antoine Roch vit avec sa seconde femme, leurs deux premiers fils et sa mère. Le registre n'écrit pas leur rue, mais une rue voisine.",
- [('rue','lieu','Un repère',"des Jardins","La rue des Jardins donne aujourd'hui dans l'avenue Charles-de-Gaulle, l'ancienne rue des Arènes où Jules est né.",[b(770,2185,1100,2170,50)]),
+page('jardins-1872','recensement-1872-orange',RO+'Recensement-1872-Orange-famille-Roch-VELAY.jpg',"Le recensement de 1872 : cinq à la maison",[740,480,3860,5560],
+ "Antoine Roch vit rue des Jardins avec sa seconde femme, leurs deux premiers fils et sa mère.",
+ [('rue','lieu','La rue',"des Jardins","Écrit une seule fois, à la première maison de la rue. Les Velay sont trois maisons plus loin. La rue donne aujourd'hui dans l'avenue Charles-de-Gaulle, l'ancienne rue des Arènes où Jules est né.",[b(770,2185,1100,2170,50)]),
   ('roch','epoux','Antoine Roch',"Velay Roch, mécanicien, 44 ans, né à Orange","",[b(1400,3490,3500,3510,42)]),
   ('ros','parent','Sa femme',"Buisson Rosine, 28 ans, née à Avignon","Rosalie Claudine Buisson. « Rosine » est sans doute son prénom de tous les jours.",[b(1400,3640,3500,3655,42)]),
   ('marius','epoux','Marius',"Velay Marius, 7 ans, né à Orange","L'aîné. Il sera mécanicien dans la marine.",[b(1400,3785,3500,3802,42)]),
   ('jules','epoux','Jules',"Velay Louis Jules, 3 ans, né à Orange","L'ancêtre de Camille.",[b(1400,3935,3500,3960,42)]),
   ('eli','parent','La grand-mère',"Saumade Élisabeth, 68 ans","Elle a rejoint son fils. Le chiffre 1 est dans la colonne des veuves.",[b(1400,4078,3500,4092,42)])],
  ["{rue|Des Jardins.} […] Maison 503, ménage 706.","{roch|2298. Velay Roch, mécanicien, 44, id. [Orange].} {ros|2299. Buisson Rosine, 28, Avignon.} {marius|2300. Velay Marius, 7, Orange.} {jules|2301. Velay Louis Jules, 3, id.} {eli|2302. Saumade Élisabeth, 68, id.}"],
- mots=MR[:1],apports=[['Lu',"Les cinq personnes, leurs âges et leurs lieux de naissance."],['Probable',"Qu'ils soient encore rue des Arènes : le registre ne le dit pas."]])
+ mots=MR[:1],apports=[['Lu',"La rue, les cinq personnes, leurs âges et leurs lieux de naissance."],['Pas établi',"Laquelle des maisons de la rue : 503 est un numéro de liste."]])
 page('fusterie-1876','recensement-1876-orange',RO+'Recensement-1876-Orange-35-rue-Grande-Fusterie-VELAY.jpg',"Le recensement de 1876 : le numéro 35",[380,330,2640,3740],
  "C'est la page qui donne l'adresse exacte. Dans la marge de gauche, une main a noté les numéros de la rue : 21, 23, 25, jusqu'à 37.",
  [('rue','lieu','La rue',"Rue Grande Fusterie","",[[570,1640,665,2380]]),
@@ -772,3 +772,18 @@ page('fusterie-plan','cadastre-orange-plan',PO,"Le plan de la rue Grande-Fusteri
   ('place','lieu','La place',"Place [du Cirque]","Aujourd'hui la place des Frères-Mounet, devant le théâtre antique.",[R_(o1,2535,3895,2760,3958)])],
  ["Section T, la ville. Maisons {m701|701} et {m702|702}. {petite|Rue Petite Fusterie.} {place|Place [du Cirque].}"],
  lieu='Orange (Vaucluse)',apports=[['Lu',"Les numéros des parcelles, la rue Petite-Fusterie et la place."],['Probable',"Que la maison soit la parcelle 702, à une maison près."]],aide="Un morceau de la feuille. La feuille entière est dans « Actes ».")
+
+# ---------- Maisons des Lepreux
+page('maurice-1920','naissance-maurice-lepreux',SI+'naissance-maurice-lepreux-1.jpg',"La naissance de Maurice, au 27",[0,0,1402,1035],
+ "C'est cet acte qui donne l'adresse exacte à Magenta. Elle y est écrite trois fois : pour la naissance, pour les parents et pour un voisin.",
+ [('date','lieu','La date',"Le vingt-trois avril mil neuf cent vingt, à dix heures et demie du matin","",[b(398,55,1300,58,24),b(395,97,790,97,22)]),
+  ('lieu','lieu','Où il naît',"est né rue de l'école maternelle, 27","À la maison, pas à l'hôpital.",[b(800,97,1360,97,22),b(395,143,675,143,24)]),
+  ('maurice','epoux','Maurice',"Maurice Marcel Lepreux","L'arrière-grand-père de Camille.",[b(685,143,1130,143,24)]),
+  ('pere','parent','Son père',"Louis Théodore Lepreux, trente-six ans, employé de chemin de fer","",[b(680,188,1380,186,22),b(395,230,1010,230,20)]),
+  ('mere','parent','Sa mère',"Angèle Lucie Lhermitte, son épouse, trente-quatre ans","",[b(1050,224,1380,222,22),b(395,272,1130,270,22)]),
+  ('dom','lieu','Où ils vivent',"domiciliés à Magenta, rue de l'École Maternelle, 27","",[b(545,318,1390,314,22),b(395,362,560,362,22)]),
+  ('voisin','temoin','Le voisin',"Georges Baudet, employé de chemin de fer, à Magenta, rue de l'école maternelle, n° 27","Il habite la même maison. La famille Baudet y est encore au recensement de 1921.",[b(605,578,1350,578,22),b(395,627,1380,620,22)]),
+  ('autre','temoin',"L'autre témoin","Alfred Entremont, employé de chemin de fer, rue de la République, n° 11","Un cheminot, lui aussi.",[b(840,490,1390,490,22),b(395,533,1380,530,22),b(395,578,490,578,20)]),
+  ('yvette','epoux','Dans la marge',"Marié à Étampes-sur-Marne le 21 avril 1941 avec Yvette Desjardins","Les arrière-grands-parents de Camille.",[[50,212,395,388]])],
+ ["{date|Le vingt trois avril mil neuf cent vingt à dix heures et demie du matin}, {lieu|est né rue de l'école maternelle, 27} {maurice|Maurice Marcel Lepreux}, du sexe masculin, de {pere|Louis Théodore Lepreux, trente six ans, employé de chemin de fer} et de {mere|Angèle Lucie Lhermitte, son épouse, trente quatre ans}, sans profession, {dom|domiciliés à Magenta rue de l'École Maternelle 27}.","Dressé par nous le vingt trois avril mil neuf cent vingt à cinq heures du soir sur présentation de l'enfant et déclaration faite par le père en présence de {autre|Alfred Entremont, employé de chemin de fer, à Magenta, rue de la République n° 11} et de {voisin|Georges Baudet, employé de chemin de fer, à Magenta rue de l'école maternelle n° 27} […].","En marge : {yvette|Marié à Étampes sur Marne le 21 avril 1941 avec Yvette Desjardins}. […]"],
+ apports=[['Lu',"La date, les parents, l'adresse et les deux témoins."],['Caché',"Un nom dans la marge : cette personne est peut-être encore en vie."]])

@@ -12,7 +12,7 @@ from feuilles import FEUILLES
 ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
 SANS=lambda t:t.replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
-ns={k:(v.replace(' ; absente en 1931 et 1936','') if isinstance(v,str) else v) for k,v in ns.items()}      # elle est morte en 1929
+ns={k:(v.replace(' ; absente en 1931 et 1936','').replace('dit par toi','dit par la famille').replace('selon toi','selon la famille') if isinstance(v,str) else v) for k,v in ns.items()}      # elle est morte en 1929
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille

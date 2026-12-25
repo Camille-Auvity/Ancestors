@@ -382,7 +382,9 @@ Il fait dix campagnes : les côtes de l'Océan, l'Allemagne, la Prusse, la Polog
 Il meurt le 3 décembre 1866, à 87 ans. Le lieu n'est pas écrit.
 @hardya
 André est le second mari d'Yvette. Il a 9 ans quand son père meurt. Il devient pupille de la Nation en 1933, ce qui aide les enfants touchés par la guerre.
-Fils unique, il grandit au 27, Village Saint-Martin, à Château-Thierry. Marcelle Desjardins, la sœur d'Yvette, habitait la même rue. Il épouse Yvette en 1947, à Saint-Étienne, et meurt à Valence, à 67 ans.
+Fils unique, il grandit au 27, Village Saint-Martin, à Château-Thierry. Marcelle Desjardins, la sœur d'Yvette, habitait la même rue.
+En 1940, il est soldat de 2e classe. Il est fait prisonnier par les Allemands : son nom est dans la liste officielle du 20 août 1940, avec sa date et son lieu de naissance. D'après la famille, il serait resté cinq ans en Allemagne. On ne sait pas encore dans quel camp.
+Il épouse Yvette en 1947, à Saint-Étienne, et meurt à Valence, à 67 ans.
 @henrih
 Henri est garçon charcutier. Il se marie en mars 1917 et passe sergent en avril. Le 29 octobre, à Verdun, les Allemands attaquent à 5 h 40. Sa compagnie est « complètement bouleversée et submergée ». Il est porté disparu.
 Son père écrit à la Croix-Rouge. Une première réponse, le 23 janvier 1918, est négative. Une liste allemande du 31 janvier le retrouve à Giessen. La famille est prévenue le 12 février. Il passe au camp de Meschede, s'évade et rentre le 8 novembre 1918.
