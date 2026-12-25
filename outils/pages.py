@@ -853,3 +853,25 @@ page('vichel-1911','recensement-1911-vichel',RL+'Recensement-1911-Vichel-Nanteui
   ('mere','temoin','La belle-mère',"Lhermitte Félicité, 1843, Vichel-N[anteuil], belle-mère","Angélique Prévost, veuve de Victor Émile Lhermitte. L'année et le lieu de naissance sont les siens, mais le prénom est différent.",[b(2940,1742,4640,1742,42)])],
  ["{maison|Maison 10, ménage 10.} {louis|40. Lepreux Louis, 1884, Lucy le Bocage, id., chef de m., ouvrier livreur, Vigier.} {angele|41. Lepreux Angèle, 1886, Vichel-N., id., épouse.} {germaine|42. Lepreux Germaine, 1908, Vichel-N., id., fille.} {mere|43. Lhermitte Félicité, 1843, Vichel-N., id., belle-mère.}"],
  apports=[['Lu',"Les quatre personnes, leurs années et lieux de naissance."],['Très probable',"Que « Félicité » soit Angélique Prévost, née à Vichel le 1er février 1843."],['Lecture incertaine',"Le mot « livreur »."]])
+
+# ---------- Maisons des Desjardins
+AG13=F+'desjardins/fratrie-yvette/Naissance-Andre-Georges-Desjardins-1913-Celles-sur-Aisne-vue105.jpg'
+z13=lambda x0,y0,x1,y1:[round(v*1.211) for v in(x0,y0,x1,y1)]
+page('carrieres-1913','naissance-andre-georges-desjardins-1913-celles-sur-aisne',AG13,"La naissance d'André, au hameau des Carrières",z13(1000,1000,1970,1350),
+ "Le secrétaire de mairie écrit deux fois le nom du hameau : l'enfant y est né, et ses parents y habitent.",
+ [('date','lieu','La date',"Le vingt novembre mil neuf cent treize, deux heures du soir","Il aura 18 ans à sa mort, en 1932.",[z13(1280,1012,1965,1050),z13(1250,1055,1470,1092)]),
+  ('andre','epoux','Le bébé',"André Georges","Le grand frère d'Yvette, qui naîtra dix ans plus tard.",[z13(1250,1096,1500,1132)]),
+  ('hameau','lieu','Le hameau',"né au hameau des Carrières ; domiciliés au hameau des Carrières, en cette commune","Il figure sur le plan de 1831. Il n'en reste rien.",[z13(1480,1055,1968,1094),z13(1735,1228,1925,1266),z13(1250,1270,1920,1310)]),
+  ('georges','parent','Le père',"Georges Desjardins, vingt-sept ans, manouvrier","Neuf mois plus tard, il part à la guerre.",[z13(1840,1096,1965,1134),z13(1250,1135,1930,1178)]),
+  ('marie','parent','La mère',"Marie Philomène Telle, vingt-six ans, sans profession, son épouse","",[z13(1335,1182,1930,1222),z13(1250,1226,1645,1265)])],
+ ["N° 8. {date|Le vingt novembre mil neuf cent treize, deux heures du soir}, est {hameau|né au hameau des Carrières}, {andre|André Georges}, du sexe masculin, de {georges|Georges Desjardins, vingt-sept ans, manouvrier}, et de {marie|Marie Philomène Telle, vingt-six ans, sans profession, son épouse}, {hameau|domiciliés au hameau des Carrières, en cette commune}. Dressé par Nous, le vingt novembre mil (…)"],
+ mots=[['Manouvrier',"Un ouvrier qui se loue à la journée."]],apports=[['Lu',"Le hameau, la date et les parents."],['Pas dit',"Dans quelle maison du hameau."]],aide="La fin de l'acte est sur la page suivante du registre.")
+PMO,m0=montage('Recensement-1936-Montmirail.jpg',[(F+'desjardins/yvette/Recensement-1936-Chateau-Thierry-Marie-Telle-Yvette-Roger-Desjardins-vue161.jpg',(150,742,1904,1650))],[(0,472,742,1904,1450)])
+page('montmirail-1936','recensement-1936-montmirail',PMO,"Le recensement de 1936 : avenue de Montmirail",[0,0,1754,908],
+ "Georges est mort depuis un peu plus d'un an. Marie Philomène élève seule les deux derniers. Elle travaille à la journée.",
+ [('rue','lieu','La rue',"Avenue de Montmirail","Le numéro est écrit sur la page d'avant : le 30, très probablement.",[R_(m0,190,770,315,1565)]),
+  ('marie','parent','Marie Philomène',"Desjardins-Telle Marie, 1897, Ham, chef, journalière","L'agent s'est trompé de dix ans : elle est née en 1887.",[m0(570,1487,1720,1487,32)]),
+  ('yvette','epoux','Yvette',"Desjardins Yvette, 1923, Celles-sur-Aisne, fille","L'arrière-grand-mère de Camille, à 13 ans.",[m0(570,1558,1500,1558,32)]),
+  ('roger','epoux','Roger',"Desjardins Roger, 1925, id., fils","Le plus jeune, à 11 ans.",[m0(570,1628,1500,1628,20)])],
+ ["{rue|Avenue de Montmirail.} Ménage 1753. {marie|4754. Desjardins-Telle Marie, 1897, Ham, f., chef, journalière.} {yvette|4755. Desjardins Yvette, 1923, Celles s/ Aisne, f., fille.} {roger|4756. Desjardins Roger, 1925, do, f., fils.}"],
+ mots=MR,apports=[['Lu',"L'avenue, les trois personnes et le métier de la mère."],['Très probable',"Le numéro 30."],['Erreur du document',"L'année de naissance de Marie Philomène."]],aide="Les lignes des voisins sont floutées, car certains sont peut-être encore en vie.")
