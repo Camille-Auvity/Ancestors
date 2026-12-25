@@ -326,6 +326,33 @@ for e in D['E']:
     if k=='maurice' and 'Second mariage' in d:d='Second mariage'
     if any(b in VIV and e[3]=='Mariage' for b,_ in CPL.get(k,[])):continue
     e=list(e);e[1]=clair(str(e[1])) if e[1] else 'Date inconnue';e[5]=clair(re.sub(r'\s*\((dit par|témoignage)[^)]*\)','',d));E.append(e)
+# Les Hardy, neuvième famille de la carte : leur lignée jusqu'à André, et les étapes que la carte du 24/12 n'a pas
+LIEU={l[0]:i for i,l in enumerate(D['L'])}
+def lieu(n,dep,x,y):
+    if n not in LIEU:LIEU[n]=len(D['L']);D['L'].append([n,dep,x,y,''])
+    return LIEU[n]
+lieu('Roubaix','59',712.3,134.1);lieu('Montmirail','51',739.5,336.3)   # Lambert 93 en km, y vers le bas (prep.py de la carte)
+D['nd'].setdefault('59','Nord');D['nd'].setdefault('51','Marne')
+_k={v:k for k,v in SL.items()};HL=[*(_k[i] for i in('pierre-hardy-2','pierre-hardy','jean-hardy-1747','louis-hardy-1791')),'jbh','emileh','henrih','hardya']
+for k in [*HL,'renelh']:
+    i=P[k]['id']
+    if i not in CP:CP[i]=dict(n=f"{P[k]['pre'].split(' (')[0]} HARDY",s=0,c='Par remariage',b='Hardy',ro=S[k]['r'],ne=S[k]['vie'][0],de=S[k]['vie'][2],st='Prouvé',pq=S[k].get('pq',''),m=S[k].get('m',''),k=SL[k])
+for i,v in CP.items():
+    if S[ID[i]].get('ha'):v['h']=1
+CP[P[HL[3]]['id']]['st']='Probable'      # aucun acte ne nomme les parents de Jean-Baptiste
+CP[P['jbh']['id']]['pq']='Son fils Émile est prouvé par l’acte de naissance de 1864. Aucun acte ne nomme ses propres parents.'
+for a,q,k,t,l,x in [
+ (1851,'10 août 1851','jbh','Naissance d’un enfant','Château-Thierry','Marie'),(1857,'6 février 1857','jbh','Naissance d’un enfant','La Chapelle-sur-Chézy','Julie Georgina'),
+ (1864,'14 avril 1864','jbh','Naissance d’un enfant','Blesmes','Émile Ernest'),
+ (1906,'1906','emileh','Résidence','Saulchery','Hameau du Pont, rue du Fort, garçon laitier'),(1906,'1906','bourniche','Résidence','Saulchery','Hameau du Pont, rue du Fort, avec son mari'),
+ (1909,'23 juillet 1909','renelh','Naissance','Montmirail',''),(1909,'23 juillet 1909','emileh','Naissance d’un enfant','Montmirail','René Lucien'),
+ (1919,'1919-1920','henrih','Résidence','Château-Thierry','12, rue de Fère'),(1920,'1920','michiel','Résidence','Château-Thierry','12, rue de Fère, à la naissance d’André'),
+ (1921,'1921','emileh','Résidence','Saulchery','Dans la Grande Rue, vigneron'),(1921,'1921','bourniche','Résidence','Saulchery','Dans la Grande Rue, avec son mari'),(1921,'1921','renelh','Résidence','Saulchery','Dans la Grande Rue, chez ses parents'),
+ (1931,'1931','bourniche','Résidence','Saulchery','Au Pont, rue Haute, veuve, nourrice'),(1931,'1931','renelh','Résidence','Saulchery','Au Pont, rue Haute, mécanicien, chez sa mère'),
+ (1954,'vers 1954','hardya','Souvenir de famille','Roubaix','Rue Galvani, vers 1954-1958. Aucun document ne le prouve')]:
+    E.append([a,q,P[k]['id'],t,LIEU[l],x]+([None,1] if t[0]=='S' else []))
+E.sort(key=lambda e:e[0] or 9999)
+D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL]]
 use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}
 for e in E:e[4]=new[e[4]]
 CD=dict(D,P=CP,E=E,L=[D['L'][o] for o in sorted(use)],lig=[[x for x in l if x in CP] for l in D['lig']],liens={k:v for k,v in D['liens'].items() if k in CP})

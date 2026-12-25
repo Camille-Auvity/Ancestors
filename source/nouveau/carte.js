@@ -63,7 +63,7 @@ h1{font-size:30px}h2{font-size:26px}
 #vues{flex-wrap:nowrap;overflow-x:auto;pointer-events:auto;scrollbar-width:none}#vues button{flex:none}}
 @media(min-width:620px) and (max-width:860px){#accueil .deux{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}}
 .fiche{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}</style><div id="app">
-<main id="carte" aria-label="Carte"><svg id="svg" role="img" aria-label="Carte de France avec les lieux et les chemins des huit lignées"><g id="fond"></g><g id="dessus"></g></svg>
+<main id="carte" aria-label="Carte"><svg id="svg" role="img" aria-label="Carte de France avec les lieux et les chemins des neuf familles"><g id="fond"></g><g id="dessus"></g></svg>
 <div id="vues"></div><div id="zoom"><button id="plus" aria-label="Agrandir">+</button><button id="moins" aria-label="Réduire">−</button></div></main>
 <div id="temps"><button id="play">Lecture</button><output id="an" for="annee">${D.max}</output><div><div id="barres" aria-hidden="true"></div><input id="annee" type="range" min="1682" max="${D.max}" value="${D.max}" aria-label="Année affichée"><div id="bornes"><span>1682</span><span>${D.max}</span></div></div><div id="per" role="group" aria-label="Époque">${[['','Toutes les époques'],['0-1788','Avant 1789'],['1789-1869','1789 à 1869'],['1870-1913','1870 à 1913'],['1914-1945','1914 à 1945'],['1946-2100','Depuis 1946']].map(([v,t],i)=>`<button data-p="${v}" aria-pressed="${!i}">${t}</button>`).join('')}</div></div>
 <aside id="pan"></aside>
@@ -71,19 +71,19 @@ h1{font-size:30px}h2{font-size:26px}
 `;
 
 const $=i=>R.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const {L,P,E,lig,liens}=D,NOMS=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins'];
-const TXT=['De Culan (Cher) à Montluçon','De Vijon (Indre) à Châtelus-Malvaleix','De Bussière-Saint-Georges à Genouillac','De Châtelus-Malvaleix à Montluçon','De Vienne (Isère) à Portes-lès-Valence','De Mézilhac à Saint-Fortunat (Ardèche)','De Dhuisy (Seine-et-Marne) à Château-Thierry','De Hordain (Nord) à Valence'];
-const C={Papa:'#2f5fb3',Maman:'#c23a55',Commun:'#17232b'},MIN=1682,MAX=Math.max(...D.E.map(e=>e[0]||0));
+const {L,P,E,lig,liens}=D,NOMS=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins','Hardy'];
+const TXT=['De Culan (Cher) à Montluçon','De Vijon (Indre) à Châtelus-Malvaleix','De Bussière-Saint-Georges à Genouillac','De Châtelus-Malvaleix à Montluçon','De Vienne (Isère) à Portes-lès-Valence','De Mézilhac à Saint-Fortunat (Ardèche)','De Dhuisy (Seine-et-Marne) à Château-Thierry','De Hordain (Nord) à Valence','De Pavant à Château-Thierry (Aisne), puis Valence'];
+const C={Papa:'#2f5fb3',Maman:'#c23a55',Commun:'#17232b',Hardy:'#8a5a34'},MIN=1682,MAX=Math.max(...D.E.map(e=>e[0]||0));
 const cap=s=>s.replace(/[\p{Lu}'’-]{3,}/gu,w=>/^(PLM|SNCF|STO|FFI|[IVX]+)$/.test(w)?w:w.toLowerCase().replace(/(^|['’-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()));
 for(const k in P)P[k].nom=cap(P[k].n);
-const col=p=>C[p.c]||'#6b7a82';
+const col=p=>p.b==='Hardy'?C.Hardy:C[p.c]||'#6b7a82',coul=k=>k<4?C.Papa:k<8?C.Maman:C.Hardy,direct=p=>!!(p.s||p.h);
 const evDe=Object.create(null);E.forEach((e,i)=>(evDe[e[2]]??=[]).push(i));
 // sans date : rang donné par prep.py (7e champ, une année approchée), sinon juste avant le décès
 for(const k in evDe){const a=evDe[k],d=a.find(x=>E[x][3]==='Décès'),r=new Map(a.map((x,i)=>[x,E[x][0]||E[x][6]||(d!==undefined?E[d][0]-.5:9999)]));a.sort((x,y)=>r.get(x)-r.get(y)||x-y)}
 // Chemin d'une lignée : on suit une personne jusqu'au premier lieu connu de la suivante
 const chem=lig.map(ch=>{const s=[];ch.forEach((p,i)=>{let lim=1e9,j=i+1;for(;j<ch.length;j++)if(evDe[ch[j]]){lim=evDe[ch[j]][0];break}
   for(const x of evDe[p]||[])if(E[x][0]&&x<lim)s.push({x,p,i,a:E[x][0],l:E[x][4]})});return s});
-const segs=chem.map((s,k)=>s.slice(1).map((b,n)=>{const a=s[n],ch=lig[k];return{k,a:a.l,b:b.l,de:Math.max(a.a,b.a-4),an:b.a,dout:ch.slice(a.i,b.i).some(p=>!/^(Prouvé|À documenter)$/.test(P[p].st))||ch.slice(a.i+1,b.i+1).some(p=>P[p].st==='À documenter')}}).filter(g=>g.a!==g.b));
+const segs=chem.map((s,k)=>s.slice(1).map((b,n)=>{const a=s[n],ch=lig[k];return{k,a:a.l,b:b.l,de:Math.max(a.a,b.a-4),an:b.a,dout:ch.slice(a.i,b.i).some(p=>!/^(Prouvé|À documenter)$/.test(P[p].st))||ch.slice(a.i+1,b.i+1).some(p=>P[p].st==='À documenter')||!!(E[a.x][7]||E[b.x][7])}}).filter(g=>g.a!==g.b));
 let per=null,an=MAX,sel=null,lieu=null,pers=null,autres=false,V={k:1,x:0,y:0},W=800,H=600,jeu=0;
 const svg=$('svg'),fond=$('fond'),des=$('dessus');
 // --- fond fixe
@@ -92,8 +92,8 @@ fond.innerHTML=`<g fill="#eef2f1" stroke="#c3cdcf">${D.pays.map(p=>`<path d="${p
 fond.querySelectorAll('path').forEach(p=>p.setAttribute('vector-effect','non-scaling-stroke'));
 const X=x=>x*V.k+V.x,Y=y=>y*V.k+V.y;
 // --- qui est visible
-const visP=id=>{const p=P[id];if(pers)return id===pers;if(!sel)return p.s>0||autres;if(sel.some(k=>lig[k].includes(id)))return true;return sel.some(k=>NOMS[k]===p.b&&(p.s>0||autres))};
-const actifs=()=>pers?[]:sel||[0,1,2,3,4,5,6,7];
+const visP=id=>{const p=P[id];if(pers)return id===pers;if(!sel)return direct(p)||autres;if(sel.some(k=>lig[k].includes(id)))return true;return sel.some(k=>NOMS[k]===p.b&&(direct(p)||autres))};
+const actifs=()=>pers?[]:sel||[0,1,2,3,4,5,6,7,8];
 function courbe(g,t){const a=L[g.a],b=L[g.b],x1=X(a[2]),y1=Y(a[3]),x2=X(b[2]),y2=Y(b[3]),f=.13+.045*(g.k%4),cx=(x1+x2)/2-(y2-y1)*f,cy=(y1+y2)/2+(x2-x1)*f;
   const u=1-t,mx=x1*u+cx*t,my=y1*u+cy*t,nx=cx*u+x2*t,ny=cy*u+y2*t;return{d:`M${x1.toFixed(1)} ${y1.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${(mx*u+nx*t).toFixed(1)} ${(my*u+ny*t).toFixed(1)}`,x:mx*u+nx*t,y:my*u+ny*t,r:Math.atan2(ny-my,nx-mx)*57.3,lg:Math.hypot(x2-x1,y2-y1)}}
 function dessine(){
@@ -101,10 +101,10 @@ function dessine(){
   const pose=(x,y,w,h)=>{const b=[x,y,x+w,y+h];if(x<4||y<4||x+w>W-4||y+h>H-4||boites.some(c=>b[0]<c[2]&&b[2]>c[0]&&b[1]<c[3]&&b[3]>c[1]))return false;boites.push(b);return true};
   // points
   const pt=L.map(()=>({n:0,c:null,a:9999}));
-  E.forEach(e=>{if((e[0]||(an>=MAX&&!per?1:9999))>an||per&&((e[0]||0)<per[0]||e[0]>per[1])||!visP(e[2]))return;const q=pt[e[4]];q.n++;q.a=Math.min(q.a,e[0]||9999);const c=col(P[e[2]]);if(!q.c||q.c===C.Commun)q.c=c});
+  E.forEach(e=>{if((e[0]||(an>=MAX&&!per?1:9999))>an||per&&((e[0]||0)<per[0]||e[0]>per[1])||!visP(e[2]))return;const q=pt[e[4]];q.n++;q.a=Math.min(q.a,e[0]||9999);const c=col(P[e[2]]);if(!q.c||q.c===C.Commun||q.c===C.Hardy)q.c=c});
   // chemins
   const A=actifs(),fort=sel&&sel.length===1,fl=[],tetes=[];
-  for(const k of A){const c=k<4?C.Papa:C.Maman;
+  for(const k of A){const c=coul(k);
     for(const g of segs[k]){if(per&&(g.an<per[0]||g.an>per[1]))continue;if(an<=g.de&&g.an>an||g.de>an)continue;const t=an>=g.an?1:(an-g.de)/(g.an-g.de),q=courbe(g,t);
       o.push(`<path d="${q.d}" fill="none" stroke="${c}" stroke-width="${fort?3:1.8}" stroke-opacity="${fort?.9:.62}" stroke-linecap="round"${g.dout?' stroke-dasharray="1 7"':''}/>`);
       if(t===1&&sel&&q.lg>46){const m=courbe(g,.56);fl.push(`<path d="M-6-5L6 0L-6 5Z" fill="${c}" transform="translate(${m.x.toFixed(1)} ${m.y.toFixed(1)}) rotate(${m.r.toFixed(0)})"/>`)}
@@ -157,19 +157,19 @@ const suite=e=>{let d=e[5];const m=d.match(/^Avec ([^.,]+)\.?$/);return m?'avec 
 const evL=(x,cl='')=>{const e=E[x];return`<li class="ev ${cl}"><time>${esc(date(e))}</time><div>${verbe(e)}, <button data-lieu="${e[4]}">${esc(L[e[4]][0])}</button>${e[5]?`<small>${esc(suite(e))}</small>`:''}</div></li>`};
 const doute=id=>{const p=P[id];let h='';for(const q of liens[id]||[])h+=`<details><summary>${esc(cap(q[0]))} (${esc(q[1].toLowerCase())})</summary><p>${esc(q[2])}</p><p><b>Pour.</b> ${esc(q[3])}</p><p><b>Contre.</b> ${esc(q[4])}</p><p><b>Ce qui trancherait.</b> ${esc(q[5])}</p></details>`;if(!h&&p.st!=='Prouvé')h=`<details open><summary>Lien ${esc(p.st.toLowerCase())}</summary><p>${esc(p.pq)}</p></details>`;return h};
 const vie=p=>[p.ne&&'Naissance : '+p.ne,p.de&&'décès : '+p.de].filter(Boolean).join(', ').replace(/^d/,'D');
-const lignee=k=>`<button class="lig" data-lig="${k}" style="--c:${k<4?C.Papa:C.Maman}"><i></i><span><b>${NOMS[k]}</b><span>${TXT[k]}, depuis ${chem[k][0].a}</span></span></button>`;
+const lignee=k=>`<button class="lig" data-lig="${k}" style="--c:${coul(k)}"><i></i><span><b>${NOMS[k]}</b><span>${TXT[k]}, depuis ${chem[k][0].a}</span></span></button>`;
 let q0='';
 function accueil(){sel=pers=null;lieu=null;$('pan').innerHTML=`<div id="accueil"><h1>Où vivaient-ils ?</h1>
 <p>Touchez un village pour voir qui y a vécu, ou choisissez une famille pour suivre son chemin. Le bouton Lecture fait défiler les années.</p>
 <input id="q" type="search" placeholder="Chercher un nom ou un lieu" aria-label="Chercher un nom ou un lieu" autocomplete="off" value="${esc(q0)}"><div id="res" class="res"></div>
-<div id="cote"><div class="deux">${[['Papa',[0,1,2,3]],['Maman',[4,5,6,7]]].map(([c,a])=>`<section style="--c:${C[c]}"><div class="tete"><h3>Côté ${c==='Papa'?'du père':'de la mère'} de Camille</h3><button class="lien" data-cote="${a}">Voir les quatre</button></div>${a.map(lignee).join('')}</section>`).join('')}</div>
+<div id="cote"><div class="deux">${[['Papa',[0,1,2,3]],['Maman',[4,5,6,7]]].map(([c,a])=>`<section style="--c:${C[c]}"><div class="tete"><h3>Côté ${c==='Papa'?'du père':'de la mère'} de Camille</h3><button class="lien" data-cote="${a}">Voir les quatre</button></div>${a.map(lignee).join('')}</section>`).join('')}<section style="--c:${C.Hardy}"><div class="tete"><h3>La famille de cœur de Monique</h3></div>${lignee(8)}</section></div>
 <label class="coche"><input type="checkbox" id="aut"${autres?' checked':''}>Ajouter les frères, sœurs et familles par alliance</label>
-<p class="doux">Un point est une commune, plus gros s'il y a plus d'événements connus. Un trait relie deux lieux connus d'une lignée, sans dire la route suivie. En pointillé, un lien de famille n’est pas encore prouvé par un acte.</p></div></div>`;
+<p class="doux">Un point est une commune, plus gros s'il y a plus d'événements connus. Un trait relie deux lieux connus d'une lignée, sans dire la route suivie. En pointillé, un lien de famille ou un lieu n’est pas encore prouvé par un acte.</p></div></div>`;
   $('q').oninput=cherche;$('aut').onchange=e=>{autres=e.target.checked;redess()};cherche();redess()}
 const nu=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function cherche(){q0=$('q').value;const m=nu(q0.trim()).split(/\s+/).filter(Boolean);$('cote').hidden=!!m.length;if(!m.length){$('res').innerHTML='';return}
   const ok=s=>m.every(w=>nu(s).includes(w)),r=[];L.forEach((l,i)=>ok(l[0])&&r.push(`<button data-lieu="${i}"><b>${esc(l[0])}</b> <small>${esc(l[1])}, lieu</small></button>`));
-  Object.entries(P).filter(([,p])=>ok(p.nom)).sort((a,b)=>(b[1].s>0)-(a[1].s>0)).forEach(([id,p])=>r.push(`<button data-pers="${id}"><b>${esc(p.nom)}</b> <small>${esc(vie(p))}</small></button>`));
+  Object.entries(P).filter(([,p])=>ok(p.nom)).sort((a,b)=>direct(b[1])-direct(a[1])).forEach(([id,p])=>r.push(`<button data-pers="${id}"><b>${esc(p.nom)}</b> <small>${esc(vie(p))}</small></button>`));
   $('res').innerHTML=r.slice(0,40).join('')||'<p>Aucun nom ni lieu ne correspond. Essayez seulement le nom de famille ou la commune.</p>'}
 const RET='<button class="retour" data-retour>Retour à toutes les familles</button>';
 const affiche=h=>{$('pan').innerHTML=h;$('pan').scrollTop=0;redess()};
@@ -177,16 +177,16 @@ function ouvreLig(a){sel=a;pers=lieu=null;
   const pts=a.flatMap(k=>chem[k].map(s=>[L[s.l][2],L[s.l][3]]));
   if(a.length>1){affiche(RET+`<h2>Côté ${a[0]<4?'du père':'de la mère'} de Camille</h2><p class="doux">Choisissez une famille pour lire ses étapes.</p>${a.map(lignee).join('')}`);return cadre(pts)}
   const k=a[0],ch=lig[k],pris=new Set(chem[k].map(s=>s.x));
-  affiche(RET+`<h2>${NOMS[k]}</h2><p class="doux">De génération en génération. En plus clair, ce qui arrive après le passage à la génération suivante.</p><ol style="--c:${k<4?C.Papa:C.Maman}">${ch.map(id=>`<li class="gen"><button class="lien" data-pers="${id}">${esc(P[id].nom)}</button><ul>${(evDe[id]||[]).map(x=>evL(x,pris.has(x)||!E[x][0]?'':'apres')).join('')||`<li class="doux">${P[id].ne?'Naissance : '+esc(P[id].ne)+'. ':''}Aucun lieu connu.</li>`}</ul>${doute(id)}</li>`).join('')}</ol>`);cadre(pts)}
+  affiche(RET+`<h2>${NOMS[k]}</h2><p class="doux">De génération en génération. En plus clair, ce qui arrive après le passage à la génération suivante.</p><ol style="--c:${coul(k)}">${ch.map(id=>`<li class="gen"><button class="lien" data-pers="${id}">${esc(P[id].nom)}</button><ul>${(evDe[id]||[]).map(x=>evL(x,pris.has(x)||!E[x][0]?'':'apres')).join('')||`<li class="doux">${P[id].ne?'Naissance : '+esc(P[id].ne)+'. ':''}Aucun lieu connu.</li>`}</ul>${doute(id)}</li>`).join('')}</ol>`);cadre(pts)}
 const voir=n=>{const v=aVoir(n);return(v.recits.length?`<h3>Les histoires d’ici</h3><div class="ici">${v.recits.map(r=>`<a href="${r[0]}"><b>${esc(r[1])}</b><small>${esc(r[2])}</small></a>`).join('')}</div>`:'')+(v.vues.length?`<h3>${v.vues.length>1?v.vues.length+' images et documents':'Un document'}</h3><div class="vues">${v.vues.map(r=>`<a href="${r[0]}"><img src="${r[1]}" alt="" loading="lazy"><small>${esc(r[2])}</small></a>`).join('')}</div>`:'')};
 function ouvreLieu(i,z){lieu=i;const l=L[i],vus=new Set(),h=[];
   const ev=E.map((e,x)=>x).filter(x=>E[x][4]===i);
   for(const x of ev){if(vus.has(x))continue;const e=E[x],p=P[e[2]];let noms=[e[2]];
     const m=e[3]==='Mariage'&&e[5].match(/^Avec ([^.,]+)\.?$/);if(m){const y=ev.find(y=>y!==x&&E[y][1]===e[1]&&E[y][3]==='Mariage'&&P[E[y][2]].n===m[1]);if(y!==undefined){vus.add(y);noms.push(E[y][2])}}
     h.push([x,0,noms])}
-  const li=h,dir=li.filter(q=>q[2].some(n=>P[n].s)),aut=li.filter(q=>!q[2].some(n=>P[n].s));
+  const li=h,dir=li.filter(q=>q[2].some(n=>P[n].s)),har=li.filter(q=>!dir.includes(q)&&q[2].some(n=>P[n].b==='Hardy')),aut=li.filter(q=>!dir.includes(q)&&!har.includes(q));
   const lg=([x,,n])=>{const e=E[x],dbl=n.length>1;return`<li class="ev"><time>${esc(date(e))}</time><div>${verbe(e)} : ${n.map(id=>`<button data-pers="${id}" style="color:${col(P[id])}">${esc(P[id].nom)}</button>`).join(' et ')}${e[5]&&!dbl?`<small>${esc(suite(e))}</small>`:''}</div></li>`};
-  affiche((sel&&sel.length===1?`<button class="retour" data-lig="${sel[0]}">Retour aux ${NOMS[sel[0]]}</button>`:RET)+`<h2>${esc(l[0])}</h2><p class="doux">${esc(D.nd[l[1]]||l[1])}. ${li.length} événement${li.length>1?'s':''} connu${li.length>1?'s':''}.</p>${voir(l[0])}${dir.length?`<h3>Ancêtres directs</h3><ul>${dir.map(lg).join('')}</ul>`:''}${aut.length?`<h3>Frères, sœurs et familles par alliance</h3><ul>${aut.map(lg).join('')}</ul>`:''}`);
+  affiche((sel&&sel.length===1?`<button class="retour" data-lig="${sel[0]}">Retour aux ${NOMS[sel[0]]}</button>`:RET)+`<h2>${esc(l[0])}</h2><p class="doux">${esc(D.nd[l[1]]||l[1])}. ${ev.every(x=>E[x][7])?'Un souvenir de famille, sans document':`${li.length} événement${li.length>1?'s':''} connu${li.length>1?'s':''}`}.</p>${voir(l[0])}${dir.length?`<h3>Ancêtres directs</h3><ul>${dir.map(lg).join('')}</ul>`:''}${har.length?`<h3>Les Hardy</h3><ul>${har.map(lg).join('')}</ul>`:''}${aut.length?`<h3>Frères, sœurs et familles par alliance</h3><ul>${aut.map(lg).join('')}</ul>`:''}`);
   if(z){der=null;va({k:Math.max(V.k,7),x:W/2-l[2]*Math.max(V.k,7),y:H/2-l[3]*Math.max(V.k,7)})}}
 function ouvrePers(id){pers=id;lieu=null;const p=P[id],ev=evDe[id]||[];affiche((sel&&sel.length===1?`<button class="retour" data-lig="${sel[0]}">Retour aux ${NOMS[sel[0]]}</button>`:RET)+`<h2>${esc(p.nom)}</h2><p>${esc([vie(p),p.m].filter(Boolean).join('. '))}</p><p class="doux">${esc(p.ro)}, branche ${esc(p.b)}. ${p.st==='Prouvé'?'Filiation prouvée. '+esc(cap(p.pq||'')):''}</p>${doute(id)}<p><a class="fiche" href="#personne-${p.k}">Voir sa page</a></p><h3>Lieux connus</h3><ul>${ev.map(x=>evL(x)).join('')||'<li class="doux">Aucun lieu connu.</li>'}</ul>`);if(ev.length)cadre(ev.map(x=>[L[E[x][4]][2],L[E[x][4]][3]]),3)}
 $('pan').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if('retour'in d){q0='';accueil();VUES['Toute la carte']()}else if(d.lig)ouvreLig([+d.lig]);else if(d.cote)ouvreLig(d.cote.split(',').map(Number));else if(d.lieu){pers=null;ouvreLieu(+d.lieu,true)}else if(d.pers)ouvrePers(d.pers)});
