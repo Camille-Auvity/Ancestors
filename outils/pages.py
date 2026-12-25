@@ -909,3 +909,46 @@ page('rue-du-pont-1868','naissance-armand-theophile-desjardins-1868',RD+'Naissan
   ('marge','parent','Trois ans plus tard',"L'enfant dénommé ci-contre a été reconnu et légitimé par le mariage de Théophile Desjardins avec la demoiselle Marie Adolphine Leblanc","Le mariage est du 10 juillet 1871.",[[1118,730,1366,1005]])],
  ["N° 5. L'an mil huit cent soixante-huit, {date|le quinze Janvier}, à quatre heures du soir, pardevant nous, Alexandre Philippe Adrien Caudmont, Maire (…) a comparu {sage|Décarpigny Jeanne Thérèse, âgée de quarante-quatre ans, sage-femme, domiciliée à Paillencourt}, laquelle nous a présenté un enfant du sexe masculin, {date|né aujourd'hui, à neuf heures du matin}, de {mere|Leblanc Adolphine, âgée de vingt ans, journalière}, domiciliée en cette Commune, et {inconnu|d'un père inconnu}, et auquel elle a déclaré vouloir donner les prénoms de {enfant|Armand-Théophile}, le dit enfant {lieu|né en la demeure de sa mère, sise en cette Commune, rue du Pont}. (…)","En marge : Enfant naturel non reconnu. {marge|L'enfant dénommé ci-contre a été reconnu et légitimé par le mariage de Théophile Desjardins avec la demoiselle Marie Adolphine Leblanc, qui a eu lieu en cette commune le dix juillet mil huit cent soixante et onze.}"],
  mots=[['Enfant naturel',"Né de parents qui ne sont pas mariés."],['Légitimer',"Donner à un enfant, par le mariage des parents, les mêmes droits que s'il était né après."]],apports=[['Lu',"La rue, la mère et la reconnaissance de 1871."]])
+
+# ---------- Maisons des Hardy
+HN,n1,n2=montage('Naissance-Henri-Hardy-1893.jpg',[(SI+'naissance-henri-hardy-1.jpg',(1010,615,1815,1200)),(SI+'naissance-henri-hardy-2.jpg',(410,85,1010,465))])
+page('ruvet-1893','naissance-henri-hardy',HN,"La naissance d'Henri, à Ruvet",[0,0,805,979],
+ "Émile et Marie Zélia sont vignerons tous les deux, dans un hameau de Charly-sur-Marne.",
+ [('date','lieu','La date',"né […] hier neuf juillet, à deux heures du soir","",[n1(1190,1042,1672,1049,18)]),
+  ('pere','epoux','Le père',"Monsieur Hardy Émile Ernest, âgé de vingt-neuf ans, vigneron","",[n1(1325,903,1775,898,18),n1(1190,936,1522,942,17)]),
+  ('lieu','lieu','Le hameau',"domicilié à Ruvet, hameau de cette commune […] né en sa demeure","Ruvet existe toujours, au milieu des vignes.",[n1(1525,943,1775,945,17),n1(1190,970,1465,974,17),n1(1558,1013,1790,1015,17)]),
+  ('mere','parent','La mère',"dame Bourniche Marie Zélia, âgée de dix-neuf ans, vigneronne, son épouse","",[n1(1395,1078,1765,1082,18),n1(1190,1110,1755,1120,18)]),
+  ('marge','temoin','En marge',"Marié à Saulchery le 14 Mars 1917 avec Michiel Ernestine Julia","",[R_(n1,1015,800,1068,1122)]),
+  ('aieul','parent','Le grand-père',"Hardy Jean Baptiste, âgé de soixante-sept ans, vigneron […] aïeul paternel de l'enfant","L'ancien berger est devenu vigneron. Il vit à Saulchery.",[n2(770,186,1008,186,18),n2(430,221,745,223,18),n2(430,292,950,294,17)])],
+ ["N° 42. L'An mil huit cent quatre-vingt-treize, le dix juillet, à onze heures du matin (…) a comparu {pere|Monsieur Hardy Émile Ernest, âgé de vingt-neuf ans, vigneron}, {lieu|domicilié à Ruvet, hameau de cette commune}, lequel nous a présenté un enfant du sexe masculin, {lieu|né en sa demeure} {date|hier neuf juillet, à deux heures du soir}, de lui déclarant et de {mere|dame Bourniche Marie Zélia, âgée de dix-neuf ans, vigneronne, son épouse}, auquel enfant il a été donné les prénoms de Henri Louis.","Le présent acte a été rédigé en présence de Messieurs Vincent Alfred, âgé de quarante-six ans, manouvrier, {aieul|Hardy Jean Baptiste, âgé de soixante-sept ans, vigneron}, tous deux domiciliés à Saulchery, Aisne, le premier oncle et {aieul|le second aïeul paternel de l'enfant}. (…)","En marge : {marge|Marié à Saulchery le 14 Mars 1917 avec Michiel Ernestine Julia.}"],
+ qui='henrih emileh bourniche jbh michiel',cote='Archives départementales de l’Aisne, Charly-sur-Marne, naissance n° 42 de 1893',apports=[['Lu',"Le hameau, les métiers et le grand-père."],['Pas dit',"Laquelle des maisons de Ruvet."]],aide="L'acte est à cheval sur deux pages. Les deux morceaux sont mis bout à bout.")
+page('fort-1906','recensement-pop-hardy-1906',SI+'recensement-pop-hardy-1906-1.jpg',"Le recensement de 1906 : rue du Fort",[1030,70,1950,1450],
+ "Au Pont, un hameau de Saulchery, beaucoup d'hommes travaillent pour les laiteries. Émile aussi.",
+ [('rue','lieu','La rue',"Le Pont, Rue du Fort","Ce nom a disparu des plans d'aujourd'hui.",[[1045,1220,1108,1445]]),
+  ('emile','epoux','Émile',"Hardy Émile, 1864, Blesmes, chef, garçon laitier chez Bezault, laitier en gros","Le vigneron de 1893 a changé de métier.",[b(1205,1186,1930,1187,18)]),
+  ('zelia','parent','Marie Zélia',"Bourniche Marie Zélia, 1873, Charly, épouse","",[b(1205,1232,1930,1233,19)]),
+  ('henri','epoux','Henri',"Hardy Henri, 1893, Charly, fils","Il a 12 ans. Il sera le père d'André.",[b(1205,1271,1930,1271,17)]),
+  ('autres','temoin','Les autres enfants',"Yvonne, 1896 ; Rosa, 1899 ; André, 1905","Ce petit André est l'oncle de l'autre André Hardy, né en 1920.",[b(1205,1312,1930,1312,17),b(1205,1350,1930,1350,17),b(1205,1390,1930,1390,17)])],
+ ["{rue|Le Pont. Rue du Fort.} Maison 1, ménage 1. {emile|355. Hardy Émile, 1864, Blesmes, fr., chef, garçon laitier, Bezault laitier en gros.} {zelia|356. Bourniche Marie Zélia, 1873, Charly, fr., épouse.} {henri|357. Hardy Henri, 1893, Charly, fr., fils.} {autres|358. Hardy Yvonne, 1896, do, fr., fille. 359. Hardy Rosa, 1899, do, fr., fille. 360. Hardy André, 1905, Saulchery, fr., fils.}"],
+ mots=MR,apports=[['Lu',"La rue, les six personnes et le métier d'Émile."]])
+page('fere-1920','naissance-andre-hardy',SI+'naissance-andre-hardy-1.jpg',"La naissance d'André, 12 rue de Fère",[988,776,1985,1462],
+ "Une adresse complète, avec le numéro. La marge résume le reste de sa vie.",
+ [('date','lieu','La date',"Le quatre Janvier mil neuf cent vingt, neuf heures du matin","",[b(1230,800,1940,800,19),b(1230,838,1368,838,17)]),
+  ('lieu','lieu',"L'adresse","est né rue de Fère n° 12","Son père y est installé depuis octobre 1919, d'après sa fiche militaire.",[b(1375,838,1705,836,18)]),
+  ('andre','epoux','Le bébé',"André Henri","",[b(1735,835,1962,832,20)]),
+  ('pere','parent','Le père',"Henri Louis Hardy, vingt-six ans, employé","Rentré de captivité quatorze mois plus tôt.",[b(1505,876,1970,872,20),b(1230,926,1402,926,18)]),
+  ('mere','parent','La mère',"Ernestine Julia Michiel, vingt-huit ans, sans profession","",[b(1500,924,1970,922,19),b(1230,966,1545,968,18)]),
+  ('pupille','temoin','1933',"Adopté par la Nation suivant jugement […] en date du 5 octobre 1933","Il a 13 ans. Son père est mort depuis quatre ans.",[[990,1015,1230,1250]]),
+  ('mariage','temoin','1947',"Contracté mariage en la mairie de Saint-Étienne le 1 avril 1947 avec Yvette Desjardins","",[[990,1280,1400,1443]]),
+  ('deces','temoin','1987',"Décédé à Valence (Drôme) le 10 Janvier 1987","",[[1435,1380,1970,1446]])],
+ ["{date|Le quatre Janvier mil neuf cent vingt, neuf heures du matin}, {lieu|est né rue de Fère n° 12}, {andre|André Henri}, du sexe masculin, de {pere|Henri Louis Hardy, vingt-six ans, employé}, et de {mere|Ernestine Julia Michiel, vingt-huit ans, sans profession}, domiciliés à Château-Thierry. Dressé le six Janvier mil neuf cent vingt (…).","En marge : {pupille|Adopté par la Nation suivant jugement du tribunal de 1re instance de Château-Thierry en date du 5 octobre 1933.} {mariage|Contracté mariage en la mairie de Saint-Étienne le 1 avril 1947 avec Yvette Desjardins.} {deces|Décédé à Valence (Drôme) le 10 Janvier 1987.}"],
+ cote='Archives départementales de l’Aisne, Château-Thierry, naissance n° 5 de 1920',mots=[['Adopté par la Nation',"L'État aide les enfants dont le père est mort ou blessé à cause de la guerre. On dit aussi « pupille de la Nation »."]],apports=[['Lu',"L'adresse, et les trois grandes dates de sa vie."]],aide="Les naissances des autres enfants, sur la même page, sont floutées.")
+H31,g0=montage('Recensement-1931-Hardy.jpg',[(SI+'recensement-1931-chateau-thierry-ernestine-andre-hardy-1.jpg',(85,650,1130,1605))])
+page('hardy-1931','recensement-1931-chateau-thierry-ernestine-andre-hardy',H31,"Le recensement de 1931 : Ernestine seule avec André",[0,0,1045,955],
+ "Henri est mort depuis deux ans. Ernestine et André sont restés dans la même maison.",
+ [('rue','lieu','La rue',"Village S[ain]t-Martin","",[R_(g0,115,665,185,1108)]),
+  ('num','lieu','Le numéro',"27","Trois ménages y vivent.",[R_(g0,213,1112,255,1160)]),
+  ('ernestine','epoux','La mère',"Hardy née Michel Ernestine, 1891, St-Cyr, chef, ménagère","L'agent écrit « Michel » au lieu de Michiel.",[R_(g0,322,1503,1005,1548)]),
+  ('andre','parent','Le fils',"Hardy André, 1920, Château-Thierry, enfant","Il a 11 ans.",[R_(g0,322,1549,935,1582)])],
+ ["{rue|Village St-Martin.} Maison {num|27}. Ménage 2483. {ernestine|7199. Hardy née Michel Ernestine, 1891, St Cyr, do, chef, ménagère.} {andre|7200. do André, 1920, Ch[âteau]-Thierry, do, enfant.}"],
+ mots=MR,apports=[['Lu',"L'adresse et les deux personnes."]],aide="Les lignes des voisins sont floutées, car certains sont peut-être encore en vie.")
