@@ -55,7 +55,7 @@ export function pose(r,x,D){
  if(k==='metiers')r.querySelectorAll('.t-gen').forEach(g=>g.scrollLeft=g.scrollWidth);
  if(k!=='tailles')return;
  let q='1',o='a';const ra=r.querySelector('.t-rang'),dit=r.querySelector('.t-dit');
- const montre=i=>{const t=T.tl[i];ra.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));dit.innerHTML=`<b>${esc(t.n)}</b>, né en ${t.a} : ${metre(t.cm)}. Cheveux ${esc(t.ch)}, yeux ${esc(t.yx)}. ${INS[t.ins]||''} ${esc(t.no)} <a href="#personne-${t.k}">Sa page</a>${t.li?` <a href="${esc(t.li)}" target="_blank" rel="noopener">La fiche aux archives</a>`:''}`};
+ const montre=i=>{const t=T.tl[i];ra.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));dit.innerHTML=`<b>${esc(t.n)}</b>, né en ${t.a} : ${metre(t.cm)}.${t.ch?` Cheveux ${esc(t.ch)}, yeux ${esc(t.yx)}.`:''} ${INS[t.ins]||''} ${esc(t.no)} <a href="#personne-${t.k}">Sa page</a>${t.li?` <a href="${esc(t.li)}" target="_blank" rel="noopener">La fiche aux archives</a>`:''}`};
  const ok=choisi&&deF(D,choisi);if(choisi)r.querySelector('.t-choix').hidden=true;
  const trace=()=>{const l=T.tl.map((t,i)=>({...t,i})).filter(t=>ok?ok(t.k):!q||t.d).sort((a,b)=>a[o]-b[o]||a.a-b.a),m=l.length&&Math.round(l.reduce((s,t)=>s+t.cm,0)/l.length);
   if(!l.length){r.querySelector('.t-toise').hidden=true;dit.textContent=`Aucune fiche militaire retrouvée dans la famille ${nomF(D,choisi)} pour l’instant.`;return}

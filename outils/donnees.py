@@ -233,7 +233,9 @@ for k,p in P.items():
             e.append((r[1],re.sub(r'\s*\((dit par|témoignage)[^)]*\)','',r[3]),r[2],''))
     if k=='alphonse':e+=[('1921-04-08','Armée : 12e régiment du génie',None,'Sapeur, il part avec les troupes françaises en Allemagne, dans les pays rhénans. Il rentre chez lui le 29 mai 1923.'),('1940-02-24','Rappelé à l’armée',None,'En mars 1940, il est classé comme cultivateur et renvoyé à sa ferme.')]
     if k in G and k not in('alphonse','auguste','mariusj','husson'):
-        g=G[k];e.append((re.match(r'\d*',g[1])[0],'Armée : '+g[2] if g[2] not in('Inconnue','Inconnu','Aucun','Aucun régiment') else 'Armée',None,(g[3]+' '+g[4]+('.' if g[4] and g[4][-1]!='.' else '')) ))
+        g=G[k]
+        if g[3].startswith('Tirage au sort, '):x=g[3][16:];e.append((g[1][:4],'Tirage au sort',None,x[0].upper()+x[1:]+' '+g[4]+'.'))
+        else:e.append((re.match(r'\d*',g[1])[0],'Armée : '+g[2] if g[2] not in('Inconnue','Inconnu','Aucun','Aucun régiment') else 'Armée',None,(g[3]+' '+g[4]+('.' if g[4] and g[4][-1]!='.' else '')) ))
     if p['de'] and p['de'][0]!='>' :e.append((p['de'],'Décès',p['del_'],''))
     e+=famille(k,e)
     fin=an(p['de']) or 9999

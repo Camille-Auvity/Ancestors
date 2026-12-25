@@ -323,6 +323,9 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
 .pt[data-p]{cursor:pointer}.pt circle{fill:var(--encre);stroke:#fff;stroke-width:2}.pt .petit{fill:#c23a55}
 .pt text{font:700 16px "Alegreya Sans",sans-serif;fill:var(--encre)}.pt .no{fill:#fff;text-anchor:middle;font-size:15px}.pt .nom{stroke:#fff;stroke-width:4;paint-order:stroke}
 .loin .petit,.loin .petit~.nom,.petite.loin .nom{display:none}
+.doc.large .doc-c{grid-template-columns:1fr;gap:18px}
+@media(min-width:861px){.doc.large .doc-im{position:relative;top:0;width:100%}.doc.large .doc-t{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px}.doc.large .doc-t .aide{grid-column:1/-1}}
+.doc.large .passe{display:flex;flex-direction:column;align-items:flex-start}
 .voyage .doc-c{grid-template-columns:1fr;gap:16px}.voyage .doc-im{position:relative;top:0;width:100%}
 .voyage .doc-t{display:grid;grid-template-columns:repeat(4,1fr);gap:0 18px}.voyage .passe{height:100%;display:flex;flex-direction:column}
 .voyage i{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:var(--encre);color:#fff;font-style:normal;font-size:16px;margin-right:8px}

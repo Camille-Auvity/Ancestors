@@ -47,14 +47,15 @@ for i,pg,cadre,y,n,e,k,no in HARDY:
     sg.append(dict(a=y,n=ty(n),e=e,k=k,f='Hardy',no=ty(no),im=fi,w=w,h=h,ac='',fe=i,t=x['t'],d=x.get('d') or '',l=x.get('l') or '',s='',li=''))
 sg.sort(key=lambda s:s['a'])
 T={r['id']:r for r in lire('tailles.csv')};tl=[]
-SUP={'P528':('Jean Rapinat',1858),'P530':('Pierre Rapinat',1862),'P514':('Jean Gabriel Danton',1874),'P563':('Charles Geoffroy',1878)}
+SUP={'P528':('Jean Rapinat',1858),'P530':('Pierre Rapinat',1862),'P514':('Jean Gabriel Danton',1874),'P563':('Charles Geoffroy',1878),
+ 'P584':('Henri Victor Aimé',1881),'P601':('Auguste Dagois',1882),'P594':('Pierre Auguste Pourchy',1869),'P596':('Félix Émile Lhermitte',1866),'P296':('Émile Ernest Hardy',1864),'P568':('François Telle',1851),'P361':('Pierre François Telle',1823),'P571':('Gilbert Dagois',1840),'P575':('Jean Dagois',1849)}
 FE={os.path.basename(x['f']) if 'f' in x else x['id']:x for x in J('donnees/feuilles.json')}
 for l in data.TA.strip().split('\n'):
     i,cm,ch,yx,ins,no,fi,co,vu,li=(l.split('|')+['']*10)[:10]
     n,b=(T[i]['nom'],int(T[i]['naissance'])) if i in T else SUP[i]
     c=qui(n,b)
     if len(c)!=1:print('à préciser :',i,n,b,[p['id'] for p in c]);continue
-    p=c[0];tl.append(dict(k=p['id'],n=p['n'],f=p['f'],a=b,cm=int(cm),ch=ch,yx=yx,ins=ins,d=1 if p.get('so') else 0,no=ty(no),s=ty(co)+(f', vue {vu}' if vu else ''),li=li))
+    p=c[0];tl.append(dict(k=p['id'],n=p['n'],f=p['f'],a=b,cm=int(float(cm)),ch=ch,yx=yx,ins=ins,d=1 if p.get('so') else 0,no=ty(re.sub(r'\s*Page pas encore[^.]*\.','',no)),s=ty(co)+(f', vue {vu}' if vu else ''),li=li))
 src=open(V+'source/page.py').read();G='https://gallica.bnf.fr/ark:/12148/'
 six=eval(re.search(r'^P=(\[.*?^\(.*?\)\])',src,re.S|re.M)[1]);svg=re.search(r'<svg.*?</svg>',open(V+'index.html').read(),re.S)[0]
 vo=[dict(l=r['lieu'],n=r['disque'],c=ty(r['contenu']),i=ty(r['interpretes']),h=r['lien']) for r in lire('voix-berry-1913.csv')]

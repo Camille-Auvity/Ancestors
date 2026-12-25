@@ -24,13 +24,14 @@ function brancher(el,zones,plein,{marge=.12,mini=.36,apres}={}){
  return vise}
 
 export function poserDocument(el,d){
- const[a,b,c,e]=d.cadre,t=Object.fromEntries(d.passages.map(p=>[p.id,p.type])),z=Object.fromEntries(d.passages.map(p=>[p.id,p.zones.map(zone)]));
+ const[a,b,c,e]=d.cadre,R=(c-a)/(e-b),lim=R>2.4&&innerWidth<=860?2:R,m=((c-a)/lim-(e-b))/2,plein=[a,b-m,c,e+m],t=Object.fromEntries(d.passages.map(p=>[p.id,p.type])),z=Object.fromEntries(d.passages.map(p=>[p.id,p.zones.map(zone)]));
+ el.classList.toggle('large',R>2.4);
  el.innerHTML=`<header><h3>${esc(d.titre)}</h3><p class="quand">${esc(d.date)}, ${esc(d.lieu)}</p><p>${esc(d.resume)}</p></header>
- <div class="doc-c"><div class="doc-im" style="--r:${((c-a)/(e-b)).toFixed(3)}"><svg role="img" aria-label="${esc(d.titre)}"><image href="documents/${d.id}-v.jpg" x="${a}" y="${b}" width="${c-a}" height="${e-b}" preserveAspectRatio="none"/>${d.passages.map(p=>p.zones.map(k=>`<polygon class="${p.type}" data-p="${p.id}" points="${k.p.map(q=>q.join()).join(' ')}"/>`).join('')).join('')}</svg><button class="tout-voir">Revoir tout le document</button></div>
+ <div class="doc-c"><div class="doc-im" style="--r:${lim.toFixed(3)}"><svg role="img" aria-label="${esc(d.titre)}"><image href="documents/${d.id}-v.jpg" x="${a}" y="${b}" width="${c-a}" height="${e-b}" preserveAspectRatio="none"/>${d.passages.map(p=>p.zones.map(k=>`<polygon class="${p.type}" data-p="${p.id}" points="${k.p.map(q=>q.join()).join(' ')}"/>`).join('')).join('')}</svg><button class="tout-voir">Revoir tout le document</button></div>
  <div class="doc-t"><p class="aide">Touchez une phrase pour la voir de près.</p>${d.passages.map(p=>`<button class="passe" data-p="${p.id}" aria-pressed="false"><b>${esc(p.nom)}</b><span><span class="m ${p.type}">${esc(p.lu)}</span></span>${p.note?`<small>${esc(p.note)}</small>`:''}</button>`).join('')}</div></div>
  <details><summary>Le texte, mot à mot</summary><div class="mot-a-mot">${d.lignes.map(l=>`<p>${morceaux(l,t)}</p>`).join('')}${d.aide?`<p class="aide">${esc(d.aide)}</p>`:''}${d.mots.length?`<dl>${d.mots.map(([m,x])=>`<div><dt>${esc(m)}</dt><dd>${esc(x)}</dd></div>`).join('')}</dl>`:''}</div></details>
  <p class="doc-p"><a href="#document-${d.id}">Ouvrir le document en grand</a><span>Source : ${esc(d.source)}</span></p>`;
- brancher(el,z,d.cadre)}
+ brancher(el,z,plein,R>2.4?{mini:.3}:{})}
 
 export function poserVoyage(el,d){
  const z=Object.fromEntries(d.etapes.map(e=>[e.id,[e.b]])),plein=[0,0,d.w,d.h];

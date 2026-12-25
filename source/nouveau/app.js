@@ -77,7 +77,7 @@ const descente=n=>{const o=[];if(n==='Hardy'){const y=SOSA[15],m=SOSA[7];o.push(
 const V={};
 const metre=c=>`${Math.floor(c/100)} m ${String(c%100).padStart(2,'0')}`;
 // Ce que l'on sait du corps et de la main : signature et signalement militaire
-const deLui=id=>{const s=TRACES.sg.find(x=>x.k===id),t=TRACES.tl.find(x=>x.k===id);return(s?`<figure class="t-main"><a href="#${s.ac?'acte-'+s.ac:'actes-'+s.fe}"${s.ac?'':` data-photo="${s.fe}"`}><img src="images/signatures/${s.im}" alt="Sa signature : ${esc(s.e)}" width="${s.w}" height="${s.h}" loading="lazy"></a><figcaption>Sa signature en ${s.a}</figcaption></figure>`:'')+(t?`<p class="t-corps">Il mesurait <a href="#traces-tailles">${metre(t.cm)}</a>. Cheveux ${esc(t.ch)}, yeux ${esc(t.yx)}, d’après sa fiche militaire.</p>`:'')};
+const deLui=id=>{const s=TRACES.sg.find(x=>x.k===id),t=TRACES.tl.find(x=>x.k===id);return(s?`<figure class="t-main"><a href="#${s.ac?'acte-'+s.ac:'actes-'+s.fe}"${s.ac?'':` data-photo="${s.fe}"`}><img src="images/signatures/${s.im}" alt="Sa signature : ${esc(s.e)}" width="${s.w}" height="${s.h}" loading="lazy"></a><figcaption>Sa signature en ${s.a}</figcaption></figure>`:'')+(t?`<p class="t-corps">Il mesurait <a href="#traces-tailles">${metre(t.cm)}</a>${t.ch?`. Cheveux ${esc(t.ch)}, yeux ${esc(t.yx)}`:''}, d’après ${t.ch?'sa fiche militaire':'le registre du tirage au sort'}.</p>`:'')};
 V['']=()=>arbreVivant('');
 export const accueilVolet=()=>{const nb=A.p.length;return`<div class="v-accueil"><p class="v-mode">Touchez un nom : sa vie s’ouvre sous l’arbre. Pincez ou faites rouler la molette pour vous approcher.</p>
  <button class="champ" data-cherche>${ico('loupe')}Un prénom, un nom, un village</button>

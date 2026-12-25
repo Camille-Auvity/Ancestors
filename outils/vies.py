@@ -331,6 +331,32 @@ Il meurt à Château-Thierry le 26 mai 2013, à 93 ans.
 Denise épouse Maurice Lepreux à Chierry, près de Château-Thierry, le 23 février 1948. Elle a 21 ans, lui 27. C'est la mention écrite en marge de l'acte de naissance de Maurice qui donne son nom complet.
 Le fichier des décès de l'Insee connaît une Denise Germaine Rosalie Noël, née à Château-Thierry le 17 juillet 1926 et morte dans la même ville le 21 avril 2009, à 82 ans. Les trois prénoms, le nom et la ville concordent : c'est très probablement elle. Son acte de naissance le confirmerait et donnerait ses parents.
 Maurice meurt quatre ans après elle, à Château-Thierry lui aussi.
+@ljtelle
+Louis Jules naît à Fins, dans la Somme, le même jour que Pierre François, et des mêmes parents. C'est son jumeau. On ne le connaît que par une ligne du registre du tirage au sort de 1843. Il est alors journalier à Saint-Quentin et il a eu le pied droit cassé. On ne sait pas s'il a été soldat, ni ce qu'il est devenu.
+@francoist51
+François naît à Ham au printemps 1851. Il est manouvrier et mesure 1,57 mètre. Il sert quatre ans au 124e régiment d'infanterie, de la fin de 1872 à novembre 1876.
+@emilelh
+Félix Émile est l'aîné d'Angèle, avec vingt ans de plus qu'elle. Il est manouvrier, puis garçon d'écurie. Il sert trois ans dans un régiment de cavalerie, le 14e chasseurs.
+Il s'installe ensuite à Levallois-Perret en 1894, puis à Paris, rue de Berri, rue des Acacias et rue du Renard. En 1904, il est à Neuilly-sur-Seine. L'armée le libère en 1912, deux ans avant la guerre.
+@hvaime
+Henri Victor est cultivateur, comme son père. Il fait trois ans de service à cheval, de 1902 à 1905.
+Il est aux armées du 7 août 1914 à l'armistice, dans le train des équipages, qui transporte les vivres, les munitions et les blessés. Le 2 septembre 1918, il est gazé et passe une semaine à l'hôpital. En février 1919, il rentre à Combe de Mars.
+@augusted
+Auguste est le fils de Gilbert Dagois, le cadet. Il est cultivateur à Préveranges et mesure 1,60 mètre. Comme soutien de famille, il ne fait que dix mois de service.
+Il est aux armées dès le 4 août 1914. À partir d'octobre 1915, il transporte les munitions de l'artillerie. Il rentre à Préveranges en février 1919 et reçoit deux médailles. En 1923, il a deux enfants.
+@augustepo
+Pierre Auguste est l'aîné de sept enfants. Il quitte Agnielles pour la Provence : Salon, Pierrevert, Manosque, Lurs.
+Il a 44 ans quand la guerre commence. Il garde des voies ferrées à Montélimar, puis travaille à la poudrerie de Saint-Chamas. En 1917, on le renvoie à sa ferme, puis on le rappelle au 141e d'infanterie. Il rentre pour de bon en novembre 1918, à 48 ans.
+@pierrepo
+Pierre est l'aîné de Jean Auguste. Il est cultivateur à Agnielles et ne sait ni lire ni écrire. À 20 ans, l'armée le juge trop faible. Veuf en 1866, il est remarié avant 1872.
+@gilbertd40
+Gilbert est l'aîné des frères de Catherine. Il est cultivateur, mesure 1,61 mètre et voit mal. À 20 ans, l'armée le juge impropre au service.
+@louisd44
+Louis est maçon. À 20 ans, l'armée l'exempte parce qu'il est trop petit.
+@jeand50
+Jean est tisserand, comme son père. Il mesure 1,65 mètre. Il a mal à la poitrine « par suite d'efforts », et l'armée l'exempte.
+@gilbertd55
+Gilbert porte le même prénom que son frère aîné. L'armée le trouve trop faible et le fait revenir deux années de suite. On ne connaît pas la décision finale. En 1891, il loge son vieux père à Villeneuve. Son fils Auguste fera toute la guerre de 14.
 @lhermitte
 Angèle est la dernière d'une famille de domestiques et de manouvriers de l'Aisne. Son père a 47 ans à sa naissance, sa mère bientôt 43. Son frère Félix Émile est né vingt ans avant elle.
 Elle épouse Louis Lepreux en 1908 et le suit de gare en gare. Elle met au monde au moins six enfants. L'un d'eux, René Louis, est probablement mort tout petit, en 1910.
@@ -402,7 +428,8 @@ En 1926, il vit à Château-Thierry avec sa femme et leur fils André. Il meurt 
 @michiel
 Ernestine épouse Henri pendant une permission de 1917. Sept mois après, il est porté disparu. Il revient, mais elle est veuve à 38 ans. En 1931, elle vit toujours au 27, Village Saint-Martin, avec son fils André.
 @emileh
-Émile est garçon laitier, vigneron, puis garde champêtre. C'est lui qui écrit à la Croix-Rouge, à la fin de 1917, pour retrouver son fils Henri. Il l'a revu avant de mourir, en avril 1921.
+Émile est garçon laitier, vigneron, puis garde champêtre. Il fait près de trois ans de service dans l'infanterie, de 1885 à 1888, et devient caporal. Il a les yeux bruns, une fossette au menton et mesure 1,70 mètre.
+C'est lui qui écrit à la Croix-Rouge, à la fin de 1917, pour retrouver son fils Henri. Il l'a revu avant de mourir, en avril 1921.
 @jbh
 Jean-Baptiste est berger à La Chapelle-sur-Chézy en 1857, puis vigneron. Aucun acte ne nomme ses parents. La famille de Louis Germain Hardy vivait dans ce même village en 1846 : il est très probablement son fils.
 @louisgerm
@@ -417,7 +444,7 @@ Ils ne le savaient peut-être pas : tous deux descendent d'une même femme, Mart
 @cduplaix
 Catherine perd son père avant ses 11 mois. Elle se marie à 16 ans. Son oncle Antoine Saunier et Michel Duplaix sont témoins.
 @jdagois
-Jean est tisserand à Buzé, à Préveranges, où il vit avec ses parents. Il ne sait pas signer. En 1839, il épouse une orpheline, Marie Rupon. Il est encore vivant en 1891. Il a 77 ans et habite Villeneuve, chez le plus jeune de ses deux fils appelés Gilbert.
+Jean est tisserand à Buzé, à Préveranges, où il vit avec ses parents. Il ne sait pas signer. À 20 ans, l'armée l'exempte : « faible complexion ». En 1839, il épouse une orpheline, Marie Rupon. Il est encore vivant en 1891. Il a 77 ans et habite Villeneuve, chez le plus jeune de ses deux fils appelés Gilbert.
 @rupon
 Marie perd sa mère en 1833 et son père en décembre 1838. Deux mois après, elle se marie. Comme elle est mineure et orpheline, un conseil de famille se réunit à Boussac et lui donne un curateur, Gilbert Cotineau. Elle meurt à Villeneuve à 52 ans environ.
 @mrupon
@@ -463,17 +490,17 @@ Julie est ouvrière en soie. Au moment de se marier, on découvre que sa naissan
 @jpaime
 Jean Pierre et sa femme Jeanne Chambonnet vivaient dans le même hameau, Magnanoux, avant de se marier. Ni eux ni leurs parents ne savaient écrire.
 @jpourchy
-Jean Auguste signe « Pourchi ». Il naît à Agnielles, un village des Hautes-Alpes aujourd'hui dans la commune d'Aspres-sur-Buëch. Il quitte la montagne pour le chemin de fer. En 1875, il est employé à Veynes, en 1896 il habite Reillanne, en 1911 il est concierge à Avignon, à près de 70 ans.
+Jean Auguste signe « Pourchi ». Il naît à Agnielles, un village des Hautes-Alpes aujourd'hui dans la commune d'Aspres-sur-Buëch. Au tirage au sort, à 20 ans, on le juge trop faible pour l'armée. Il quitte la montagne pour le chemin de fer. En 1875, il est employé à Veynes, en 1896 il habite Reillanne, en 1911 il est concierge à Avignon, à près de 70 ans.
 @uzet
 Son mariage et sa naissance restent à trouver. En 1911, elle est concierge à Avignon avec son mari, et le recensement l'appelle Angéline.
 @pmpourchy
-Pierre Michel est cultivateur à Agnielles. Il sait signer, « pierre pourchi », quand son père ne sait pas.
+À 20 ans, Pierre Michel est berger dans les Bouches-du-Rhône. Au tirage au sort, son père se présente à sa place, et l'armée le libère en avril 1826. Il est ensuite cultivateur à Agnielles. Il sait signer, « pierre pourchi », quand son père ne sait pas.
 Il possède une maison sous l'église d'Agnielles et plus de 6 hectares. Il vit encore en 1851. Le cadastre passe au nom de ses héritiers en 1856.
 @mltelle
 Marie Louise Philomène naît à l'Hôtel-Dieu de Saint-Quentin, cinq mois avant le mariage de ses parents. Elle est manouvrière à Ham. À 41 ans, elle a une fille, Marie Philomène, sans être mariée. Elle attend 1909 pour la reconnaître, un mois avant que sa fille se marie.
 À Ham, on la retrouve rue Saint-Martin à 5 ans, rue des Cordeliers en 1906, puis rue de la Gendarmerie, chez une autre de ses filles. Elle y vit encore en 1931, à 85 ans.
 @pftelle
-Pierre François est charretier. Il naît à Fins et travaille à Ham. Sa femme est festonneuse : elle brode le bord des tissus.
+Pierre François est charretier. Il naît à Fins et travaille à Ham. Sa femme est festonneuse : elle brode le bord des tissus. À 20 ans, il est journalier à Saint-Quentin. L'armée l'exempte à cause d'une cicatrice au front. Le même registre cite son frère jumeau, Louis Jules.
 En 1851, il est manouvrier et habite rue Saint-Martin, avec quatre enfants. En 1881, à 58 ans, il est journalier rue du Grenier à Sel.
 @pftelle0
 À son baptême, son parrain s'appelle Pierre Alexis Langrené. Plus tard, deux actes l'appellent Pierre Alexis, lui aussi. Il est journalier.

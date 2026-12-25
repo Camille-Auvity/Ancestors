@@ -1402,3 +1402,162 @@ page('danton-vincennes','registre-matricule-jean-gabriel-danton-1874',MT+'Jean-G
   ('clugnat','parent','La guerre',"Clugnat, village de Pradelette, 9 septembre 1914","Un mois après la mobilisation, il est rentré au pays. L'artillerie l'appelle en novembre, à 40 ans.",[(1265,1894,1800,1955)])],
  ["Localités successives habitées. {rue7|Juin 1898, Vincennes, rue de Paris, n° 7}. {rue74|28 juin 1898, Vincennes, rue de Paris, 74}. Mai 1900, [commune peu lisible], Chalon-sur-Saône. {retour|10 mai 1903, Vincennes, 74, rue de Paris}. {clugnat|9 septembre 1914, Clugnat, village Pradelette}."],
  date='1898-1914',lieu='Guéret (Creuse)',cote=CS+'classe 1894, matricule 619',apports=[['Lu',"Les adresses et les dates."],['Recoupé',"Félix et Jean Rapinat, ses beaux-frères, habitent Vincennes et Saint-Mandé à partir de 1912."]])
+
+# ---------- Services militaires des familles des épouses et des Hardy (25/12)
+# Zones lues sur une vue de 1900 px de haut ou de large (échelle s). Q(...) assemble l'en-tête et la ligne de l'homme.
+def Q(nom,f,s,bandes,cache=()):
+    r=montage(nom,[(f if isinstance(f,str) else f[i],tuple(round(v*s) for v in z)) for i,z in enumerate(bandes)],[(i,*(round(v*s) for v in z)) for i,z in cache])
+    o=[(lambda g:lambda x0,y0,x1,y1:(lambda q:[q[0],q[1],q[2],q[3]])(g(x0*s,y0*s,x1*s,y1*s,0)))(g) for g in r[1:]]
+    w,h=Image.open(r[0]).size
+    return [r[0],[0,0,w,h]]+o
+MG=F+'%s/guerres/';TS="La liste des jeunes gens de 20 ans du canton. Chacun a tiré un numéro : il est dans la colonne du début."
+TI=[['Tirage au sort',"Avant 1905, l'armée ne prenait pas tout le monde. Chaque garçon de 20 ans tirait un numéro. Les petits numéros partaient, les grands restaient en général chez eux."],['Conseil de révision',"Les médecins et les élus qui examinent les jeunes gens et décident qui est bon pour le service."]]
+f,c,A_=Q('Tirage-1825-Pierre-Michel-Pourchy.jpg',MG%'pourchy'+'Tirage-au-sort-1825-Pierre-Michel-Pourchy-1805-1R531-vue37.jpg',7374/1900,[(155,68,1790,405)])
+page('tirage-pourchy-1825','tirage-1825-pierre-michel-pourchy',f,"Pierre Michel, le berger absent",c,TS+" Pierre Michel a le 49.",
+ [('nom','epoux','Pierre Michel',"49. Pourcy, pierre michel","Le nom est écrit comme on l'entend.",[A_(172,245,335,325)]),
+  ('ne','lieu','Sa naissance',"12 floréal an 13","Le 2 mai 1805, dans le calendrier de la Révolution.",[A_(336,245,412,362)]),
+  ('parents','parent','Où il vit',"Né à Agnielles ; dép[artemen]t des Bouches du rhône ; fils de Joseph et d'aubespin françoise","Il est loin de chez lui, en Provence.",[A_(415,228,570,398)]),
+  ('berger','epoux','Son métier',"Berger","",[A_(574,300,662,330)]),
+  ('pere','temoin','Son père est là pour lui',"Propre au Service, absent, représenté par Son père","Il est jugé bon sans avoir été vu. Sa taille n'est pas remplie.",[A_(854,238,962,330)]),
+  ('libre','parent','Libéré',"Libéré, décision du 11 avril 1826","Le même « id. » descend toute la page : les six jeunes gens sont libérés le même jour.",[A_(968,238,1268,295)])],
+ ["{nom|49. Pourcy, pierre michel}, {ne|12 floréal an 13}. {parents|Né à Agnielles, canton d'aspres, dép[artemen]t des h[au]tes alpes, résidant [dans le] dép[artemen]t des Bouches du rhône, fils de Joseph et d'aubespin françoise, domiciliés à Agnielles}. {berger|Berger}.",
+  "{pere|Propre au Service, absent, représenté par Son père}. {libre|Libéré, décision du 11 avril 1826, En vertu de l'art[icle] 17 de la Loi du 10 Mars 1818}."],
+ mots=TI,apports=[['Lu',"Son numéro, son métier, ses parents et la décision."],['Supposé',"Qu'il gardait des troupeaux qui passent l'hiver en Provence et l'été en montagne. Le registre dit seulement « berger »."]])
+f,c,H_,A_=Q('Tirage-1834-Jean-Dagois.jpg',[MG%'dagois'+'Tirage-au-sort-1834-Jean-Dagois-1814(pere-Catherine)-2R8-vue57.jpg']*2,2269/1900,[(128,92,1810,248),(128,620,1810,825)])
+page('tirage-dagois-1834','tirage-1834-jean-dagois',f,"Jean, le tisserand « de faible complexion »",c,TS+" Jean a le 45.",
+ [('nom','epoux','Jean',"45. Dagois, Jean","",[A_(190,635,386,745)]),
+  ('ill','epoux',"Il ne sait pas lire","illétré","Son acte de mariage dit aussi qu'il ne sait pas signer.",[A_(240,755,386,790)]),
+  ('ne','lieu','Sa naissance',"13 Juillet 1814","Son acte de naissance donne le 11. C'est lui qui fait foi.",[A_(390,650,455,785)]),
+  ('parents','parent','Ses parents',"fils de charles et de Duplaix cathérine, domiciliés à Préveranges","",[A_(460,742,650,808)]),
+  ('metier','epoux','Son métier',"tisserand","Écrit en travers de la colonne, faute de place.",[A_(655,640,718,755)]),
+  ('exempt','parent','Exempté',"exempté, faible compl[exi]on","Les six garçons de cette page du registre sont tous exemptés.",[A_(980,680,1290,722)])],
+ ["{nom|45. Dagois, Jean}. {ill|illétré}. {ne|13 Juillet 1814}. Né à Préveranges, canton de chateaumeillant, département du cher, résidant à Préveranges, {parents|fils de charles et de Duplaix cathérine, domiciliés à Préveranges}. {metier|tisserand}.",
+  "Observations du sous-préfet : faible complexion. Décision : {exempt|exempté, faible compl[exi]on}."],
+ mots=TI+[['Complexion',"La constitution physique. « Faible complexion » : trop fragile pour être soldat."]],apports=[['Lu',"Son numéro, son métier, ses parents et la décision."]],aide="L'en-tête du registre et la ligne de Jean, mis bout à bout.")
+f,c,H_,C_,A_=Q('Tirage-1860-Gilbert-Dagois.jpg',[MG%'dagois'+'Tirage-au-sort-1860-Gilbert-Dagois-1840(frere-Catherine)-2R104-vue27.jpg']*3,2309/1900,[(125,108,1790,248),(125,440,1790,630),(125,1192,1790,1386)])
+page('tirage-dagois-1860','tirage-1860-gilbert-dagois',f,"Gilbert, et un nom connu sur la même page",c,TS+" Gilbert a le 54. Quatre lignes plus haut, le 50 est un Cotineau.",
+ [('nom','epoux','Gilbert',"54. Dagois, gilbert, [né le] 28 mai 1840","Le jour se lit mal : 28 ou 25.",[A_(180,1205,452,1355)]),
+  ('parents','parent','Ses parents',"fils de jean et de Ripon marie","Ce sont aussi les parents de Catherine.",[A_(454,1312,640,1348)]),
+  ('vue','temoin','Ce qu\'il fait valoir',"1 m 61. mauvaise vue","",[A_(715,1280,860,1318)]),
+  ('exempt','parent','Refusé',"Impropre au service, faiblesse","",[A_(975,1232,1282,1308)]),
+  ('cotineau','epoux','François Cotineau',"50. Cotineau, françois, [né le] 5 juillet 1840, Laboureur, fils de vincent et de Thouzet marguerite","Vincent Cotineau et Marguerite Touzet sont les parents de Françoise, la femme de Gabriel Auvity. François est donc très probablement son frère.",[C_(180,455,452,605),C_(454,560,640,600)]),
+  ('exo','parent','Il paie pour ne pas partir',"Propre au service. EXONÉRÉ","De 1855 à 1868, une famille pouvait verser une somme à l'État pour éviter le service.",[C_(975,480,1115,552),C_(1355,490,1530,565)])],
+ ["{cotineau|50. Cotineau, françois, 5 juillet 1840, Laboureur, fils de vincent et de Thouzet marguerite}, domiciliés à Préveranges. 1 m 64. Faible de constitution. {exo|Propre au service. EXONÉRÉ}.",
+  "{nom|54. Dagois, gilbert, 28 mai 1840}. (0) [il ne sait ni lire ni écrire]. Né à Préveranges, {parents|fils de jean et de Ripon marie}, domiciliés à Préveranges. Cultivateur. {vue|1 m 61. mauvaise vue}. {exempt|Impropre au service, faiblesse}."],
+ mots=TI+[['Exonéré',"Dispensé contre de l'argent versé à l'État."]],apports=[['Lu',"Les deux lignes et leurs décisions."],['Très probable',"Que François soit le frère de Françoise Cotineau : mêmes parents, même commune."]],aide="L'en-tête du registre et deux lignes de la même page, mis bout à bout.",qui='gilbertd40 cotineau vcotineau')
+f,c,H_,A_=Q('Tirage-1864-Louis-Dagois.jpg',[MG%'dagois'+'Tirage-au-sort-1864-Louis-Dagois-1844(frere-Catherine)-2R121-vue33.jpg']*2,2266/1900,[(72,92,1862,258),(72,636,1862,832)])
+page('tirage-dagois-1864','tirage-1864-louis-dagois',f,"Louis, trop petit",c,TS+" Louis a le 69.",
+ [('nom','epoux','Louis',"69. Dagois, louis, 19 août 1844","",[A_(130,645,408,800)]),
+  ('macon','epoux','Son métier',"maçon","Son père et son frère Jean sont tisserands.",[A_(612,728,686,755)]),
+  ('motif','temoin',"Ce qu'il fait valoir","présent. faiblesse de constitution. Défaut de taille","",[A_(738,652,842,775)]),
+  ('exempt','parent','Exempté',"Exempté, Défaut de taille","Il n'atteint pas la taille minimale. Sa taille exacte n'est pas écrite.",[A_(975,680,1328,760)])],
+ ["{nom|69. Dagois, louis, 19 août 1844}. (0) [il ne sait ni lire ni écrire]. Né à Préveranges, fils de Jean et de Ripon marie, domiciliés à préveranges. {macon|maçon}. {motif|présent. faiblesse de constitution. Défaut de taille}. {exempt|Exempté, Défaut de taille}."],
+ mots=TI,apports=[['Lu',"Son métier et la décision."]],aide="L'en-tête du registre et la ligne de Louis, mis bout à bout.")
+f,c,H_,A_=Q('Tirage-1869-Jean-Dagois.jpg',[MG%'dagois'+'Tirage-au-sort-1869-Jean-Dagois-1849(frere-Catherine)-2R149-vue29.jpg']*2,2315/1900,[(125,110,1775,268),(125,628,1775,814)])
+page('tirage-dagois-1869','tirage-1869-jean-dagois',f,"Jean, le tisserand fils de tisserand",c,TS+" Jean a le 45, comme son père trente-cinq ans plus tôt.",
+ [('nom','epoux','Jean',"45. Dagois, jean, 20 octobre 1849","",[A_(182,640,448,790)]),
+  ('metier','epoux','Son métier',"tisserand. 1 m 65","",[A_(648,722,764,756)]),
+  ('motif','temoin','Une douleur',"Douleur à la poitrine par suite d'efforts","La note du sous-préfet.",[A_(866,638,955,702)]),
+  ('exempt','parent','Exempté',"Exempté, faible","",[A_(965,695,1230,740)])],
+ ["{nom|45. Dagois, jean, 20 octobre 1849}. (0) [il ne sait ni lire ni écrire]. Né à préveranges, fils de jean et de Ripon marie, domiciliés à préveranges. {metier|tisserand. 1 m 65}. {motif|Douleur à la poitrine par suite d'efforts}. {exempt|Exempté, faible}."],
+ mots=TI,apports=[['Lu',"Son numéro, son métier et la décision."]],aide="L'en-tête du registre et la ligne de Jean, mis bout à bout.")
+f,c,H_,A_=Q('Tirage-1874-Gilbert-Dagois-cadet.jpg',[MG%'dagois'+'Tirage-au-sort-1874-Gilbert-Dagois-cadet-1854(frere-Catherine)-2R173-vue35.jpg']*2,2206/1900,[(125,78,1800,288),(125,848,1800,1172)])
+page('tirage-dagois-1874','tirage-1874-gilbert-dagois-cadet',f,"L'autre Gilbert, ajourné deux fois",c,"Après la défaite de 1870, la loi change : presque tout le monde doit servir. On n'exempte plus les faibles tout de suite, on les fait revenir.",
+ [('nom','epoux','Gilbert le cadet',"39. Dagois, Gilbert, né le 17 décembre 1854","",[A_(335,858,612,945),A_(502,1002,615,1022)]),
+  ('parents','parent','Ses parents',"fils de Jean et de feue Marie Ripon","Marie est morte en juillet 1873.",[A_(380,936,612,975)]),
+  ('ajourne','parent','Ajourné une fois',"ajourné à un an, faiblesse de complexion","",[A_(848,932,952,1030)]),
+  ('encore','parent','Puis encore',"Ajourné 2e année, Faiblesse. Séance du 22 Mai 1876","La suite n'est pas sur cette page.",[A_(845,1040,952,1106)])],
+ ["{nom|39. Dagois, Gilbert, né le 17 [décem]bre 1854} à Préveranges, {parents|fils de Jean et de feue Marie Ripon}. Cultivateur. Faible de constitution.",
+  "Décision : {ajourne|ajourné à un an, faiblesse de complexion}. {encore|Ajourné 2e année, Faiblesse. Séance du 22 Mai 1876}."],
+ mots=TI+[['Ajourné',"Renvoyé chez lui, à revoir l'année suivante."]],apports=[['Lu',"Les deux ajournements."],['Inconnu',"La décision finale."]],aide="L'en-tête du registre et la case de Gilbert, mis bout à bout.")
+f,c,H_,A_=Q('Tirage-1858-Pierre-Pourchy.jpg',[MG%'pourchy'+'Tirage-au-sort-1858-Pierre-Pourchy-1838(frere-Jean-Auguste)-1R566-vue215.jpg']*2,8223/1900,[(215,68,1670,202),(215,755,1670,952)])
+page('tirage-pourchy-1858','tirage-1858-pierre-pourchy',f,"Pierre, le frère aîné",c,TS+" Pierre a le 19.",
+ [('nom','epoux','Pierre',"19. Pourchi, pierre michel, cultiv[ateur], Agnielles","Le registre lui donne les deux prénoms de son père.",[A_(224,772,552,872)]),
+  ('ne','lieu','Sa naissance',"Né le 27 Novembre 1838 à Agnielles","",[A_(740,772,930,808)]),
+  ('parents','parent','Ses parents',"fils de feu Pierre et de Pinet Marie","« Feu » : son père est déjà mort.",[A_(740,880,930,916)]),
+  ('zero','epoux',"Il ne sait ni lire ni écrire","0","C'est ce que veut dire le 0 dans la colonne de l'instruction.",[A_(1010,768,1100,800)]),
+  ('exempt','parent','Exempté',"Exempté, faible","",[[*A_(1115,770,1330,870)]])],
+ ["{nom|19. Pourchi, pierre michel, cultiv[ateur], Agnielles}. faible. {ne|Né le 27 Novembre 1838 à Agnielles}, canton d'aspres-les-Veynes, résidant à Agnielles, {parents|fils de feu Pierre et de Pinet Marie}, domiciliés à Agnielles. Degré d'instruction : {zero|0}. {exempt|Exempté, faible}."],
+ mots=TI,apports=[['Lu',"Sa date de naissance, ses parents et la décision."]],aide="L'en-tête du registre et la ligne de Pierre, mis bout à bout.")
+f,c,A_=Q('Tirage-1861-Jean-Auguste-Pourchy.jpg',MG%'pourchy'+'Tirage-au-sort-1861-Jean-Auguste-Pourchy-1841-1R569-vue137.jpg',8264/1900,[(205,85,1670,406)])
+page('tirage-pourchy-1861','tirage-1861-jean-auguste-pourchy',f,"Jean Auguste, exempté lui aussi",c,TS+" Jean Auguste a le 31.",
+ [('nom','epoux','Jean Auguste',"31. Pourchin, Jean aug[us]te, cult[ivateur], Agnielles","",[A_(216,240,545,328)]),
+  ('faible','temoin',"Ce qu'il fait valoir","faible de constitution","",[A_(588,282,730,308)]),
+  ('ne','lieu','Sa naissance',"Né le 7 [septem]bre 1841 à agnielles","",[A_(732,228,900,266)]),
+  ('parents','parent','Ses parents',"fils de feu Pierre et de Pinet Marie","",[A_(732,338,900,372)]),
+  ('lire','epoux','Il sait lire et écrire',"1. 2","1 : il sait lire. 2 : il sait écrire. Son frère Pierre, trois ans plus tôt, avait un 0.",[A_(1020,282,1085,310)]),
+  ('exempt','parent','Exempté',"Exempté, faible","",[A_(1110,232,1345,335)])],
+ ["{nom|31. Pourchin, Jean aug[us]te, cult[ivateur], Agnielles}. {faible|faible de constitution}. {ne|Né le 7 [septem]bre 1841 à agnielles}, canton d'aspres, {parents|fils de feu Pierre et de Pinet Marie}. Degré d'instruction : {lire|1. 2}. {exempt|Exempté, faible}."],
+ mots=TI,apports=[['Lu',"Ses parents, son instruction et la décision."]])
+
+R1="L'armée ouvre une fiche pour chaque homme de 20 ans et la suit pendant vingt-cinq ans. "
+page('emile-hardy-fiche','registre-matricule-emile-ernest-hardy-1864',MG%'hardy'+'Registre-Matricule-Emile-Ernest-Hardy-1864(pere-Henri-Louis)-1R2_0697-matricule5.jpg',"La fiche d'Émile, caporal",[145,75,1165,1650],R1+"Celle d'Émile raconte trois ans de caserne, puis cinq adresses.",
+ [('nom','epoux','Émile',"Hardi, Émile Ernest, [né] le 14 Avril 1864 à Blesmes","Le nom est écrit avec un i.",[[225,85,530,170],[225,182,440,206],[185,280,650,304]]),
+  ('metier','epoux','Son métier',"Vigneron","",[[540,360,660,382]]),
+  ('portrait','temoin','Son portrait',"Cheveux et sourcils bruns, yeux bruns, menton à fossette, 1 m 70, Cicatrice au front","On n'a pas de photo de lui.",[[792,278,1140,375],[845,396,1050,420]]),
+  ('depart','lieu','Le départ',"Incorporé au 1er Rég[imen]t d'Infanterie à compter du 5 Décembre 1885","",[[215,705,725,738],[215,742,770,764]]),
+  ('caporal','parent','Caporal',"Caporal le 6 Juin 1886","Six mois après son arrivée.",[[365,785,690,808]]),
+  ('conge','lieu','Le retour',"Envoyé en Congé le 12 [septem]bre 1888","Le tampon du mois se lit mal. Il repart avec un certificat de bonne conduite.",[[265,860,630,880]]),
+  ('villages','lieu','Ses adresses',"Saulchery, Charly, Saulchery, Viels-Maisons, Montmirail","Il est à Montmirail en mai 1909. Son fils René y naît en juillet.",[[790,1075,1110,1195]]),
+  ('libre','lieu','Libéré',"Libéré du service militaire le 1er Octobre 1910","Il a 46 ans.",[[230,1608,570,1632]])],
+ ["{nom|Hardi, Émile Ernest, né le 14 Avril 1864 à Blesmes}, résidant à Saulchery, profession de {metier|Vigneron}, fils de Jean Baptiste et de Bourgogne Marie Julie. N° 6 de tirage dans le canton de Charly. {portrait|Cheveux et sourcils bruns, yeux bruns, front ordinaire, nez moyen, bouche grande, menton à fossette, visage ovale, 1 m 70. Cicatrice au front}.",
+  "{depart|Incorporé au 1er Rég[imen]t d'Infanterie à compter du 5 Décembre 1885} comme appelé à l'activité. {caporal|Caporal le 6 Juin 1886}. Passé au 145e Rég[imen]t d'Infanterie (…). {conge|Envoyé en Congé le 12 [septem]bre 1888} en attendant son passage dans la Réserve. A reçu un certificat de bonne conduite.",
+  "Localités successives habitées : {villages|juillet 1885, Saulchery ; 2 mai 1892, Charly ; 18 [septem]bre 1904, Saulchery ; 5 janvier 1909, Viels-Maisons ; 29 mai 1909, Montmirail}. {libre|Libéré du service militaire le 1er Octobre 1910}."],
+ k=3079/1900,date='1884-1910',lieu='Soissons (Aisne)',apports=[['Lu',"Son service, son portrait et ses cinq adresses."],['Lecture incertaine',"Le mois du retour, en 1888."]])
+page('felix-lhermitte-fiche','registre-matricule-felix-emile-lhermitte-1866',MG%'lhermitte'+'Registre-Matricule-Felix-Emile-Lhermitte-1866(frere-Angele)-1R2_0701-matricule157.jpg',"La fiche de Félix Émile, chasseur à cheval",[110,90,1140,1672],R1+"Félix Émile, l'aîné d'Angèle, passe de la ferme aux chevaux, puis à Paris.",
+ [('nom','epoux','Félix Émile',"Lhermitte, Félix Émile, né le 14 Mars 1866 à Nanteuil Vichel","",[[185,95,590,205],[245,215,470,240],[150,314,650,338]]),
+  ('metier','epoux','Son métier',"Manouvrier, garçon d'écurie","Le second métier est ajouté au crayon.",[[495,398,805,425]]),
+  ('chasseur','parent','Le 14e chasseurs',"Incorporé au 14e Régiment de Chasseurs à compter du 3 Octobre 1887","Un régiment de cavalerie légère. Il y reste trois ans.",[[180,748,758,795]]),
+  ('conge','lieu','Le retour',"Envoyé le 24 Septembre 1890 en congé","",[[248,848,670,866]]),
+  ('paris','lieu','Paris',"Levallois-Perret, puis Paris, rue de Berri, rue des Acacias, rue du Renard","Quatre adresses en sept ans. La rue de Berri donne sur les Champs-Élysées.",[[765,1142,1090,1230]]),
+  ('neuilly','lieu','Neuilly',"Neuilly-sur-Seine, 82 rue de Longchamp, puis 144 avenue de Neuilly","",[[765,1236,1090,1296]]),
+  ('libre','lieu','Libéré',"Libéré du service militaire le 1er Octobre 1912","Deux ans avant la guerre. À 48 ans, il ne sera pas rappelé.",[[195,1645,560,1670]])],
+ ["{nom|Lhermitte, Félix Émile, né le 14 Mars 1866 à Nanteuil Vichel}, profession de {metier|Manouvrier, garçon d'écurie}, fils d'Émile Victor et de Prévost Félicité Angélique. 1 m 63.",
+  "{chasseur|Incorporé au 14e Régiment de Chasseurs à compter du 3 Octobre 1887}, comme appelé à l'activité. Chasseur de 1re classe le 14 février 1889. {conge|Envoyé le 24 Septembre 1890 en congé} en attendant son passage dans la Réserve. A reçu un certificat de bonne conduite.",
+  "Localités successives habitées : juillet 1887, Nanteuil Vichel. {paris|29 mai 1894, Levallois Perret, rue de Lorraine ; 11 avril 1895, Paris, 16 [ou 15] r[ue] de Berri ; 14 avril 1896, Paris, 51 r[ue] des Acacias ; 3 février 1901, Paris, 19 r[ue] du Renard}. {neuilly|3 mars 1904, Neuilly sur Seine, 82 rue de Longchamps ; 17 janvier 1906, Neuilly s[ur] Seine, 144 avenue de Neuilly}. {libre|Libéré du service militaire le 1er Octobre 1912}."],
+ k=3068/1900,date='1886-1912',lieu='Soissons (Aisne)',apports=[['Lu',"Son régiment et ses adresses."],['Lecture incertaine',"Quelques numéros de rue."],['Supposé',"Qu'il s'occupait de chevaux à Paris aussi. La fiche dit « garçon d'écurie », sans date."]])
+AV=MG%'aime'+'Registre-Matricule-Henri-Victor-Aime-1881(frere-Julie)-1R138-2-vue%s.jpg'
+f,c,A_,B_,C_=Q('Matricule-Henri-Victor-Aime-montage.jpg',[AV%538,AV%539,AV%539],3058/1900,[(148,90,1180,798),(148,1026,1180,1082),(148,1338,1180,1646)])
+page('henri-aime-fiche','registre-matricule-henri-victor-aime-1881',f,"La fiche d'Henri Victor, gazé en septembre 1918",c,R1+"Celle d'Henri Victor compte plus de quatre ans de guerre.",
+ [('nom','epoux','Henri Victor',"Aimé, Henri Victor, né le 15 Juin 1881 à Saint Genest Lachamp, cultivateur","",[A_(325,98,540,158),A_(250,164,405,188),A_(180,262,710,286)]),
+  ('portrait','temoin','Son portrait',"sourcils blonds, yeux roux, 1 m 63","",[A_(804,268,1130,365)]),
+  ('service','lieu','Le service',"arrivé au Corps le 15 Novembre 1902 ; Envoyé dans la disponibilité le 23 Septembre 1905","Trois ans au 16e régiment de chasseurs, à cheval.",[A_(205,692,785,714),A_(212,750,800,774)]),
+  ('rappel','parent','La mobilisation',"Rappelé à l'activité (…) arrivé au 15e Escadron du Train le 4 Août 1914","Le train transporte les vivres, les munitions et les blessés.",[B_(200,1056,738,1080)]),
+  ('armees','lieu','Toute la guerre',"Aux armées du 7 août 1914 au 11 novembre 1918","Du premier mois au dernier jour.",[C_(215,1532,610,1552)]),
+  ('gaz','parent','Le gaz',"Intoxication par gaz le 2 septembre 1918. Évacué le 3 septembre 1918, sorti de l'hôpital le 9 septembre 1918","Dix semaines avant l'armistice.",[C_(212,1594,555,1616),C_(212,1617,710,1642)]),
+  ('retour','lieu','Le retour',"en congé illimité (…) 26 février 1919. Se retire à Combe de Mars (Ardèche)","La ferme de ses parents.",[C_(195,1390,715,1416),C_(195,1440,665,1470)])],
+ ["{nom|Aimé, Henri Victor, né le 15 Juin 1881 à Saint Genest Lachamp, cultivateur}, fils d'Aimé Henri et de Monteil Julie Victoire. {portrait|sourcils blonds, yeux roux, front large, nez pointu, bouche moyenne, menton rond, visage large, 1 m 63}.",
+  "Mis en route et {service|arrivé au Corps le 15 Novembre 1902}, chasseur de 2e classe. {service|Envoyé dans la disponibilité le 23 Septembre 1905}. Certificat de bonne conduite : accordé. {rappel|Rappelé à l'activité par décret de mobilisation générale du 1er Août 1914, arrivé au 15e Escadron du Train le 4 Août 1914}.",
+  "Parti aux armées le 7 août 1914 (…). Mis {retour|en congé illimité de démob[ilisati]on, le 26 février 1919 (…). Se retire à Combe de Mars (Ardèche)}. Campagne c[ontre l']Allemagne : (…) {armees|Aux armées du 7 août 1914 au 11 novembre 1918} (…). Blessure : {gaz|Intoxication par gaz le 2 septembre 1918. Évacué le 3 septembre 1918, sorti de l'hôpital le 9 septembre 1918}."],
+ date='1901-1919',lieu='Privas (Ardèche)',mots=[['Train des équipages',"Les soldats qui transportent les vivres, le matériel et les blessés, à cheval ou en voiture."]],
+ apports=[['Lu',"Les dates, les unités, le gaz et le retour."],['Pas trouvé',"L'endroit où il a été gazé."]],aide="Trois morceaux de la même fiche, mis bout à bout. Des notes médicales d'après-guerre ne sont pas montrées.")
+page('auguste-dagois-fiche','registre-matricule-auguste-dagois-1882',MG%'dagois'+'Registre-Matricule-Auguste-Dagois-1882(neveu-Catherine)-2R624-vue443.jpg',"La fiche d'Auguste, quatre ans aux munitions",[98,20,1172,1665],R1+"Auguste est le fils de Gilbert le cadet, donc le cousin des six frères Auvity.",
+ [('nom','epoux','Auguste',"Dagois, Auguste, né le 18 Août 1882 à Préveranges","",[[165,75,550,130],[195,138,335,162],[160,238,600,260]]),
+  ('parents','parent','Ses parents',"fils de Gilbert et de Gerboulon Anne","",[[150,350,680,375]]),
+  ('soutien','epoux','Soutien de famille',"Bon. Dispensé, soutien de famille","Il ne fait que dix mois de service au lieu de trois ans.",[[125,528,695,556]]),
+  ('depart','parent','Le départ',"Aux armées, 4e C[ompagn]ie du 8e Train, le 4-8-14","Il est aux armées dès le deuxième jour de la guerre.",[[160,1102,630,1126]]),
+  ('munitions','lieu','Les munitions',"Parti aux armées, 12e S.M.A. du 1er R.A.C., le 17-10-15 ; 210e R.A.C., 23e S.M.A., le 1-4-17","Ces sections portent les obus de l'arrière jusqu'aux canons.",[[160,1170,770,1192],[160,1204,700,1230]]),
+  ('medailles','parent','Ses médailles',"Médaille Commémorative française de la Grande Guerre ; Médaille de la Victoire","",[[235,845,680,890],[235,908,690,955]]),
+  ('campagnes','lieu','Le compte des jours',"Armées : du 4-8-14 au 26-9-15 ; du 17-10-15 au 11-11-18","Trois semaines de dépôt seulement, à l'automne 1915.",[[775,1270,1180,1295],[775,1326,1180,1350]]),
+  ('enfants','epoux','Père de famille',"comme père de 2 enfants","En 1923, l'armée le range avec des hommes plus âgés, parce qu'il a deux enfants.",[[195,1456,450,1478]]),
+  ('chez','lieu','Le retour',"Se retire à Préveranges","",[[775,1072,1040,1096]])],
+ ["{nom|Dagois, Auguste, né le 18 Août 1882 à Préveranges}, cultivateur, {parents|fils de Gilbert et de Gerboulon Anne}. 1 m 60, yeux bleus. {soutien|Bon. Dispensé, soutien de famille}. Soldat de 2e classe le 14 novembre 1903. Envoyé en congé le 24 septembre 1904.",
+  "Rappelé à l'activité par l'ordre de mobilisation générale du 1er août 1914. Arrivé au corps le 3-8-14. {depart|Aux armées, 4e C[ompagn]ie du 8e Train, le 4-8-14}. Rentré au Dépôt le 27-9-15. Passé au 1er R.A.C. (…) {munitions|Parti aux armées, 12e S.M.A. du 1er R.A.C., le 17-10-15. Passé aux armées au 210e R.A.C., 23e S.M.A., le 1-4-17}. Passé P.A.D. 169, 22e S.M.A., le 6-7-1917.",
+  "Campagnes contre l'Allemagne : {campagnes|Armées, du 4-8-14 au 26-9-15 (…) ; Armées, du 17-10-15 au 11-11-18} (…). Décorations : {medailles|Médaille Commémorative française de la Grande Guerre ; Médaille Commémorative Interalliée dite « Médaille de la Victoire »}. {chez|Se retire à Préveranges}. Rattaché à la classe de mob[ilisation] 1898 le 30 sept[embre] 1923 {enfants|comme père de 2 enfants}."],
+ k=2500/1900,date='1902-1931',lieu='Bourges (Cher)',mots=[['S.M.A.',"Section de munitions d'artillerie."],['R.A.C.',"Régiment d'artillerie de campagne."]],
+ apports=[['Lu',"Ses unités, ses dates, ses médailles et ses deux enfants."],['Recoupé',"Le recensement de 1891 le montre à Villeneuve, chez Gilbert et Anne, avec son grand-père Jean."]])
+f,c,A_=Q('Matricule-Pierre-Auguste-Pourchy-notes-floutees.jpg',MG%'pourchy'+'Registre-Matricule-Pierre-Auguste-Pourchy-1869(neveu-Jean-Auguste)-1R966-vue200.jpg',4520/1900,[(160,115,1175,1765)],[(0,(225,930,798,1000)),(0,(432,1266,768,1292))])
+page('auguste-pourchy-fiche','registre-matricule-pierre-auguste-pourchy-1869',f,"La fiche de Pierre Auguste, soldat à 48 ans",c,R1+"Pierre Auguste a 44 ans en août 1914. L'armée le garde encore quatre ans, loin du front puis de retour dans un régiment.",
+ [('nom','epoux','Pierre Auguste',"Pourchy, Pierre Auguste, né le 22 Novembre 1869 à Agnielles","",[A_(225,125,505,208),A_(240,216,455,242),A_(185,318,605,342)]),
+  ('parents','parent','Ses parents',"fils de Pierre et d'Eugénie Dumas","Cette fiche prouve qui est sa mère.",[A_(172,424,690,450)]),
+  ('aine','epoux','Sept enfants',"Bon. Dispensé, Aîné de sept enfants","",[A_(290,608,705,658)]),
+  ('voies','parent','Garder les voies',"détaché aux G.V.C. de Montélimar le 15 avril [1915]","Des hommes trop âgés pour les tranchées surveillent les rails et les ponts.",[A_(222,1552,735,1580)]),
+  ('poudre','lieu','La poudrerie',"Détaché à l'Atelier de Construction de Lyon le 11 janvier 1916. Passé à la Poudrerie Nationale de S[ain]t-Chamas le 9 juillet 1916","On y fabrique des explosifs, au bord de l'étang de Berre.",[A_(222,1100,738,1172)]),
+  ('ferme','epoux','Renvoyé à sa ferme',"Renvoyé provisoirement dans ses foyers (…) mars 1917 comme propriétaire exploitant","Le pays manque de bras pour les récoltes.",[A_(365,1152,738,1192)]),
+  ('r141','parent','De nouveau soldat',"Passé au 141e Rég[imen]t d'Infanterie le 10 Novembre 1917","Il va avoir 48 ans.",[A_(222,1194,738,1236)]),
+  ('adresses','lieu','Ses adresses',"Salon, Pierrevert, Manosque, Lurs, Pierrevert, Salon","Il a quitté la montagne d'Agnielles pour la Provence, comme son grand-père berger.",[A_(808,1112,1130,1345)])],
+ ["{nom|Pourchy, Pierre Auguste, né le 22 Novembre 1869 à Agnielles}, cultivateur, {parents|fils de Pierre et d'Eugénie Dumas}, domiciliés à Agnielles. 1 m 63. {aine|Bon. Dispensé, Aîné de sept enfants}. Incorporé à compter du 11 Novembre 1890 (…). Envoyé en congé le 23 septembre 1891.",
+  "Rappelé à l'activité par ordre de mobilisation générale. Arrivé au 112e Rég[imen]t t[erritori]al [d']Inf[anter]ie le 3 août 1914. Renvoyé le 30 août 1914. Rappelé (…) pour être {voies|détaché aux G.V.C. de Montélimar le 15 avril 1915}. {poudre|Détaché à l'Atelier de Construction de Lyon le 11 janvier 1916. Passé à la Poudrerie Nationale de S[ain]t Chamas le 9 juillet 1916}. {ferme|Renvoyé provisoirement dans ses foyers le 15 [?] mars 1917 comme propriétaire exploitant}. {r141|Passé au 141e Rég[imen]t d'Inf[anter]ie le 10 Novembre 1917}. Renvoyé dans ses foyers (…) novembre 1918.",
+  "Localités successives habitées : {adresses|1896, Salon ; 7 janvier 1899, Pierrevert ; 30 septembre 1899, Manosque ; octobre 1901, Lurs, camp[agne] de la G[ran]de Bastide ; 22 mai 1910, Pierrevert ; 23 juin 1913, Salon, q[uart]ier de Richebois}."],
+ date='1889-1918',lieu='Gap (Hautes-Alpes)',mots=[['G.V.C.',"Garde des voies de communication."],['Régiment territorial',"Un régiment d'hommes de 34 à 49 ans."]],
+ apports=[['Lu',"Ses affectations, ses adresses et ses parents."],['Lecture incertaine',"Quelques jours et la date de 1913."]],aide="Des notes médicales d'après-guerre sont floutées.")
