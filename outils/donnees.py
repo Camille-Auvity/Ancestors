@@ -309,6 +309,11 @@ def alleger(d,pas):
             if abs(q[0]-k[-1][0])+abs(q[1]-k[-1][1])>=pas:k.append(q)
         if len(k)>3:o.append('M'+'L'.join(f'{x:.0f} {y:.0f}' for x,y in k)+'Z')
     return ''.join(o)
+# Cruas, vers 1958 : souvenir rapporté par Camille le 25/12/2026
+_c=next(e for e in S['yvette']['e'] if 'Coopérateurs' in e['q'])
+for k in('yvette','hardya'):S[k]['e']=[e for e in S[k]['e'] if 'Coopérateurs' not in e['q']]      # l'Excel le dit aussi
+for k,g in(('yvette','vers 35 ans'),('hardya','vers 38 ans')):
+    l=S[k]['e'];l.insert(next(i for i,e in enumerate(l) if '1954' in e.get('a',''))+1,dict(_c,a='vers 1958',q='Reprise des « Coopérateurs », un commerce d’alimentation, avec '+('André' if k=='yvette' else 'Yvette')+' : souvenir rapporté par la famille',g=g))
 vus={e['p'] for o in S.values() for e in o.get('e',[]) if 'p' in e}
 ec('fond.json',dict(dep=[[x[0],alleger(x[3],5)] for x in D['deps']],L=[[l[0],DEP.get(str(l[1]),l[1]),l[2],l[3]] if i in vus else 0 for i,l in enumerate(D['L'])]))
 ID={p['id']:k for k,p in P.items()}
@@ -341,6 +346,7 @@ for i,v in CP.items():
     if S[ID[i]].get('ha'):v['h']=1
 CP[P[HL[3]]['id']]['st']='Probable'      # aucun acte ne nomme les parents de Jean-Baptiste
 CP[P['jbh']['id']]['pq']='Son fils Émile est prouvé par l’acte de naissance de 1864. Aucun acte ne nomme ses propres parents.'
+E=[e for e in E if not(e[2]==P['yvette']['id'] and 'Coopérateurs' in e[5])]
 for a,q,k,t,l,x in [
  (1851,'10 août 1851','jbh','Naissance d’un enfant','Château-Thierry','Marie'),(1857,'6 février 1857','jbh','Naissance d’un enfant','La Chapelle-sur-Chézy','Julie Georgina'),
  (1864,'14 avril 1864','jbh','Naissance d’un enfant','Blesmes','Émile Ernest'),
@@ -350,7 +356,9 @@ for a,q,k,t,l,x in [
  (1921,'1921','emileh','Résidence','Saulchery','Dans la Grande Rue, vigneron'),(1921,'1921','bourniche','Résidence','Saulchery','Dans la Grande Rue, avec son mari'),(1921,'1921','renelh','Résidence','Saulchery','Dans la Grande Rue, chez ses parents'),
  (1931,'1931','bourniche','Résidence','Saulchery','Au Pont, rue Haute, veuve, nourrice'),(1931,'1931','renelh','Résidence','Saulchery','Au Pont, rue Haute, mécanicien, chez sa mère'),
  (0,'Date inconnue','hardya','Souvenir de famille','Château-Thierry','Coiffeur, époque inconnue. Aucun document ne le prouve'),
- (1954,'vers 1954','hardya','Souvenir de famille','Roubaix','Rue Galvani, vers 1954-1958. Aucun document ne le prouve')]:
+ (1954,'vers 1954','hardya','Souvenir de famille','Roubaix','Rue Galvani, vers 1954-1958. Aucun document ne le prouve'),
+ (1954,'vers 1954','yvette','Souvenir de famille','Roubaix','Rue Galvani, vers 1954-1958. Aucun document ne le prouve'),
+ *[(1958,'vers 1958',k,'Souvenir de famille','Cruas','Reprise des « Coopérateurs », un commerce d’alimentation') for k in('hardya','yvette')]]:
     E.append([a,q,P[k]['id'],t,LIEU[l],x]+([None,1] if t[0]=='S' else []))
 E.sort(key=lambda e:e[0] or 9999)
 D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL]]

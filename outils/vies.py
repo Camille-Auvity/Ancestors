@@ -370,7 +370,7 @@ Roger est le dernier enfant de Georges et de Marie Philomène. Il a 9 ans quand 
 @yvette
 Yvette naît à Celles-sur-Aisne, sixième des sept enfants de Georges et de Marie Philomène. Elle a 11 ans quand son père meurt.
 Le 21 avril 1941, elle épouse Maurice Lepreux à Étampes-sur-Marne. Le mariage est dissous en mai 1946. En 1947, elle épouse André Hardy à Saint-Étienne.
-Sa sœur Lucie, installée à Portes-lès-Valence, l'attire dans la vallée du Rhône. À Cruas, Yvette tient « Les Coopérateurs », un commerce d'alimentation. Elle meurt à Valence le 6 juin 1996, à 73 ans.
+D'après la famille, Yvette et André vivent un temps à Roubaix. Vers 1958, ils partent pour Cruas, en Ardèche, et reprennent « Les Coopérateurs », un commerce d'alimentation. C'est sa sœur Lucie, installée à Portes-lès-Valence, qui l'attire dans la vallée du Rhône. Yvette meurt à Valence le 6 juin 1996, à 73 ans.
 @theophile
 Théophile quitte Hordain, le village des Desjardins depuis plus d'un siècle, pour Celles-sur-Aisne, à 120 kilomètres au sud. Son fils aîné, Armand, était né avant son mariage. L'acte de 1871 le reconnaît.
 @armand
@@ -390,7 +390,7 @@ Il meurt le 3 décembre 1866, à 87 ans. Le lieu n'est pas écrit.
 André est le second mari d'Yvette. Il a 9 ans quand son père meurt. Il devient pupille de la Nation en 1933, ce qui aide les enfants touchés par la guerre.
 Fils unique, il grandit au 27, Village Saint-Martin, à Château-Thierry. Marcelle Desjardins, la sœur d'Yvette, habitait la même rue. D’après la famille, André a été coiffeur à Château-Thierry. On ne sait pas à quelle époque, et aucun document ne le dit encore.
 En 1940, il est soldat de 2e classe. Il est fait prisonnier par les Allemands : son nom est dans la liste officielle du 20 août 1940, avec sa date et son lieu de naissance. D'après la famille, il serait resté cinq ans en Allemagne. On ne sait pas encore dans quel camp.
-Il épouse Yvette en 1947, à Saint-Étienne, et meurt à Valence, à 67 ans.
+Il épouse Yvette en 1947, à Saint-Étienne. D'après la famille, ils vivent un temps à Roubaix, puis partent vers 1958 pour Cruas, en Ardèche. Ils y reprennent « Les Coopérateurs », un commerce d'alimentation. André meurt à Valence, à 67 ans.
 @henrih
 Henri est garçon charcutier. Il se marie en mars 1917 et passe sergent en avril. Le 29 octobre, à Verdun, les Allemands attaquent à 5 h 40. Sa compagnie est « complètement bouleversée et submergée ». Il est porté disparu.
 Son père écrit à la Croix-Rouge. Une première réponse, le 23 janvier 1918, est négative. Une liste allemande du 31 janvier le retrouve à Giessen. La famille est prévenue le 12 février. Il passe au camp de Meschede, s'évade et rentre le 8 novembre 1918.
