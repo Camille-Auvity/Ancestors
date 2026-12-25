@@ -16,7 +16,7 @@ export const HISTO=id=>hist[id];
 // Récit où un document est montré
 const recitDe=id=>HIST.find(h=>h.corps.some(([t,v])=>t==='d'&&v===id));
 export const ico=n=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${{
- traces:'M4 20c3-6 7-13 15-16-1 7-6 12-12 13M7 17l5-6M13 20h7', accueil:'M3 11 12 4l9 7M6 9.5V20h12V9.5',arbre:'M12 21v-6M12 15c-5 0-8-2-8-6 0-3 3-5 8-6 5 1 8 3 8 6 0 4-3 6-8 6M12 15V9M12 12l3-2.500',carte:'M12 21s7-6.500 7-12A7 7 0 0 0 5 9c0 5.500 7 12 7 12zM9.500 9a2.500 2.500 0 1 0 5 0 2.500 2.500 0 1 0-5 0',histoires:'M12 6c-2-1.500-5-2-9-2v14c4 0 7 .5 9 2 2-1.500 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14',menu:'M4 7h16M4 12h16M4 17h16',loupe:'M4 10.500a6.500 6.500 0 1 0 13 0 6.500 6.500 0 1 0-13 0M15.500 15.500 21 21',
+ nouveautes:'M12 3l2.600 5.600 6 .8-4.400 4.200 1.100 6-5.300-2.900-5.300 2.900 1.100-6L3.400 9.400l6-.8z',traces:'M4 20c3-6 7-13 15-16-1 7-6 12-12 13M7 17l5-6M13 20h7', accueil:'M3 11 12 4l9 7M6 9.5V20h12V9.5',arbre:'M12 21v-6M12 15c-5 0-8-2-8-6 0-3 3-5 8-6 5 1 8 3 8 6 0 4-3 6-8 6M12 15V9M12 12l3-2.500',carte:'M12 21s7-6.500 7-12A7 7 0 0 0 5 9c0 5.500 7 12 7 12zM9.500 9a2.500 2.500 0 1 0 5 0 2.500 2.500 0 1 0-5 0',histoires:'M12 6c-2-1.500-5-2-9-2v14c4 0 7 .5 9 2 2-1.500 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14',menu:'M4 7h16M4 12h16M4 17h16',loupe:'M4 10.500a6.500 6.500 0 1 0 13 0 6.500 6.500 0 1 0-13 0M15.500 15.500 21 21',
  familles:'M5 8a3 3 0 1 0 6 0 3 3 0 1 0-6 0M2 20c0-4 2.500-6 6-6s6 2 6 6M14.500 5.500a3 3 0 1 1 1 5.500M17 14c3 .5 5 2.500 5 6',photos:'M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6M15 9h.01',actes:'M6 3h9l4 4v14H6zM9 11h7M9 15h7M9 7h3',preuves:'M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5',
  prouve:'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M8 12.500l3 3 5.500-6.500',probable:'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M8 13c1.500-2 3-2 4-1s2.500 1 4-1',incertain:'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M9.500 9.500c0-3 5-3 5 0 0 2-2.500 2-2.500 4M12 16.500v.01',attente:'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M12 7v5l3.500 2',droite:'m9 5 7 7-7 7',haut:'m5 15 7-7 7 7',tout:'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5M12 9a3 3 0 1 0 0 6 3 3 0 1 0 0-6',plein:'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',ferme:'M6 6l12 12M18 6 6 18',chronologie:'M3 12h18M7 12V7M12 12v6M17 12V5M7 5h.01M12 20h.01M17 3h.01',documents:'M8 3h8l4 4v11H8zM4 7v14h12M11 11h6M11 14h6',livre:'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM5 18a2 2 0 0 1 2-2h12M9 8h6'}[n]}"/></svg>`;
 export const STATUT={prouve:'Prouvé par un acte',probable:'Très probable',incertain:'Pas prouvé',attente:'Acte attendu'};
@@ -39,7 +39,7 @@ const ligneeAl=a=>{const o=[];let i=a.qui;while(i){o.push(i);i=P[i].pe||P[i].me;
 const preA=a=>{const p=P[a.qui];return p.c==='Marie'?p.n.replace(' '+a.n,''):p.c},de=x=>(/^[AEÉIOUYH]/.test(x)?'d’':'de ')+x;
 const deQui=a=>`La famille ${de(preA(a))}, femme de ${P[a.mari].c} ${a.f}`;
 
-const PAGES=[['','Arbre','arbre'],['familles','Familles','familles'],['carte','Carte','carte'],['histoires','Histoires','histoires'],['photos','Photos','photos'],['documents','Documents','documents'],['traces','Traces','traces'],['livre','Livre','livre'],['preuves','Est-ce sûr ?','preuves']];
+const PAGES=[['','Arbre','arbre'],['familles','Familles','familles'],['carte','Carte','carte'],['histoires','Histoires','histoires'],['photos','Photos','photos'],['documents','Documents','documents'],['traces','Traces','traces'],['livre','Livre','livre'],['preuves','Est-ce sûr ?','preuves'],['nouveautes','Nouveautés','nouveautes']];
 $('#menu').innerHTML=`<a class="marque" href="#accueil">Les murmures du passé</a><ul>${PAGES.map(([r,n])=>`<li><a data-r="${r}" href="#${r||'accueil'}">${n}</a></li>`).join('')}</ul><button class="loupe" data-cherche aria-label="Chercher">${ico('loupe')}<span>Chercher</span></button>`;
 $('#bas').innerHTML=['','carte','histoires','documents'].map(r=>PAGES.find(p=>p[0]===r)).map(([r,n,i])=>`<a data-r="${r}" href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+`<button data-plus>${ico('menu')}Tout</button>`;
 $('#pages').innerHTML=PAGES.map(([r,n,i])=>`<a href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+'<button class="b" data-ferme>Fermer</button>';
@@ -83,7 +83,7 @@ export const accueilVolet=()=>{const nb=A.p.length;return`<div class="v-accueil"
  <button class="champ" data-cherche>${ico('loupe')}Un prénom, un nom, un village</button>
  <h2>Les familles</h2><div class="v-fam">${NF.map(n=>`<a style="--c:var(--${n})" href="#famille-${n}">${n}</a>`).join('')}<a style="--c:var(--Hardy)" href="#famille-Hardy">Hardy</a></div>
  <h2>Par où commencer ?</h2><a class="v-une" href="#histoire-six-freres"><img src="images/photos/zossen-m.jpg" alt=""><b>${esc(hist['six-freres'].titre)}</b><span>${esc(hist['six-freres'].chapo)}</span></a>
- <ul class="v-portes"><li><a href="#histoires"><b>Les histoires</b><span>${HIST.length} récits, par thème ou par famille</span></a></li><li><a href="#carte"><b>La carte</b><span>Les villages, année par année</span></a></li><li><a href="#documents"><b>Le mur de documents</b><span>${ACTES.length+DOCS.length+FEUILLES.length+PHOTOS.length} actes, fiches, plans et photos</span></a></li><li><a href="#livre"><b>Le livre de famille</b><span>À lire du début à la fin, avec ses sources</span></a></li><li><a href="#photos"><b>Les photos</b><span>Villages, maisons et cartes postales</span></a></li></ul>
+ <ul class="v-portes"><li><a href="#nouveautes"><b>Les nouveautés</b><span>Ce qui vient d’être ajouté, famille par famille</span></a></li><li><a href="#histoires"><b>Les histoires</b><span>${HIST.length} récits, par thème ou par famille</span></a></li><li><a href="#carte"><b>La carte</b><span>Les villages, année par année</span></a></li><li><a href="#documents"><b>Le mur de documents</b><span>${ACTES.length+DOCS.length+FEUILLES.length+PHOTOS.length} actes, fiches, plans et photos</span></a></li><li><a href="#livre"><b>Le livre de famille</b><span>À lire du début à la fin, avec ses sources</span></a></li><li><a href="#photos"><b>Les photos</b><span>Villages, maisons et cartes postales</span></a></li></ul>
  <p class="v-vrai">${ico('prouve')}<span>${A.nb.prouve} liens sur ${nb} sont prouvés par un acte. Les autres ont un bord en pointillé. <a href="#preuves">Voir comment c’est vérifié</a></span></p></div>`};
 // La fiche qui s'ouvre à côté de l'arbre
 const versArbre=i=>P[i].so?`#arbre-tout-${i}`:`#personne-${i}`;
@@ -189,9 +189,9 @@ V.acte=id=>{const a=acte[id];if(!a)return;return{t:a.titre,h:'<p class="att">Ouv
  $('#gens',r).innerHTML=`<h2>Les personnes de l’acte</h2><div class="puces">${a.p.map(x=>puce(x)).join('')}</div>`}}};
 
 // Chronologie, mur de documents et livre : chargés quand on les ouvre
-const Dispo={get A(){return A},TRACES,SOSA,acte,HIST,PHOTOS,ACTES,DOCS,FEUILLES,ALLIEES,NF,FAM,lignee,puce,tuile,ancetres,ligneeAl,nu:x=>nu(x),pl,filtre,$,$$,hist,genre,GF,carteRecit};
+const Dispo={get A(){return A},TRACES,SOSA,acte,HIST,PHOTOS,ACTES,DOCS,FEUILLES,ALLIEES,NF,FAM,lignee,puce,tuile,ancetres,ligneeAl,nu:x=>nu(x),pl,filtre,$,$$,hist,genre,GF,carteRecit,choixFam,famH,photo,unefois};
 const plusTard=(f,t)=>x=>({t,h:'<p class="att">Ouverture…</p>',apres:async(r,encore,y)=>{const m=await import(f);if(!encore())return;m.pose(r,x,Dispo);if(y)scrollTo(0,y)}});
-V.documents=plusTard('./mur.js','Documents');V.livre=plusTard('./livre.js','Le livre de famille');V.traces=plusTard('./traces.js','Leurs traces');
+V.documents=plusTard('./mur.js','Documents');V.livre=plusTard('./livre.js','Le livre de famille');V.traces=plusTard('./traces.js','Leurs traces');V.nouveautes=plusTard('./nouveautes.js','Nouveautés');
 
 let carte;
 // Ce que le site montre d'un village : récits, documents, photos

@@ -404,3 +404,4 @@ mal=verifier()
 print('vivants',sorted(VIV));print(len(S),'personnes',nb,len(SOSA),'ancêtres directs',{f:os.path.getsize(OUT+f)//1024 for f in os.listdir(OUT)})
 for m in mal:print('!',m)
 if mal:sys.exit('Données à corriger avant de mettre en ligne')
+import nouveautes;nouveautes.maj()      # la date de chaque ajout, pour la page Nouveautés

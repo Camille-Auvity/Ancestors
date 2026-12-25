@@ -410,7 +410,7 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
 .l-hist{max-width:64ch;margin:34px 0 0;line-height:1.6}.l-notes{margin-top:22px;border-top:1px solid var(--trait)}.l-notes summary{cursor:pointer;min-height:48px;padding:12px 0;font:700 20px/1.2 var(--titre)}.l-notes ol{padding-left:28px;margin:0;font-size:17px;line-height:1.42}.l-notes li{padding:3px 0}
 #l-note{position:absolute;z-index:9;width:min(380px,calc(100vw - 20px));background:var(--encre);color:#fff;border-radius:6px;padding:12px 16px;font-size:17px;line-height:1.42}#l-note b{display:block}
 @media(max-width:1230px){#menu li a{padding:0 9px;font-size:17px}.loupe span{display:none}.loupe{padding:0 11px}}
-@media(max-width:1010px) and (min-width:861px){#menu .marque{font-size:21px}#menu li a{padding:0 6px;font-size:16px}}
+@media(max-width:1070px) and (min-width:861px){#menu .marque{font-size:21px}#menu li a{padding:0 6px;font-size:16px}}
 @media(max-width:860px){
  .vivant{display:block;height:auto}.v-titre{padding:16px 18px 12px}.v-titre h1{font-size:clamp(33px,9.6vw,46px)}.v-titre .sous{font-size:19px;margin-bottom:8px}.v-titre .compte{font-size:17px}.compte b{font-size:21px}
  .vivant .tout{height:min(104vw,58dvh);border:0;border-top:1px solid var(--trait);touch-action:pan-y}.vivant .tout.libre{touch-action:none}
@@ -486,3 +486,8 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
  .etages{display:none}
  .f-barre .filtres{overflow-x:auto;flex-wrap:nowrap;max-width:100%;padding-bottom:4px;scrollbar-width:none}.f-barre button,.t-fams button{flex:none}.t-fams .filtres{overflow-x:auto;flex-wrap:nowrap;margin:0 -18px;padding:0 18px 4px;scrollbar-width:none}.f-fam{display:flex;align-items:center;justify-content:space-between;width:100%}
 }
+
+/* nouveautés */
+.n-jour{border-top:2px solid var(--encre);margin:34px 0 60px;padding-top:16px}.n-jour h2{margin:0;font-size:32px;font-variant-numeric:lining-nums}.n-jour h2 small{font-family:"Alegreya Sans",sans-serif;font-weight:400;font-size:18px;color:var(--doux);margin-left:8px}
+.n-jour h3{font:700 22px/1.2 var(--titre);margin:28px 0 14px}.n-jour h3 small{font-weight:400;color:var(--doux);margin-left:4px}.n-jour .puces{justify-content:flex-start}.n-jour>.b{margin-top:18px}
+@media(max-width:940px) and (min-width:861px){#menu{padding:0 10px;gap:2px}#menu .marque{font-size:18px}#menu li a{padding:0 5px;font-size:15px}}
