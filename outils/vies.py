@@ -5,8 +5,10 @@ TEXTE='''
 Victor naît au hameau de L'Âge, à Préveranges, dans une famille de cultivateurs. Il a cinq frères soldats pendant la Grande Guerre.
 Il commence son service en novembre 1913, au 152e régiment d'infanterie. Neuf mois plus tard, c'est la guerre. Le 31 octobre 1914, près de Saint-Dié, une balle lui casse l'omoplate gauche. Des éclats restent dans sa poitrine. Il est soigné à Saint-Dié, puis à Lons-le-Saunier jusqu'au 18 janvier 1915.
 Il ne retourne pas dans l'infanterie. L'armée le met à l'artillerie, dans les bureaux d'un état-major, puis au service automobile. En juillet 1917, elle l'envoie en Orient. Il rentre le 13 avril 1919 avec le paludisme et reçoit une pension.
-Un an après son retour, il épouse Ernestine Floquet. En 1926, le couple vit à Chereix, chez les parents d'Ernestine, avec le petit frère de Victor, Alphonse, qui a épousé la sœur d'Ernestine. Ernestine meurt en février 1929, à 28 ans. Victor en a 35. En 1931 et en 1936, leurs trois fils grandissent toujours à Chereix, chez leurs grands-parents, mais lui n'y est plus inscrit. On ne sait pas où il habite alors.
-En septembre 1939, à presque 46 ans, il est rappelé trois jours, du 6 au 8, à Châtelus, pour la réquisition des chevaux. Il meurt avant septembre 1954 : l'acte de mariage de son fils le dit déjà décédé. On cherche encore où et quand.
+Un an après son retour, il épouse Ernestine Floquet. En 1926, le couple vit à Chereix, chez les parents d'Ernestine, avec le petit frère de Victor, Alphonse, qui a épousé la sœur d'Ernestine. Ernestine meurt en février 1929, à 28 ans. Victor en a 35. En 1931 et en 1936, leurs trois fils grandissent toujours à Chereix, chez leurs grands-parents, mais lui n'y est plus inscrit.
+Il vit alors à Ladapeyre, une autre commune de la Creuse. En 1931, il est domestique au bourg chez Guillot, un négociant. En 1936, il est ouvrier chez Germain Garraud, marchand de vin en gros.
+En septembre 1939, à presque 46 ans, il est rappelé trois jours, du 6 au 8, à Châtelus, pour la réquisition des chevaux.
+Il meurt à Cressat, dans la Creuse, le 14 novembre 1944, à 51 ans. La table des successions le dit journalier, domicilié à Ladapeyre, et veuf d'Ernestine : il ne s'est pas remarié. L'acte de décès n'est pas encore lu, on ne connaît donc pas la cause de sa mort.
 @ernestine
 Ernestine naît à Villeveix, un hameau de La Cellette. À l'état civil, elle s'appelle Angèle Ernestine, et le recensement de 1926 l'appelle Angèle.
 Elle a 13 ans quand son frère Michel part à la guerre. Il sera prisonnier en Allemagne pendant presque trois ans. Elle épouse Victor Auvity à 19 ans. Sa sœur Léonie épousera Alphonse, le frère de Victor.
@@ -15,7 +17,7 @@ Elle meurt à Chereix le 4 février 1929, à 28 ans. Elle laisse trois fils conn
 @camille
 Camille Roger naît à Genouillac et grandit à Chereix, un hameau de Châtelus-Malvaleix, dans la maison de ses grands-parents Floquet. Les recensements de 1926, 1931 et 1936 l'y trouvent à chaque fois.
 La maison est pleine. Deux sœurs Floquet y ont épousé deux frères Auvity. Camille Roger y grandit avec ses frères Robert et Georges, et avec Maurice et Raymond, ses cousins par leur père et par leur mère. Tous sont inscrits comme « petits-fils ».
-Il a 4 ans quand sa mère Ernestine meurt, en février 1929. Ses grands-parents continuent de l'élever.
+Il a 4 ans quand sa mère Ernestine meurt, en février 1929. Ses grands-parents continuent de l'élever. Son père Victor travaille à Ladapeyre et meurt en novembre 1944 : Camille Roger a 20 ans.
 En 1946, il a 21 ans et vit toujours à Chereix, chez son oncle Alphonse. Il est manœuvre.
 Il devient maçon, comme beaucoup d'hommes de la Creuse, et vit ensuite à Montluçon. Il y meurt le 1er avril 2011, à 86 ans.
 On ne sait pas encore ce qu'il a fait pendant la guerre de 1939-1945. Il avait 15 ans à son début.
@@ -48,10 +50,12 @@ Elle meurt à Guéret le 5 décembre 1994, à 91 ans.
 Louis naît au hameau de Mont, à Préveranges. À 20 ans, il est tisserand et mesure 1,57 m. Au tirage au sort de février 1878, à Châteaumeillant, il tire le numéro 3. Un petit numéro envoie à l'armée, mais on le trouve trop faible. Il est ajourné deux ans de suite, puis versé dans le service auxiliaire. Aucun régiment ne l'appellera.
 Il épouse Catherine Dagois en 1881 et devient cultivateur. La famille passe de Préveranges à Saint-Saturnin, où naît Alphonse, puis dans la Creuse. En 1911, elle est au Mas, à Saint-Dizier-les-Domaines, avec huit enfants à la maison.
 Lui n'a jamais été soldat. Ses six fils l'ont été, tous pendant la Grande Guerre. Tous sont revenus.
+En 1926, 1931 et 1936, il habite au bourg de Saint-Dizier-les-Domaines avec Catherine. Il meurt dans la commune le 20 mars 1946, à 89 ans, seize mois après son fils Victor.
 @dagois
 Catherine naît à Préveranges, au village de Buzé selon toute apparence. Son père Jean est tisserand. Elle a 13 ans quand sa mère meurt, en 1873.
 Elle épouse Louis Auvity à 22 ans. Entre 1884 et 1901, elle met au monde au moins huit enfants. De 1914 à 1919, elle attend le retour de six fils. Deux sont prisonniers en Allemagne, trois sont blessés.
 Sa famille est l'une de celles que l'on remonte le plus loin, jusque vers 1660.
+Elle vit ensuite au bourg de Saint-Dizier-les-Domaines avec Louis. Veuve en 1946, elle meurt à La Borde, un hameau de la commune où vivait sa fille Marie, le 21 mai 1949. Elle a 90 ans. La table des successions lui compte neuf enfants.
 @louisgab
 L'aîné des six frères soldats. Il fait son service au 78e régiment d'infanterie en 1906 et 1907, puis repart le 4 août 1914.
 Il est blessé à la main gauche le 13 ou le 14 septembre 1914, à Fontenoy, sans doute celui de l'Aisne. Il passe au 14e bataillon de chasseurs en août 1915. Le 18 novembre, il est cité à l'ordre du bataillon et reçoit la croix de guerre. Le texte de la citation est perdu : le journal du bataillon saute justement ce numéro.
@@ -99,9 +103,11 @@ Il épouse Zélie Geoffroy en 1890. La famille change souvent de ferme : Tercill
 En décembre 1914, l'armée le reprend dans le service auxiliaire, à 46 ans. Son fils Michel est alors au front.
 Dans les années 1920 et 1930, sa maison de Chereix abrite trois générations. Ses filles Ernestine et Léonie y vivent avec leurs maris, Victor et Alphonse Auvity, et cinq petits-fils y grandissent.
 Il a vu mourir trois des siens à Chereix : son père en 1914, sa mère en 1923 et sa fille Ernestine en 1929.
+En 1946, il vit encore à Chereix avec Zélie, à côté de Léonie et d'Alphonse. Il meurt à Châtelus-Malvaleix le 16 décembre 1951, à 83 ans.
 @zelie
 Son nom s'écrit Geoffroy ou Joffroy. Son père, Étienne, vient d'une famille de maçons de Clugnat. Ses grands-parents maternels, Sébastien et Léonarde Berthomier, étaient cousins germains.
 Zélie se marie à 16 ans. À Chereix, elle élève avec Pierre cinq petits-fils, dont Camille Roger. Trois d'entre eux ont perdu leur mère : Ernestine, la fille de Zélie, meurt à Chereix en février 1929, à 28 ans.
+Veuve en 1951, elle meurt à Châtelus-Malvaleix le 19 mai 1966, à 92 ans. Elle avait perdu Ernestine trente-sept ans plus tôt.
 @michelf93
 Michel est le frère aîné d'Ernestine. Il entre au 78e régiment d'infanterie en novembre 1913 et devient caporal en octobre 1915.
 Le 9 avril 1916, il est à Verdun, à la côte du Poivre. Les obus tombent dès 5 h 30, l'assaut arrive à 18 heures. Son régiment perd 211 disparus ce jour-là, et il en fait partie. Il est prisonnier.
