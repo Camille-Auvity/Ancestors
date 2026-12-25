@@ -175,10 +175,10 @@ apports=[["Prouvé","Albert est bien l’enfant baptisé le 19 octobre 1764 : l�
 
 a,b=V(290,275,841),V(290,565,841)
 acte(id="jean-baptiste-desjardins-1868",fichier="jb-deces-1868",personne=3,h=(26,9),cles=DECES,nomEcrit="jb",strip=0,marge=.45,
-titre="Décès de Jean-Baptiste Desjardins",date="Janvier 1868",lieu="Hordain (Nord)",cadre=[90,220,1115,940],
-resume="Le couvreur en paille meurt rue du Culot, comme son père. Deux de ses fils viennent le déclarer : Louis, jardinier, et Jean-Baptiste, qui tient désormais un cabaret. Le début de l’acte, avec le jour exact, est sur la page d’avant.",
+titre="Décès de Jean-Baptiste Desjardins",date="21 janvier 1868",lieu="Hordain (Nord)",cadre=[90,220,1115,940],
+resume="Le couvreur en paille meurt rue du Culot, comme son père. Deux de ses fils viennent le déclarer : Louis, jardinier, et Jean-Baptiste, qui tient désormais un cabaret. Le début de l’acte, daté du 21 janvier, est sur la page d’avant.",
 passages=[
-("date","lieu","Le moment","aujourd’hui, à six heures du matin","Le jour est écrit sur la page précédente, qui n’est pas dans le dossier de famille. L’acte suivant est du 27 janvier 1868 : Jean-Baptiste est donc mort ce jour-là au plus tard.",a([320,520,1230,532])),
+("date","lieu","Le moment","aujourd’hui, à six heures du matin","Le jour est écrit sur la page précédente : le 21 janvier 1868. Cette page est dans « Actes », avec la naissance de son arrière-petit-fils Armand.",a([320,520,1230,532])),
 ("jb","epoux","Le défunt","Desjardins Jean Baptiste âgé de soixante-seize ans, couvreur en paille","Jean-Baptiste, le marié de 1812, encore dit couvreur à 76 ans.",a([1240,534,1730,547],[45,594,1250,617])),
 ("alb","parent","Son père","Desjardins Albert","Albert.",b([605,78,1060,80])),
 ("jf","parent","Sa mère","François Jeanne Françoise","Jeanne Françoise François : le nom de famille est écrit d’abord.",b([1180,92,1750,97],[40,157,165,157])),
@@ -192,7 +192,7 @@ signatures="{sign|Desjardins L — desjardins — A. Caudmont}",
 moderne="{louis|Louis Desjardins, jardinier, 44 ans}, et {fils|Jean-Baptiste Desjardins, cabaretier, 54 ans}, ont déclaré que leur père {jb|Jean-Baptiste Desjardins, couvreur en paille, 76 ans}, était mort {date|ce jour à six heures du matin} chez lui, {rue|rue du Culot}. Il était le fils d’{alb|Albert Desjardins} et de {jf|Jeanne Françoise François}, et le mari d’{neve|Albertine Joseph Nève, fileuse, 84 ans}. {sign|Les deux fils ont signé avec le maire}.",
 aide="Le panneau « Encre pâle » vient des archives, qui préviennent que la page se lit mal.",
 mots=[["Cabaretier","Celui qui tient un cabaret : on y boit et on y mange."]],
-apports=[["Prouvé","Jean-Baptiste est le fils d’Albert Desjardins et de Jeanne Françoise François, et le mari d’Albertine Nève."],["Manque","La page précédente du registre, avec la date complète."]],source=SANS)
+apports=[["Prouvé","Jean-Baptiste est le fils d’Albert Desjardins et de Jeanne Françoise François, et le mari d’Albertine Nève."]],source=SANS)
 
 a,b,c,e,f=V(3,75,1034),V(183,562,854),V(183,997,854),V(1061,502,847),V(1061,854,847)
 acte(id="desjardins-leblanc-1871",fichier="Mariage-Desjardins-Leblanc-1871",dossier=COMP,personne=5,h=(27,9),cles=MARIAGE,nomEcrit="theo",strip=0,marge=.4,
