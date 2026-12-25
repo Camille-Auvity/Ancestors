@@ -12,7 +12,7 @@ from feuilles import FEUILLES
 ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
 SANS=lambda t:t.replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
-ns={k:(v.replace(' ; absente en 1931 et 1936','').replace('dit par toi','dit par la famille').replace('rapporté par toi','rapporté par la famille').replace('selon toi','selon la famille') if isinstance(v,str) else v) for k,v in ns.items()}      # elle est morte en 1929
+ns={k:(v.replace('ton dossier','le dossier').replace(' : voir Liens non prouvés','').replace(' ; absente en 1931 et 1936','').replace('dit par toi','dit par la famille').replace('rapporté par toi','rapporté par la famille').replace('selon toi','selon la famille') if isinstance(v,str) else v) for k,v in ns.items()}      # elle est morte en 1929
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
@@ -35,9 +35,20 @@ def date(s,mort=False):
     return ('vers ' if q else '')+t
 html=open(sys.argv[1]).read();D=json.JSONDecoder().raw_decode(html[html.index('const D=')+8:])[0]
 DEP=dict(D['nd'])
+NDEP={'71':'Saône-et-Loire','89':'Yonne','94':'Val-de-Marne','92':'Hauts-de-Seine','87':'Haute-Vienne','30':'Gard','37':'Indre-et-Loire','68':'Haut-Rhin','59':'Nord','51':'Marne','77':'Seine-et-Marne'};DEP={**NDEP,**DEP}
 def lieu(s):
     m=re.match(r'(.*) \((\w+)\)$',s or '')
     return TYP(f'{m[1]} ({DEP.get(m[2],m[2])})' if m else s or '')
+# Les lieux connus de l'Excel que la carte du 24/12 n'a pas (familles trouvées le 25/12) : un point, sans le contour de la commune
+def lambert(lat,lon):      # Lambert 93 en km, y vers le bas, comme prep.py de la carte
+    import math as h
+    e=.0818191910428158;r=h.radians;m=lambda p:h.cos(p)/h.sqrt(1-(e*h.sin(p))**2);t=lambda p:h.tan(h.pi/4-p/2)/((1-e*h.sin(p))/(1+e*h.sin(p)))**(e/2)
+    p1,p2=r(44),r(49);n=(h.log(m(p1))-h.log(m(p2)))/(h.log(t(p1))-h.log(t(p2)));R=lambda p:6378.137*m(p1)/(n*t(p1)**n)*t(p)**n
+    g=n*r(lon-3);q=R(r(lat));return round(700+q*h.sin(g),2),round(7200-(6600+R(r(46.5))-q*h.cos(g)),2)
+_vu={(l[0],str(l[1])) for l in D['L']}
+_ut={x for t in('P','M','R') for l in ns[t].strip().split('\n') for x in l.split('|')}
+for c,(dep,la,lo) in json.load(open('/mnt/project-files/excel/source/geo2.json')).items():
+    if (c,dep) not in _vu and f'{c} ({dep})' in _ut:D['L'].append([c,dep,*lambert(la,lo),'']);D['nd'].setdefault(dep,NDEP.get(dep,dep))
 def ou(s):   # indice du lieu sur la carte
     m=re.match(r'(.*) \((\w+)\)$',s or '')
     return next((i for i,l in enumerate(D['L']) if m and l[0]==m[1] and str(l[1])==m[2]),None)
@@ -53,10 +64,10 @@ NOTE={'raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-p
 'alphonse':'Petit frère de Victor. Les deux frères ont épousé deux sœurs, Ernestine et Léonie Floquet. En 1929 et en 1937, il habite Chereix, à Châtelus-Malvaleix.','leonief':'Sœur d’Ernestine Floquet. Les deux sœurs ont épousé deux frères, Victor et Alphonse Auvity.',
 'auguste':'La famille raconte qu’il a perdu son poste à cause des grèves, puis travaillé à l’usine d’engrais Nitard, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
 'yvette':'Descendue à Cruas, en Ardèche, grâce à sa sœur Lucie. Elle y tenait « Les Coopérateurs », un commerce d’alimentation.',
-'kunglas':'Nom difficile à lire, peut-être Kungles.','etienneb':'Son baptême n’a pas été retrouvé. En octobre 1756, c’est son frère Gilbert qui naît.',
+'kunglas':'Écrit Kangle ou Kanglès. Son nom avait d’abord été mal lu.','etienneb':'Son baptême n’a pas été retrouvé. En octobre 1756, c’est son frère Gilbert qui naît.',
 'suzannev':'Son acte de naissance n’a pas encore été lu.','victor':'Né au hameau de L’Âge. Blessé à l’épaule en octobre 1914.','ernestine':'Née à Villeveix.',
 'camille':'','elisev':'Née au lieu-dit de la Gare.','maurice':'','georgetted':'','lucied':'Tenait le restaurant Cabanel, devant la mairie de Portes-lès-Valence.',
-'furet':'L’année de naissance donnée par son acte de mariage ne correspond pas à son âge.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
+'furet':'Son acte de mariage la dit née en 1816, à tort.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
 'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.','michiel':'Son acte de mariage la dit née le 30 janvier 1891.','claudeh':'',
 'pierref41':'Né aux Coussières. Encore soumis à l’armée à 27 ans. Mort à Chereix.','lberth':'Cousine germaine de son mari : leurs pères, Jean et Clément, sont frères.'}
 PQ={'alphonse':'Acte de naissance n° 4 de Saint-Saturnin (3E 6812, vue 99), avec son décès noté en marge, et fiche matricule n° 975 de la classe 1921 (Guéret). Les deux nomment ses parents.',
@@ -139,10 +150,14 @@ def aff(k):
     return f'{m[1]} {nomf(k)}{m[2]}' if m else f'{x} {nomf(k)}'
 def slug(s):
     s=unicodedata.normalize('NFD',s).encode('ascii','ignore').decode().lower();return re.sub(r'[^a-z0-9]+','-',s).strip('-')
+# adresses déjà partagées, gardées quand une date ou un nom a été précisé (25/12)
+ANCIEN=dict(furet='marie-furet-1815',simon='lucie-simon',berbiguier='esprite-berbiguier-1746',brody='marie-brody-1788',trompat='gilberte-trompat',bladet='barthelemy-ladet',ssaumade='suzanne-saumade',uzet='thercide-uzet-1848',pcholin='pierre-cholin',
+ armandon='rose-armandon',ffdugue='francoise-dugue-1812',lcrouzet='louis-crouzet-1830',vallete='hortense-vallete',barbotin='florentine-barbotin',mneve='mathieu-neve',caplier='felicite-caplier-1818',vcotineau='vincent-cotineau',touzet='marguerite-touzet',
+ rouvier='jeanne-rouvier',bord='marie-bord',pguitard='pierre-guitard',kunglas='marie-kunglas-1837',smegret='silvain-megret',lauzanne='jeanne-lauzanne')
 SL={}
 for k,p in P.items():
     b=slug(aff(k)) if k in VIV else slug(f"{(USU.get(k) or p['pre'].split(' (')[0].split()[0])} {nomf(k)}")+(f"-{an(p['ne'])}" if an(p['ne']) else '')
-    s=b;i=2
+    s=b=ANCIEN.get(k,b);i=2
     while s in SL.values():s=f'{b}-{i}';i+=1
     SL[k]='cam' if k=='cam' else s      # adresse gardée : des liens ont pu être partagés
 # --- passages : on écarte tout ce qui situe une personne vivante
@@ -365,6 +380,27 @@ for a,q,k,t,l,x in [
 # Denise Noël, seconde femme de Maurice Lepreux (demande de Camille, 25/12/2026)
 _i=P['denisenoel']['id'];_s=S['denisenoel'];CP[_i]=dict(n='Denise Germaine Rosalie NOËL',s=0,c='Maman',b='Lepreux',ro=_s['r'],ne=_s['vie'][0],de=_s['vie'][2],st='Probable',pq=_s['pq'],m='',k=SL['denisenoel'])
 E+=[[1926,'17 juillet 1926',_i,'Naissance',LIEU['Château-Thierry'],''],[1948,'23 février 1948',_i,'Mariage',LIEU['Chierry'],'Avec Maurice Marcel LEPREUX'],[2009,'21 avril 2009',_i,'Décès',LIEU['Château-Thierry'],'']]
+# Les ancêtres trouvés le 25/12 et leurs proches : naissances, mariages, vies et décès lus dans l'Excel, que la carte du 24/12 n'a pas
+_o={(n,str(dp)):i for i,(n,dp,*_) in enumerate(D['L'])}
+def _ou(s):
+    m=re.match(r'(.*) \((\w+)\)$',s or '');return _o.get((m[1],m[2])) if m else None
+_ne=[k for k,p in P.items() if int(p['id'][1:])>=610 and k not in VIV]
+for k in _ne:
+    s=S[k];CP[P[k]['id']]=dict(n=f"{P[k]['pre'].split(' (')[0]} {P[k]['nom']}",s=P[k]['s'] or 0,c={'pere':'Papa','mere':'Maman'}.get(s.get('co'),''),b=P[k]['fam'],ro=s['r'],ne=s['vie'][0],de=s['vie'][2],st={'prouve':'Prouvé','probable':'Très probable'}.get(s['st'],'À documenter'),pq=s.get('pq',''),m=s.get('m',''),k=SL[k])
+def _an(q):
+    m=re.search(r'\d{4}',q or '');return int(m[0]) if m else 0
+_dj={(e[2],e[3],e[0]) for e in E};_pl={x for k in _ne for x in(k,P[k].get('pere'),P[k].get('mere')) if x}|{b for k in _ne for b,_ in CPL.get(k,[]) if b}|{x for x,p in P.items() if {p['pere'],p['mere']}&set(_ne)}
+def _aj(q,k,t,l,x=''):
+    a=_an(q)
+    if t in('Naissance','Décès') and (q or '')[:1] in '<>':return
+    if a and k in P and k not in VIV and P[k]['id'] in CP and _ou(l) is not None and (P[k]['id'],t,a) not in _dj:E.append([a,clair(date(q)) if t!='Résidence' else q,P[k]['id'],t,_ou(l),TYP(x)]);_dj.add((P[k]['id'],t,a))
+for k in _pl:
+    _aj(P[k]['ne'],k,'Naissance',P[k]['nel']);_aj(P[k]['de'],k,'Décès',P[k]['del_'])
+    for b,r in CPL.get(k,[]):
+        if b and b not in VIV:_aj(r[2],k,'Mariage',r[3],f"Avec {P[b]['pre'].split(' (')[0]} {P[b]['nom']}")
+for l in ns['R'].strip().split('\n'):
+    k,q,li,x=(l.split('|')+['']*4)[:4]
+    if k in _pl:_aj(q.replace('<','avant '),k,'Résidence',li,x)
 E.sort(key=lambda e:e[0] or 9999)
 D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL]]
 use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}

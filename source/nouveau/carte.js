@@ -1,6 +1,7 @@
 // Carte des lieux. Tout vit dans un shadow DOM pour ne pas se mélanger au reste du site.
 export function creerCarte(hote,D,aVoir=()=>({vues:[],recits:[]})){
 D.max=Math.max(...D.E.map(e=>e[0]||0));
+D.min=Math.min(...D.E.map(e=>e[0]||9999));
 const R=hote.attachShadow({mode:'open'});
 R.innerHTML=`<style>
 :host{color-scheme:only light;--mer:#d5e8ee;--terre:#fff;--voisin:#eef2f1;--trait:#c9d2d4;--eau:#8fbccb;--ink:#17232b;--doux:#55646d;--papa:#2f5fb3;--maman:#c23a55;--fond:#fff;--gris:#f1f4f5}
@@ -65,7 +66,7 @@ h1{font-size:30px}h2{font-size:26px}
 .fiche{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}</style><div id="app">
 <main id="carte" aria-label="Carte"><svg id="svg" role="img" aria-label="Carte de France avec les lieux et les chemins des neuf familles"><g id="fond"></g><g id="dessus"></g></svg>
 <div id="vues"></div><div id="zoom"><button id="plus" aria-label="Agrandir">+</button><button id="moins" aria-label="Réduire">−</button></div></main>
-<div id="temps"><button id="play">Lecture</button><output id="an" for="annee">${D.max}</output><div><div id="barres" aria-hidden="true"></div><input id="annee" type="range" min="1682" max="${D.max}" value="${D.max}" aria-label="Année affichée"><div id="bornes"><span>1682</span><span>${D.max}</span></div></div><div id="per" role="group" aria-label="Époque">${[['','Toutes les époques'],['0-1788','Avant 1789'],['1789-1869','1789 à 1869'],['1870-1913','1870 à 1913'],['1914-1945','1914 à 1945'],['1946-2100','Depuis 1946']].map(([v,t],i)=>`<button data-p="${v}" aria-pressed="${!i}">${t}</button>`).join('')}</div></div>
+<div id="temps"><button id="play">Lecture</button><output id="an" for="annee">${D.max}</output><div><div id="barres" aria-hidden="true"></div><input id="annee" type="range" min="${D.min}" max="${D.max}" value="${D.max}" aria-label="Année affichée"><div id="bornes"><span>${D.min}</span><span>${D.max}</span></div></div><div id="per" role="group" aria-label="Époque">${[['','Toutes les époques'],['0-1788','Avant 1789'],['1789-1869','1789 à 1869'],['1870-1913','1870 à 1913'],['1914-1945','1914 à 1945'],['1946-2100','Depuis 1946']].map(([v,t],i)=>`<button data-p="${v}" aria-pressed="${!i}">${t}</button>`).join('')}</div></div>
 <aside id="pan"></aside>
 </div>
 `;
@@ -73,7 +74,7 @@ h1{font-size:30px}h2{font-size:26px}
 const $=i=>R.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const {L,P,E,lig,liens}=D,NOMS=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins','Hardy'];
 const TXT=['De Culan (Cher) à Montluçon','De Vijon (Indre) à Châtelus-Malvaleix','De Bussière-Saint-Georges à Genouillac','De Châtelus-Malvaleix à Montluçon','De Vienne (Isère) à Portes-lès-Valence','De Mézilhac à Saint-Fortunat (Ardèche)','De Dhuisy (Seine-et-Marne) à Château-Thierry','De Hordain (Nord) à Valence','De Pavant à Château-Thierry (Aisne), puis Valence'];
-const C={Papa:'#2f5fb3',Maman:'#c23a55',Commun:'#17232b',Hardy:'#8a5a34'},MIN=1682,MAX=Math.max(...D.E.map(e=>e[0]||0));
+const C={Papa:'#2f5fb3',Maman:'#c23a55',Commun:'#17232b',Hardy:'#8a5a34'},MIN=D.min,MAX=Math.max(...D.E.map(e=>e[0]||0));
 const cap=s=>s.replace(/[\p{Lu}'’-]{3,}/gu,w=>/^(PLM|SNCF|STO|FFI|[IVX]+)$/.test(w)?w:w.toLowerCase().replace(/(^|['’-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()));
 for(const k in P)P[k].nom=cap(P[k].n);
 const col=p=>p.b==='Hardy'?C.Hardy:C[p.c]||'#6b7a82',coul=k=>k<4?C.Papa:k<8?C.Maman:C.Hardy,direct=p=>!!(p.s||p.h);

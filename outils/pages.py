@@ -1583,3 +1583,107 @@ d('blanchisserie-avant-apres',F+'site/planches/Blanchisserie-Etampes-avant-apres
   ('a75','temoin','25 novembre 1975',"Le chantier s'arrête contre la maison.","La bande blanche, c'est la route en construction. La maison est encore debout.",[[620,365,1025,545]]),
   ('a92','lieu','31 octobre 1992',"La maison a disparu.","La route passe exactement à sa place.",[[1580,210,1710,340]])],
  ["{a71|1971.} {a75|1975.} {a92|1992.}","Les cercles rouges et les dates ont été ajoutés sur les photos."],_ig+', missions 2613-0111, 93PHQ6041 et 94PHQ4961',_li)
+
+# ---------- Les branches nouvelles (25/12) : Uzest, Saumade, Rasteau, Crouzet, Dumery
+BN='/mnt/project-files/site/pieces/branches/'
+g=lambda X,Y,s:lambda x0,y0,x1,y1,h:b(X+s*x0,Y+s*y0,X+s*x1,Y+s*y1,round(h*s))
+v=g(2300,150,1.276)
+page('uzest-1848','naissance-angelique-uzest-1848',BN+'Naissance-Angelique-Uzest-Vitrolles-1848-vue3.jpg',"L'acte de naissance d'Angélique",[2330,60,4330,1500],
+ "L'enfant s'appelle Angèle Therside. Le secrétaire a laissé un blanc à la place du nom de la mère, et ne l'a jamais rempli.",
+ [('marge','temoin','Dans la marge',"N° 4. Naissance de Simon angèle thersside du 19 janvier","Le prénom du père est pris pour le nom de l'enfant.",[v(60,800,335,800,34),v(60,875,310,875,30),v(55,925,270,925,30),v(120,975,285,975,28)]),
+  ('pere','parent','Le père',"uzes simon propriétaire domicilié en cette commune","Son vrai prénom est Jean Étienne. Simon est le prénom du grand-père, qui vit dans la même maison.",[v(1030,215,1580,195,30),v(370,290,725,275,28)]),
+  ('nee','lieu','La naissance',"né ce jourd'hui à cinq heures du matin","",[v(480,350,1215,320,28)]),
+  ('blanc','epoux','Le blanc',"et de (…) son épouse âgée de vingt-six ans","C'est ici qu'il manque le nom de la mère.",[v(690,398,1575,375,34)]),
+  ('nom','epoux','Le prénom',"prénom de angèle thersside","Plus tard, on l'appellera Angélique Thercide, Angéline ou Thercide.",[v(385,535,930,510,34)]),
+  ('signe','temoin','Le père ne signe pas',"excepté le père qui par nous requis de signer a déclaré ne le savoir","",[v(890,860,1575,855,28),v(370,925,1055,925,28)])],
+ ["L'an mil huit cent quarante-huit (…), une heure de l'après-midi, par devant nous Joseph Rizoul [?], maire et officier de l'état civil de la commune de Vitrolles, canton de Barcillonnette, arrondissement de Gap, département des Hautes-Alpes, est comparu à la mairie {pere|uzes simon, propriétaire domicilié en cette commune}, lequel nous a présenté un enfant du sexe féminin, {nee|né ce jourd'hui à cinq heures du matin}, de lui déclarant, âgé de trente ans, {blanc|et de (…) son épouse, âgée de vingt-six ans}, et auquel il a déclaré vouloir donner le {nom|prénom de angèle thersside}.",
+  "Les dites déclaration et présentation ont été faites en présence de Pierre Gautier, âgé de quarante-sept ans, et Fortuné Millou, âgé de trente-un ans (…). Et ont les témoins signé avec nous le présent, après que lecture en a été faite, {signe|excepté le père qui, par nous requis de signer, a déclaré ne le savoir}.",
+  "En marge : {marge|N° 4. Naissance de Simon angèle thersside du 19 janvier}."],
+ apports=[['Lu',"La date, l'heure, les prénoms et le nom du père."],['Prouvé ailleurs',"Le recensement de 1851 nomme les deux parents : Étienne Uzès et Élisabeth Grimaud."],['Lecture incertaine',"Le nom du maire."]])
+v=g(0,0,1.5)
+page('uzest-1851','recensement-1851-vitrolles-uzest',BN+'Recensement-1851-Vitrolles-famille-Uzest-vue3.jpg',"Le recensement de 1851 : Angélique a 3 ans",[60,960,1900,1620],
+ "La page qui donne la réponse. Angélique vit avec ses parents, ses grands-parents et sa tante, au hameau Les Amieux.",
+ [('lieu','lieu','Le hameau',"Les Amieux","",[[255,1068,360,1125]]),
+  ('simon','parent','Le grand-père',"Uzès Simon, propriétaire cultivateur, 72 ans","Il meurt l'année suivante. Il était né à Esparron.",[v(485,757,1125,757,20)]),
+  ('robert','parent','La grand-mère',"Robert Marie, sa femme, 60 ans","",[v(485,805,1125,805,20)]),
+  ('etienne','epoux','Le père',"Uzès Étienne, leur fils, 28 ans","Le registre se trompe : il en a 31.",[v(485,850,1125,850,20)]),
+  ('grimaud','epoux','La mère, enfin nommée',"Grimaud Élisabeth, sa femme, 40 ans","Les autres actes l'appellent Louise, ou Marie Louise.",[v(485,900,1125,900,20)]),
+  ('ange','epoux','Angélique',"Uzès Angélique, leur fille, 3 ans","L'âge exact.",[v(485,945,1125,945,20)]),
+  ('mag','temoin','La tante',"Uzès Magdeleine, sœur, 26 ans","",[v(485,992,1125,992,20)])],
+ ["{lieu|Les Amieux}. {simon|Uzès Simon, propriétaire cultivateur, 72.} {robert|Robert Marie, sa femme, 60.} {etienne|Uzès Étienne, leur fils, 28.} {grimaud|Grimaud Élisabeth, sa femme, 40.} {ange|Uzès Angélique, leur fille, 3.} {mag|Uzès Magdeleine, sœur, 26.}"],
+ apports=[['Prouvé',"Angélique est la fille d'Étienne Uzès, lui-même fils de Simon et de Marie Robert."],['Très probable',"Que cette Élisabeth soit la Louise Grimaud née à La Faurie en 1808."]])
+v=g(1950,0,1.5)
+page('uzest-1886','recensement-1886-saint-genis-pourchy',BN+'Recensement-1886-Saint-Genis-Pourchy-Uzest-vue3.jpg',"Le recensement de 1886 : le garde-barrière",[2330,2190,3700,2620],
+ "Jean Auguste Pourchy garde un passage à niveau, à Saint-Genis. Sa femme et trois de leurs filles vivent avec lui.",
+ [('auguste','epoux','Jean Auguste',"Pourchi Auguste, 45 ans, garde-barrière, chef de ménage","Il ferme la route quand un train arrive.",[v(300,1500,1015,1500,21)]),
+  ('ange','epoux','Angélique',"Uzet Angéline, 38 ans, sa femme","38 ans en 1886 : née en 1848. C'est bien elle.",[v(300,1552,1015,1552,21)]),
+  ('jose','parent','Joséphine',"Pourchi Joséphine, 12 ans","Elle épousera Jules Velay en 1896. Le registre lui donne un an de trop.",[v(300,1605,1015,1605,21)]),
+  ('petites','parent','Ses sœurs',"Baptistine, 9 ans, et Augustine","L'âge d'Augustine est difficile à lire.",[v(300,1657,1015,1657,21),v(300,1705,1015,1705,21)])],
+ ["{auguste|Pourchi Auguste, 45, garde-barrière, chef de ménage.} {ange|Uzet Angéline, 38, sa femme.} {jose|Pourchi Joséphine, 12, leur fille.} {petites|Pourchi Baptistine, 9. Pourchi Augustine.}"],
+ mots=[['Garde-barrière',"La personne qui ouvre et ferme les barrières là où la route croise les rails. La famille logeait souvent dans une petite maison au bord de la voie."]],apports=[['Lu',"Les noms, les âges et le métier."],['Pas établi',"À quel passage à niveau ils vivaient."]])
+v=g(2000,1150,1.1176)
+page('saumade-1863','deces-suzanne-saumade-1863',BN+'Deces-Suzanne-Saumade-1863-vue2.jpg',"La mort de Suzanne Saumade",[2005,1250,3640,2140],
+ "Onze mois avant le mariage de sa fille. Cet acte donne ce qui manquait : le nom de ses parents.",
+ [('marge','epoux','La défunte',"N° 6. Saumade Suzanne","",[v(85,145,155,145,24),v(20,190,275,190,22)]),
+  ('genin','temoin','Un voisin',"Genin Noël Louis, garanceur","Il travaille la garance, une plante dont la racine teint en rouge.",[v(1055,265,1375,262,22),v(285,332,435,330,20)]),
+  ('bremond','temoin','Un autre voisin',"Bremond Louis Charles, concierge à l'usine de Beauport","",[v(890,315,1410,312,22),v(290,378,625,375,20)]),
+  ('suz','epoux','Suzanne',"Saumade Suzanne, sans profession, âgée de cinquante-deux ans, née à Orange","Élisabeth Saumade est née à Orange, elle aussi.",[v(580,458,1390,450,26),v(295,515,870,503,22)]),
+  ('par','parent','Ses parents',"fille de feu Jean Saumade et de défunte Jeanne Rouvier","Ce sont aussi les parents d'Élisabeth, la mère d'Antoine Roch Velay. Les deux femmes étaient sœurs.",[v(925,545,1405,537,24),v(300,607,720,600,22)]),
+  ('usine','lieu','Où elle meurt',"dans sa maison d'habitation (…) à l'usine de Beauport","",[v(1130,588,1395,586,20),v(300,652,1410,632,22),v(305,695,445,692,20)])],
+ ["L'an mil huit cent soixante-trois et le vingt-trois février, à neuf heures du matin, par devant nous Roland Jean Pierre, maire (…) de Vedènes, sont comparus (…) les sieurs {genin|Genin Noël Louis, garanceur}, âgé de quarante-un ans, et {bremond|Bremond Louis Charles, concierge à l'usine de Beauport}, âgé de trente-sept ans, (…) voisins de la défunte, lesquels nous ont déclaré que ce jourd'hui à deux heures du matin {suz|Saumade Suzanne, sans profession, âgée de cinquante-deux ans, née à Orange} et domiciliée en cette commune de Vedènes, épouse de Buisson Claude, {par|fille de feu Jean Saumade et de défunte Jeanne Rouvier}, en leur vivant mariés, est décédée {usine|dans sa maison d'habitation, sise sur le territoire de cette commune à l'usine de Beauport}.",
+  "En marge : {marge|N° 6. Saumade Suzanne}."],
+ mots=[['Garanceur',"Un ouvrier de la garance, la grande culture du Vaucluse à cette époque. Elle colorait les pantalons rouges des soldats."],['Feu, défunte',"Déjà mort, déjà morte."]],
+ apports=[['Prouvé',"Suzanne et Élisabeth Saumade ont les mêmes parents."],['Donc',"Antoine Roch Velay et Rosalie Buisson, mariés en 1864, étaient cousins germains."]])
+v=g(1900,100,1.4)
+page('berbiguier-1743','mariage-berbiguier-colombet-1743',BN+'Mariage-Antoine-Berbiguier-Marie-Magdelaine-Colombet-Orange-1743-06-18.jpg',"Un mariage à Orange en 1743",[2180,240,3640,2080],
+ "Le curé d'Orange écrit en français. Il note que la mariée vient de Rasteau, et c'est ce mot qui mène au village.",
+ [('ant','epoux','Le marié',"Antoine Berbeguié, ménager, âgé d'environ vingt-quatre ans","Le nom s'écrit de plusieurs façons.",[v(745,335,1180,335,24),v(240,378,1135,392,24)]),
+  ('ppa','parent','Ses parents',"fils légitime d'Esprit Berbeguier, aussi ménager, ici présent, et d'Esprite Compayre","",[v(1000,440,1150,440,20),v(240,440,1135,440,24),v(240,488,960,495,24)]),
+  ('mag','epoux','La mariée',"Marie Magdeleine Colombet, âgée d'environ vingt-quatre ans","",[v(370,555,1130,558,24),v(245,600,745,600,24)]),
+  ('ppm','parent','Ses parents',"fille légitime de Christophle Colombet, ménager, ici présent, et de Magdeleine Chaumard","",[v(815,600,1160,602,22),v(240,655,1155,665,24),v(240,712,800,715,24)]),
+  ('rast','lieu','Son village',"du lieu du Rasteau","À une vingtaine de kilomètres d'Orange.",[v(815,728,1200,740,24)]),
+  ('tem','temoin','Les témoins',"Bonnefoy, maître chirurgien ; Jousserand, cocher ; Donadieu, cavalier de la maréchaussée ; Reynaud, maître cordonnier","La maréchaussée est l'ancêtre de la gendarmerie.",[v(240,985,1125,985,24),v(230,1038,1165,1042,24),v(235,1090,1150,1095,24),v(230,1145,480,1145,22)]),
+  ('ill','epoux','Ils ne signent pas',"les parties illitérées","Les mariés ne savent pas écrire.",[v(1075,1145,1165,1145,22),v(235,1195,545,1200,24)])],
+ ["Le jour et an que dessus, après deux publications faites ici et une au Rasteau (…), mariage a été célébré, selon la forme de la s[ain]te Église, entre {ant|Antoine Berbeguié, ménager, âgé d'environ vingt-quatre ans}, {ppa|fils légitime d'Esprit Berbeguier, aussi ménager, ici présent, et d'Espritte Compayre}, de cette ville d'une part, et {mag|Marie Magdeleine Colombet, âgée d'environ vingt-quatre ans}, {ppm|fille légitime de Christophle Colombet, ménager, ici présent, et de Magdeleine Chaumard}, {rast|du lieu du Rasteau}, d'autre (…).",
+  "Présents les parents et amis, s[ieu]r Joseph {tem|Bonnefoy, m[aîtr]e chirurgien, Pierre Jousseran, cocher (…), s[ieu]r Jacques Donadieu, cavalier de la maréchaussée, s[ieu]r Louis Reynaud, m[aîtr]e cordonnier}, témoins requis et soussignés, {ill|les parties illitérées}."],
+ mots=[['Ménager',"En Provence, un paysan qui possède sa terre et vit de sa récolte."]],
+ apports=[['Lu',"Les noms des mariés et de leurs quatre parents."],['Très probable',"Qu'Esprite Berbiguier, baptisée deux ans plus tard, soit la femme de Jacques Velay."]])
+v=g(2700,0,1.934)
+page('rasteau-1706','mariage-colombet-chaumard-1706',BN+'Mariage-Christophe-Colombet-Magdeleine-Chaumard-Rasteau-1706-11-23.jpg',"Un mariage en latin en 1706",[2800,2530,5290,3760],
+ "À Rasteau, le curé écrit en latin et transforme les prénoms : Christophe devient Christophorus, et Esprit devient Spiritus.",
+ [('date','lieu','La date',"Anno quo supra et die vigesima tertia novembris","« L'an ci-dessus et le vingt-troisième jour de novembre. » L'an, c'est 1706.",[v(290,1370,1305,1370,28),v(325,1435,810,1440,26)]),
+  ('chr','epoux','Le marié',"Christophorum Colombet","Christophe Colombet. Il a 32 ans.",[v(1025,1500,1300,1515,28),v(315,1545,640,1545,26)]),
+  ('pc','parent','Ses parents',"filium Spiritus et quondam Margaretae Bremond","« Fils d'Esprit et de feue Marguerite Bremond. »",[v(655,1548,1300,1550,30),v(320,1600,890,1600,28)]),
+  ('mag','epoux','La mariée',"Magdalenam Chaumard","Magdeleine Chaumard. Elle a 16 ans.",[v(1090,1625,1300,1632,26),v(315,1655,690,1645,28)]),
+  ('pm','parent','Ses parents',"filiam Francisci et Clementiae Fauriol","« Fille de François et de Clémence Fauriol. »",[v(700,1660,1260,1675,30),v(315,1715,655,1715,28)]),
+  ('cure','temoin','Le curé',"sic Chabrand curatus","Le curé Chabrand. L'encre s'efface.",[v(645,1888,1210,1888,28)]),
+  ('crayon','temoin','Au crayon',"Colombet + Chaumard","Un lecteur a noté les noms dans la marge, bien plus tard.",[v(65,1382,275,1382,24),v(60,1485,280,1485,24)])],
+ ["{date|Anno quo supra et die vigesima tertia novembris} celebratum fuit matrimonium per et inter {chr|Christophorum Colombet}, {pc|filium Spiritus et quondam Margaretae Bremond}, et inter {mag|Magdalenam Chaumard}, {pm|filiam Francisci et Clementiae Fauriol}, tribus factis publicationibus, nullo detecto impedimento canonico (…), {cure|sic Chabrand curatus}. En marge : {crayon|Colombet + Chaumard}.",
+  "En français : l'an ci-dessus et le vingt-troisième jour de novembre a été célébré le mariage entre Christophe Colombet, fils d'Esprit et de feue Marguerite Bremond, et Magdeleine Chaumard, fille de François et de Clémence Fauriol, après trois publications, sans qu'aucun empêchement ait été découvert."],
+ mots=[['Quondam',"« Autrefois », en latin. Placé devant un nom, il veut dire que la personne est morte."]],apports=[['Prouvé',"Les parents des deux mariés."],['Recoupé',"Les baptêmes de Christophe, en 1674, et de Magdeleine, en 1690, sont dans les registres du même village."]])
+v=g(0,0,1.464)
+page('crouzet-1857','mariage-crouzet-kangles-1857',BN+'Mariage-Louis-Crouzet-Kangles-Rodez-1857-vue8.jpg',"Le mariage des parents de Delphine",[90,120,1960,2700],
+ "À Rodez, le 11 novembre 1857. Cette page donne le vrai nom de la mère de Delphine et ramène l'arbre d'une génération en arrière.",
+ [('louis','epoux','Le marié',"Louis Crouzet, militaire retraité","Il a 26 ans. On ne prend pas sa retraite à cet âge : il a peut-être été blessé. Son dossier reste à chercher.",[v(1070,215,1290,215,20),v(350,265,565,262,20)]),
+  ('ne','lieu','Sa naissance',"né à Saint-Laurent-d'Olt le vingt-huit septembre mil huit cent trente et un","",[v(740,262,1280,258,20),v(345,300,790,298,20)]),
+  ('pl','parent','Ses parents',"Louis Crouzet, charpentier (…) et Marguerite Aldebert","",[v(1125,298,1315,298,20),v(345,342,560,342,20),v(395,385,680,385,20)]),
+  ('marie','epoux','La mariée',"Marie Kangle, couturière, domiciliée à Rodez","Kangle ici, Kanglès ailleurs. À Lucy-le-Bocage, en 1882, on avait lu Kunglas.",[v(530,450,1310,445,22)]),
+  ('pm','parent','Ses parents',"Antoine Kangle, menuisier, et Marie Lacas","Tous deux sont présents.",[v(760,540,1310,540,20),v(365,590,590,590,20)]),
+  ('tem','temoin','Les témoins',"Malaterre, coiffeur ; Marty, menuisier ; Périer, marchand de bois ; Druilhe, cordonnier","Un menuisier et un marchand de bois : les relations de travail du père de la mariée, sans doute.",[v(945,1345,1310,1342,20),v(690,1378,1100,1376,20),v(450,1412,1025,1412,20),v(440,1450,760,1448,20)]),
+  ('sig','temoin','La signature de Louis',"Crouzet","Louis sait écrire. Marie, non.",[v(505,1695,655,1690,28)])],
+ ["L'an mil huit cent cinquante-sept, le onze du mois de novembre, à cinq heures du soir, (…) sont comparus {louis|Louis Crouzet, militaire retraité}, domicilié et {ne|né à S[ain]t-Laurent-d'Olt le vingt-huit septembre mil huit cent trente un}, fils légitime et majeur de {pl|Louis Crouzet, charpentier}, domicilié à S[ain]t-Laurent-d'Olt, ici présent et consentant, {pl|et de Marguerite Aldebert}, sans profession (…).",
+  "Et {marie|Marie Kangle, couturière, domiciliée à Rodez}, née à S[ain]t-Laurent-d'Olt le dix décembre mil huit cent trente-huit, fille légitime et mineure d'{pm|Antoine Kangle, menuisier, et de Marie Lacas}, domiciliés à Rodez, ici présents et consentants.",
+  "(…) en présence de {tem|Eugène Malaterre, coiffeur, Laurent Marty, menuisier, Barthélemy Périer, marchand de bois, et Jean Druilhe [?], cordonnier} (…). Lesquels (…) ont signé avec nous, sauf l'épouse, le père de l'époux et la mère de l'épouse qui ont déclaré ne savoir. {sig|Crouzet}."],
+ apports=[['Prouvé',"Les quatre parents, tous nommés."],['Supposé',"La raison de sa retraite militaire si jeune."]])
+v=g(1000,0,.7143)
+page('dumery-1827','mariage-dumery-trompat-1827',BN+'Mariage-Jean-Dumery-Trompat-1827-Part2-vue134.jpg',"Deux Jean Dumery sur la même page",[1015,45,1905,1310],
+ "En haut, la fin du mariage de Jean Dumery et de Gilberte Trompat. En bas, celui de l'autre Jean Dumery, son demi-frère, avec Marie Trompat, la sœur de Gilberte.",
+ [('gil','epoux','La mariée',"Et Gilberte Trompat, née au moulin de Malleret","L'ancêtre de Camille. Elle a 18 ans.",[v(885,103,1050,95,24),v(290,180,580,170,26)]),
+  ('meun','parent','Ses parents',"fille de Claude Trompat, meunier, et d'Anne Agenin","Ils vivent au moulin.",[v(925,193,1150,180,24),v(285,280,775,260,26)]),
+  ('sig','temoin','Elle signe',"gilberte trompat","Les mariés, les pères et les témoins ne savent pas écrire. Elle, si.",[v(530,1350,865,1310,36)]),
+  ('marge','epoux','L’autre mariage',"10. Jean Dumeri et Marie Trompat","L'acte n° 9 porte le nom de Jean Dumeri et Gilberte Trompat.",[v(45,1470,300,1455,26),v(45,1545,300,1530,26)]),
+  ('autre','parent','L’autre Jean',"jean dumeri, cultivateur, né au village de Chazeix (…) le dix-sept fructidor an treize","Né en septembre 1805, deux ans avant son frère.",[v(725,1512,1245,1480,24),v(330,1607,1135,1540,26)]),
+  ('mere','parent','Une autre mère',"de feue Marie Naboudet, décédée (…) le vingt-deux octobre mil huit cent six","Le père s'est remarié. Un an plus tard naît un second garçon, et on l'appelle encore Jean.",[v(1105,1592,1240,1580,24),v(330,1702,1250,1627,26),v(330,1748,440,1738,24)])],
+ ["(…) d'une part. {gil|Et Gilberte Trompat, née au moulin de Malleret}, commune du même nom, le neuf septembre mil huit cent huit, {meun|fille de Claude Trompat, meunier, et d'Anne Agenin}, ici présents et consentants, demeurant ensemble au moulin du Gros Leroux [?] (…). Témoins qui ont, avec ledit Jean Dumeri comparant et autres susnommés, déclaré ne savoir signer, et ladite Gilberte Trompat signé avec nous. {sig|gilberte trompat}.",
+  "{marge|10. Jean Dumeri et Marie Trompat.} L'an mil huit cent vingt-sept et le vingt-six février, onze heures du matin, (…) sont comparus {autre|Jean Dumeri, cultivateur, né au village de Chazeix, commune de Lavaufranche, le dix-sept fructidor an treize}, fils d'autre Jean Dumeri, propriétaire cultivateur, ici présent et consentant, et {mere|de feue Marie Naboudet, décédée audit village de Chazeix le vingt-deux octobre mil huit cent six} (…)."],
+ apports=[['Prouvé',"Les deux mariages, le même matin, à une heure d'écart."],['Lecture incertaine',"Le nom du moulin."]])

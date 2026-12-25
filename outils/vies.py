@@ -130,7 +130,7 @@ Il devient facteur à Bétête. En juin 1917, l'armée se sert de son métier : 
 Jean naît à Bussière-Saint-Georges. Son acte de mariage le dit né en 1816, à tort : son acte de naissance est de 1813. Il vit ensuite aux Coussières, à Saint-Marien.
 @furet
 Quand elle se marie, en 1840, Marie a perdu son père depuis onze ans et vit avec sa mère à La Roche, à Saint-Silvain-Bas-le-Roc.
-L'acte se contredit sur son âge. Il la dit née le 16 octobre 1816, mais âgée de 26 ans. Le même acte se trompe aussi de trois ans pour son mari.
+L'acte se contredit sur son âge. Il la dit née le 16 octobre 1816, mais âgée de 26 ans. Son acte de naissance donne la réponse : elle est née le 26 octobre 1813. Le même acte se trompe aussi de trois ans pour son mari.
 @michelf75
 Michel naît à Clugnat et se marie à Boussac-Bourg le 13 vendémiaire an XI, soit le 5 octobre 1802, avec une veuve, Anne Françoise Chaumillat. Il vit à Bussière-Saint-Georges, puis à Saint-Marien, où il meurt en 1842.
 @francoisf
@@ -267,7 +267,7 @@ Marius Claude s'engage cinq ans dans la marine en mars 1885. Il est ouvrier méc
 Paul Auguste mesure 1,48 m. L'armée l'exempte en 1895. Elle le reprend en décembre 1914, à 42 ans, et le laisse à son travail, à la Trésorerie générale de l'Aude, à Carcassonne.
 @roch
 Antoine Roch naît rue du Pont-Neuf, à Orange. Il est le premier mécanicien de la famille au chemin de fer.
-Il épouse Marie Julie Combe vers 1855. Elle meurt en 1862. En 1864, il se remarie à Vedène avec Rosalie Buisson, 20 ans. La mère de Rosalie s'appelle Saumade, comme la mère d'Antoine Roch : ils étaient peut-être cousins.
+Il épouse Marie Julie Combe vers 1855. Elle meurt en 1862. En 1864, il se remarie à Vedène avec Rosalie Buisson, 20 ans. Leurs mères, Élisabeth et Suzanne Saumade, étaient sœurs : ils sont cousins germains.
 C'est à ce mariage que la famille retrouve son nom. On l'appelait Vellein. L'acte affirme, sous serment, que le vrai nom est Velay. Antoine Roch meurt rue Grande-Fusterie en 1888, à 60 ans.
 @esprit
 Esprit naît le 28 germinal an IX. Il a 12 ans quand son père part à la guerre. Il est d'abord tisserand, comme lui, puis employé au chemin de fer.
@@ -280,7 +280,8 @@ Il se remarie avec Marie Coste et meurt rue de la Fabrique, en 1860, à 79 ans.
 Jacques naît à Vienne, dans une famille de vignerons. Il descend le Rhône et devient tisserand à Orange, où naît son fils Antoine en 1780. Son mariage n'a été trouvé ni à Orange ni ailleurs.
 Il habite rue des Sept-Cantons et meurt à 78 ans.
 @berbiguier
-Esprite est née à Orange, d'après son acte de décès. Elle y meurt à 71 ans. Ses parents ne sont pas nommés.
+Esprite est née à Orange, d'après son acte de décès. Elle y meurt à 71 ans.
+Cet acte ne nomme pas ses parents. Mais une seule Esprite Berbiguier est baptisée à Orange entre 1744 et 1746, le 10 décembre 1745, et l'âge tombe juste. C'est très probablement elle, fille d'Antoine Berbiguier et de Marie Magdeleine Colombet.
 @claudevel
 Claude est vigneron à Vienne, paroisse Saint-Sévère. On le surnomme « Pourret ». Il épouse Pernette Rossillion en janvier 1738. Six ans plus tard, son frère Philibert épouse Anne Rossillion, la sœur de Pernette : deux frères ont donc épousé deux sœurs.
 Quatre enfants sont connus : Françoise en 1739, Louise en 1740, Claudine en 1743 et Jacques en 1745. La famille se retrouve autour des berceaux. Louis, le grand-père, est le parrain de Françoise, et l'oncle Philibert celui de Claudine.
@@ -495,7 +496,8 @@ Jean Pierre et sa femme Jeanne Chambonnet vivaient dans le même hameau, Magnano
 @jpourchy
 Jean Auguste signe « Pourchi ». Il naît à Agnielles, un village des Hautes-Alpes aujourd'hui dans la commune d'Aspres-sur-Buëch. Au tirage au sort, à 20 ans, on le juge trop faible pour l'armée. Il quitte la montagne pour le chemin de fer. En 1875, il est employé à Veynes, en 1896 il habite Reillanne, en 1911 il est concierge à Avignon, à près de 70 ans.
 @uzet
-Son mariage et sa naissance restent à trouver. En 1911, elle est concierge à Avignon avec son mari, et le recensement l'appelle Angéline.
+Angélique naît à Vitrolles, dans les Hautes-Alpes. Son acte de naissance laisse en blanc le nom de sa mère. C'est le recensement de 1851 qui le donne : elle a 3 ans et vit avec ses parents et ses grands-parents au hameau Les Amieux.
+En 1886, elle habite Saint-Genis avec Jean Auguste, garde-barrière, et trois de leurs filles. En 1911, ils sont concierges à Avignon. Leur mariage reste à trouver.
 @pmpourchy
 À 20 ans, Pierre Michel est berger dans les Bouches-du-Rhône. Au tirage au sort, son père se présente à sa place, et l'armée le libère en avril 1826. Il est ensuite cultivateur à Agnielles. Il sait signer, « pierre pourchi », quand son père ne sait pas.
 Il possède une maison sous l'église d'Agnielles et plus de 6 hectares. Il vit encore en 1851. Le cadastre passe au nom de ses héritiers en 1856.
@@ -519,7 +521,7 @@ De 1876 à 1881, il vit au hameau de Nanteuil, à côté de l'instituteur. En 18
 Angélique est couturière. Elle a 8 ans quand son père meurt et bientôt 19 quand elle perd sa mère, morte à Clermont, dans l'Oise. Elle a sa dernière fille, Angèle, à presque 43 ans.
 Les recensements l'appellent souvent Félicité. Celui de 1901 donne son vrai prénom et sa date de naissance. Elle est alors veuve et journalière. En 1911, elle vit chez sa fille Angèle, à Vichel.
 @vblher
-Victor Bonaventure est valet de charrue, puis manouvrier. Il assiste au mariage de son fils en 1864, à 57 ans.
+Victor Bonaventure est valet de charrue, puis manouvrier. Il assiste au mariage de son fils en 1864, à 57 ans. Il meurt à Sommelans le 4 août 1877.
 @ptprevost
 Pierre Théodore est manouvrier. Il perd sa première femme, Marie Angélique Darré, le 29 juillet 1836. Il se remarie deux mois après, avec Anastasie Lefèvre.
 @dumery
@@ -558,6 +560,72 @@ Il meurt à Alès, dans le Gard, à 45 ans.
 Ce Jean porte le même prénom que son frère aîné, l'ancêtre de Camille. Il est maçon lui aussi.
 Il part soldat en novembre 1879. Il est en Tunisie du 17 octobre 1881 au 4 juin 1883. Il avait gagné le rang de soldat de première classe, et l'a perdu trois mois après par punition. L'armée lui refuse le certificat de bonne conduite.
 En 1884, il habite Fresne, dans la région de Reims, puis Menetou-Salon, dans le Cher, en juin 1885. Il rentre au pays en août.
+@etuzest
+Jean Étienne est cultivateur au hameau Les Amieux, à Vitrolles. En 1851, trois générations vivent sous son toit : ses parents, sa femme et sa fille Angélique.
+Il ne sait pas signer. Selon les actes, on écrit son nom Uzès, Uzest ou Uzet, et on l'appelle même une fois Simon, comme son père. En 1856, il perd son petit garçon, Jean Étienne Joseph, qui n'a pas encore 2 ans.
+@lgrimaud
+Le recensement de 1851 l'appelle Élisabeth. À la naissance de son fils, en 1854, elle est Louise, 46 ans, au hameau Notre-Dame de La Faurie. En 1856, elle devient Marie Louise.
+Une Louise Grimaud naît justement à La Faurie, dans ce hameau, en décembre 1808. C'est très probablement elle.
+@simuzest
+Simon vient d'Esparron, le village d'à côté. Il est cultivateur à Vitrolles, où il meurt en 1852, à 75 ans.
+@antberb
+Antoine est ménager : il cultive sa propre terre, à Orange. Le 18 juin 1743, il épouse une fille de Rasteau, un village des collines. Ni l'un ni l'autre ne sait écrire. Leurs deux pères sont là.
+@mmcolombet
+Marie Magdeleine est baptisée à Rasteau le 15 janvier 1719. Quatre générations de sa famille se lisent dans les registres du village.
+@chcolombet
+Christophe est baptisé à Rasteau en 1674. Il a 32 ans quand il épouse Magdeleine Chaumard, qui en a 16. Trente-sept ans plus tard, il va jusqu'à Orange pour le mariage de sa fille.
+@frchaumard
+François vient de Chaudebonne, dans la montagne de la Drôme. En 1686, il se marie à Rasteau avec Clémence Fauriol, 18 ans.
+@espcolombet
+Esprit se marie à Rasteau en octobre 1665, au début du règne de Louis XIV. Devenu veuf, il épouse en 1679 Marguerite Ducret, veuve elle aussi, qui vient de Valréas.
+@jsaumade
+Jean est serrurier à Orange, mais il est né à Claret, dans l'Hérault. Il épouse Jeanne Rouvier en décembre 1792. Il meurt rue Juiverie en 1832.
+Deux de ses filles comptent dans l'arbre : Élisabeth, la mère d'Antoine Roch Velay, et Suzanne, la mère de Rosalie Buisson.
+@ssaumade
+Suzanne est couturière à Avignon quand elle épouse Claude Buisson, un serrurier plus jeune qu'elle. Elle meurt en 1863 à Vedène, à l'usine de Beauport. Onze mois plus tard, sa fille Rosalie épouse Antoine Roch Velay, le fils de sa sœur.
+@cbuisson
+Claude vient de Mâcon. À la fin de 1841, il est ouvrier serrurier à Avignon, rue Four de la Terre. Il est encore mineur, donc de moins de 25 ans. Au mariage de sa fille, en 1864, il est mécanicien.
+@lcrouzet
+Louis naît à Saint-Laurent-d'Olt en 1831, fils de charpentier. Quand il se marie à Rodez, en 1857, il est déjà « militaire retraité », à 26 ans. On ne sait pas encore pourquoi.
+Il revient au village, où il est cultivateur, puis garde champêtre.
+@kunglas
+Son nom a longtemps été mal lu : Kunglas, puis Kungles. Quatre actes donnent le bon, Kangle ou Kanglès. Marie est couturière à Rodez, fille d'un menuisier. Elle a 18 ans à son mariage.
+@askangle
+Antoine Sébastien naît à Rodez, fils d'un cordonnier. Il devient menuisier et se marie à Saint-Laurent-d'Olt en 1836. En 1857, il est revenu vivre à Rodez.
+@lcrouzet0
+Louis est menuisier, puis charpentier, fils d'un maçon. Il épouse Marguerite Aldebert le 31 décembre 1827.
+@jbeydon
+Jean Pierre naît à Mézilhac, dans la montagne ardéchoise, le 2 janvier 1805. Ses deux parents s'appellent Beydon. Cultivateur, il devient maire du village : en 1847, il signe lui-même l'acte de naissance de sa fille Élisa. Il meurt à 82 ans.
+@jsanial
+Jean est tisserand au hameau de Sardige, comme son père. Il se marie en 1810 avec Rose Armandon.
+@jdumery
+Jean naît à Chazeix, un hameau de Lavaufranche. Son demi-frère, plus âgé de deux ans, s'appelle Jean, lui aussi. Le 26 février 1827, les deux Jean épousent deux sœurs, Gilberte et Marie Trompat, à une heure d'écart.
+@trompat
+Gilberte est la fille d'un meunier. Elle naît au moulin de Malleret. Le jour de son mariage, elle est la seule des mariés à savoir écrire : elle signe son nom, en lettres bien rondes.
+@smegret
+Silvain est cultivateur à Châtelus-Malvaleix. Veuf, il se remarie en 1825 avec Jeanne Lauzanne. Sa mère s'appelle Marie Rapinat. En 1848, sa fille Catherine épouse un Rapinat : le lien entre les deux familles reste à trouver.
+@bladet
+Barthélemy est domestique dans une ferme quand il se marie, en 1823, puis maçon à Nouzerines. Il meurt à 50 ans. Sa femme, Marie Bord, le suit trois ans plus tard.
+@pcholin
+Pierre est cultivateur aux Plats, à Nouzerines, où il meurt à 48 ans, en 1871.
+@jeanfu
+Jean est cultivateur à La Roche, à Saint-Silvain-Bas-le-Roc. Il épouse Marie Brody à l'automne 1802, et meurt à La Roche en mars 1829.
+@vcotineau
+Vincent est meunier à Préveranges. En 1829, il épouse la fille d'un foulonnier, Marguerite Touzet, 16 ans. Il meurt au moulin de Saulzet en 1874.
+@micotineau
+Michel est le fils d'un sabotier de Préveranges. Journalier, il épouse en 1786 une jeune domestique, Jeanne Brun, qui a déjà perdu ses deux parents.
+@cltouzet
+Claude naît dans l'Indre, à Pouligny-Notre-Dame. En 1812, il épouse la veuve d'un foulon et reprend le métier : dans un moulin, il bat les draps de laine pour les rendre plus serrés. Les actes l'appellent tantôt Claude, tantôt Jean.
+@mneve
+Jean Mathieu épouse Marie Florentine Barbotin à Hordain en 1776. Ils sont parents au quatrième degré, et il leur faut une dispense de l'Église. Son frère épousera une sœur de Marie Florentine.
+@pjcaplier
+Pierre Joseph est tisserand à Iwuy. Il épouse une fileuse, Félicité Locquet, en 1818. Il sait signer.
+@hleblanc
+Charles Henri est carrier à Hordain : il tire la pierre. En 1821, il épouse Rosalie Tison, une fileuse.
+@mlfrancois
+Marie Louise est la sœur de Jeanne Françoise, la femme d'Albert Desjardins. En 1871, leurs descendants Théophile Desjardins et Adolphine Leblanc se marient ensemble.
+@mathbara
+Mathias est ouvrier à Hordain. Il y meurt en janvier 1777, à 60 ans, un mois après l'homme que l'acte appelle son beau-père, Jacques Paul Tison.
 '''
 def vies(P):
     o={};k=None

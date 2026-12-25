@@ -83,7 +83,7 @@ lignes=["L’an mil huit cent quarante, le {date|huit juin} à dix heures du mat
 "et en presence de {t2|jean [chatte ?]} collon agé de trente ans (…) Beau frère du marié en presence de {t3|furet francois} journalier agé de trente deux ans demeurant au dit lieu de la roche, et en presence de {t4|jean perot} cultivateur (…) agé de trente deux ans Beau frère de la mariée",
 "et ont les parties et témoins sus nommés après lecture faite du présent acte declaré ne savoir Signer"],
 signatures="{maire|amouturier}",moderne=None,mots=[["Colon","Paysan qui cultive la terre d’un autre et partage la récolte avec lui, comme un métayer."],["Feu","Mort."],["Journalier","Ouvrier agricole payé à la journée."]],
-apports=[["Prouvé","Jean est le fils de Michel Floquet et de Françoise Chaumillat."],["Prouvé","Marie Furet est la fille de Jean Furet, mort en 1829, et de Marie Brody."],["Écart","L’année de naissance de Marie, 1816, ne va pas avec ses 26 ans. L’une des deux est fausse."]],
+apports=[["Prouvé","Jean est le fils de Michel Floquet et de Françoise Chaumillat."],["Prouvé","Marie Furet est la fille de Jean Furet, mort en 1829, et de Marie Brody."],["Écart","L’année de naissance de Marie, 1816, est fausse. Son acte de naissance est du 26 octobre 1813."]],
 source=AD+", Saint-Silvain-Bas-le-Roc, 4E265/7 (1833-1842), vue 114, acte n° 9.",lien=ark("s005b3a0e2f280a1/5b3a0e2f66fc0.fiche=arko_fiche_608189e047d22")))
 A.append(dict(id="jean-1813",fichier="Naissance-Jean-Floquet",personne=3,h=(30,10),cles=NAISS,nomEcrit="jean",
 titre="Naissance de Jean Floquet",date="7 septembre 1813",lieu="Bussière-Saint-Georges (Creuse)",cadre=[130,1170,1130,1575],
