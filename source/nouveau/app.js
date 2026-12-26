@@ -43,12 +43,12 @@ const ligneeAl=a=>{const o=[];let i=a.qui;while(i){o.push(i);i=P[i].pe||P[i].me;
 const preA=a=>{const p=P[a.qui];return p.c==='Marie'?p.n.replace(' '+a.n,''):p.c},de=x=>(/^[AEÉIOUYH]/.test(x)?'d’':'de ')+x;
 const deQui=a=>`La famille ${de(preA(a))}, femme de ${P[a.mari].c} ${a.f}`;
 
-const PAGES=[['','Arbre','arbre'],['familles','Familles','familles'],['carte','Carte','carte'],['histoires','Histoires','histoires'],['photos','Photos','photos'],['documents','Documents','documents'],['traces','Traces','traces'],['livre','Livre','livre'],['preuves','Est-ce sûr ?','preuves'],['nouveautes','Nouveautés','nouveautes']];
+const PAGES=[['nouveautes','Nouveautés','nouveautes'],['','Arbre','arbre'],['familles','Familles','familles'],['carte','Carte','carte'],['histoires','Histoires','histoires'],['photos','Photos','photos'],['documents','Documents','documents'],['traces','Traces','traces'],['livre','Livre','livre'],['preuves','Est-ce sûr ?','preuves']];
 // Le logo : un petit arbre en éventail, comme l'icône de l'onglet
 const LOGO='<svg class="logo" viewBox="-10.4 -10.4 20.8 10.8" aria-hidden="true"><path class="l1" d="M-10 0A10 10 0 0 1 10 0z"/><path class="l2" d="M-6 0A6 6 0 0 1 6 0z"/><path class="l3" d="M-3 0A3 3 0 0 1 3 0z"/></svg>';
 $('#menu').innerHTML=`<a class="marque" href="#accueil" data-titre>${LOGO}Les murmures du passé</a><ul>${PAGES.map(([r,n])=>`<li><a data-r="${r}" href="#${r||'accueil'}">${n}</a></li>`).join('')}</ul><button class="loupe" data-cherche aria-label="Chercher">${ico('loupe')}<span>Chercher</span></button>`;
-$('#bas').innerHTML=['','carte','histoires','documents'].map(r=>PAGES.find(p=>p[0]===r)).map(([r,n,i])=>`<a data-r="${r}" href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+`<button data-plus>${ico('menu')}Tout</button>`;
-$('#pages').innerHTML=PAGES.map(([r,n,i])=>`<a href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+'<button class="b" data-ferme>Fermer</button>';
+$('#bas').innerHTML=['nouveautes','','carte','histoires','documents'].map(r=>PAGES.find(p=>p[0]===r)).map(([r,n,i])=>`<a data-r="${r}" href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+`<button data-plus>${ico('menu')}Tout</button>`;
+$('#pages').innerHTML=PAGES.map(([r,n,i])=>`<a data-r="${r}" href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+'<button class="b" data-ferme>Fermer</button>';
 
 // Petite carte de France avec des points
 const miniCarte=(ids,{tout}={})=>{const pts=[...new Set(ids)].map(i=>FOND.L[i]).filter(Boolean);if(!pts.length)return'';
