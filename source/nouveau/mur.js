@@ -3,7 +3,7 @@ import {P,esc} from './app.js';
 const an=s=>{const m=String(s||'').match(/\b1[5-9]\d\d\b|\b20[0-2]\d\b/);return m?+m[0]:0};
 const RG=[['Recensements',/recensement|Zoé|cabaret|père inconnu/i],['Mariages',/mariage/i],['Naissances',/naissance|baptême/i],['Décès',/décès|mort de/i],['Armée',/militaire|journal|campagne|décoré|cérémonie|lettre|liste|soldat|camp\b|bataillon|Victor est blessé|sacrifiés|attaque|compagnie d’Henri|haut de la page|père cherche|Quinze ans|Je jure|Légion|fiche d|berger absent|faible complexion|nom connu|trop petit|fils de tisserand|ajourné|frère aîné|exempté/i],['Maisons',/./]];
 // Les vraies photos et cartes postales passent devant les planches de plans
-const DEVANT=['zossen','hordain-place','schneidemuhl','hordain-mairie','zerbst','beauport','rue-galvani','blanchisserie-1975'];
+const DEVANT=['genouillac-cotineau','preveranges-place-eglise','preveranges-grande-rue','preveranges-ecole-filles','roubaix-grand-bon-marche','genouillac-gare','zossen','hordain-place','preveranges-hotel-randin','preveranges-poste','preveranges-pont-bayonne','preveranges-chateaumeillant','roubaix-coeur-dor','schneidemuhl','hordain-mairie','zerbst','beauport','rue-galvani','blanchisserie-1975'];
 const VUES=['zossen','schneidemuhl','zerbst'],PHOTO='Photos et lieux';   // VUES : les vraies photos rangées avec les prisonniers
 export function pose(r,x,D){
  const T=[...D.DOCS.map(d=>({k:'d',id:d.id,t:d.t,s:d.d,l:d.l,h:'#document-'+d.id,p:d.p,a:an(d.d),n:1,g:RG.find(g=>g[1].test(d.t))[0]})),
