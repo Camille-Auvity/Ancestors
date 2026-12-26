@@ -1,6 +1,6 @@
 {
  "titre": "Décès de Jean-Baptiste Desjardins",
- "date": "Janvier 1868",
+ "date": "21 janvier 1868",
  "lieu": "Hordain (Nord)",
  "cadre": [
   90,
@@ -8,7 +8,7 @@
   1115,
   940
  ],
- "resume": "Le couvreur en paille meurt rue du Culot, comme son père. Deux de ses fils viennent le déclarer : Louis, jardinier, et Jean-Baptiste, qui tient désormais un cabaret. Le début de l’acte, avec le jour exact, est sur la page d’avant.",
+ "resume": "Le couvreur en paille meurt rue du Culot, comme son père. Deux de ses fils viennent le déclarer : Louis, jardinier, et Jean-Baptiste, qui tient désormais un cabaret. Le début de l’acte, daté du 21 janvier, est sur la page d’avant.",
  "cles": {
   "epoux": "Le défunt",
   "parent": "Sa famille",
@@ -36,7 +36,7 @@
    "type": "lieu",
    "nom": "Le moment",
    "lu": "aujourd’hui, à six heures du matin",
-   "note": "Le jour est écrit sur la page précédente, qui n’est pas dans le dossier de famille. L’acte suivant est du 27 janvier 1868 : Jean-Baptiste est donc mort ce jour-là au plus tard.",
+   "note": "Le jour est écrit sur la page précédente : le 21 janvier 1868. Cette page est dans « Actes », avec la naissance de son arrière-petit-fils Armand.",
    "zones": [
     {
      "p": [
@@ -586,10 +586,6 @@
   {
    "statut": "Prouvé",
    "texte": "Jean-Baptiste est le fils d’Albert Desjardins et de Jeanne Françoise François, et le mari d’Albertine Nève."
-  },
-  {
-   "statut": "Manque",
-   "texte": "La page précédente du registre, avec la date complète."
   }
  ],
  "lignee": [

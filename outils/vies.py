@@ -659,7 +659,7 @@ Jeanne vit jusqu'à 84 ans. En 1699, elle est la marraine de son arrière-petit-
 @lgendreau
 Louise naît et meurt à Boischevron, un hameau de Nouzerines. Son mari Marien part à l'armée vers 1803 et ne revient pas. Quand elle meurt, à 70 ans, l'acte la dit veuve. Sa belle-fille Marie Thomas meurt cinq semaines après elle.
 @bathomas
-Barthélemy se marie le 28 janvier 1772, le même jour que son frère Jean. Les deux frères épousent deux sœurs, Marie et Jeanne Bourdon.
+Barthélemy se marie le 28 janvier 1772, le même jour que son frère Jean. Les deux frères épousent deux sœurs, Marie et Jeanne Bourdon. Un seul contrat, douze jours plus tôt, met en commun ce que gagneront les deux couples.
 @lemazurier
 Léonard est mineur et orphelin quand il se marie, en 1782. Son beau-père, Silvain Parisé, répond de lui. Il est maçon à Puymaury.
 @rosalie
@@ -1141,12 +1141,15 @@ Marie est née Rapinat, et sa petite-fille Catherine Mégret épousera un Rapina
 Marguerite est la femme d'Étienne Lauzanne, cultivateur, et la mère de Jeanne, née en 1790. On la connaît par le mariage de sa fille, en 1825. Son nom est difficile à lire.
 @siguillot
 Silvain meurt à La Prugne, à Châtelus-Malvaleix, en juillet 1801. Son fils Louis n'a que 3 ans environ. C'est l'acte de mariage de Louis, en 1826, qui donne la date.
+En 1787, il était laboureur au Theil et ses parents l'avaient choisi comme héritier. En février 1790, il emprunte 325 livres en un jour avec son beau-frère, Louis Simonet.
 @mlacoste
 Marie est veuve en 1801, avec un fils de 3 ans environ, Louis. Elle habite au Theil en février 1826, et elle assiste à son mariage.
+Elle vient de La Varenne. Son contrat de 1787 lui donne 750 livres, dont 150 déjà payées par son frère Silvain.
 @sidesjobert
-Silvain meurt à Puymaury, à Saint-Dizier-les-Domaines, en avril 1824. Sa fille Jeanne se marie deux ans après. Son nom est aussi écrit « Déjaubert ».
+Silvain meurt à Puymaury, à Saint-Dizier-les-Domaines, en avril 1824. Sa fille Jeanne se marie deux ans après. Son nom est aussi écrit « Déjaubert ». Il est laboureur, et l'héritier de ses parents, à son contrat de mariage de février 1790.
 @jmaldant
 Jeanne est veuve en 1824. Elle possède une maison à Puymaury, à Saint-Dizier-les-Domaines. Elle est au mariage de sa fille Jeanne, en 1826. En 1850, la maison passe à Jean Coulandon.
+Elle vient de Genouillac. En 1790, orpheline, elle apporte 700 livres, six draps, six serviettes et un coffre. Son beau-frère Jean Boiron lui donne quatre brebis.
 @agparise
 Agathe est de Puymaury, à Saint-Dizier-les-Domaines. En février 1782, elle épouse Léonard Mazurier, un orphelin encore mineur. C'est le père d'Agathe qui répond de lui. Ils ont au moins six enfants entre 1783 et 1799. Jean-Baptiste deviendra maçon. Anne ne se mariera jamais.
 Agathe est très probablement une ancêtre de Camille, par sa fille Marie.
@@ -1209,12 +1212,16 @@ François est cultivateur à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la 
 Marie est la femme de François Brody, cultivateur à La Roussille, dans la Creuse. Sa fille Marie naît en 1778. Elle est morte avant octobre 1802.
 @chgeoffroy0
 Charles vit à La Faye-Chapon, à Clugnat. Il perd sa femme en 1788 et meurt à son tour en juillet 1807. Il laisse un peu plus de 3 hectares, que ses héritiers partagent en 1846. Son petit-fils porte son prénom.
+Il est journalier et n'a que 150 livres à son mariage, en 1767. En janvier 1790, l'inventaire de ses meubles monte à 1 498 livres. Onze jours après, il passe contrat avec Marie Portet, veuve comme lui. Son fils Pierre épousera plus tard Catherine, la fille de Marie.
 @jaupetit
 Jeanne meurt à La Faye-Chapon, à Clugnat, en décembre 1788. Son fils Pierre Geoffroy est encore un enfant. C'est l'acte de mariage de Pierre, en 1808, qui donne cette date.
+En 1767, son père l'avait désignée comme héritière. Elle apportait 50 livres.
 @jadenis
 Jean meurt à La Faye-Chapon, à Clugnat, en juin 1789. Sa fille Catherine a environ 4 ans. On connaît cette date par le mariage de Catherine, en 1808.
+Il est manœuvre et vient de Nouziers. En février 1782, il se marie avec ses deux frères, Léonard et Jean, à trois sœurs Portet. Son père Silvain leur laisse tous ses biens.
 @mportet
 Marie est veuve en 1789, avec une petite fille, Catherine. Elle est présente à son mariage, à Clugnat, en février 1808. Une Catherine Portet vit dans la même commune. On ne sait pas si elles sont parentes.
+En février 1782, ses sœurs Anne et Marguerite et elle épousent trois frères Adenis, par un seul contrat. En février 1790, elle se remarie avec Charles Geoffroy, veuf lui aussi. C'est son fils que Catherine épousera.
 @etdemaison
 Étienne est cultivateur à Clugnat. Il est présent en mars 1821 au mariage de son fils Charles, né à La Faye-Chapon.
 @caportet
@@ -1225,12 +1232,14 @@ Jean-Baptiste est cultivateur. Sa fille Françoise naît à Rimondeix, dans la C
 Elle s'appelle vraiment Aujourd'hui : c'est son nom de famille. Marie meurt à Rimondeix, dans la Creuse, en septembre 1806. Sa fille Françoise a 7 ans.
 @jberth0
 Jean vit aux Courtiaux, à Clugnat. Il assiste au mariage de ses fils Clément, en 1810, et Jean, en 1827. Il est deux fois l'ancêtre de Camille : un fils de Clément a épousé une fille de Jean. Sa maison passe à Antoine Berthomier en 1843.
+À son contrat de mariage, en février 1776, il est manœuvre et apporte 200 livres.
 @jgalland
 Jeanne meurt aux Courtiaux, à Clugnat, en novembre 1802. Son fils Jean a 8 ans. Elle est deux fois l'ancêtre de Camille, par ses fils Clément et Jean. Les deux actes qui donnent la date de sa mort ne sont pas d'accord, à un jour près.
+En 1776, son père est mort. Sa mère lui donne 100 livres, quatre draps et quatre serviettes. Elle était très probablement déjà veuve d'un premier mari.
 @pbrunet
-Pierre est maçon à Clugnat, dans la Creuse. En 1810, il marie sa fille Anne à un autre maçon, Clément Berthomier. Il est veuf depuis 1798.
+Pierre est maçon à Clugnat, dans la Creuse. En 1810, il marie sa fille Anne à un autre maçon, Clément Berthomier. Il est veuf depuis 1798. Son contrat de mariage date du 10 janvier 1785.
 @jjannet
-Jeanne meurt aux Courtiaux, à Clugnat, en septembre 1798. Sa fille Anne a 7 ans. Son nom se lit Jannet ou Jaunet.
+Jeanne meurt aux Courtiaux, à Clugnat, en septembre 1798. Sa fille Anne a 7 ans. Son nom se lit Jannet ou Jaunet, et Jamet dans son contrat de mariage de 1785. Son frère Clément partage alors avec elle l'héritage de leur père.
 @jvernaudon
 Jean habite au Theix, dans la Creuse. Il assiste au mariage de sa fille Gilberte à Clugnat, en février 1827. On ne connaît pas ses dates.
 @maaupetit
@@ -1255,7 +1264,7 @@ Jeanne travaille la terre à Boussac-Bourg avec son mari, Jean Bord. L'acte de 1
 @arabillon
 Anne vit à Boischevron, à Nouzerines, avec Étienne Gendreau. Ses enfants Jacques, Magdeleine, Louise et Silvain naissent à partir de 1772. Au baptême de Louise, en 1779, la marraine s'appelle Louise Rebillon : elle porte le nom d'Anne, écrit un peu autrement.
 @mabourdon
-Marie vient du bourg de Malleret. En janvier 1772, elle épouse Barthélemy Thomas à Nouzerines. Le même jour, sa sœur Jeanne épouse Jean, le frère de Barthélemy. Son fils Antoine naît en 1775. Elle est morte avant qu'il se marie, en janvier 1793.
+Marie vient du bourg de Malleret. En janvier 1772, elle épouse Barthélemy Thomas à Nouzerines. Le même jour, sa sœur Jeanne épouse Jean, le frère de Barthélemy. Leur mère, veuve, leur donne 200 livres à chacune. Son fils Antoine naît en 1775. Elle est morte avant qu'il se marie, en janvier 1793.
 @jejannot0
 Jean est laboureur à Nouzerines. Sa fille Jeanne naît en 1772. Il est mort avant janvier 1793, quand Jeanne et son frère Pierre se marient le même matin.
 @mdoizon
@@ -1318,6 +1327,10 @@ Silvaine est la femme de Léonard Savignat. Elle est morte avant février 1768, 
 @butte
 Marie épouse René Beaujard à Bussière-Saint-Georges, en février 1753. C'est une double noce : le même jour, Étienne, le frère de René, épouse Marguerite Butte. Elle a au moins deux fils, Étienne et Gilbert.
 Leur contrat de mariage la dit fille de Silvain Butte, journalier et métayer. Elle et René apportent quarante livres chacun, et aucune terre.
+@sadenis
+Silvain est de Nouziers, dans la Creuse. Le 3 février 1782, trois de ses fils, Léonard, Jean et Jean, épousent trois sœurs Portet par un seul contrat. Ce jour-là, il leur donne tous ses biens, meubles et terres, estimés 1 200 livres. En échange, ils doivent le nourrir et l'entretenir. On ne sait pas quand il est mort.
+@atranchant
+Anne vit à Clugnat, dans la Creuse. En février 1776, elle est veuve, et sa fille Jeanne Galand, veuve elle aussi, lui signe un reçu de 60 livres. Le même jour, chez le même notaire, une Jeanne Galland passe contrat avec Jean Berthomier. C'est très probablement la même personne.
 @sbutte
 Silvain est journalier et métayer entre Nouzerines et Bussière-Saint-Georges, dans la Creuse. Le 20 février 1753, il est chez le notaire pour le contrat de sa fille Marie, qui épouse René Beaujard. Le même jour, il autorise aussi Marguerite Butte, sans doute une autre de ses filles.
 @renesav
@@ -1327,7 +1340,7 @@ Jean est couvreur à Bétête, dans la Creuse. Il est mort avant février 1776, 
 @rapin
 Marguerite est de Bétête, dans la Creuse. Son mari, Jean Dussous, est couvreur. Elle est nommée au mariage de sa fille, en février 1776.
 @anthomas0
-Antoine vit à La Chinaud, un hameau de Nouzerines. En janvier 1772, il est veuf et marie deux fils le même jour, Barthélemy et Jean, à deux sœurs. Il ne sait pas signer.
+Antoine vit à La Chinaud, un hameau de Nouzerines. En janvier 1772, il est veuf et marie deux fils le même jour, Barthélemy et Jean, à deux sœurs. Il ne sait pas signer. Il est charpentier, et il avait donné 500 livres de dot à chacune de ses filles.
 @jejannotT
 Jeanne est la femme d'Antoine Thomas, de La Chinaud, à Nouzerines. Elle est morte avant janvier 1772. Son petit-fils épousera une autre Jeanne Jannot. On ne sait pas si elles sont parentes.
 @josbourdon

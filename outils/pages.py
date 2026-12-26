@@ -2014,3 +2014,158 @@ page('contrat-rapinat','contrat-rapinat-gouyet-1785',F+'rapinat/Contrat-Mariage-
   ('date','temoin','La date',"le six","Le 6 septembre 1785, jour du mariage à l'église.",[b(605,1144,662,1144,15)])],
  ["6. Du même jour, contrat de mariage de {leonard|Léonard Rapinat, métayer à Châtelus}, et d'{henriette|Henriette Gouyet, de Jalesches}, qui sont {heritiers|institués héritiers concurremment avec leurs frères et sœurs, chacun par leurs parents}. Passé devant {not|Gérouilhe, notaire à Châtelus}, {date|le six}."],
  mots=[['Concurremment',"Ici, à égalité."]]+MCT,apports=[['Prouvé',"Léonard est métayer, et chacun héritera avec ses frères et sœurs."]])
+
+# ---------- Contrats des familles des épouses (26/12) : zones lues sur une découpe de 1900 px, reportées à l'échelle de la page
+HF=F+'huit-familles/pages/'
+def decoupe(x0,y0,l):
+    """Découpe commençant en (x0,y0), large de l, dans une page ramenée à 2000 px de large."""
+    s=l/1900;return lambda a,ya,c,yc,h=18:(x0+a*s,y0+ya*s,x0+c*s,y0+yc*s,h*s)
+z=decoupe(980,1050,980)
+page('contrat-aupetit','contrat-geoffroy-aupetit-1767',HF+'Contrat-Mariage-Geoffroy-Aupetit-1767-AD23-2C23-44-vue45.jpg',"Charles et Jeanne : deux cents livres à deux",[1175,1188,1830,1322],
+ "Le résumé de leur contrat, dans une écriture serrée. L'employé note les noms, ce que chacun apporte, et ce qu'il a touché pour la taxe.",
+ [('charles','epoux','Le marié',"Charles Geoffroy, journalier","Il travaille à la journée chez les autres.",[z(1105,293,1625,297)]),
+  ('jeanne','epoux','La mariée',"Jeanne Aupetit","",[z(455,328,775,326)]),
+  ('lui','lieu','Ce qu\'il apporte',"tous ses biens, qu'il a évalués à cent cinquante livres","",[z(795,326,1565,330),z(465,366,975,364)]),
+  ('pere','parent','L\'héritière',"instituée héritière par son père","Son père la désigne par contrat. Le résumé ne dit pas son nom.",[z(985,364,1580,362),z(465,400,535,400)]),
+  ('elle','lieu','Ce qu\'elle apporte',"qu'elle a évalués à cinquante livres","",[z(1090,404,1580,400),z(465,428,545,428)]),
+  ('not','temoin','Le notaire et la date',"Cambret, notaire à Clugnat, le deux","Le 2 mars 1767.",[z(1265,455,1460,455),z(560,485,735,485),z(870,490,1070,490)])],
+ ["9. Du dit jour, contrat de mariage de {charles|Charles Geoffroy, journalier}, et {jeanne|Jeanne Aupetit}. Le futur s'est constitué {lui|tous ses biens, qu'il a évalués à cent cinquante livres}. La future, {pere|instituée héritière par son père}, s'est constitué les biens de sa mère (?) {elle|qu'elle a évalués à cinquante livres}.",
+  "Le futur a donné de gain de survie à la future quatre-vingt-dix-neuf livres, et elle à lui trente-six livres. Passé devant {not|Cambret, notaire à Clugnat, le deux dudit}. Reçu trois livres."],
+ k=2.9265,mots=[['Gain de survie',"La somme promise à celui des deux qui survivra à l'autre."]]+MCT,
+ apports=[['Prouvé',"Le métier de Charles et ce que chacun apporte."],['Lecture incertaine',"« Les biens de sa mère » : le mot est taché."]])
+z=decoupe(1030,365,870)
+page('contrat-adenis','contrat-adenis-portet-1782',HF+'Contrat-Mariage-Adenis-Portet-1782-AD23-2C23-55-vue55.jpg',"Trois frères, trois sœurs, un seul contrat",[1036,370,1795,668],
+ "Un seul contrat pour six mariés. L'employé doit prendre deux cases du formulaire. À gauche, il note pourquoi il ne croit pas les sommes déclarées.",
+ [('freres','epoux','Les trois frères',"Léonard Adenis, Jean Adenis et autre Jean Adenis, manœuvres","Deux frères portent le même prénom. L'un des deux Jean est l'ancêtre de Camille, le mari de Marie.",[z(1045,40,1530,38),z(305,95,890,90),z(310,145,515,143)]),
+  ('soeurs','epoux','Les trois sœurs',"Anne, Marie et Marguerite Portet, de Clugnat","Marie est l'ancêtre de Camille.",[z(1185,127,1545,124),z(312,184,905,174)]),
+  ('biens','lieu','Ce qu\'ils déclarent',"trois cent soixante-dix livres","À six. « Pour la faculté du contrôle » : c'est la somme qui sert à calculer la taxe.",[z(1160,210,1625,200),z(395,272,515,268)]),
+  ('pere','parent','Le père',"Silvain Adenis, père des futurs époux","On ne connaissait pas son nom.",[z(935,255,1100,254),z(385,310,990,300)]),
+  ('don','parent','Il donne tout',"une démission générale de tous ses biens meubles et immeubles","De son vivant, il laisse à ses fils tout ce qu'il a, terres comprises.",[z(1160,298,1480,296),z(398,366,1360,352)]),
+  ('nourrir','parent','À une condition',"à la charge de le nourrir et entretenir","C'est sa retraite : ses fils s'occuperont de lui jusqu'à sa mort.",[z(490,412,1285,398)]),
+  ('valeur','lieu','La valeur',"mille deux cents livres","",[z(335,454,915,443)]),
+  ('commun','temoin','Tous ensemble',"les six futurs contractent communauté","Les trois couples mettent leurs gains en commun.",[z(720,487,1500,466)]),
+  ('marge','temoin','L\'employé se méfie',"il y a fausse estimation","Il a retrouvé un acte de 1773 : les Portet louaient leurs terres 130 livres par an, et ils avaient alors dix enfants. Pour lui, les sœurs ont donc plus qu'elles ne le disent.",[z(30,258,250,250),z(25,305,232,300),z(30,600,235,590),z(30,625,235,612)]),
+  ('not','temoin','Le notaire et la date',"Parry le jeune, notaire à Clugnat, le trois","Le 3 février 1782.",[z(985,540,1225,540),z(435,578,620,576),z(820,575,905,575)])],
+ ["3. Du même jour, contrat de mariage de {freres|Léonard Adenis, Jean Adenis et autre Jean Adenis, qui ont tous pris la qualité de manœuvres}, de la paroisse de Nouziers, avec {soeurs|Anne, Marie et Marguerite Portet, de Clugnat}, qui ont estimé leurs biens, pour la faculté du contrôle, est-il dit, à {biens|trois cent soixante-dix livres}.",
+  "Par le même contrat, {pere|Silvain Adenis, père des futurs époux}, leur fait {don|une démission générale de tous ses biens meubles et immeubles}, avec tradition actuelle, {nourrir|à la charge de le nourrir et entretenir}, estimation à {valeur|mille deux cents livres}.",
+  "Par le même contrat, {commun|les six futurs contractent communauté}. Les futurs donnent chacun cent livres (?) de gain de survie aux futures, et elles moitié. Passé devant {not|Parry le jeune, notaire à Clugnat, le trois}. Reçu dix-neuf livres dix sols.",
+  "Dans la marge : {marge|Il y a fausse estimation} de l'apport des futures, qui possèdent des fonds affermés par acte du 7 novembre 1773 à 130 livres par an. Il y avait alors dix enfants…"],
+ k=2.893,mots=[['Démission de biens',"Un don de tout ce qu'on possède, fait de son vivant à ses enfants."],['Tradition actuelle',"La remise se fait tout de suite, sans attendre la mort du père."],['Gain de survie',"La somme promise à celui des deux qui survivra à l'autre."]]+MCT,
+ apports=[['Prouvé',"Silvain est le père des trois frères, et il leur donne ses biens."],['Lecture incertaine',"Le montant du gain de survie."]])
+# remariage de 1790 : deux articles de la même page, mis bout à bout
+_f=HF+'Contrat-Remariage-Geoffroy-Portet-et-inventaire-1790-AD23-2C23-58-vue191.jpg';_k=2.9865;_e=lambda *v:tuple(round(x*_k) for x in v)
+_s,_a,_b=montage('Contrat-Geoffroy-Portet-1790.jpg',[(_f,_e(1012,1232,1795,1398)),(_f,_e(1012,690,1795,834))])
+_z=lambda y0,g:(lambda a,ya,c,yc,h=18,o=decoupe(1010,y0,890):g(*[v*_k for v in o(a,ya,c,yc,h)]))
+i=_z(1230,_a);z=_z(690,_b)
+page('contrat-portet','contrat-geoffroy-portet-1790',_s,"L'inventaire, puis le remariage",[0,0,2338,942],
+ "Deux résumés de la même page, à onze jours d'écart. D'abord la liste des meubles de Charles, puis son contrat avec Marie Portet.",
+ [('inv','lieu','L\'inventaire',"inventaire mobilier fait à la demande de Charles Geoffroy, journalier de La Faye-Chapon","Avant de se remarier, il fait compter ce qu'il a.",[i(430,92,940,90),i(1175,86,1500,82),i(340,132,1150,130)]),
+  ('somme','lieu','Le total',"quatorze cent quatre-vingt-dix-huit livres","Dix fois ce qu'il apportait en 1767.",[i(1500,128,1585,126),i(340,172,965,166)]),
+  ('seigle','lieu','Le seigle en terre',"dix quartes de blé seigle ensemencé, estimé à quatre-vingt-dix livres","On est en janvier : la récolte n'a pas levé, mais elle compte déjà.",[i(1420,178,1597,178),i(335,207,705,203),i(780,232,1425,230)]),
+  ('charles','epoux','Le marié',"Charles Geoffroy, journalier, veuf de Jeanne Aupetit, de La Faye-Chapon","",[z(1010,42,1540,28),z(330,76,590,72),z(600,74,1110,70)]),
+  ('marie','epoux','La mariée',"Marie Portet, veuve de Jean Adenis","L'une des trois sœurs de 1782.",[z(1140,68,1512,62),z(340,107,560,102)]),
+  ('lui','lieu','Ce qu\'il apporte',"sept cent quarante-neuf livres","Tout juste la moitié de l'inventaire. L'autre moitié revient sans doute aux enfants de Jeanne.",[z(1450,94,1562,90),z(325,140,717,133)]),
+  ('elle','lieu','Ce qu\'elle apporte',"deux cent cinquante livres","",[z(325,170,955,160)]),
+  ('date','temoin','La date',"le sept","Le 7 février 1790.",[z(860,243,955,243)])],
+ ["9. Du même jour, {inv|inventaire mobilier fait au réquisitoire de Charles Geoffroy, journalier de La Faye-Chapon, paroisse de Clugnat}, montant à {somme|quatorze cent quatre-vingt-dix-huit livres}. Cet inventaire comprend {seigle|dix quartes de blé seigle ensemencé}, dont le produit a été fixé à neuf setiers et {seigle|estimé à quatre-vingt-dix livres} en totalité. Passé devant Parry le jeune, à Clugnat, le vingt-sept.",
+  "5. Du même jour, contrat de mariage de {charles|Charles Geoffroy, journalier, veuf de Jeanne Aupetit, de La Faye-Chapon, paroisse de Clugnat}, et {marie|Marie Portet, veuve de Jean Adenis}. Le futur se constitue ses biens, qu'il déclare de valeur de {lui|sept cent quarante-neuf livres}. La future se constitue les siens, qu'elle déclare aussi de valeur de {elle|deux cent cinquante livres}.",
+  "Le futur donne deux cents livres de gain de survie à la future, et celle-ci lui reconnaît cent vingt livres pour les dépenses. Passé {date|le sept}. Reçu cinq livres."],
+ aide="Ce sont deux articles de la même page, remis dans l'ordre des dates. La page entière est dans « Actes ».",
+ mots=[['Quarte, setier',"Des mesures de grain. Leur taille change d'un village à l'autre."],['Gain de survie',"La somme promise à celui des deux qui survivra à l'autre."]]+MCT,
+ apports=[['Prouvé',"Charles et Marie sont veufs, et se remarient ensemble."],['Déduit',"La moitié pour lui, la moitié pour les enfants du premier mariage : le calcul tombe juste, mais l'acte ne le dit pas."]])
+z=decoupe(980,60,980)
+page('contrat-thomas','contrat-thomas-bourdon-1772',HF+'Contrat-Mariage-Thomas-Bourdon-1772-AD23-2C1-72-vue198.jpg',"Deux frères, deux sœurs, deux dots égales",[1175,105,1815,614],
+ "Douze jours avant la noce, les deux familles passent un seul acte pour deux mariages.",
+ [('freres','epoux','Les deux frères',"Jean et Barthélemy Thomas","Barthélemy est l'ancêtre de Camille.",[z(1245,234,1560,215),z(560,302,705,292)]),
+  ('antoine','parent','Leur père',"Antoine Thomas, charpentier, de la paroisse de Nouzerines","L'acte de mariage de ses fils ne donnait pas son métier.",[z(800,290,1375,264),z(568,350,865,338)]),
+  ('soeurs','epoux','Les deux sœurs',"Jeanne et Marie Bourdon","Marie est l'ancêtre de Camille.",[z(1305,318,1485,314),z(625,400,910,385)]),
+  ('joseph','parent','Leur père, mort',"filles de défunt Joseph Bourdon","",[z(925,382,1520,350)]),
+  ('marguerite','parent','Leur mère',"sous l'autorité de Marguerite Carteron, leur mère","Veuve, c'est elle qui marie ses filles.",[z(690,434,1550,420),z(680,492,780,490)]),
+  ('dot','lieu','La dot',"a doté ses filles à chacune deux cents livres","La même somme pour les deux.",[z(720,588,1560,550)]),
+  ('soeurst','lieu','Les filles Thomas',"cinq cents livres","Antoine a donné plus à chacune de ses propres filles, déjà mariées.",[z(1300,665,1565,655),z(630,752,885,742)]),
+  ('commun','temoin','Tous ensemble',"seront tous quatre futurs communs","Les deux couples mettent leurs gains en commun.",[z(905,938,1590,908)]),
+  ('not','temoin','Le notaire et la date',"Peyrot, notaire à Boussac, le seize","Le 16 janvier 1772.",[z(1115,1012,1290,1010),z(1320,1010,1590,1004),z(700,1045,945,1028)])],
+ ["1. Du vingt-neuf janvier 1772, a été contrôlé deux contrats de mariage dans le même acte, fait entre {freres|Jean et Barthélemy Thomas}, fils à {antoine|Antoine Thomas, charpentier, de la paroisse de Nouzerines}, d'une part ; {soeurs|Jeanne et Marie Bourdon}, {joseph|filles de défunt Joseph Bourdon}, et {marguerite|sous l'autorité de Marguerite Carteron, leur mère}.",
+  "2. Les futurs se sont constitué tous leurs biens et droits, sans évaluation, et la mère des futures {dot|a doté ses filles à chacune deux cents livres}. Et le père des deux garçons futurs époux a doté ses filles, sœurs des futurs, à chacune la somme de {soeurst|cinq cents livres} ; portant gain de survie accordé",
+  "3. par lesdits deux futurs à chacune leur future de la somme de trente livres, ce qui fait pour les deux soixante. Et {commun|seront tous quatre futurs communs}, chacun à leur égard seulement. Passé devant {not|Peyrot, notaire à Boussac, le seize dudit}."],
+ k=2.713,mots=[['Gain de survie',"La somme promise à celui des deux qui survivra à l'autre."]]+MCT,apports=[['Prouvé',"Le métier d'Antoine, et la dot des deux sœurs."]])
+z=decoupe(980,380,980)
+page('contrat-galland','contrat-berthomier-galland-1776',HF+'Contrat-Mariage-Berthomier-Galland-1776-AD23-2C23-50-vue99.jpg',"Quatre draps et quatre serviettes",[1022,372,1800,1046],
+ "Ce jour-là, la famille de Jeanne occupe presque toute la page : son contrat en haut, et deux reçus en bas.",
+ [('jean','epoux','Le marié',"Jean Berthomier, manœuvre","L'employé écrit « Bartoumier ».",[z(965,14,1470,26)]),
+  ('jeanne','epoux','La mariée',"Jeanne Galand, de Clugnat","",[z(370,48,740,50)]),
+  ('lui','lieu','Ce qu\'il apporte',"ses biens estimés à deux cents livres","",[z(1050,54,1522,62),z(362,90,455,92)]),
+  ('mere','parent','Ce que donne sa mère',"apanée par sa mère à cent livres et quatre linceuls et quatre serviettes","Un linceul, à l'époque, c'est un simple drap de lit.",[z(955,96,1510,102),z(370,130,890,134)]),
+  ('pere','parent','Son père est mort',"les biens à elle échus par le décès de son père","",[z(385,165,1090,186)]),
+  ('anne','parent','Sa mère a un nom',"Jeanne Galand, veuve, à Anne Tranchant, sa mère","Un reçu de 60 livres, passé le même jour. Cette Jeanne est dite veuve : si c'est bien la mariée, elle se remarie.",[z(1390,840,1505,842),z(365,868,1185,888)]),
+  ('draps','parent','Encore des draps',"quatre linceuls et quatre serviettes, par Anne Tranchant et Jeanne Galand, veuves","Les mêmes quatre draps et quatre serviettes, sans doute rendus par une autre famille.",[z(820,1097,1330,1108),z(590,1135,1360,1150)]),
+  ('date','temoin','La date',"le onze","Le 11 février 1776.",[z(875,465,985,466)])],
+ ["3. Du même jour, contrat de mariage de {jean|Jean Berthomier, manœuvre}, et {jeanne|Jeanne Galand, de Clugnat}. Le futur s'est constitué {lui|ses biens estimés à deux cents livres}. La future a été constituée et {mere|apanée par sa mère à cent livres et quatre linceuls et quatre serviettes}, et s'est en outre icelle future constitué {pere|les biens à elle échus par le décès de son père}, et n'a estimé le tout qu'à cent livres, même avec affirmation.",
+  "4. Le futur donne deux cent quarante livres de gain de survie à la future, et elle à lui quarante livres. Passé {date|le onze}. Reçu trois livres.",
+  "6. Du même jour, quittance simple de soixante livres, par {anne|Jeanne Galand, veuve, à Clugnat, à Anne Tranchant, sa mère}, de la même paroisse.",
+  "7. Du même jour, quittance de {draps|quatre linceuls et quatre serviettes}, estimés à quinze livres, par {draps|Anne Tranchant et Jeanne Galand, veuves}, à Clugnat, à Sébastien Jamet, laboureur, et Jeanne Jouandin (?), veuve."],
+ k=2.9405,mots=[['Apanée',"Qui a reçu sa part de la famille."],['Quittance',"Un reçu : la preuve qu'une somme a été payée ou un bien rendu."]]+MCT,
+ apports=[['Prouvé',"Ce que chacun apporte, et la mort du père de Jeanne."],['Très probable',"Que la « Jeanne Galand, veuve » des deux reçus soit la mariée, donc qu'Anne Tranchant soit sa mère : même jour, même notaire, mêmes draps."]])
+z=decoupe(980,850,980)
+page('contrat-brunet','contrat-brunet-jamet-1785',HF+'Contrat-Mariage-Brunet-Jamet-1785-AD23-2C23-56-vue118.jpg',"Un frère qui partage",[1090,948,1800,1106],
+ "Quelques lignes, et un geste rare : le frère de la mariée renonce à être le seul héritier.",
+ [('pierre','epoux','Le marié',"Pierre Brunet, maçon","",[z(1085,235,1550,230)]),
+  ('jeanne','epoux','La mariée',"Jeanne Jamet, de Clugnat","Ailleurs, son nom se lit Jannet ou Jaunet.",[z(385,284,855,272)]),
+  ('frere','parent','Son frère',"Clément Jamet, frère de la future","",[z(388,322,970,314)]),
+  ('partage','lieu','Ce qu\'il fait',"qui l'associe à l'institution d'héritier que lui avait faite leur père commun","Leur père avait choisi Clément. Clément partage avec elle.",[z(990,312,1480,305),z(390,362,1155,348)]),
+  ('not','temoin','Le notaire et la date',"Mérigot, notaire à Clugnat, le dix","Le 10 janvier 1785.",[z(1010,405,1165,405),z(480,434,635,432),z(840,431,912,431)])],
+ ["7. Du même jour, contrat de mariage de {pierre|Pierre Brunet, maçon}, et {jeanne|Jeanne Jamet, de Clugnat}, qui se prennent à leurs droits. Intervient {frere|Clément Jamet, frère de la future}, {partage|qui l'associe à l'institution d'héritier que lui avait faite leur père commun}. Il a été stipulé un droit de rétention en faveur de la future. Passé devant {not|Mérigot, notaire à Clugnat, le dix}. Reçu sept livres dix sols."],
+ k=2.893,mots=[['Institution d\'héritier',"La promesse, faite devant notaire, de laisser ses biens à quelqu'un."],['À leurs droits',"Chacun apporte ce qui lui revient, sans dire combien."]]+MCT,apports=[['Prouvé',"Jeanne a un frère, Clément, et ils partagent l'héritage de leur père."]])
+z=decoupe(980,60,980)
+page('contrat-lacoste','contrat-guillot-lacoste-1787',HF+'Contrat-Mariage-Guillot-Lacoste-1787-AD23-2C23-57-vue114.jpg',"Sept cent cinquante livres de dot",[1135,105,1775,402],
+ "Marie Lacoste apporte 750 livres. À Clugnat, dans les mêmes années, les mariées de la famille en ont 50, 100 ou 250.",
+ [('silvain','epoux','Le marié',"Silvain Guillot, laboureur du Theil, paroisse de Saint-Dizier","",[z(960,122,1445,106),z(322,158,630,152)]),
+  ('marie','epoux','La mariée',"Marie Lacoste, de La Varenne, même paroisse","",[z(655,150,1230,140)]),
+  ('herite','parent','L\'héritier',"institué héritier par ses père et mère","",[z(315,198,842,182)]),
+  ('dot','lieu','La dot',"sept cent cinquante livres","",[z(1290,176,1482,168),z(322,234,565,228)]),
+  ('frere','parent','Le frère paie',"Silvain Lacoste, son frère, lui en a payé cent cinquante livres","Le reste est promis, pas encore donné.",[z(650,220,1445,196),z(325,270,430,266)]),
+  ('simonet','parent','Le beau-frère',"Louis Simonet, beau-frère du futur, contracte avec lui une communauté","Les deux hommes mettent leurs gains en commun. Trois ans plus tard, ils emprunteront ensemble.",[z(1095,272,1482,268),z(395,340,1275,330)]),
+  ('not','temoin','Le notaire et la date',"Regnaud, notaire à Genouillac, le quatorze","Le 14 février 1787.",[z(950,545,1150,540),z(440,580,660,578),z(770,585,935,583)])],
+ ["1. Du vingt-sept février 1787, contrat de mariage de {silvain|Silvain Guillot, laboureur du Theil, paroisse de Saint-Dizier}, et de {marie|Marie Lacoste, de La Varenne, même paroisse}. Le futur est {herite|institué héritier par ses père et mère}, et la future est dotée par les siens à {dot|sept cent cinquante livres}, dont {frere|Silvain Lacoste, son frère, lui en a payé cent cinquante livres}.",
+  "Le futur donne à la future cent livres de gain de survie, et elle à lui cinquante livres. {simonet|Louis Simonet, beau-frère du futur, contracte avec lui une communauté}, avec",
+  "2. convention qu'au moment de la dissolution, s'il n'a pas d'enfants, il retirera cent cinquante livres de préciput avant partage. Passé devant {not|Regnaud, notaire à Genouillac, le quatorze}. Reçu douze livres dix sols pour deux droits."],
+ k=2.9085,mots=[['Préciput',"Une somme qu'on prend avant de partager le reste."],['Gain de survie',"La somme promise à celui des deux qui survivra à l'autre."]]+MCT,apports=[['Prouvé',"La dot, le frère de Marie et le beau-frère de Silvain."]])
+z=decoupe(980,1080,980)
+page('contrat-maldant','contrat-desjobert-maldant-1790',HF+'Contrat-Mariage-Desjobert-Maldant-1790-AD23-2C23-58-vue190.jpg',"Sept cents livres, un coffre et quatre brebis",[1160,1106,1790,1404],
+ "Le contrat le plus vivant de la série : on y voit le trousseau, et le cadeau du beau-frère.",
+ [('silvain','epoux','Le marié',"Silvain Desjobert, laboureur, de Saint-Dizier","",[z(985,90,1460,76),z(380,130,508,126)]),
+  ('jeanne','epoux','La mariée',"Jeanne Maldant, de Genouillac","",[z(530,124,1030,110)]),
+  ('argent','lieu','L\'argent',"sept cents livres en argent","",[z(940,150,1400,145)]),
+  ('trousseau','lieu','Le trousseau',"six linceuls, six serviettes et un coffre de menuiserie","Des draps, du linge et le coffre pour les ranger.",[z(1410,146,1478,145),z(382,194,1230,180)]),
+  ('orpheline','parent','Orpheline',"les biens de ses défunts père et mère","",[z(1010,243,1462,235),z(478,290,640,286)]),
+  ('brebis','parent','Le cadeau',"Jean Boiron, beau-frère de la future, lui constitue quatre brebis","Elles valent vingt livres.",[z(665,286,1002,280),z(475,324,1370,310)]),
+  ('not','temoin','Le notaire et la date',"Biarnois, notaire à Châtelus, le sept","Le 7 février 1790.",[z(950,505,1132,500),z(500,545,670,538),z(840,556,945,555)])],
+ ["8. Du même jour, contrat de mariage de {silvain|Silvain Desjobert, laboureur, de Saint-Dizier}, et {jeanne|Jeanne Maldant, de Genouillac}. Le futur est institué héritier par ses père et mère. La future se constitue {argent|sept cents livres en argent}, {trousseau|six linceuls, six serviettes et un coffre de menuiserie}, objets estimés quarante-quatre livres, et une centième partie dans {orpheline|les biens de ses défunts père et mère}, évaluée dix livres. {brebis|Jean Boiron, beau-frère de la future, lui constitue quatre brebis}",
+  "9. estimées vingt livres. Le futur donne cent livres de gain de survie à la future, et elle à lui cinquante livres. Passé devant {not|Biarnois, notaire à Châtelus, le sept}. Reçu dix livres."],
+ k=2.989,mots=[['Linceul',"À l'époque, un drap de lit."],['Gain de survie',"La somme promise à celui des deux qui survivra à l'autre."]]+MCT,apports=[['Prouvé',"Le trousseau, le cadeau de Jean Boiron, et la mort des parents de Jeanne."],['Lecture incertaine',"« Une centième partie »."]])
+# tables du Cher : l'en-tête et les lignes, mis bout à bout
+_f=HF+'Table-Contrats-Mariage-Charles-Dagois-Duplaix-1812-AD18-1Q1222-vue20.jpg';_c=2264/2000;_e=lambda *v:tuple(round(x*_c) for x in v)
+_s,_a,_b=montage('Table-Contrats-Dagois-1812.jpg',[(_f,_e(80,52,1880,210)),(_f,_e(80,768,1880,888))]);z=lambda *v,g=_b,c=_c:g(*[x*c for x in v[:4]],16*c)
+page('table-dagois-1812','table-contrats-dagois-1812',_s,"Cent francs pour Catherine",[0,0,2038,329],
+ "Pour la branche Dagois, seules des tables sont en ligne. Ce ne sont pas des résumés, juste des listes : une ligne pour le mari, une ligne pour la femme.",
+ [('charles','epoux','Le marié',"Dagois Charles, fils, à Préveranges","",[z(145,829,435,824),z(495,826,540,826)]),
+  ('cath','epoux','La mariée',"Duplaix Catherine, fille, à Préveranges","Elle a 16 ans.",[z(145,858,475,862),z(495,861,540,861)]),
+  ('cent','lieu','Ce qu\'elle apporte',"100","Cent francs, écrits dans la colonne des biens de la femme. Celle de Charles est vide.",[z(828,827,890,827),z(828,867,890,867),z(1165,833,1222,833),z(1165,868,1222,868)]),
+  ('date','temoin','La date',"24 novembre","1812. C'est le jour même du mariage à la mairie.",[z(1345,842,1440,834)]),
+  ('not','temoin','Le notaire',"Després","« Id. » : le même que la ligne du dessus.",[z(1465,796,1535,794),z(1465,838,1520,838)])],
+ ["{charles|Dagois, Charles, fils, à id. [Préveranges]}. À la femme : {cent|100}. {date|24 novembre [1812]}. {not|Id. [Després]}.","{cath|Duplaix, Catherine, fille, à id.} À la femme : {cent|100}. Id., id."],
+ aide="Ce sont l'en-tête de la table et ses quelques lignes utiles, mis bout à bout. La page entière est dans « Actes ».",
+ mots=[['Id.',"La même chose que la ligne du dessus."]],apports=[['Prouvé',"Les deux noms sont ensemble, à la date de leur mariage."]])
+_f=HF+'Table-Contrats-Mariage-Jean-Dagois-Ripon-1839-AD18-1Q3902-vue62.jpg';_c=2290/2000;_e=lambda *v:tuple(round(x*_c) for x in v)
+_s,_a,_b=montage('Table-Contrats-Dagois-1839.jpg',[(_f,_e(112,165,1912,280)),(_f,_e(112,320,1912,680))]);z=lambda *v,g=_b,c=_c:g(*[x*c for x in v[:4]],20*c)
+page('table-dagois-1839','table-contrats-dagois-1839',_s,"Le tisserand et l'orpheline",[0,0,2061,558],
+ "La table suivante est plus bavarde : elle donne le métier, le nom de la femme et le régime du mariage. Jean est sur la cinquième ligne.",
+ [('jean','epoux','Le marié',"Dagois Jean, tisserand, à Préveranges","",[z(130,636,380,646),z(425,645,628,650)]),
+  ('marie','epoux','La mariée',"Ripon Marie","Ailleurs, elle est écrite Rupon. Elle a perdu son père deux mois plus tôt.",[z(638,640,768,650)]),
+  ('meubles','lieu','Ce qu\'il apporte',"130","Cent trente francs de meubles.",[z(838,648,900,648)]),
+  ('date','temoin','La date',"11 février 1839","Le jour de leur mariage à la mairie.",[z(1265,660,1340,658)]),
+  ('not','temoin','Le notaire',"Chambraud","Son nom est deux lignes plus haut.",[z(1372,498,1482,496),z(1400,661,1435,661)]),
+  ('regime','temoin','Le régime',"Communauté","Ce que les époux gagnent est à tous les deux.",[z(1600,362,1705,360),z(1605,662,1645,662)])],
+ ["{jean|Dagois, Jean, tisserand, Préveranges}. Rappel du nom de la femme : {marie|Ripon Marie}. Meubles et objets mobiliers : {meubles|130}. Date du contrat : {date|11 id. [février 1839]}. Notaire : {not|id. [Chambraud]}. Régime adopté : {regime|id. [communauté]}."],
+ aide="Ce sont l'en-tête de la table et ses cinq premières lignes, mis bout à bout. La page entière est dans « Actes ».",
+ mots=[['Id.',"La même chose que la ligne du dessus."]],apports=[['Prouvé',"Le contrat, le métier de Jean et le régime de la communauté."]])
