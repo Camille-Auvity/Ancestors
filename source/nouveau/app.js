@@ -1,6 +1,8 @@
 // Site « Les murmures du passé » : routes, pages et recherche. Données fabriquées par outils/donnees.py.
 import {eventail,arbreVivant,brancheVolet,flou} from './arbre.js';
 import {arbreEntier} from './entier.js';
+import {geo,surTroisClics} from './theme.js';
+import {accueilPlan} from './plan.js';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';').replace(/ (?=[:;?!»])|(?<=«) /g,'\u00a0');
 const lire=f=>fetch(f).then(r=>{if(!r.ok)throw Error(f+' '+r.status);return r.json()});
@@ -42,7 +44,9 @@ const preA=a=>{const p=P[a.qui];return p.c==='Marie'?p.n.replace(' '+a.n,''):p.c
 const deQui=a=>`La famille ${de(preA(a))}, femme de ${P[a.mari].c} ${a.f}`;
 
 const PAGES=[['','Arbre','arbre'],['familles','Familles','familles'],['carte','Carte','carte'],['histoires','Histoires','histoires'],['photos','Photos','photos'],['documents','Documents','documents'],['traces','Traces','traces'],['livre','Livre','livre'],['preuves','Est-ce sûr ?','preuves'],['nouveautes','Nouveautés','nouveautes']];
-$('#menu').innerHTML=`<a class="marque" href="#accueil">Les murmures du passé</a><ul>${PAGES.map(([r,n])=>`<li><a data-r="${r}" href="#${r||'accueil'}">${n}</a></li>`).join('')}</ul><button class="loupe" data-cherche aria-label="Chercher">${ico('loupe')}<span>Chercher</span></button>`;
+// Le logo : un petit arbre en éventail, comme l'icône de l'onglet
+const LOGO='<svg class="logo" viewBox="-10.4 -10.4 20.8 10.8" aria-hidden="true"><path class="l1" d="M-10 0A10 10 0 0 1 10 0z"/><path class="l2" d="M-6 0A6 6 0 0 1 6 0z"/><path class="l3" d="M-3 0A3 3 0 0 1 3 0z"/></svg>';
+$('#menu').innerHTML=`<a class="marque" href="#accueil" data-titre>${LOGO}Les murmures du passé</a><ul>${PAGES.map(([r,n])=>`<li><a data-r="${r}" href="#${r||'accueil'}">${n}</a></li>`).join('')}</ul><button class="loupe" data-cherche aria-label="Chercher">${ico('loupe')}<span>Chercher</span></button>`;
 $('#bas').innerHTML=['','carte','histoires','documents'].map(r=>PAGES.find(p=>p[0]===r)).map(([r,n,i])=>`<a data-r="${r}" href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+`<button data-plus>${ico('menu')}Tout</button>`;
 $('#pages').innerHTML=PAGES.map(([r,n,i])=>`<a href="#${r||'accueil'}">${ico(i)}${n}</a>`).join('')+'<button class="b" data-ferme>Fermer</button>';
 
@@ -80,7 +84,7 @@ const V={};
 const metre=c=>`${Math.floor(c/100)} m ${String(c%100).padStart(2,'0')}`;
 // Ce que l'on sait du corps et de la main : signature et signalement militaire
 const deLui=id=>{const s=TRACES.sg.find(x=>x.k===id),t=TRACES.tl.find(x=>x.k===id);return(s?`<figure class="t-main"><a href="#${s.ac?'acte-'+s.ac:'actes-'+s.fe}"${s.ac?'':` data-photo="${s.fe}"`}><img src="images/signatures/${s.im}" alt="Sa signature : ${esc(s.e)}" width="${s.w}" height="${s.h}" loading="lazy"></a><figcaption>Sa signature en ${s.a}</figcaption></figure>`:'')+(t?`<p class="t-corps">Il mesurait ${metre(t.cm)}${t.ch?`. Cheveux ${esc(t.ch)}, yeux ${esc(t.yx)}`:''}, d’après ${t.ch?'sa fiche militaire':'le registre du tirage au sort'}.</p>`:'')};
-V['']=()=>arbreVivant('');
+V['']=()=>geo()?accueilPlan(FAM,hist['maison-batteix'],A):arbreVivant('');
 export const accueilVolet=()=>{const nb=A.p.length;return`<div class="v-accueil"><p class="v-mode">Touchez un nom : sa vie s’ouvre sous l’arbre. Pincez ou faites rouler la molette pour vous approcher.</p>
  <button class="champ" data-cherche>${ico('loupe')}Un prénom, un nom, un village</button>
  <h2>Les familles</h2><div class="v-fam">${NF.map(n=>`<a style="--c:var(--${n})" href="#famille-${n}">${n}</a>`).join('')}<a style="--c:var(--Hardy)" href="#famille-Hardy">Hardy</a></div>
@@ -252,4 +256,6 @@ const va=()=>{let h=decodeURIComponent(location.hash.slice(1)).replace(/^\//,'')
  if(anime)document.startViewTransition(pose);else pose();avant=[h,r]};
 addEventListener('hashchange',va);
 export const redessine=va;
+// Trois clics sur le titre : l'autre visuel, sur la même page
+surTroisClics(()=>{carte?.d.isConnected&&carte.arret();carte=null;vive=null;clic=true;va()});
 queueMicrotask(va);

@@ -17,7 +17,7 @@ const dresse=()=>{if(plan)return plan;const N=[],A=range(SOSA,1,0),h=range(HA,1,
  const O={};N.forEach(q=>{q.y=Y[q.g];O[(q.h?'h':'')+q.n]=q});return plan={N,O,par:Object.fromEntries(N.map(q=>[q.id,q]))}};
 const ETAGES=['','Parents','Grands-parents','Arrière-grands-parents'];
 export function arbreEntier(){
- const{N,O,par}=dresse(),teinte=q=>q.f?`var(--${q.f})`:q.n===1?'var(--parent)':q.n===2||q.n===4||q.n===5?'#5b84a8':'#c06a80',branches=[],cases=[];
+ const{N,O,par}=dresse(),teinte=q=>q.f?`var(--${q.f})`:q.n===1?'var(--parent)':q.n===2||q.n===4||q.n===5?'var(--cote-pere,#5b84a8)':'var(--cote-mere,#c06a80)',branches=[],cases=[];
  for(const q of N){const e=q.n>1&&O[(q.h?'h':'')+(q.n>>1)],p=P[q.id];
   if(e){const y0=e.y-H*T[e.g]/2,y1=q.y+H*T[q.g]/2,m=(y0-y1);branches.push(`<path data-b="${q.id}" d="M${e.x.toFixed(1)} ${y0}C${e.x.toFixed(1)} ${(y0-m*.55).toFixed(1)} ${q.x.toFixed(1)} ${(y1+m*.45).toFixed(1)} ${q.x.toFixed(1)} ${y1}" stroke="${teinte(q)}" stroke-width="${(3+T[q.g]*9).toFixed(1)}"${p.st==='prouve'||p.v?'':' stroke-dasharray="14 10"'}/>`)}
   const[nom,pre]=q.n===1&&!q.h?['',p.c]:usage(p),pr=pre.length>15?pre.split(' ')[0]:pre,f=(t,z,m)=>Math.min(z,(L-14)/Math.max(1,t.length*m)).toFixed(1),an=annees(p).replace(/ – /,'–');

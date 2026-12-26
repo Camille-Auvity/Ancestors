@@ -1,12 +1,14 @@
+import {geo} from './theme.js';
 // Carte des lieux. Tout vit dans un shadow DOM pour ne pas se mélanger au reste du site.
 export function creerCarte(hote,D,aVoir=()=>({vues:[],recits:[]})){
+const G=geo(),SERIF=G?'Old Standard TT,Georgia,serif':'Alegreya,Georgia,serif';
 D.max=Math.max(...D.E.map(e=>e[0]||0));
 D.min=Math.min(...D.E.map(e=>e[0]||9999));
 const R=hote.attachShadow({mode:'open'});
 R.innerHTML=`<style>
 :host{color-scheme:only light;--mer:#d5e8ee;--terre:#fff;--voisin:#eef2f1;--trait:#c9d2d4;--eau:#8fbccb;--ink:#17232b;--doux:#55646d;--papa:#2f5fb3;--maman:#c23a55;--fond:#fff;--gris:#f1f4f5}
 *{box-sizing:border-box;min-width:0}
-:host{display:block;height:100%;background:var(--fond);color:var(--ink);font:17px/1.5 "Alegreya Sans",Optima,sans-serif}
+:host{display:block;height:100%;background:var(--fond);color:var(--ink);font:17px/1.5 var(--texte,sans-serif)}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid #f0a500;outline-offset:2px}
 #app{height:100%;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) 410px}
@@ -14,7 +16,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 #svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;display:block}
 #svg.tire{cursor:grabbing}
 aside{grid-column:2;grid-row:1/3;overflow-y:auto;padding:26px 26px 40px;border-left:1px solid var(--trait)}
-h1,h2{font-family:Alegreya,Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-family:var(--titre,Georgia,serif);font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:36px}h2{font-size:29px}
 h3{font-size:16px;font-weight:700;margin:26px 0 6px}
 p{margin:12px 0}.doux{color:var(--doux);font-size:15px}
@@ -45,14 +47,14 @@ summary{cursor:pointer;font-weight:600}details p{margin:8px 0}
 #zoom{position:absolute;right:14px;top:14px;display:grid;gap:8px}#zoom button{width:44px;height:44px;padding:0;border-radius:22px;font-size:22px;line-height:1}
 #temps{grid-column:1;display:grid;grid-template-columns:auto auto 1fr;gap:18px;align-items:center;padding:10px 22px 12px;border-top:1px solid var(--trait);background:#fff}
 #play{height:44px;padding:0 20px;border-radius:22px;border:0;background:var(--ink);color:#fff;font-weight:600;min-width:104px}
-#an{font:600 38px/1 Alegreya,Georgia,serif;font-variant-numeric:lining-nums tabular-nums;width:2.2em}
+#an{font:600 38px/1 var(--titre,Georgia,serif);font-variant-numeric:lining-nums tabular-nums;width:2.2em}
 #barres{display:flex;align-items:flex-end;height:34px;gap:2px;margin:0 8px}
 #barres div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
 #barres i{display:block}
 #annee{width:100%;margin:0;height:28px;accent-color:var(--ink);display:block}
 #bornes{display:flex;justify-content:space-between;font-size:13px;color:var(--doux);margin:0 8px}
 svg text{paint-order:stroke;stroke-linejoin:round;pointer-events:none}
-.ici a{display:block;padding:9px 0;border-top:1px solid var(--trait);text-decoration:none;color:inherit}.ici b{font:600 19px/1.2 Alegreya,Georgia,serif;display:block}.ici a:hover b{text-decoration:underline}.ici small{color:var(--doux);font-size:14px}
+.ici a{display:block;padding:9px 0;border-top:1px solid var(--trait);text-decoration:none;color:inherit}.ici b{font:600 19px/1.2 var(--titre,Georgia,serif);display:block}.ici a:hover b{text-decoration:underline}.ici small{color:var(--doux);font-size:14px}
 .vues{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}.vues a{flex:0 0 150px;color:inherit;text-decoration:none}.vues img{width:150px;height:108px;object-fit:cover;object-position:top;border-radius:3px;background:var(--gris);display:block}.vues small{display:block;font-size:14px;line-height:1.25;margin-top:5px}
 #per{display:flex;gap:6px;flex-wrap:wrap;grid-column:1/-1}#per button{min-height:38px;padding:0 14px;border:1px solid #9aa9af;border-radius:19px;background:#fff;font-size:15px}#per button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .res button{display:block;width:100%;min-height:44px;text-align:left;border:0;border-top:1px solid var(--trait);background:none;padding:8px 0}.res button:hover{background:var(--gris)}.res small{color:var(--doux);font-size:14px}
@@ -63,7 +65,8 @@ h1{font-size:30px}h2{font-size:26px}
 #temps{gap:12px;padding:8px 14px}#an{font-size:28px}#barres{height:20px}#play{padding:0 14px;min-width:88px}
 #vues{flex-wrap:nowrap;overflow-x:auto;pointer-events:auto;scrollbar-width:none}#vues button{flex:none}}
 @media(min-width:620px) and (max-width:860px){#accueil .deux{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}}
-.fiche{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}</style><div id="app">
+.fiche{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}${G?':host{--mer:#dcebf5;--voisin:#faf6ee;--trait:#1f1b1c;--eau:#4d8dc2;--ink:#1f1b1c;--doux:#5b5354;--papa:#b8405a;--maman:#94700f;--gris:#fbe9ec}button,input,details,img{border-radius:0!important}h1,h2,h3{font-weight:400}aside{border-width:2px}':''}
+</style><div id="app">
 <main id="carte" aria-label="Carte"><svg id="svg" role="img" aria-label="Carte de France avec les lieux et les chemins des neuf familles"><g id="fond"></g><g id="dessus"></g></svg>
 <div id="vues"></div><div id="zoom"><button id="plus" aria-label="Agrandir">+</button><button id="moins" aria-label="Réduire">−</button></div></main>
 <div id="temps"><button id="play">Lecture</button><output id="an" for="annee">${D.max}</output><div><div id="barres" aria-hidden="true"></div><input id="annee" type="range" min="${D.min}" max="${D.max}" value="${D.max}" aria-label="Année affichée"><div id="bornes"><span>${D.min}</span><span>${D.max}</span></div></div><div id="per" role="group" aria-label="Époque">${[['','Toutes les époques'],['0-1788','Avant 1789'],['1789-1869','1789 à 1869'],['1870-1913','1870 à 1913'],['1914-1945','1914 à 1945'],['1946-2100','Depuis 1946']].map(([v,t],i)=>`<button data-p="${v}" aria-pressed="${!i}">${t}</button>`).join('')}</div></div>
@@ -74,7 +77,7 @@ h1{font-size:30px}h2{font-size:26px}
 const $=i=>R.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const {L,P,E,lig,liens}=D,NOMS=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins','Hardy'];
 const TXT=['De Culan (Cher) à Montluçon','De Vijon (Indre) à Châtelus-Malvaleix','De Bussière-Saint-Georges à Genouillac','De Châtelus-Malvaleix à Montluçon','De Vienne (Isère) à Portes-lès-Valence','De Mézilhac à Saint-Fortunat (Ardèche)','De Dhuisy (Seine-et-Marne) à Château-Thierry','De Hordain (Nord) à Valence','De Pavant à Château-Thierry (Aisne), puis Valence'];
-const C={Papa:'#2f5fb3',Maman:'#c23a55',Commun:'#17232b',Hardy:'#8a5a34'},MIN=D.min,MAX=Math.max(...D.E.map(e=>e[0]||0));
+const C=G?{Papa:'#b8405a',Maman:'#94700f',Commun:'#1f1b1c',Hardy:'#4d6f9c'}:{Papa:'#2f5fb3',Maman:'#c23a55',Commun:'#17232b',Hardy:'#8a5a34'},MIN=D.min,MAX=Math.max(...D.E.map(e=>e[0]||0));
 const cap=s=>s.replace(/[\p{Lu}'’-]{3,}/gu,w=>/^(PLM|SNCF|STO|FFI|[IVX]+)$/.test(w)?w:w.toLowerCase().replace(/(^|['’-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()));
 for(const k in P)P[k].nom=cap(P[k].n);
 const col=p=>p.b==='Hardy'?C.Hardy:C[p.c]||'#6b7a82',coul=k=>k<4?C.Papa:k<8?C.Maman:C.Hardy,direct=p=>!!(p.s||p.h);
@@ -128,8 +131,8 @@ function dessine(){
   for(const i of ord){const q=pt[i];if(!q.n)continue;const l=L[i],x=X(l[2]),y=Y(l[3]);if(!dans(x,y,0))continue;const s=l[0],w=s.length*8+6,h=18,r=q.r+4;
     for(const [bx,by,an2,tx] of [[x+r,y-9,'start',x+r],[x-r-w,y-9,'end',x-r],[x-w/2,y-r-h,'middle',x],[x-w/2,y+r,'middle',x]])if(pose(bx,by,w,h)){lab.push(`<text x="${tx.toFixed(1)}" y="${(by+14).toFixed(1)}" text-anchor="${an2}" font-size="14.5" font-weight="600" fill="#17232b" stroke="#fff" stroke-width="4">${esc(s)}</text>`);break}}
   for(const [n,x0,y0,z] of D.ref){if(z&&V.k<2.2)continue;const x=X(x0),y=Y(y0);if(dans(x,y,0)&&!(n==='Paris'&&V.k>8)&&pose(x+5,y-8,n.length*7+4,16)){lab.push(`<rect x="${x-2}" y="${y-2}" width="4" height="4" fill="#6b7a82"/><text x="${x+6}" y="${y+4.5}" font-size="13" fill="#6b7a82" stroke="#fff" stroke-width="3">${n}</text>`)}}
-  for(const [n,x0,y0,z] of D.eau){if(z&&V.k<2.2||z===0&&V.k>3)continue;const x=X(x0),y=Y(y0),w=n.length*7;if(pose(x-w/2,y-10,w,18))lab.push(`<text x="${x}" y="${y+4}" text-anchor="middle" font-family="Alegreya,Georgia,serif" font-style="italic" font-size="15" fill="#3f7f95" stroke="${z||n[0]==='l'?'#fff':'#d5e8ee'}" stroke-width="3">${n}</text>`)}
-  if(V.k>2.4)for(const [n,x0,y0] of D.deps){const x=X(x0),y=Y(y0),w=n.length*9;if(dans(x,y,0)&&pose(x-w/2,y-12,w,22))lab.push(`<text x="${x}" y="${y+5}" text-anchor="middle" font-family="Alegreya,Georgia,serif" font-size="17" fill="#8b9aa1" stroke="#fff" stroke-width="4">${esc(n)}</text>`)}
+  for(const [n,x0,y0,z] of D.eau){if(z&&V.k<2.2||z===0&&V.k>3)continue;const x=X(x0),y=Y(y0),w=n.length*7;if(pose(x-w/2,y-10,w,18))lab.push(`<text x="${x}" y="${y+4}" text-anchor="middle" font-family="${SERIF}" font-style="italic" font-size="15" fill="#3f7f95" stroke="${z||n[0]==='l'?'#fff':'#d5e8ee'}" stroke-width="3">${n}</text>`)}
+  if(V.k>2.4)for(const [n,x0,y0] of D.deps){const x=X(x0),y=Y(y0),w=n.length*9;if(dans(x,y,0)&&pose(x-w/2,y-12,w,22))lab.push(`<text x="${x}" y="${y+5}" text-anchor="middle" font-family="${SERIF}" font-size="17" fill="#8b9aa1" stroke="#fff" stroke-width="4">${esc(n)}</text>`)}
   des.innerHTML=o.join('')+lab.join('');
   fond.setAttribute('transform',`translate(${V.x} ${V.y}) scale(${V.k})`);$('gc').style.opacity=V.k>3?1:0;
   svg._pt=pt}
