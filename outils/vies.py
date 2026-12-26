@@ -135,6 +135,7 @@ L'acte se contredit sur son âge. Il la dit née le 16 octobre 1816, mais âgée
 Michel naît à Clugnat et se marie à Boussac-Bourg le 13 vendémiaire an XI, soit le 5 octobre 1802, avec une veuve, Anne Françoise Chaumillat. Il vit à Bussière-Saint-Georges, puis à Saint-Marien, où il meurt en 1842.
 @francoisf
 François quitte Préveranges pour Clugnat, où vit déjà son demi-frère Claude, laboureur. Il s'y marie en 1768. C'est encore une double noce : le même jour, René Savignat épouse Anne Grandjean. Son frère Pierre est témoin.
+Le contrat le dit journalier. Il apporte l'héritage de ses parents, évalué à 180 livres.
 @jeanf82
 Jean est journalier au village de Mont, à Préveranges. Il se marie quatre fois : avec Françoise Blondet en 1707, Marguerite Maginaux, Jeanne Laville en 1718, puis Jeanne Devenat en 1730. Camille descend du dernier mariage.
 Il est enterré en octobre 1758, à environ 76 ans. Le curé écrit « veuf en quatrième noce ». Son fils Claude, laboureur à Clugnat, est présent.
@@ -182,6 +183,7 @@ Il perd Françoise en novembre 1738, quinze jours après la naissance de leur de
 @merot
 Les registres lui donnent deux noms. Elle est Merot à son mariage en 1720, en 1722, en 1738 et en 1753. Elle est Pagier en 1730, en 1734 et en 1744. Aucun autre mariage de Jean n'a été trouvé : c'est sans doute la même femme, et l'autre nom reste inexpliqué.
 Elle est enterrée le 26 novembre 1738, à environ 40 ans, quinze jours après avoir accouché.
+En 1753, le contrat de mariage de son fils Étienne la nomme encore Merot.
 @martin
 Martin est laboureur à La Brosse, à Bussière-Saint-Georges. Son nom change à chaque acte : Boia, Boijard, Bojar, Baujard.
 Le 25 novembre 1692, son frère Gabriel et lui épousent deux sœurs, appelées toutes les deux Jeanne Gendraud. Martin a au moins huit enfants, nés entre Bussière et Vijon.
@@ -1124,6 +1126,7 @@ Nicolas possède environ 48 hectares, une maison et une grange à La Faye, à No
 Marie est la femme de Nicolas Darquet, qui possède des terres à La Faye, à Nouzerines. Elle assiste au mariage de sa fille Élisabeth, en 1829. On ne connaît pas ses dates.
 @gouyet
 Henriette vient de Jalesches, dans la Creuse. En septembre 1785, elle épouse Léonard Rapinat à Châtelus-Malvaleix. Leur fils Pierre est baptisé en octobre 1786, avec sa grand-mère Jeanne Capton pour marraine.
+Son contrat de mariage lui promet la même part d'héritage qu'à ses frères et sœurs.
 @pguitard
 Jean vit à Rizat, un hameau de Ladapeyre, dans la Creuse. Il y fait baptiser des enfants dès 1785, et sa fille Marie y naît en 1800. L'acte de mariage de Marie l'appelle Pierre. C'est une erreur : l'acte de naissance dit bien Jean.
 @simonet
@@ -1195,6 +1198,7 @@ Gilbert épouse Marie Tissier à Préveranges, en novembre 1755. Leur fille Mari
 Marie épouse Gilbert Autissier à Préveranges, en novembre 1755, selon un relevé. Elle est nommée au mariage de sa fille Marie, en 1788.
 @savignat
 Gilberte se marie à Clugnat en février 1768 avec François Floquet, un métayer. C'est une double noce. Leur fils Léonard naît l'année suivante, au domaine de Bussière, et porte le prénom de son grand-père et parrain, Léonard Savignat. Michel, l'ancêtre de Camille, naît en 1775. On l'appelle aussi Berthe.
+Son contrat de mariage la dit héritière de son père, avec son frère René. Elle apporte un coffre et du linge.
 @jfuret0
 Jean est le père d'un autre Jean Furet, né en 1772. Il est en vie en octobre 1802, au mariage de ce fils à Saint-Silvain-Bas-le-Roc, dans la Creuse.
 @jbouresse
@@ -1233,6 +1237,7 @@ Jean habite au Theix, dans la Creuse. Il assiste au mariage de sa fille Gilberte
 Marie habite au Theix, dans la Creuse, avec Jean Vernaudon. Elle assiste au mariage de sa fille Gilberte, en février 1827. Une autre ancêtre de Clugnat s'appelle Jeanne Aupetit. Aucun lien n'est connu.
 @dussous
 Marguerite épouse Étienne Beaujard à Bussière-Saint-Georges, en février 1776. Son père, un couvreur de Bétête, est déjà mort. Elle a au moins quatre enfants. Gabriel, l'ancêtre de Camille, naît en 1794. Deux de ses filles s'appellent Marie : on dit « la jeune » pour la seconde.
+Dans son contrat de mariage, elle apporte 90 livres et des meubles.
 @jbourdeau
 Jean meurt à Bussière-Saint-Georges, dans la Creuse, le 4 mars 1803. Ses deux filles, appelées toutes les deux Marie, se marient le même jour, le 31 décembre 1814.
 @lacore
@@ -1312,6 +1317,11 @@ Léonard marie sa fille Gilberte à Clugnat, en février 1768. L'année suivante
 Silvaine est la femme de Léonard Savignat. Elle est morte avant février 1768, quand sa fille Gilberte se marie à Clugnat. On ne sait rien de plus.
 @butte
 Marie épouse René Beaujard à Bussière-Saint-Georges, en février 1753. C'est une double noce : le même jour, Étienne, le frère de René, épouse Marguerite Butte. Elle a au moins deux fils, Étienne et Gilbert.
+Leur contrat de mariage la dit fille de Silvain Butte, journalier et métayer. Elle et René apportent quarante livres chacun, et aucune terre.
+@sbutte
+Silvain est journalier et métayer entre Nouzerines et Bussière-Saint-Georges, dans la Creuse. Le 20 février 1753, il est chez le notaire pour le contrat de sa fille Marie, qui épouse René Beaujard. Le même jour, il autorise aussi Marguerite Butte, sans doute une autre de ses filles.
+@renesav
+René est laboureur. En février 1768, à Clugnat, il épouse Anne Grandjean le jour où sa sœur Gilberte, dite Berthe, épouse François Floquet. Les deux couples signent un seul contrat et mettent en commun ce qu'ils gagneront.
 @jdussous
 Jean est couvreur à Bétête, dans la Creuse. Il est mort avant février 1776, quand sa fille Marguerite épouse Étienne Beaujard.
 @rapin
