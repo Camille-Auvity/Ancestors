@@ -1664,7 +1664,7 @@ page('rasteau-1706','mariage-colombet-chaumard-1706',BN+'Mariage-Christophe-Colo
 v=g(0,0,1.464)
 page('crouzet-1857','mariage-crouzet-kangles-1857',BN+'Mariage-Louis-Crouzet-Kangles-Rodez-1857-vue8.jpg',"Le mariage des parents de Delphine",[90,120,1960,2700],
  "À Rodez, le 11 novembre 1857. Cette page donne le vrai nom de la mère de Delphine et ramène l'arbre d'une génération en arrière.",
- [('louis','epoux','Le marié',"Louis Crouzet, militaire retraité","Il a 26 ans. Il touche une pension de l'armée depuis août 1856.",[v(1070,215,1290,215,20),v(350,265,565,262,20)]),
+ [('louis','epoux','Le marié',"Louis Crouzet, militaire retraité","Il a 26 ans. Il a perdu l'usage d'un membre à l'armée et touche une pension depuis août 1856.",[v(1070,215,1290,215,20),v(350,265,565,262,20)]),
   ('ne','lieu','Sa naissance',"né à Saint-Laurent-d'Olt le vingt-huit septembre mil huit cent trente et un","",[v(740,262,1280,258,20),v(345,300,790,298,20)]),
   ('pl','parent','Ses parents',"Louis Crouzet, charpentier (…) et Marguerite Aldebert","",[v(1125,298,1315,298,20),v(345,342,560,342,20),v(395,385,680,385,20)]),
   ('marie','epoux','La mariée',"Marie Kangle, couturière, domiciliée à Rodez","Kangle ici, Kanglès ailleurs. À Lucy-le-Bocage, en 1882, on avait lu Kunglas.",[v(530,450,1310,445,22)]),
@@ -1930,3 +1930,22 @@ page('crouzet-1891','recensement-1891-crouzet',BN+'Recensement-1891-Saint-Lauren
   ('elise','parent','La maison voisine',"Clavel Joseph, 27 ans, et Crouzet Élise, 21 ans","Leur fille s'est mariée et habite à côté.",[b(192,337,362,334,11),b(192,361,362,356,11)])],
  ["Maison 14. {louis|Crouzet Louis, 60 ans}, {metier|ex militaire}, chef. {marie|Kanglès Marie, 54 ans, épouse}. {fanny|Crouzet Fanny, 11 ans, fille}.","Maison 15. {elise|Clavel Joseph, 27 ans, journalier, chef. Crouzet Élise, 21 ans, épouse}."],
  apports=[['Lu',"Les noms, les âges et « ex militaire »."]])
+
+_a,_b=(BN+'Pension-militaire-Louis-Crouzet-1856-page%s.jpg'%p for p in ('630','631'))
+Z,z1,z2,z3,z4=montage('Pension-Louis-Crouzet-1856-montage.jpg',[(_a,(16,112,1206,388)),(_a,(16,1402,1206,1458)),(_b,(0,118,1190,470)),(_b,(0,1436,1190,1492))])
+page('pension-crouzet-1856','pension-louis-crouzet-1856',Z,"La pension d'un soldat de 24 ans",[0,0,1190,782],
+ "Le Bulletin des lois imprime la liste des soldats pensionnés, sur deux pages côte à côte. Voici la ligne de Louis, au numéro 65.",
+ [('nom','epoux','Le soldat',"Crouzet (Louis)","",[z2(34,1420,328,1420,15)]),
+  ('ne','lieu','Sa naissance',"28 septembre 1831, Saint-Laurent-d'Olt","C'est bien lui : même date, même village.",[z2(342,1430,604,1430,26)]),
+  ('regiment','temoin','Son régiment',"soldat au 95e régiment d'infanterie de ligne","La ligne dit « Idem au 95e idem » : la même chose que plus haut dans la page.",[z2(622,1420,802,1420,15)]),
+  ('service','temoin','Son temps à l\'armée',"2 ans, 5 mois, 16 jours","",[z2(812,1420,922,1420,15)]),
+  ('campagnes','temoin','Ses campagnes',"2 ans","Les années de guerre. Elles comptent en plus pour la pension.",[z2(930,1420,1036,1420,15)]),
+  ('motif','parent','Le motif',"Perte de l'usage d'un membre","Le motif est écrit pour le premier soldat de la page. Les autres ont « Idem ». On ne dit pas si c'est un bras ou une jambe.",[z3(36,436,168,436,32),z4(70,1454,130,1454,14)]),
+  ('somme','epoux','La somme',"388 francs par an","",[z4(714,1454,776,1454,14)]),
+  ('foyer','lieu','Où il est',"dans ses foyers, à Saint-Laurent-d'Olt","Il est rentré chez lui.",[z4(812,1454,882,1454,14),z4(1020,1466,1188,1466,26)]),
+  ('date','temoin','Le début',"9 août 1856","",[z4(922,1466,1014,1466,26)])],
+ ["N° 65. {nom|Crouzet (Louis)}, {ne|28 septembre 1831, Saint-Laurent-d'Olt (Aveyron)}. {regiment|Soldat au 95e régiment d'infanterie de ligne}. Services effectifs : {service|2 ans, 5 mois, 16 jours}. Campagnes : {campagnes|2 ans}. Total : 4 ans, 5 mois, 16 jours.",
+  "Base des droits à la pension : {motif|perte de l'usage d'un membre}. Pension annuelle : 223 francs du Trésor et 165 francs de l'armée, au total {somme|388 francs}. {foyer|Dans ses foyers, à Saint-Laurent-d'Olt}. À partir du {date|9 août 1856}."],
+ aide="Ce sont l'en-tête et la ligne de Louis, prises sur deux pages et mises bout à bout. Les pages entières sont dans « Actes ».",
+ mots=[['Campagne',"Une année passée à la guerre."],['Idem',"La même chose que la ligne du dessus."]],
+ apports=[['Prouvé',"Le régiment, la durée du service, le motif et la somme."],['Probable',"Que ce soit en Crimée : le 95e s'y bat en 1855. La page ne nomme pas la guerre."],['Pas encore trouvé',"Son dossier, qui dirait où et quand il a été touché."]])

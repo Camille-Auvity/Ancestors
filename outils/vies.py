@@ -588,7 +588,7 @@ Suzanne est couturière à Avignon quand elle épouse Claude Buisson, un serruri
 @cbuisson
 Claude vient de Mâcon. À la fin de 1841, il est ouvrier serrurier à Avignon, rue Four de la Terre. Il est encore mineur, donc de moins de 25 ans. Au mariage de sa fille, en 1864, il est mécanicien.
 @lcrouzet
-Louis naît à Saint-Laurent-d'Olt en 1831, fils de menuisier. Il est soldat au 95e régiment de ligne pendant deux ans et cinq mois, avec deux campagnes, probablement en Crimée. En août 1856, il quitte l'armée avec une pension de 388 francs par an. Quand il se marie à Rodez, en 1857, il est « militaire retraité », à 26 ans.
+Louis naît à Saint-Laurent-d'Olt en 1831, fils de menuisier. Il est soldat au 95e régiment de ligne pendant deux ans et cinq mois, avec deux campagnes, probablement en Crimée. Il y perd l'usage d'un membre, un bras ou une jambe, on ne sait pas. À partir d'août 1856, il touche une pension de 388 francs par an. Quand il se marie à Rodez, en 1857, il est « militaire retraité », à 26 ans.
 Il revient au village, où il est cultivateur, puis garde champêtre. En 1876, il a sept enfants à la maison. En 1880, il signe comme témoin presque tous les décès de la commune. En 1891, il se dit « ex militaire ». La date de sa mort reste à trouver.
 @kunglas
 Son nom a longtemps été mal lu : Kunglas, puis Kungles. Les actes donnent le bon, Kanglès. Marie est couturière à Rodez, fille d'un menuisier. Elle a 18 ans à son mariage.
