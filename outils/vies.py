@@ -241,11 +241,19 @@ Le plus ancien Rapinat connu. Il n'apparaît qu'une fois, vivant, au mariage de 
 @auguste
 Auguste naît à Veynes, dans les Hautes-Alpes, où son père est ajusteur au chemin de fer. En 1911, la famille vit chemin des Sources, à Avignon.
 En 1917 et 1918, l'armée l'ajourne deux fois pour faiblesse, puis l'exempte. Il n'a donc pas combattu. Il est alors mécanicien à la compagnie PLM, comme son père et son grand-père.
-La famille raconte qu'il a perdu son poste à cause des grèves, puis travaillé à Montfavet, à l'usine d'engrais Nitard. Le chemin de fer le reprend à Nevers, puis l'envoie au dépôt de Portes-lès-Valence. La famille parle de 1936. Une autre date est possible : après la grève de mai 1920, le chemin de fer a renvoyé environ 18 000 hommes, et en a repris une partie en 1937. Son dossier de cheminot, demandé aux archives de la SNCF, devrait le dire.
+En 1936, le recensement le trouve à Montfavet, près d'Avignon, au hameau de La Chapelle, avec sa femme Elise et leur fille Monique. Il est mécanicien chez Nitard, une usine d'engrais. La famille raconte qu'il avait perdu son poste au chemin de fer à cause des grèves. Le chemin de fer le reprend à Nevers, puis l'envoie au dépôt de Portes-lès-Valence, où naît son fils René en août 1941.
+La famille parle des grèves de 1936. Mais le recensement se fait en mars, avant les grandes grèves de mai et juin, et il est déjà chez Nitard : son renvoi est donc sans doute plus ancien. Une date possible : après la grève de mai 1920, le chemin de fer a renvoyé environ 18 000 hommes, et en a repris une partie en 1937. Son dossier de cheminot, demandé aux archives de la SNCF, devrait le dire.
 En juillet 1944, après l'exécution de 33 hommes contre le mur du dépôt, il se serait proposé pour reconnaître les corps. Il craignait d'y trouver son frère Paul, prisonnier depuis mai. Paul n'y était pas. Auguste meurt à Portes-lès-Valence le 27 décembre 1970.
 @elisev
 Elise naît à la gare de Dunières, en Haute-Loire : son père y travaille à l'entretien des voies. En 1926, elle a 22 ans et travaille comme ouvrière en soie à Saint-Fortunat-sur-Eyrieux, en Ardèche.
-Elle épouse Auguste Velay. Leur acte de mariage n'a pas été retrouvé. Elle meurt à Valence le 19 août 1993.
+Elle épouse Auguste Velay. Leur acte de mariage n'a pas été retrouvé. Leur fille Monique naît à Avignon en novembre 1930. En 1936, la famille vit à Montfavet, au hameau de La Chapelle, près de l'usine où Auguste travaille. René naît à Portes-lès-Valence en août 1941. Elise meurt à Valence le 19 août 1993.
+@moniquejj
+Monique naît à Avignon le 4 novembre 1930. Elle est la fille d'Auguste Velay et d'Elise Volle, et la sœur de Claude. Elle porte le même prénom que Monique, la femme de Claude.
+Au recensement de 1936, elle a 5 ans et vit avec ses parents à Montfavet, au hameau de La Chapelle. Son père est alors mécanicien à l'usine d'engrais Nitard.
+Elle meurt à Portes-lès-Valence le 27 octobre 2025, à 94 ans.
+@renev
+René naît le 15 août 1941 à Portes-lès-Valence, pendant la guerre. Selon la famille, il est le fils d'Auguste Velay et d'Elise Volle, et le frère de Claude. Son acte de naissance n'a pas encore été lu.
+Il meurt à Valence le 23 janvier 2019, à 77 ans.
 @paulv
 Paul est comptable au chemin de fer, à Avignon. Il fait son service militaire de 1920 à 1922.
 Le 1er octobre 1942, il entre dans le réseau de résistance des cheminots, Résistance-Fer, sous le nom de Valentin. Il devient agent à plein temps le 1er janvier 1944, avec le grade de sous-lieutenant.

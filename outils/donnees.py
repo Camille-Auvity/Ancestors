@@ -12,9 +12,12 @@ from feuilles import FEUILLES
 ns={};exec(open('/mnt/project-files/excel/source/data.py').read(),ns)
 SANS=lambda t:t.replace('Le père de Camille l\'a confirmé','La famille l\'a confirmé')
 lig=lambda s:[l.split('|') for l in s.strip().split('\n')]
-ns={k:(v.replace('ton dossier','le dossier').replace(' : voir Liens non prouvés','').replace(' ; absente en 1931 et 1936','').replace('dit par toi','dit par la famille').replace('rapporté par toi','rapporté par la famille').replace('selon toi','selon la famille') if isinstance(v,str) else v) for k,v in ns.items()}      # elle est morte en 1929
+ns={k:(v.replace('ton dossier','le dossier').replace(' : voir Liens non prouvés','').replace(' ; absente en 1931 et 1936','').replace('moniquejj|1936|','moniquejj|1936-03|').replace(', Monique et Claude',' et leur fille Monique').replace('dit par toi','dit par la famille').replace('rapporté par toi','rapporté par la famille').replace('selon toi','selon la famille') if isinstance(v,str) else v) for k,v in ns.items()}      # elle est morte en 1929
 BRUT=lig(ns['P']);CH='k fam nom pre s ne nel de del_ met pere mere st pq no'.split()
 P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
+# Deux demi-frères de Monique, vivants : prénom et parenté seulement (oui de Camille, 26/12/2026). Rien d'autre à écrire sur eux.
+DEMI={'demi1':'Bernard','demi2':'Marcel'}
+for k,x in DEMI.items():P[k]={**dict.fromkeys(CH,''),'k':k,'fam':'Lepreux','pre':x,'s':'M','pere':'maurice','st':'D','id':'P000'}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
 HORS=('reneevand','georgesvand','ernestmich','cesarvand','lainel','jzlegrand','polvand','evandelet','jeminy')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
 for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
@@ -22,7 +25,7 @@ if P['antoineb']['de']=='>1866':P['antoineb']['de']='>1901'      # recensement d
 if P['ladet']['de']=='>1866':P['ladet']['de']='>1891'      # recensement de 1891, Le Verger
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
-VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh'}
+VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh',*DEMI}
 VIV-={'maurice'}      # décès inconnu, publié avec l'accord de Camille (24/12/2026)
 MOIS='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
 def date(s,mort=False):
@@ -57,12 +60,12 @@ def cap(s):
     return re.sub(r"[A-ZÉÈÀÂÊÎÔÛÇÄËÏÖÜ'’-]{3,}",lambda m:f(m[0]),s)
 TYP=lambda s:re.sub(r"(\w)'(\w)",r'\1’\2',s).replace("'","’")
 # --- textes adressés à Camille, à réécrire pour la famille
-NOTE={'raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec son frère Maurice. Son père était le frère de Victor et sa mère la sœur d’Ernestine : il était cousin de Camille Roger des deux côtés.',
+NOTE={'moniquejj':'','renev':'','raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec son frère Maurice. Son père était le frère de Victor et sa mère la sœur d’Ernestine : il était cousin de Camille Roger des deux côtés.',
 'robertav':'À l’état civil : Pierre Robert. En 1926, 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec Camille Roger.',
 'georgesav':'En 1931 et 1936, il vit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères.',
 'mauriceav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, dans la même maison que Camille Roger. Leurs pères étaient frères et leurs mères étaient sœurs : ils étaient cousins des deux côtés.',
 'alphonse':'Petit frère de Victor. Les deux frères ont épousé deux sœurs, Ernestine et Léonie Floquet. En 1929 et en 1937, il habite Chereix, à Châtelus-Malvaleix.','leonief':'Sœur d’Ernestine Floquet. Les deux sœurs ont épousé deux frères, Victor et Alphonse Auvity.',
-'auguste':'La famille raconte qu’il a perdu son poste à cause des grèves, puis travaillé à l’usine d’engrais Nitard, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
+'auguste':'Mécanicien à l’usine d’engrais Nitard en 1936. La famille raconte qu’il avait perdu son poste au chemin de fer à cause des grèves, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
 'yvette':'Descendue à Cruas, en Ardèche, grâce à sa sœur Lucie. Elle y tenait « Les Coopérateurs », un commerce d’alimentation.',
 'kunglas':'Écrit Kangle ou Kanglès. Son nom avait d’abord été mal lu.','etienneb':'Son baptême n’a pas été retrouvé. En octobre 1756, c’est son frère Gilbert qui naît.',
 'suzannev':'Son acte de naissance n’a pas encore été lu.','victor':'Né au hameau de L’Âge. Blessé à l’épaule en octobre 1914.','ernestine':'Née à Villeveix.',
@@ -70,7 +73,9 @@ NOTE={'raymondav':'Élevé à Chereix, à Châtelus-Malvaleix, chez ses grands-p
 'furet':'Son acte de mariage la dit née en 1816, à tort.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
 'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.','michiel':'Son acte de mariage la dit née le 30 janvier 1891.','claudeh':'',
 'pierref41':'Né aux Coussières. Encore soumis à l’armée à 27 ans. Mort à Chereix.','lberth':'Cousine germaine de son mari : leurs pères, Jean et Clément, sont frères.'}
-PQ={'alphonse':'Acte de naissance n° 4 de Saint-Saturnin (3E 6812, vue 99), avec son décès noté en marge, et fiche matricule n° 975 de la classe 1921 (Guéret). Les deux nomment ses parents.',
+PQ={'moniquejj':'Recensement de 1936, à Montfavet (Avignon), qui la dit fille d’Auguste Velay, chez lui et sa femme Elise. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
+'renev':'Frère de Claude, selon la famille. Dates : fichier des décès de l’Insee, qui ne nomme pas ses parents. Aucun acte n’a encore été lu.',
+'alphonse':'Acte de naissance n° 4 de Saint-Saturnin (3E 6812, vue 99), avec son décès noté en marge, et fiche matricule n° 975 de la classe 1921 (Guéret). Les deux nomment ses parents.',
 'raymondav':'Recensement de 1946, qui le dit fils d’Alphonse Auvity, dont Léonie Floquet est l’épouse. La famille le confirme. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'robertav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'georgesav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet, et de 1946, qui le dit neveu d’Alphonse Auvity, comme Camille Roger. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
@@ -142,7 +147,7 @@ def rel2(k):
     for q in(p['pere'],p['mere']):
         if q:return ('Fille' if F(k) else 'Fils')+f' {de(prenom(q))}'+(f' {nomf(q)}' if q not in VIV else '')
     return 'Famille Hardy, par alliance' if p['fam']=='Hardy' else 'Lien exact inconnu'
-rel2_=lambda k:{'denisenoel':'Seconde femme de Maurice, arrière-grand-père de Camille','robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','raymondav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
+rel2_=lambda k:{'demi1':'Demi-frère de Monique, grand-mère de Camille','demi2':'Demi-frère de Monique, grand-mère de Camille','moniquejj':'Sœur de Claude, grand-père de Camille','renev':'Frère de Claude, grand-père de Camille','denisenoel':'Seconde femme de Maurice, arrière-grand-père de Camille','robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','raymondav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
 nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1]).replace("Aujourd'Hui",'Aujourd’hui').replace("D'Allonville",'d’Allonville')
 def aff(k):
     if k in VIV:return prenom(k)
@@ -163,6 +168,7 @@ for k,p in P.items():
 # --- passages : on écarte tout ce qui situe une personne vivante
 R=lig(ns['R'])
 PRV={('camille','1957'),('justin','1929'),('auguste','1935'),('louisl','1911'),('louisl','1918')}
+ACQUIS=ns.get('ACQUIS',set())      # filiations tenues pour acquises par la famille, sans acte lu : « selon la famille », pas « prouvé »
 ST={'P':'prouve','R':'probable','N':'incertain','D':'attente'}
 G={r[0]:r for r in lig(ns['G'])}
 actp={}
@@ -219,7 +225,7 @@ S={}
 for k,p in P.items():
     n=SOSA.get(k)
     cote=('' if not n or n==1 else 'pere' if bin(n)[3]=='0' else 'mere')
-    o=dict(id=SL[k],n=aff(k),c=prenom(k),f=p['fam'],s=p['s'],r=rel2_(k),st=ST[p['st']])
+    o=dict(id=SL[k],n=aff(k),c=prenom(k),f=p['fam'],s=p['s'],r=rel2_(k),st='attente' if k in ACQUIS else ST[p['st']])
     if n:o['so']=n
     if cote:o['co']=cote
     if k in HA or k=='hardya':o['ha']=HA.get(k,1)
@@ -232,7 +238,7 @@ for k,p in P.items():
         note=clair(cap(r[5]));m=re.match(r'(?:.*, )?[Aa]vec ([^,.(]+)',note) if not b else None
         o['u'].append({x:y for x,y in dict(k=SL[b] if b else '',n='' if b else (m[1].strip() if m else ''),t='' if v else date(r[2]),l='' if v else lieu(r[3])).items() if y})
     if k in VIV:
-        o['v']=1;o['pq']='Lien lu dans un acte ou un livret de famille.' if p['st']=='P' else 'Selon la famille. Son acte de naissance n’a pas encore été lu.'
+        o['v']=1;o['pq']='Lien lu dans un recensement, qui le nomme avec ses parents.' if k=='claudev' else 'Lien lu dans un acte ou un livret de famille.' if p['st']=='P' and k not in ACQUIS else 'Selon la famille. Son acte de naissance n’a pas encore été lu.'
         S[k]={a:b for a,b in o.items() if b not in('',[])};continue
     o['a']=an(p['ne']);o['z']=an(p['de'])
     o['vie']=[date(p['ne']),lieu(p['nel']),date(p['de'],True),lieu(p['del_'])]
@@ -437,14 +443,14 @@ _dj={(e[2],e[3],e[0]) for e in E};_pl={x for k in _ne for x in(k,P[k].get('pere'
 def _aj(q,k,t,l,x=''):
     a=_an(q)
     if t in('Naissance','Décès') and (q or '')[:1] in '<>':return
-    if a and k in P and k not in VIV and P[k]['id'] in CP and _ou(l) is not None and (P[k]['id'],t,a) not in _dj:E.append([a,clair(date(q)) if t!='Résidence' else q,P[k]['id'],t,_ou(l),TYP(x)]);_dj.add((P[k]['id'],t,a))
+    if a and k in P and k not in VIV and P[k]['id'] in CP and _ou(l) is not None and (P[k]['id'],t,a) not in _dj:E.append([a,clair(date(q)) if t!='Résidence' or re.fullmatch(r'\d{4}-(0\d|1[0-2])(-\d\d)?',q) else q,P[k]['id'],t,_ou(l),TYP(x)]);_dj.add((P[k]['id'],t,a))
 for k in _pl:
     _aj(P[k]['ne'],k,'Naissance',P[k]['nel']);_aj(P[k]['de'],k,'Décès',P[k]['del_'])
     for b,r in CPL.get(k,[]):
         if b and b not in VIV:_aj(r[2],k,'Mariage',r[3],f"Avec {P[b]['pre'].split(' (')[0]} {P[b]['nom']}")
 for l in ns['R'].strip().split('\n'):
     k,q,li,x=(l.split('|')+['']*4)[:4]
-    if k in _pl:_aj(q.replace('<','avant '),k,'Résidence',li,x)
+    if k in _pl and (k,q) not in PRV and 'Naissance de Claude' not in x and 'selon la famille' not in x:_aj(q.replace('<','avant '),k,'Résidence',li,x)
 E.sort(key=lambda e:e[0] or 9999)
 D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL]]
 use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}

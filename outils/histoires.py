@@ -329,7 +329,7 @@ dict(id='auguste-portes',titre='Auguste et les fusillés de Portes',quand='Juill
  corps=[('t','Auguste naît à Veynes, dans les Hautes-Alpes, d’un père ajusteur au chemin de fer. Pendant la Grande Guerre, il est déjà mécanicien à la compagnie PLM. L’armée le trouve trop faible et finit par l’exempter.'),
  ('d','auguste-fiche'),
  ('h','Renvoyé, puis repris'),
- ('t','La famille raconte qu’il a perdu sa place à cause des grèves. Il aurait alors travaillé à l’usine d’engrais Nitard, à Montfavet, avant d’être repris par le chemin de fer, à Nevers, puis à Portes-lès-Valence.'),
+ ('t','La famille raconte qu’il a perdu sa place à cause des grèves. En 1936, le recensement le trouve mécanicien chez Nitard, une usine d’engrais de Montfavet, près d’Avignon. Selon la famille, il est ensuite repris par le chemin de fer, à Nevers, puis à Portes-lès-Valence.'),
  ('t','La famille parle de 1936. Une autre date est possible. Après la grande grève de mai 1920, les compagnies ont renvoyé environ 18 000 cheminots, et en ont repris une partie en 1937. Dans ce cas, 1936 serait l’époque du retour, et non celle du renvoi. Son dossier de cheminot a été demandé aux archives de la SNCF.'),
  ('h','La nuit des locomotives'),
  ('t','En 1944, Auguste est au dépôt de Portes-lès-Valence. Dans la nuit du 6 au 7 juillet 1944, des résistants font sauter huit locomotives du dépôt. Un bâtiment s’effondre : douze Allemands et trois cheminots français sont tués. Le 8 juillet, vers 15 heures, les Allemands fusillent 33 hommes contre le mur, dont 30 tirés de la prison de Montluc, à Lyon. Cinq ou six n’ont jamais retrouvé leur nom.'),
