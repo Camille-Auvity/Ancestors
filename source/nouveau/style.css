@@ -32,7 +32,8 @@ h1,h2,h3{font-family:var(--titre);text-wrap:balance}
 .loupe:hover{background:var(--papier)}
 #bas{display:none}
 /* Nouveautés : la première, légèrement surlignée */
-#pages a[data-r=nouveautes]{margin:0 -10px;padding:0 10px}:is(#menu,#bas,#pages) a[data-r=nouveautes]{background:color-mix(in srgb,var(--parent) 26%,#fff)}#menu a[data-r=nouveautes]:hover{background:color-mix(in srgb,var(--parent) 42%,#fff)}
+#pages a[data-r=nouveautes]{margin:0 -10px;padding:0 10px}:is(#bas,#pages) a[data-r=nouveautes]{background:color-mix(in srgb,var(--parent) 26%,#fff)}#menu a.neuf{display:flex;align-items:center;gap:8px;margin:0 16px 0 calc(-1*max(2vw,14px));padding:0 18px;background:var(--parent);font-weight:700;font-size:19px;text-decoration:none;white-space:nowrap;flex:none}#menu a.neuf:hover{background:color-mix(in srgb,var(--parent) 80%,#fff)}#menu a.neuf[aria-current]{box-shadow:inset 0 -5px var(--encre)}
+.posters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:56px 36px}.poster img{display:block;width:100%;height:auto;border:1px solid var(--trait)}.poster a:hover img{border-color:var(--encre)}.poster h2{margin:16px 0 4px;font-size:28px}.poster p{margin:0 0 14px;max-width:52ch}.poster .boutons{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0}.poster small{color:var(--doux);font-size:16px}
 
 /* recherche */
 dialog{border:0;padding:0;color:inherit;max-width:none;max-height:none}
@@ -496,3 +497,12 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
 .qui-est{font-size:19px;line-height:1.45;margin:16px 0 0;color:var(--doux)}
 .lexique{margin:40px 0 0}.lexique h2{font:700 24px/1.2 var(--titre);margin:0 0 12px}.lexique dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:16px 26px}.lexique dt{font-weight:700;font-size:18px}.lexique dd{margin:2px 0 0;font-size:18px;line-height:1.45}
 @media(max-width:700px){.lexique dl{grid-template-columns:1fr}}
+/* Nouveautés tout à gauche : la place que cela prend selon la largeur */
+@media(min-width:861px) and (max-width:1500px){#menu .loupe span{display:none}#menu .loupe{padding:0 11px}}
+@media(min-width:861px) and (max-width:1330px){#menu a.neuf{padding:0 12px;margin-right:8px;font-size:18px}#menu a.neuf .ico{display:none}#menu .marque{font-size:23px}}
+@media(min-width:861px) and (max-width:1070px){#menu a.neuf{font-size:16px;padding:0 10px}#menu .marque{font-size:20px}#menu .logo{width:36px;margin-right:8px}}
+@media(min-width:861px) and (max-width:940px){#menu a.neuf{margin-left:-10px;font-size:15px}#menu .marque{font-size:18px}#menu .logo{width:32px;margin-right:6px}}
+@media(max-width:620px){#menu a.neuf{padding:0 12px;margin-right:6px}#menu a.neuf span{display:none}#menu .logo{width:32px;margin-right:7px}#menu .marque{font-size:clamp(14px,calc(9vw - 14.500px),25px)}}
+@media(min-width:1071px) and (max-width:1150px){#menu li a{padding:0 7px}#menu .marque{font-size:22px}}
+@media(min-width:861px) and (max-width:1070px){#menu li a{padding:0 5px}}
+@media(min-width:861px) and (max-width:940px){#menu li a{padding:0 3px}#menu .marque{font-size:17px}}

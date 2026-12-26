@@ -66,3 +66,10 @@
 [data-theme=geometre] .filtre .lisere{display:none}
 [data-theme=geometre] .filtres button[style*="--c"]{border-left-color:var(--c)!important}
 @media(min-width:861px) and (max-width:1070px){[data-theme=geometre] #menu .marque{font-size:18px}[data-theme=geometre] #menu .logo{width:34px;margin-right:8px}[data-theme=geometre] #menu li a{font-size:15px;padding:0 5px}}
+@media(min-width:861px) and (max-width:1330px){[data-theme=geometre] #menu .marque{font-size:19px}}
+@media(min-width:861px) and (max-width:1070px){[data-theme=geometre] #menu .marque{font-size:17px}}
+@media(max-width:620px){[data-theme=geometre] #menu .marque{font-size:clamp(13px,calc(9vw - 15.500px),24px)}}
+@media(min-width:1071px) and (max-width:1150px){[data-theme=geometre] #menu .marque{font-size:16.5px}}
+@media(min-width:861px) and (max-width:940px){[data-theme=geometre] #menu .marque{font-size:14px}[data-theme=geometre] #menu li a{padding:0 3px}}
+@media(min-width:861px) and (max-width:940px){[data-theme=geometre] #menu li a{font-size:14px}[data-theme=geometre] #menu a.neuf{font-size:14px}}
+@media(min-width:1071px) and (max-width:1150px){[data-theme=geometre] #menu li a{font-size:16px}}

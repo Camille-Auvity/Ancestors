@@ -1,0 +1,50 @@
+[
+{
+"id": "arbre",
+"f": "Poster-arbre-genealogique",
+"t": "Tout l’arbre",
+"q": "Les huit familles de Camille et les Hardy : 409 personnes sur un seul arbre.",
+"mo": 1.8,
+"p": []
+},
+{
+"id": "maisons",
+"f": "Poster-maisons-des-familles",
+"t": "Les maisons des familles",
+"q": "Où chaque famille a vécu, avec un plan et une vue du ciel.",
+"mo": 7.8,
+"p": []
+},
+{
+"id": "camille-auvity",
+"f": "Poster-Camille-Auvity",
+"t": "Camille Auvity et ses ancêtres",
+"q": "Le grand-père paternel de Camille : Auvity, Floquet et leurs familles.",
+"mo": 1.9,
+"p": []
+},
+{
+"id": "lucette",
+"f": "Poster-Lucette",
+"t": "Lucette et ses ancêtres",
+"q": "La grand-mère paternelle : Beaujard, Rapinat et leurs familles.",
+"mo": 2.0,
+"p": []
+},
+{
+"id": "claude",
+"f": "Poster-Claude",
+"t": "Claude et ses ancêtres",
+"q": "Le grand-père maternel : Velay, Volle et leurs familles.",
+"mo": 1.8,
+"p": []
+},
+{
+"id": "monique",
+"f": "Poster-Monique",
+"t": "Monique et ses ancêtres",
+"q": "La grand-mère maternelle : Lepreux, Desjardins, et les Hardy, sa famille de cœur.",
+"mo": 2.1,
+"p": []
+}
+]

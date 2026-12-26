@@ -1,11 +1,11 @@
 """Journal des ajouts du site (donnees/nouveautes.json) : la date où chaque histoire, document, photo ou personne est apparu.
 donnees.py l'appelle à la fin. Un ajout prend la date du jour ; une page de personne dont le récit s'allonge prend une date de mise à jour.
-Clés : h histoire, d document annoté, a acte, p photo, f papier, q personne. Les personnes vivantes n'y sont jamais."""
+Clés : h histoire, d document annoté, a acte, p photo, f papier, o poster, q personne. Les personnes vivantes n'y sont jamais."""
 import json,os,re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 ICI=os.path.dirname(os.path.abspath(__file__));SRC=ICI+'/../source/';JOURNAL='donnees/nouveautes.json';TAILLES=ICI+'/nouveautes-tailles.json'
-FICHIERS=[('h','donnees/histoires.json'),('d','donnees/documents.json'),('a','actes/liste.json'),('p','donnees/photos.json'),('f','donnees/feuilles.json')]
+FICHIERS=[('h','donnees/histoires.json'),('d','donnees/documents.json'),('a','actes/liste.json'),('p','donnees/photos.json'),('f','donnees/feuilles.json'),('o','donnees/posters.json')]
 SEUIL=30      # lettres en plus dans le récit d'une vie pour parler de page complétée
 sans_an=lambda k:re.sub(r'-\d{4}$','',k)
 def etat(lit):
