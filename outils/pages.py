@@ -1199,14 +1199,14 @@ page('maldant-250','cadastre-jeanne-maldant',F+'guillot/maisons/registres/Regist
  qui='jmaldant',mots=RP+MC,apports=[LU("Le nom, la maison et la surface."),['Lecture incertaine',"Les deux derniers chiffres de la surface."],['Déduit',"Le partage de 1850 suit sans doute sa mort. L'acte reste à trouver."]],aide=RAYE+" L'autre nom, sous le sien, est celui d'un propriétaire venu plus tard.")
 page('mazurier-260','cadastre-mazurier-registre',F+'guillot/maisons/registres/Registre-proprietaires-Saint-Dizier-Anne-et-Marie-Mazurier-f260-3P1668-vue146.jpg',"Tout ce que possèdent Anne et Marie Mazurier",[365,170,1960,850],
  "Cinq lignes suffisent : un pré, un jardin, un champ de chanvre et une maison.",
- [('nom','parent','Les propriétaires',"Mazurier Anne et Marie, au Puy Maury","Très probablement la mère, Marie, et sa fille Anne, la future femme de Pierre Guillot.",[[700,215,1650,300]]),
+ [('nom','parent','Les propriétaires',"Mazurier Anne et Marie, au Puy Maury","Marie est la mère de la femme de Pierre Guillot. Anne est soit sa fille, soit sa sœur, morte en 1851.",[[700,215,1650,300]]),
   ('total','lieu','La surface',"0 09 61","Moins de 10 ares, soit à peine 1 000 mètres carrés.",[[1245,580,1390,632]]),
   ('maison','lieu','La maison',"1882, B 106, Puy Maury, maison, écurie et cour","En 1882, les maisons passent dans un registre à part, case 129.",[[490,732,1955,785]])],
  ["Folio 260. {nom|Mazurier Anne et Marie, au Puy Maury.}","1885. B 103, pré. {total|0 09 61.} B 104, jardin. B 105, chènevière. {maison|1882. B 106, Puy Maury, maison, écurie et cour.} 1885. Sol."],
- mots=[['Chènevière',"Un champ de chanvre, pour faire de la toile."]]+RP,apports=[LU("Les deux prénoms et les cinq lignes."),['Très probable',"Qu'il s'agisse de la mère et de la fille."]],aide=RAYE)
+ mots=[['Chènevière',"Un champ de chanvre, pour faire de la toile."]]+RP,apports=[LU("Les deux prénoms et les cinq lignes."),['Pas établi',"Si Anne est la fille ou la sœur de Marie. Les deux s'appelaient Anne."]],aide=RAYE)
 page('mazurier-129','cadastre-mazurier-maison',F+'guillot/maisons/registres/Registre-maisons-Saint-Dizier-Mazurier-case129-3P1667-vue41.jpg',"Une maison, une seule ouverture",[1960,505,3760,1040],
  "Une porte, et pas de fenêtre comptée. La maison disparaît en 1885.",
- [('nom','parent','Les propriétaires',"Mazurier Anne et Marie, au Puy Maury","Anne est morte en 1864. Le registre n'a pas suivi.",[[2105,530,3400,665]]),
+ [('nom','parent','Les propriétaires',"Mazurier Anne et Marie, au Puy Maury","Marie avait une fille et une sœur appelées Anne. Les deux étaient mortes en 1882 : le registre n'a pas suivi.",[[2105,530,3400,665]]),
   ('maison','lieu','La maison',"B 106, Puy Maury, maison","",[[2065,890,2700,962]]),
   ('fin','temoin','La fin',"Démolition, 1882, 1885","1882 est l'ouverture du registre, 1885 l'année où la maison est rayée.",[[3130,880,3420,935]]),
   ('ouverture','lieu','Les ouvertures',"1","",[[3500,880,3620,935]])],
@@ -1687,3 +1687,42 @@ page('dumery-1827','mariage-dumery-trompat-1827',BN+'Mariage-Jean-Dumery-Trompat
  ["(…) d'une part. {gil|Et Gilberte Trompat, née au moulin de Malleret}, commune du même nom, le neuf septembre mil huit cent huit, {meun|fille de Claude Trompat, meunier, et d'Anne Agenin}, ici présents et consentants, demeurant ensemble au moulin du Gros Leroux [?] (…). Témoins qui ont, avec ledit Jean Dumeri comparant et autres susnommés, déclaré ne savoir signer, et ladite Gilberte Trompat signé avec nous. {sig|gilberte trompat}.",
   "{marge|10. Jean Dumeri et Marie Trompat.} L'an mil huit cent vingt-sept et le vingt-six février, onze heures du matin, (…) sont comparus {autre|Jean Dumeri, cultivateur, né au village de Chazeix, commune de Lavaufranche, le dix-sept fructidor an treize}, fils d'autre Jean Dumeri, propriétaire cultivateur, ici présent et consentant, et {mere|de feue Marie Naboudet, décédée audit village de Chazeix le vingt-deux octobre mil huit cent six} (…)."],
  apports=[['Prouvé',"Les deux mariages, le même matin, à une heure d'écart."],['Lecture incertaine',"Le nom du moulin."]])
+# Saumade, de Claret à Pompignan
+v=g(160,90,.51)
+page('claret-1795','mariage-saumade-bonhomme-1795',BN+'Mariage-Joseph-Jacques-Saumade-Bonhomme-1795-vue116.jpg',"Le père écrit le mariage de son fils",[150,80,1185,1000],
+ "Le père du marié et l'homme qui écrit l'acte sont une seule et même personne. Il dit « moi », puis parle de lui comme d'un autre.",
+ [('date','temoin','La date',"huit messidor, troisième année de la République","Le 26 juin 1795. La Révolution a changé le calendrier.",[v(375,95,1770,125,62)]),
+  ('moi','parent','Celui qui écrit',"par devant moi, Joseph Saumade, officier public","Il est menuisier. La commune l'a élu pour tenir les registres, que les curés tenaient avant lui.",[v(355,197,1640,228,66)]),
+  ('marie','epoux','Le marié',"Joseph Jacques Saumade, âgé de vingt-deux [ans], menuisier","",[v(1590,548,1925,565,60),v(65,605,1180,640,62)]),
+  ('pere','parent','Le père du marié',"fils de Joseph Saumade, âgé de quarante-cinq ans, menuisier","C'est toujours lui. Il avait 46 ans.",[v(250,722,1755,768,62)]),
+  ('mere','parent','La mère',"et de défunte Marie Dufour","Le nom est écrit « Dusfours ». Elle était déjà morte en 1793.",[v(1765,770,1945,778,58),v(65,825,455,840,60)]),
+  ('elle','epoux','La mariée',"Françoise Bonhomme","Son père Étienne tisse le cadis, un drap de laine.",[v(910,862,1550,880,62)]),
+  ('signe','parent','Le père signe',"Saumade, officier p[ublic]","",[v(1520,1655,1945,1665,75)]),
+  ('fils','epoux','Le fils signe',"J. J. Saumade fils","",[v(270,1735,855,1742,90)])],
+ ["Ce jourd'hui {date|huit messidor, troisième année de la République} française une et indivisible, {moi|par devant moi, Joseph Saumade, officier public}, membre du conseil général de la commune de Claret, département de l'Hérault, élu pour rédiger les actes de naissances, mariages et décès des citoyens, sont comparus dans la maison commune pour contracter mariage entre {marie|Joseph Jacques Saumade, âgé de vingt et deux [ans], menuisier}, domicilié de la municipalité de Claret, {pere|fils de Joseph Saumade, âgé de quarante-cinq ans, menuisier}, {mere|et de défunte Marie Dusfours}, d'une part, et {elle|Françoise Bonhomme}, âgée de vingt [… ?] ans, fille d'Étienne Bonhomme (…) et de défunte Jeanne Nougaret (…).",
+  "Témoins : François Ollivier, tisserand de cadis, Jean Roussel, cultivateur, Joseph Jean, facturier en laine, André Carrière, cultivateur. (…) Moi, Joseph Saumade, après avoir fait lecture de l'acte (…).",
+  "Signatures : Jean Roussel, {signe|Saumade, officier p[ublic]}, Carrière, {fils|J. J. Saumade fils}, Joseph Jean, Ollivier."],
+ mots=[['Officier public',"La personne élue pour écrire les naissances, les mariages et les décès. Depuis la fin de 1792, ce n'est plus le travail du curé."],['Cadis',"Un drap de laine épais et bon marché, tissé dans les Cévennes et le Gévaudan."]],
+ apports=[['Prouvé',"Joseph Jacques est le fils de Joseph Saumade et de Marie Dufour. L'acte de décès de Jean, à Orange, nomme les mêmes parents."],['Lecture incertaine',"L'âge exact de la mariée."]])
+v=g(1120,430,.505)
+page('pompignan-1709','bapteme-marc-antoine-saumade-1709',BN+'Bapteme-Marc-Antoine-Saumade-1709-vue28.jpg',"Un baptême pendant le grand hiver",[1115,430,2130,685],
+ "D'habitude, on baptise un enfant dans les jours qui suivent sa naissance. Cette fois, le curé explique pourquoi on a attendu.",
+ [('ne','epoux','La naissance',"Le vingt et un janvier 1709 est né Marc Antoine Saumade","",[v(480,105,1955,195,46)]),
+  ('par','parent','Les parents',"fils d'Antoine et Marie Granier sa femme","",[v(445,165,1640,215,44)]),
+  ('temps','lieu','Le mauvais temps',"a été baptisé le vingt-neuf, à cause du mauvais temps","Huit jours d'attente, au plus froid de l'hiver de 1709.",[v(1670,235,1955,248,42),v(465,218,1600,265,46)]),
+  ('marc','temoin','Le parrain',"son parrain Marc Saumade, de Galargues le Petit","Un parent, sans doute. Le lien n'est pas connu.",[v(1620,275,1930,295,42),v(455,268,1500,308,46)]),
+  ('signe','parent','Le père et le parrain signent',"Saumade, Saumade","Les deux hommes savent écrire.",[v(1235,410,1490,418,70),v(1615,430,1965,445,72)])],
+ ["{ne|Le vingt-un janvier 1709 est né Marc Antoine Saumade}, {par|fils d'Antoine et Marie Granier sa femme}, {temps|a été baptisé le vingt-neuf à cause du mauvais temps}. {marc|Son parrain Marc Saumade, de Galargues le Petit}, sa marraine Marie Bourgoin, par nous, François Azemar, curé, avec les père et parrain soussigné[s].","Signatures : Azemar, curé, {signe|Saumade, Saumade}."],
+ mots=[['Le grand hiver de 1709',"L'un des hivers les plus froids qu'on ait connus en France. Le blé a gelé dans les champs, et beaucoup de gens ont eu faim."]],
+ apports=[['Prouvé',"Marc Antoine est le frère de Joseph, l'ancêtre de Camille."]])
+v=g(260,800,.5)
+page('pompignan-1640','bapteme-louis-saumade-1640',BN+'Bapteme-Louis-Saumade-1640-vue10.jpg',"Deux lignes de 1640",[225,690,1195,1030],
+ "Une page pleine de baptêmes, deux lignes pour chacun. Le bas de page est de la même main.",
+ [('date','temoin','La date',"L'an 1640 et le 23e de 7bre","« 7bre » se lit septembre : c'était le septième mois de l'ancien calendrier romain.",[v(40,150,705,132,50)]),
+  ('louis','epoux','Le bébé',"a été baptisé Louis Saumade","",[v(715,135,1405,112,52)]),
+  ('pere','parent','Son père',"fils d'Antoine","",[v(1420,112,1755,100,46)]),
+  ('mere','parent','Sa mère',"et Jeanne Alary","",[v(45,215,415,207,48)]),
+  ('parrain','temoin','Le parrain',"le parrain Étienne Roussel","Le mari de Françoise.",[v(438,207,985,190,48)]),
+  ('marraine','temoin','La marraine',"la marraine Françoise Saumade","Probablement la sœur du père.",[v(1005,190,1595,168,48)])],
+ ["{date|L'an 1640 et le 23e de 7bre} {louis|a esté baptisé Louis Saumade}, {pere|fils d'Anthoine} {mere|et Jeanne Alary}. {parrain|Le parrin Estienne Roussel}, {marraine|la marrine Fran[çoise] Saumade}. Bonnardy [?], vicaire."],
+ apports=[['Prouvé',"C'est bien l'ancêtre : il meurt en 1713 à 72 ans, et l'enterrement de sa mère, en 1705, le nomme."],['Lecture incertaine',"Le nom du vicaire."]])

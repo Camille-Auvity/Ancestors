@@ -482,7 +482,7 @@ Il y meurt le 6 septembre 1910, à 75 ans. Son gendre Jacques Beaujard va le dé
 @pguillot
 Pierre est maçon, à Puymaury. Il perd sa femme en décembre 1864, avec une petite Anne de 5 ans. Il meurt en avril 1870 à Tantonville, près de Nancy, à plus de 400 kilomètres. Les maçons de la Creuse partaient chaque année sur les chantiers. C'est sans doute pour cela qu'il était là.
 @mazurier
-Anne est « enfant naturelle » : sa mère Marie n'est pas mariée, et l'acte dit le père inconnu. Un maçon du Theil, Jean-Baptiste Mazurier, 41 ans, déclare la naissance. Elle meurt l'avant-veille de Noël 1864, à 36 ans.
+Anne est « enfant naturelle » : sa mère Marie n'est pas mariée, et l'acte dit le père inconnu. Un maçon du Theil, Jean-Baptiste Mazurier, déclare la naissance : c'est très probablement le frère de Marie. Elle meurt l'avant-veille de Noël 1864, à 36 ans.
 @lguillot
 Louis perd son père à 2 ans. À 27 ans, il est domestique à Châtelus. Il épouse Jeanne Desjobert, qui meurt en 1832, quand leur fils Pierre est encore petit.
 @haime
@@ -626,6 +626,27 @@ Charles Henri est carrier à Hordain : il tire la pierre. En 1821, il épouse Ro
 Marie Louise est la sœur de Jeanne Françoise, la femme d'Albert Desjardins. En 1871, leurs descendants Théophile Desjardins et Adolphine Leblanc se marient ensemble.
 @mathbara
 Mathias est ouvrier à Hordain. Il y meurt en janvier 1777, à 60 ans, un mois après l'homme que l'acte appelle son beau-père, Jacques Paul Tison.
+@josaumade
+Joseph naît à Pompignan, dans le Gard, et s'installe menuisier à Claret. Pendant la Révolution, il est élu pour écrire les actes de la commune. En 1795, il écrit celui du mariage de son fils.
+Veuf de Marie Dufour, il se remarie en 1793 avec Marguerite Sénégat, de Montpellier.
+@mdufour
+Marie vit à Claret. En 1772, elle est la marraine de sa petite sœur Marie Rose, et le parrain est Joseph Saumade. Elle meurt entre la fin de 1789 et l'été 1793. Elle ne savait pas signer.
+@josaumade14
+Joseph est cardeur : il démêle la laine avant qu'on la file. Plus tard, il est fermier de la métairie de Millargues, à Claret.
+@ansaumade65
+Antoine vit au mas de Guillauman, à Pompignan, comme son père et son grand-père. En janvier 1709, pendant le grand hiver, il attend huit jours pour faire baptiser son fils. Il meurt à 51 ans.
+@losaumade41
+Louis est baptisé en 1640, sous Louis XIII. Il sait signer. Il meurt à 72 ans au mas de Guillauman. Un de ses fils est devenu prêtre.
+@ansaumade19
+Antoine meurt en septembre 1693, vers minuit, à 74 ans. Son fils Louis et son petit-fils Antoine sont à son enterrement.
+@jalary
+Jeanne vit jusqu'à 84 ans. En 1699, elle est la marraine de son arrière-petit-fils Antoine. Elle meurt six ans plus tard, au mas de Guillauman.
+@lgendreau
+Louise naît et meurt à Boischevron, un hameau de Nouzerines. Son mari Marien part à l'armée vers 1803 et ne revient pas. Quand elle meurt, à 70 ans, l'acte la dit veuve. Sa belle-fille Marie Thomas meurt cinq semaines après elle.
+@bathomas
+Barthélemy se marie le 28 janvier 1772, le même jour que son frère Jean. Les deux frères épousent deux sœurs, Marie et Jeanne Bourdon.
+@lemazurier
+Léonard est mineur et orphelin quand il se marie, en 1782. Son beau-père, Silvain Parisé, répond de lui. Il est maçon à Puymaury.
 '''
 def vies(P):
     o={};k=None
