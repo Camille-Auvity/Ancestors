@@ -78,6 +78,8 @@ const C={Papa:'#2f5fb3',Maman:'#c23a55',Commun:'#17232b',Hardy:'#8a5a34'},MIN=D.
 const cap=s=>s.replace(/[\p{Lu}'’-]{3,}/gu,w=>/^(PLM|SNCF|STO|FFI|[IVX]+)$/.test(w)?w:w.toLowerCase().replace(/(^|['’-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()));
 for(const k in P)P[k].nom=cap(P[k].n);
 const col=p=>p.b==='Hardy'?C.Hardy:C[p.c]||'#6b7a82',coul=k=>k<4?C.Papa:k<8?C.Maman:C.Hardy,direct=p=>!!(p.s||p.h);
+// trajets de la famille proche : sans date, donc montrés seulement quand toute la frise est affichée
+const TR=D.trajets||[],trVus=()=>an>=MAX&&!per&&!pers?TR.filter(t=>!sel||t.f.some(k=>sel.includes(k))):[];
 const evDe=Object.create(null);E.forEach((e,i)=>(evDe[e[2]]??=[]).push(i));
 // sans date : rang donné par prep.py (7e champ, une année approchée), sinon juste avant le décès
 for(const k in evDe){const a=evDe[k],d=a.find(x=>E[x][3]==='Décès'),r=new Map(a.map((x,i)=>[x,E[x][0]||E[x][6]||(d!==undefined?E[d][0]-.5:9999)]));a.sort((x,y)=>r.get(x)-r.get(y)||x-y)}
@@ -103,6 +105,7 @@ function dessine(){
   // points
   const pt=L.map(()=>({n:0,c:null,a:9999}));
   E.forEach(e=>{if((e[0]||(an>=MAX&&!per?1:9999))>an||per&&((e[0]||0)<per[0]||e[0]>per[1])||!visP(e[2]))return;const q=pt[e[4]];q.n++;q.a=Math.min(q.a,e[0]||9999);const c=col(P[e[2]]);if(!q.c||q.c===C.Commun||q.c===C.Hardy)q.c=c});
+  for(const t of trVus()){const q=pt[t.a];q.n=Math.max(q.n,1);q.c=C.Maman}
   // chemins
   const A=actifs(),fort=sel&&sel.length===1,fl=[],tetes=[];
   for(const k of A){const c=coul(k);
@@ -111,6 +114,7 @@ function dessine(){
       if(t===1&&sel&&q.lg>46){const m=courbe(g,.56);fl.push(`<path d="M-6-5L6 0L-6 5Z" fill="${c}" transform="translate(${m.x.toFixed(1)} ${m.y.toFixed(1)}) rotate(${m.r.toFixed(0)})"/>`)}
       if(t<1)tetes.push([q.x,q.y,c])}
     if(an<MAX){const s=chem[k].filter(z=>z.a<=an).pop();if(s&&!segs[k].some(g=>g.de<an&&g.an>an))tetes.push([X(L[s.l][2]),Y(L[s.l][3]),c,P[s.p].nom])}}
+  for(const t of trVus()){const g={a:t.de,b:t.a,k:1},m=courbe(g,.56);o.push(`<path d="${courbe(g,1).d}" fill="none" stroke="${C.Maman}" stroke-width="${sel?3:2.4}" stroke-opacity=".9" stroke-linecap="round" stroke-dasharray="1 7"/>`);if(m.lg>46)fl.push(`<path d="M-6-5L6 0L-6 5Z" fill="${C.Maman}" transform="translate(${m.x.toFixed(1)} ${m.y.toFixed(1)}) rotate(${m.r.toFixed(0)})"/>`)}
   o.push(...fl);
   const ord=L.map((l,i)=>i).sort((a,b)=>(b===lieu)-(a===lieu)||pt[b].n-pt[a].n);
   const lab=[],ech=Math.min(1.25,.75+V.k/14);
@@ -175,19 +179,19 @@ function cherche(){q0=$('q').value;const m=nu(q0.trim()).split(/\s+/).filter(Boo
 const RET='<button class="retour" data-retour>Retour à toutes les familles</button>';
 const affiche=h=>{$('pan').innerHTML=h;$('pan').scrollTop=0;redess()};
 function ouvreLig(a){sel=a;pers=lieu=null;
-  const pts=a.flatMap(k=>chem[k].map(s=>[L[s.l][2],L[s.l][3]]));
+  const suiv=TR.filter(t=>t.f.some(k=>a.includes(k))),pts=[...a.flatMap(k=>chem[k].map(s=>[L[s.l][2],L[s.l][3]])),...suiv.flatMap(t=>[t.de,t.a].map(i=>[L[i][2],L[i][3]]))];
   if(a.length>1){affiche(RET+`<h2>Côté ${a[0]<4?'du père':'de la mère'} de Camille</h2><p class="doux">Choisissez une famille pour lire ses étapes.</p>${a.map(lignee).join('')}`);return cadre(pts)}
   const k=a[0],ch=lig[k],pris=new Set(chem[k].map(s=>s.x));
-  affiche(RET+`<h2>${NOMS[k]}</h2><p class="doux">De génération en génération. En plus clair, ce qui arrive après le passage à la génération suivante.</p><ol style="--c:${coul(k)}">${ch.map(id=>`<li class="gen"><button class="lien" data-pers="${id}">${esc(P[id].nom)}</button><ul>${(evDe[id]||[]).map(x=>evL(x,pris.has(x)||!E[x][0]?'':'apres')).join('')||`<li class="doux">${P[id].ne?'Naissance : '+esc(P[id].ne)+'. ':''}Aucun lieu connu.</li>`}</ul>${doute(id)}</li>`).join('')}</ol>`);cadre(pts)}
+  affiche(RET+`<h2>${NOMS[k]}</h2><p class="doux">De génération en génération. En plus clair, ce qui arrive après le passage à la génération suivante.</p><ol style="--c:${coul(k)}">${ch.map(id=>`<li class="gen"><button class="lien" data-pers="${id}">${esc(P[id].nom)}</button><ul>${(evDe[id]||[]).map(x=>evL(x,pris.has(x)||!E[x][0]?'':'apres')).join('')||`<li class="doux">${P[id].ne?'Naissance : '+esc(P[id].ne)+'. ':''}Aucun lieu connu.</li>`}</ul>${doute(id)}</li>`).join('')}${suiv.map(t=>`<li class="gen"><b>${esc(t.qui)}</b><p class="doux">${esc(t.t)} <button class="lien" data-lieu="${t.a}">Voir ce lieu</button></p></li>`).join('')}</ol>`);cadre(pts)}
 const voir=n=>{const v=aVoir(n);return(v.recits.length?`<h3>Les histoires d’ici</h3><div class="ici">${v.recits.map(r=>`<a href="${r[0]}"><b>${esc(r[1])}</b><small>${esc(r[2])}</small></a>`).join('')}</div>`:'')+(v.vues.length?`<h3>${v.vues.length>1?v.vues.length+' images et documents':'Un document'}</h3><div class="vues">${v.vues.map(r=>`<a href="${r[0]}"><img src="${r[1]}" alt="" loading="lazy"><small>${esc(r[2])}</small></a>`).join('')}</div>`:'')};
 function ouvreLieu(i,z){lieu=i;const l=L[i],vus=new Set(),h=[];
   const ev=E.map((e,x)=>x).filter(x=>E[x][4]===i);
   for(const x of ev){if(vus.has(x))continue;const e=E[x],p=P[e[2]];let noms=[e[2]];
     const m=e[3]==='Mariage'&&e[5].match(/^Avec ([^.,]+)\.?$/);if(m){const y=ev.find(y=>y!==x&&E[y][1]===e[1]&&E[y][3]==='Mariage'&&P[E[y][2]].n===m[1]);if(y!==undefined){vus.add(y);noms.push(E[y][2])}}
     h.push([x,0,noms])}
-  const li=h,dir=li.filter(q=>q[2].some(n=>P[n].s)),har=li.filter(q=>!dir.includes(q)&&q[2].some(n=>P[n].b==='Hardy')),aut=li.filter(q=>!dir.includes(q)&&!har.includes(q));
+  const trI=TR.filter(t=>t.a===i||t.de===i),li=h,dir=li.filter(q=>q[2].some(n=>P[n].s)),har=li.filter(q=>!dir.includes(q)&&q[2].some(n=>P[n].b==='Hardy')),aut=li.filter(q=>!dir.includes(q)&&!har.includes(q));
   const lg=([x,,n])=>{const e=E[x],dbl=n.length>1;return`<li class="ev"><time>${esc(date(e))}</time><div>${verbe(e)} : ${n.map(id=>`<button data-pers="${id}" style="color:${col(P[id])}">${esc(P[id].nom)}</button>`).join(' et ')}${e[5]&&!dbl?`<small>${esc(suite(e))}</small>`:''}</div></li>`};
-  affiche((sel&&sel.length===1?`<button class="retour" data-lig="${sel[0]}">Retour aux ${NOMS[sel[0]]}</button>`:RET)+`<h2>${esc(l[0])}</h2><p class="doux">${esc(D.nd[l[1]]||l[1])}. ${ev.every(x=>E[x][7])?'Un souvenir de famille, sans document':`${li.length} événement${li.length>1?'s':''} connu${li.length>1?'s':''}`}.</p>${voir(l[0])}${dir.length?`<h3>Ancêtres directs</h3><ul>${dir.map(lg).join('')}</ul>`:''}${har.length?`<h3>Les Hardy</h3><ul>${har.map(lg).join('')}</ul>`:''}${aut.length?`<h3>Frères, sœurs et familles par alliance</h3><ul>${aut.map(lg).join('')}</ul>`:''}`);
+  affiche((sel&&sel.length===1?`<button class="retour" data-lig="${sel[0]}">Retour aux ${NOMS[sel[0]]}</button>`:RET)+`<h2>${esc(l[0])}</h2><p class="doux">${esc(D.nd[l[1]]||l[1])}. ${ev.every(x=>E[x][7])||trI.length&&!ev.length?'Un souvenir de famille, sans document':`${li.length} événement${li.length>1?'s':''} connu${li.length>1?'s':''}`}.</p>${trI.map(t=>`<p><b>${esc(t.qui)}.</b> ${esc(t.t)}</p>`).join('')}${voir(l[0])}${dir.length?`<h3>Ancêtres directs</h3><ul>${dir.map(lg).join('')}</ul>`:''}${har.length?`<h3>Les Hardy</h3><ul>${har.map(lg).join('')}</ul>`:''}${aut.length?`<h3>Frères, sœurs et familles par alliance</h3><ul>${aut.map(lg).join('')}</ul>`:''}`);
   if(z){der=null;va({k:Math.max(V.k,7),x:W/2-l[2]*Math.max(V.k,7),y:H/2-l[3]*Math.max(V.k,7)})}}
 function ouvrePers(id){pers=id;lieu=null;const p=P[id],ev=evDe[id]||[];affiche((sel&&sel.length===1?`<button class="retour" data-lig="${sel[0]}">Retour aux ${NOMS[sel[0]]}</button>`:RET)+`<h2>${esc(p.nom)}</h2><p>${esc([vie(p),p.m].filter(Boolean).join('. '))}</p><p class="doux">${esc(p.ro)}, branche ${esc(p.b)}. ${p.st==='Prouvé'?'Filiation prouvée. '+esc(cap(p.pq||'')):''}</p>${doute(id)}<p><a class="fiche" href="#personne-${p.k}">Voir sa page</a></p><h3>Lieux connus</h3><ul>${ev.map(x=>evL(x)).join('')||'<li class="doux">Aucun lieu connu.</li>'}</ul>`);if(ev.length)cadre(ev.map(x=>[L[E[x][4]][2],L[E[x][4]][3]]),3)}
 $('pan').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if('retour'in d){q0='';accueil();VUES['Toute la carte']()}else if(d.lig)ouvreLig([+d.lig]);else if(d.cote)ouvreLig(d.cote.split(',').map(Number));else if(d.lieu){pers=null;ouvreLieu(+d.lieu,true)}else if(d.pers)ouvrePers(d.pers)});

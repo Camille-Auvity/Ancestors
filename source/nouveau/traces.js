@@ -1,6 +1,8 @@
 // Leurs traces : signatures, tailles, métiers et voix du pays. Données fabriquées par outils/traces.py.
 import {P,esc,coul,annees} from './app.js';
 const ONG=[['signatures','Leurs signatures'],['tailles','Leurs tailles'],['metiers','Leurs métiers'],['voix','Les voix du pays']];
+// Onglets masqués à la demande de Camille (26/12/2026) : le code reste, il suffit de vider cette liste pour les remontrer
+const MASQUES=['tailles','voix'],VISIBLES=ONG.filter(([i])=>!MASQUES.includes(i));
 const metre=c=>`${Math.floor(c/100)} m ${String(c%100).padStart(2,'0')}`;
 // Du premier au dernier : qui a laissé la première signature de sa lignée
 const PREMIER=[['Desjardins','1762','Jean-Baptiste, puis chaque génération après lui.'],['Lepreux','1830','Michel, charretier.'],['Velay','1864','Antoine Roch, mécanicien au chemin de fer.'],['Volle','1875','André, cultivateur.'],['Floquet','1890','Pierre. Son père ne signait pas en 1868.'],['Beaujard','1899','Jacques. Son père ne signait pas en 1876.'],['Auvity','1920','Victor. Ses deux parents déclarent encore ne pas savoir signer.'],['Rapinat','après 1878','Jean ne signe pas à son mariage.']];
@@ -48,8 +50,8 @@ const voix=T=>`<div class="t-avis"><b>Aucune de ces voix n’est celle de la fam
  <p class="aide-fig">Source : gallica.bnf.fr, Bibliothèque nationale de France, fonds Ferdinand Brunot, Archives de la parole. Nous n’avons pas encore écouté ces disques : les titres et les noms viennent des notices.</p>`;
 const F={signatures,tailles,metiers,voix};
 export function pose(r,x,D){
- const T=D.TRACES,k=F[x]?x:'signatures';
- r.innerHTML=`<div class="page traces"><h1>Leurs traces</h1><nav class="t-ong" aria-label="Traces">${ONG.map(([i,n])=>`<a href="#traces-${i}"${i===k?' aria-current="page"':''}>${n}</a>`).join('')}</nav>${F[k](T,D)}</div>`;
+ const T=D.TRACES,k=VISIBLES.some(([i])=>i===x)?x:'signatures';
+ r.innerHTML=`<div class="page traces"><h1>Leurs traces</h1><nav class="t-ong" aria-label="Traces">${VISIBLES.map(([i,n])=>`<a href="#traces-${i}"${i===k?' aria-current="page"':''}>${n}</a>`).join('')}</nav>${F[k](T,D)}</div>`;
  r.querySelector('.t-fams')?.addEventListener('click',e=>{const b=e.target.closest('[data-fa]');if(!b)return;choisi=b.dataset.fa;const y=scrollY;pose(r,x,D);scrollTo(0,y)});
  const og=r.querySelector('.t-ong'),on=og.querySelector('[aria-current]');if(on)og.scrollLeft=on.offsetLeft-og.offsetLeft-20;
  if(k==='metiers')r.querySelectorAll('.t-gen').forEach(g=>g.scrollLeft=g.scrollWidth);

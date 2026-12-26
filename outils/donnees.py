@@ -452,6 +452,9 @@ for e in E:e[4]=new[e[4]]
 CD=dict(D,P=CP,E=E,L=[D['L'][o] for o in sorted(use)],lig=[[x for x in l if x in CP] for l in D['lig']],liens={k:v for k,v in D['liens'].items() if k in CP})
 CD['liens']={k:[[TYP(re.sub(r'\bCam confirme','La famille confirme',SANS(str(y)))) for y in x] for x in v] for k,v in CD['liens'].items()}
 nd={str(l[1]) for l in CD['L']};CD['nd']={k:v for k,v in D['nd'].items() if k in nd};CD['pays']=[[n,alleger(d,2.2)] for n,d in D['pays']]
+# Trajet de personnes vivantes, demandé par Camille le 26/12/2026 : prénoms et lien de parenté seulement, jamais de date, ni la naissance de Sylvie
+CD['L']=[*CD['L'],['Cernusco sul Naviglio','Italie, près de Milan',1193.6,688.54,'']]
+CD['trajets']=[dict(de=next(i for i,l in enumerate(CD['L']) if l[0]=='Portes-lès-Valence'),a=len(CD['L'])-1,f=[4,5,6,7],qui='Claude et Monique, les grands-parents maternels de Camille',t='Ils sont partis de Portes-lès-Valence, dans la Drôme, pour Cernusco sul Naviglio, près de Milan. Souvenir de famille.')]
 ec('carte.json',CD)
 nb={x:sum(1 for k,o in S.items() if o['st']==x) for x in ST.values()}
 ec('arbre.json',dict(p=list(S.values()),q=Q,nb=nb));ec('histoires.json',hi);ec('photos.json',ph);ec('documents.json',DOCS)
@@ -473,6 +476,7 @@ def verifier():
                     mal.append((k,f,x,c))
     for x in INTERDITS:
         for f,s in t.items():
+            if x=='Cernusco' and f=='carte.json':s=s.replace(json.dumps(CD['L'][-1][0],ensure_ascii=False),'',1).replace(CD['trajets'][0]['t'],'',1)      # le trajet voulu par Camille, et rien d'autre
             for m in re.finditer(re.escape(x),s):
                 # un fait daté d'avant 1915, écrit juste avant dans le même enregistrement, ne peut pas concerner un vivant
                 av=s[max(0,m.start()-60):m.start()].rsplit('{',1)[-1]

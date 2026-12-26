@@ -1,5 +1,5 @@
 // Site « Les murmures du passé » : routes, pages et recherche. Données fabriquées par outils/donnees.py.
-import {eventail,arbreProche,arbreVivant,brancheVolet,flou} from './arbre.js';
+import {eventail,arbreVivant,brancheVolet,flou} from './arbre.js';
 import {arbreEntier} from './entier.js';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';').replace(/ (?=[:;?!»])|(?<=«) /g,'\u00a0');
@@ -79,7 +79,7 @@ const descente=n=>{const o=[];if(n==='Hardy'){const y=SOSA[15],m=SOSA[7];o.push(
 const V={};
 const metre=c=>`${Math.floor(c/100)} m ${String(c%100).padStart(2,'0')}`;
 // Ce que l'on sait du corps et de la main : signature et signalement militaire
-const deLui=id=>{const s=TRACES.sg.find(x=>x.k===id),t=TRACES.tl.find(x=>x.k===id);return(s?`<figure class="t-main"><a href="#${s.ac?'acte-'+s.ac:'actes-'+s.fe}"${s.ac?'':` data-photo="${s.fe}"`}><img src="images/signatures/${s.im}" alt="Sa signature : ${esc(s.e)}" width="${s.w}" height="${s.h}" loading="lazy"></a><figcaption>Sa signature en ${s.a}</figcaption></figure>`:'')+(t?`<p class="t-corps">Il mesurait <a href="#traces-tailles">${metre(t.cm)}</a>${t.ch?`. Cheveux ${esc(t.ch)}, yeux ${esc(t.yx)}`:''}, d’après ${t.ch?'sa fiche militaire':'le registre du tirage au sort'}.</p>`:'')};
+const deLui=id=>{const s=TRACES.sg.find(x=>x.k===id),t=TRACES.tl.find(x=>x.k===id);return(s?`<figure class="t-main"><a href="#${s.ac?'acte-'+s.ac:'actes-'+s.fe}"${s.ac?'':` data-photo="${s.fe}"`}><img src="images/signatures/${s.im}" alt="Sa signature : ${esc(s.e)}" width="${s.w}" height="${s.h}" loading="lazy"></a><figcaption>Sa signature en ${s.a}</figcaption></figure>`:'')+(t?`<p class="t-corps">Il mesurait ${metre(t.cm)}${t.ch?`. Cheveux ${esc(t.ch)}, yeux ${esc(t.yx)}`:''}, d’après ${t.ch?'sa fiche militaire':'le registre du tirage au sort'}.</p>`:'')};
 V['']=()=>arbreVivant('');
 export const accueilVolet=()=>{const nb=A.p.length;return`<div class="v-accueil"><p class="v-mode">Touchez un nom : sa vie s’ouvre sous l’arbre. Pincez ou faites rouler la molette pour vous approcher.</p>
  <button class="champ" data-cherche>${ico('loupe')}Un prénom, un nom, un village</button>
@@ -103,7 +103,7 @@ export const fiche=id=>{const p=P[id],n=nomLu(id),ch=[];for(let s=p.so;s>=1;s>>=
  <h2>${esc(p.n)}</h2><p class="v-qui">${esc([annees(p),p.m].filter(Boolean).join('. '))}</p>
  ${ch.length>1?`<nav class="v-voie" aria-label="De ${esc(p.c)} à Camille"><p>${esc(p.r)}</p>${ch.map((i,k)=>k?`<a href="#arbre-tout-${i}">${esc(P[i].c)}</a>`:`<b>${esc(P[i].c)}</b>`).join(ico('droite'))}</nav>`:''}
  ${p.v?'':`<details class="v-preuve ${p.st}"><summary>${ico(p.st)}${STATUT[p.st]}</summary><p>${esc((p.pq||'')+passe(p))}</p></details>`}
- <div class="boutons"><a class="b plein" href="#personne-${id}">Toute sa page</a><a class="b" href="#arbre-${id}">Ses proches</a>${lieuxDe([id]).length?`<a class="b" href="#carte-${id}">Sur la carte</a>`:''}</div></div>
+ <div class="boutons"><a class="b plein" href="#personne-${id}">Toute sa page</a>${lieuxDe([id]).length?`<a class="b" href="#carte-${id}">Sur la carte</a>`:''}</div></div>
  <div class="v-onglets" role="tablist">${ong.map(([k,t],i)=>`<button role="tab" data-onglet="${k}" aria-selected="${!i}">${t}</button>`).join('')}</div>
  ${ong.map(([k,t,h],i)=>`<div data-pan="${k}"${i?' hidden':''}><h3 class="v-pt">${t}</h3>${h}</div>`).join('')}</article>`};
 const imgT=o=>o.k==='a'||o.k==='d'?`images/mur/${o.k}-${o.id}.jpg`:o.k==='f'?`images/feuilles/${o.id}-m.jpg`:`images/photos/${o.id}-m.jpg`;
@@ -138,7 +138,7 @@ V.famille=n=>{if(AL[n])return V.alliee(AL[n]);if(!FAM[n])return;const al=ALLIEES
 V.personne=id=>{const p=P[id];if(!p)return;const ac=(p.ac||[]).filter(a=>acte[a]),sien=ac.find(a=>acte[a].p[0]===id),fr=fratrie(id),en=enfants(id),ep=(p.u||[]),ds=DOCS.filter(d=>d.p.includes(id)),ph=(p.ph||[]).filter(i=>!doc[photo[i].do]);
  const fl=FEUILLES.filter(f=>f.p.includes(id)),q=A.q.filter(x=>x.k===id),par=[p.pe,p.me].filter(Boolean),bloc=(t,h)=>h?`<h3>${t}</h3><div class="puces">${h}</div>`:'';
  const stt=p.v?'':`<section class="preuve ${p.st}">${ico(p.st)}<b>${STATUT[p.st]}</b><p>${esc((p.pq||'')+passe(p))}${sien?` <a href="#acte-${sien}">Lire l’acte</a>`:''}</p></section>`;
- return{t:p.n,h:`<div class="bandeau" style="${coul(p)}"><div class="page"><div><h1>${esc(p.n)}</h1><p>${esc(p.r)}.${p.m?` ${esc(p.m)}.`:''}</p><div class="boutons"><a class="b plein" href="${p.so?`#arbre-tout-${id}`:`#arbre-${id}`}">${ico('arbre')}Voir dans l’arbre</a>${p.so?`<a class="b" href="#arbre-${id}">Ses proches</a>`:''}${lieuxDe([id]).length?`<a class="b" href="#carte-${id}">${ico('carte')}Voir sur la carte</a>`:''}${ALLIEES.filter(a=>a.qui===id).map(a=>`<a class="b" href="#famille-${a.id}">La famille ${esc(a.n)}</a>`).join('')}</div></div>${sien?`<div><a href="#acte-${sien}"><img class="encre" src="images/noms/${sien}.jpg" alt="Son nom écrit dans l’acte"></a><small>Son nom dans l’acte de ${acte[sien].annee}</small></div>`:''}</div></div>
+ return{t:p.n,h:`<div class="bandeau" style="${coul(p)}"><div class="page"><div><h1>${esc(p.n)}</h1><p>${esc(p.r)}.${p.m?` ${esc(p.m)}.`:''}</p><div class="boutons">${p.so||p.ha?`<a class="b plein" href="#arbre-${p.so?'tout':'entier'}-${id}">${ico('arbre')}Voir dans l’arbre</a>`:''}${lieuxDe([id]).length?`<a class="b" href="#carte-${id}">${ico('carte')}Voir sur la carte</a>`:''}${ALLIEES.filter(a=>a.qui===id).map(a=>`<a class="b" href="#famille-${a.id}">La famille ${esc(a.n)}</a>`).join('')}</div></div>${sien?`<div><a href="#acte-${sien}"><img class="encre" src="images/noms/${sien}.jpg" alt="Son nom écrit dans l’acte"></a><small>Son nom dans l’acte de ${acte[sien].annee}</small></div>`:''}</div></div>
  <div class="page"><div class="deux"><section>${p.v?`<p class="intro">Les personnes vivantes n’apparaissent que par leur prénom et leur lien avec Camille.</p>`:`<h2 style="margin-top:0">Sa vie</h2>${p.re?`<div class="recit-vie">${p.re.map(t=>`<p>${esc(t)}</p>`).join('')}</div><h3 class="frise-t">Date par date</h3>`:''}<ol class="vie-ligne">${(p.e||[]).map(e=>`<li${e.x?' class="autour"':''}><time>${esc(e.a||'Date inconnue')}${e.g?`<small>${esc(e.g)}</small>`:''}</time><div><b>${esc(e.q)}</b>${e.l?`, ${esc(e.l)}`:''}${e.d?`<p>${esc(e.d)}</p>`:''}</div></li>`).join('')||'<li><time>?</time><div>On ne connaît ni ses dates ni ses villages. Son nom vient d’un acte de ses enfants.</div></li>'}</ol>${p.no?`<p>${esc(p.no)}</p>`:''}${deLui(id)}`}
  <div class="proches">${bloc('Ses parents',par.map(i=>puce(i)).join(''))}${bloc(p.s==='F'?'Son mari':'Sa femme',ep.map(u=>u.k?puce(u.k,[u.t,u.l].filter(Boolean).join(', ')||annees(P[u.k])):`<span class="puce">${esc(u.n||'Nom inconnu')} <small>${esc([u.t,u.l].filter(Boolean).join(', '))}</small></span>`).join('')).replace('Son mari',ep.length>1?'Ses mariages':'Son mari').replace('Sa femme',ep.length>1?'Ses mariages':'Sa femme')}${bloc('Ses enfants',en.map(i=>puce(i)).join(''))}${bloc('Ses frères et sœurs',fr.map(i=>puce(i)).join(''))}</div></section>
  <aside>${stt}${q.map(x=>`<p><a href="#preuves">${esc(x.t)}</a></p>`).join('')}<div style="margin-top:22px">${miniCarte(lieuxDe([id]))}</div></aside></div>
@@ -149,7 +149,7 @@ V.personne=id=>{const p=P[id];if(!p)return;const ac=(p.ac||[]).filter(a=>acte[a]
  ${ac.length?`<h2>Les actes où l’on parle ${p.s==='F'?'d’elle':'de lui'}</h2><div class="vig noms res">${ac.map(carteActe).join('')}</div>`:''}
  ${lesFeuilles(fl,ac.length?'Les autres papiers':`Les papiers où l’on parle ${p.s==='F'?'d’elle':'de lui'}`)}</div>`}};
 
-V.arbre=id=>/^entier/.test(id)?Object.assign(arbreEntier(),{x0:id,volet:brancheVolet}):/^(tout|fait-|en-\d)/.test(id)?arbreVivant(id==='tout'?'':id):arbreProche(P[id]?id:'cam');
+V.arbre=id=>/^entier/.test(id)?Object.assign(arbreEntier(),{x0:id,volet:brancheVolet}):P[id]&&!P[id].so?V.personne(id):arbreVivant(P[id]?'tout-'+id:id.startsWith('tout-')?id:'');
 
 // Thèmes des histoires ; une histoire peut en avoir deux
 const THEMES=[['Guerres',/^(six-freres|soldat-|antoine-sh|ville-sur|michel-|henri-hardy|georges-|thiaumont|avignon|auguste-|trente-trois|jamais)/],['Maisons',/^(maison|chereix|quarante)/],['Métiers',/^(macons|pierre-cond|soie|du-vin|rue-chaptal|maisons-lepreux)/],['Mariages et familles',/^(sous-le-nom|doubles|quatre-|cousins|cent-cinq|rue-chaptal|chereix|quarante)/]];

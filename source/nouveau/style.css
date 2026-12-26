@@ -354,12 +354,10 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
 .tout.tire{cursor:grabbing}.vivant .zoom{top:16px;right:16px;gap:6px;justify-items:center}
 .vivant .zoom button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;padding:0;font-size:23px}.vivant .zoom button:hover{background:var(--papier)}.vivant .zoom .ico{width:20px;height:20px}
 .zoom output{font-size:15px;font-variant-numeric:tabular-nums;background:#fff;border-radius:4px;padding:1px 5px;min-width:52px;text-align:center}
-.v-barre{grid-area:4/1/5/3;border-top:1px solid var(--trait);display:flex;align-items:center;gap:6px 22px;padding:8px 16px 8px 30px;background:#fff}.v-barre .v-chips{flex:1}
 .v-chips{display:flex;gap:7px;overflow-x:auto;padding:3px;scrollbar-width:thin}
 .chip{flex:none;display:inline-flex;gap:7px;align-items:baseline;min-height:42px;padding:9px 15px;border:1px solid #9b938c;border-radius:21px;text-decoration:none;font-size:17px;line-height:1.25;background:#fff}.chip:hover{background:var(--papier)}.chip b{font-weight:500;color:var(--doux)}
 .chip.actif{background:var(--parent);border-color:var(--parent)}.chip.actif b{color:inherit}
 @media(min-width:861px){.v-chips{flex-wrap:wrap}.v-chips .chip{min-height:36px;padding:6px 13px;font-size:16px}}
-.v-an{flex:none;display:flex;align-items:center;gap:12px;white-space:nowrap;font-size:17px}.v-an output{font:700 24px/1 var(--titre);font-variant-numeric:lining-nums tabular-nums}.v-an input{width:clamp(130px,13vw,230px);height:42px;accent-color:var(--encre)}.v-an.actif input{accent-color:#e08a00}
 /* cellules */
 .vivant .eventail a path{transition:fill .35s,opacity .35s}
 .vivant .eventail text.an{fill:#574d46}
@@ -414,9 +412,9 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
 @media(max-width:860px){
  .vivant{display:block;height:auto}.v-titre{padding:16px 18px 12px}.v-titre h1{font-size:clamp(33px,9.6vw,46px)}.v-titre .sous{font-size:19px;margin-bottom:8px}.v-titre .compte{font-size:17px}.compte b{font-size:21px}
  .vivant .tout{height:min(104vw,58dvh);border:0;border-top:1px solid var(--trait);touch-action:pan-y}.vivant .tout.libre{touch-action:none}
- .v-barre{display:block;padding:8px 0}.v-chips{padding:3px 18px;scrollbar-width:none}.v-an{margin:0;padding:4px 18px 0}.vivant[data-mode=fiche] .v-an{display:none}.v-an input{flex:1;width:auto}
+ .v-chips{padding:3px 18px;scrollbar-width:none}
  .v-cote,.volet{padding:4px 18px 30px;overflow:visible}.volet{border:0}.v-encre{margin:2px -18px 14px}.v-encre small{padding:5px 18px 7px}
- .vivant[data-mode=fiche] .tout,.vivant[data-mode=fait] .tout,.vivant[data-mode=an] .tout{position:sticky;top:var(--haut);z-index:5;height:44dvh;box-shadow:0 1px 0 var(--trait)}.vivant[data-mode=fiche] .v-barre{display:none}
+ .vivant[data-mode=fiche] .tout{position:sticky;top:var(--haut);z-index:5;height:44dvh;box-shadow:0 1px 0 var(--trait)}
  .vivant[data-mode]:not([data-mode=""]) .volet{padding-top:4px;min-height:60dvh}
  .vivant .zoom{top:10px;right:10px}.vivant .zoom button{width:42px;height:42px}.zoom output,.vivant .zoom [data-plein]{display:none}
  .m-mur{--ht:120px;gap:16px 10px}.m-liste a{grid-template-columns:50px minmax(0,1fr)}.m-liste span,.m-liste em{grid-column:2}.m-liste em:empty{display:none}
@@ -448,8 +446,7 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
 .v-haut{display:flex;justify-content:space-between;align-items:center}.v-grand{display:none}.v-pt{display:none}
 .vues{flex-wrap:nowrap}.vues a{white-space:nowrap}.v-titre .vues{margin-top:16px}.v-titre .vues a{padding:0 11px;font-size:16.5px;min-height:42px}
 @media(min-width:861px){
- .vivant[data-mode=fiche] .volet{height:min(48dvh,430px)}.vivant[data-mode=fiche].haute .volet{height:76dvh}.vivant[data-mode=fiche] .v-barre{display:none}
- .vivant[data-mode=fait] .volet,.vivant[data-mode=an] .volet{height:min(34dvh,300px)}
+ .vivant[data-mode=fiche] .volet{height:min(48dvh,430px)}.vivant[data-mode=fiche].haute .volet{height:76dvh}
  .v-grand{display:inline-flex;align-items:center;gap:7px;min-height:44px;border:0;background:none;color:var(--doux);padding:0 4px}.v-grand:hover{color:var(--encre);text-decoration:underline}.v-grand .ico{width:18px;height:18px}
  .v-fiche{height:100%;display:grid;grid-template:auto minmax(0,1fr)/minmax(290px,340px) minmax(0,1fr)}
  .v-id{grid-area:1/1/3/2;overflow-y:auto;padding:6px 24px 20px 30px;border-right:1px solid var(--trait);border-top:7px solid var(--c)}
