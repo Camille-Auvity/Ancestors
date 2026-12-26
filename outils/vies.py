@@ -648,6 +648,692 @@ Louise naît et meurt à Boischevron, un hameau de Nouzerines. Son mari Marien p
 Barthélemy se marie le 28 janvier 1772, le même jour que son frère Jean. Les deux frères épousent deux sœurs, Marie et Jeanne Bourdon.
 @lemazurier
 Léonard est mineur et orphelin quand il se marie, en 1782. Son beau-père, Silvain Parisé, répond de lui. Il est maçon à Puymaury.
+@rosalie
+Rosalie naît à Avignon. Son père est ouvrier serrurier, sa mère est couturière. À 20 ans, elle épouse Antoine Roch Velay à Vedène. Ils sont cousins germains : leurs mères, Suzanne et Élisabeth Saumade, sont sœurs.
+Ils ont trois fils connus, Marius Claude, Jules et Paul Auguste. À Orange, la famille habite rue des Jardins en 1872, puis rue Grande-Fusterie en 1886. Rosalie est encore en vie en novembre 1896, au mariage d'un de ses fils.
+@beydon
+À la naissance d'Élisa, c'est son propre père qui signe l'acte : il est maire de Mézilhac. À 25 ans, elle épouse André Volle dans le même village. L'acte la dit ménagère, ce qui veut dire qu'elle tient la maison.
+En 1911, le couple est toujours à Mézilhac. André a 63 ans et tient encore le cabaret.
+@leblanc
+Marie Adolphine a 2 ans quand ses parents se marient et la reconnaissent. Elle aussi devient mère avant son mariage : Armand naît en 1868 et Marie Zéa en 1870. Elle épouse Théophile Desjardins en 1871, à 23 ans. Laure Marie et Georges naissent ensuite.
+Elle est journalière : elle loue ses bras à la journée. Elle naît à Hordain, dans le Nord, et meurt à Celles-sur-Aisne, à 60 ans.
+@esaumade
+Élisabeth est la fille d'un serrurier d'Orange. Elle est couturière. À 19 ans, elle épouse Esprit Velay. Leur fils Antoine Roch naît en 1827.
+En 1856, ils habitent rue du Pont-Neuf : le père et le fils travaillent tous les deux au chemin de fer. En 1861, elle est veuve et coud toujours, dans la même rue. En 1876, elle vit chez son fils.
+Sa sœur Suzanne est la mère de Rosalie Buisson, la femme de ce fils. Son fils a donc épousé sa cousine germaine.
+@mpinet
+Marie naît et se marie à Agnielles, un petit village des Hautes-Alpes. Elle épouse Pierre Michel Pourchy en janvier 1832, à 23 ans. Ses frères Jacques et Joseph, qui est berger, sont témoins.
+Les recensements la suivent de 1836 à 1866, au même endroit. En 1846, elle élève quatre enfants. En 1856, elle est veuve. En 1866, elle vit près de son fils Pierre, veuf lui aussi à 28 ans. En 1872, elle n'est plus sur la liste.
+@sanial
+Victoire naît à Mézilhac. Son père est tisserand et maçon. Elle épouse André Volle en 1836, à environ 22 ans. En 1851, André est cabaretier, et la famille vit au village avec ses enfants.
+Son nom est parfois écrit « Sagniol ». Elle est morte avant juin 1893.
+@vallete
+Marie Hortense a environ 40 ans à la naissance de sa fille Élisa, en 1847. Son mari, Jean Pierre Beydon, est alors maire de Mézilhac. Elle meurt avant le mariage d'Élisa, en 1873.
+On ne connaît ni ses parents, ni l'acte de son mariage. Il a été cherché dans une vingtaine de communes, sans succès.
+@jchamb
+Jeanne et son mari, Jean Pierre Aimé, sont voisins : leurs deux familles habitent le même hameau, Magnanoux, à Saint-Genest-Lachamp. Ils se marient en 1841. Elle a 20 ans.
+En 1846, ils vivent à Magnanoux avec les parents de Jean Pierre et trois domestiques. En 1861, ils sont à Combe de Mars avec quatre enfants. Elle est encore en vie en 1877, au mariage de son fils Henri.
+@jmonteil
+Jacques est cultivateur à Marcols, en Ardèche. En 1856, il épouse Henriette Chaussabel à Mézilhac. Leur fille Julie naît l'année suivante.
+Il est présent au mariage de Julie en 1877. Il est encore là en 1898, à 69 ans, pour celui de sa petite-fille.
+@vchaurs
+Elle porte deux prénoms : Henriette à son mariage, en 1856, et Victoire à celui de sa fille, en 1877. Elle naît à Mézilhac et vit ensuite à Marcols avec Jacques Monteil. L'acte de 1877 déforme aussi son nom, écrit « Chaursabel ».
+@zoe
+Zoé s'appelle Lepreux, et elle épouse un Lepreux, Firmin, en 1852. L'acte ne parle d'aucun lien de parenté. Son père est maçon.
+Elle est journalière à Lucy-le-Bocage, dans l'Aisne. On la suit rue de Marigny pendant vingt ans. En 1901, elle y vit avec son fils Léon. En 1906, elle est seule. En 1911, à environ 78 ans, elle est toujours dans la même rue.
+@ffdugue
+Félicité Françoise est mariée à Victor Lhermitte. Leur fils Émile naît en 1838. Elle a 65 ans quand son mari meurt, en 1877.
+Elle est très probablement née au hameau de Remonvoisin, à Neuilly-Saint-Front, en 1812 : les prénoms et l'âge sont les bons. Mais aucun acte ne relie directement cette naissance à elle. Son mariage n'a pas été retrouvé.
+@alefevre
+Anastasie a 32 ans quand elle épouse Pierre Théodore Prévost, un veuf, en 1836. En 1841, le couple vit à Nanteuil. Leur fille Angélique naît en 1843.
+Elle meurt en 1862 à Clermont, dans l'Oise, loin de chez elle. Aucun acte ne dit pourquoi elle s'y trouvait.
+@jb1813
+Jean-Baptiste se marie le jour de ses 28 ans, le 24 novembre 1841. Il épouse Félicité Caplier à Iwuy, le village voisin. Leurs quatre parents sont présents.
+Il est jardinier et aussi cabaretier, à Hordain. Sa femme tient le cabaret avec lui : les actes de naissance de leurs fils le disent en 1848 et en 1858. Il meurt dans son village natal, à 76 ans.
+@caplier
+Félicité est fileuse, comme sa mère. Son père est tisserand à Iwuy. À 22 ans, elle épouse Jean-Baptiste Desjardins et le suit à Hordain.
+En 1858, l'acte de naissance de son fils Alfred la dit cabaretière. Elle est encore en vie en 1871, au mariage de son fils Théophile.
+@vleblanc
+Victor est journalier à Hordain : il se loue à la journée. En décembre 1849, il épouse Lucie Simon. Ils ont déjà une fille de 2 ans, Marie Adolphine, et la reconnaissent ce jour-là.
+Lucie meurt en 1860. Victor est encore en vie en 1871, quand Marie Adolphine se marie.
+@simon
+Lucie est fileuse à Hordain, comme sa mère. Elle devient mère à 22 ans et se marie deux ans plus tard, en décembre 1849, quatre mois après la mort de son père.
+Elle meurt en 1860, à 35 ans. Sa fille Marie Adolphine en a 12.
+@mlthib
+Marie Louise Franceline est festonneuse : elle brode les bords des tissus. Elle naît à Ham, dans la Somme, d'un père tisseur de coton.
+Sa première fille, Marie Louise, naît à Ham en 1843. Elle épouse Pierre Telle à Saint-Quentin en septembre 1846, et le couple reconnaît l'enfant. Philomène, l'ancêtre de Camille, naît la même année. D'autres enfants suivent jusqu'en 1851. On ne sait pas quand elle meurt.
+@gazet
+Anne Marguerite naît à Orange. Le dernier jour de 1797, elle épouse Antoine Vellein. Elle a 18 ans, il en a 17. Leur fils Esprit naît en 1801. La date de sa mort n'est pas connue.
+@rouvier
+Jeanne se marie à 16 ans, en décembre 1792, avec Jean Saumade, un serrurier venu de Claret, dans l'Hérault. Leurs filles Élisabeth et Suzanne sont toutes les deux des ancêtres de Camille.
+Son mari meurt en 1832. Elle meurt à son tour en 1836, rue Justerie, à Orange, à 60 ans. L'acte en compte 61.
+@lbuisson
+Louis est tonnelier : il fabrique des tonneaux. On ne le connaît que par l'annonce du mariage de son fils Claude, à Avignon, en décembre 1841. Il était déjà mort. Claude est né à Mâcon.
+@ccharcasset
+En décembre 1841, quand son fils Claude se marie à Avignon, Claudine vit à Saint-Clément-lès-Mâcon. Elle est veuve de Louis Buisson, un tonnelier. C'est tout ce qu'on sait d'elle, et son nom est difficile à lire : Charcasset ou Charcosset.
+@jopourchy
+Joseph est cultivateur à Agnielles, dans les Hautes-Alpes. En 1836, il a 56 ans. Trois générations vivent sous son toit, dans une maison juste sous l'église. Il était présent au mariage de son fils Pierre Michel, en 1832.
+@faubepin
+Françoise est la femme de Joseph Pourchy et la mère de Pierre Michel, né en 1805. Elle meurt avant le mariage de ce fils, en janvier 1832. Son nom est aussi écrit « Aubeypin ». On ne sait rien de plus.
+@japinet
+Jacques meurt à Agnielles en mai 1820. Sa fille Marie a 11 ans. C'est l'acte de mariage de Marie, en 1832, qui donne cette date.
+@mbonnet
+Marguerite est veuve à partir de 1820. En janvier 1832, elle assiste au mariage de sa fille Marie avec Pierre Michel Pourchy, à Agnielles. Elle a aussi deux fils, Jacques et Joseph, témoins ce jour-là.
+@mrobert
+Marie est la grand-mère d'Angélique Uzest. En 1851, à 60 ans selon le recensement, elle vit au hameau des Amieux, à Vitrolles, avec son mari Simon. Trois générations habitent la même maison. Simon meurt l'année suivante. En 1861, elle est encore là, à 80 ans selon le nouveau recensement. Les deux âges ne vont pas ensemble : on ne connaît donc pas bien son année de naissance.
+@jpgrimaud
+Jean Pierre se marie à La Faurie, dans les Hautes-Alpes, le 29 janvier 1805, avec Marie Madeleine Roux. Leur fille Louise naît en décembre 1808. C'est très probablement la mère d'Angélique Uzest.
+@mmroux
+Marie Madeleine épouse Jean Pierre Grimaud à La Faurie, en janvier 1805. Leur fille Louise naît en 1808. On ne connaît d'elle que ces deux actes.
+@armandon
+Rose se marie en octobre 1810, à environ 36 ans, avec Jean Sanial, un tisserand de Mézilhac. Son père est cultivateur, et sa mère est déjà morte. Leur fille Victoire naît vers 1814.
+@jpbeydon0
+Jean Pierre porte le même nom que sa femme, Suzanne Beydon. Étaient-ils parents ? Aucun acte lu ne le dit. En janvier 1805, il signe l'acte de naissance de son fils, qui s'appelle aussi Jean Pierre et qui deviendra maire de Mézilhac.
+@subeydon
+Suzanne naît Beydon et épouse un Beydon. Un lien de parenté est possible, mais il n'est pas trouvé. On la connaît par la naissance de son fils Jean Pierre, en 1805, et par l'acte de décès de ce fils, en 1887.
+@jpaime0
+Jean Pierre est cultivateur. Il vit au Champ, à Saint-Pierreville, quand il épouse Jeanne Berthiaud à Gluiras, en 1807. En 1841, il habite Magnanoux, un hameau de Saint-Genest-Lachamp. Il y est encore en 1846, avec son fils, sa belle-fille et trois domestiques.
+@jberthiaud
+Jeanne vit à La Croix, à Gluiras, chez ses parents cultivateurs. Elle a environ 26 ans quand elle épouse Jean Pierre Aimé, en 1807. Son père est déjà mort. Elle assiste au mariage de son fils en 1841.
+@jpchamb
+Jean Pierre vient d'Accons, un village d'Ardèche. En janvier 1805, il épouse Suzanne Collange à Saint-Genest-Lachamp. Le couple a fait un contrat au Cheylard. Il est cultivateur, et il est là au mariage de sa fille Jeanne, en 1841.
+@scollange
+Suzanne naît à Saint-Genest-Lachamp, dans une famille de cultivateurs. Elle se marie en janvier 1805, à environ 26 ans. Trente-six ans plus tard, elle assiste au mariage de sa fille Jeanne.
+@jmonteil0
+Jacques est cultivateur à Marcols, en Ardèche. Son père y est propriétaire. Il se marie en 1823, à environ 24 ans, avec Marianne Souteyrand, qui a le même âge. En 1856, au mariage de leur fils, le couple habite Mézilhac.
+@msouteyrand
+Marianne est la fille d'un propriétaire de Marcols. Elle épouse Jacques Monteil en février 1823. En 1856, elle est présente au mariage de son fils, qui s'appelle Jacques, comme son père.
+@pchauss
+Pierre est connu par un seul acte : le mariage de sa fille Henriette, à Mézilhac, en 1856. Il était déjà mort.
+@ffratier
+Françoise est veuve quand sa fille Henriette se marie, à Mézilhac, en 1856. Elle est présente, et l'acte la dit ménagère. On ne sait rien de plus.
+@fallet
+Marie Madeleine est la mère de Firmin Lepreux, né en 1830. Elle a au moins trois autres enfants : Éléonore, Victoire et François Victor. Son mari, Michel, meurt en 1849. Elle est encore en vie en décembre 1852, au mariage de Firmin. Son propre mariage n'est pas retrouvé.
+@protais
+Joseph Protais est maçon. Il est présent en 1852 au mariage de sa fille Zoé, qui épouse un autre Lepreux. En 1856, à environ 50 ans, il est encore cité à la naissance de son petit-fils Joseph.
+@leclert
+Apolline est la mère de Zoé Lepreux. Elle a environ 50 ans quand sa fille se marie, en décembre 1852. Son prénom est presque effacé sur l'acte : c'est peut-être Hélène.
+@maldebert
+Marguerite se marie un soir de réveillon, le 31 décembre 1827, à Saint-Laurent-d'Olt, dans l'Aveyron. Elle épouse Louis Crouzet, un fils de maçon. Son père, propriétaire cultivateur, est mort depuis douze ans. Leur fils Louis naît en 1831.
+@mlacas
+Marie naît à Saint-Laurent-d'Olt. À 21 ans, elle y épouse Antoine Kanglès, un menuisier venu de Rodez. Leur fille Marie naît en 1838. Elle est encore en vie en 1857, quand cette fille se marie à son tour.
+@frlher
+François est manouvrier : il travaille de ses mains, à la journée. Il a 41 ans en juin 1807, à la naissance de son fils Victor. Il ne sait pas signer. C'est le seul acte où on le trouve.
+@mjgirault
+Marie Jeanne a 41 ans quand naît son fils Victor Lhermitte, en juin 1807. Elle n'est connue que par cet acte.
+@lsdugue
+Louis Sébastien est manouvrier à Remonvoisin, un hameau de Neuilly-Saint-Front. Il a 33 ans quand sa fille Félicité naît, en mars 1812. Il sait signer. C'est très probablement un ancêtre de Camille, par cette fille.
+@mmdolle
+Marie Magdeleine est la femme de Louis Sébastien Dugué et la mère de Félicité, née en 1812 à Neuilly-Saint-Front. Son mariage n'est pas retrouvé, et son nom s'écrit peut-être « Dollet ».
+@jlprevost
+Jean Louis meurt en mai 1810 à Ressons, un hameau de Latilly, dans l'Aisne. C'est l'acte de mariage de son fils Pierre Théodore, en 1836, qui le dit.
+@mmbricoteau
+Marie Madeleine meurt à Ressons, à Latilly, en août 1813. Elle était veuve depuis trois ans. Son fils Pierre Théodore Prévost épousera Anastasie Lefèvre en 1836.
+@anlefevre
+En 1841, Antoine est veuf et vit à Nanteuil. Il meurt dans la commune en mars 1846. On connaît cette date par le mariage de sa petite-fille Angélique, dix-huit ans plus tard.
+@magadiot
+Marie Anne meurt à Nanteuil-Vichel en juillet 1832, quatre ans avant le mariage de sa fille Anastasie. L'acte de ce mariage est le seul qui parle d'elle.
+@neve
+Albertine est fileuse, comme sa mère. Elle est baptisée à Hordain en novembre 1784. À 28 ans, elle y épouse Jean-Baptiste Desjardins, un couvreur en paille. Leur fils Jean-Baptiste naît onze mois plus tard. Elle assiste à son mariage en 1841 et vit encore en janvier 1868.
+@flocquet
+Félicité est fileuse à Iwuy. Son père est cultivateur. En août 1818, elle épouse Pierre Joseph Caplier, un tisserand. Ils ont 21 ans tous les deux. Leur fille Félicité naît sept mois après. Elle est là à son mariage, en 1841.
+@rtison
+Rosalie est fileuse à Hordain. En novembre 1821, elle épouse Charles Henri Leblanc, qui travaille dans une carrière. Elle a 25 ans, il en a 22. Leur fils Victor naît l'année suivante. Elle vit encore en décembre 1849, quand il se marie.
+@jbsimon
+Jean-Baptiste est journalier à Hordain. En 1807, il épouse Marguerite Bara. Il a 25 ans. La mère de Jean-Baptiste s'appelle Bara, elle aussi. Il meurt en août 1849, à environ 67 ans, quatre mois avant le mariage de sa fille Lucie.
+@mbara
+Marguerite est fileuse. Elle épouse Jean-Baptiste Simon à Hordain, en 1807, à 23 ans. Leur fille Lucie naît en 1825. Elle est veuve depuis quatre mois quand Lucie se marie, en décembre 1849.
+@pcaze
+Philippine épouse Pierre François Telle à Sorel, dans la Somme, en février 1813. Le haut de l'acte est déchiré. Elle ne sait pas signer, mais l'un de ses oncles, Rémy Cazé, est huissier. Elle meurt à Saint-Quentin en 1838. En 1823, à la naissance de son fils, l'acte l'appelle Joséphine.
+@maherb
+Marie Augustine a 38 ans à la naissance de sa fille Marie Louise Franceline, à Ham, en 1825. Elle est présente à son mariage en 1846, à Saint-Quentin. Son nom est écrit Herbaud ou Herbaut. Son propre mariage n'est pas retrouvé.
+@mgazet
+Michel est le père d'Anne Marguerite, née à Orange en 1779. Il est mort avant qu'elle se marie, le 31 décembre 1797. On ne sait rien de plus.
+@deloye
+Marie Anne est la mère d'Anne Marguerite Gazet, née à Orange en 1779. Son nom vient de l'acte de mariage de sa fille, en 1797. On ne sait rien de plus.
+@carouvier
+Charles Antoine est le père de Jeanne Rouvier, baptisée à Orange en 1775. Son nom est donné par l'acte de décès de sa fille, en 1836. On ne connaît ni son métier, ni ses dates.
+@jcoutelen
+Jeanne est la mère de Jeanne Rouvier, baptisée à Orange en 1775. Un seul acte la nomme, le décès de sa fille en 1836, et son nom y est difficile à lire.
+@jgrimaud
+Jean habite La Faurie, dans les Hautes-Alpes. En janvier 1805, il signe l'acte de mariage de son fils Jean Pierre. C'est la seule trace qu'on ait de lui.
+@llaurent
+Louise est la mère de Jean Pierre Grimaud. Elle est nommée à son mariage, à La Faurie, en 1805. On ne connaît pas ses dates.
+@proux
+Pierre habite La Faurie, dans les Hautes-Alpes. Il est nommé en 1805 au mariage de sa fille Marie Madeleine. On ne sait rien de plus.
+@mbermond
+Marguerite est la femme de Pierre Roux, de La Faurie. On la connaît par le mariage de sa fille Marie Madeleine, en 1805.
+@chambonnet
+Suzanne vit à Combechave, un hameau de Mézilhac, avec Jacques Volle. Entre 1772 et 1778, elle fait baptiser au moins cinq enfants, dont des jumeaux, Jean et Marie, nés le 17 juin 1775. Les aînés servent de parrain et de marraine aux petits. Son fils Pierre est l'ancêtre de Camille.
+@jacquesmi
+Jacques est le père de Jeanne Michel. L'acte de décès de sa fille, en 1832, donne son nom. C'est très probablement lui aussi qui fait baptiser un fils, Jean Antoine, en août 1773.
+@jeannevo
+Jeanne est née Volle, et sa fille Jeanne Michel épousera un Volle. On ne sait pas si les deux familles étaient parentes. Elle est nommée par l'acte de décès de sa fille, en 1832.
+@jpsanial
+Jean Pierre est tisserand, et son fils Jean apprend le même métier. On le connaît par le mariage de ce fils à Mézilhac, en octobre 1810.
+@msara
+Marie est la mère de Jean Sanial, tisserand à Mézilhac. Elle est nommée au mariage de son fils, en 1810. Son nom est difficile à lire : Sara ou Fara.
+@jparmandon
+Jean Pierre est cultivateur. Il vit dans un hameau qu'on lit « Sardige ». Il est nommé au mariage de sa fille Rose, à Mézilhac, en 1810.
+@mcial
+Marie est la mère de Rose Armandon. Elle est déjà morte quand sa fille se marie, en octobre 1810. Son nom se lit Cial ou Tial.
+@joaime
+Joachim est cultivateur à Gluiras, en Ardèche, dans un lieu qu'on lit « Fondeux ». Il est mort avant le mariage de son fils Jean Pierre, en août 1807.
+@mavons
+Magdeleine vit au Champ, à Saint-Pierreville, en Ardèche. En août 1807, elle est veuve quand son fils Jean Pierre Aimé se marie.
+@jpberthiaud
+Jean Pierre est cultivateur à Gluiras, en Ardèche. Il est déjà mort quand sa fille Jeanne se marie, en août 1807. Cet acte est le seul qui parle de lui.
+@mhillaire
+Marguerite est veuve de Jean Pierre Berthiaud quand leur fille Jeanne se marie à Gluiras, en août 1807. On ne sait rien de plus.
+@jachamb
+Jacques est le père de Jean Pierre Chambonnet, qui vient d'Accons, en Ardèche. Il est mort avant le mariage de ce fils, en janvier 1805.
+@adeylay
+Anne est la mère de Jean Pierre Chambonnet, venu d'Accons. Elle est nommée au mariage de son fils, en 1805. La lecture de son nom reste à confirmer.
+@picollange
+Pierre est cultivateur. Il est nommé en janvier 1805 au mariage de sa fille Suzanne, à Saint-Genest-Lachamp. C'est la seule trace qu'on ait de lui.
+@lmolle
+Louise est la femme de Pierre Collange, cultivateur, et la mère de Suzanne. On la connaît par le mariage de sa fille à Saint-Genest-Lachamp, en 1805.
+@pimonteil
+Pierre est propriétaire : il possède sa terre. Il est encore en vie en février 1823, au mariage de son fils Jacques à Marcols, en Ardèche.
+@alestrait
+Anne est la femme de Pierre Monteil, propriétaire. Elle est encore en vie au mariage de son fils Jacques, en février 1823. Son nom s'écrit peut-être Lextrait.
+@josouteyrand
+Joseph est propriétaire. Il est encore en vie quand sa fille Marianne se marie à Marcols, en Ardèche, en février 1823.
+@schasson
+Suzanne est la femme de Joseph Souteyrand, propriétaire. Elle est encore en vie en février 1823, au mariage de sa fille Marianne à Marcols.
+@francoisl
+François est le plus ancien Lepreux connu de cette lignée. Son nom vient de l'acte de décès de son fils Michel, en 1849. Aucun acte sur lui n'est encore trouvé.
+@guidet
+Marie Geneviève est la mère de Michel Lepreux. Elle est nommée par l'acte de décès de son fils, en juillet 1849. On ne sait rien de plus.
+@pcrouzet
+Pierre est maçon à Saint-Laurent-d'Olt, dans l'Aveyron. Il y meurt en mai 1816. Son fils Louis a environ 14 ans.
+@mjvayssade
+Marie Jeanne est la femme de Pierre Crouzet, un maçon de Saint-Laurent-d'Olt. Elle est nommée au mariage de son fils Louis, le 31 décembre 1827.
+@jaldebert
+Jean est propriétaire cultivateur à Saint-Laurent-d'Olt. Il y meurt en janvier 1815, dans un village qu'on lit « le Tour Haut ». Sa fille Marguerite est encore une enfant.
+@mmarcillac
+Marie est la femme de Jean Aldebert, propriétaire cultivateur. On la connaît par le mariage de sa fille Marguerite à Saint-Laurent-d'Olt, en 1827.
+@mathkangle
+Mathieu est cordonnier à Rodez. Son fils Antoine, né en 1812, devient menuisier et se marie à Saint-Laurent-d'Olt en 1836. C'est l'acte de ce mariage qui parle de Mathieu.
+@mjsicille
+Marie Jeanne est la femme de Mathieu Kanglès, cordonnier à Rodez. Elle est nommée au mariage de son fils Antoine, en 1836. Son nom se lit Sicille ou Decille.
+@elacas
+Étienne est le père de Marie, née à Saint-Laurent-d'Olt en 1814. Il est nommé au mariage de sa fille, en 1836. L'acte est le seul qu'on ait sur lui.
+@mgrousset
+Marianne est la mère de Marie Lacas, née à Saint-Laurent-d'Olt en 1814. On la connaît par le mariage de sa fille, en 1836.
+@francoisej
+Jeanne Françoise est fileuse à Hordain. En novembre 1787, à environ 23 ans, elle épouse Albert Desjardins. Leur fils Jean-Baptiste naît en 1792. Sa sœur Marie Louise, épouse d'Hubert Bara, est elle aussi une ancêtre de Camille.
+@barbotin
+Marie Florentine est fileuse à Hordain. En 1776, elle épouse Jean Mathieu Nève. Ils sont parents éloignés : l'Église doit leur donner une permission, qu'on appelle une dispense. Un frère de Jean Mathieu a épousé une sœur de Marie Florentine. Leur fille Albertine est baptisée en 1784.
+@icaplier
+Isidore vit à Iwuy, dans le Nord. Il y meurt le 23 janvier 1804. L'acte de mariage de son fils Pierre Joseph donne la date dans le calendrier de la Révolution : le 2 pluviôse an XII.
+@mlmeresse
+Marie Louise est veuve d'Isidore Caplier depuis 1804. Elle est encore en vie en août 1818, quand son fils Pierre Joseph, tisserand, se marie à Iwuy.
+@fjlocquet
+François Joseph est cultivateur à Iwuy, dans le Nord. Il est en vie au mariage de sa fille Félicité, en août 1818. On ne connaît pas ses dates.
+@madienne
+Marie Anne Josèphe est la femme de François Joseph Locquet, cultivateur. Elle est en vie au mariage de sa fille Félicité, à Iwuy, en 1818.
+@fleblanc
+François est le père de Charles Henri Leblanc, qui travaille dans une carrière à Hordain. Il est encore en vie au mariage de ce fils, en novembre 1821.
+@altison
+Albertine est née Tison, et son fils Charles Henri Leblanc épouse une Tison, Rosalie, en 1821. L'acte ne donne aucun lien de parenté. C'est la seule trace qu'on ait d'elle.
+@ftison
+François est le père de Rosalie, fileuse à Hordain. Il est encore en vie quand elle se marie, en novembre 1821. Il a aussi un fils, Jean Baptiste, tisseur.
+@ddeo
+Désirée est la mère de Rosalie Tison. Elle est en vie au mariage de sa fille à Hordain, en 1821. Son nom se lit Deo ou Dée.
+@sersimon
+Séraphin est le fils d'un conducteur de chariot, qu'on appelait un « chartier ». En mai 1782, à Hordain, il épouse Catherine Bara. Il a environ 22 ans. Leur fils Jean-Baptiste naît la même année. Séraphin est mort avant 1807.
+@cbara
+Catherine a environ 23 ans quand elle épouse Séraphin Simon à Hordain, en mai 1782. Elle a perdu son père, Mathias, cinq ans plus tôt. Elle est encore en vie en 1807, au mariage de son fils Jean-Baptiste.
+@hbara
+Hubert est ouvrier et journalier à Hordain. En janvier 1784, à environ 28 ans, il épouse Marie Louise François. Leur fille Marguerite naît la même année. Il assiste à son mariage en 1807.
+@gsolem
+Geneviève est la fille d'un fermier de Fins, dans la Somme. En janvier 1771, elle épouse François Telle, qui a 33 ans. Elle en a 26. Ils ont au moins trois enfants avant 1776, et deux meurent tout petits. Pierre François, l'ancêtre de Camille, naît en 1781.
+Elle meurt à Fins le 3 janvier 1823, à 78 ans.
+@fcaze
+Fidèle meurt à Sorel, dans la Somme, en août 1825. On connaît cette date par le mariage de son petit-fils Pierre Telle, en 1846. Un homme de la famille, Rémy Cazé, est huissier.
+@mmrobert
+Marie Magdeleine est la femme de Fidèle Cazé. Elle meurt à Sorel, dans la Somme, en mai 1832, sept ans après lui.
+@frthib
+François est maréchal : il ferre les chevaux. En juillet 1780, il fait baptiser un fils, François Éloy, à La Neuville-Sire-Bernard, dans la Somme. C'est probablement un ancêtre de Camille, si ce fils est bien le père de Marie Louise Franceline Thibauville.
+@mnentre
+Marguerite est la femme de François Thibauville, maréchal. En 1780, son frère Maurice Benoît est le parrain de leur fils François Éloy. Son nom se lit Nentre ou Neutre. Le lien avec Camille est probable, pas prouvé.
+@rossillion
+Pernette se marie à Vienne, dans l'Isère, en janvier 1738, avec Claude Vellay, un vigneron. Elle est aussi fille de vigneron. Ses deux familles se mêlent encore en 1744 : sa sœur Anne épouse Philibert, le frère de Claude.
+Elle a au moins quatre enfants entre 1739 et 1745, Françoise, Louise, Claudine et Jacques. Jacques partira pour Orange.
+@mbaume
+Marguerite est la femme de Joseph Saumade. Ils font baptiser deux fils à Pompignan, dans le Gard : Jean en 1746 et Joseph en 1748. En 1746, la marraine est sa sœur Claire. Une cousine vient du Vialaret, dans la paroisse d'Arrigas : sa famille est peut-être de là. Son mariage n'est pas retrouvé.
+@gdufour
+Guillaume est aubergiste à Claret, dans l'Hérault. En août 1772, il signe au baptême de sa fille Marie Rose. La marraine est une autre de ses filles, Marie, et le parrain est Joseph Saumade, menuisier. Joseph et Marie se marieront. C'est donc très probablement un ancêtre de Camille.
+@mvitte
+Marguerite est la femme de Guillaume Dufour, aubergiste à Claret. Elle met au monde Marie Rose en août 1772. Elle est très probablement aussi la mère de Marie, la femme de Joseph Saumade. Son nom est difficile à lire.
+@avet
+Marie Françoise est la fille d'un berger. En février 1762, elle épouse Jean-Baptiste Desjardins à Hordain. Leur fils Géry, né en 1779, sera soldat de Napoléon. Albert, l'ancêtre de Camille, naît en 1764.
+@ambroise
+Ambroise a deux filles dans l'arbre de Camille : Marie Louise, mariée en 1784, et Jeanne Françoise, mariée en 1787. Leurs descendants se retrouvent bien plus tard, quand Théophile Desjardins épouse Marie Adolphine Leblanc. On ne connaît ni son métier, ni ses dates.
+@dupas
+Marie Marguerite est la femme d'Ambroise François, à Hordain. Deux de ses filles, Marie Louise et Jeanne Françoise, sont des ancêtres de Camille. On ne connaît pas ses dates.
+@gneve
+Géry est le père de Jean Mathieu Nève. Il est encore en vie quand ce fils se marie à Hordain, en novembre 1776. Les deux époux sont parents éloignés.
+@jmtaine
+Jeanne Marie est la mère de Jean Mathieu Nève. Elle est encore en vie en novembre 1776, à son mariage à Hordain.
+@albarbotin
+Antoine Lambert est ouvrier et ménager, c'est-à-dire petit cultivateur. Il marie sa fille Marie Florentine à Hordain en 1776, puis quatre autres enfants entre 1779 et 1784.
+@mjlatargez
+Marie Joseph est la femme d'Antoine Lambert Barbotin. Au moins cinq de leurs enfants se marient à Hordain. Elle est en vie au mariage de Marie Florentine, en novembre 1776.
+@psimon
+Pierre est « chartier » : il conduit des chariots. Il est en vie en mai 1782, au mariage de son fils Séraphin à Hordain. On ne connaît pas ses dates.
+@mmgeorge
+Marie Marguerite est la femme de Pierre Simon, conducteur de chariot. Elle est en vie au mariage de son fils Séraphin à Hordain, en mai 1782.
+@mttison
+Marie Thérèse est la femme de Mathias Bara, un ouvrier de Hordain. Il meurt en janvier 1777, à 60 ans. Un frère de Marie Thérèse, Jacques Tison, est là. Un mois plus tôt, elle avait très probablement perdu son père.
+@jbara
+Joseph est ouvrier. Il est nommé en janvier 1784 au mariage de son fils Hubert, à Hordain. C'est la seule trace qu'on ait de lui.
+@jmdobie
+Jeanne Marguerite est la femme de Joseph Bara, ouvrier, et la mère d'Hubert. Elle est nommée au mariage de son fils à Hordain, en 1784. Son nom est difficile à lire.
+@martelle
+Martin épouse Marie Anne Barlemont à Fins, dans la Somme, en avril 1736. Il signe « m telle ». Leur fils François naît l'année suivante, et un autre enfant en 1738. En 1740, il signe à l'enterrement du meunier Antoine Barlemont, probablement son beau-père.
+@mabarlemont
+Marie Anne est probablement la fille du meunier de Fins, dans la Somme. Elle épouse Martin Telle en avril 1736. Leur fils François est baptisé en 1737. Son nom s'écrit aussi Berlemont.
+@clsolem
+Claude est laboureur et fermier à Fins, dans la Somme. Un laboureur, à l'époque, a sa charrue et ses bêtes. Sa fille Geneviève naît en 1744. Il est mort avant qu'elle se marie, en janvier 1771.
+@accardon
+Anne Charlotte est la femme de Claude Solem, fermier à Fins. Quand sa fille Geneviève est baptisée, en 1744, le parrain est Jacques Cardon, maréchal à Équancourt. Elle est présente au mariage de Geneviève, en janvier 1771. L'acte l'appelle Charlotte.
+@coche
+Claudine est la mère de Claude Vellay, vigneron à Vienne, dans l'Isère. Elle a aussi un fils, Philibert, et une fille, Marguerite, née en 1722. Elle est nommée au mariage de Claude, en 1738. Son propre mariage n'est pas retrouvé.
+@espberb
+Esprit est ménager : il cultive une petite terre qui est à lui. Il fait baptiser sa fille Élisabeth en avril 1721. En juin 1743, il est présent au mariage de son fils Antoine, à Orange.
+@compayre
+Esprite est la femme d'Esprit Berbiguier. Elle est nommée au mariage de son fils Antoine à Orange, en 1743. Son propre mariage n'est pas à Orange. Il est peut-être à Caderousse, un village voisin.
+@magchaumard
+Magdeleine naît à Rasteau, dans le Vaucluse. Elle se marie à 16 ans, en novembre 1706, avec Christophe Colombet, qui en a 32. Deux filles sont connues : Anne Marie, baptisée en 1716, et Marie Magdeleine, en 1719. À Rasteau, le curé écrit tout en latin.
+@mgranier
+Marie a sept enfants connus entre 1697 et 1714, tous baptisés à Pompignan, dans le Gard. Elle vit au mas de Guillauman avec Antoine Saumade. En janvier 1709, le baptême de Marc Antoine attend huit jours à cause du froid : c'est le grand hiver.
+Antoine meurt en 1716. Elle reste veuve plus de trente ans et meurt en mars 1747, à environ 70 ans. Sa famille vient de Ferrières, et un neveu, François Granier, est viguier, un officier de justice.
+@jfdesj
+Jean François est le plus ancien Desjardins connu. Il est manouvrier : il travaille de ses mains, à la journée. Il est en vie en février 1762, au mariage de son fils Jean-Baptiste à Hordain.
+@mmneve
+Marie Marguerite est la femme de Jean François Desjardins. Elle est en vie au mariage de son fils Jean-Baptiste à Hordain, en février 1762. Un autre fils s'appelle Antoine.
+@aavet
+Albert est berger. Il est nommé en 1762 au mariage de sa fille Marie Françoise, à Hordain. Un de ses petits-fils portera son prénom.
+@taine
+Marie Magdeleine est la femme d'Albert Avet, un berger. Elle est nommée au mariage de sa fille Marie Françoise à Hordain, en 1762. On ne sait rien de plus.
+@jptison
+Jacques Paul meurt à Hordain la veille de Noël 1776, à environ 70 ans. L'acte appelle Mathias Bara « son beau-fils ». Jacques Paul est donc très probablement le père de Marie Thérèse Tison, la femme de Mathias.
+@ccarrain
+Catherine est la femme de Jacques Paul Tison. Elle est nommée quand il meurt à Hordain, en décembre 1776. Elle est très probablement la mère de Marie Thérèse. Son nom est difficile à lire.
+@adtelle
+Adrien est probablement le père de Martin Telle, mais aucun acte ne le dit. L'idée vient de deux baptêmes à Fins, dans la Somme, en 1737 et 1738 : un autre Adrien Telle y apparaît comme le fils du premier, puis comme l'oncle de l'enfant de Martin.
+@mboitel
+Marie est la femme d'Adrien Telle, à Fins, dans la Somme. Elle est probablement la mère de Martin. Aucun acte ne le dit directement.
+@anbarlemont
+Antoine est le meunier de Fins, dans la Somme. Il meurt en octobre 1740, à environ 60 ans. Martin Telle signe à son enterrement. Antoine est probablement son beau-père, mais aucun acte ne le dit encore.
+@mdallonville
+Marie est meunière à Fins, dans la Somme. En février 1744, plus de trois ans après la mort de son mari Antoine Barlemont, un baptême l'appelle encore la meunière du village. Elle est probablement la mère de Marie Anne.
+@margbremond
+Marguerite épouse Esprit Colombet à Rasteau, dans le Vaucluse, en octobre 1665. Leur fils Christophe est baptisé en avril 1674. Elle meurt avant février 1679 : à cette date, Esprit se remarie. Christophe n'a pas encore 5 ans.
+@clfauriole
+Clémence naît à Rasteau, dans le Vaucluse. Elle se marie à 18 ans, en septembre 1686, avec François Chaumard, venu de Chaudebonne, dans la Drôme. Leur fille Magdeleine est baptisée en janvier 1690.
+@frbouvier
+Françoise est la femme de Louis Saumade, à Pompignan, dans le Gard. Leur fils Antoine est baptisé en avril 1665. Un autre fils, Jean, devient prêtre. Le curé écrit son nom « Bouvière » : à l'époque, on mettait parfois les noms des femmes au féminin.
+@chcolombet0
+Christophe est le père d'Esprit Colombet, qui se marie à Rasteau en octobre 1665. L'acte, en latin, est l'un des plus vieux du site. On ne sait rien de plus sur lui. Son petit-fils portera son prénom.
+@elgirard
+Élisabeth est la mère d'Esprit Colombet. Elle est nommée à son mariage à Rasteau, dans le Vaucluse, en octobre 1665. On ne sait rien de plus.
+@clbremond
+Claude est le père de Marguerite, mariée à Rasteau en octobre 1665. L'acte ne nomme pas sa femme. C'est la seule trace qu'on ait de lui.
+@marchaumard
+Martin est de Chaudebonne, un village de la Drôme. Son fils François quitte ce village et se marie à Rasteau en 1686. C'est l'acte qui nomme Martin.
+@margneyon
+Marguerite est la femme de Martin Chaumard, de Chaudebonne, dans la Drôme. Elle est nommée au mariage de son fils François, en 1686. Son nom se lit Neyon ou Nezon.
+@pifauriol
+Pierre vient de Buisson, un village voisin de Rasteau, dans le Vaucluse. Il s'y marie avec Jeanne Mourier en août 1666. Leur fille Clémence est baptisée en décembre 1667. Le curé écrit aussi son nom « Fauriau ».
+@jmourier
+Jeanne est de Rasteau, dans le Vaucluse. Elle y épouse Pierre Fauriol, d'un village voisin, en août 1666. Seize mois plus tard, leur fille Clémence est baptisée.
+@clfauriol0
+Claude est de Buisson, dans le Vaucluse. Il est nommé en août 1666 au mariage de son fils Pierre, à Rasteau. C'est la seule trace qu'on ait de lui.
+@cathaubert
+Catherine est la femme de Claude Fauriol, de Buisson, dans le Vaucluse. Elle est nommée au mariage de son fils Pierre, en août 1666. Sa petite-fille s'appellera Clémence.
+@pimourier
+Pierre est de Rasteau, dans le Vaucluse. Il est nommé en août 1666 au mariage de sa fille Jeanne. On ne connaît ni son métier, ni ses dates.
+@margmancip
+Marguerite est la femme de Pierre Mourier, de Rasteau. On la connaît par le mariage de sa fille Jeanne, en août 1666. L'acte est en latin.
+@jeansaumadea
+Jean est mort avant juin 1636. Cette année-là, sa fille Françoise se marie à Pompignan, dans le Gard, et l'acte le dit défunt. Il est probablement aussi le père d'Antoine Saumade, né vers 1619 : les deux familles sont parrains l'une chez l'autre.
+@gratiej
+Gratie est la femme de Jean Saumade et la mère de Françoise, mariée à Pompignan en 1636. Elle est probablement la mère d'Antoine. Son nom, écrit en latin, est presque illisible : peut-être « Jacqua ».
+@cotineau
+Françoise est la fille d'un meunier de Préveranges. Elle se marie à 16 ans, en février 1851, avec Gabriel Auvity. C'est une double noce : sa sœur Marie se marie le même jour.
+Gabriel est métayer : il cultive la terre d'un autre et partage la récolte. En 1861, la famille est au village de Mont. En 1872, elle vit à L'Âge avec six enfants à la maison, et elle y est encore en 1891. On ne sait pas quand Françoise meurt. Trois autres femmes du pays portent le même nom.
+@cholin
+Anne naît aux Plats, un hameau de Nouzerines. À 25 ans, elle épouse Silvain Beaujard et s'installe au Verger, chez ses beaux-parents. Le grand-père Gabriel, 82 ans, vit encore avec eux.
+Silvain meurt en 1885. Elle a 34 ans et quatre enfants, et elle reste chez ses beaux-parents. Elle suit ensuite son fils Jacques à La Forge. En 1901, treize personnes y vivent dans la même maison. Elle y est encore en 1906.
+@aussanaire
+Anne naît à Bétête. Son père est couvreur aux Bracons, un hameau de la commune. À 23 ans, elle épouse Barthélemy Jannot, de Nouzerines.
+En 1866, les biens de son père sont partagés entre ses quatre enfants. Deux de ses filles s'appellent Anne : pour les distinguer, le registre écrit chaque part au nom du mari. Sa fille Marie Honorine a 10 ans quand Anne meurt, à 49 ans.
+@touzet
+Marguerite naît au moulin, à Préveranges. Son père y est foulonnier : il bat les draps de laine pour les rendre plus épais. Elle a 5 ans à la mort de sa mère. Elle se marie à 16 ans, en 1829, avec Vincent Cotineau, qui sera meunier.
+Elle vit jusqu'à 84 ans et meurt dans la commune où elle est née.
+@mretat
+Marie naît en pleine Révolution, en janvier 1794. Elle a 2 ans quand son père meurt. À 24 ans, elle épouse Michel Rupon à Préveranges. Elle meurt à Saint-Marien, dans la Creuse, à 39 ans. Son nom est aussi écrit « Reytat ».
+@ladet
+Jeanne naît à Nouzerines. Elle est domestique, puis cultivatrice. Elle a 23 ans quand elle épouse Antoine Beaujard, en juin 1850. Un an plus tard, sa mère meurt, et c'est Antoine qui va le déclarer.
+Ils vivent au Verger, avec trois générations sous le même toit. Leur fils Silvain meurt en 1885. Jeanne et Antoine gardent alors avec eux leur belle-fille et ses quatre enfants. Elle y est encore en 1891.
+@desbordesp
+Pétronille est cultivatrice aux Plats, à Nouzerines, avec son mari Pierre Cholin. Il y meurt en avril 1871, à 48 ans. Elle est encore en vie en février 1876, au mariage de sa fille Anne. Son propre mariage n'est pas retrouvé.
+@mthomas
+Marie est la fille d'un laboureur de Nouzerines. À 18 ans, elle épouse Étienne Jannot. Sa mère s'appelait Jannot elle aussi, mais aucun lien n'est établi.
+Elle vit à Boischevron. En juin 1849, sa belle-mère, Louise Gendreau, y meurt. Marie meurt cinq semaines plus tard, à 43 ans. Les deux actes sont sur la même page. Son fils Barthélemy a 14 ans environ.
+@saussan
+Silvain est couvreur aux Bracons, un hameau de Bétête où vivent aussi ses parents. Il se marie à 34 ans avec Élisabeth Darquet. Le cadastre, le registre des propriétés, lui donne deux maisons. Il meurt en 1850, à 55 ans. Ses biens sont partagés entre ses quatre enfants en 1866.
+@edarquet
+Élisabeth naît à Clugnat. Son père possède environ 48 hectares à La Faye, à Nouzerines. À 25 ans, elle épouse Silvain Aussanaire, un couvreur, et vit avec lui aux Bracons, à Bétête. Elle est veuve en 1850. Elle assiste au mariage de sa fille Anne en 1864.
+@guitard
+Marie naît à Rizat, un hameau de Ladapeyre. À 24 ans, elle épouse Pierre Rapinat à Châtelus-Malvaleix. Silvestre, l'ancêtre de Camille, naît en 1826, puis Marie. Elle est morte avant juin 1882. On ne sait pas quand.
+@lauzanne
+Jeanne est la fille d'un cultivateur de Châtelus-Malvaleix. Elle se marie à 34 ans, en février 1825, avec Silvain Mégret. Leur fille Catherine naît l'année suivante. On ne sait pas quand Jeanne meurt.
+@jdesjobert
+Jeanne naît à Puymaury, à Saint-Dizier-les-Domaines. Son père meurt en 1824. Deux ans plus tard, elle épouse Louis Guillot. Leur fils Pierre naît en 1827. Elle meurt en avril 1832, à 30 ans.
+À son mariage, le registre se trompe dans la marge : il lui donne le nom de sa mère, Maldant.
+@mmazurier
+Marie vit à Puymaury, à Saint-Dizier-les-Domaines. Elle n'est pas mariée quand sa fille Anne naît, en mai 1828. L'enfant porte le nom de sa mère. Marie est présente au mariage d'Anne, en 1851, et habite toujours au même endroit.
+Elle est très probablement la fille de Léonard Mazurier, maçon, née à Puymaury en 1799. Un voisin du Theil, Jean-Baptiste Mazurier, avait déclaré la naissance d'Anne : ce serait son frère.
+@martinat
+Marie est la femme de Gilbert Auvity, un journalier. Ils ont au moins trois enfants : Barbe, baptisée en 1788, Denis et Léonard. Elle meurt à Mesples, dans l'Allier, en mars 1808. Son mariage n'est pas retrouvé. Il aiderait à savoir qui étaient les parents de Gilbert.
+@jbrun
+Jeanne est orpheline et domestique quand elle se marie, en février 1786, à Saint-Saturnin. Elle épouse Michel Cotineau, un journalier. Leur fils Vincent sera meunier. Elle meurt vers 1817 à Déguilly, mais personne n'a inscrit son décès au registre. C'est l'acte de mariage de Vincent qui le raconte.
+@cboursault
+Catherine naît à Vigoulant, dans l'Indre. Son premier mari est foulon : il bat les draps de laine au moulin. Elle le perd en 1811. L'année suivante, elle épouse Claude Touzet, qui reprend le métier. Leur fille Marguerite naît au moulin en 1813. Catherine meurt à 34 ans, en décembre 1818.
+@fthomas
+Françoise vient de Saint-Palais, d'une famille de laboureurs. Son père est déjà mort quand elle épouse Michel Dagois à Préveranges, en février 1770. Elle a 16 ans. Leur fils Charles naît en 1791.
+Elle meurt en 1823, à 69 ans d'après sa naissance. Le relevé de son décès n'en compte que 66.
+@jduplaix
+Jean est tisserand à Préveranges. En 1784, il épouse Anne Moutat, une veuve. Leur fille Catherine naît en 1796. Il meurt l'année suivante, à 36 ans.
+Tout cela vient d'un relevé : une liste faite par des bénévoles à partir des registres. Les actes n'ont pas été relus.
+@amoutat
+Anne se marie une première fois à 15 ans environ, en 1775, avec Silvain Tarre. Devenue veuve, elle épouse Jean Duplaix en 1784. Leur fille Catherine naît en 1796, et Jean meurt l'année d'après. Ces dates viennent d'un relevé fait par des bénévoles. Les actes n'ont pas été relus.
+@lripon
+Louis est couvreur. Il épouse Françoise Cotineau à Préveranges en 1779, et leur fils Michel naît en 1785. Il vit ensuite à Saint-Marien, dans la Creuse, dans un lieu qu'on appelle la loge du Grand Bougnat. Il y meurt en 1811, à 60 ans. Son mariage et son décès viennent de relevés.
+@fcotineau
+Françoise se marie à 18 ans, en 1779, avec Louis Ripon, un couvreur. Leur fils Michel naît en 1785. Elle meurt à Saint-Marien en août 1807, à 46 ans. Ces dates viennent de relevés, pas des actes eux-mêmes.
+@nretat
+Nicolas naît aux Magnoux, à Préveranges, d'un père sabotier. Il épouse Marie Autissier en février 1788. Il meurt en 1796, à 41 ans. Sa fille Marie en a 2.
+@mautissier
+Marie a environ 27 ans quand elle épouse Nicolas Rétat à Préveranges, en 1788. Elle est veuve huit ans plus tard, avec une petite fille, Marie. Elle meurt à Culan en juillet 1816, deux ans avant le mariage de celle-ci.
+@chaumillat
+Anne Françoise est veuve d'André Cholin quand elle épouse Michel Floquet à Boussac-Bourg, en octobre 1802. Leur fils Jean naît en 1813. On ne connaît ni ses parents, ni ses dates.
+@brody
+Marie naît à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la Creuse. À 24 ans, elle épouse Jean Furet. Sa mère est morte, son père a 72 ans. Leur fille Marie naît en 1813.
+Son mari meurt en 1829. En 1840, au mariage de sa fille, l'acte lui donne 52 ans. Elle en a 62.
+@jdumery0
+Jean vit à Chazeix, dans la Creuse. Il perd sa première femme, Marie Naboudet, en octobre 1806. Un autre fils naît en 1807, d'Élisabeth Michon. Ses deux fils s'appellent Jean, comme lui. En février 1827, il les marie le même jour, à deux sœurs.
+@emichon
+Élisabeth est la seconde compagne connue de Jean Dumery. Leur fils Jean naît en 1807. Elle est morte avant ce fils, qui meurt en mai 1849. Son nom se lit Michon ou Muchon.
+@ctrompat
+Claude est meunier à Boussac-Bourg, dans la Creuse. Le moulin s'appelle « Gros Leroux », si on lit bien. En février 1827, il marie deux de ses filles le même jour, à deux demi-frères.
+@aagenin
+Anne est la femme du meunier Claude Trompat, à Boussac-Bourg. Elle est en vie en février 1827, quand sa fille Gilberte se marie, le même jour qu'une de ses sœurs. Son nom est difficile à lire.
+@cadenis
+Catherine naît à La Faye-Chapon, à Clugnat. Elle a environ 4 ans à la mort de son père. En 1808, elle est servante à Gadonnet quand elle épouse Pierre Geoffroy. Leur fils Charles naît en 1814. Elle est encore en vie en 1843, au mariage de ce fils.
+@chdemaison
+Charles naît et meurt à La Faye-Chapon, à Clugnat. Il est propriétaire : il possède sa maison et ses terres. À 22 ans, il épouse Françoise Nadaud. Il meurt en mars 1839, à 40 ans. Sa fille Jeanne en a 15 ou 16. Elle passera toute sa vie dans le même hameau.
+@fnadaud
+Françoise naît à Rimondeix, dans la Creuse, d'un père cultivateur. Sa mère meurt quand elle a 7 ans. À 21 ans, elle épouse Charles Demaison, de Clugnat. Elle est veuve en 1839. Elle assiste au mariage de sa fille Jeanne, en 1843.
+@abrunet
+Anne naît aux Courtiaux, à Clugnat, d'un père maçon. À 19 ans, elle épouse un autre maçon, Clément Berthomier. Leur fils Sébastien naît en 1820. Elle meurt deux ans plus tard, à 31 ans.
+@jberth94
+Jean est maçon et naît aux Courtiaux, à Clugnat. Il épouse Gilberte Vernaudon en 1827. Son frère Clément est maçon lui aussi, et leurs enfants se marient entre cousins : Léonarde, la fille de Jean, épouse Sébastien, le fils de Clément.
+Il est encore en vie en 1858, à la mort de Gilberte. Un Jean Berthomier meurt au hameau en 1871, mais on ne sait pas si c'est lui.
+@bourdeau
+Marie épouse Gabriel Beaujard à Nouzerines, le dernier jour de 1814. Elle a environ 20 ans. Ce jour-là, sa sœur, qui s'appelle aussi Marie, se marie également. Leur père est mort depuis 1803.
+Leur fils Antoine, l'ancêtre de Camille, naît en 1822. Elle meurt trois ans plus tard, à 31 ans environ. Gabriel se remarie en 1830.
+@bord
+Marie est la fille de colons de Boussac-Bourg : ils cultivent la terre d'un autre et partagent la récolte. Elle se marie à 17 ans avec Barthélemy Ladet, un domestique qui deviendra maçon. Leur fille Jeanne naît en 1826.
+Barthélemy meurt en 1848. Marie meurt à son tour en juillet 1851, à 45 ans. C'est son gendre, Antoine Beaujard, qui va le déclarer.
+@ucholin
+Ursin est le père de Pierre Cholin, cultivateur aux Plats, à Nouzerines. Il est mort avant son fils, en avril 1871. L'acte de décès de Pierre est le seul qui parle de lui.
+@amoizat
+Anne est la mère de Pierre Cholin, cultivateur à Nouzerines. Elle est nommée au décès de son fils, en 1871. Son nom se lit Moizat ou Noizat.
+@jejannot
+Jeanne est la fille d'un laboureur de Nouzerines. Le 29 janvier 1793, elle épouse Antoine Thomas, de La Chinaud. Elle a 20 ans. Une heure plus tôt, son frère Pierre a épousé Marie Thomas, du même hameau. Elle est présente au mariage de sa fille Marie, en 1825.
+@jaussan
+Jean est propriétaire aux Bracons, un hameau de Bétête. Il a 62 ans quand son fils Silvain, couvreur, se marie, en octobre 1829. Il est présent. On ne sait pas quand il meurt.
+@fdoizon
+Françoise est la femme de Jean Aussanaire, propriétaire aux Bracons, à Bétête. Elle assiste au mariage de son fils Silvain, en octobre 1829. On ne sait rien de plus.
+@nidarquet
+Nicolas possède environ 48 hectares, une maison et une grange à La Faye, à Nouzerines. C'est beaucoup pour l'époque. Il a 68 ans en octobre 1829, au mariage de sa fille Élisabeth.
+@mbouchonnet
+Marie est la femme de Nicolas Darquet, qui possède des terres à La Faye, à Nouzerines. Elle assiste au mariage de sa fille Élisabeth, en 1829. On ne connaît pas ses dates.
+@gouyet
+Henriette vient de Jalesches, dans la Creuse. En septembre 1785, elle épouse Léonard Rapinat à Châtelus-Malvaleix. Leur fils Pierre est baptisé en octobre 1786, avec sa grand-mère Jeanne Capton pour marraine.
+@pguitard
+Jean vit à Rizat, un hameau de Ladapeyre, dans la Creuse. Il y fait baptiser des enfants dès 1785, et sa fille Marie y naît en 1800. L'acte de mariage de Marie l'appelle Pierre. C'est une erreur : l'acte de naissance dit bien Jean.
+@simonet
+Jeanne vit à Rizat, à Ladapeyre, avec Jean Guitard. Elle y a des enfants dès 1785. Marie, l'ancêtre de Camille, naît en avril 1800. Son mariage n'est pas retrouvé.
+@jmegret
+Jean est le père de Silvain Mégret, né en 1782. Il meurt en décembre 1812. On le sait par l'acte de mariage de son fils, en 1825.
+@mrapinat0
+Marie est née Rapinat, et sa petite-fille Catherine Mégret épousera un Rapinat, Silvestre. Les deux familles étaient peut-être parentes, mais rien ne le prouve encore. Elle serait morte en mars 1816 : l'année reste à confirmer.
+@elauzanne
+Étienne est cultivateur à Châtelus-Malvaleix. Il a 63 ans en février 1825, quand sa fille Jeanne se marie. Son hameau se lit « le Ratai ».
+@mnigron
+Marguerite est la femme d'Étienne Lauzanne, cultivateur, et la mère de Jeanne, née en 1790. On la connaît par le mariage de sa fille, en 1825. Son nom est difficile à lire.
+@siguillot
+Silvain meurt à La Prugne, à Châtelus-Malvaleix, en juillet 1801. Son fils Louis n'a que 3 ans environ. C'est l'acte de mariage de Louis, en 1826, qui donne la date.
+@mlacoste
+Marie est veuve en 1801, avec un fils de 3 ans environ, Louis. Elle habite au Theil en février 1826, et elle assiste à son mariage.
+@sidesjobert
+Silvain meurt à Puymaury, à Saint-Dizier-les-Domaines, en avril 1824. Sa fille Jeanne se marie deux ans après. Son nom est aussi écrit « Déjaubert ».
+@jmaldant
+Jeanne est veuve en 1824. Elle possède une maison à Puymaury, à Saint-Dizier-les-Domaines. Elle est au mariage de sa fille Jeanne, en 1826. En 1850, la maison passe à Jean Coulandon.
+@agparise
+Agathe est de Puymaury, à Saint-Dizier-les-Domaines. En février 1782, elle épouse Léonard Mazurier, un orphelin encore mineur. C'est le père d'Agathe qui répond de lui. Ils ont au moins six enfants entre 1783 et 1799. Jean-Baptiste deviendra maçon. Anne ne se mariera jamais.
+Agathe est très probablement une ancêtre de Camille, par sa fille Marie.
+@perrot
+Jeanne épouse Pierre Auvity à Culan, dans le Cher, en février 1744. Ils ont au moins deux fils, François et Gilbert. Gilbert est baptisé en 1760. Les curés écrivent aussi son nom Peyrot ou Peraux.
+@gicotineau
+Gilbert est sabotier. Il épouse Françoise Valé à Préveranges en février 1755. Leur fils Michel naît en 1758, et leur fille Françoise en 1761. Tous les deux ont des descendants dans l'arbre de Camille.
+@fvale
+Françoise naît à Préveranges. À 20 ans, elle épouse Gilbert Cotineau, un sabotier. Ses enfants Michel et Françoise sont tous les deux dans l'arbre de Camille. Son nom est aussi écrit « Vallée ».
+@silbrun
+Silvain est laboureur dans le Cher. Il est déjà mort quand sa fille Jeanne se marie à Saint-Saturnin, en février 1786. Elle est alors domestique.
+@mperonnet
+Marie est la femme de Silvain Brun, laboureur. Elle meurt avant février 1786. Sa fille Jeanne, orpheline, est domestique quand elle se marie.
+@sitouzet
+Silvain est jardinier. Il meurt à Pouligny-Notre-Dame, dans l'Indre, en décembre 1783. Son fils Claude n'a pas 2 ans.
+@fbariat
+Françoise est la femme de Silvain Touzet, un jardinier. Elle est veuve en 1783, avec un enfant tout petit, Claude. Elle est morte avant août 1812. Son nom se lit Bariat ou Mariat.
+@antboursault
+Antoine est propriétaire à Vigoulant, dans l'Indre. Il est en vie en août 1812, au second mariage de sa fille Catherine.
+@mabeauvais
+Marie est la femme d'Antoine Boursault, propriétaire à Vigoulant, dans l'Indre. Elle est nommée au mariage de sa fille Catherine, en 1812. On ne sait rien de plus.
+@dedagois
+Denis est charpentier et laboureur à Préveranges. Il épouse Anne Duverger en février 1746. La page est déchirée : le nom de sa mère et le prénom de son père ont disparu. Deux de ses oncles sont là. Il signe « dagoix ». Il meurt en avril 1782, à environ 60 ans.
+@aduverger
+Anne a 5 ans quand son père meurt. Sa mère se remarie six mois après. Anne se marie à 18 ans, en février 1746, avec Denis Dagois, un charpentier. Leur fils Michel naît en 1748.
+@chthomas
+Charles est laboureur à Chaignion, à Saint-Palais, dans l'Allier. Il est mort avant février 1770, quand sa fille Françoise se marie à 16 ans.
+@mrullet
+Marguerite est veuve de Charles Thomas, laboureur, quand sa fille Françoise se marie à Préveranges, en février 1770. On ne sait rien de plus.
+@anduplaix
+Antoine est laboureur à Préveranges. Il se marie à Pérassay, dans l'Indre, en février 1744. Il meurt en novembre 1785, à 67 ans. Ces dates viennent d'un relevé fait par des bénévoles. Les actes n'ont pas été relus.
+@abesicaut
+Anne est la fille d'un journalier. Elle épouse Antoine Duplaix à Pérassay, dans l'Indre, en 1744. Leur fils Jean naît en 1761. Elle est morte avant février 1784. Ces dates viennent d'un relevé, pas des actes.
+@pimoutat
+Pierre se marie à 18 ans, en février 1756, à Préveranges. Denis Dagois est témoin : il a épousé la demi-sœur de Pierre. Les deux familles se retrouvent dans l'arbre de Camille. Son père meurt deux mois après la noce.
+@mquillet
+Marguerite épouse Pierre Moutat à Préveranges, en février 1756. Leur fille Anne naît en 1760. Une Marguerite meurt à Saint-Saturnin en 1780 : c'est peut-être elle, sans certitude.
+@phripon
+Philippe est le père de Louis Ripon, couvreur. On le connaît par un relevé du mariage de son fils, en 1779. L'acte n'a pas été relu.
+@flazarde
+Françoise est la mère de Louis Ripon, couvreur. Elle est morte avant le mariage de son fils, en février 1779. Cela vient d'un relevé : l'acte n'a pas été relu.
+@frretat
+François est sabotier à Préveranges. Il est nommé au mariage de son fils Nicolas, en février 1788. On ne connaît pas ses dates.
+@lgansouinat
+Louise est la femme de François Rétat, sabotier à Préveranges. Elle est nommée au mariage de son fils Nicolas, en 1788. L'orthographe de son nom reste à confirmer.
+@giautissier
+Gilbert épouse Marie Tissier à Préveranges, en novembre 1755. Leur fille Marie se marie dans la même commune en 1788. L'acte de 1755 est connu par un relevé.
+@matissier
+Marie épouse Gilbert Autissier à Préveranges, en novembre 1755, selon un relevé. Elle est nommée au mariage de sa fille Marie, en 1788.
+@savignat
+Gilberte se marie à Clugnat en février 1768 avec François Floquet, un métayer. C'est une double noce. Leur fils Léonard naît l'année suivante, au domaine de Bussière, et porte le prénom de son grand-père et parrain, Léonard Savignat. Michel, l'ancêtre de Camille, naît en 1775. On l'appelle aussi Berthe.
+@jfuret0
+Jean est le père d'un autre Jean Furet, né en 1772. Il est en vie en octobre 1802, au mariage de ce fils à Saint-Silvain-Bas-le-Roc, dans la Creuse.
+@jbouresse
+Jeanne est la mère de Jean Furet. Elle est en vie au mariage de son fils à Saint-Silvain-Bas-le-Roc, en octobre 1802. Son nom est difficile à lire.
+@fbrody
+François est cultivateur à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la Creuse. Il a 72 ans et il est veuf quand sa fille Marie se marie, en octobre 1802.
+@mcapillon
+Marie est la femme de François Brody, cultivateur à La Roussille, dans la Creuse. Sa fille Marie naît en 1778. Elle est morte avant octobre 1802.
+@chgeoffroy0
+Charles vit à La Faye-Chapon, à Clugnat. Il perd sa femme en 1788 et meurt à son tour en juillet 1807. Il laisse un peu plus de 3 hectares, que ses héritiers partagent en 1846. Son petit-fils porte son prénom.
+@jaupetit
+Jeanne meurt à La Faye-Chapon, à Clugnat, en décembre 1788. Son fils Pierre Geoffroy est encore un enfant. C'est l'acte de mariage de Pierre, en 1808, qui donne cette date.
+@jadenis
+Jean meurt à La Faye-Chapon, à Clugnat, en juin 1789. Sa fille Catherine a environ 4 ans. On connaît cette date par le mariage de Catherine, en 1808.
+@mportet
+Marie est veuve en 1789, avec une petite fille, Catherine. Elle est présente à son mariage, à Clugnat, en février 1808. Une Catherine Portet vit dans la même commune. On ne sait pas si elles sont parentes.
+@etdemaison
+Étienne est cultivateur à Clugnat. Il est présent en mars 1821 au mariage de son fils Charles, né à La Faye-Chapon.
+@caportet
+Catherine est cultivatrice à Clugnat. Elle est présente au mariage de son fils Charles Demaison, en 1821. Une autre ancêtre du même coin s'appelle Marie Portet, mais aucun lien n'est établi.
+@jbnadaud
+Jean-Baptiste est cultivateur. Sa fille Françoise naît à Rimondeix, dans la Creuse, en 1799. Il perd sa femme en 1806. Il est nommé au mariage de Françoise, en 1821.
+@maujourdhui
+Elle s'appelle vraiment Aujourd'hui : c'est son nom de famille. Marie meurt à Rimondeix, dans la Creuse, en septembre 1806. Sa fille Françoise a 7 ans.
+@jberth0
+Jean vit aux Courtiaux, à Clugnat. Il assiste au mariage de ses fils Clément, en 1810, et Jean, en 1827. Il est deux fois l'ancêtre de Camille : un fils de Clément a épousé une fille de Jean. Sa maison passe à Antoine Berthomier en 1843.
+@jgalland
+Jeanne meurt aux Courtiaux, à Clugnat, en novembre 1802. Son fils Jean a 8 ans. Elle est deux fois l'ancêtre de Camille, par ses fils Clément et Jean. Les deux actes qui donnent la date de sa mort ne sont pas d'accord, à un jour près.
+@pbrunet
+Pierre est maçon à Clugnat, dans la Creuse. En 1810, il marie sa fille Anne à un autre maçon, Clément Berthomier. Il est veuf depuis 1798.
+@jjannet
+Jeanne meurt aux Courtiaux, à Clugnat, en septembre 1798. Sa fille Anne a 7 ans. Son nom se lit Jannet ou Jaunet.
+@jvernaudon
+Jean habite au Theix, dans la Creuse. Il assiste au mariage de sa fille Gilberte à Clugnat, en février 1827. On ne connaît pas ses dates.
+@maaupetit
+Marie habite au Theix, dans la Creuse, avec Jean Vernaudon. Elle assiste au mariage de sa fille Gilberte, en février 1827. Une autre ancêtre de Clugnat s'appelle Jeanne Aupetit. Aucun lien n'est connu.
+@dussous
+Marguerite épouse Étienne Beaujard à Bussière-Saint-Georges, en février 1776. Son père, un couvreur de Bétête, est déjà mort. Elle a au moins quatre enfants. Gabriel, l'ancêtre de Camille, naît en 1794. Deux de ses filles s'appellent Marie : on dit « la jeune » pour la seconde.
+@jbourdeau
+Jean meurt à Bussière-Saint-Georges, dans la Creuse, le 4 mars 1803. Ses deux filles, appelées toutes les deux Marie, se marient le même jour, le 31 décembre 1814.
+@lacore
+Antoinette est la mère de Marie Bourdeau. Elle est nommée au mariage de sa fille à Nouzerines, le 31 décembre 1814. Son nom est difficile à lire.
+@jladet
+Jean est propriétaire à Nouzerines, dans la Creuse. Son hameau se lit « Montgoint ». Il est veuf quand son fils Barthélemy se marie, en février 1823.
+@gladure
+Gilberte est la mère de Barthélemy Ladet, né en 1797. Elle est morte avant février 1823. L'acte la dit morte en l'an III, soit 1794 ou 1795 : c'est impossible, son fils n'était pas né. On l'appelle aussi Berthe.
+@jbord
+Jean est colon à Fugères, à Boussac-Bourg : il cultive la terre d'un autre et partage la récolte. Il est en vie en février 1823, au mariage de sa fille Marie, qui a 17 ans.
+@jsavignat
+Jeanne travaille la terre à Boussac-Bourg avec son mari, Jean Bord. L'acte de 1823 la dit « colon », comme lui. Elle est au mariage de sa fille Marie, cette année-là.
+@etgendreau
+Étienne est laboureur à Boischevron, à Nouzerines. Il a au moins quatre enfants. Louise, l'ancêtre de Camille, est baptisée en mai 1779. L'acte de décès de Louise, en 1849, a permis de retrouver ses parents. Le mariage d'Étienne reste introuvable.
+@arabillon
+Anne vit à Boischevron, à Nouzerines, avec Étienne Gendreau. Ses enfants Jacques, Magdeleine, Louise et Silvain naissent à partir de 1772. Au baptême de Louise, en 1779, la marraine s'appelle Louise Rebillon : elle porte le nom d'Anne, écrit un peu autrement.
+@mabourdon
+Marie vient du bourg de Malleret. En janvier 1772, elle épouse Barthélemy Thomas à Nouzerines. Le même jour, sa sœur Jeanne épouse Jean, le frère de Barthélemy. Son fils Antoine naît en 1775. Elle est morte avant qu'il se marie, en janvier 1793.
+@jejannot0
+Jean est laboureur à Nouzerines. Sa fille Jeanne naît en 1772. Il est mort avant janvier 1793, quand Jeanne et son frère Pierre se marient le même matin.
+@mdoizon
+Marie est veuve de Jean Jannot, laboureur à Nouzerines. En janvier 1793, elle marie deux enfants le même matin, Pierre puis Jeanne, à une heure d'écart.
+@leonardr
+Léonard est laboureur au Batteix, à Châtelus-Malvaleix. Les Rapinat vivent encore dans ce hameau un siècle plus tard. Son fils, Léonard aussi, se marie en 1785. Il est encore en vie en 1792.
+@capton
+Jeanne est la femme de Léonard Rapinat, laboureur au Batteix. En octobre 1786, elle est la marraine de son petit-fils Pierre. Son mariage n'est pas retrouvé.
+@jemazurier0
+Jean est manœuvre au Bost, à Genouillac, dans la Creuse : il fait les travaux de force. Il est mort avant février 1782. Son fils Léonard, encore mineur, se marie alors sans père ni mère.
+@frrobin
+Françoise vit au Bost, à Genouillac, avec Jean Mazurier. Elle est morte avant février 1782, comme son mari. Leur fils Léonard n'est pas encore majeur.
+@siparise
+Silvain est manœuvre à Puymaury, à Saint-Dizier-les-Domaines. En février 1782, il est veuf et marie sa fille Agathe à Léonard Mazurier, un orphelin mineur. Il devient le curateur de son gendre : devant la loi, il répond de lui.
+@jejanicot
+Jeanne est la femme de Silvain Parisé, manœuvre à Puymaury. Elle est morte avant février 1782, quand sa fille Agathe se marie.
+@meardon
+Anne est la femme d'un Gilbert Auvity, au début du XVIIIe siècle. Leur fils Pierre naît vers 1710. Elle est morte avant mars 1734. Son nom est aussi écrit Merdon ou Mardon. Son mariage n'est pas retrouvé.
+@macotineau
+Martin est le père de Gilbert Cotineau, sabotier. Il est nommé au mariage de son fils à Préveranges, en février 1755. On ne sait rien de plus.
+@mgadeix
+Marguerite est la mère de Gilbert Cotineau, sabotier. Elle est nommée au mariage de son fils à Préveranges, en 1755. On ne sait rien de plus.
+@mivale
+Michel épouse Marguerite Bonnefoy à Préveranges, en février 1725. Leur fille Françoise naît en 1734. Il est peut-être né en septembre 1698. Tout cela vient d'un relevé : les actes n'ont pas été relus.
+@mbonnefoy
+Marguerite épouse Michel Valé à Préveranges, en février 1725. Leur fille Françoise naît en 1734. Ces dates viennent d'un relevé, pas des actes.
+@jduverger
+Jean meurt à Préveranges en août 1733, à 35 ans. Sa fille Anne en a 5. Sa veuve, Martine Julien, se remarie six mois plus tard. Ces dates viennent d'un relevé : les actes n'ont pas été relus.
+@majulien
+Martine se marie deux fois, et ses deux mariages mènent à Camille. Avec Jean Duverger, elle a une fille, Anne, en 1728. Jean meurt en août 1733. Six mois plus tard, elle épouse Charles Moutat, et leur fils Pierre naît en 1737.
+En 1812, un descendant d'Anne, Charles Dagois, épouse une descendante de Pierre, Catherine Duplaix.
+@niduplaix
+Nicolas est journalier : il se loue à la journée. On le connaît par un relevé du mariage de son fils Antoine, en 1744. L'acte n'a pas été relu.
+@mlaborde
+Marie est la femme de Nicolas Duplaix, un journalier. Elle est nommée dans le relevé du mariage de son fils Antoine, en 1744. On ne sait rien de plus.
+@anbesicaut
+Antoine est journalier. Sa fille Anne se marie en 1744. Il meurt à Saint-Priest-la-Marche, dans le Cher, en octobre 1747, à 50 ans. Ces dates viennent d'un relevé, pas des actes.
+@msalaise
+Marguerite est la femme d'Antoine Besicaut, un journalier. Elle est nommée dans le relevé du mariage de sa fille Anne, en 1744. On ne sait rien de plus.
+@chmoutat
+Charles naît à Préveranges en janvier 1700. À 34 ans, il épouse Martine Julien, veuve depuis six mois et mère d'une petite Anne. Leur fils Pierre naît en 1737. Charles meurt en avril 1756, deux mois après le mariage de Pierre.
+@guquillet
+Guillaume est le père de Marguerite, mariée à Préveranges en février 1756. L'acte de ce mariage est le seul qui parle de lui.
+@cboursau
+Catherine est la mère de Marguerite Quillet. Elle est nommée au mariage de sa fille à Préveranges, en février 1756. On ne sait rien de plus.
+@guautissier
+Guillaume est le père de Gilbert Autissier. On le connaît par un relevé du mariage de son fils, à Préveranges, en 1755. L'acte n'a pas été relu.
+@mabourseau
+Marie est la mère de Gilbert Autissier. Elle est nommée dans le relevé du mariage de son fils, à Préveranges, en 1755. On ne sait rien de plus.
+@letissier
+Léonard est le père de Marie Tissier. On le connaît par un relevé du mariage de sa fille, à Préveranges, en 1755. L'acte n'a pas été relu.
+@giducluseau
+Gilberte est la mère de Marie Tissier. Elle est nommée dans le relevé du mariage de sa fille, à Préveranges, en 1755. On ne sait rien de plus.
+@devenat
+Jeanne est veuve de Jean Chezault, de Vigoulant, quand elle épouse Jean Floquet à Préveranges, en juillet 1730. Pour lui, c'est le quatrième mariage. Ils ont deux fils, François en 1736 et Pierre en 1739. François est l'ancêtre de Camille.
+@lsavignat
+Léonard marie sa fille Gilberte à Clugnat, en février 1768. L'année suivante, il est le parrain de son petit-fils, qui reçoit son prénom. Il est veuf.
+@amicheau
+Silvaine est la femme de Léonard Savignat. Elle est morte avant février 1768, quand sa fille Gilberte se marie à Clugnat. On ne sait rien de plus.
+@butte
+Marie épouse René Beaujard à Bussière-Saint-Georges, en février 1753. C'est une double noce : le même jour, Étienne, le frère de René, épouse Marguerite Butte. Elle a au moins deux fils, Étienne et Gilbert.
+@jdussous
+Jean est couvreur à Bétête, dans la Creuse. Il est mort avant février 1776, quand sa fille Marguerite épouse Étienne Beaujard.
+@rapin
+Marguerite est de Bétête, dans la Creuse. Son mari, Jean Dussous, est couvreur. Elle est nommée au mariage de sa fille, en février 1776.
+@anthomas0
+Antoine vit à La Chinaud, un hameau de Nouzerines. En janvier 1772, il est veuf et marie deux fils le même jour, Barthélemy et Jean, à deux sœurs. Il ne sait pas signer.
+@jejannotT
+Jeanne est la femme d'Antoine Thomas, de La Chinaud, à Nouzerines. Elle est morte avant janvier 1772. Son petit-fils épousera une autre Jeanne Jannot. On ne sait pas si elles sont parentes.
+@josbourdon
+Joseph est du bourg de Malleret. Il est mort avant janvier 1772, quand ses filles Marie et Jeanne épousent deux frères le même jour, à Nouzerines.
+@mducarteron
+Marguerite est du bourg de Malleret. Ses filles Marie et Jeanne se marient le même jour, avec deux frères, en janvier 1772. On ne connaît pas ses dates.
+@clvallee
+Claude est le père de Michel Valé. On le connaît par un relevé du mariage de son fils, à Préveranges, en 1725. L'acte n'a pas été relu.
+@lerobinet
+Léonarde est la mère de Michel Valé. Elle est nommée dans le relevé du mariage de son fils, à Préveranges, en 1725. On ne sait rien de plus.
+@gibonnefoy
+Gilbert est le père de Marguerite Bonnefoy. On le connaît par un relevé du mariage de sa fille, à Préveranges, en 1725. L'acte n'a pas été relu.
+@anretat
+Anne est la mère de Marguerite Bonnefoy. Elle est nommée dans le relevé du mariage de sa fille, à Préveranges, en 1725. On ne sait rien de plus.
+@lemoutat
+Léonard épouse Martine Merot à Préveranges, en février 1687. Leur fils Charles naît en janvier 1700. Le mariage est connu par un relevé : l'acte n'a pas été relu.
+@mamerot
+Martine épouse Léonard Moutat à Préveranges, en février 1687, selon un relevé. Leur fils Charles naît en 1700. Sa mère s'appelle Dagois, comme d'autres ancêtres de Camille. On ne sait pas s'ils sont parents.
+@desbordesm
+Marguerite est la femme de Silvain Floquet, cardeur à Vijon, dans l'Indre. Elle a cinq filles entre 1673 et 1685 : Martine, trois Jeanne, puis Marie. Elle est très probablement aussi la mère de Jean, l'ancêtre de Camille. En 1680, le curé laisse un blanc à la place de son nom.
+@jemoutat
+Jean est le père de Léonard Moutat. On le connaît par un relevé du mariage de son fils, à Préveranges, en 1687. L'acte n'a pas été relu.
+@sibujon
+Silvaine est la mère de Léonard Moutat. Elle est nommée dans le relevé du mariage de son fils, à Préveranges, en 1687. On ne sait rien de plus.
+@jemerot
+Jean est le père de Martine Merot. On le connaît par un relevé du mariage de sa fille, à Préveranges, en 1687. L'acte n'a pas été relu.
+@madagois
+Martine est la mère de Martine Merot. Elle est nommée dans le relevé du mariage de sa fille, à Préveranges, en 1687. D'autres Dagois sont dans l'arbre de Camille, mais on ne sait pas s'ils sont de la même famille.
+@gendraud
+Jeanne épouse Martin Beaujard à Bussière-Saint-Georges, le 25 novembre 1692. Le même jour, sa sœur, qui s'appelle aussi Jeanne, épouse Gabriel, le frère de Martin. Elle a au moins huit enfants. Jean, l'ancêtre de Camille, naît en 1700. Son nom change d'un acte à l'autre : Gendros, Andros, Andraud.
+@fmerot
+François est le père de Françoise Merot. Il est mort avant février 1720, quand elle épouse Jean Beaujard. On ne sait rien de plus.
+@aujaure
+Gilberte est la mère de Françoise Merot. Elle est nommée au mariage de sa fille, en février 1720. Son nom est difficile à lire.
 '''
 def vies(P):
     o={};k=None
