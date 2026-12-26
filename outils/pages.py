@@ -1774,3 +1774,17 @@ page('gendreau-1849','deces-louise-gendreau-marie-thomas-1849',F+'branches-bloqu
   ('ou','lieu','Où elle meurt',"en sa maison, sise au lieu du Boischevron","",[v(985,320,1105,314,18),v(245,377,612,354,18)])],
  ["L'an mil huit cent quarante-neuf, le dix-huit juin, à dix heures du matin, par devant nous Pierre Antoine Beaufils, maire (…) de Nouzerines, (…) sont comparus {fils|Étienne Jannot}, âgé de quarante-sept ans, propriétaire cultivateur demeurant au lieu du Boischevron, {fils|fils à la défunte}, et {frere|Silvain Gendreau, âgé de cinquante-sept ans}, aussi propriétaire cultivateur, (…) frère à la défunte, lesquels nous ont déclaré que {quand|le dix-sept de ce mois, à sept heures du soir}, {louise|Louise Gendreau, âgée de soixante-dix ans}, sans profession, {veuve|veuve de Marien Jannot}, {par|fille de feu Étienne Gendreau et de feue Anne Rabillon}, (…) est décédée {ou|en sa maison, sise au lieu du Boischevron}. (…) Ils ont déclaré ne savoir signer. Beaufils, maire.","En marge : {marge|Décès de Gendreau Louise}."],
  mots=[['Feu, feue',"Déjà mort, déjà morte."]],apports=[['Prouvé',"Les parents de Louise, son mariage avec Marien et son fils Étienne."]])
+
+# Floquet, de Vijon
+v=g(470,810,.3375)
+page('vijon-1673','bapteme-martine-floquet-1673-vijon',BN+'Naissance-Martine-Floquet-fille-Silvain-1673-Vijon-vue226.jpg',"Une fille de Silvain, cardeur",[465,805,1150,1215],
+ "C'est le plus ancien acte connu sur les Floquet de la famille. Il donne enfin le métier de Silvain. Le curé écrit « Floque ».",
+ [('date','temoin','La date',"le dernier jour du mois d'octobre mil six cent soixante et treize","Le 31 octobre 1673, sous Louis XIV.",[v(50,175,1850,85,60),v(80,265,800,240,50)]),
+  ('ne','epoux','L\'enfant',"a été baptisée Martine","C'est très probablement une grande sœur de Jean Floquet.",[v(960,215,1900,160,50)]),
+  ('pere','parent','Le père',"fille de Silvain Floque, cardeur","Un cardeur peigne la laine avant qu'on la file.",[v(80,330,1370,265,56)]),
+  ('mere','parent','La mère',"et de Marguerite Desbordes sa femme","Ils sont donc mariés. L'acte de leur mariage n'est pas retrouvé.",[v(110,425,1450,350,56)]),
+  ('parrain','temoin','Le parrain',"son parrain Jean Desbordes","Il porte le nom de la mère. C'est peut-être un parent, l'acte ne le dit pas.",[v(80,535,930,470,56)]),
+  ('signe','lieu','Le curé signe',"Bordas, curé de Vijon","Le parrain et la marraine ne savent pas écrire.",[v(950,1000,1800,900,120)])],
+ ["{date|Le dernier jour du mois d'octobre mil six cent soixante et treize}, {ne|a été baptisée Martine}, {pere|fille de Silvain Floque, cardeur}, {mere|et de Marguerite Desbordes sa femme}. A été {parrain|son parrain Jean Desbordes}, la marraine Martine Athomas. Fait par moi, curé soussigné (…), qui ont dit ne savoir signer avec lesdits parrain et marraine.","Signature : {signe|Bordas, curé de Vijon}."],
+ mots=[['Cardeur',"L'ouvrier qui démêle et peigne la laine, avant qu'on en fasse du fil."]],
+ apports=[['Prouvé',"Silvain Floquet et Marguerite Desbordes sont mariés et vivent à Vijon."],['Très probable',"Ce sont les parents de Jean Floquet, l'ancêtre de Camille : son mariage de 1707 donne les mêmes noms."],['Lecture incertaine',"Le nom de la marraine."]])

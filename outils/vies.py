@@ -139,7 +139,8 @@ François quitte Préveranges pour Clugnat, où vit déjà son demi-frère Claud
 Jean est journalier au village de Mont, à Préveranges. Il se marie quatre fois : avec Françoise Blondet en 1707, Marguerite Maginaux, Jeanne Laville en 1718, puis Jeanne Devenat en 1730. Camille descend du dernier mariage.
 Il est enterré en octobre 1758, à environ 76 ans. Le curé écrit « veuf en quatrième noce ». Son fils Claude, laboureur à Clugnat, est présent.
 @silvainf
-Silvain est connu par un seul acte, le mariage de Jean en 1707. Le bord de la page est déchiré juste avant son nom. Un couple aux mêmes noms, Silvain et Marguerite Desbordes, fait baptiser deux filles à Vijon, dans l'Indre, en 1682 et en 1685. C'est très probablement le même.
+Silvain est cardeur : il peigne la laine avant qu'on la file. Il vit à Vijon, dans l'Indre, avec sa femme, Marguerite Desbordes. Ils y font baptiser cinq filles entre 1673 et 1685.
+Le mariage de Jean Floquet, en 1707, donne les mêmes noms pour ses parents. Le bord de la page est déchiré juste avant celui du père. C'est très probablement le même Silvain.
 @justin
 Justin naît à La Forge, à Bussière-Saint-Georges. Il a deux petits frères, Jean, né en 1901, et Maurice, né en 1904. Il a 16 ans quand son père est blessé à Verdun.
 Il part au service en mars 1920, au 121e régiment d'infanterie. Un mois plus tard, il est à l'hôpital de Montluçon : son genou droit est infecté. Il en sort avec le genou bloqué et une jambe raccourcie de près de 6 cm. L'armée le garde deux ans, puis lui verse une pension de 60 %.
