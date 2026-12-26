@@ -497,7 +497,7 @@ Jean Pierre et sa femme Jeanne Chambonnet vivaient dans le même hameau, Magnano
 @jpourchy
 Jean Auguste signe « Pourchi ». Il naît à Agnielles, un village des Hautes-Alpes aujourd'hui dans la commune d'Aspres-sur-Buëch. Au tirage au sort, à 20 ans, on le juge trop faible pour l'armée. Il quitte la montagne pour le chemin de fer. En 1875, il est employé à Veynes, en 1896 il habite Reillanne, en 1911 il est concierge à Avignon, à près de 70 ans.
 @uzet
-Angélique naît à Vitrolles, dans les Hautes-Alpes. Son acte de naissance laisse en blanc le nom de sa mère. C'est le recensement de 1851 qui le donne : elle a 3 ans et vit avec ses parents et ses grands-parents au hameau Les Amieux.
+Angélique naît à Vitrolles, dans les Hautes-Alpes. Son acte de naissance laisse en blanc le nom de sa mère. C'est le recensement de 1851 qui le donne : elle a 3 ans et vit avec ses parents et ses grands-parents au hameau Les Amieux. La famille s'installe ensuite à La Faurie, dans la maison de sa mère.
 En 1886, elle habite Saint-Genis avec Jean Auguste, garde-barrière, et trois de leurs filles. En 1911, ils sont concierges à Avignon. Leur mariage reste à trouver.
 @pmpourchy
 À 20 ans, Pierre Michel est berger dans les Bouches-du-Rhône. Au tirage au sort, son père se présente à sa place, et l'armée le libère en avril 1826. Il est ensuite cultivateur à Agnielles. Il sait signer, « pierre pourchi », quand son père ne sait pas.
@@ -562,11 +562,12 @@ Ce Jean porte le même prénom que son frère aîné, l'ancêtre de Camille. Il 
 Il part soldat en novembre 1879. Il est en Tunisie du 17 octobre 1881 au 4 juin 1883. Il avait gagné le rang de soldat de première classe, et l'a perdu trois mois après par punition. L'armée lui refuse le certificat de bonne conduite.
 En 1884, il habite Fresne, dans la région de Reims, puis Menetou-Salon, dans le Cher, en juin 1885. Il rentre au pays en août.
 @etuzest
-Jean Étienne est cultivateur au hameau Les Amieux, à Vitrolles. En 1851, trois générations vivent sous son toit : ses parents, sa femme et sa fille Angélique.
+Jean Étienne naît à Vitrolles en 1820. À 20 ans, il tire au sort pour l'armée et sort le numéro 8. On s'arrête au numéro 5 : il n'a sans doute pas été appelé.
+En 1851, trois générations vivent sous son toit, aux Amieux : ses parents, sa femme et sa fille Angélique. Il reprend ensuite la ferme de son beau-père, à La Faurie : une maison et sept hectares.
 Il ne sait pas signer. Selon les actes, on écrit son nom Uzès, Uzest ou Uzet, et on l'appelle même une fois Simon, comme son père. En 1856, il perd son petit garçon, Jean Étienne Joseph, qui n'a pas encore 2 ans.
 @lgrimaud
-Le recensement de 1851 l'appelle Élisabeth. À la naissance de son fils, en 1854, elle est Louise, 46 ans, au hameau Notre-Dame de La Faurie. En 1856, elle devient Marie Louise.
-Une Louise Grimaud naît justement à La Faurie, dans ce hameau, en décembre 1808. C'est très probablement elle.
+Louise naît à La Faurie, au hameau Notre-Dame, en décembre 1808. À 27 ans, elle vit encore chez ses parents. Le recensement de 1851 l'appelle Élisabeth. À la naissance de son fils, en 1854, elle est Louise. En 1856, elle devient Marie Louise.
+Vers 1850, son mari, Jean Étienne Uzès, reprend la ferme de son père. Elle revient donc vivre dans la maison où elle a grandi.
 @simuzest
 Simon vient d'Esparron, le village d'à côté. Il est cultivateur à Vitrolles, où il meurt en 1852, à 75 ans.
 @antberb
@@ -583,36 +584,39 @@ Esprit se marie à Rasteau en octobre 1665, au début du règne de Louis XIV. De
 Jean est serrurier à Orange, mais il est né à Claret, dans l'Hérault. Il épouse Jeanne Rouvier en décembre 1792. Il meurt rue Juiverie en 1832.
 Deux de ses filles comptent dans l'arbre : Élisabeth, la mère d'Antoine Roch Velay, et Suzanne, la mère de Rosalie Buisson.
 @ssaumade
-Suzanne est couturière à Avignon quand elle épouse Claude Buisson, un serrurier plus jeune qu'elle. Elle meurt en 1863 à Vedène, à l'usine de Beauport. Onze mois plus tard, sa fille Rosalie épouse Antoine Roch Velay, le fils de sa sœur.
+Suzanne est couturière à Avignon quand elle épouse Claude Buisson, un serrurier plus jeune qu'elle. Elle meurt en 1863 à Vedène, à l'usine de Beauport, une grande fabrique de teinture rouge. Onze mois plus tard, sa fille Rosalie épouse Antoine Roch Velay, le fils de sa sœur.
 @cbuisson
 Claude vient de Mâcon. À la fin de 1841, il est ouvrier serrurier à Avignon, rue Four de la Terre. Il est encore mineur, donc de moins de 25 ans. Au mariage de sa fille, en 1864, il est mécanicien.
 @lcrouzet
-Louis naît à Saint-Laurent-d'Olt en 1831, fils de charpentier. Quand il se marie à Rodez, en 1857, il est déjà « militaire retraité », à 26 ans. On ne sait pas encore pourquoi.
-Il revient au village, où il est cultivateur, puis garde champêtre.
+Louis naît à Saint-Laurent-d'Olt en 1831, fils de menuisier. Il est soldat au 95e régiment de ligne pendant deux ans et cinq mois, avec deux campagnes, probablement en Crimée. En août 1856, il quitte l'armée avec une pension de 388 francs par an. Quand il se marie à Rodez, en 1857, il est « militaire retraité », à 26 ans.
+Il revient au village, où il est cultivateur, puis garde champêtre. En 1876, il a sept enfants à la maison. En 1880, il signe comme témoin presque tous les décès de la commune. En 1891, il se dit « ex militaire ». La date de sa mort reste à trouver.
 @kunglas
-Son nom a longtemps été mal lu : Kunglas, puis Kungles. Quatre actes donnent le bon, Kangle ou Kanglès. Marie est couturière à Rodez, fille d'un menuisier. Elle a 18 ans à son mariage.
+Son nom a longtemps été mal lu : Kunglas, puis Kungles. Les actes donnent le bon, Kanglès. Marie est couturière à Rodez, fille d'un menuisier. Elle a 18 ans à son mariage.
+Elle suit Louis à Saint-Laurent-d'Olt. En 1876, sept enfants vivent avec eux. Elle y meurt en mai 1894, avant son mari.
 @askangle
 Antoine Sébastien naît à Rodez, fils d'un cordonnier. Il devient menuisier et se marie à Saint-Laurent-d'Olt en 1836. En 1857, il est revenu vivre à Rodez.
 @lcrouzet0
-Louis est menuisier, puis charpentier, fils d'un maçon. Il épouse Marguerite Aldebert le 31 décembre 1827.
+Louis est menuisier, puis charpentier, fils d'un maçon. Il épouse Marguerite Aldebert le 31 décembre 1827. Il meurt chez lui, à Saint-Laurent-d'Olt, en décembre 1873, à sept heures du matin. Il est de nouveau dit menuisier, à 73 ans.
 @jbeydon
-Jean Pierre naît à Mézilhac, dans la montagne ardéchoise, le 2 janvier 1805. Ses deux parents s'appellent Beydon. Cultivateur, il devient maire du village : en 1847, il signe lui-même l'acte de naissance de sa fille Élisa. Il meurt à 82 ans.
+Jean Pierre naît à Mézilhac, dans la montagne ardéchoise, le 2 janvier 1805. Ses deux parents s'appellent Beydon. Il est cultivateur, puis propriétaire, au mas de Saint-Brint : une seule maison, au milieu des prés.
+En 1846 et en 1851, il est maire. En 1847, il signe lui-même l'acte de naissance de sa fille Élisa. Il a aussi cinq fils. Veuf, il vit encore à Saint-Brint en 1866, avec deux de ses enfants et deux domestiques. Il meurt à 82 ans.
 @jsanial
 Jean est tisserand au hameau de Sardige, comme son père. Il se marie en 1810 avec Rose Armandon.
 @jdumery
 Jean naît à Chazeix, un hameau de Lavaufranche. Son demi-frère, plus âgé de deux ans, s'appelle Jean, lui aussi. Le 26 février 1827, les deux Jean épousent deux sœurs, Gilberte et Marie Trompat, à une heure d'écart.
+En 1835, il reçoit le moulin à draps de son beau-père. Il le cède à son frère deux ans plus tard. À Chazeix, il a une maison et jusqu'à sept hectares. Il meurt à Saint-Marien en 1849.
 @trompat
 Gilberte est la fille d'un meunier. Elle naît au moulin de Malleret. Le jour de son mariage, elle est la seule des mariés à savoir écrire : elle signe son nom, en lettres bien rondes.
 @smegret
 Silvain est cultivateur à Châtelus-Malvaleix. Veuf, il se remarie en 1825 avec Jeanne Lauzanne. Sa mère s'appelle Marie Rapinat. En 1848, sa fille Catherine épouse un Rapinat : le lien entre les deux familles reste à trouver.
 @bladet
-Barthélemy est domestique dans une ferme quand il se marie, en 1823, puis maçon à Nouzerines. Il meurt à 50 ans. Sa femme, Marie Bord, le suit trois ans plus tard.
+Barthélemy est domestique dans une ferme quand il se marie, en 1823, puis maçon à Nouzerines. En 1832, il a une maison à lui, à Montjoint, avec un jardin et une part de grange. Il meurt à 50 ans. Sa femme, Marie Bord, le suit trois ans plus tard.
 @pcholin
 Pierre est cultivateur aux Plats, à Nouzerines, où il meurt à 48 ans, en 1871.
 @jeanfu
 Jean est cultivateur à La Roche, à Saint-Silvain-Bas-le-Roc. Il épouse Marie Brody à l'automne 1802, et meurt à La Roche en mars 1829.
 @vcotineau
-Vincent est meunier à Préveranges. En 1829, il épouse la fille d'un foulonnier, Marguerite Touzet, 16 ans. Il meurt au moulin de Saulzet en 1874.
+Vincent est meunier à Préveranges. En 1829, il épouse la fille d'un foulonnier, Marguerite Touzet, 16 ans. En 1872, il vit au moulin de Sauzé avec sept autres personnes, sur trois générations. Son fils François y est meunier, lui aussi. Vincent meurt au moulin en 1874.
 @micotineau
 Michel est le fils d'un sabotier de Préveranges. Journalier, il épouse en 1786 une jeune domestique, Jeanne Brun, qui a déjà perdu ses deux parents.
 @cltouzet
@@ -668,8 +672,8 @@ Les recensements la suivent de 1836 à 1866, au même endroit. En 1846, elle él
 Victoire naît à Mézilhac. Son père est tisserand et maçon. Elle épouse André Volle en 1836, à environ 22 ans. En 1851, André est cabaretier, et la famille vit au village avec ses enfants.
 Son nom est parfois écrit « Sagniol ». Elle est morte avant juin 1893.
 @vallete
-Marie Hortense a environ 40 ans à la naissance de sa fille Élisa, en 1847. Son mari, Jean Pierre Beydon, est alors maire de Mézilhac. Elle meurt avant le mariage d'Élisa, en 1873.
-On ne connaît ni ses parents, ni l'acte de son mariage. Il a été cherché dans une vingtaine de communes, sans succès.
+Marie Hortense vit au mas de Saint-Brint, à Mézilhac, avec son mari Jean Pierre Beydon, le maire du village. En 1846, elle a cinq fils. Élisa naît l'année suivante. En 1851, une servante et une bergère vivent avec eux.
+En 1866, son mari est veuf. On ne connaît ni ses parents, ni l'acte de son mariage. Il a été cherché dans une vingtaine de communes, sans succès.
 @jchamb
 Jeanne et son mari, Jean Pierre Aimé, sont voisins : leurs deux familles habitent le même hameau, Magnanoux, à Saint-Genest-Lachamp. Ils se marient en 1841. Elle a 20 ans.
 En 1846, ils vivent à Magnanoux avec les parents de Jean Pierre et trois domestiques. En 1861, ils sont à Combe de Mars avec quatre enfants. Elle est encore en vie en 1877, au mariage de son fils Henri.
@@ -722,9 +726,10 @@ Marguerite est veuve à partir de 1820. En janvier 1832, elle assiste au mariage
 @mrobert
 Marie est la grand-mère d'Angélique Uzest. En 1851, à 60 ans selon le recensement, elle vit au hameau des Amieux, à Vitrolles, avec son mari Simon. Trois générations habitent la même maison. Simon meurt l'année suivante. En 1861, elle est encore là, à 80 ans selon le nouveau recensement. Les deux âges ne vont pas ensemble : on ne connaît donc pas bien son année de naissance.
 @jpgrimaud
-Jean Pierre se marie à La Faurie, dans les Hautes-Alpes, le 29 janvier 1805, avec Marie Madeleine Roux. Leur fille Louise naît en décembre 1808. C'est très probablement la mère d'Angélique Uzest.
+Jean Pierre se marie à La Faurie, dans les Hautes-Alpes, le 29 janvier 1805, avec Marie Madeleine Roux. Il est cultivateur et propriétaire au hameau Notre-Dame : une petite maison, un jardin, une aire à battre et sept hectares.
+En 1836, il a 55 ans et sa fille Louise vit avec lui. Vers 1850, la ferme passe à son gendre, le père d'Angélique Uzest.
 @mmroux
-Marie Madeleine épouse Jean Pierre Grimaud à La Faurie, en janvier 1805. Leur fille Louise naît en 1808. On ne connaît d'elle que ces deux actes.
+Marie Madeleine épouse Jean Pierre Grimaud à La Faurie, en janvier 1805. Leur fille Louise naît en 1808. En 1836, Marie Madeleine a 52 ans et vit au hameau Notre-Dame avec son mari et Louise.
 @armandon
 Rose se marie en octobre 1810, à environ 36 ans, avec Jean Sanial, un tisserand de Mézilhac. Son père est cultivateur, et sa mère est déjà morte. Leur fille Victoire naît vers 1814.
 @jpbeydon0
@@ -755,6 +760,7 @@ Joseph Protais est maçon. Il est présent en 1852 au mariage de sa fille Zoé, 
 Apolline est la mère de Zoé Lepreux. Elle a environ 50 ans quand sa fille se marie, en décembre 1852. Son prénom est presque effacé sur l'acte : c'est peut-être Hélène.
 @maldebert
 Marguerite se marie un soir de réveillon, le 31 décembre 1827, à Saint-Laurent-d'Olt, dans l'Aveyron. Elle épouse Louis Crouzet, un fils de maçon. Son père, propriétaire cultivateur, est mort depuis douze ans. Leur fils Louis naît en 1831.
+Veuve en 1873, elle meurt en janvier 1887, à 84 ans. Deux voisins vont la déclarer : un ancien instituteur et le chantre de l'église.
 @mlacas
 Marie naît à Saint-Laurent-d'Olt. À 21 ans, elle y épouse Antoine Kanglès, un menuisier venu de Rodez. Leur fille Marie naît en 1838. Elle est encore en vie en 1857, quand cette fille se marie à son tour.
 @frlher
@@ -779,8 +785,11 @@ Albertine est fileuse, comme sa mère. Elle est baptisée à Hordain en novembre
 Félicité est fileuse à Iwuy. Son père est cultivateur. En août 1818, elle épouse Pierre Joseph Caplier, un tisserand. Ils ont 21 ans tous les deux. Leur fille Félicité naît sept mois après. Elle est là à son mariage, en 1841.
 @rtison
 Rosalie est fileuse à Hordain. En novembre 1821, elle épouse Charles Henri Leblanc, qui travaille dans une carrière. Elle a 25 ans, il en a 22. Leur fils Victor naît l'année suivante. Elle vit encore en décembre 1849, quand il se marie.
+@chsimon
+Charles Henri est journalier à Hordain, comme son frère Jean-Baptiste. Il meurt rue du Culot le 20 août 1849, à 58 ans, treize jours après lui.
 @jbsimon
-Jean-Baptiste est journalier à Hordain. En 1807, il épouse Marguerite Bara. Il a 25 ans. La mère de Jean-Baptiste s'appelle Bara, elle aussi. Il meurt en août 1849, à environ 67 ans, quatre mois avant le mariage de sa fille Lucie.
+Jean-Baptiste est journalier à Hordain. En 1807, il épouse Marguerite Bara. Il a 25 ans. La mère de Jean-Baptiste s'appelle Bara, elle aussi.
+Il meurt chez lui, rue du Pont, le 7 août 1849, à 67 ans. Son frère Charles Henri meurt treize jours plus tard. Cet été-là, plus de cinquante personnes meurent dans le village en six semaines, très probablement du choléra.
 @mbara
 Marguerite est fileuse. Elle épouse Jean-Baptiste Simon à Hordain, en 1807, à 23 ans. Leur fille Lucie naît en 1825. Elle est veuve depuis quatre mois quand Lucie se marie, en décembre 1849.
 @pcaze
@@ -1012,12 +1021,12 @@ Silvain meurt en 1885. Elle a 34 ans et quatre enfants, et elle reste chez ses b
 Anne naît à Bétête. Son père est couvreur aux Bracons, un hameau de la commune. À 23 ans, elle épouse Barthélemy Jannot, de Nouzerines.
 En 1866, les biens de son père sont partagés entre ses quatre enfants. Deux de ses filles s'appellent Anne : pour les distinguer, le registre écrit chaque part au nom du mari. Sa fille Marie Honorine a 10 ans quand Anne meurt, à 49 ans.
 @touzet
-Marguerite naît au moulin, à Préveranges. Son père y est foulonnier : il bat les draps de laine pour les rendre plus épais. Elle a 5 ans à la mort de sa mère. Elle se marie à 16 ans, en 1829, avec Vincent Cotineau, qui sera meunier.
-Elle vit jusqu'à 84 ans et meurt dans la commune où elle est née.
+Marguerite naît au moulin des Paumes, à Préveranges. Son père y est foulonnier : il bat les draps de laine pour les rendre plus épais. Elle a 5 ans à la mort de sa mère. Elle se marie à 16 ans, en 1829, avec Vincent Cotineau, qui sera meunier.
+En 1872, elle vit au moulin de Sauzé avec ses enfants et une petite-fille qui porte son prénom. Veuve, elle meurt à 84 ans à Marcot, le village voisin du moulin.
 @mretat
 Marie naît en pleine Révolution, en janvier 1794. Elle a 2 ans quand son père meurt. À 24 ans, elle épouse Michel Rupon à Préveranges. Elle meurt à Saint-Marien, dans la Creuse, à 39 ans. Son nom est aussi écrit « Reytat ».
 @ladet
-Jeanne naît à Nouzerines. Elle est domestique, puis cultivatrice. Elle a 23 ans quand elle épouse Antoine Beaujard, en juin 1850. Un an plus tard, sa mère meurt, et c'est Antoine qui va le déclarer.
+Jeanne naît à Nouzerines. Elle grandit très probablement à Montjoint, où son père a une maison. Elle est domestique, puis cultivatrice. Elle a 23 ans quand elle épouse Antoine Beaujard, en juin 1850. Un an plus tard, sa mère meurt, et c'est Antoine qui va le déclarer.
 Ils vivent au Verger, avec trois générations sous le même toit. Leur fils Silvain meurt en 1885. Jeanne et Antoine gardent alors avec eux leur belle-fille et ses quatre enfants. Elle y est encore en 1891.
 @desbordesp
 Pétronille est cultivatrice aux Plats, à Nouzerines, avec son mari Pierre Cholin. Il y meurt en avril 1871, à 48 ans. Elle est encore en vie en février 1876, au mariage de sa fille Anne. Son propre mariage n'est pas retrouvé.
@@ -1070,9 +1079,10 @@ Jean vit à Chazeix, dans la Creuse. Il perd sa première femme, Marie Naboudet,
 @emichon
 Élisabeth est la seconde compagne connue de Jean Dumery. Leur fils Jean naît en 1807. Elle est morte avant ce fils, qui meurt en mai 1849. Son nom se lit Michon ou Muchon.
 @ctrompat
-Claude est meunier à Boussac-Bourg, dans la Creuse. Le moulin s'appelle « Gros Leroux », si on lit bien. En février 1827, il marie deux de ses filles le même jour, à deux demi-frères.
+Claude est meunier à Grosleroux, un hameau de Boussac-Bourg, dans la Creuse. Il est propriétaire de deux moulins, l'un pour la farine, l'autre pour les draps de laine, avec une maison et deux hectares et demi, au bord de la Petite Creuse.
+En février 1827, il marie deux de ses filles le même jour, à deux demi-frères. En 1835, ses biens sont partagés en trois. Il est sans doute mort peu avant.
 @aagenin
-Anne est la femme du meunier Claude Trompat, à Boussac-Bourg. Elle est en vie en février 1827, quand sa fille Gilberte se marie, le même jour qu'une de ses sœurs. Son nom est difficile à lire.
+Anne est la femme du meunier Claude Trompat, au moulin de Grosleroux, à Boussac-Bourg. Elle est en vie en février 1827, quand sa fille Gilberte se marie, le même jour qu'une de ses sœurs. Son nom est difficile à lire.
 @cadenis
 Catherine naît à La Faye-Chapon, à Clugnat. Elle a environ 4 ans à la mort de son père. En 1808, elle est servante à Gadonnet quand elle épouse Pierre Geoffroy. Leur fils Charles naît en 1814. Elle est encore en vie en 1843, au mariage de ce fils.
 @chdemaison
@@ -1220,7 +1230,7 @@ Jean meurt à Bussière-Saint-Georges, dans la Creuse, le 4 mars 1803. Ses deux 
 @lacore
 Antoinette est la mère de Marie Bourdeau. Elle est nommée au mariage de sa fille à Nouzerines, le 31 décembre 1814. Son nom est difficile à lire.
 @jladet
-Jean est propriétaire à Nouzerines, dans la Creuse. Son hameau se lit « Montgoint ». Il est veuf quand son fils Barthélemy se marie, en février 1823.
+Jean est propriétaire à Nouzerines, dans la Creuse, au hameau de Montjoint. Il est veuf quand son fils Barthélemy se marie, en février 1823. Le registre du cadastre y donne une ferme de dix hectares à « Jean Ladet et ses neveux ». On ne sait pas si c'est lui ou un parent du même nom.
 @gladure
 Gilberte est la mère de Barthélemy Ladet, né en 1797. Elle est morte avant février 1823. L'acte la dit morte en l'an III, soit 1794 ou 1795 : c'est impossible, son fils n'était pas né. On l'appelle aussi Berthe.
 @jbord
