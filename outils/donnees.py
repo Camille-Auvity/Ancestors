@@ -133,7 +133,7 @@ def rel2(k):
     if r:return r
     p=P[k]
     if k in HA:
-        g=HA[k].bit_length()-1;return (('Mère' if F(k) else 'Père') if g==1 else ('arrière-'*(g-2)+('grand-mère' if F(k) else 'grand-père')).capitalize()+' d’André Hardy') if g<5 else f'Ancêtre d’André Hardy, {g} générations plus haut'
+        g=HA[k].bit_length()-1;return ((('Mère' if F(k) else 'Père') if g==1 else ('arrière-'*(g-2)+('grand-mère' if F(k) else 'grand-père')).capitalize())+' d’André Hardy') if g<5 else f'Ancêtre d’André Hardy, {g} générations plus haut'
     if p['fam']=='Hardy':return 'De la famille Hardy'
     for b,_ in CPL.get(k,[]):
         if b and rel(b):return ('Femme' if F(k) else 'Mari')+f' {de(prenom(b))}, {rel(b)[0].lower()+rel(b)[1:]}'
@@ -309,6 +309,50 @@ for i,f,t,l,c,d,qui,so,li in PHOTOS:
     if i in('zossen','schneidemuhl'):w_,h_=Image.open(f).size;b=(24,22,w_-24,h_-24)      # cadre noir de la numérisation
     W,H=tire(f,f'{SRC}images/photos/{i}.jpg',2000,82,b);tire(f'{SRC}images/photos/{i}.jpg',f'{SRC}images/photos/{i}-m.jpg',760,78)
     dl=[x['id'] for x in DOCS if x['f']==os.path.basename(f)];ph.append(dict(id=i,**({'do':dl[0]} if dl else {}),t=t,l=l,c=c,d=d,p=[SL[k] for k in qui.split()],s=so,li=li,w=W,h=H))
+# Sous le titre de chaque histoire : qui est la personne pour Camille. Clé choisie à la main quand la première de « qui » ne convient pas ; '' : rien
+LIEN={'tirage-au-sort': '', 'freres-et-neveux': '', 'macons': '', 'quarante-kilometres': '', 'chereix': 'camille', 'maisons-beaujard': 'justin', 'maisons-floquet': 'ernestine', 'maisons-auvity': 'victor', 'maisons-volle': 'elisev', 'maisons-velay': 'jules', 'maisons-lepreux': 'maurice', 'maisons-dagois': P['victor']['mere'], 'maisons-geoffroy': 'zelie', 'maisons-lhermitte': 'lhermitte', 'maisons-telle': 'telle', 'maisons-aime': 'aime', 'maisons-pourchy': 'pourchy', 'maisons-desjardins': 'georges', 'du-vin-au-rail': 'auguste', 'six-freres': 'victor', 'saumade': 'esaumade'}
+_nom=lambda k:f'{prenom(k)} {nomf(k)}' if P[k]['pre'].split()[0] not in('Marie','Jean','Pierre','Camille') else aff(k)
+def lien_camille(h):
+    k=LIEN.get(h['id'],h['qui'].split()[0])
+    if not k:return ''
+    n=SOSA.get(k);f=F(k);r=rel2_(k);nom=_nom(k);min=r[0].lower()+r[1:]
+    cote=lambda n:'père' if bin(n)[3]=='0' else 'mère'
+    if n and n.bit_length()-1<=5:return f"{nom} est l’{min}, du côté de sa {cote(n)}." if min[0]=='a' and cote(n)=='mère' else f"{nom} est {'l’' if min[0]=='a' else 'la ' if f else 'le '}{min}, du côté de son {cote(n)}." if cote(n)=='père' else f"{nom} est {'la' if f else 'le'} {min}, du côté de sa mère."
+    if n:
+        g=n.bit_length()-1;b=SO[n>>(g-3)];return f"{nom} est {'une' if f else 'un'} ancêtre de Camille, {g} générations plus haut, par {_nom(b)}, {'son arrière-grand-mère' if F(b) else 'son arrière-grand-père'}."
+    if 'André Hardy' in r:return f"{nom} est {'la' if f else 'le'} {min}, le second mari d’Yvette Desjardins, l’arrière-grand-mère de Camille."
+    return f"{nom} est {'la' if f else 'le'} {re.sub(r', (arrière|ancêtre|grand)',lambda m:', l’'+m[1] if m[1]!='grand' else ', le grand',min,count=1)}."
+# Mots d'autrefois : expliqués à la fin de chaque histoire qui les emploie
+LEX=[(r'cadastre','Le cadastre','Le plan et le registre de toutes les terres et de toutes les maisons, avec le nom des propriétaires. Il servait à calculer l’impôt.'),
+(r'recensement','Le recensement','La liste des habitants, maison par maison, refaite en général tous les cinq ans.'),
+(r'tables? des successions','La table des successions','Une liste tenue par l’administration des impôts : elle dit qui est mort, où, et ce qu’il laisse.'),
+(r'journaliers?|journalière','Journalier','Quelqu’un qui travaille à la journée chez les autres.'),
+(r'manouvrier','Manouvrier','Un ouvrier sans métier précis, payé à la journée.'),
+(r'laboureur','Laboureur','Un paysan qui a sa charrue et ses bêtes. Il est souvent un peu plus à l’aise que les autres.'),
+(r'métayers?|\bcolons?\b','Métayer, colon','Un paysan qui cultive la terre d’un autre et partage la récolte avec lui.'),
+(r'fermiers?\b','Fermier','Un paysan qui loue la terre et la ferme.'),
+(r'tisserand','Tisserand','Un homme qui tisse la toile, souvent chez lui.'),
+(r'\bcarrier\b','Carrier','Un ouvrier qui tire la pierre du sol.'),
+(r'cantonnier','Cantonnier','Un ouvrier qui entretient une route ou une voie de chemin de fer.'),
+(r'ajusteur','Ajusteur','Un ouvrier qui façonne et assemble des pièces de métal.'),
+(r'\bPLM\b','PLM','Paris-Lyon-Méditerranée, la compagnie de chemin de fer du Sud-Est.'),
+(r'\bmas de\b|\bun mas\b|même mas\b','Un mas','Dans le Sud, une ferme isolée ou un petit groupe de maisons.'),
+(r'maison commune','La maison commune','La mairie.'),
+(r'hospice','L’hospice','La maison où l’on accueillait les pauvres, les malades et les vieillards.'),
+(r'légitime\b','Légitimer','Reconnaître officiellement un enfant né avant le mariage de ses parents.'),
+(r'homonymes?','Homonyme','Quelqu’un qui porte le même nom, mais qui n’est pas la même personne.'),
+(r'cousine?s? germaine?s?','Cousins germains','Des cousins qui ont les mêmes grands-parents.'),
+(r'chef de ménage','Le chef de ménage','La personne au nom de qui la maison est comptée dans le recensement.'),
+(r'croix de guerre|citations?\b|\bcité\b','La citation, la croix de guerre','Une citation est un éloge écrit par l’armée après un acte de courage. Elle donne droit à une médaille, la croix de guerre.'),
+(r'conseil de révision','Le conseil de révision','L’examen médical que passaient les jeunes gens avant le service militaire.'),
+(r'insoumis','Insoumis','Celui qui ne se présente pas quand l’armée l’appelle.'),
+(r'tirailleurs','Les tirailleurs','Des régiments recrutés surtout en Afrique, avec des officiers français.'),
+(r'chasseurs à pied','Les chasseurs à pied','Des soldats d’infanterie, choisis à l’origine pour leur rapidité.'),
+(r'maréchal des logis','Maréchal des logis','Le grade de sergent dans la cavalerie, l’artillerie et les chars.'),
+(r'pupille de la Nation','Pupille de la Nation','Un enfant aidé par l’État parce que son père a été tué ou gravement touché par la guerre.'),
+(r'commission de réforme','La commission de réforme','Les médecins de l’armée qui décident si un soldat blessé ou malade a droit à une pension.')]
+def lexique(h):
+    t=' '.join([h['chapo'],*[v for q,v in h['corps'] if q in('t','h')]]);return [[a,b] for x,a,b in LEX if re.search(x,t)]
 hi=[]
 for h in HISTOIRES:
     im=h['img']
@@ -316,7 +360,7 @@ for h in HISTOIRES:
         a=json.load(open(f'{SRC}actes/{im[1:]}.json'));x0,y0,x1,y1=a['cadre'];tire(f'{SRC}{a["image"]}',f'{SRC}images/photos/acte-{im[1:]}-m.jpg',900,78,(x0,y0,x1,y1),1.5);im='acte-'+im[1:]
     if im[0]=='%':tire(f'{SRC}documents/{im[1:]}-v.jpg',f'{SRC}images/photos/doc-{im[1:]}-m.jpg',900,78,None,1.5);im='doc-'+im[1:]
     for t,v in h['corps']:assert t in('t','h') or (t=='v' and v=='antoine') or (t=='d' and v in DOC) or (t=='f' and any(x[0]==v for x in FEUILLES)) or (t=='a' and v in ACTES) or (t=='i' and any(x[0]==v for x in PHOTOS)),(h['id'],v)
-    hi.append(dict(h,img=im,qui=[SL[k] for k in h['qui'].split()]))
+    hi.append(dict(h,img=im,qui=[SL[k] for k in h['qui'].split()],lien=lien_camille(h),mots=lexique(h)))
 # --- fonds de carte légers (France) et carte complète filtrée
 def alleger(d,pas):
     o=[]

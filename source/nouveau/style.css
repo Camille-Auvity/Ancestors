@@ -491,3 +491,7 @@ polygon.doute{fill:#fff;fill-opacity:.01;stroke:var(--doute);stroke-width:5;stro
 .n-jour{border-top:2px solid var(--encre);margin:34px 0 60px;padding-top:16px}.n-jour h2{margin:0;font-size:32px;font-variant-numeric:lining-nums}.n-jour h2 small{font-family:"Alegreya Sans",sans-serif;font-weight:400;font-size:18px;color:var(--doux);margin-left:8px}
 .n-jour h3{font:700 22px/1.2 var(--titre);margin:28px 0 14px}.n-jour h3 small{font-weight:400;color:var(--doux);margin-left:4px}.n-jour .puces{justify-content:flex-start}.n-jour>.b{margin-top:18px}
 @media(max-width:940px) and (min-width:861px){#menu{padding:0 10px;gap:2px}#menu .marque{font-size:18px}#menu li a{padding:0 5px;font-size:15px}}
+
+.qui-est{font-size:19px;line-height:1.45;margin:16px 0 0;color:var(--doux)}
+.lexique{margin:40px 0 0}.lexique h2{font:700 24px/1.2 var(--titre);margin:0 0 12px}.lexique dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:16px 26px}.lexique dt{font-weight:700;font-size:18px}.lexique dd{margin:2px 0 0;font-size:18px;line-height:1.45}
+@media(max-width:700px){.lexique dl{grid-template-columns:1fr}}

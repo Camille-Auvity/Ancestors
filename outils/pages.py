@@ -1726,3 +1726,51 @@ page('pompignan-1640','bapteme-louis-saumade-1640',BN+'Bapteme-Louis-Saumade-164
   ('marraine','temoin','La marraine',"la marraine Françoise Saumade","Probablement la sœur du père.",[v(1005,190,1595,168,48)])],
  ["{date|L'an 1640 et le 23e de 7bre} {louis|a esté baptisé Louis Saumade}, {pere|fils d'Anthoine} {mere|et Jeanne Alary}. {parrain|Le parrin Estienne Roussel}, {marraine|la marrine Fran[çoise] Saumade}. Bonnardy [?], vicaire."],
  apports=[['Prouvé',"C'est bien l'ancêtre : il meurt en 1713 à 72 ans, et l'enterrement de sa mère, en 1705, le nomme."],['Lecture incertaine',"Le nom du vicaire."]])
+
+# ---------- Documents montrés sans explication dans trois histoires (relecture du 26/12)
+v=g(0,0,1.27)
+page('georges-54e','journal-54e-ri-1914-09-07-au-10',F+'desjardins/guerres/Journal-54e-RI-1914-09-07-au-10-Part1-vue26.jpg',"Le journal du 54e : quatre jours de septembre",[60,640,2286,1590],
+ "Chaque régiment tient un journal. Georges n'y est pas nommé, mais il est là. On lit la page de gauche, puis celle de droite.",
+ [('sept','lieu','Le 7 septembre',"Pas d'incidents, pas de pertes","Le régiment attend, près de Rembercourt, dans la Meuse.",[v(70,560,240,558,17),v(325,706,735,703,19)]),
+  ('obus','temoin','Le 8, un obus',"un obus percutant tomba à proximité du groupe, tuant sur le coup le lieutenant-colonel Boissaud et le commandant Ricq","En quelques secondes, le régiment perd deux de ses chefs.",[v(590,1060,840,1054,19),v(290,1102,830,1092,19),v(290,1140,815,1128,20),v(285,1172,370,1170,19)]),
+  ('nuit','temoin','La nuit du 9',"une attaque de nuit de l'ennemi sur ce point est en cours","Deux compagnies arrivent à minuit, en plein combat.",[v(1505,777,1715,773,19),v(1120,812,1680,810,19),v(1125,845,1355,848,18)]),
+  ('dix','temoin','Le 10',"Le régiment est alerté à 0 h, l'ennemi prononce une attaque sur notre front","",[v(940,1026,1090,1024,18),v(1150,1027,1745,1030,19),v(1105,1065,1710,1062,19)])],
+ ["Lundi {sept|7 septembre}. Départ d'Amblaincourt à 2 heures, rassemblement articulé du régiment dans le vallon, 1 500 m E. de Rembercourt ; le régiment est en réserve. {sept|Pas d'incidents, pas de pertes.}",
+  "Mardi 8 septembre. Alerte à 4 heures. (…) Au moment où le lieutenant-colonel donnait des ordres au commandant Ricq, vers 6 h 45, en présence du capitaine adjoint et un peu au S.E. du signal d'Érize détruit, {obus|un obus percutant tomba à proximité du groupe, tuant sur le coup le lieutenant-colonel Boissaud et le commandant Ricq}, blessant légèrement le capitaine adjoint. (…)",
+  "Mercredi 9 septembre. (…) À 20 h 15, ordre de porter ces 2 compagnies à la côte 267, N.O. de Rembercourt ; elles y arrivent à 24 h, au moment où {nuit|une attaque de nuit de l'ennemi sur ce point est en cours} d'exécution. Pertes : voir état modèle A.",
+  "{dix|Jeudi 10 septembre. Le régiment est alerté à 0 h, l'ennemi prononce une attaque sur notre front} par Rembercourt (…)."],
+ mots=[['Réserve',"La troupe gardée en arrière, prête à remplacer celle qui se bat."],['État modèle A',"Une liste à part, avec les noms des morts et des blessés. Elle n'est pas sur cette page."]],
+ apports=[['Lu',"Les combats de son régiment, jour par jour."],['Très probable',"Que Georges ait été blessé pendant ces journées : il entre à l'hôpital le 16."]])
+d('michel-croix-rouge',F+'floquet/guerres/Croix-Rouge-fiche-Michel-FLOQUET.jpg',"La fiche de Michel à Genève",'1916','Genève (Suisse)','michelf93',[10,10,392,345],
+ "Une petite fiche en carton, écrite à la main. Il y en avait des millions, rangées par ordre alphabétique.",
+ [('flo','temoin','Le rangement',"FLO","Les trois premières lettres du nom, pour retrouver la fiche dans sa boîte.",[[140,20,232,70]]),
+  ('nom','epoux','Michel',"Floquet Michel","",[[22,78,355,138]]),
+  ('reg','lieu','Son régiment',"Korp. 78 I.R.","Caporal au 78e régiment d'infanterie. L'abréviation est allemande, comme dans les listes.",[[15,180,245,235]]),
+  ('num','parent','Les deux numéros',"P. 40429, P. 41263","Ce sont les numéros des listes de prisonniers où son nom apparaît. Les voici juste après.",[[180,245,330,332]])],
+ ["{flo|FLO}","{nom|Floquet Michel}","{reg|Korp. 78 I.R.}","{num|P. 40429. P. 41263}"],
+ 'Comité international de la Croix-Rouge','https://grandeguerre.icrc.org/fr/File/Details/3989862/6/2/',apports=[['Lu',"Son nom, son grade, son régiment et les deux numéros."]])
+d('gery-dossier',F+'desjardins/legion-honneur/Legion-honneur-Gery-Francois-DESJARDINS-page1-couverture.jpg',"La couverture de son dossier",'1814-1866','Paris','gery',[35,45,1130,1180],
+ "Toute sa carrière tient dans cette chemise en papier. La dernière ligne, en bas à droite, a été ajoutée à sa mort.",
+ [('nom','epoux','Géry',"Desjardins (Géry François)","",[[465,130,1105,215]]),
+  ('ne','lieu','Sa naissance',"né le 28 février 1779, à Hordain (Nord)","",[[308,217,785,256]]),
+  ('grade','temoin','Son grade',"Maréchal des logis à l'escadron du train d'artillerie de Metz","C'est le grade de sergent, chez ceux qui conduisent les canons.",[[300,262,1112,306]]),
+  ('croix','parent','La décoration',"Chevalier de l'Ordre royal de la Légion d'honneur, pour prendre rang à dater du 15 octobre 1814","L'ordre créé par Napoléon est devenu « royal » : le roi Louis XVIII l'a gardé.",[[325,432,1000,482],[305,485,800,522]]),
+  ('pieces','temoin','Ce que contient le dossier',"Acte de naissance, procès-verbal d'individualité, (…) état de service, serment","Deux de ces papiers sont montrés plus haut.",[[320,812,955,1105]]),
+  ('mort','epoux','Sa mort',"D[écéd]é le 3 Xbre 1866","« Xbre » se lit décembre : X est le chiffre romain dix, et décembre était le dixième mois du calendrier romain.",[[640,1052,1000,1108]])],
+ ["Au sieur {nom|Desjardins (Géry François)}, {ne|né le 28 février 1779, à Hordain (Nord)}, {grade|maréchal des logis à l'escadron du train d'artillerie de Metz}, {croix|chevalier de l'Ordre royal de la Légion d'honneur, pour prendre rang à dater du 15 octobre 1814}. Brevet signé à Paris le 10 février 1818.",
+  "Pièces jointes : {pieces|1. Acte de naissance. 2. P. V. d'individualité. 3. Déclare avoir envoyé son brevet à la Grande Chancellerie. 4. État de service. 5. Serment.}","{mort|Dé le 3 Xbre 1866}."],
+ 'Base Léonore, cote LH//750/19','https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/114017',mots=[['Procès-verbal d\'individualité',"Un papier où des témoins jurent que l'homme est bien celui qu'il dit être."]],apports=[['Prouvé',"Les dates de sa naissance, de sa décoration et de sa mort."]])
+
+v=g(1130,60,1)
+page('gendreau-1849','deces-louise-gendreau-marie-thomas-1849',F+'branches-bloquees/pages-creuse/Deces-Louise-Gendreau-et-Marie-Thomas-1849-Nouzerines-vue190.jpg',"La mort de Louise, la femme du soldat",[1200,58,2245,505],
+ "Louise meurt quarante-six ans après le départ de Marien. Son fils et son frère viennent le déclarer.",
+ [('marge','temoin','Dans la marge',"Décès de Gendreau Louise","",[[1212,90,1345,185]]),
+  ('fils','parent','Son fils',"Étienne Jannot, âgé de quarante-sept ans (…), fils à la défunte","L'enfant du soldat, devenu propriétaire.",[v(885,85,1098,90,18),v(742,146,955,142,18)]),
+  ('frere','parent','Son frère',"Silvain Gendreau, âgé de cinquante-sept ans","",[v(985,142,1098,140,18),v(243,192,690,179,18)]),
+  ('quand','lieu','Le jour',"le dix-sept de ce mois, à sept heures du soir","Le 17 juin 1849.",[v(300,254,805,234,18)]),
+  ('louise','epoux','Louise',"Louise Gendreau, âgée de soixante-dix ans","",[v(832,232,1098,230,18),v(245,286,515,279,18)]),
+  ('veuve','temoin','Veuve',"veuve de Marien Jannot","L'acte le dit mort. Il ne dit ni où, ni quand.",[v(705,268,1062,260,18)]),
+  ('par','parent','Ses parents',"fille de feu Étienne Gendreau et de feue Anne Rabillon","On ne connaissait pas leurs noms avant de lire cet acte.",[v(245,314,975,294,18)]),
+  ('ou','lieu','Où elle meurt',"en sa maison, sise au lieu du Boischevron","",[v(985,320,1105,314,18),v(245,377,612,354,18)])],
+ ["L'an mil huit cent quarante-neuf, le dix-huit juin, à dix heures du matin, par devant nous Pierre Antoine Beaufils, maire (…) de Nouzerines, (…) sont comparus {fils|Étienne Jannot}, âgé de quarante-sept ans, propriétaire cultivateur demeurant au lieu du Boischevron, {fils|fils à la défunte}, et {frere|Silvain Gendreau, âgé de cinquante-sept ans}, aussi propriétaire cultivateur, (…) frère à la défunte, lesquels nous ont déclaré que {quand|le dix-sept de ce mois, à sept heures du soir}, {louise|Louise Gendreau, âgée de soixante-dix ans}, sans profession, {veuve|veuve de Marien Jannot}, {par|fille de feu Étienne Gendreau et de feue Anne Rabillon}, (…) est décédée {ou|en sa maison, sise au lieu du Boischevron}. (…) Ils ont déclaré ne savoir signer. Beaufils, maire.","En marge : {marge|Décès de Gendreau Louise}."],
+ mots=[['Feu, feue',"Déjà mort, déjà morte."]],apports=[['Prouvé',"Les parents de Louise, son mariage avec Marien et son fils Étienne."]])
