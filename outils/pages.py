@@ -2336,3 +2336,27 @@ page('gustave-mort','mort-pour-la-france-gustave-bourniche',SF+'mort-pour-la-fra
   ('ne','lieu','Sa naissance',"Né le 22 décembre 1880 à Charly","Il avait 33 ans.",[[90,490,430,528],[110,532,540,568]])],
  ["{nom|Bourniche, Gustave Frédéric. Grade : 2e classe. Corps : 67e régiment d’infanterie.} Classe 1900, matricule 160, Soissons.","{mort|Mort pour la France le 14 novembre 1914 à l’hôpital de Dijon (Côte-d’Or). Genre de mort : blessures de guerre.}","{ne|Né le 22 décembre 1880 à Charly (Aisne).}"],
  qui='gustavebn bourniche',apports=[['Lu',"Le régiment, la date, le lieu et la cause de sa mort."]])
+
+# ---------- Velay d'Orange, les frères et sœurs (27/12)
+VF=F+'velay/fratries-orange/'
+page('carmes-1836','recensement-1836-orange-antoine-vellein-et-esprit-vellein-concierge',VF+'Recensement-1836-Orange-Antoine-Vellein-et-Esprit-Vellein-concierge.jpg',"Le recensement de 1836 : le père et le fils sur la même page",
+ [60,80,1260,1720],
+ "La mairie note chaque habitant. En haut, Antoine avec sa seconde femme et une fille du premier mariage. En bas, son fils Esprit avec les siens.",
+ [('antoine','epoux','Le père',"Vellein Antoine, tisserand, 52 ans, veuf en premières noces de Marguerite Gazet","La note dans la marge dit son premier mariage.",[[153,353,1221,407]]),
+  ('coste','parent','La seconde femme',"Coste Thérèse, femme Vellein, 43 ans","",[[153,409,1221,461]]),
+  ('jeanne','parent','La sœur d’Esprit',"Vellein Jeanne, couturière, 31 ans, enfant du premier lit","« Du premier lit » veut dire du premier mariage.",[[153,464,1221,514]]),
+  ('esprit','epoux','Esprit',"Vellein Esprit, concierge, 35 ans","On le connaissait tisserand. En 1836, il est concierge.",[[153,1415,1221,1468]]),
+  ('foyer','epoux','Sa femme et leur fils',"Saumade Élisabeth, 33 ans, et Vellein Roch, 9 ans","",[[153,1470,1221,1521],[153,1522,1221,1574]])],
+ ["Ménage 701. {antoine|2753. Vellein Antoine, tisserand, 52 ans, veuf en 1res noces de Margte Gazet.} {coste|2754. Coste, femme Vellein, Thérèse, 43 ans.} {jeanne|2755. Vellein Jeanne, couturière, 31 ans, enfant du 1er lit.}",
+  "Ménage 707. {esprit|2772. Vellein Esprit, concierge, 35 ans.} {foyer|2773. Saumade, femme Vellein, Élisabeth, 33 ans. 2774. Vellein Roch, 9 ans.}"],
+ apports=[['Lu',"Les deux foyers, les âges et les métiers."],['Non transcrit',"Les voisins de la même page."]])
+page('henri-insoumis','matricule-henri-eugene-velay-classe-1912',VF+'Matricule-Henri-Eugene-Velay-classe-1912.jpg',"La fiche d’Henri : un soldat mort depuis quatorze ans",
+ [100,60,740,1060],
+ "L’armée ouvre une fiche au nom de chaque garçon de la classe. Celle d’Henri Eugène Velay se termine par une radiation, douze ans après.",
+ [('nom','epoux','Le nom',"Velay, Henri Eugène","Le trait en travers raye la fiche.",[[124,77,503,135]]),
+  ('ne','lieu','La naissance',"Né le 29 février 1892 à Orange, fils de Marius Claude et de Marie Joséphine Dominique","",[[128,164,503,256]]),
+  ('insoumis','temoin','L’armée le cherche',"Déclaré insoumis le 4 décembre 1913. Mobilisation générale du 2 août 1914 : n’a pas rejoint","Un insoumis est un appelé qui ne se présente pas.",[[128,416,503,480]]),
+  ('mort','parent','La réponse',"Rayé de l’insoumission le 5 novembre 1925, décédé à Avignon le 26 mars 1899","L’avis de décès n’arrive à l’armée qu’en 1925.",[[128,486,503,558]])],
+ ["{nom|Velay, Henri Eugène.} {ne|Né le 29 février 1892 à Orange, fils de Marius Claude et de Dominique Marie Joséphine.}",
+  "{insoumis|Appelé au 52e régiment d’infanterie à Montélimar. Manque à l’appel. Déclaré insoumis le 4 décembre 1913. Mobilisation générale du 2 août 1914. N’a pas rejoint.} {mort|Rayé du contrôle de l’insoumission le 5 novembre 1925, étant décédé à Avignon le 26 mars 1899.}"],
+ apports=[['Lu',"La naissance, les parents, l’insoumission et la date de la mort."]])
