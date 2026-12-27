@@ -1393,7 +1393,24 @@ Le frère d’Ernestine est plombier-zingueur. Il fait la guerre dans les zouave
 @osmichiel
 Osvaldo, dit Mas, naît à Cavasso Nuovo vers 1819. Il est jardinier, ou maraîcher. Il est en vie au mariage de son fils, en 1890. Il meurt à Malamocco, sur la lagune de Venise, le 25 novembre 1896, à 77 ans.
 @mteti
-Marianna Zambon est la femme d'Osvaldo. Elle vit à Cavasso en 1890, et elle est encore en vie à la mort de son mari, en 1896. L'acte de décès de son fils, en 1908, écrit par erreur « Teti ».
+Marianna Zambon, fille de Sante Zambon et d'Anna Pinal, est la femme d'Osvaldo. Elle vit à Cavasso en 1890. L'acte de décès de son fils, en 1908, écrit par erreur « Teti ». Veuve en 1896, elle meurt à Cavasso, à Borgo Zamboni, le 2 février 1905, à 76 ans.
+@emilecr
+Émile naît à Verdelot en 1869. Charretier, il fait son service au 113e régiment d’infanterie, à Blois, puis tient à Saint-Cyr un commerce de vin et un hôtel.
+Rappelé en 1914, il garde les voies, puis rejoint le génie. Il meurt à l’hôpital militaire de Coulommiers le 6 juillet 1917, à 48 ans, et repose au carré militaire, tombe 186.
+@ljcrapart
+Charretier, 1 mètre 69, les yeux gris. Il fait son service en 1885 et 1886 au 131e régiment d’infanterie, puis vit à Pavant, à Jouarre, à Nogent-l’Artaud et à Saint-Cyr.
+@celestincr
+Ajourné en 1891 pour faiblesse, Célestin sert en 1892 et 1893. Il est rappelé en août 1914 et rentre comme agriculteur en juillet 1917. Il mesure 1,78 mètre et il a les yeux bleus.
+@georgescr
+Georges sert trois ans dans les cuirassiers. En 1914, il garde les voies, puis il est nommé caporal en 1916 et sergent en 1917. Il est démobilisé en décembre 1918 et se retire à Coupvray.
+@annami
+Anna est la sœur de Pietro. Paysanne à Cavasso Nuovo, elle épouse Antonio Costantin, d’Arba, le 30 novembre 1884.
+@acostantin
+Antonio Costantin, né à Arba vers 1846, est ouvrier de terrazzo. Il épouse Anna Michiel en 1884.
+@szambon
+Paysan à Cavasso Nuovo, il est le père de Marianna. On ne le connaît que par l’acte de décès de sa fille.
+@apinal
+Femme de Sante Zambon et mère de Marianna. On ne la connaît que par l’acte de décès de sa fille.
 @feloi
 François Éloi est charron, comme son père, son grand-père et son arrière-grand-père. Il a 25 ans quand il épouse Marguerite Adeline, qui en a 16.
 Ils restent mariés plus de cinquante-cinq ans. Il meurt à Verdelot le 3 juillet 1911, à 80 ans.

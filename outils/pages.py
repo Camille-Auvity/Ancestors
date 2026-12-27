@@ -2275,6 +2275,42 @@ page('mich-osvaldo','deces-osvaldo-michiel-1896',SF+'deces-osvaldo-michiel-1896-
  qui='osmichiel mteti pmichiel',mots=[['Ortolano',"Maraîcher."],['Barcajuolo',"Batelier."],['Spazzino',"Balayeur."],['Da ignorasi',"« On ne sait pas. »"]],
  apports=[['Lu',"Le jour et le lieu de sa mort, son âge, son métier, sa femme."]])
 
+page('mich-anna','mariage-costantin-michiel-1884',SF+'mariage-costantin-michiel-1884-1.jpg',"Cavasso, 1884 : Anna, la sœur de Pietro, se marie",[20,30,975,1110],
+ "Six ans avant son frère, Anna Michiel épouse au village un ouvrier de terrazzo du village voisin d’Arba. Ses deux parents sont encore en vie.",
+ [('date','temoin','Le jour',"30 novembre 1884, à la maison communale de Cavasso Nuovo","",[b(390,135,955,130,16)]),
+  ('antonio','temoin','Le marié',"Costantin Antonio, 38 ans, « terazzajo », né et habitant à Arba","Il fabrique les sols en terrazzo, une spécialité de ce coin du Frioul.",[b(388,320,955,318,16),b(388,350,900,348,16)]),
+  ('anna','epoux','Anna',"Di Michiel Anna, 29 ans, paysanne, née à Cavasso Nuovo","",[b(640,412,945,410,14),b(385,443,940,440,15)]),
+  ('parents','parent','Ses parents',"fille d’Osvaldo et de Maria Zambon","« Maria » est Marianna. Tous deux habitent Cavasso.",[b(515,473,945,470,14),b(385,503,860,500,15)]),
+  ('bans','lieu','Les annonces',"à Cavasso Nuovo et à Arba, les 16 et 23 novembre","",[b(378,925,945,918,17),b(378,955,945,950,17)]),
+  ('sign','temoin','Sans signature',"les époux se déclarent « illetterati »","Ni elle ni lui ne savent écrire.",[b(378,988,945,983,17),b(378,1018,900,1012,17)])],
+ ["L’anno milleottocentottantaquattro addì {date|trenta di Novembre} (…) sono personalmente comparsi : 1. {antonio|Costantin Antonio, di anni trentaotto, terazzajo, nato in Arba residente in Arba} (…) 2. {anna|Di Michiel Anna di anni ventinove, contadina, nata in Cavasso Nuovo} (…) {parents|figlia di Osvaldo (…) e di Maria Zambon, residente in Cavasso Nuovo}.",
+  "(…) le pubblicazioni di matrimonio seguite {bans|in Cavasso Nuovo ed in Arba nei giorni sedici e ventitre Novembre} (…) Letto, confermato e firmato ad eccezione degli {sign|sposi che si dichiarono illetterati}."],
+ qui='annami acostantin osmichiel mteti',mots=[['Contadina',"Paysanne."],['Terazzajo',"Ouvrier qui pose les sols en terrazzo, faits d’éclats de pierre liés au mortier puis polis."],['Illetterati',"Qui ne savent ni lire ni écrire."]],
+ apports=[['Lu',"La sœur de Pietro, son mari, et que les deux parents vivent en 1884."]])
+page('mich-marianna','deces-marianna-zambon-1905',SF+'deces-marianna-zambon-1905-1.jpg',"Février 1905 : Marianna meurt à Borgo Zamboni",[0,0,959,780],
+ "La mère de Pietro a vécu neuf ans de plus que son mari. Son acte de décès est le seul papier lu qui nomme ses parents.",
+ [('date','temoin','La déclaration',"3 février 1905","",[b(335,122,900,118,15)]),
+  ('decl','temoin','Ceux qui déclarent',"Zambon Mattia, 60 ans, propriétaire, et Mariutto Alvise, 68 ans, sacristain","Le premier porte son nom : peut-être un parent.",[b(340,268,900,265,14),b(340,298,700,296,14),b(340,328,900,324,14)]),
+  ('lieu','lieu','La maison',"à Borgo Zamboni, au numéro 2","Le hameau porte le nom de sa famille.",[b(340,388,895,384,14),b(340,418,545,415,12)]),
+  ('mort','epoux','Marianna',"Zambon Mariana, 76 ans, ménagère, née à Cavasso","Morte la veille, le 2 février, à six heures du matin.",[b(550,418,895,415,14),b(338,448,885,446,14)]),
+  ('pere','parent','Ses parents',"fille de feu Sante, paysan, et de feue Pinal Anna, paysanne","Ce sont les arrière-arrière-grands-parents d’André Hardy.",[b(340,478,895,476,14),b(330,508,895,505,14)]),
+  ('veuve','epoux','Veuve',"veuve de Di Michiel Osvaldo","",[b(340,538,890,534,14)])],
+ ["L’anno millenovecentocinque, addì {date|tre di Febbraio} (…) sono comparsi {decl|Zambon Mattia, di anni sessanta, possidente, (…) e Mariutto Alvise, di anni sessantaotto, santese} (…) nella casa posta in {lieu|Borgo Zamboni al numero due} è morta {mort|Zambon Mariana, di anni settantasei, casalinga, residente in questo Comune, nata in questo Comune}, da {pere|fu Sante (…) e da fu Pinal Anna}, {veuve|vedova a Di Michiel Osvaldo}."],
+ qui='mteti szambon apinal osmichiel',mots=[['Fu',"« Feu » : la personne est morte."],['Possidente',"Propriétaire."],['Santese',"Sacristain."],['Borgo',"Un hameau, un groupe de maisons."]],
+ apports=[['Lu',"Le jour et la maison de sa mort, et les noms de ses parents."]])
+page('mich-emile','matricule-emile-crapart',SF+'matricule-emile-crapart-1.jpg',"1917 : l’oncle Émile ne rentre pas",[60,30,1300,1940],
+ "La fiche militaire de l’oncle hôtelier. Il est rappelé à 45 ans, garde des voies puis sapeur, et meurt à l’hôpital militaire.",
+ [('ne','lieu','Sa naissance',"Né le 24 février 1869 à Verdelot","",[b(170,352,640,346,18)]),
+  ('parents','parent','Ses parents',"fils d’Eloi François et de Marot Adeline","Les grands-parents d’Ernestine.",[b(170,472,780,468,18)]),
+  ('portrait','temoin','Son portrait',"Cheveux châtains, yeux gris, 1 mètre 69","",[[852,345,1250,455]]),
+  ('blois','temoin','Service à 21 ans',"Dirigé le 13 novembre 1890 sur le 113e régiment d’infanterie","Ce régiment est à Blois : sa femme en vient.",[b(216,830,850,822,18),b(216,930,800,926,18)]),
+  ('guerre','temoin','1914',"Garde des voies de communication du 2 août 1914, puis passé au 5e régiment du génie","",[b(200,1600,820,1590,18),b(200,1628,815,1620,18)]),
+  ('accident','temoin','L’accident',"Entré à l’hôpital de Coulommiers, des suites d’un accident en service du 22 juin 1917","À La Ferté-sous-Jouarre.",[b(200,1676,780,1672,18),b(200,1698,770,1694,18),b(200,1722,815,1716,18)]),
+  ('mort','epoux','La mort',"Décédé au dit hôpital le 6 juillet 1917 des suites de sa maladie","Il n’a pas été reconnu « mort pour la France ».",[b(205,1765,750,1760,22),b(205,1795,500,1792,20)])],
+ ["{ne|Né le 24 février 1869 à Verdelot}, (…) {parents|fils d’Eloi François et de Marot Adeline}. {portrait|Cheveux et sourcils châtains, yeux gris, taille 1 m 69.}","{blois|Dirigé le 13 novembre 1890 sur le 113e régiment d’infanterie (…) Certificat de bonne conduite accordé.}","{guerre|G.V.C. du 2 août 1914 (…) Passé au 5e régiment du génie.} Détaché aux travaux agricoles le 15 mars 1917. {accident|Entré le 2 juillet 1917 à l’hôpital complémentaire 57 à Coulommiers (…) accident en service commandé le 22 juin 1917 à La Ferté-sous-Jouarre.}","{mort|Décédé au dit hôpital le 6 juillet 1917 des suites de sa maladie.}"],
+ qui='emilecr feloi mareau',mots=[['G.V.C.',"Garde des voies de communication : des hommes mûrs qui surveillent les voies et les ponts."],['Sapeur',"Soldat du génie."]],
+ apports=[['Lu',"La date et la cause de sa mort."]])
+
 # ---------- Les Hardy : le mariage qui prouve la lignée (27/12/2026)
 _s,*_=montage('Hardy-mariage-1851-montage.jpg',[(SF+'mariage-hardy-bourgogne-1851-1.jpg',(1140,760,1850,1285)),(SF+'mariage-hardy-bourgogne-1851-2.jpg',(285,190,1000,1280)),(SF+'mariage-hardy-bourgogne-1851-2.jpg',(1040,180,1850,490))])
 page('hardy-1851','mariage-hardy-bourgogne-1851',_s,"Saint-Eugène, 1851 : Jean-Baptiste dit de qui il est le fils",[0,0,810,1953],
