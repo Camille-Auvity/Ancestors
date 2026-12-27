@@ -447,9 +447,9 @@ Elle épouse Henri Hardy en mars 1917. Sept mois après, il est porté disparu. 
 Émile est garçon laitier, vigneron, puis garde champêtre. Il fait près de trois ans de service dans l'infanterie, de 1885 à 1888, et devient caporal. Il a les yeux bruns, une fossette au menton et mesure 1,70 mètre.
 C'est lui qui écrit à la Croix-Rouge, à la fin de 1917, pour retrouver son fils Henri. Il l'a revu avant de mourir, en avril 1921.
 @jbh
-Jean-Baptiste est berger à La Chapelle-sur-Chézy en 1857, puis vigneron. Aucun acte ne nomme ses parents. La famille de Louis Germain Hardy vivait dans ce même village en 1846 : il est très probablement son fils.
+Jean-Baptiste naît à Nogent-l'Artaud en août 1826, fils de Louis Germain Hardy, berger, et de Victoire Garnier. Sa mère meurt quand il a 2 ans. En 1851, il épouse Marie Louise Bourgogne à Saint-Eugène. Il est berger, jardinier à Chierry à la naissance de sa fille Marie, puis vigneron.
 @louisgerm
-Louis Germain se marie le 30 septembre 1812. L'acte écrit 1811, par erreur. Il est manouvrier et berger. Sa femme meurt en 1829. En 1846, son fils Louis Germain Gabriel, soldat, meurt à l'Hôtel-Dieu de Château-Thierry, à 25 ans.
+Louis Germain se marie le 30 septembre 1812. L'acte écrit 1811, par erreur. Il est manouvrier et berger. Sa femme meurt en 1829. En 1846, son fils Louis Germain Gabriel, soldat, meurt à l'Hôtel-Dieu de Château-Thierry, à 25 ans. En 1851, il est là pour donner son accord au mariage de son fils Jean-Baptiste.
 @lggh
 Soldat au 15e régiment d'infanterie légère, il est en convalescence chez les siens, à La Chapelle-sur-Chézy, quand son état s'aggrave. Il meurt à l'Hôtel-Dieu de Château-Thierry, à 25 ans.
 @midagois
@@ -1376,18 +1376,24 @@ Jeanne épouse Martin Beaujard à Bussière-Saint-Georges, le 25 novembre 1692. 
 François est le père de Françoise Merot. Il est mort avant février 1720, quand elle épouse Jean Beaujard. On ne sait rien de plus.
 @aujaure
 Gilberte est la mère de Françoise Merot. Elle est nommée au mariage de sa fille, en février 1720. Son nom est difficile à lire.
+@bourgogne
+Marie Louise, qu'on appelle aussi Marie Julie, naît à Saint-Eugène le 23 octobre 1829. Sa mère meurt en 1834. Domestique, elle épouse Jean-Baptiste Hardy en 1851. Elle est la grand-mère d'Henri.
+@gustavebn
+Gustave est le jeune frère de Marie Zélia. Vigneron, puis garde champêtre, il est rappelé en août 1914. Il meurt de ses blessures à l'hôpital de Dijon le 14 novembre 1914, à 33 ans.
+@sosthene
+Sosthène est le frère d'Émile. Berger puis vigneron, il a les yeux gris-bleu et des taches de rousseur. En 1890, il est témoin au mariage de son frère.
 @pmichiel
-Pietro naît à Cavasso Nuovo, au pied des montagnes du Frioul, la veille de Noël 1863. Dans les tables de naissance du village de 1806 à 1810, le nom s’écrit « De Michiel ». Il arrive en Brie avant 1891. Il est journalier, puis charretier chez Anatole Vallée.
-Il devient français en 1895, et la mairie l’appelle Pierre. Il mesure 1,64 mètre. Il meurt à Saint-Cyr-sur-Morin le 31 juillet 1908, à 44 ans, et son beau-frère Émile Crapart le déclare à la mairie.
+Pietro naît à Cavasso Nuovo, au pied des montagnes du Frioul, en 1863 : le 24 décembre d'après sa fiche militaire, le 24 octobre d'après son mariage. Dans son village, le nom s'écrit « Di Michiel ». Il se marie à Verdelot le 27 octobre 1890 avec Blanche Crapart. Il est journalier, puis charretier chez Anatole Vallée.
+Il devient français en 1895, et la mairie l'appelle Pierre. Il mesure 1,64 mètre. Il meurt à Saint-Cyr-sur-Morin le 31 juillet 1908, à 44 ans, et son beau-frère Émile Crapart le déclare à la mairie.
 @crapart
 Blanche naît à Verdelot en 1866, fille d’un charron. À Saint-Cyr, elle garde des nourrissons en plus de ses trois enfants.
 Elle devient veuve en 1908 et meurt le 20 octobre 1911, trois mois après son père.
 @ernestmich
 Le frère d’Ernestine est plombier-zingueur. Il fait la guerre dans les zouaves, puis aux 119e et 1er régiments d’infanterie, et il est blessé à la cuisse et à la main. En 1927, il vit à Paris, dans le 13e.
 @osmichiel
-Le père de Pietro, à Cavasso Nuovo, dans le Frioul. Il est mort avant 1908. Son nom ne nous est connu que par l’acte de décès de son fils.
+Osvaldo, dit Mas, naît à Cavasso Nuovo vers 1819. Il est jardinier, ou maraîcher. Il est en vie au mariage de son fils, en 1890. Il meurt à Malamocco, sur la lagune de Venise, le 25 novembre 1896, à 77 ans.
 @mteti
-La mère de Pietro. Son nom se lit Teti ou Tete sur l’acte de décès de son fils. Elle est morte avant 1908.
+Marianna Zambon est la femme d'Osvaldo. Elle vit à Cavasso en 1890, et elle est encore en vie à la mort de son mari, en 1896. L'acte de décès de son fils, en 1908, écrit par erreur « Teti ».
 @feloi
 François Éloi est charron, comme son père, son grand-père et son arrière-grand-père. Il a 25 ans quand il épouse Marguerite Adeline, qui en a 16.
 Ils restent mariés plus de cinquante-cinq ans. Il meurt à Verdelot le 3 juillet 1911, à 80 ans.

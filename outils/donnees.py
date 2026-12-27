@@ -38,7 +38,7 @@ def date(s,mort=False):
     return ('vers ' if q else '')+t
 html=open(sys.argv[1]).read();D=json.JSONDecoder().raw_decode(html[html.index('const D=')+8:])[0]
 DEP=dict(D['nd'])
-NDEP={'71':'Saône-et-Loire','89':'Yonne','94':'Val-de-Marne','92':'Hauts-de-Seine','87':'Haute-Vienne','30':'Gard','37':'Indre-et-Loire','68':'Haut-Rhin','59':'Nord','51':'Marne','77':'Seine-et-Marne'};DEP={**NDEP,**DEP}
+NDEP={'21':'Côte-d’Or','71':'Saône-et-Loire','89':'Yonne','94':'Val-de-Marne','92':'Hauts-de-Seine','87':'Haute-Vienne','30':'Gard','37':'Indre-et-Loire','68':'Haut-Rhin','59':'Nord','51':'Marne','77':'Seine-et-Marne'};DEP={**NDEP,**DEP}
 def lieu(s):
     m=re.match(r'(.*) \((\w+)\)$',s or '')
     return TYP(f'{m[1]} ({DEP.get(m[2],m[2])})' if m else s or '')
@@ -406,17 +406,17 @@ def lieu(n,dep,x,y):
 lieu('Roubaix','59',712.3,134.1);lieu('Montmirail','51',739.5,336.3)   # Lambert 93 en km, y vers le bas (prep.py de la carte)
 D['nd'].setdefault('59','Nord');D['nd'].setdefault('51','Marne')
 _k={v:k for k,v in SL.items()};HL=[*(_k[i] for i in('pierre-hardy-2','pierre-hardy','jean-hardy-1747','louis-hardy-1791')),'jbh','emileh','henrih','hardya']
-for k in [*HL,'renelh']:
+for k in [*HL,'renelh','bourgogne']:
     i=P[k]['id']
     if i not in CP:CP[i]=dict(n=f"{P[k]['pre'].split(' (')[0]} HARDY",s=0,c='Par remariage',b='Hardy',ro=S[k]['r'],ne=S[k]['vie'][0],de=S[k]['vie'][2],st='Prouvé',pq=S[k].get('pq',''),m=S[k].get('m',''),k=SL[k])
 # Les Michiel, venus d’Italie (27/12/2026) : Pietro, né à Cavasso Nuovo, puis Ernestine et André
 _pm=P['pmichiel']['id'];_s=S['pmichiel'];CP.setdefault(_pm,dict(n='Pietro MICHIEL',s=0,c='Par remariage',b='Hardy',ro=_s['r'],ne=_s['vie'][0],de=_s['vie'][2],st='Prouvé',pq=_s.get('pq',''),m=_s.get('m',''),k=SL['pmichiel']))
 for i,v in CP.items():
     if S[ID[i]].get('ha'):v['h']=1
-CP[P[HL[3]]['id']]['st']='Probable'      # aucun acte ne nomme les parents de Jean-Baptiste
-CP[P['jbh']['id']]['pq']='Son fils Émile est prouvé par l’acte de naissance de 1864. Aucun acte ne nomme ses propres parents.'
 E=[e for e in E if not(e[2]==P['yvette']['id'] and 'Coopérateurs' in e[5])]
 for a,q,k,t,l,x in [
+ (1826,'24 août 1826','jbh','Naissance',"Nogent-l'Artaud",''),(1829,'23 octobre 1829','bourgogne','Naissance','Saint-Eugène',''),
+ (1851,'15 avril 1851','jbh','Mariage','Saint-Eugène','Avec Marie Louise BOURGOGNE'),(1851,'15 avril 1851','bourgogne','Mariage','Saint-Eugène','Avec Germain Jean Baptiste HARDY'),
  (1851,'10 août 1851','jbh','Naissance d’un enfant','Château-Thierry','Marie'),(1857,'6 février 1857','jbh','Naissance d’un enfant','La Chapelle-sur-Chézy','Julie Georgina'),
  (1864,'14 avril 1864','jbh','Naissance d’un enfant','Blesmes','Émile Ernest'),
  (1906,'1906','emileh','Résidence','Saulchery','Hameau du Pont, rue du Fort, garçon laitier'),(1906,'1906','bourniche','Résidence','Saulchery','Hameau du Pont, rue du Fort, avec son mari'),
@@ -454,7 +454,7 @@ for l in ns['R'].strip().split('\n'):
     k,q,li,x=(l.split('|')+['']*4)[:4]
     if k in _pl and (k,q) not in PRV and 'Naissance de Claude' not in x and 'selon la famille' not in x:_aj(q.replace('<','avant '),k,'Résidence',li,x)
 E.sort(key=lambda e:e[0] or 9999)
-D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL],[P[k]['id'] for k in('pmichiel','michiel','hardya')]]
+D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL],[P[k]['id'] for k in('osmichiel','pmichiel','michiel','hardya')]]
 use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}
 for e in E:e[4]=new[e[4]]
 CD=dict(D,P=CP,E=E,L=[D['L'][o] for o in sorted(use)],lig=[[x for x in l if x in CP] for l in D['lig']],liens={k:v for k,v in D['liens'].items() if k in CP})
