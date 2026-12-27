@@ -19,7 +19,7 @@ P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 DEMI={'demi1':'Bernard','demi2':'Marcel'}
 for k,x in DEMI.items():P[k]={**dict.fromkeys(CH,''),'k':k,'fam':'Lepreux','pre':x,'s':'M','pere':'maurice','st':'D','id':'P000'}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
-HORS=('reneevand','georgesvand','cesarvand','lainel','jzlegrand','polvand','evandelet','jeminy')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
+HORS=('reneevand','georgesvand','cesarvand','lainel','jzlegrand','polvand','evandelet','jeminy','robertha33','ginetteha')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
 for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
 if P['antoineb']['de']=='>1866':P['antoineb']['de']='>1901'      # recensement de 1901, La Forge
 if P['ladet']['de']=='>1866':P['ladet']['de']='>1891'      # recensement de 1891, Le Verger
@@ -158,7 +158,7 @@ def slug(s):
 # adresses déjà partagées, gardées quand une date ou un nom a été précisé (25/12)
 ANCIEN=dict(furet='marie-furet-1815',simon='lucie-simon',berbiguier='esprite-berbiguier-1746',brody='marie-brody-1788',trompat='gilberte-trompat',bladet='barthelemy-ladet',ssaumade='suzanne-saumade',uzet='thercide-uzet-1848',pcholin='pierre-cholin',
  armandon='rose-armandon',ffdugue='francoise-dugue-1812',lcrouzet='louis-crouzet-1830',vallete='hortense-vallete',barbotin='florentine-barbotin',mneve='mathieu-neve',caplier='felicite-caplier-1818',vcotineau='vincent-cotineau',touzet='marguerite-touzet',
- rouvier='jeanne-rouvier',bord='marie-bord',pguitard='pierre-guitard',kunglas='marie-kunglas-1837',smegret='silvain-megret',lauzanne='jeanne-lauzanne')
+ rouvier='jeanne-rouvier',bord='marie-bord',pguitard='pierre-guitard',kunglas='marie-kunglas-1837',smegret='silvain-megret',lauzanne='jeanne-lauzanne',renelh='rene-hardy-1909',pgivre='paulette')
 SL={}
 for k,p in P.items():
     b=slug(aff(k)) if k in VIV else slug(f"{(USU.get(k) or p['pre'].split(' (')[0].split()[0])} {nomf(k)}")+(f"-{an(p['ne'])}" if an(p['ne']) else '')
@@ -408,7 +408,7 @@ D['nd'].setdefault('59','Nord');D['nd'].setdefault('51','Marne')
 _k={v:k for k,v in SL.items()};HL=[*(_k[i] for i in('pierre-hardy-2','pierre-hardy','jean-hardy-1747','louis-hardy-1791')),'jbh','emileh','henrih','hardya']
 for k in [*HL,'renelh','bourgogne']:
     i=P[k]['id']
-    if i not in CP:CP[i]=dict(n=f"{P[k]['pre'].split(' (')[0]} HARDY",s=0,c='Par remariage',b='Hardy',ro=S[k]['r'],ne=S[k]['vie'][0],de=S[k]['vie'][2],st='Prouvé',pq=S[k].get('pq',''),m=S[k].get('m',''),k=SL[k])
+    if i not in CP:CP[i]=dict(n=f"{P[k]['pre'].split(' (')[0]} {'BOURGOGNE' if k=='bourgogne' else 'HARDI' if k=='renelh' else 'HARDY'}",s=0,c='Par remariage',b='Hardy',ro=S[k]['r'],ne=S[k]['vie'][0],de=S[k]['vie'][2],st='Prouvé',pq=S[k].get('pq',''),m=S[k].get('m',''),k=SL[k])
 # Les Michiel, venus d’Italie (27/12/2026) : Pietro, né à Cavasso Nuovo, puis Ernestine et André
 _pm=P['pmichiel']['id'];_s=S['pmichiel'];CP.setdefault(_pm,dict(n='Pietro MICHIEL',s=0,c='Par remariage',b='Hardy',ro=_s['r'],ne=_s['vie'][0],de=_s['vie'][2],st='Prouvé',pq=_s.get('pq',''),m=_s.get('m',''),k=SL['pmichiel']))
 for i,v in CP.items():
@@ -421,6 +421,9 @@ for a,q,k,t,l,x in [
  (1864,'14 avril 1864','jbh','Naissance d’un enfant','Blesmes','Émile Ernest'),
  (1906,'1906','emileh','Résidence','Saulchery','Hameau du Pont, rue du Fort, garçon laitier'),(1906,'1906','bourniche','Résidence','Saulchery','Hameau du Pont, rue du Fort, avec son mari'),
  (1909,'23 juillet 1909','renelh','Naissance','Montmirail',''),(1909,'23 juillet 1909','emileh','Naissance d’un enfant','Montmirail','René Lucien'),
+ (1911,'1911','renelh','Résidence','Montmirail','8, la Chaussée, chez ses parents, à 2 ans'),(1911,'1911','emileh','Résidence','Montmirail','8, la Chaussée, garçon laitier'),(1911,'1911','bourniche','Résidence','Montmirail','8, la Chaussée, avec son mari'),
+ (1926,'1926','renelh','Résidence','Saulchery','Au Pont, Route Nationale, opticien, chez sa mère'),(1930,'12 juillet 1930','renelh','Mariage','Saulchery','Avec Paulette Suzanne GIVRE'),
+ (1936,'1936','renelh','Résidence','Saulchery','Au Pont, Route Nationale, mécanicien au Silicate de Nogent-l’Artaud'),(1971,'1er août 1971','renelh','Décès','Nice',''),
  (1919,'1919-1920','henrih','Résidence','Château-Thierry','12, rue de Fère'),(1920,'1920','michiel','Résidence','Château-Thierry','12, rue de Fère, à la naissance d’André'),
  (1921,'1921','emileh','Résidence','Saulchery','Dans la Grande Rue, vigneron'),(1921,'1921','bourniche','Résidence','Saulchery','Dans la Grande Rue, avec son mari'),(1921,'1921','renelh','Résidence','Saulchery','Dans la Grande Rue, chez ses parents'),
  (1931,'1931','bourniche','Résidence','Saulchery','Au Pont, rue Haute, veuve, nourrice'),(1931,'1931','renelh','Résidence','Saulchery','Au Pont, rue Haute, mécanicien, chez sa mère'),
@@ -490,6 +493,7 @@ def verifier():
                 av=s[max(0,m.start()-60):m.start()].rsplit('{',1)[-1]
                 an=re.findall(r'"(1[5-9]\d\d)(?:-\d\d)*"',av)
                 if an and max(map(int,an))<1915:continue
+                if x=='Nice (' and '1er août 1971' in s[max(0,m.start()-110):m.start()].rsplit('{',1)[-1]:continue      # la mort de René Lucien Hardi, et rien d'autre
                 mal.append(('texte',f,x,s[max(0,m.start()-60):m.end()+60]))
     return mal
 mal=verifier()

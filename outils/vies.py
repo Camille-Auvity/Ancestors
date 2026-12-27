@@ -9,6 +9,11 @@ Un an après son retour, il épouse Ernestine Floquet. En 1926, le couple vit à
 Il vit alors à Ladapeyre, une autre commune de la Creuse. En 1931, il est domestique au bourg chez Guillot, un négociant. En 1936, il est ouvrier chez Germain Garraud, marchand de vin en gros.
 En septembre 1939, à presque 46 ans, il est rappelé trois jours, du 6 au 8, à Châtelus, pour la réquisition des chevaux.
 Il meurt à Cressat, dans la Creuse, le 14 novembre 1944, à 51 ans. La table des successions le dit journalier, domicilié à Ladapeyre, et veuf d'Ernestine : il ne s'est pas remarié. L'acte de décès n'est pas encore lu, on ne connaît donc pas la cause de sa mort.
+@renelh
+René Lucien naît à Montmirail, dans la Marne, le 23 juillet 1909 à 5 heures du matin, rue de la Chaussée. Son père Émile y est laitier. L'état civil écrit « Hardi », mais son père signe « Hardy ». René est l'oncle d'André Hardy.
+En 1911, la famille habite au 8, la Chaussée. La mère garde aussi deux petites filles venues de Paris. En 1921, René vit de nouveau à Saulchery, dans l'Aisne, chez ses parents. Son père meurt cette année-là : René a 11 ans.
+En 1926, il est opticien et vit chez sa mère. Le 12 juillet 1930, il épouse à Saulchery Paulette Givre, de Nogent-l'Artaud. Il devient mécanicien. En 1936, il travaille au Silicate de Nogent-l'Artaud, comme son frère André Robert, qui y est maçon.
+Il meurt à Nice le 1er août 1971, à 62 ans. Paulette meurt à La Ciotat en 2014, à 101 ans. On ne sait pas encore quand ils sont partis dans le Sud, ni ce que René a fait pendant la guerre de 1939-1945.
 @ernestine
 Ernestine naît à Villeveix, un hameau de La Cellette. À l'état civil, elle s'appelle Angèle Ernestine, et le recensement de 1926 l'appelle Angèle.
 Elle a 13 ans quand son frère Michel part à la guerre. Il sera prisonnier en Allemagne pendant presque trois ans. Elle épouse Victor Auvity à 19 ans. Sa sœur Léonie épousera Alphonse, le frère de Victor.
