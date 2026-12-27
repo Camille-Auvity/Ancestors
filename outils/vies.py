@@ -1377,7 +1377,7 @@ François est le père de Françoise Merot. Il est mort avant février 1720, qua
 @aujaure
 Gilberte est la mère de Françoise Merot. Elle est nommée au mariage de sa fille, en février 1720. Son nom est difficile à lire.
 @pmichiel
-Pietro naît à Cavasso Nuovo, au pied des montagnes du Frioul, la veille de Noël 1863. Il arrive en Brie avant 1891. Il est journalier, puis charretier chez Anatole Vallée.
+Pietro naît à Cavasso Nuovo, au pied des montagnes du Frioul, la veille de Noël 1863. Dans les tables de naissance du village de 1806 à 1810, le nom s’écrit « De Michiel ». Il arrive en Brie avant 1891. Il est journalier, puis charretier chez Anatole Vallée.
 Il devient français en 1895, et la mairie l’appelle Pierre. Il mesure 1,64 mètre. Il meurt à Saint-Cyr-sur-Morin le 31 juillet 1908, à 44 ans, et son beau-frère Émile Crapart le déclare à la mairie.
 @crapart
 Blanche naît à Verdelot en 1866, fille d’un charron. À Saint-Cyr, elle garde des nourrissons en plus de ses trois enfants.
