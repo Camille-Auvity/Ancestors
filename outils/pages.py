@@ -2169,3 +2169,61 @@ page('table-dagois-1839','table-contrats-dagois-1839',_s,"Le tisserand et l'orph
  ["{jean|Dagois, Jean, tisserand, Préveranges}. Rappel du nom de la femme : {marie|Ripon Marie}. Meubles et objets mobiliers : {meubles|130}. Date du contrat : {date|11 id. [février 1839]}. Notaire : {not|id. [Chambraud]}. Régime adopté : {regime|id. [communauté]}."],
  aide="Ce sont l'en-tête de la table et ses cinq premières lignes, mis bout à bout. La page entière est dans « Actes ».",
  mots=[['Id.',"La même chose que la ligne du dessus."]],apports=[['Prouvé',"Le contrat, le métier de Jean et le régime de la communauté."]])
+
+# ---------- Michiel, Crapart, Marot : la famille d'Ernestine (27/12/2026)
+_M=F+'site/pieces/';_AD='Archives départementales de Seine-et-Marne, ';_SC='Saint-Cyr-sur-Morin (Seine-et-Marne)'
+page('mich-naissance','naissance-michiel-ernestine',SF+'naissance-michiel-ernestine-1.jpg',"La naissance d’Ernestine, 8 janvier 1891",[995,720,1905,1335],
+ "L’acte est écrit le jour même, à la mairie de Saint-Cyr. La mention dans la marge a été ajoutée vingt-six ans plus tard, au moment du mariage.",
+ [('pere','parent','Le père',"Michiel Pierre, manouvrier, âgé de vingt-sept ans","Il s’appelle Pietro. La mairie l’écrit Pierre.",[b(1342,909,1820,924,20)]),
+  ('bebe','epoux','L’enfant',"Ernestine Julia, née aujourd’hui à deux heures du matin","",[b(1268,977,1888,992,20),b(1268,1006,1415,1010,20),b(1570,1134,1790,1143,20)]),
+  ('mere','parent','La mère',"Crapart Blanche Désirée, âgée de vingt-quatre ans","Elle est née à Verdelot, à une quinzaine de kilomètres.",[b(1268,1040,1878,1056,20)]),
+  ('marge','temoin','En marge, 1917',"Mariée à Saulchery le 14 mars 1917 avec Hardy Henri Louis","",[[1055,905,1262,1215]])],
+ ["N° 4. L’an mil huit cent quatre-vingt-onze, le jeudi huit janvier (…) {pere|Michiel Pierre, manouvrier, âgé de vingt-sept ans}, demeurant à Saint-Cyr-sur-Morin, lequel nous a présenté un enfant {bebe|du sexe féminin, né aujourd’hui, huit janvier, à deux heures du matin}, de lui et de {mere|Crapart Blanche Désirée, âgée de vingt-quatre ans}, sans profession, son épouse (…) et auquel il a déclaré donner les prénoms d’{bebe|Ernestine Julia}.",
+  "En marge : {marge|Par acte dressé à la mairie de Saulchery le 14 mars 1917, Michiel Ernestine Julia a contracté mariage avec M. Hardy Henri Louis.}"],
+ qui='michiel pmichiel crapart',apports=[['Lu',"La date, l’heure, les noms et les âges des parents, le mariage en marge."]])
+page('mich-1906','recensement-saint-cyr-1906',_M+'Michiel-recensement-1906-montage.jpg',"1906 : Ernestine fabrique des billets de banque",[0,0,1798,770],
+ "Le recensement de 1906 compte la maison des Michiel sur deux pages : les parents en bas de l’une, les enfants en haut de l’autre. Les bandes sont mises bout à bout.",
+ [('pierre','parent','Le père',"Michiel Pierre, 1863, Italie, charretier","Il est noté « naturalisé français ».",[b(390,368,1770,362,32)]),
+  ('blanche','parent','La mère',"Crapart Blanche, 1866, Verdelot","",[b(390,440,1590,434,32)]),
+  ('ern','epoux','Ernestine',"Michiel Ernestine, 1891, Saint-Cyr, fille, papetière, Banque de France","Elle a quinze ans.",[b(330,578,1740,580,32)]),
+  ('enf','temoin','Les deux autres',"Ernest, 1892 ; Pauline, 1900","",[b(330,648,1740,650,30),b(330,720,1590,722,30)])],
+ ["{pierre|Michiel, Pierre, 1863, Italie, naturalisé français, chef, charretier.}","{blanche|Crapart, Blanche, 1866, Verdelot, femme.}","{ern|Michiel, Ernestine, 1891, Saint-Cyr, fille, papetière, Banque de France.}","{enf|Michiel, Ernest, 1892, fils. Michiel, Pauline, 1900, fille.}"],
+ aide="L’image du registre est petite : les mots se devinent mieux qu’ils ne se lisent. Le métier d’Ernestine est écrit sur deux lignes, dans la dernière colonne.",
+ apports=[['Lu',"Qu’Ernestine travaille à 15 ans à la papeterie de la Banque de France."]])
+page('mich-1911','recensement-saint-cyr-1911-michiel',_M+'Michiel-recensement-1911-montage.jpg',"1911 : Blanche est veuve, Ernestine est placée",[0,0,1714,520],
+ "Pietro est mort depuis trois ans. Blanche tient la maison avec ses deux filles. Ernestine a vingt ans.",
+ [('blanche','parent','La mère',"Crapart Blanche, Verdelot, chef, ménagère","Elle mourra quelques mois plus tard.",[b(380,345,1540,340,30)]),
+  ('ern','epoux','Ernestine',"Michiel Ernestine, 1891, fille, domestique chez M. Crapart","Sans doute chez son oncle Émile, l’hôtelier.",[b(380,410,1700,404,34)]),
+  ('pau','temoin','Pauline',"Michiel Pauline, 1900","Elle a dix ou onze ans. On perd sa trace après.",[b(380,490,1560,484,30)])],
+ ["{blanche|Crapart, Blanche, Verdelot, chef, ménagère.}","{ern|Michiel, Ernestine, 1891, Saint-Cyr, fille, domestique, M. Crapart, Saint-Cyr.}","{pau|Michiel, Pauline, 1900, fille.}"],
+ apports=[['Lu',"La composition de la maison et le métier d’Ernestine."],['Très probable',"Que M. Crapart soit l’oncle Émile, hôtelier au bourg."]])
+page('mich-1911-henri','recensement-saint-cyr-1911-henri',_M+'Hardy-recensement-1911-montage.jpg',"1911 : Henri Hardy habite le même village",[0,0,1832,724],
+ "La même année, le recensement compte chez un charcutier de Saint-Cyr, M. Morel, un jeune ouvrier venu de l’Aisne. C’est le futur mari d’Ernestine.",
+ [('morel','temoin','Le patron',"Morel Émile, chef, charcutier, patron","",[b(355,372,1760,368,30)]),
+  ('henri','epoux','Henri',"Hardy Henri, 1893, Charly-sur-Marne, ouvrier charcutier, chez M. Morel","Il a dix-huit ans.",[b(355,672,1790,676,34)])],
+ ["{morel|Morel, Émile, chef, charcutier, patron.} Regnault, Eugénie, femme. Morel, Suzanne, fille. Morel, Claire, fille.","{henri|Hardy, Henri, 1893, Charly-sur-Marne (Aisne), ouvrier charcutier, M. Morel, Saint-Cyr.}"],
+ apports=[['Lu',"Qu’Henri Hardy vit à Saint-Cyr en 1911."],['Très probable',"Qu’Ernestine et lui se soient connus là. Aucun papier ne le dit."]])
+page('mich-pietro','deces-pietro-michiel-1908',_M+'Michiel-deces-Pietro-1908-montage.jpg',"La mort de Pietro : d’où il venait",[0,0,958,840],
+ "C’est le seul acte lu qui dise où Pietro est né et comment s’appelaient ses parents. Il est à cheval sur deux pages.",
+ [('emile','temoin','Le beau-frère',"Crapart Émile-Augustin, hôtelier, beau-frère du défunt","C’est lui qui déclare la mort.",[b(310,122,952,112,14),b(310,153,952,143,14)]),
+  ('pietro','parent','Pietro',"Michiel Pietro, âgé de quarante-quatre ans, manouvrier, né à Cavasso Nuovo, province d’Udine","",[b(700,268,945,262,14),b(310,303,952,297,14),b(310,335,952,330,14)]),
+  ('ne','lieu','Sa naissance',"(Italie) le vingt-quatre décembre mil huit cent soixante-trois","La veille de Noël.",[b(265,548,860,546,14),b(265,580,720,578,14)]),
+  ('parents','parent','Ses parents',"Michiel Osvaldo et Teti Marianna, tous deux défunts","Le nom de sa mère se lit Teti ou Tete.",[b(265,614,900,612,14)])],
+ ["N° 35. Décès de Pietro Michiel, 31 juillet. (…) ont comparu {emile|Crapart Émile-Augustin, âgé de trente-neuf ans, hôtelier, beau-frère du défunt} (…) lesquels nous ont déclaré que {pietro|Michiel Pietro, âgé de quarante-quatre ans, manouvrier, domicilié en notre commune, né à Cavasso Nuovo, province d’Udine} {ne|(Italie) le vingt-quatre décembre mil huit cent soixante-trois}, du légitime mariage des défunts époux {parents|Michiel Osvaldo et Teti Marianna}, époux de Crapart Blanche Désirée (…) est décédé."],
+ apports=[['Lu',"Le lieu et le jour de sa naissance, les noms de ses parents."],['À faire',"Retrouver son acte de naissance en Italie."]])
+page('mich-1855','mariage-crapart-mareau-1855',_M+'Crapart-mariage-1855-montage.jpg',"1855 : la mariée a seize ans, son grand-père signe en capitales",[0,0,892,721],
+ "Au mariage des grands-parents d’Ernestine, à Verdelot, trois morceaux de l’acte sont mis bout à bout.",
+ [('marg','epoux','La mariée',"Marguerite Adeline Mareau, âgée de seize ans, née à Bussières","",[b(230,62,890,58,14),b(230,92,890,90,14),b(230,122,890,118,14)]),
+  ('pere','parent','Son père',"Amand Apollinaire Mareau, berger","",[b(470,236,890,232,13),b(230,266,890,262,13)]),
+  ('ponce','temoin','Le grand-père',"Claude Ponce Mareau, âgé de soixante et onze ans, grand-père de l’épouse","",[b(360,462,880,458,13),b(230,490,880,486,13)]),
+  ('sign','temoin','Sa signature',"MARROT","À 33 ans, il déclarait ne pas savoir signer.",[[175,585,445,640]])],
+ ["(…) Et demoiselle {marg|Marguerite Adeline Mareau, âgée de seize ans, manouvrière, domiciliée à Verdelot, née à Bussières le vingt et un juillet 1839} (…) fille mineure de {pere|Amand Apollinaire Mareau, berger} (…)","(…) {ponce|Claude Ponce Mareau, âgé de soixante et onze ans, grand-père de l’épouse} (…)","Signatures : Crapart Éloy, {sign|MARROT}, Crapart, Picard."],
+ apports=[['Lu',"L’âge de la mariée et le lien avec Claude Ponce."]])
+page('mich-1819','deces-francois-marot-1819',_M+'Marot-Hardy-1819-montage.jpg',"1819 : un Marot et un Hardy sur la même page",[0,0,949,847],
+ "Au registre de Nogent-l’Artaud, la mort d’un ancêtre d’Ernestine. Sur la même page, un Hardy signe comme témoin, 98 ans avant le mariage d’Ernestine et d’Henri.",
+ [('francois','parent','Le mort',"François Maraux, manouvrier, âgé de soixante-douze ans","Le même nom que Marot.",[b(190,80,900,74,16),b(190,118,900,112,16)]),
+  ('ponce','parent','Son fils',"Claude Ponce Maraux, fils du défunt, qui déclare ne savoir signer","",[b(210,235,900,232,16),b(190,275,900,272,16),b(190,310,900,306,16)]),
+  ('hardy','epoux','Un Hardy',"Claude Antoine Hardy, garde-port","Très probablement le frère de l’ancêtre d’Henri.",[b(320,665,820,662,16),b(235,702,820,700,16),[530,765,660,822]])],
+ ["Du douze juillet 1819. Acte de décès de {francois|François Maraux, manouvrier (…) âgé de soixante-douze ans}. Sur la déclaration faite par {ponce|Claude Ponce Maraux, manouvrier (…) fils du défunt, lequel a déclaré ne savoir signer} (…)",
+  "Au-dessous d’un autre acte, sur la page voisine : (…) par {hardy|Claude Antoine Hardy, garde-port} (…) lesquels ont signé. Signature : Hardy."],
+ apports=[['Lu',"Les deux noms sur la même page."],['Très probable',"Que ce Claude Antoine soit un frère de l’ancêtre d’Henri."]])

@@ -25,7 +25,7 @@ export const ico=n=>`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><pa
 // un ancêtre prouvé peut dépendre d'une personne plus proche qui n'est que très probable : on le dit
 const passe=p=>{if(!p.so||p.so<4)return'';for(let n=p.so>>1;n>1;n>>=1){const q=P[SOSA[n]];if(q?.st==='probable')return` On y remonte par ${q.n}, dont la place dans l’arbre est très probable, pas prouvée.`}return''};
 export const STATUT={prouve:'Prouvé par un acte',probable:'Très probable',incertain:'Pas prouvé',attente:'Acte attendu'};
-export const annees=p=>p.v?'':p.a&&p.z&&p.vie[2][0]!=='e'?`${/^v/.test(p.vie[0])?'vers ':''}${p.a} – ${/^a/.test(p.vie[2])?'avant ':''}${p.z}`:p.a?(p.s==='F'?'née ':'né ')+(/^v/.test(p.vie[0])?'vers ':'en ')+p.a:p.z?(/^e/.test(p.vie[2])?`en vie en ${p.z}`:/^a/.test(p.vie[2])?`mort${p.s==='F'?'e':''} avant ${p.z}`:`mort${p.s==='F'?'e':''} en ${p.z}`):'dates inconnues';
+export const annees=p=>p.v?'':p.a&&p.z&&p.vie[2][0]!=='e'?`${/^v/.test(p.vie[0])?'vers ':''}${p.a} – ${/^av/.test(p.vie[2])?'avant ':''}${p.z}`:p.a?(p.s==='F'?'née ':'né ')+(/^v/.test(p.vie[0])?'vers ':'en ')+p.a:p.z?(/^e/.test(p.vie[2])?`en vie en ${p.z}`:/^av/.test(p.vie[2])?`mort${p.s==='F'?'e':''} avant ${p.z}`:`mort${p.s==='F'?'e':''} en ${p.z}`):'dates inconnues';
 export const coul=p=>`--c:var(--${p.f})`;
 const puce=(id,x='')=>`<a class="puce" style="${coul(P[id])}" href="#personne-${id}">${esc(P[id].n)} <small>${esc(x||annees(P[id]))}</small></a>`;
 const min=s=>s?s[0].toLowerCase()+s.slice(1):s;

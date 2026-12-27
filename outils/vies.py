@@ -441,7 +441,8 @@ Henri est garçon charcutier. Il se marie en mars 1917 et passe sergent en avril
 Son père écrit à la Croix-Rouge. Une première réponse, le 23 janvier 1918, est négative. Une liste allemande du 31 janvier le retrouve à Giessen. La famille est prévenue le 12 février. Il passe au camp de Meschede, s'évade et rentre le 8 novembre 1918.
 En 1926, il vit à Château-Thierry avec sa femme et leur fils André. Il meurt le 1er mai 1929, à 35 ans.
 @michiel
-Ernestine épouse Henri pendant une permission de 1917. Sept mois après, il est porté disparu. Il revient, mais elle est veuve à 38 ans. En 1931, elle vit toujours au 27, Village Saint-Martin, avec son fils André.
+Ernestine naît à Saint-Cyr-sur-Morin le 8 janvier 1891, d’un père italien et d’une mère de la Brie. À quinze ans, elle travaille à la papeterie de la Banque de France, à Biercy, où se fabrique le papier des billets. À vingt ans, elle est orpheline et domestique chez M. Crapart, sans doute son oncle.
+Elle épouse Henri Hardy en mars 1917. Sept mois après, il est porté disparu. Il revient, mais elle est veuve à 38 ans. En 1931, elle vit toujours au 27, Village Saint-Martin, à Château-Thierry, avec son fils André.
 @emileh
 Émile est garçon laitier, vigneron, puis garde champêtre. Il fait près de trois ans de service dans l'infanterie, de 1885 à 1888, et devient caporal. Il a les yeux bruns, une fossette au menton et mesure 1,70 mètre.
 C'est lui qui écrit à la Croix-Rouge, à la fin de 1917, pour retrouver son fils Henri. Il l'a revu avant de mourir, en avril 1921.
@@ -1375,6 +1376,55 @@ Jeanne épouse Martin Beaujard à Bussière-Saint-Georges, le 25 novembre 1692. 
 François est le père de Françoise Merot. Il est mort avant février 1720, quand elle épouse Jean Beaujard. On ne sait rien de plus.
 @aujaure
 Gilberte est la mère de Françoise Merot. Elle est nommée au mariage de sa fille, en février 1720. Son nom est difficile à lire.
+@pmichiel
+Pietro naît à Cavasso Nuovo, au pied des montagnes du Frioul, la veille de Noël 1863. Il arrive en Brie avant 1891. Il est journalier, puis charretier chez Anatole Vallée.
+Il devient français en 1895, et la mairie l’appelle Pierre. Il mesure 1,64 mètre. Il meurt à Saint-Cyr-sur-Morin le 31 juillet 1908, à 44 ans, et son beau-frère Émile Crapart le déclare à la mairie.
+@crapart
+Blanche naît à Verdelot en 1866, fille d’un charron. À Saint-Cyr, elle garde des nourrissons en plus de ses trois enfants.
+Elle devient veuve en 1908 et meurt le 20 octobre 1911, trois mois après son père.
+@ernestmich
+Le frère d’Ernestine est plombier-zingueur. Il fait la guerre dans les zouaves, puis aux 119e et 1er régiments d’infanterie, et il est blessé à la cuisse et à la main. En 1927, il vit à Paris, dans le 13e.
+@osmichiel
+Le père de Pietro, à Cavasso Nuovo, dans le Frioul. Il est mort avant 1908. Son nom ne nous est connu que par l’acte de décès de son fils.
+@mteti
+La mère de Pietro. Son nom se lit Teti ou Tete sur l’acte de décès de son fils. Elle est morte avant 1908.
+@feloi
+François Éloi est charron, comme son père, son grand-père et son arrière-grand-père. Il a 25 ans quand il épouse Marguerite Adeline, qui en a 16.
+Ils restent mariés plus de cinquante-cinq ans. Il meurt à Verdelot le 3 juillet 1911, à 80 ans.
+@mareau
+Marguerite Adeline naît à Bussières en 1839, d’un père berger. Les actes l’appellent Mareau, mais son grand-père signe Marrot. Elle se marie à 16 ans et elle vit encore à la mort de son mari, en 1911.
+@jpcrapart
+Charron, né à Choisy-en-Brie à la fin de 1798. Il épouse Denise Suzanne Camus en 1826, à Choisy.
+@dcamus
+Née à Choisy-en-Brie en 1806, fille d’un charron. Elle épouse Jean Pierre Crapart en 1826.
+@jacrapart
+Baptisé à Choisy-en-Brie le 20 septembre 1758, il est charron au hameau de Coffery, où il meurt le 10 janvier 1829.
+@mjcamus
+Femme de Jacques Antoine Eustache Crapart, elle est encore en vie au mariage de son fils, en 1826.
+@antcrapart
+Antoine, dit le jeune, est charron à Choisy-en-Brie en 1758. C’est le plus ancien Crapart que l’on ait trouvé.
+@llemaire
+Femme d’Antoine Crapart, elle est nommée au baptême de leur fils Jacques, en 1758.
+@jfcamus
+Charron, père de Denise Suzanne Camus.
+@landrin
+Mère de Denise Suzanne Camus. Son nom se lit Landrin, sans certitude.
+@amarot
+Né à La Chapelle-sur-Chézy en 1812, il est berger. Veuf d’Antoinette Massez, il épouse Adèle Rosalie Lavechin à Nogent-l’Artaud en 1837.
+@lavechin
+Née à Nogent-l’Artaud en 1811, elle est manouvrière. Elle vit encore au mariage de sa fille, en 1855.
+@cpmarot
+Né à Citry en 1784. En 1819, il dit ne pas savoir signer. En 1838, il trace « MMARRO » en capitales, et en 1855 « MARROT ». Il meurt à Nogent-l’Artaud le 1er janvier 1861.
+@mmrobinet
+Femme de Claude Ponce Marot, elle meurt à Nogent-l’Artaud en 1838.
+@fmarot
+Né vers 1747, berger puis manouvrier. Il épouse Catherine Geneviève Mayeur, puis Marie Louise Nouveau, et meurt à Nogent-l’Artaud en 1819.
+@cgmayeur
+Première femme de François Marot, elle meurt à Charly en 1792.
+@ltlavechin
+Père d’Adèle Rosalie Lavechin. Il meurt en 1815.
+@armentel
+Mère d’Adèle Rosalie Lavechin. Elle meurt en 1832.
 '''
 def vies(P):
     o={};k=None

@@ -67,7 +67,7 @@ h1{font-size:30px}h2{font-size:26px}
 @media(min-width:620px) and (max-width:860px){#accueil .deux{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}}
 .fiche{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}${G?':host{--mer:#dcebf5;--voisin:#faf6ee;--trait:#1f1b1c;--eau:#4d8dc2;--ink:#1f1b1c;--doux:#5b5354;--papa:#b8405a;--maman:#94700f;--gris:#fbe9ec}button,input,details,img{border-radius:0!important}h1,h2,h3{font-weight:400}aside{border-width:2px}':''}
 </style><div id="app">
-<main id="carte" aria-label="Carte"><svg id="svg" role="img" aria-label="Carte de France avec les lieux et les chemins des neuf familles"><g id="fond"></g><g id="dessus"></g></svg>
+<main id="carte" aria-label="Carte"><svg id="svg" role="img" aria-label="Carte avec les lieux et les chemins des familles"><g id="fond"></g><g id="dessus"></g></svg>
 <div id="vues"></div><div id="zoom"><button id="plus" aria-label="Agrandir">+</button><button id="moins" aria-label="Réduire">−</button></div></main>
 <div id="temps"><button id="play">Lecture</button><output id="an" for="annee">${D.max}</output><div><div id="barres" aria-hidden="true"></div><input id="annee" type="range" min="${D.min}" max="${D.max}" value="${D.max}" aria-label="Année affichée"><div id="bornes"><span>${D.min}</span><span>${D.max}</span></div></div><div id="per" role="group" aria-label="Époque">${[['','Toutes les époques'],['0-1788','Avant 1789'],['1789-1869','1789 à 1869'],['1870-1913','1870 à 1913'],['1914-1945','1914 à 1945'],['1946-2100','Depuis 1946']].map(([v,t],i)=>`<button data-p="${v}" aria-pressed="${!i}">${t}</button>`).join('')}</div></div>
 <aside id="pan"></aside>
@@ -75,8 +75,8 @@ h1{font-size:30px}h2{font-size:26px}
 `;
 
 const $=i=>R.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const {L,P,E,lig,liens}=D,NOMS=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins','Hardy'];
-const TXT=['De Culan (Cher) à Montluçon','De Vijon (Indre) à Châtelus-Malvaleix','De Bussière-Saint-Georges à Genouillac','De Châtelus-Malvaleix à Montluçon','De Vienne (Isère) à Portes-lès-Valence','De Mézilhac à Saint-Fortunat (Ardèche)','De Dhuisy (Seine-et-Marne) à Château-Thierry','De Hordain (Nord) à Valence','De Pavant à Château-Thierry (Aisne), puis Valence'];
+const {L,P,E,lig,liens}=D,NOMS=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins','Hardy','Michiel'];
+const TXT=['De Culan (Cher) à Montluçon','De Vijon (Indre) à Châtelus-Malvaleix','De Bussière-Saint-Georges à Genouillac','De Châtelus-Malvaleix à Montluçon','De Vienne (Isère) à Portes-lès-Valence','De Mézilhac à Saint-Fortunat (Ardèche)','De Dhuisy (Seine-et-Marne) à Château-Thierry','De Hordain (Nord) à Valence','De Pavant à Château-Thierry (Aisne), puis Valence','De Cavasso Nuovo (Frioul, Italie) à Saint-Cyr-sur-Morin, puis Valence'];
 const C=G?{Papa:'#b8405a',Maman:'#94700f',Commun:'#1f1b1c',Hardy:'#4d6f9c'}:{Papa:'#2f5fb3',Maman:'#c23a55',Commun:'#17232b',Hardy:'#8a5a34'},MIN=D.min,MAX=Math.max(...D.E.map(e=>e[0]||0));
 const cap=s=>s.replace(/[\p{Lu}'’-]{3,}/gu,w=>/^(PLM|SNCF|STO|FFI|[IVX]+)$/.test(w)?w:w.toLowerCase().replace(/(^|['’-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()));
 for(const k in P)P[k].nom=cap(P[k].n);
@@ -99,7 +99,7 @@ fond.querySelectorAll('path').forEach(p=>p.setAttribute('vector-effect','non-sca
 const X=x=>x*V.k+V.x,Y=y=>y*V.k+V.y;
 // --- qui est visible
 const visP=id=>{const p=P[id];if(pers)return id===pers;if(!sel)return direct(p)||autres;if(sel.some(k=>lig[k].includes(id)))return true;return sel.some(k=>NOMS[k]===p.b&&(direct(p)||autres))};
-const actifs=()=>pers?[]:sel||[0,1,2,3,4,5,6,7,8];
+const actifs=()=>pers?[]:sel||[0,1,2,3,4,5,6,7,8,9];
 function courbe(g,t){const a=L[g.a],b=L[g.b],x1=X(a[2]),y1=Y(a[3]),x2=X(b[2]),y2=Y(b[3]),f=.13+.045*(g.k%4),cx=(x1+x2)/2-(y2-y1)*f,cy=(y1+y2)/2+(x2-x1)*f;
   const u=1-t,mx=x1*u+cx*t,my=y1*u+cy*t,nx=cx*u+x2*t,ny=cy*u+y2*t;return{d:`M${x1.toFixed(1)} ${y1.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${(mx*u+nx*t).toFixed(1)} ${(my*u+ny*t).toFixed(1)}`,x:mx*u+nx*t,y:my*u+ny*t,r:Math.atan2(ny-my,nx-mx)*57.3,lg:Math.hypot(x2-x1,y2-y1)}}
 function dessine(){
@@ -143,7 +143,7 @@ function va(v){cancelAnimationFrame(vol);if(matchMedia('(prefers-reduced-motion:
   const a={...V},t0=performance.now(),c=v=>[(W/2-v.x)/v.k,(H/2-v.y)/v.k],[ax,ay]=c(a),[bx,by]=c(v);const f=t=>{let u=Math.min(1,(t-t0)/650);u=u*u*(3-2*u);const k=a.k*(v.k/a.k)**u,w=Math.abs(v.k-a.k)<1e-6?u:(1/a.k-1/k)/(1/a.k-1/v.k),x=ax+(bx-ax)*w,y=ay+(by-ay)*w;V={k,x:W/2-x*k,y:H/2-y*k,pret:1};dessine();if(t-t0<650)vol=requestAnimationFrame(f)};vol=requestAnimationFrame(f)}
 let der=null;function cadre(pts,m=1){der=[pts,m];const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),x1=Math.min(...xs),x2=Math.max(...xs),y1=Math.min(...ys),y2=Math.max(...ys),mg=Math.min(70,W*.12);const k=Math.min(40,(W-2*mg)/Math.max(x2-x1,14*m),(H-2*mg-30)/Math.max(y2-y1,14*m));va({k,x:W/2-(x1+x2)/2*k,y:H/2+16-(y1+y2)/2*k})}
 const pl=n=>{const l=L.find(l=>l[0]===n);return[l[2],l[3]]};
-const VUES={'Toute la carte':()=>cadre([[170,150],[1190,1130]]),'Creuse, Cher, Allier':()=>cadre(['Culan','Ladapeyre','Genouillac','Montluçon'].map(pl)),'Vallée du Rhône':()=>cadre(['Vienne','Reillanne','Veynes','Avignon','Mézilhac'].map(pl)),'Aisne, Marne, Brie':()=>cadre(['Soissons','Provins','Aÿ-Champagne','Dhuisy','Celles-sur-Aisne'].map(pl))};
+const VUES={'Toute la carte':()=>cadre([[170,150],[W>700?1470:1190,1130]]),'Creuse, Cher, Allier':()=>cadre(['Culan','Ladapeyre','Genouillac','Montluçon'].map(pl)),'Vallée du Rhône':()=>cadre(['Vienne','Reillanne','Veynes','Avignon','Mézilhac'].map(pl)),'Aisne, Marne, Brie':()=>cadre(['Soissons','Provins','Aÿ-Champagne','Dhuisy','Celles-sur-Aisne'].map(pl)),'Vers l’Italie':()=>cadre([...['Saint-Cyr-sur-Morin','Cavasso Nuovo','Portes-lès-Valence'].map(pl),[1193.6,688.54]])};
 $('vues').innerHTML=Object.keys(VUES).map(v=>`<button>${v}</button>`).join('');
 $('vues').onclick=e=>{const f=VUES[e.target.textContent];if(e.target.tagName==='BUTTON')f()};
 const zoom=(f,x=W/2,y=H/2)=>{der=null;const k=Math.min(60,Math.max(.35,V.k*f));f=k/V.k;V={k,x:x-(x-V.x)*f,y:y-(y-V.y)*f,pret:1};redess()};
@@ -170,7 +170,7 @@ let q0='';
 function accueil(){sel=pers=null;lieu=null;$('pan').innerHTML=`<div id="accueil"><h1>Où vivaient-ils ?</h1>
 <p>Touchez un village pour voir qui y a vécu, ou choisissez une famille pour suivre son chemin. Le bouton Lecture fait défiler les années.</p>
 <input id="q" type="search" placeholder="Chercher un nom ou un lieu" aria-label="Chercher un nom ou un lieu" autocomplete="off" value="${esc(q0)}"><div id="res" class="res"></div>
-<div id="cote"><div class="deux">${[['Papa',[0,1,2,3]],['Maman',[4,5,6,7]]].map(([c,a])=>`<section style="--c:${C[c]}"><div class="tete"><h3>Côté ${c==='Papa'?'du père':'de la mère'} de Camille</h3><button class="lien" data-cote="${a}">Voir les quatre</button></div>${a.map(lignee).join('')}</section>`).join('')}<section style="--c:${C.Hardy}"><div class="tete"><h3>La famille de cœur de Monique</h3></div>${lignee(8)}</section></div>
+<div id="cote"><div class="deux">${[['Papa',[0,1,2,3]],['Maman',[4,5,6,7]]].map(([c,a])=>`<section style="--c:${C[c]}"><div class="tete"><h3>Côté ${c==='Papa'?'du père':'de la mère'} de Camille</h3><button class="lien" data-cote="${a}">Voir les quatre</button></div>${a.map(lignee).join('')}</section>`).join('')}<section style="--c:${C.Hardy}"><div class="tete"><h3>La famille de cœur de Monique</h3></div>${lignee(8)}${lignee(9)}</section></div>
 <label class="coche"><input type="checkbox" id="aut"${autres?' checked':''}>Ajouter les frères, sœurs et familles par alliance</label>
 <p class="doux">Un point est une commune, plus gros s'il y a plus d'événements connus. Un trait relie deux lieux connus d'une lignée, sans dire la route suivie. En pointillé, un lien de famille ou un lieu n’est pas encore prouvé par un acte.</p></div></div>`;
   $('q').oninput=cherche;$('aut').onchange=e=>{autres=e.target.checked;redess()};cherche();redess()}

@@ -19,7 +19,7 @@ P={r[0]:dict(zip(CH,r),id=f'P{i+1:03d}') for i,r in enumerate(BRUT)}
 DEMI={'demi1':'Bernard','demi2':'Marcel'}
 for k,x in DEMI.items():P[k]={**dict.fromkeys(CH,''),'k':k,'fam':'Lepreux','pre':x,'s':'M','pere':'maurice','st':'D','id':'P000'}
 for k in('gilbertd','leoniev','gabrielf'):P.pop(k)          # sans lien établi avec la famille
-HORS=('reneevand','georgesvand','ernestmich','cesarvand','lainel','jzlegrand','polvand','evandelet','jeminy')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
+HORS=('reneevand','georgesvand','cesarvand','lainel','jzlegrand','polvand','evandelet','jeminy')      # personnes de l'Excel à ne pas publier (lien avec les Hardy seulement probable, témoignages privés)
 for k in {*HORS,*ns.get('RETIRES',())}:P.pop(k)
 if P['antoineb']['de']=='>1866':P['antoineb']['de']='>1901'      # recensement de 1901, La Forge
 if P['ladet']['de']=='>1866':P['ladet']['de']='>1891'      # recensement de 1891, Le Verger
@@ -409,6 +409,8 @@ _k={v:k for k,v in SL.items()};HL=[*(_k[i] for i in('pierre-hardy-2','pierre-har
 for k in [*HL,'renelh']:
     i=P[k]['id']
     if i not in CP:CP[i]=dict(n=f"{P[k]['pre'].split(' (')[0]} HARDY",s=0,c='Par remariage',b='Hardy',ro=S[k]['r'],ne=S[k]['vie'][0],de=S[k]['vie'][2],st='Prouvé',pq=S[k].get('pq',''),m=S[k].get('m',''),k=SL[k])
+# Les Michiel, venus d’Italie (27/12/2026) : Pietro, né à Cavasso Nuovo, puis Ernestine et André
+_pm=P['pmichiel']['id'];_s=S['pmichiel'];CP.setdefault(_pm,dict(n='Pietro MICHIEL',s=0,c='Par remariage',b='Hardy',ro=_s['r'],ne=_s['vie'][0],de=_s['vie'][2],st='Prouvé',pq=_s.get('pq',''),m=_s.get('m',''),k=SL['pmichiel']))
 for i,v in CP.items():
     if S[ID[i]].get('ha'):v['h']=1
 CP[P[HL[3]]['id']]['st']='Probable'      # aucun acte ne nomme les parents de Jean-Baptiste
@@ -452,7 +454,7 @@ for l in ns['R'].strip().split('\n'):
     k,q,li,x=(l.split('|')+['']*4)[:4]
     if k in _pl and (k,q) not in PRV and 'Naissance de Claude' not in x and 'selon la famille' not in x:_aj(q.replace('<','avant '),k,'Résidence',li,x)
 E.sort(key=lambda e:e[0] or 9999)
-D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL]]
+D['lig']=[*D['lig'][:8],[P[k]['id'] for k in HL],[P[k]['id'] for k in('pmichiel','michiel','hardya')]]
 use={e[4] for e in E};new={o:n for n,o in enumerate(sorted(use))}
 for e in E:e[4]=new[e[4]]
 CD=dict(D,P=CP,E=E,L=[D['L'][o] for o in sorted(use)],lig=[[x for x in l if x in CP] for l in D['lig']],liens={k:v for k,v in D['liens'].items() if k in CP})
