@@ -2697,8 +2697,33 @@ d('lepreux-mariage-1698',SI+'lepreux-mariage-richard-1698-1.jpg',"Germigny, 1698
  ["{date|Le mardi huitième jour d’avril 1698}, après les fiançailles et la publication des bans […] ont été mariés {mari|Nicolas Richard, fils de feu Antoine Richard, vivant manouvrier}, et de défunte Jeanne Huiart, et {jeanne|Jeanne Le Preux, fille de feu Vincent Le Preux, vivant notaire, et de Jeanne Vignette}, tous de cette paroisse."],
  'Germigny, 5 Mi 3331, vue 134','https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139992/870:991974:18219:139992/900/1440',
  apports=[['Lu',"Les noms des mariés et de leurs parents."],['Pas établi',"Un lien avec Antoine Lepreux."]])
+d('lepreux-deces-jean-1714',SI+'lepreux-deces-jean-1714-1.jpg',"Germigny, 1714 : la mort de Jean",'28 janvier 1714','Germigny-sous-Coulombs (Seine-et-Marne)','',[100,20,660,300],
+ "Jean Lepreux, fermier, meurt à trente-six ans. Sa femme et trois frères l’accompagnent au cimetière : Jacques, Antoine et Caron.",
+ [('date','lieu','La date',"Le Dimanche vingt huit Janvier 1714","",[b(165,66,640,72,11)]),
+  ('jean','epoux','Le mort',"Jean Le Preux fermier de bois Boulare agé de trente six ans","Il est né vers 1678. Boulare est un lieu de la paroisse de Germigny.",[b(172,128,645,132,11),b(172,148,645,152,11)]),
+  ('femme','temoin','Sa femme',"Catherine Mareau sa femme","",[b(172,169,482,173,11)]),
+  ('freres','parent','Les frères',"Jacques Antoine et Caron les Preux ses frères","Très probablement l’Antoine de la lignée : c’est le seul Antoine Lepreux adulte que l’on voit alors à Germigny.",[b(484,170,645,173,11),b(172,190,500,194,11)]),
+  ('signe','temoin','Les signatures',"Jacques Le Preux […] Antoine Le Preux","Antoine sait signer.",[b(420,258,620,262,13),b(420,283,620,287,13)])],
+ ["{date|Le dimanche vingt huit janvier 1714}, à une heure après minuit, décéda après avoir reçu le saint viatique et l’extrême-onction, et fut inhumé le vingt neuf, {jean|Jean Le Preux, fermier de Bois-Boulare, âgé de trente six ans}. {femme|Catherine Mareau sa femme}, {freres|Jacques, Antoine et Caron les Preux ses frères} ont assisté à son inhumation et signé, excepté ladite Mareau qui a dit ne savoir signer.",
+  "{signe|Jacques Le Preux, Antoine Le Preux}."],
+ 'Germigny, 5 Mi 3332, vue 57','https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139993/870:991974:18219:139993/900/1440',
+ mots=[['Viatique',"La communion donnée à un mourant."]],
+ apports=[['Lu',"La mort de Jean et ses trois frères."],['Très probable',"Que cet Antoine soit le père de Nicolas."]])
+
+d('lepreux-bapteme-francois-1714',SI+'lepreux-bapteme-francois-1714-1.jpg',"Germigny, 1714 : le frère aîné de Nicolas",'22 septembre 1714','Germigny-sous-Coulombs (Seine-et-Marne)','',[40,515,660,720],
+ "Onze ans avant Nicolas, Antoine et Marguerite ont déjà un fils, François.",
+ [('date','lieu','La date',"Le samedy vingt deux septembre 1714","",[b(168,540,640,527,10)]),
+  ('enfant','epoux','L’enfant',"François","",[b(230,578,365,572,10)]),
+  ('pere','parent','Le père',"fils d’Anthoine Le Preux","",[b(415,569,648,558,10)]),
+  ('mere','parent','La mère',"et de Marguerite des Aulnois","",[b(215,600,520,586,10)]),
+  ('parrain','temoin','Les parrain et marraine',"Michel de la Haye receveur de Romigny […] Magdeleine Perrier","Le parrain est receveur d’une seigneurie voisine : la famille a des relations.",[b(150,624,635,601,10),b(150,645,630,622,10)])],
+ ["{date|Le samedi vingt deux septembre 1714} est né en légitime mariage et fut baptisé le lendemain {enfant|François}, {pere|fils d’Anthoine Le Preux} […] {mere|et de Marguerite des Aulnois}. {parrain|Son parrain Michel de la Haye, receveur de Romigny, la marraine Magdeleine Perrier}, qui ont signé avec nous. Lamy."],
+ 'Germigny, 5 Mi 3332, vue 58','https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139993/870:991974:18219:139993/900/1440',
+ apports=[['Lu',"La date et les parents."]])
+
 import pages_volle  # papiers Volle annotés (fichier à part)
 import pages_desjardins  # les enfants de Théophile (fichier à part)
+import pages_velay  # papiers Velay annotés (fichier à part)
 
 # ---------- Les Bourniche, de Pavant à La Chapelle-sur-Chézy (28/12/2026)
 BOU=SI+'naissance-francois-constant-bourniche-1793-1.jpg'

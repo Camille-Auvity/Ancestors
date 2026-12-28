@@ -246,3 +246,69 @@ acte('temoin-jeanne-michel-la-feuille-1809','Jeanne Michel, témoin à une naiss
   ('jeanne','epoux','Jeanne Michel',"Jeanne Michel, ménagère, âgée de quarante ans, au mas de La Feuille","Elle est le second témoin : une femme, ce qui est rare à la mairie.",[(430,1140,1110,1135),(140,1190,1240,1185),(140,1238,720,1232)])],
  ["{date|L’an 1809, le cinq jour du mois de février}, est comparu {pere|Antoine Michel, âgé de trente six ans, voiturier}, lequel nous a présenté un enfant du sexe féminin né le jour ci devant, de lui déclarant et de {mere|Madeleine Souche, son épouse}, et auquel il a déclaré donner le prénom de {enfant|Marianne}. En présence de Louis Souchon, âgé de vingt neuf ans, cultivateur, et de {jeanne|Jeanne Michel, ménagère, âgée de quarante ans, demeurant au mas de La Feuille}."],
  apports=[['Lu','Jeanne Michel habite La Feuille en 1809.'],['Très probable','Que Marianne soit sa nièce.']],date='5 février 1809',aide='La page de droite.')
+# ---------- Recensements
+def rang(y0,y1,x0,x1,h):return [(x0,y0,x1,y1,h)]
+k=K(0,850,1.7647)
+acte('recensement-1851-mezilhac','1851 : la maison du maire Beydon',"Jean Pierre Beydon est maire de Mézilhac. Sa fille Elisa épousera un fils Volle vingt-deux ans plus tard. Elle n’est pas sur cette page, qui s’arrête au septième de la maison.",[100,935,870,1215],k,
+ [('pere','parent','Le maire',"Beydon Jean Pierre, propriétaire, maire, 46 ans","",[(460,222,1430,218,30)]),
+  ('mere','parent','Sa femme',"Vallette femme Beydon Hortense, ménagère, 44 ans","Au recensement, la femme est encore inscrite sous son nom de naissance.",[(460,283,1430,278,30)]),
+  ('fils','temoin','Les cinq fils',"André Célestin, 24 ans, Gustave, 18 ans, Jovitte, 15 ans, Aimé, 10 ans, Jules, 7 ans","Les frères d’Elisa.",[(460,345,1430,340,28),(460,408,1430,403,28),(460,470,1430,465,28),(460,532,1430,527,28),(460,595,1430,590,28)])],
+ ["Saint-Bérent, mas. Maison 1, ménage 1.","{pere|1. Beydon Jean Pierre, propriétaire, maire, 46 ans.} {mere|2. Vallette femme Beydon Hortense, ménagère, 44 ans.} {fils|3. Beydon André Célestin, leur fils, 24 ans. 4. Gustave, 18 ans. 5. Jovitte, 15 ans. 6. Aimé, 10 ans. 7. Jules, 7 ans.}"],
+ apports=[['Lu',"Jean Pierre Beydon est maire en 1851."],['Lecture incertaine',"Le prénom Jovitte."]],date='1851')
+k=K(50,250,1.4294)
+acte('recensement-1866-mezilhac','1866 : Jean Pierre Beydon, veuf, et sa fille Elisa',"Quinze ans après avoir été maire, Jean Pierre Beydon est veuf. Il vit avec deux de ses enfants et deux domestiques, dont un jeune Volle.",[150,250,900,1035],k,
+ [('pere','parent','Le père',"Beydon Jean Pierre, cultivateur, chef de ménage, veuf, 60 ans","",[(425,878,1190,868,27)]),
+  ('enfants','epoux','Les deux enfants',"Gustave, son fils, 30 ans ; Eliza, sa fille, 18 ans environ","Elisa épousera André Volle en 1873.",[(425,928,1190,918,27),(425,983,1190,975,27)]),
+  ('brie','temoin','La servante',"Briende Rosalie, domestique, 30 ans","",[(425,1037,1190,1030,27)]),
+  ('regis','temoin','Le jeune Volle',"Volle Régis, domestique, 16 ans","La table des naissances montre deux Régis Volle : Régis André (mars 1847, fils d’André) et un autre né début 1848. Lequel est ici, rien ne le dit.",[(425,1088,1190,1080,27)])],
+ ["Mézilhac, village. Maison 37.","{pere|14. Beydon Jean Pierre, cultivateur, chef de ménage, veuf, 60 ans.} {enfants|15. Beydon Gustave, son fils, 30 ans. 16. Beydon Eliza, fille, 18 ans environ.} {brie|17. Briende Rosalie, domestique, 30 ans.} {regis|18. Volle Régis, domestique, 16 ans.}"],
+ apports=[['Lu',"Jean Pierre Beydon est veuf en 1866."],['Lecture incertaine',"L’âge d’Eliza et le nom de la servante."],['À vérifier',"Qui est le jeune Régis Volle."]],date='1866')
+k=K(0,0,1)
+acte('recensement-mezilhac-1866-volle','1866 : l’auberge d’André Volle',"André, qui était tailleur d’habits à la naissance de ses filles, tient maintenant une auberge à Mézilhac. Deux de ses enfants vivent encore avec lui.",[420,1660,1650,2000],k,
+ [('pere','parent','L’aubergiste',"Volle André, aubergiste, chef de ménage, 59 ans","Né en 1808, il en a plutôt 58.",[(712,1750,1590,1740,31)]),
+  ('mere','parent','Sa femme',"Sanial Victoire, sa femme, 53 ans","",[(712,1812,1590,1803,31)]),
+  ('rosalie','epoux','Rosalie',"Volle Rosalie, fille, 24 ans","La seconde Rosalie, née en 1841. Le prénom a été corrigé sur la ligne.",[(712,1876,1590,1868,31)]),
+  ('andre','epoux','André',"Volle André, fils, 18 ans","Il se mariera avec Elisa Beydon en 1873.",[(712,1940,1590,1932,31)])],
+ ["Mézilhac, village. Maison 6.","{pere|21. Volle André, aubergiste, chef de ménage, 59 ans.} {mere|22. Sanial Victoire, sa femme, 53 ans.} {rosalie|23. Volle Rosalie, fille, 24 ans.} {andre|24. Volle André, fils, 18 ans.}"],
+ apports=[['Lu',"André est aubergiste en 1866."]],date='1866')
+k=K(0,0,1)
+acte('recensement-1886-saint-genest','1886 : les Aimé à Combe de Mars',"Henri Aimé, Julie Monteil et leurs quatre enfants. L’aînée, Julie, épousera Marius Volle. Plus haut sur la même page, les Curinier ont un bébé, Marie.",[120,480,1330,1860],k,
+ [('curinier','temoin','La famille Curinier',"Curinier Louis, chef, 35 ans ; Courthial Victorine, sa femme, 27 ans ; leurs enfants Louis, Fanny et Marie","Marie, âgée de quelques mois, est très probablement la Marie Curinier qui vivra chez les Volle en 1926.",[(380,525,1190,520,24),(380,575,1190,570,24),(380,625,1190,620,24),(380,678,1190,673,24),(380,728,1190,723,24)]),
+  ('henri','parent','Le père',"Aymé Henri, 34 ans, cultivateur, chef","",[(380,1550,1190,1544,25)]),
+  ('mere','parent','La mère',"Monteil Julie, ménagère, femme","",[(380,1601,1190,1595,25)]),
+  ('julie','epoux','La fille aînée',"Aymé Julie, 8 ans, fille","Elle a 8 ans. Elle se mariera avec Marius Volle en 1898.",[(380,1655,1190,1649,25)]),
+  ('autres','parent','Les trois autres',"Marie, 6 ans, Henri, 3 ans, et « Emilie », un nourrisson","Le dernier est un garçon, Émile : le recenseur l’a écrit au féminin.",[(380,1706,1190,1700,25),(380,1757,1190,1751,25),(380,1808,1190,1802,25)])],
+ ["Combe de Mars. {curinier|844 à 848. Curinier Louis, chef ; Courthial Victorine, femme ; Curinier Louis, fils ; Fanny, fille ; Marie, fille.}","Maison 19, ménage 19. {henri|865. Aymé Henri, chef.} {mere|866. Monteil Julie, femme.} {julie|867. Aymé Julie, fille.} {autres|868. Marie, fille. 869. Henri, fils. 870. Emilie, fille.}"],
+ apports=[['Lu',"Les six personnes de la maison Aimé."],['Très probable',"Que le bébé Marie Curinier soit la future compagne ou femme d’André Eugène Volle."]],date='1886')
+acte('recensement-mezilhac-1926-volle','1926 : trois générations autour d’Eugène Volle',"André, le fils de l’aubergiste, a 78 ans. Il vit avec son fils André Eugène, Marie Curinier et un jeune berger venu d’Alsace.",[150,0,2000,649],k,
+ [('andre','parent','Le chef de ménage',"Volle André, 1848, chef de ménage, néant","Il est le premier de la maison. « Néant » : pas de métier.",[(485,374,1990,370,36)]),
+  ('eugene','epoux','Le fils',"Volle Eugène, 1878, fils, cultivateur exploitant, patron","André Eugène, le frère de Marius.",[(485,452,1990,448,36)]),
+  ('marie','epoux','La belle-fille',"Curinier Marie, 1885, née à Saint-Genest-Lachamp, belle-fille","Elle porte encore son nom de naissance, comme le font les recensements.",[(485,536,1990,532,36)]),
+  ('riss','temoin','Le berger',"Riss André, 1911, né en Alsace, aide, berger chez Volle Eugène","Un adolescent d’une quinzaine d’années placé à la ferme.",[(485,618,1990,614,31)])],
+ ["Maison 30, ménage 34. {andre|122. Volle André, 1848, chef de ménage.} {eugene|123. Volle Eugène, 1878, fils, cultivateur exploitant.} {marie|124. Curinier Marie, 1885, belle-fille.} {riss|125. Riss André, 1911, Alsace, aide, berger.}"],
+ apports=[['Lu',"Les quatre personnes et leurs années de naissance."],['Déduit',"« Belle-fille » : Eugène et Marie sont mariés avant 1926."]],date='1926')
+# ---------- Tables
+def table(fe,titre,resume,cadre,liste,texte,apports,date):
+    acte(fe,titre,resume,cadre,K(0,0,1),liste,texte,apports=apports,date=date,aide='Une table est l’index des registres : un nom, une date d’acte.')
+table('tabledecenale-andrevolle-naissance','La table des naissances : André et ses frères et sœurs',"La liste alphabétique des naissances de Mézilhac. Trois enfants d’André le tailleur s’y suivent, au milieu des Vialle et d’autres Volle.",[0,90,1800,1320],
+ [('andre','epoux','André',"Volle André, 17 août 1848","Le père de Marius.",[(1055,650,1700,645,22)]),
+  ('phil','parent','Sa sœur Philippine',"Volle Philippine, 17 mai 1844","",[(170,204,875,196,22)]),
+  ('regis','parent','Son frère Régis André',"Volle Régis André, 17 mars 1847","",[(170,1165,875,1152,22)]),
+  ('autre','temoin','Un autre Régis Volle',"Volle Régis, 4 janvier 1848","D’un autre foyer. C’est peut-être le jeune Régis, domestique chez Beydon en 1866 : non prouvé.",[(1060,353,1700,346,22)])],
+ ["{phil|Volle Philippine, 17 mai 1844.} {regis|Volle Régis André, 17 mars 1847.} {autre|Volle Régis, 4 janvier 1848.} {andre|Volle André, 17 août 1848.}"],
+ [['Lu','Les dates des actes.']],'1844-1850')
+table('tabledecenale-mariage-andre-volle-1873','La table des mariages : André Volle et Marie Henriette Beydon',"Dans la table, le mariage tient en trois lignes : les deux noms et la date.",[960,250,1800,800],
+ [('epoux','epoux','Les mariés',"Volle André et Beydon Marie Henriette","La mariée est appelée Elisa dans d’autres papiers.",[(1055,483,1750,477,25),(1150,524,1750,514,22)])],
+ ["{epoux|Volle André et Beydon Marie Henriette, 10 février 1873.}"],[['Lu','Les deux noms et la date.']],'10 février 1873')
+table('tabledecenale-volle-marius-ernest-naissance','La table des naissances de 1875 : Marius',"La liste de l’année 1875, signée par le maire Mathon. Marius y est inscrit sous ses deux prénoms, dans l’autre ordre.",[150,60,1050,1180],
+ [('marius','epoux','Marius',"Volle Ernest Marius, acte 28, 26 août","Le numéro permet de retrouver l’acte dans le registre.",[(245,892,985,884,22)])],
+ ["Noms et prénoms des individus, numéro, date des actes. {marius|Volle Ernest Marius, 28, 26 août.}"],[['Lu','Le numéro et la date de l’acte.']],'26 août 1875')
+table('tabledecenale-deces-andre-volle-1893','La table des décès : André Volle, le tailleur',"André, né en 1808, tailleur d’habits puis aubergiste, meurt en juin 1893.",[960,300,1750,820],
+ [('andre','epoux','André',"Volle André, 10 juin 1893","La date est écrite « 10 juin » ; l’année est celle de la ligne du dessus.",[(975,514,1660,522,22)])],
+ ["{andre|Volle André, 10 juin 1893.}"],[['Lu','La date de l’acte.'],['Très probable','Qu’il s’agisse du tailleur né en 1808.']],'10 juin 1893')
+table('table-mariages-andre-auguste-volle-1904','1904 : André Auguste se marie',"Le frère aîné de Marius épouse Marie Philippine Chasson à Mézilhac.",[1060,80,1970,320],
+ [('epoux','epoux','Les mariés',"Volle André Augustave et Chasson Marie Philippine, 4 avril 1904","La table écrit « Augustave » pour Auguste.",[(1095,153,1555,144,26),(1165,205,1930,188,26)])],
+ ["{epoux|Volle André Augustave et Chasson Marie Philippine, 4 avril 1904.}"],[['Lu','Les deux noms et la date.']],'4 avril 1904')
+table('table-deces-mezilhac-elisa-beydon-1924','1924 : la mort d’Elisa Beydon',"La femme d’André Volle meurt en janvier 1924. La table l’inscrit sous son nom de naissance.",[150,100,1050,720],
+ [('elisa','epoux','Elisa',"Beydon Elisa, 28 janvier 1924","La mère de Marius, à environ 76 ans.",[(230,643,1000,640,25)])],
+ ["Mézilhac, décès 1923-1932. {elisa|Beydon Elisa, 28 janvier 1924.}"],[['Lu','La date de l’acte.']],'28 janvier 1924')

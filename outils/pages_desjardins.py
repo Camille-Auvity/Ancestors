@@ -51,7 +51,7 @@ P('mariage-armand-franjus-1892','armand-temoins-1892',2,'Le grand-père, témoin
  "La fin de l’acte d’Armand. Un des témoins est son grand-père Leblanc, tailleur de pierres, venu lui aussi vivre à Celles.",
  [('leblanc','temoin','Le grand-père',"Leblanc (François), âgé de soixante-neuf ans, tailleur de pierres, aïeul maternel de l’époux","Aïeul veut dire grand-père. Il s’agit de Victor Leblanc, père d’Adolphine, né en 1822 à Hordain.",[b(850,387,990,394,11),b(690,407,995,410,11),b(690,427,940,432,11)]),
   ('frere','temoin','Le frère de la mariée',"Franjus (Eugène-Constant), trente-deux ans, scieur de long","",[b(690,505,1000,512,11),b(690,526,1005,530,11)]),
-  ('signe','marge','Les signatures',"Desjardins, Franjus, Leblanc","",[b(690,660,760,662,16),b(740,640,860,640,16),b(880,645,1020,648,16)])],
+  ('signe','temoin','Les signatures',"Desjardins, Franjus, Leblanc","",[b(700,633,1000,638,18),b(690,662,890,668,18)])],
  ["En présence de Clément Terlet, ami de l’époux, de {leblanc|Leblanc (François), âgé de soixante-neuf ans, tailleur de pierres, aïeul maternel de l’époux}, d’Auguste Lebrun, oncle par alliance de la mariée, et de {frere|Franjus (Eugène-Constant), scieur de long, frère de la mariée}.","Signé : {signe|Desjardins, Franjus, Leblanc}."],
  [['Lu',"Victor Leblanc vivait encore à Celles en novembre 1892."]],
  aide="L’acte l’appelle François ; son acte de naissance le prénomme Victor. C’est le même homme : il est dit grand-père maternel.")
@@ -93,18 +93,17 @@ P('matricule-victor-desjardins-1902','victor-fiche-1902',1,'La fiche militaire d
   ('corps','temoin','Son visage',"Yeux gris, nez petit, menton rond, taille 1 m 57","",[[590,30,880,112]]),
   ('service','lieu','Le service',"Incorporé au 45e régiment d’infanterie le 15 novembre 1903, renvoyé en septembre 1906","",[b(105,385,575,378,11),b(105,405,575,398,11),b(105,425,575,418,11),b(105,445,540,437,11),b(105,465,555,458,11)]),
   ('reforme','inconnu','La maladie',"Réformé définitivement […] pension permanente 100 % […] infiltration du sommet droit et induration du sommet gauche. Dyspnée d’effort","Les deux sommets des poumons sont atteints : cela évoque une tuberculose.",[b(105,558,590,548,11),b(105,575,590,566,11),b(105,592,590,583,11)]),
-  ('deces','marge','La mort',"Décédé le 17 décembre 1921 à Saint-Denis (Seine)","",[b(105,612,480,605,11)])],
+  ('deces','epoux','La mort',"Décédé le 17 décembre 1921 à Saint-Denis (Seine)","",[b(105,612,480,605,11)])],
  ["{ne|Né le 18 janvier 1882 à Vailly, résidant à Celles-sur-Aisne, domestique de labour}, {parents|fils de Théophile et de Leblanc Adolphine}. {corps|Yeux gris, taille 1 mètre 57}.","{service|Incorporé au 45e régiment d’infanterie le 15 novembre 1903. Envoyé dans la disponibilité le 18 septembre 1906, avec un certificat de bonne conduite}.","{reforme|Réformé définitivement, proposé pour pension permanente 100 % le 11 janvier 1921 : infiltration du sommet droit et induration du sommet gauche, dyspnée d’effort}. {deces|Décédé le 17 décembre 1921 à Saint-Denis}."],
  [['Prouvé',"Victor François est un frère de Georges."]])
 
-P('matricule-victor-desjardins-1902','victor-mort-1921',2,'« Mort pour la France »',[60,0,985,335],
+P('matricule-victor-desjardins-1902','victor-mort-1921',2,'« Mort pour la France »',[60,0,400,330],
  "La suite de la fiche : la guerre de Victor, ses réformes, et la mention que la mairie a fait ajouter en 1923.",
  [('mort','inconnu','La mention',"Avis de la mairie du 24 janvier 1923 : Mort pour la France","Il est mort trois ans après la guerre, de la maladie contractée au service.",[b(95,52,360,48,10)]),
   ('rappel','temoin','La mobilisation',"Rappelé au 67e régiment d’infanterie, arrivé le 12 août 1914. Passé au 9e régiment du génie le 1er octobre 1915","",[b(80,70,360,62,10),b(80,90,360,83,10),b(80,105,360,98,10),b(80,122,360,115,10)]),
   ('reforme','epoux','Réformé',"Réformé temporairement […] le 25 mai 1916 pour bronchite emphysémateuse persistante","Il est renvoyé chez lui le 29 mai 1916.",[b(80,152,360,148,10),b(80,168,360,164,10),b(80,182,250,178,10)]),
-  ('retour','lieu','Rappelé malgré tout',"Classé service auxiliaire le 17 avril 1917 ; rappelé à la 20e section de secrétaires d’état-major","",[b(80,285,360,282,10),b(80,300,360,297,10),b(80,315,360,312,10)]),
-  ('adresse','marge','La feuille collée',"Se retire à Paris, 27 rue Gassendi, 14e","",[[610,55,960,100]])],
- ["{mort|Mort pour la France} (avis de la mairie du 24 janvier 1923).","{rappel|Rappelé au 67e régiment d’infanterie, arrivé au corps le 12 août 1914, passé au 9e régiment du génie le 1er octobre 1915}. {reforme|Réformé temporairement le 25 mai 1916 pour bronchite emphysémateuse persistante}.","{retour|Classé service auxiliaire le 17 avril 1917, rappelé à la 20e section de secrétaires d’état-major}. {adresse|Se retire à Paris, 27 rue Gassendi, 14e}."],
+  ('retour','lieu','Rappelé malgré tout',"Classé service auxiliaire le 17 avril 1917 ; rappelé à la 20e section de secrétaires d’état-major","",[b(80,285,360,282,10),b(80,300,360,297,10),b(80,315,360,312,10)])],
+ ["{mort|Mort pour la France} (avis de la mairie du 24 janvier 1923).","{rappel|Rappelé au 67e régiment d’infanterie, arrivé au corps le 12 août 1914, passé au 9e régiment du génie le 1er octobre 1915}. {reforme|Réformé temporairement le 25 mai 1916 pour bronchite emphysémateuse persistante}.","{retour|Classé service auxiliaire le 17 avril 1917, rappelé à la 20e section de secrétaires d’état-major}. Une feuille collée ajoute qu’il se retire à Paris, 27 rue Gassendi, dans le 14e."],
  [['Prouvé',"Victor est « mort pour la France » : sa fiche le dit."]])
 
 P('matricule-victor-desjardins-1902','victor-tramways-1917',3,'Aux tramways de Paris',[225,455,620,710],
@@ -139,6 +138,6 @@ P('registre-matricule-armand-theophile-desjardins-frere-georges','armand-fiche-1
 P('table-deces-celles-1923-1932','table-deces-franjus-1932',1,'Celles, les morts de 1923 à 1932',[60,60,480,600],
  "Une table récapitulative. Deux noms de la famille : André, frère d’Yvette, et la femme d’Armand.",
  [('andre','epoux','André',"Desjardins André Georges, 3 février 1932","Le frère d’Yvette, mort à 18 ans.",[b(85,400,435,398,11)]),
-  ('franjus','epoux','La femme d’Armand',"Franjus Marie Constance Angélina, 19 août 1932","",[b(85,538,435,535,11)])],
+  ('franjus','epoux','La femme d’Armand',"Franjus Marie Constance Angélina, 19 août 1932","",[b(85,527,435,524,11)])],
  ["Décès : {andre|Desjardins André Georges, 3 février 1932}.","{franjus|Franjus Marie Constance Angélina, 19 août 1932}."],
  [['Prouvé',"Marie Franjus, femme d’Armand, est morte à Celles en 1932."]])

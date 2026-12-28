@@ -1464,7 +1464,7 @@ Nicolas est baptisé à Germigny le 9 septembre 1725. Charretier, il habite Coul
 @moussard
 Marie Anne a dix-sept ans quand elle épouse Nicolas Lepreux, en 1750. Son père est déjà mort. Elle sait signer, ce que ni son mari ni sa mère ne savent faire.
 @antoinel
-Antoine est laboureur, un paysan qui a ses chevaux et cultive pour son compte. Il est le père de Nicolas, baptisé en 1725. Il est mort avant juin 1750. C'est le plus ancien Lepreux relié à la famille par un acte.
+Antoine est laboureur, un paysan qui a ses chevaux et cultive pour son compte. Il est le père de Nicolas, baptisé en 1725. Ils ont au moins quatre fils, entre 1714 et 1725. Antoine sait signer. En 1714, il perd très probablement son frère Jean, fermier à Germigny. Il est mort avant juin 1750. C'est le plus ancien Lepreux relié à la famille par un acte.
 @desaunois
 Marguerite Desaunois est la mère de Nicolas. Elle perd un premier fils nommé Nicolas à un jour, en décembre 1723. En 1750, elle est présente au mariage du second. Elle ne sait pas signer.
 @claudef
