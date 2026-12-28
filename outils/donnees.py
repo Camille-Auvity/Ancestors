@@ -68,7 +68,7 @@ NOTE={'moniquejj':'','renev':'','raymondav':'Élevé à Chereix, à Châtelus-Ma
 'auguste':'Mécanicien à l’usine d’engrais Nitard en 1936. La famille raconte qu’il avait perdu son poste au chemin de fer à cause des grèves, avant de retrouver le chemin de fer à Nevers et à Portes-lès-Valence.',
 'yvette':'Descendue à Cruas, en Ardèche, grâce à sa sœur Lucie. Elle y tenait « Les Coopérateurs », un commerce d’alimentation.',
 'kunglas':'Écrit Kangle ou Kanglès. Son nom avait d’abord été mal lu.','etienneb':'Son baptême n’a pas été retrouvé. En octobre 1756, c’est son frère Gilbert qui naît.',
-'suzannev':'Son acte de naissance n’a pas encore été lu.','victor':'Né au hameau de L’Âge. Blessé à l’épaule en octobre 1914.','ernestine':'Née à Villeveix.',
+'suzannev':'Née rue Krüger, chemin des Sources.','victor':'Né au hameau de L’Âge. Blessé à l’épaule en octobre 1914.','ernestine':'Née à Villeveix.',
 'camille':'','elisev':'Née au lieu-dit de la Gare.','maurice':'','georgetted':'','lucied':'Tenait le restaurant Cabanel, devant la mairie de Portes-lès-Valence.',
 'furet':'Son acte de mariage la dit née en 1816, à tort.','andrev08':'Son acte de décès nomme d’autres parents, à tort.','jb1792':'Âge calculé d’après son mariage. Le registre de sa naissance manque.',
 'hardya':'Second mari d’Yvette Desjardins. Pupille de la Nation.','michiel':'Son acte de mariage la dit née le 30 janvier 1891.','claudeh':'',
@@ -80,7 +80,7 @@ PQ={'moniquejj':'Recensement de 1936, à Montfavet (Avignon), qui la dit fille d
 'robertav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'georgesav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet, et de 1946, qui le dit neveu d’Alphonse Auvity, comme Camille Roger. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'mauriceav':'Recensement de 1946, qui le dit fils d’Alphonse Auvity, dont Léonie Floquet est l’épouse. La famille le confirme. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
-'camille':'Livret de famille.','suzannev':'Sœur d’Auguste, de Paul et de Marius, selon la famille. L’acte n’a pas encore été lu.','yvonne':'Acte de naissance et livret de famille.','justin':'Acte de naissance, avec mention du décès.',
+'camille':'Livret de famille.','suzannev':'Acte de naissance, avec ses mentions en marge.','yvonne':'Acte de naissance et livret de famille.','justin':'Acte de naissance, avec mention du décès.',
 'georgetted':'Selon la famille. La fiche militaire de son père donne le bon nombre d’enfants. L’acte n’a pas encore été lu.','lucied':'Selon la famille. La fiche militaire de son père donne le bon nombre d’enfants. L’acte n’a pas encore été lu.'}
 ABR=[(r'\bRI de ligne','régiment d’infanterie de ligne'),(r'\bRI coloniale','régiment d’infanterie coloniale'),(r'\bRIT\b','régiment territorial'),(r'\bRI\b','régiment d’infanterie'),(r'\bBCP\b','bataillon de chasseurs à pied'),(r'\bBCA\b','bataillon de chasseurs alpins'),(r'\bRA\b','régiment d’artillerie'),(r'PLM','chemin de fer PLM')]
 def clair(s):

@@ -264,14 +264,15 @@ Elle meurt à Portes-lès-Valence le 27 octobre 2025, à 94 ans.
 René naît le 15 août 1941 à Portes-lès-Valence, pendant la guerre. Selon la famille, il est le fils d'Auguste Velay et d'Elise Volle, et le frère de Claude. Son acte de naissance n'a pas encore été lu.
 Il meurt à Valence le 23 janvier 2019, à 77 ans.
 @paulv
+Paul naît le 23 octobre 1899 à deux heures et demie de l’après-midi, chez ses parents, au 6, rue Bon Martinet, à Avignon. Il épouse Suzanne Eugénie Sanitas dans la même ville le 19 août 1926.
 Paul est comptable au chemin de fer, à Avignon. Il fait son service militaire de 1920 à 1922.
 Le 1er octobre 1942, il entre dans le réseau de résistance des cheminots, Résistance-Fer, sous le nom de Valentin. Il devient agent à plein temps le 1er janvier 1944, avec le grade de sous-lieutenant.
 La Gestapo l'arrête le 15 mai 1944. Il ne parle pas : sa citation dit qu'il « a conservé tout son sang-froid pour ne pas compromettre ses amis ». Douze jours plus tard, son père meurt à Avignon. Paul sort de prison le 21 août. On ne sait pas où il était enfermé.
 Il reçoit la croix de guerre avec étoile d'argent, la médaille de la Liberté et, en 1952, la carte d'interné résistant. En 1965, il habite 21 rue Berthelot, à Avignon. Il meurt à Saint-Rémy-de-Provence en 1982, à 83 ans.
 @mariusj
-Marius est le plus jeune des trois frères. Il a 4 ans au recensement de 1911, chemin des Sources, à Avignon. Il avait 32 ans en 1939, mais on ne sait rien de sa guerre : sa fiche militaire, classe 1927, numéro 1489, existe aux archives de Vaucluse et n'est pas en ligne. Il passe à Avignon le reste de sa vie, ou du moins y meurt, à 80 ans.
+Marius est le plus jeune des trois frères. Il naît chemin des Sources, à Avignon, le 23 juin 1907, à dix heures et demie du matin. Il a 4 ans au recensement de 1911, et il est électricien à ceux de 1931 et de 1936. Il avait 32 ans en 1939, mais on ne sait rien de sa guerre : sa fiche militaire, classe 1927, numéro 1489, existe aux archives de Vaucluse et n’est pas en ligne. Il se marie à Avignon en 1946 et y meurt en 1988, à 80 ans.
 @suzannev
-Suzanne est la petite sœur, selon la famille. Elle naît en pleine guerre, dix-sept ans après Auguste. Elle meurt à Barbentane, à 80 ans.
+Suzanne est la petite sœur. Elle naît en pleine guerre, rue Krüger, dix-sept ans après Auguste. Elle est modiste quand elle vit encore chez ses parents, en 1931 et en 1936. Elle se marie à Avignon en 1947 et meurt à Barbentane en 1995, à 80 ans.
 @jules
 Jules naît rue des Arènes, à Orange. Son père est déjà au chemin de fer. Il fait son service au 141e régiment d'infanterie, de 1891 à 1893, comme soldat armurier.
 Ajusteur mécanicien à la compagnie PLM, il travaille à Veynes, puis à Avignon, où il devient brigadier. Pendant toute la guerre de 1914, l'armée le laisse à son poste : les trains ne peuvent pas se passer de lui.

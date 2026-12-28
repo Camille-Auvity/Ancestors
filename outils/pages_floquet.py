@@ -512,13 +512,13 @@ lire('mariage-geoffroy-aupetit-1767',"Charles et Jeanne, le 2 mars 1767",
  [1000,330,1960,760],(1000,280,1.2),
  [('date','lieu','La date',"le deux mars mil sept cent soixante sept","Juste avant le Carême, à l’église de Clugnat.",[(235,145,1070,132)]),
   ('charles','epoux','Le marié',"Charles Geoffroy, fils majeur","Il est majeur et orphelin.",[(600,228,1105,212)]),
-  ('pg','parent','Ses parents',"de défunt Clément Geoffroy et de défunte Jeanne Soeton","Deux ancêtres de plus. Martial et Jean Soeton, cousins, sont témoins à la page suivante.",[(245,278,1055,256)]),
+  ('pg','parent','Ses parents',"de défunt Clément Geoffroy et de défunte Jeanne Freton","Deux ancêtres de plus. Martial et Jean Freton, cousins, sont témoins à la page suivante.",[(245,278,1055,256)]),
   ('lieu','lieu','Son village',"du village de la Faye Chapon en cette paroisse","La Faye-Chapon, où Charles vit encore en 1790.",[(250,328,1100,304)]),
   ('jeanne','epoux','La mariée',"Jeanne Aupetit, fille de Pierre Aupetit et de défunte Marie Desmaisons","Son père vit encore. Son oncle maternel Étienne Desmaisons est témoin.",[(235,375,1110,350),(245,415,330,412)]),
   ('rib','lieu','Son village',"du village de la Riberolle aussi en cette paroisse","",[(400,412,1100,390)])],
  ["Le {date|deux mars mil sept cent soixante sept}, en l’église paroissiale de Clugnat, après les fiançailles et la publication des bans de mariage entre {charles|Charles Geoffroy, fils majeur de}",
-  "{pg|défunt Clément Geoffroy et de défunte Jeanne Soeton}, {lieu|du village de la Faye Chapon en cette paroisse}, d’une part, et {jeanne|Jeanne Aupetit, fille de Pierre Aupetit et de défunte Marie Desmaisons}, {rib|du village de la Riberolle aussi en cette paroisse}, d’autre part."],
- apports=[['Lu',"La date, les villages et les quatre parents."],['Lecture incertaine',"L’orthographe de « Soeton »."]])
+  "{pg|défunt Clément Geoffroy et de défunte Jeanne Freton}, {lieu|du village de la Faye Chapon en cette paroisse}, d’une part, et {jeanne|Jeanne Aupetit, fille de Pierre Aupetit et de défunte Marie Desmaisons}, {rib|du village de la Riberolle aussi en cette paroisse}, d’autre part."],
+ apports=[['Lu',"La date, les villages et les quatre parents."],['À savoir',"Le nom Freton est confirmé par le baptême de Charles en 1743."]])
 
 MB=montage('Mariage-Berthomier-Galland-1776-montage.jpg',[(SI+'mariage-berthomier-galland-1776-1.jpg',(40,950,1040,1250)),(SI+'mariage-berthomier-galland-1776-1.jpg',(980,30,1980,540))])
 def D2(l): return [(a,c+377,d,e+377) for a,c,d,e in l]
@@ -625,3 +625,158 @@ lire('mariage-rapin-galland-1761',"Jeanne Galland, d’Étables, en 1761",
   "{par|de défunt Sébastien Galland et d’Anne Tranchant} ses père et mère {lieu|du village d’Étables} en cette paroisse, icelle Galland procédant {tut|sous l’authorité et du consentement de la d. Tranchant sa mère et tutrice}…",
   "… en présence… {simon|de Simon Galland frère}…"],
  apports=[['Lu',"Les parents de cette Jeanne Galland et son frère."],['À vérifier',"Qu’il s’agisse bien de la Jeanne Galland veuve de 1776, et non d’une sœur."]],fichier=MG[0])
+
+# ---------- Clugnat 1723-1764, lus le 28/12 : encore une génération
+def ligne(*l): return [tuple(x) for x in l]
+
+lire('mariage-bambrie-alapique-1723',"Sébastien et Jeanne, le 8 février 1723",
+ "Sébastien Bambrie, de la Riberolle, épouse Jeanne Alapique, de Doulon. L’acte nomme leurs quatre parents : une génération de plus.",
+ [0,0,1264,720],(0,0,1),
+ [('date','lieu','La date',"l’an de grâce mil sept cent vingt trois, le huitième février","Le même jour, le frère du marié et sa sœur se marient aussi avec des Alapique.",[(258,16,1140,42)]),
+  ('seb','epoux','Le marié',"Sébastien Bambieix, fils de Jean Bambieix","Le nom s’écrit plus tard Bambier ou Bambrie.",[(470,262,1150,250)]),
+  ('pp','parent','Ses parents',"et de défunte Catherine Dorsseaux, du village de la Riberolle","Deux ancêtres de plus.",[(265,286,1170,290),(262,318,465,318)]),
+  ('jea','epoux','La mariée',"Jeanne à la pique","C’est Jeanne Alapique.",[(490,318,850,318)]),
+  ('pm','parent','Ses parents',"fille de défunt Jean à la pique et de Marie Bonnin, du village de Doulon","Deux ancêtres de plus.",[(870,318,1180,316),(262,352,1150,345)]),
+  ('tem','temoin','Les témoins',"en présence de Jean Bambier père, Antoine Bambier, Louis Robert, Jean Lamy","Personne ne sait signer.",[(262,478,1150,492),(265,512,900,520),(265,545,640,545),(330,588,520,585)])],
+ ["{date|L’an de grâce mil sept cent vingt trois, le huitième février}… ay conjoint en mariage {seb|Sébastien Bambieix fils de Jean Bambieix} {pp|et de défunte Catherine Dorsseaux, du village de la Riberolle}, avec {jea|Jeanne à la pique} {pm|fille de défunt Jean à la pique et de Marie Bonnin, du village de Doulon} en cette paroisse…",
+  "{tem|en présence de Jean Bambier père dudit, Antoine Bambier, Louis Robert, Jean Lamy}, qui ont déclaré ne savoir signer."],
+ apports=[['Lu',"La date, les villages et les quatre parents."],['Lecture incertaine',"Les noms Dorsseaux et Bonnin."]],h=15)
+
+lire('mariage-alapique-bambrie-1723',"Le même jour, Marguerite Bambrie",
+ "Marguerite Bambrie, sœur de Sébastien, épouse un Jean Alapique le même 8 février 1723.",
+ [0,0,1264,720],(0,0,1),
+ [('date','lieu','La date',"mil sept cent vingt trois, le huitième février","",[(330,72,900,68)]),
+  ('ja','temoin','Le marié',"Jean à la pique, veuf","Son lien avec Jeanne Alapique n’est pas dit.",[(1090,268,1245,262),(175,312,760,303)]),
+  ('mb','epoux','La mariée',"Marguerite Bambieix, fille de Jean Bambier","Sœur de Sébastien.",[(225,345,780,345)]),
+  ('par','parent','Ses parents',"et de défunte Catherine Dorsseaux, du village de la Riberolle","Les mêmes parents que Sébastien : cela confirme sa filiation.",[(790,345,1150,343),(230,385,760,378)])],
+ ["L’an {date|mil sept cent vingt trois, le huitième février}… ay conjoint en mariage {ja|Jean à la pique, veuf}, du village de Doulon, avec {mb|Marguerite Bambieix, fille de Jean Bambier} {par|et de défunte Catherine Dorsseaux, du village de la Riberolle}…"],
+ apports=[['Lu',"La sœur de Sébastien et leurs parents."],['Lecture incertaine',"Le nom de la première femme du marié, laissé de côté."]],h=17)
+
+lire('mariage-jamet-drouillon-1729',"Les Jamet du Courtioux en 1729",
+ "Martial Jamet épouse Jeanne Drouillon. Son frère Michel, notre ancêtre probable, est témoin avec leur mère.",
+ [0,0,1264,740],(0,0,1),
+ [('date','lieu','La date',"Le quinze février mil sept cent vingt neuf","",[(372,128,1000,160)]),
+  ('mar','temoin','Le marié',"Martial Jamet, fils de défunt autre Martial Jamet","« Autre » : le père portait le même prénom.",[(1190,212,1255,218),(362,197,840,218)]),
+  ('mere','parent','Sa mère',"et de Gilberte Raganaud, du village du Courtioux","Probablement aussi la mère de Michel.",[(850,218,1250,248),(355,238,480,243)]),
+  ('frere','parent','Son frère Michel',"de Michel Jamet son frère","C’est cette mention qui fait remonter Michel d’une génération.",[(595,492,860,504)]),
+  ('sign','temoin','Les signatures',"Gilbert Drouillon","Le père de la mariée sait signer.",[(845,690,1110,712)])],
+ ["{date|Le quinze février mil sept cent vingt neuf}… du mariage proposé entre {mar|Martial Jamet, fils de défunt autre Martial Jamet} {mere|et de Gilberte Raganaud, du village du Courtioux}, avec Jeanne Drouillon, fille de Gilbert Drouillon et de Claire Faroche, du village de Ligondeix…",
+  "en présence de la dite Gilberte Raganaud mère du dit Martial Jamet, {frere|de Michel Jamet son frère}… {sign|Gilbert Drouillon}."],
+ apports=[['Lu',"Martial, sa mère Gilberte Raganaud et son frère Michel."],['Probable',"Que ce Michel soit le père de Gilbert et de Jean Jamet : même village, mais aucun acte ne le dit."]],h=15)
+
+lire('mariage-tallot-raganaud-1729',"René et Marie, février 1729",
+ "Le curé de Clugnat envoie à celui de Domeyrot le « congé » pour marier René Tallot et Marie Raganaud. L’acte nomme leurs quatre parents.",
+ [0,200,1264,599],(0,0,1),
+ [('date','lieu','La date',"vingt huit février mil sept cent vingt neuf, congé a été délivré","Un congé autorise le mariage dans l’autre paroisse, ici celle de la mariée.",[(410,392,1150,404)]),
+  ('rene','epoux','Le marié',"René Thalot, fils de Martial","",[(895,434,1250,436),(312,462,390,463)]),
+  ('pp','parent','Ses parents',"Martial et de défunte Jeanne Jouandin, du village du Courtioux","Deux ancêtres de plus.",[(312,462,1010,470)]),
+  ('marie','epoux','La mariée',"Marie Raganaud","",[(385,495,570,494)]),
+  ('pm','parent','Ses parents',"fille de Antoine et de défunte Louise Doutaud","Deux ancêtres de plus.",[(578,496,1150,505)]),
+  ('lieu','lieu','Son village',"du village de Louvignat, paroisse de Domeyrot","",[(312,525,830,536)])],
+ ["Ce jourd’hui {date|vingt huit février mil sept cent vingt neuf, congé a été délivré} et adressé à monsieur le prieur de Domeyrot du mariage proposé entre {rene|René Thalot, fils de} {pp|Martial et de défunte Jeanne Jouandin, du village du Courtioux} en cette paroisse,",
+  "avec {marie|Marie Raganaud} {pm|fille de Antoine et de défunte Louise Doutaud}, {lieu|du village de Louvignat, paroisse de Domeyrot}."],
+ apports=[['Lu',"Les quatre parents et les deux villages."],['Lecture incertaine',"Les noms Doutaud et Louvignat."]],h=15)
+
+lire('deces-gilbert-tallot-1741',"Gilbert Tallot, un mois",
+ "En janvier 1741, René et Marie Tallot enterrent un fils d’un mois.",
+ [0,0,1264,400],(0,0,1),
+ [('date','lieu','La date',"le vingtième janvier mil sept cent quarante un","",[(225,30,1070,16)]),
+  ('enf','epoux','L’enfant',"Gilbert Thalot, fils de René Thalot, laboureur","Frère de Catherine et de Marguerite.",[(215,78,1130,46)]),
+  ('mere','parent','Sa mère',"et de Marie Raganaud","",[(235,116,520,108)]),
+  ('lieu','lieu','Le lieu',"au village du Courtioux, âgé d’environ un mois","",[(720,135,1120,118),(225,188,640,175)]),
+  ('cim','lieu','L’enterrement',"dans le cimetière de Saint-Martial de Clugnac","",[(1000,200,1130,192),(230,258,890,235)])],
+ ["{date|Le vingtième janvier mil sept cent quarante un}, {enf|Gilbert Thalot, fils de René Thalot, laboureur} {mere|et de Marie Raganaud}, est décédé {lieu|au village du Courtioux, âgé d’environ un mois},","et a été inhumé le lendemain {cim|dans le cimetière de Saint-Martial de Clugnac}."],
+ apports=[['Lu',"Un enfant de plus et le métier du père : laboureur."]],h=17)
+
+lire('naissance-charles-geoffroy-1743',"Charles naît à La Faye-Chapon",
+ "Charles Geoffroy, l’ancêtre marié en 1767, naît le 19 mars 1743. Son baptême corrige le nom de sa mère : Freton.",
+ [0,100,1264,420],(0,0,1),
+ [('date','lieu','La date',"le dix neuf mars mil sept cent quarante trois","",[(190,192,830,170)]),
+  ('ch','epoux','L’enfant',"Charle, fils de Clément Geofroy, maçon","Son père est maçon.",[(190,252,800,235)]),
+  ('mere','parent','Sa mère',"et de Jeanne Freton sa femme","L’acte de 1767 avait été lu « Soeton ».",[(805,235,1100,226),(190,285,290,283)]),
+  ('lieu','lieu','Le village',"du village de la Faye Chappon","",[(330,282,720,272)]),
+  ('par','temoin','Parrain et marraine',"Charles Geoffroy son cousin et Léonarde Thalot","",[(190,322,1100,297)])],
+ ["{date|Le dix neuf mars mil sept cent quarante trois} est né et a été baptisé {ch|Charle, fils de Clément Geofroy, maçon}, {mere|et de Jeanne Freton sa femme}, {lieu|du village de la Faye Chappon} ; le parrain a été {par|Charles Geofroy son cousin, la marraine Léonarde Thalot}."],
+ apports=[['Lu',"Sa naissance, le métier de son père et le nom de sa mère."]],h=16)
+
+lire('mariage-jamet-picaud-1744',"Le premier mariage de Gilbert",
+ "Douze ans avant d’épouser Catherine Tallot, Gilbert Jamet, maçon, épouse Françoise Picaud. Nous descendons du second mariage.",
+ [0,0,1264,660],(0,0,1),
+ [('date','lieu','La date',"le dix huit février mil sept cent quarante quatre","",[(285,128,850,114)]),
+  ('gil','epoux','Le marié',"Gilbert Jamet, fils de Michel Jamet","",[(1060,142,1150,138),(285,202,640,192)]),
+  ('pp','parent','Sa mère',"et de défunte Françoise Desnoyers, maçon, du village du Courtioux","Elle est donc morte avant 1744.",[(650,190,1145,175),(285,238,560,232)]),
+  ('fr','temoin','La mariée',"Françoise Picaud, fille de défunt Martial Picaud et de défunte Jeanne Landaret","Du village de Poussangettes.",[(740,224,1150,210),(285,278,780,262)]),
+  ('tem','temoin','La sœur de Gilbert',"Jeanne Jamet sa sœur","",[(870,492,1140,480),(285,555,370,552)])],
+ ["{date|Le dix huit février mil sept cent quarante quatre}… du mariage proposé entre {gil|Gilbert Jamet, fils de Michel Jamet} {pp|et de défunte Françoise Desnoyers, maçon, du village du Courtioux}, avec {fr|Françoise Picaud, fille de défunt Martial Picaud et de défunte Jeanne Landaret}…",
+  "en présence du dit Michel Jamet père, de {tem|Jeanne Jamet sa sœur}…"],
+ apports=[['Lu',"Un premier mariage, le métier de Gilbert et une sœur."]],h=15)
+
+lire('mariage-aupetit-desmaisons-1746',"Pierre et Marie, le 8 février 1746",
+ "Pierre Aupetit, venu de Blaudeix, épouse Marie Desmaisons, de la Riberolle. L’acte nomme leurs quatre parents : une génération de plus.",
+ [0,0,1264,713],(0,0,1),
+ [('date','lieu','La date',"le huit février mil sept cens quarante six","",[(255,48,940,26)]),
+  ('pi','epoux','Le marié',"Pierre Aupetit","",[(1050,58,1200,50),(250,120,370,117)]),
+  ('pp','parent','Ses parents',"fils de défunt Silvain Aupetit et de défunte Anne Blondet","Deux ancêtres de plus.",[(375,116,1210,88),(250,155,380,151)]),
+  ('cot','lieu','Son village',"du village de la Coterie, paroisse de Blaudeix","",[(385,150,1080,122)]),
+  ('ma','epoux','La mariée',"Marie Desmaison","",[(440,180,790,168)]),
+  ('pm','parent','Ses parents',"fille de Jacques Desmaisons et de Jeanne Chalot","Deux ancêtres de plus, vivants et présents.",[(800,168,1210,152),(250,228,540,218)]),
+  ('rib','lieu','Son village',"du village de la Riberolle, paroisse de Clugnac","",[(550,217,1200,188),(250,260,500,252)]),
+  ('tem','temoin','Les témoins',"Silvain Aupetit son frère, Silvain Poirier son cousin germain, les parents de la mariée et Jean Desmaisons son oncle","Personne ne signe.",[(480,532,1170,492),(255,575,1150,527),(255,610,1150,562),(255,645,1150,598)])],
+ ["{date|Le huit février mil sept cens quarante six}… entre {pi|Pierre Aupetit} {pp|fils de défunt Silvain Aupetit et de défunte Anne Blondet}, {cot|du village de la Coterie, paroisse de Blaudeix}, d’une part,",
+  "et entre {ma|Marie Desmaison} {pm|fille de Jacques Desmaisons et de Jeanne Chalot}, {rib|du village de la Riberolle, paroisse de Clugnac}, d’autre part…",
+  "en présence de {tem|Silvain Aupetit frère du dit Pierre, de Silvain Poirier son cousin germain, des dits Jacques Desmaisons et Jeanne Chalot, et de Jean Desmaisons son oncle}."],
+ apports=[['Lu',"La date, les villages, les quatre parents et un frère."]],h=16)
+
+lire('mariage-bambrie-brunet-1747',"Jean, fils de Sébastien et de Jeanne",
+ "En février 1747, Jean Bambrie, frère de Marie, épouse Jeanne Brunet. Ses parents sont là.",
+ [0,0,1203,420],(0,0,1),
+ [('jb','epoux','Le marié',"Jean Bambier, fils de Sébastien Bambier","Frère de notre ancêtre Marie.",[(640,100,1190,76)]),
+  ('mere','parent','Sa mère',"et de Jeanne Lapique, du village de la Riberolle","Jeanne Alapique est vivante en 1747.",[(255,148,850,120)]),
+  ('jbr','temoin','La mariée',"Jeanne Brunet, fille de défunt Gilbert Brunet et de Marie Michaud","Du village de Poussanges.",[(1070,108,1185,103),(258,182,1000,148)]),
+  ('tem','temoin','Les témoins',"Sébastien Bambier père, Jeanne Lapique sa mère, Jacques Desmaisons son voisin","Le voisin est sans doute le père de Marie Desmaisons.",[(560,235,1170,208),(260,282,1000,246)])],
+ ["… ay solennellement conjoint en mariage {jb|Jean Bambier, fils de Sébastien Bambier} {mere|et de Jeanne Lapique, du village de la Riberolle}, et {jbr|Jeanne Brunet, fille de défunt Gilbert Brunet et de Marie Michaud}…",
+  "en présence {tem|du dit Sébastien Bambier père, de Jeanne Lapique sa mère, de Jacques Desmaisons son voisin}…"],
+ apports=[['Lu',"Un frère de Marie Bambrie et son mariage."]],h=15)
+
+lire('mariage-guillemet-cambret-1747',"Louise Cambret, du bourg",
+ "Louise Cambret, sœur de Marie, épouse Jean Guillemet le 13 février 1747.",
+ [0,0,1264,540],(0,0,1),
+ [('date','lieu','La date',"Le treize février mil sept cent quarante sept","",[(325,118,860,103)]),
+  ('jg','temoin','Le marié',"Jean Guillemet, fils de défunt Antoine Guillemet et de Jeanne Despradeux","",[(315,214,1060,190)]),
+  ('lc','epoux','La mariée',"Louise Cambret, fille d’Étienne Cambret et de Jeanne Felippon","Mêmes parents que Marie, mariée en 1751.",[(1140,192,1225,186),(312,250,1000,225)]),
+  ('sign','temoin','Les signatures',"Guillemet, Cambret","Étienne Cambret signe, comme en 1751.",[(755,490,1190,476)])],
+ ["{date|Le treize février mil sept cent quarante sept}… {jg|Jean Guillemet, fils de défunt Antoine Guillemet et de Jeanne Despradeux}, et {lc|Louise Cambret, fille d’Étienne Cambret et de Jeanne Felippon}, de ce bourg… {sign|Guillemet, Cambret}."],
+ apports=[['Lu',"Une sœur de Marie Cambret."]],h=16)
+
+lire('naissance-jeanne-aupetit-1748',"Jeanne naît à la Riberolle",
+ "Le 18 février 1748 naît Jeanne Aupetit, la fille de Pierre qui épousera Charles Geoffroy en 1767.",
+ [0,60,1264,300],(0,0,1),
+ [('date','lieu','La date',"Le dix huit février mil sept cent quarante huit","",[(100,108,640,112)]),
+  ('pe','parent','Son père',"Jeanne, fille de Pierre Aupetit","",[(930,150,1110,152),(150,168,400,170)]),
+  ('me','doute','Sa mère',"et de Jeanne Desmaisons sa femme","Le mariage de 1746 dit Marie. Le prénom de l’enfant a sans doute été répété par erreur.",[(410,170,720,178)]),
+  ('lieu','lieu','Le village',"de la Riberolle","",[(95,200,300,204)])],
+ ["{date|Le dix huit février mil sept cent quarante huit} est née et a été baptisée {pe|Jeanne, fille de Pierre Aupetit} {me|et de Jeanne Desmaisons sa femme}, du village {lieu|de la Riberolle}."],
+ apports=[['Lu',"La date et le village."],['Très probable',"Que ce soit notre Jeanne, malgré le prénom de la mère."]],h=16)
+
+lire('mariage-jamet-tallot-1748',"Jean Jamet et Marguerite Tallot",
+ "En 1748, Jean Jamet, frère de Gilbert, épouse Marguerite Tallot, sœur de Catherine. Huit ans avant l’autre double noce.",
+ [0,200,1264,640],(0,0,1),
+ [('date','lieu','La date',"Le vingt sept février mil sept cent quarante huit","",[(190,268,780,252)]),
+  ('jj','epoux','Le marié',"Jean Jamet, fils de Michel Jamet","",[(690,354,1100,342)]),
+  ('me','parent','Sa mère',"de Françoise Desnoyers, du village du Courtioux","",[(440,394,1000,380)]),
+  ('mt','epoux','La mariée',"Marguerite Thallot, fille de René et de Marie Raganaud","",[(280,434,900,416)]),
+  ('oncle','parent','L’oncle',"de René Jamet oncle dudit Jean","René serait donc un frère de Michel.",[(290,496,700,486)])],
+ ["{date|Le vingt sept février mil sept cent quarante huit}… {jj|Jean Jamet, fils de Michel Jamet} et {me|de Françoise Desnoyers, du village du Courtioux} en cette paroisse, et {mt|Marguerite Thallot, fille de René et de Marie Raganaud} du dit village…",
+  "en présence du dit Michel Jamet, {oncle|de René Jamet oncle dudit Jean}, et des parents de la mariée."],
+ apports=[['Lu',"Les parents des deux mariés et un oncle."]],h=15)
+
+lire('deces-sebastien-bambrie-1764',"La mort de Sébastien Bambrie",
+ "Sébastien Bambrie meurt le 22 décembre 1764, à environ 68 ans. Ses deux fils Jean sont là.",
+ [0,0,1264,340],(0,0,1),
+ [('date','lieu','La date',"le vingt deux décembre mil sept cent soixante quatre","",[(255,28,1020,28)]),
+  ('seb','epoux','Le défunt',"Sébastien Bambier, âgé d’entour soixante huit ans","Il serait né vers 1696.",[(770,112,1230,122),(228,142,600,146)]),
+  ('femme','parent','Sa femme',"marié de Jeanne Alapique","Elle lui survit sans doute : il n’est pas dit veuf.",[(610,146,1080,156)]),
+  ('fils','temoin','Les deux fils',"Jean et autre Jean Bambier ses fils","Deux frères du même prénom.",[(228,180,900,192)]),
+  ('lieu','lieu','Le village',"du village de la Riberolle","",[(228,240,520,236)])],
+ ["{date|Le vingt deux décembre mil sept cent soixante quatre} est décédé… {seb|Sébastien Bambier, âgé d’entour soixante huit ans}, {femme|marié de Jeanne Alapique} ; ont été présents {fils|Jean et autre Jean Bambier ses fils}, tous habitants {lieu|du village de la Riberolle}."],
+ apports=[['Lu',"Sa mort, son âge et ses deux fils."]],h=17)
