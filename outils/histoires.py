@@ -1009,7 +1009,7 @@ dict(id='maisons-velay',titre='Les Velay, de rue en rue à Orange',quand='1797-1
  ('t','Jules devient ajusteur au chemin de fer. Il se marie en 1896. Auguste naît à Veynes, dans les Hautes-Alpes, en 1898, et Paul à Avignon en 1899. En 1911, la famille vit chemin des Sources.'),
  ('d','sources-1911')],
  sur='Les rues sont écrites dans les actes et les recensements. Le numéro 35 est écrit deux fois, en 1876 et en 1888.',suppose='L’emplacement du 35 est probable, à une maison près : le plan ancien ne porte pas les numéros. La rue Grande-Fusterie est l’actuelle rue Caristie, d’après le plan et l’ordre des maisons ; aucun texte lu ne le dit. Dans les autres rues, la maison n’est pas trouvée. Rien ne dit si les Velay étaient propriétaires. En 1881, la famille n’est pas rue Grande-Fusterie, et on ne sait pas où elle vivait.'),
-dict(id='lepreux-germigny',titre='Les Lepreux de Germigny',quand='1698-1851',fam=['Lepreux'],img='%lepreux-mariage-1750',qui='michell fallet francoisl guidet nicolas moussard antoinel desaunois antoinettel thomasl lecomte claudef firmin',
+dict(id='lepreux-germigny',titre='Les Lepreux de Germigny',quand='1698-1851',fam=['Lepreux'],img='%lepreux-mariage-1750',qui='michell fallet francoisl guidet nicolas moussard antoinel desaunois antoinettel thomasl lecomte claudefa firmin',
  chapo='Avant d’aller de ferme en gare, les Lepreux vivent à Germigny-sous-Coulombs, un village de Seine-et-Marne. Des actes retrouvés à Dhuisy et à Germigny les font remonter de deux générations.',
  corps=[('h','1819, l’acte qui manquait'),
  ('t','Des parents de Michel Lepreux, on ne connaissait que les noms, « François » et Geneviève, lus sur son acte de décès. Son mariage, cherché longtemps, est à Dhuisy, le village voisin, le 21 juin 1819.'),

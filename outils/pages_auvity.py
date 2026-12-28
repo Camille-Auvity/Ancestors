@@ -331,8 +331,8 @@ pg('td-deces-gabriel','table-decenale-deces-gabriel-auvity',"Table des décès :
 pg('td-naissance-gabriel','table-decenale-naissance-gabriel-auvity',"Table des naissances : Gabriel Auvity, 1827",[10,40,1580,1150],
  "Sur une page, les premières lettres de dix années de naissances à Préveranges. Les Auvity y sont nombreux ; Augustin, deux ans après Gabriel, est sans doute son frère.",
  [('gabriel','date','Gabriel',"Auvity Gabriel, 13 novembre 1827","L’acte dit né le 11.",[[800,858,1330,896]]),
-  ('augustin','doute','Augustin',"Auvity Augustin, 6 septembre 1829","Probablement le fils de Denis recensé à Saint-Palais.",[[815,444,1340,482]])],
- ["{augustin|Auvity Augustin, 6 septembre 1829} […] {gabriel|Auvity Gabriel, 13 novembre 1827}."],
+  ('augustin','doute','Augustin',"Auvity Augustin, 6 décembre 1829","Probablement le fils de Denis recensé à Saint-Palais.",[[815,444,1340,482]])],
+ ["{augustin|Auvity Augustin, 6 décembre 1829} […] {gabriel|Auvity Gabriel, 13 novembre 1827}."],
  1.125,apports=[['Lu',"La date portée à la table."],['Probable',"Augustin, frère de Gabriel."]])
 
 pg('td-mariage-dagois','table-decenale-mariage-auvity-dagois',"Table des mariages : Louis et Catherine, 1881",[30,40,1560,1070],

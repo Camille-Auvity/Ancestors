@@ -345,3 +345,139 @@ page('naissance-soeur-gabriel-beaujard','naissance-soeur-gabriel-beaujard',SI+'n
   ('parrain','parent','Parrain et marraine',"Pierre Gaillard et Marie Cutard","Personne ne sait signer.",[b(1199,915,1848,860,14),b(1202,950,1843,897,14)])],
  ["{date|L’an mil sept cent quatre vingt trois et le deuxième jour du mois de mars, au village de la Bourse} en cette paroisse, {marie|est née et a été baptisée le lendemain Marie, du légitime mariage d’Étienne Beaujard, laboureur audit lieu, et de Marguerite Dussou sa femme ;} {parrain|le parrain Pierre Gaillard, la marraine Marie Cutard, qui ont déclaré ne savoir signer.}"],
  lieu='Bussière-Saint-Georges (Creuse)',apports=[['Lu',"La naissance et le baptême."]])
+
+# ---------- le cadastre : les plans (lus sur les images en grand format) et les registres
+from pages import F,MC
+PLB=F+'beaujard/maisons/registres/Cadastre-Plan-';PLJ=F+'jannot/maisons/registres/Plan-';RGJ=F+'jannot/maisons/registres/Registre-proprietaires-'
+RGB=F+'beaujard/maisons/registres/Cadastre-Compte-'
+def C(fe,titre,resume,cadre,passages,lignes,f=None,**k): page(fe,fe,f or SI+fe+'-1.jpg',titre,cadre,resume,passages,lignes,**k)
+def LU(t): return ['Lu',t]
+ROUGE="Sur le plan, les bâtiments sont peints en rose. Chaque parcelle porte un numéro : le registre des propriétaires dit à qui elle est."
+BARRE="Une ligne barrée n'est pas une erreur : le bien a changé de main. La dernière colonne dit sur quelle page du registre il est passé."
+
+C('cadastre-bois-chevron-plan',"Bois-Chevron : la maison des Jannot",
+ "Au cadastre, la maison porte le numéro 226. Étienne Jannot la tient, puis son fils Barthélemy. En 1904, elle passe à Jacques Beaujard.",[1620,2200,2460,2950],
+ [('hameau','lieu','Le hameau',"Bois-chevron","Un hameau de Nouzerines.",[[2258,2510,2450,2575]]),
+  ('maison','parent','La maison',"226","La plus grande des maisons du haut du hameau.",[[1933,2462,1990,2525]]),
+  ('jardin','parent','Le jardin',"216","Le jardin qui va avec, de l'autre côté du chemin.",[[1962,2540,2002,2572]])],
+ ["{hameau|Bois-chevron.} {maison|226.} {jardin|216.}"],f=PLB+'Bois-Chevron-Nouzerines-section-C1-vue8.jpg',
+ mots=[],apports=[LU("Les numéros sur le plan."),['Recoupé',"Le registre des propriétaires donne 226 et 216 aux Jannot."],['Pas prouvé',"Que Jacques et Marie Honorine y aient habité."]],aide=ROUGE)
+C('cadastre-le-verger-plan',"Le Verger : où vivaient les Beaujard",
+ "Les recensements placent les Beaujard au Verger de 1866 à 1891 au moins. Ils ne sont pas propriétaires : le plan montre les maisons possibles.",[1700,2020,2500,2700],
+ [('hameau','lieu','Le hameau',"le Verger","",[[2250,2322,2478,2372]]),
+  ('d233','lieu','La maison la plus probable',"233","Une maison de Jean Auclair, démolie et notée ainsi en 1886. Très probablement celle où la famille vit comme colons.",[[2168,2158,2226,2218]]),
+  ('d239','lieu','La maison neuve',"239","Auclair construit une maison neuve sur cette parcelle, notée en 1888.",[[1915,2160,1955,2192]]),
+  ('d231','temoin','L\'autre possibilité',"31, pour 231","Une maison d'un autre propriétaire, après 1885.",[[2145,2270,2180,2302]])],
+ ["{hameau|le Verger.} {d233|233.} {d239|239.} {d231|31.}"],f=PLB+'Le-Verger-Nouzerines-section-D1-vue11.jpg',
+ apports=[LU("Les numéros des maisons."),['Très probable',"Que les Beaujard soient les colons d'Auclair, dans la 233 puis dans la maison neuve."],['Pas prouvé',"Aucun registre ne dit dans quelle maison dormait un colon."]],aide=ROUGE)
+C('cadastre-la-forge-plan',"La Forge : Jacques en 1901",
+ "En 1901, Jacques Beaujard, 23 ans, est chef de famille à La Forge, avec sa femme, son fils Justin, son grand-père et sa mère. Sur cette feuille, le nord est à gauche.",[4730,1200,5400,1760],
+ [('hameau','lieu','Le hameau',"La Forge","",[[4800,1285,5068,1448]]),
+  ('m448','lieu','Une maison',"448","Le long bâtiment rose.",[[5142,1365,5228,1442]]),
+  ('m451','lieu','Une autre',"451","",[[5168,1538,5268,1592]]),
+  ('m462','temoin','Les petits bâtiments',"462","Ils passent à François Cotineau, de Préveranges, vers 1901.",[[4980,1625,5052,1675]])],
+ ["{hameau|La Forge.} {m448|448.} {m451|451.} {m462|462.}"],f=PLB+'La-Forge-Bussiere-Saint-Georges-section-C3-vue8.jpg',
+ apports=[LU("Les numéros des bâtiments."),['Pas établi',"Laquelle de ces maisons les Beaujard louaient en 1901."]],aide=ROUGE)
+C('cadastre-beaufonds-plan',"Beaufonds : la ferme de Jacques et Marie Honorine",
+ "Jacques est noté fermier à Beaufonds en 1921. La ferme la plus probable porte le numéro 906.",[1150,2880,1700,3320],
+ [('hameau','lieu','Le hameau',"Beaufonds","Un hameau de Genouillac. Les registres écrivent parfois « Beaufort ».",[[1378,3266,1576,3300]]),
+  ('m906','parent','La ferme la plus probable',"906","Elle est à un propriétaire qui n'habite pas là : c'est ce qu'on attend d'une ferme louée.",[[1502,3098,1545,3162]]),
+  ('residents','temoin','Les autres maisons',"882, 910, 912","Leurs propriétaires habitent chez eux.",[[1278,3098,1326,3142],[1402,3080,1446,3128],[1368,3138,1434,3198]])],
+ ["{hameau|Beaufonds.} {m906|906.} {residents|882. 910. 912.}"],f=PLB+'Beaufonds-Genouillac-section-B5-vue10.jpg',
+ apports=[LU("Les numéros des maisons."),['Très probable',"La ferme 906, par élimination."],['Lecture incertaine',"Le numéro 906 dans le registre des propriétaires."]],aide=ROUGE)
+C('cadastre-ladet-plan',"Montjoint : la maison de Barthélemy Ladet",
+ "Le plan dessine à part les maisons de Montjoint, en plus grand. La maison de Barthélemy est la 362.",[90,340,825,660],
+ [('titre','lieu','Le titre',"Partie de Mont-joint, à l'échelle de 1 à 1250","Montjoint, ou Montjouant, est un hameau de Nouzerines.",[[358,418,825,545]]),
+  ('m362','parent','La maison de Barthélemy',"362","",[[116,385,182,465]]),
+  ('m387','temoin','Chez Jean Ladet',"387","La maison de Jean Ladet et de ses neveux. Le lien exact de ce Jean avec Barthélemy n'est pas établi.",[[244,540,322,592]])],
+ ["{titre|Partie de Mont-joint à l'échelle de 1 à 1250.} {m362|362.} {m387|387.}"],
+ apports=[LU("Le titre et les numéros."),['Recoupé',"Le registre donne la maison 362 à Barthélemy."]],aide=ROUGE)
+C('cadastre-chinaud-plan',"La Chinaud : les deux maisons des Thomas",
+ "Marie Thomas vient de ce hameau. Au partage de 1850, une maison va à Barthélemy Thomas, l'autre à Jean Baptiste.",[4750,4900,5900,5450],
+ [('hameau','lieu','Le hameau',"Lachinaud","",[[5445,5230,5892,5302]]),
+  ('m425','parent','La maison de Barthélemy',"425","",[[5034,5140,5082,5224]]),
+  ('m426','parent','Celle de Jean Baptiste',"426","De l'autre côté de la cour.",[[5118,5155,5168,5218]])],
+ ["{hameau|Lachinaud.} {m425|425.} {m426|426.}"],f=PLJ+'Nouzerines-La-Chinaud-3P1909-vue10.jpg',
+ apports=[LU("Les numéros des maisons."),['Pas dit',"Dans laquelle Marie habitait avant son mariage."]],aide=ROUGE)
+C('cadastre-la-faye-plan',"La Faye : chez Nicolas Darquet",
+ "Nicolas Darquet, le père d'Élisabeth, habite La Faye. Le registre lui donne une maison au numéro 665 et une grange au numéro 643.",[2380,4640,3200,5010],
+ [('hameau','lieu','Le hameau',"la Faye","",[[2884,4850,3178,4936]]),
+  ('m665','parent','La maison',"665","",[[2396,4868,2498,4945]]),
+  ('m643','parent','La grange',"643","",[[2498,4772,2575,4835]])],
+ ["{hameau|la Faye.} {m665|665.} {m643|643.}"],f=PLJ+'Nouzerines-La-Faye-3P1909-vue12.jpg',
+ apports=[LU("Les numéros."),['Recoupé',"Le registre des propriétaires, au nom de Nicolas Darquet."]],aide=ROUGE)
+C('cadastre-bracons-plan',"Les Bracons : les deux maisons de Silvain Aussanaire",
+ "Les maisons 678 et 679 sont à l'écart, au sud du village. Silvain Aussanaire, couvreur, en est propriétaire. En 1866, ses enfants se les partagent.",[5300,1080,6150,1990],
+ [('hameau','lieu','Le hameau',"les Bracons","Un hameau de Bétête.",[[5620,1085,6050,1175]]),
+  ('m678','parent','Première maison',"678","",[[5636,1766,5712,1838]]),
+  ('m679','parent','Seconde maison',"679","Les deux se touchent.",[[5594,1796,5658,1892]])],
+ ["{hameau|les Bracons.} {m678|678.} {m679|679.}"],f=PLJ+'Betete-Les-Bracons-3P1834-vue10.jpg',
+ apports=[LU("Les numéros."),['Recoupé',"Le registre des propriétaires, au nom de Silvain Aussanaire."]],aide=ROUGE)
+
+C('cadastre-barthelemy-thomas',"Barthélemy Thomas reçoit la maison 425",
+ "En 1850, au partage, Barthélemy Thomas reçoit sa part des biens. La maison est à lui jusqu'en 1878.",[150,330,1950,1100],
+ [('nom','parent','Le propriétaire',"Thomas Barthélemy, à la Chinaud","Son nom est barré en croix : son compte est fermé.",[[215,440,565,630]]),
+  ('maison','lieu','La maison',"1850, 1878, 425, à la Chinaud, maison","Acquise en 1850, sortie en 1878.",[[462,856,1660,906]]),
+  ('cour','lieu','La cour',"425, à la Chinaud, sol, grange et cour","",[[462,908,1280,958]]),
+  ('ouv','temoin','Dans la marge',"3 ouv.","Sans doute trois ouvertures, portes et fenêtres comptées pour l'impôt.",[[152,862,240,900]]),
+  ('suite','parent','Où elle passe',"541","La page d'Étienne Thomas.",[[1822,868,1935,905]])],
+ ["{nom|Thomas Barthélemy, à la Chinaud.}","{maison|1850. 1878. 425, à la Chinaud, maison.} {ouv|3 ouv.} {cour|425, à la Chinaud, sol, grange, cour.}","Passé au folio {suite|541}."],
+ f=RGJ+'Nouzerines-Barthelemy-Thomas-f360-3P1566-vue193.jpg',mots=MC,apports=[LU("Le nom, le numéro 425, les années et le folio 541."),['Lecture probable',"« 3 ouv. » dans la marge."]],aide=BARRE)
+C('cadastre-jean-baptiste-thomas',"Jean Baptiste Thomas reçoit la maison 426",
+ "Au même partage de 1850, Jean Baptiste reçoit la maison voisine.",[1940,330,3750,1110],
+ [('nom','parent','Le propriétaire',"Thomas Jean Baptiste, à la Chinaud","",[[2030,440,2420,565]]),
+  ('maison','lieu','La maison',"1850, 426, à la Chinaud, maison et chambre","La chambre est une seconde pièce, comptée à part.",[[2290,975,2900,1040]]),
+  ('cour','lieu','La cour',"426, à la Chinaud, sol et cour","",[[2420,1030,2900,1080]])],
+ ["{nom|Thomas Jean Baptiste, à la Chinaud.}","{maison|1850. 426, à la Chinaud, maison et chambre.} {cour|426, à la Chinaud, sol, cour.}"],
+ f=RGJ+'Nouzerines-Jean-Baptiste-Thomas-f405-3P1566-vue215.jpg',mots=MC,apports=[LU("Le nom, le numéro 426 et l'année 1850.")],aide=BARRE)
+C('cadastre-etienne-thomas',"Étienne Thomas reprend la maison 425",
+ "La maison de Barthélemy passe à Étienne en 1878. Puis Étienne part vivre à Saint-Palais.",[1940,330,3750,1100],
+ [('nom','parent','Le propriétaire',"Thomas Étienne, à la Chinaud","",[[2040,430,2330,605]]),
+  ('depart','temoin','Il a déménagé',"à la Chinaud, barré, à Saint-Palais","L'ancienne adresse est rayée, la nouvelle écrite dessous.",[[2038,590,2325,655]]),
+  ('maison','lieu','La maison',"1882, 425, à la Chinaud, maison","Elle sort de ce compte en 1882.",[[2330,762,3560,808]]),
+  ('cour','lieu','La cour',"425, sol, grange et cour, 1907","La cour le suit jusqu'en 1907.",[[2330,808,3660,852]])],
+ ["{nom|Thomas Étienne.} {depart|à la Chinaud, à St Palais.}","1878. {maison|1882. 425, à la Chinaud, maison.} {cour|1907. 425, sol, grange et cour.}"],
+ f=RGJ+'Nouzerines-Etienne-Thomas-f541-3P1566-vue283.jpg',mots=MC,apports=[LU("Le nom, Saint-Palais, le numéro 425 et les années.")],aide=BARRE)
+C('cadastre-ladet-registre',"La page de Barthélemy Ladet",
+ "Le registre lui donne la maison 362, un jardin et une part de grange. Puis le compte passe à son fils Jean.",[90,200,1185,900],
+ [('barth','parent','Le père',"Ladet Barthélemy, au Montjoint","Barré : le compte change de nom.",[[118,250,378,352]]),
+  ('jean','parent','Le fils',"Ladet Jean, fils de Barthélemy, au Montjoint","Une note renvoie à 1874.",[[104,372,392,532]]),
+  ('grange','lieu','La part de grange',"390, à Montjoint, un quart, grange, étable, cour","Il n'en a qu'un quart.",[[420,300,860,340]]),
+  ('maison','lieu','La maison',"1832, 1882, 362, à Montjoint, maison","1832 est l'année où le registre commence.",[[300,478,860,515]]),
+  ('jardin','lieu','Le jardin',"368, de la font, jardin","La font : la fontaine.",[[420,540,860,585]])],
+ ["{barth|Ladet Barthélemy, au Montjoint.}","{jean|Ladet Jean, fils de Barthélemy, au Montjoint.}","1832. {grange|390, à Montjoint, ¼, grange, étable, cour.}","{maison|1832. 1882. 362, à Montjoint, maison.} {jardin|368, de la font, jardin.}"],
+ mots=MC,apports=[LU("Les noms et les trois biens."),['Lecture incertaine',"La note de 1874."]],aide=BARRE)
+C('cadastre-bois-chevron-etienne-jannot',"Étienne Jannot, à Bois-Chevron",
+ "La page de droite est la sienne. La maison 226 y figure, avant de passer à ses héritiers en 1864.",[1940,330,3750,1400],
+ [('nom','parent','Le propriétaire',"Janot Étienne, au Bois-Chevron","",[[2005,385,2320,600]]),
+  ('jardin','lieu','Le jardin',"216, au Bois-Chevron, jardin","",[[2230,1180,3420,1232]]),
+  ('maison','parent','La maison',"1864, 226, au Bois-Chevron, maison","",[[2230,1236,3420,1282]]),
+  ('heritiers','temoin','Où elle passe',"499, 495","La page 499 est celle de son fils Barthélemy.",[[3500,1190,3660,1282]])],
+ ["{nom|Janot Étienne, au Bois-Chevron.}","{jardin|216, au Bois-Chevron, jardin.}","{maison|1864. 226, au Bois-Chevron, maison.} Passé aux folios {heritiers|499, 495}."],
+ f=RGB+'Jannot-Bois-Chevron-folio143-vue84.jpg',mots=MC,apports=[LU("Le nom, les numéros 226 et 216 et l'année 1864.")],aide=BARRE)
+C('cadastre-bois-chevron-barthelemy-jannot',"Barthélemy Jannot, et la suite chez les Beaujard",
+ "Barthélemy reprend la maison de son père en 1864. En 1904, la cour passe à la page 748 : celle de son gendre Jacques Beaujard.",[1940,330,3750,1000],
+ [('nom','parent','Le propriétaire',"Jeannot Barthélemy, au Bois-Chevron","« Janot » est barré, « Jeannot » écrit au-dessus.",[[2040,385,2330,620]]),
+  ('jardin','lieu','Le jardin',"1864, 1904, 216, jardin","",[[2300,432,3560,490]]),
+  ('maison','parent','La maison',"1864, 1882, 226, au Bois-Chevron, maison","En 1882, les maisons passent dans un registre à part.",[[2300,492,3660,542]]),
+  ('cour','lieu','La cour et la grange',"1864, 1904, 226, sol, grange, étable, cour","",[[2300,545,3400,595]]),
+  ('jacques','temoin','Vers Jacques',"748","Le compte de Jacques Beaujard, ouvert en 1904.",[[3590,545,3660,595]])],
+ ["{nom|Jeannot Barthélemy, au Bois-Chevron.}","{jardin|1864. 1904. 216, au Bois-Chevron, jardin.}","{maison|1864. 1882. 226, au Bois-Chevron, maison.}","{cour|1864. 1904. 226, sol, grange, étable, cour.} Passé au folio {jacques|748}."],
+ f=RGB+'Jeannot-Bois-Chevron-folio499-vue262.jpg',mots=MC,apports=[LU("Le nom, les numéros, les années et le folio 748."),['Recoupé',"Le folio 748 est au nom de Jacques Beaujard, époux Jeannot."]],aide=BARRE)
+C('cadastre-aussanaire-partage-1',"1866 : la maison partagée entre les enfants",
+ "Silvain Aussanaire est mort en 1850. En 1866, ses biens sont partagés. À gauche la part d'Élisabeth, à droite celle de Jean.",[150,250,3200,1350],
+ [('elisabeth','parent','Élisabeth',"Aussonnaire Élisabeth, aux Bracons","",[[190,300,440,420]]),
+  ('part','lieu','Sa part de maison',"1866, 1867, 678 en partie, maison","Elle ne la garde qu'un an : elle passe à la page 651, celle de Jean.",[[470,505,1570,545]]),
+  ('jean','parent','Jean',"Aussonnaire Jean, aux Bracons","",[[1690,345,1960,480]]),
+  ('cour','lieu','Sa part de cour',"1866, 679 en partie, sol, grange, étable, cour","",[[1960,395,3000,440]]),
+  ('recu','lieu','La part reçue de sa sœur',"1867, 678 en partie, les Bracons, maison","Elle vient de la page 650, celle d'Élisabeth.",[[1960,750,3080,800]])],
+ ["Folio 650. {elisabeth|Aussonnaire Élisabeth, aux Bracons.}","{part|1866. 1867. 678 en partie, les Bracons, maison.}","Folio 651. {jean|Aussonnaire Jean, aux Bracons.}","{cour|1866. 679 en partie, sol, grange, étable, cour.} {recu|1867. 1882. 678 en partie, les Bracons, maison.}"],
+ qui='aussanaire',f=RGJ+'Betete-partage-Aussanaire-1866-3P1633-vue123.jpg',mots=MC,apports=[LU("Les deux noms, les numéros et les années."),['Déduit',"Jean est le frère d'Élisabeth."]],aide=BARRE)
+C('cadastre-gendreau-registre',"Ce que possède Silvain Gendreau",
+ "Silvain est le frère de Louise. Sa maison est à Bois-Chevron. Tout son compte est rayé en 1872.",[100,180,1190,800],
+ [('nom','parent','Le propriétaire',"Gendreau Silvain, au Bois-Chevron","",[[145,235,385,375]]),
+  ('annee','temoin','La fin du compte',"1872","Toutes les lignes sortent la même année, et la page est barrée d'une croix.",[[340,235,392,300]]),
+  ('maison','lieu','La maison',"218, au Bois-Chevron, maison","",[[420,742,720,782]]),
+  ('vers','temoin','Où tout passe',"7, 168","Les pages des nouveaux propriétaires.",[[1100,315,1175,385]])],
+ ["{nom|Gendreau Silvain, au Bois-Chevron.}","{annee|1872.} C {maison|218, au Bois-Chevron, maison.} Passé aux folios {vers|7, 168}."],
+ mots=MC,apports=[LU("Le nom, le numéro 218 et l'année 1872."),['Pas dit',"Si Silvain est mort ou s'il a vendu."]],aide=BARRE)
