@@ -505,3 +505,84 @@ T2('mariage-frere-theophile-desjardins-nord','armand-franjus-copie',1,'Armand De
   ('femme','epoux','La mariée',"Marie Constance Angélina Franjus, manouvrière, vingt et un ans et demi, née à Sancy le 12 mai 1871","",[b(870,652,1270,658,11),b(870,678,1270,685,11),b(870,705,1270,712,11),b(870,730,1270,737,11),b(870,755,1270,762,11),b(870,780,1270,787,11)])],
  ["{date|Le 12 novembre 1892}, devant {maire|le maire de Celles}, comparaissent {mari|Armand Desjardins, domestique de labour}, {parents|fils de Théophile et d’Adolphine}, et {femme|Marie Franjus, manouvrière}."],
  [['Prouvé',"Armand, frère de Georges, se marie à Celles en 1892."]],1428.57)
+
+# Journaux de marche (28/12).
+T2('journal-54e-ri-1914-09-02-au-06','j54-debut-septembre',1,'Le 54e avant la blessure',[80,80,1340,960],
+ "Le journal du régiment de Georges, du 2 au 6 septembre 1914. En quatre jours il recule, puis se bat à Beauzée, en Meuse.",
+ [('deux','date','Mercredi 2 septembre',"Le 2e bataillon reçoit l’ordre d’établir une ligne de résistance de la ferme Fayel à la cote 315… L’artillerie ennemie canonne Montfaucon et les tranchées. Aucune perte","",[b(230,140,690,140,45),b(230,355,690,355,70)]),
+  ('trois','date','Jeudi 3 septembre',"Le régiment est alerté à 2 h 35, la division se porte sur Aubréville et Parois… Cantonnement à Jubécourt","",[[225,485,690,700]]),
+  ('quatre','date','Vendredi 4 et samedi 5',"Départ de Jubécourt à 5 h… Départ de Fleury-sur-Aire à 5 h 25 sur Beauzée, où le régiment fournit les avant-postes","",[[225,735,690,955]]),
+  ('six','date','Dimanche 6 septembre',"Dès 6 h 30 la Papeterie ouvre le feu sur des groupes ennemis sortant de Bulainville-Nubécourt… La Papeterie est attaquée de plus en plus fortement","La Papeterie : un moulin à papier tenu par le régiment, à Beauzée.",[[860,212,1340,505]]),
+  ('contre','temoin','L’attaque annoncée',"À 13 h 30, l’attaque annoncée de la 40e division, de l’ouest à l’est, qui doit entraîner la ligne du 54e","",[[860,730,1340,960]])],
+ ["{deux|Le 2 septembre, sous le canon à Montfaucon}. {trois|Le 3, marche vers Jubécourt}. {quatre|Le 4 et le 5, vers Beauzée}.","{six|Le 6 septembre au matin, les Allemands attaquent la Papeterie de Beauzée}. {contre|L’après-midi, on attend la contre-attaque}."],
+ [['Prouvé',"Le 6 septembre 1914, le 54e se bat à Beauzée."],['À vérifier',"Georges a pu être blessé dans ce combat : sa fiche ne donne pas le jour avec certitude."]],1428.57,
+ aide='La suite du 6 septembre est à la page suivante.')
+
+T2('journal-54e-ri-1914-09-02-au-06','j54-six-septembre',2,'Le soir du 6 septembre 1914',[190,130,690,900],
+ "La fin du récit de la journée. La page de droite est restée blanche.",
+ [('colonel','temoin','Le colonel',"Le colonel ne dispose plus que de deux sections intactes et de quelques éléments de la compagnie hors rang, avec lesquels marche le drapeau","",[[200,140,660,240]]),
+  ('papeterie','date','La Papeterie',"Le colonel lance ces deux sections sur la Papeterie ; le lieutenant Gallin s’empare des passerelles, rétablit le combat et s’y maintient jusqu’à la fin du jour","",[[200,248,660,470]]),
+  ('artillerie','inconnu','Le canon',"L’attaque du 155e a été arrêtée net par l’artillerie allemande","",[[200,472,660,555]]),
+  ('signal','date','Au signal de Beauzée',"Le combat est acharné ; le 3e bataillon se maintient difficilement jusqu’à 16 heures","",[[200,558,660,780]]),
+  ('soir','lieu','La nuit',"À 20 h 30, ordre d’aller cantonner à Amblaincourt. La moitié des unités environ est dispersée","",[[200,783,660,888]])],
+ ["{colonel|Il ne reste au colonel que deux sections}. {papeterie|Elles reprennent la Papeterie}. {artillerie|Ailleurs, le canon arrête l’attaque}.","{signal|Au signal de Beauzée, on tient jusqu’à 16 heures}. {soir|Le soir, la moitié des hommes est dispersée}."],
+ [['Lu',"Le 6 septembre a été très dur : la moitié des unités est dispersée."]],1428.57)
+
+T2('journal-54e-ri-1914-09-11-au-16','j54-mi-septembre',1,'La semaine de la blessure',[80,250,1350,960],
+ "Le 54e du 11 au 16 septembre. La fiche de Georges le dit hospitalisé à Saint-Maurice à partir du 16.",
+ [('onze','date','Vendredi 11 septembre',"Nuit et matinée très calmes jusqu’à 8 heures… La troupe est fatiguée. La canonnade ennemie reprend modérément","",[[215,265,690,490]]),
+  ('douze','date','Samedi 12 septembre',"Le régiment reçoit l’ordre de tenir ferme ses positions ; les tranchées sont renforcées… pluie et vent violent","",[[215,520,690,775]]),
+  ('treize','date','Dimanche 13 septembre',"Les patrouilles envoyées au lever du jour ne trouvent plus le contact de l’ennemi","",[[215,800,690,955]]),
+  ('marche','lieu','Lundi 14 et mardi 15',"Marche sur Lempire, puis départ sur Nixéville et Thierville ; position d’attente à Bras ; l’ennemi est signalé au bois des Caures ; cantonnement à Douaumont","Douaumont, célèbre deux ans plus tard à Verdun.",[[860,460,1350,710]]),
+  ('seize','date','Mercredi 16 septembre',"À 5 h le régiment est rassemblé dans le ravin au nord-ouest de Douaumont… puis reçoit l’ordre de retourner cantonner à Douaumont","",[[855,740,1340,955]])],
+ ["{onze|Le 11, calme et fatigue}. {douze|Le 12, pluie et tranchées}. {treize|Le 13, l’ennemi a disparu}.","{marche|Le 14 et le 15, marche vers Verdun}. {seize|Le 16, près de Douaumont}."],
+ [['Lu',"Autour du 16 septembre, le 54e est à Douaumont : la retraite allemande de la Marne l’a fait avancer."]],1428.57)
+
+T2('journal-287e-ri-1917-04-ordres-attaque','j287-ordres',1,'Les ordres pour le 16 avril 1917',[215,100,1360,880],
+ "Le 287e, régiment de Georges en 1917, doit passer l’Aisne et percer. Le journal recopie l’ordre du Chemin des Dames.",
+ [('passage','lieu','Le passage de l’Aisne',"La colonne passera par les passerelles 4, 5 et 6 et le pont de bateaux ; rassemblement au nord de l’Aisne","",[[222,455,690,645]]),
+  ('tete','temoin','L’ordre de marche',"À partir de H + 3, le bataillon Veyssière en tête, à 500 mètres de la 69e division","",[[222,655,690,880]]),
+  ('mission','date','La mission',"La rupture a été obtenue. Le 287e, en liaison avec le 154e et le 155e, s’élève entre le bois de Prouvais et le bois Claque-Dents, contourne Prouvais par le nord","L’ordre suppose que la première ligne allemande aura déjà cédé.",[[878,170,1345,405]]),
+  ('objectif','lieu','L’objectif',"Tenir le mont d’Asfeld, la route Proviseux-Plesnoy, le bois des Ormes","",[[878,530,1345,740]])],
+ ["{passage|Franchir l’Aisne par des passerelles}, {tete|puis avancer en colonnes derrière la 69e division}.","{mission|Contourner Prouvais après la percée}, {objectif|et tenir le mont d’Asfeld}."],
+ [['Lu',"Le 287e devait exploiter une percée qui n’a pas eu lieu comme prévu."]],1428.57)
+
+T2('journal-287e-ri-1917-04-17-au-20','j287-apres',1,'Les jours qui suivent l’attaque',[60,100,1350,950],
+ "Du 17 au 20 avril 1917, au Chemin des Dames. L’attaque s’est heurtée aux défenses allemandes ; le 287e s’accroche et perd des hommes.",
+ [('pertes17','date','Le 17 avril',"L’artillerie allemande est très active. Tués : 3 sergents, 3 caporaux, 27 soldats ; blessés : 4 caporaux, 44 soldats","",[[225,320,690,520]]),
+  ('contre','date','La contre-attaque du 18',"À 16 heures, après un bombardement d’une extrême violence, l’ennemi déclenche une forte contre-attaque, repoussée par les tirs de barrage et les mitrailleuses","",[[225,515,690,860]]),
+  ('pertes18','inconnu','Les pertes du 18',"Tués : 1 adjudant, 1 sergent fourrier, 3 sergents, 1 caporal, 16 soldats ; blessés : 56 soldats… ; disparus : 1 caporal et 5 soldats","",[[225,835,690,945]]),
+  ('ravitaillement','temoin','Le 19 avril',"Situation sans changement. L’artillerie française ne semble pas riposter avec toute l’énergie désirable. Le ravitaillement est extrêmement difficile","Le reproche est écrit noir sur blanc.",[[878,200,1340,460]]),
+  ('vingt','date','Le 20 avril',"Par ordre, l’organisation du secteur est modifiée : deux régiments accolés, le 155e à droite, le 287e à gauche","",[[878,690,1345,915]])],
+ ["{pertes17|Le 17, trente-trois morts}. {contre|Le 18, la contre-attaque est repoussée}, {pertes18|avec de nouvelles pertes}.","{ravitaillement|Le 19, les hommes manquent de tout}. {vingt|Le 20, le secteur est réorganisé}."],
+ [['Lu',"La fiche de Georges le dit « de belle attitude au feu » le 16 avril 1917."]],1428.57)
+
+# Plans du cadastre (28/12). Aperçu de 1400 pixels de large pour des images de 3000.
+T2('cadastre-celles-carrieres-1831','plan-carrieres-1831',1,'Le hameau des Carrières, à Celles',[60,40,1340,900],
+ "La feuille du cadastre de 1831 qui montre les Carrières, où vit la famille de Georges quand André naît, en 1913. Chaque bande est un champ ou un jardin, les taches roses sont des maisons.",
+ [('titre','lieu','La feuille',"Celles, section B 2, des Grands Ouis, 2e feuille, du n° 382 au n° 1104","",[[145,85,365,255]]),
+  ('hameau','lieu','Les Carrières',"Les Carrières","Le nom vient des carrières de pierre. Victor Leblanc, grand-père d’Armand et de Georges, est tailleur de pierres à Celles en 1892.",[[1085,755,1155,775]]),
+  ('maisons','maison','Les maisons',"Un petit groupe de bâtiments le long du chemin","La maison de la famille n’est pas identifiée.",[[1108,670,1195,750],[1042,803,1068,822]]),
+  ('dessous','lieu','Au-dessus des maisons',"Au dessous des Carrières","Des parcelles en lanières, très étroites.",[[1015,655,1118,678]])],
+ ["{titre|Celles, section B, 2e feuille}. {hameau|Les Carrières} : {maisons|quelques maisons le long du chemin}, sous {dessous|les champs en lanières}."],
+ [['Prouvé',"La famille de Georges vit au hameau des Carrières en 1913."]],2142.86)
+
+T2('cadastre-hordain-grande-route-1851','plan-grande-route-1851',1,'La grande route de Hordain, 1851',[60,30,1340,880],
+ "La première feuille du plan du village. En bas, la route de Cambrai à Valenciennes ; en haut, l’Escaut. Jean-Baptiste et Félicité tiennent leur cabaret « au Pavé ».",
+ [('titre','lieu','La feuille',"Hordain, section A dite du Village, 1re feuille, au 2000e","Levée en 1851.",[[1085,295,1250,455]]),
+  ('route','lieu','La grande route',"Route nationale n° 29, de Cambrai à Valenciennes","Un bon emplacement pour un cabaret : tout ce qui passe s’arrête.",[b(100,822,1350,836,10)]),
+  ('pave','maison','Au Pavé',"Au Pavé","Jean-Baptiste Desjardins y est jardinier et cabaretier entre 1844 et 1858.",[[820,725,915,752]]),
+  ('maisons','maison','Les maisons du bord de route',"Quelques bâtiments espacés le long de la chaussée","La maison exacte des Desjardins n’est pas identifiée.",[[545,798,600,826],[645,785,692,826],[800,798,902,828],[1068,788,1138,834]]),
+  ('eau','lieu','L’Escaut',"L’Escaut","La rivière, canalisée, borde la commune.",[[470,90,560,140]])],
+ ["{titre|Hordain, section A, 1re feuille}. {route|La route de Cambrai à Valenciennes} traverse le bas du plan, avec {maisons|quelques maisons} au lieu-dit {pave|Au Pavé}. En haut, {eau|l’Escaut}."],
+ [['Lu',"Le lieu-dit Au Pavé borde la grande route."],['Prouvé',"Jean-Baptiste et Félicité vivent sur la grande route, au Pavé."]],2142.86)
+
+T2('cadastre-hordain-village-1851','plan-village-1851',1,'Le village de Hordain, 1851',[40,30,1360,900],
+ "La deuxième feuille : le village maison par maison. C’est dans ces rues que vivent les Desjardins, les Simon, les Bara et les Leblanc.",
+ [('titre','lieu','La feuille',"Hordain, section A dite du Village, 2e feuille, au 1000e","",[[990,640,1145,790]]),
+  ('place','lieu','La place et l’église',"L’église et la place","Les baptêmes et les mariages d’avant la Révolution se font ici.",[[558,368,692,420]]),
+  ('culeau','maison','La rue du Culeau',"Rue du Culeau","Les actes écrivent « rue du Culot » : Albert Desjardins et sa famille y vivent en 1824 et 1826.",[b(863,276,1000,246,10),b(1000,246,1128,215,10)]),
+  ('pont','maison','La rue du Pont',"Rue du Pont","Jean-Baptiste Simon, grand-père d’Adolphine Leblanc, y meurt en 1849.",[b(870,322,1095,308,9),b(1095,308,1200,232,9),b(1200,232,1260,142,9)]),
+  ('iwuy','lieu','La rue d’Iwuy',"Rue d’Iwuy","La route vers Iwuy, où Jean-Baptiste va se marier en 1841.",[b(200,462,430,395,9),b(430,395,572,426,9)])],
+ ["{titre|Hordain, section A, 2e feuille}. Au centre, {place|l’église et la place}. {culeau|La rue du Culeau}, {pont|la rue du Pont}, {iwuy|la rue d’Iwuy}."],
+ [['Recoupé',"La « rue du Culot » des actes est la rue du Culeau du plan."],['Lu',"La rue du Pont, où meurt Jean-Baptiste Simon."]],2142.86)

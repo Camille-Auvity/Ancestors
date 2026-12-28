@@ -2960,6 +2960,7 @@ page('lepreux-matricule-edmond','registre-matricule-edmond-lepreux-frere-joseph'
 import pages_volle  # papiers Volle annotés (fichier à part)
 import pages_desjardins  # les enfants de Théophile (fichier à part)
 import pages_velay  # papiers Velay annotés (fichier à part)
+import pages_auvity  # papiers Auvity annotés (fichier à part)
 
 # ---------- Les Bourniche, de Pavant à La Chapelle-sur-Chézy (28/12/2026)
 BOU=SI+'naissance-francois-constant-bourniche-1793-1.jpg'
@@ -3101,3 +3102,6 @@ page('bourniche-1875','deces-zelie-marie-emile-bourniche-1875',_m,"Octobre et no
   "[…] pardevant nous {adjoint|Éléonore Frédéric Prosper Bourniche, adjoint, remplissant en l’absence de Monsieur le Maire} les fonctions d’officier de l’état civil, […] ont déclaré que {emile|Marie Émile Bourniche, âgé de trente neuf ans, domestique, né à Nogent-l’Artaud}, marié à Eulalie Anastasie Bélin, fils de {parents|feu François Constant Bourniche et de défunte Louise Augustine Adélaïde Fouquet}, est décédé […] le premier déclarant {neveu|neveu du défunt du côté paternel}."],
  cote='Archives départementales de l’Aisne, Montfaucon, décès de 1875, n° 13 et 14',
  apports=[['Lu',"Les deux décès, les parents et le rôle de Frédéric."],['Inconnu',"La cause de ces morts."]])
+import pages_rapinat  # papiers Rapinat annotés (fichier à part)
+import pages_floquet  # papiers Floquet annotés (fichier à part)
+import pages_beaujard  # papiers Beaujard annotés (fichier à part)

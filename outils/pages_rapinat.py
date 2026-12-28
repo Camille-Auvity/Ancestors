@@ -1,0 +1,296 @@
+"""Papiers Rapinat annotés (nuit du 28/12). Zones relevées sur des découpes affichées à 1568 px de large :
+Z(x0,y0,largeur) les remet en pixels de l'image d'origine (x0,y0 = coin de la découpe, décalage de la règle : 46,22)."""
+from pages import page,b,SI,montage
+
+def Z(x0,y0,larg,W=1568):
+    s=W/larg
+    return lambda *zs:[[int(x0+(a-46)/s),int(y0+(c-22)/s),int(x0+(d-46)/s),int(y0+(e-22)/s)] for a,c,d,e in zs]
+def f(i,n=1,ext='jpg'):return SI+f'{i}-{n}.{ext}'
+CR='Archives départementales de la Creuse, '
+
+# ---------- Les décès
+i='deces-pierre-rapinat-1883';z=Z(240,560,840)
+page('deces-pierre-rapinat-1883',i,f(i),"Août 1883 : la mort d’un petit garçon",[245,555,1080,945],
+ "Jean et Anne perdent leur premier-né à Villeveix. Il avait deux ans et huit mois.",
+ [('date','lieu','La date','vingt-six du mois d’août, à six heures du matin','Le décès est déclaré le lendemain.',z([890,22,1420,50],[365,72,720,100])),
+  ('decl','temoin','Les déclarants','Audoux Clair, cultivateur, trente-six ans, et Gibard Jules, charpentier, vingt-trois ans','Deux habitants du village, pas le père.',z([1130,140,1545,178],[365,185,1545,222],[365,225,1495,262],[365,265,520,292])),
+  ('enfant','epoux','L’enfant','Rapinat Jean Baptiste, né à La Cellette, âgé de trois ans','C’est très probablement le petit Pierre né le 26 décembre 1880 : aucun autre Rapinat n’est né à La Cellette en 1879 ni en 1880.',z([718,285,1200,328],[1095,322,1295,355],[483,378,720,408])),
+  ('parents','parent','Ses parents','fils de Rapinat Jean et de Guillot Anne','',z([995,420,1505,458],[368,470,520,495])),
+  ('mort','lieu','Le jour de la mort','à Villeveix le vingt-cinq du présent mois, à dix heures du soir','',z([1070,462,1225,492],[365,515,580,548],[880,508,990,538],[1165,512,1250,538]))],
+ ["L’an 1883 et le {date|vingt-six du mois d’août, à six heures du matin}, par-devant nous Gibard Antoine, maire, officier de l’état civil de La Cellette, sont comparus {decl|Audoux Clair, cultivateur, trente-six ans, et Gibard Jules, charpentier, vingt-trois ans}, lesquels nous ont déclaré que {enfant|Rapinat Jean Baptiste, né à La Cellette, âgé de trois ans}, {parents|fils de Rapinat Jean et de Guillot Anne}, est décédé {mort|à Villeveix le vingt-cinq du présent mois, à dix heures du soir}."],
+ cote=CR+'La Cellette, 4E47/11, vue 196, acte n° 10',
+ apports=[['Lu','La date, les parents et les témoins.'],['Très probable','Le prénom Jean Baptiste désigne l’enfant né Pierre en 1880.']])
+
+i='deces-marie-rapinat-1893';z=Z(150,520,850)
+page('deces-marie-rapinat-1893',i,f(i),"Janvier 1893 : la sœur de Silvestre",[155,525,1000,960],
+ "Marie Rapinat, veuve Autixier, meurt à Châtelus. Elle était la sœur de Silvestre, et son fils porte son nom à elle.",
+ [('decl','parent','Son fils','Rapinat Pierre, maçon, âgé de vingt-huit ans, fils de la décédée','Il porte le nom de sa mère, pas celui d’Autixier.',z([1235,207,1575,245],[440,245,1565,280],[440,285,1400,318])),
+  ('marie','epoux','La défunte','Rapinat Marie, veuve de feu Autixier Jean Baptiste','Elle avait soixante-quatre ans.',z([795,385,1280,412],[440,425,985,455])),
+  ('parents','parent','Ses parents','fille de feu Rapinat Pierre et de feue Guitard Marie','Ce sont aussi les parents de Silvestre : la preuve qu’ils sont frère et sœur.',z([1210,510,1565,545],[440,550,875,580])),
+  ('signe','temoin','La signature de Pierre','P. Rapinat','Le fils sait écrire son nom.',z([885,720,1150,790]))],
+ ["L’an 1893, le 29 janvier à dix heures du matin, par-devant Barrier Marie Eugène, maire de Châtelus, sont comparus : 1° {decl|Rapinat Pierre, maçon, âgé de vingt-huit ans, fils de la décédée}, et Finet Étienne Léonard, propriétaire, soixante-sept ans, lesquels ont déclaré que {marie|Rapinat Marie, veuve de feu Autixier Jean Baptiste}, née à Châtelus, âgée de soixante-quatre ans, {parents|fille de feu Rapinat Pierre et de feue Guitard Marie}, est décédée à Châtelus le vingt-huit du présent mois, à quatre heures du soir. Signé : Finet, {signe|P. Rapinat}."],
+ cote=CR+'Châtelus-Malvaleix, 4E70/16, vue 3, acte n° 4',
+ apports=[['Lu','La date, l’âge et les parents de Marie.'],['Lecture incertaine','Le nom de son mari, Autixier.']])
+
+i='deces-anne-guillot-1919';z=Z(60,50,930)
+page('deces-anne-guillot-1919',i,f(i),"Octobre 1919 : la mort d’Anne Guillot",[65,55,990,520],
+ "Anne meurt à Puy-Maury, deux semaines avant ses soixante ans. Son frère et son beau-frère vont à la mairie.",
+ [('anne','epoux','La défunte','Anne Guillot, née à Saint-Dizier-les-Domaines le vingt-cinq octobre mil huit cent cinquante-neuf','Elle est la mère d’Yvonne.',z([478,108,1600,152],[455,185,1110,212])),
+  ('parents','parent','Ses parents','fille de Pierre Guillot, décédé, et de Anne Mazurier, décédée, épouse de Jean Rapinat','',z([545,228,1505,262],[455,285,825,320])),
+  ('lieu','lieu','Le lieu','à Puy-Maury, en son domicile','',z([610,352,1085,385])),
+  ('frere','parent','Son frère','Jean-Baptiste Guillot, soixante-huit ans, maçon, domicilié à Fromentaux, frère de la défunte','Un frère d’Anne, qui n’apparaît dans aucun autre papier de l’arbre.',z([690,465,1575,495],[455,515,1555,548])),
+  ('beauf','parent','Son beau-frère','Antoine Fournier, soixante-dix ans, cultivateur à Puy-Maury, beau-frère de la défunte','Il a épousé une sœur d’Anne, ou Anne est la sœur de sa femme : l’acte ne dit pas laquelle.',z([1410,515,1575,545],[455,550,1545,580],[455,585,1015,612]))],
+ ["Le sept octobre 1919, à cinq heures du soir, {anne|Anne Guillot, née à Saint-Dizier-les-Domaines le vingt-cinq octobre mil huit cent cinquante-neuf}, sans profession, {parents|fille de Pierre Guillot, décédé, et de Anne Mazurier, décédée, épouse de Jean Rapinat}, est décédée {lieu|à Puy-Maury, en son domicile}. Dressé le huit octobre sur la déclaration de {frere|Jean-Baptiste Guillot, soixante-huit ans, maçon, domicilié à Fromentaux, frère de la défunte}, et de {beauf|Antoine Fournier, soixante-dix ans, cultivateur à Puy-Maury, beau-frère de la défunte}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/16, vue 103, acte n° 15',
+ apports=[['Lu','La date, les parents et les deux déclarants.'],['Nouveau','Anne avait un frère, Jean-Baptiste, et une sœur ou un beau-frère Fournier.']])
+
+i='deces-jean-rapinat-1922';z=Z(1040,500,840)
+page('deces-jean-rapinat-1922',i,f(i),"Octobre 1922 : Jean s’éteint chez sa fille",[1045,505,1875,945],
+ "Trois ans après sa femme, Jean meurt à Pradelette, à Clugnat. C’est son gendre qui vient déclarer le décès.",
+ [('jean','epoux','Le défunt','Jean Rapinat, né à Châtelus-Malvaleix le cinq septembre mil huit cent cinquante-quatre','',z([495,160,860,188],[380,212,1125,245])),
+  ('parents','parent','Ses parents et sa femme','fils de feu Silvain Rapinat et de feue Catherine Mégret, veuf de Anne Guillot','Son père s’appelait Silvestre : « Silvain » est le nom que tout le monde lui donnait.',z([440,262,1610,292])),
+  ('lieu','lieu','Le lieu','à Pradelette, en cette commune','Pradelette, commune de Clugnat.',z([575,450,985,478])),
+  ('gendre','parent','Le gendre','Gabriel Danton, maçon, âgé de quarante-huit ans, gendre du décédé','Mari de Céline, la sœur aînée d’Yvonne.',z([680,565,1600,600],[390,605,1600,635]))],
+ ["Le deux octobre 1922, à quatorze heures trente, {jean|Jean Rapinat, né à Châtelus-Malvaleix le cinq septembre mil huit cent cinquante-quatre}, sans profession, {parents|fils de feu Silvain Rapinat et de feue Catherine Mégret, veuf de Anne Guillot}, est décédé {lieu|à Pradelette, en cette commune}. Dressé le deux octobre sur la déclaration de {gendre|Gabriel Danton, maçon, âgé de quarante-huit ans, gendre du décédé}, et de Philippe Charteron, négociant, quarante-huit ans, ami du décédé."],
+ cote=CR+'Clugnat, 4E77/22, vue 85, acte n° 25',
+ apports=[['Lu','La date, le lieu et les déclarants.']])
+
+i='jugement-deces-jean-rapinat-1921';z=Z(30,30,890)
+page('jugement-deces-jean-rapinat-1921',i,f(i),"1921 : le jugement qui déclare la mort de Jean",[35,35,925,505],
+ "Jean disparaît au combat le 15 mai 1915. Il faut attendre six ans pour que le tribunal de Chambon le déclare mort.",
+ [('disparu','lieu','La disparition','Rapinat Jean, disparu le 15 mai 1915 à Ville-sur-Tourbe (Marne) au cours du combat','Ville-sur-Tourbe : trois mines allemandes ont explosé sous la première ligne ce soir-là.',z([425,235,1590,265])),
+  ('sansnouvelle','temoin','Plus de deux ans sans nouvelle','plus de deux années se sont écoulées sans qu’on ait reçu aucune nouvelle de lui','Le tribunal en conclut qu’il a trouvé la mort dans ce combat.',z([425,270,1590,300])),
+  ('identite','epoux','L’identité','soldat au 7e régiment d’infanterie coloniale, né à La Cellette le 4 juillet 1887, fils de Jean et de Guillot Jeanne, célibataire','Le greffier écrit « Jeanne » au lieu d’Anne.',z([425,345,1590,375],[425,380,1590,410])),
+  ('mpf','epoux','Mort pour la France','mort pour la France le 15 mai 1915 à Ville-sur-Tourbe','',z([425,415,1125,445])),
+  ('dernier','lieu','Son dernier domicile','commune de Saint-Dizier-les-Domaines (Creuse), dernier domicile','Le jugement est recopié là où il habitait.',z([425,450,1590,480]))],
+ ["Jugement du huit juillet 1921 du tribunal civil de Chambon (Creuse) : attendu qu’il est établi que {disparu|Rapinat Jean, disparu le 15 mai 1915 à Ville-sur-Tourbe (Marne) au cours du combat}, et que depuis cette époque {sansnouvelle|plus de deux années se sont écoulées sans qu’on ait reçu aucune nouvelle de lui}, […] déclare que Rapinat Jean, {identite|soldat au 7e régiment d’infanterie coloniale, né à La Cellette le 4 juillet 1887, fils de Jean et de Guillot Jeanne, célibataire}, est {mpf|mort pour la France le 15 mai 1915 à Ville-sur-Tourbe}. Il sera transcrit sur les registres de la {dernier|commune de Saint-Dizier-les-Domaines (Creuse), dernier domicile}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/16, vue 110, acte n° 9',
+ apports=[['Lu','La date du jugement, les faits et la filiation.'],['Écart','Le nom de la mère est écrit « Jeanne ».']])
+
+# ---------- Les naissances des enfants de Jean et d'Anne
+i='naissance-pierre-rapinat-1880';z=Z(1000,50,890)
+page(i,i,f(i),"Décembre 1880 : le premier enfant",[1005,55,1880,470],
+ "Jean et Anne se sont mariés en 1878. Leur premier enfant naît à Villeveix le lendemain de Noël.",
+ [('date','lieu','La date','vingt-six du mois de décembre, à huit heures du matin','',z([935,62,1540,118],[490,115,880,150])),
+  ('pere','parent','Le père','Rapinat Jean, cultivateur, âgé de vingt-six ans, demeurant à Villeveix','Il se dit cultivateur : le métier de maçon est celui qu’il prendra plus tard.',z([1270,210,1580,240],[480,245,1580,280])),
+  ('ne','epoux','La naissance','né aujourd’hui à une heure du matin à Villeveix','',z([1005,292,1440,325],[480,340,1420,375])),
+  ('mere','parent','La mère','Guillot Anne, sa femme, ménagère, âgée de vingt-deux ans','',z([510,385,1555,422],[480,420,850,455])),
+  ('prenom','epoux','Le prénom','Pierre','Comme le grand-père Guillot. Il mourra en 1883 : l’acte de décès l’appellera Jean Baptiste.',z([1035,462,1175,495])),
+  ('temoins','temoin','Les témoins','Merat Silvain, propriétaire, et Champeaux François, propriétaire','',z([1175,505,1580,535],[480,540,1580,570])),
+  ('signe','temoin','Les signatures','Rapinat, Merat, Champeaux','Jean signe : il a appris à écrire son nom.',z([530,655,1540,760]))],
+ ["L’an 1880 et le {date|vingt-six du mois de décembre, à huit heures du matin}, par-devant nous Gibard Antoine, maire de La Cellette, est comparu le sieur {pere|Rapinat Jean, cultivateur, âgé de vingt-six ans, demeurant à Villeveix}, lequel nous a présenté un enfant du sexe masculin, {ne|né aujourd’hui à une heure du matin à Villeveix}, fils de lui déclarant et de {mere|Guillot Anne, sa femme, ménagère, âgée de vingt-deux ans}, auquel il a déclaré donner le prénom de {prenom|Pierre}. En présence de {temoins|Merat Silvain, propriétaire, et Champeaux François, propriétaire}. {signe|Rapinat, Merat, Champeaux} (signatures)."],
+ cote=CR+'La Cellette, 4E47/10, vue 45, acte n° 18',
+ apports=[['Lu','La date, les parents et les témoins.'],['Recoupé','Jean a vingt-six ans, comme on l’attend d’un homme né en 1854.']])
+
+i='naissance-antoinette-celine-rapinat-1883';z=Z(90,110,860)
+page(i,i,f(i),"Février 1883 : Antoinette, que tous appelleront Céline",[95,115,955,515],
+ "La première fille du couple. L’état civil écrit Antoinette, la famille l’appellera Céline toute sa vie.",
+ [('date','lieu','La date','vingt du mois de février, à onze heures du matin','',z([915,58,1440,95],[400,100,780,138])),
+  ('pere','parent','Le père','Rapinat Jean, cultivateur, âgé de vingt-huit ans, demeurant à Villeveix','',z([1200,190,1580,222],[395,228,1580,262])),
+  ('ne','epoux','La naissance','née aujourd’hui à cinq heures du matin à Villeveix','',z([955,278,1400,310],[380,325,1340,358])),
+  ('mere','parent','La mère','Guillot Anne, sa femme, ménagère, âgée de vingt-six ans','',z([410,368,1565,405],[375,405,1175,440])),
+  ('prenom','epoux','Le prénom','Antoinette','Mentionnée ensuite « Céline » : au recensement, à la naissance d’Yvonne.',z([945,448,1160,478])),
+  ('marge','doute','La mention dans la marge','Mariée le 19 janvier 1901 à Clugnat avec Danton Gabriel','Ajoutée après le mariage.',z([50,150,295,300])),
+  ('temoins','temoin','Les témoins','Claude Auclair, rentier, soixante-treize ans, et Pennetier Gilbert, sabotier, quarante-sept ans','Aucun des trois n’a pu signer : ni le père ni les témoins.',z([1115,480,1580,515],[380,525,1580,558],[380,565,1550,595],[380,605,1290,640]))],
+ ["L’an 1883 et le {date|vingt du mois de février, à onze heures du matin}, par-devant nous Gibard Antoine, maire de La Cellette, est comparu le sieur {pere|Rapinat Jean, cultivateur, âgé de vingt-huit ans, demeurant à Villeveix}, lequel nous a présenté un enfant du sexe féminin, {ne|née aujourd’hui à cinq heures du matin à Villeveix}, fille de lui déclarant et de {mere|Guillot Anne, sa femme, ménagère, âgée de vingt-six ans}, et auquel il a déclaré donner le prénom d’{prenom|Antoinette}. En présence de {temoins|Claude Auclair, rentier, soixante-treize ans, et Pennetier Gilbert, sabotier, quarante-sept ans}. Dans la marge : {marge|Mariée le 19 janvier 1901 à Clugnat avec Danton Gabriel}."],
+ cote=CR+'La Cellette, 4E47/11, vue 4, acte n° 3',
+ apports=[['Lu','La date, les parents et les témoins.'],['Lu','La mention du mariage de 1901.']])
+
+i='naissance-felix-rapinat-1885';z=Z(95,530,880)
+page(i,i,f(i),"Juin 1885 : Félix, le futur maçon de Vincennes",[100,535,975,955],
+ "Le premier des trois fils qui feront la guerre. La marge raconte son mariage à Tours.",
+ [('date','lieu','La date','vingt-sept du mois de juin, à six heures du matin','',z([965,30,1480,65],[495,68,860,98])),
+  ('pere','parent','Le père','Rapinat Jean, cultivateur, âgé de trente ans, demeurant à Villeveix','',z([1370,145,1575,185],[440,180,1590,215],[440,215,750,245])),
+  ('ne','epoux','La naissance','né aujourd’hui à trois heures du matin à Villeveix','',z([1025,255,1460,285],[440,290,1185,322])),
+  ('mere','parent','La mère','Anne Guillot, son épouse, ménagère, âgée de vingt-cinq ans','',z([475,325,1575,358],[440,360,1575,392],[440,388,1550,415])),
+  ('prenom','epoux','Le prénom','Félix','',z([1005,418,1280,455])),
+  ('temoins','temoin','Les témoins','Forest Jacques, instituteur, et Auxiètre Jean, cantonnier','',z([1185,455,1575,490],[440,495,1575,530],[440,535,1575,568],[440,572,1575,602])),
+  ('marge','doute','La mention dans la marge','Marié avec Perrot Antoinette Françoise, le 10 janvier 1914 à Tours','Félix est donc parti de la Creuse avant la guerre.',z([75,365,420,565]))],
+ ["L’an 1885 et le {date|vingt-sept du mois de juin, à six heures du matin}, par-devant nous Auclair Jacques, maire de La Cellette, est comparu le sieur {pere|Rapinat Jean, cultivateur, âgé de trente ans, demeurant à Villeveix}, lequel nous a présenté un enfant du sexe masculin, {ne|né aujourd’hui à trois heures du matin à Villeveix}, fils de lui déclarant et d’{mere|Anne Guillot, son épouse, ménagère, âgée de vingt-cinq ans}, auquel il a déclaré donner le prénom de {prenom|Félix}. En présence de {temoins|Forest Jacques, instituteur, et Auxiètre Jean, cantonnier}. Dans la marge : {marge|Marié avec Perrot Antoinette Françoise, le 10 janvier 1914 à Tours}."],
+ cote=CR+'La Cellette, 4E47/11, vue 18, acte n° 16',
+ apports=[['Lu','La date, les parents et les témoins.'],['Lu','Le mariage à Tours en 1914, avec Antoinette Françoise Perrot.']])
+
+i='naissance-jean-rapinat-1887';z=Z(95,505,880)
+page(i,i,f(i),"Juillet 1887 : Jean, qui ne reviendra pas de la guerre",[100,510,975,940],
+ "Le père déclare son deuxième fils. L’instituteur sert de témoin.",
+ [('date','lieu','La date','cinq du mois de juillet, à dix heures du matin ; l’enfant est né « le jour d’hier »','La marge donne le 4 juillet.',z([1040,62,1570,100],[510,105,870,140])),
+  ('pere','parent','Le père','Rapinat Jean, cultivateur, âgé de trente-trois ans, demeurant à Villeveix','',z([1215,178,1575,210],[510,215,1590,250],[510,248,800,278])),
+  ('ne','epoux','La naissance','né le jour d’hier à deux heures du matin à Villeveix','',z([1005,285,1560,315],[510,320,1225,352])),
+  ('mere','parent','La mère','Guillot Anne, son épouse, ménagère, âgée de vingt-huit ans','',z([550,355,1575,390],[510,390,1590,425])),
+  ('prenom','epoux','Le prénom','Jean, comme son père','Il sera appelé Julien.',z([1070,445,1180,478])),
+  ('temoins','temoin','Les témoins','Audoux Clair, cultivateur, quarante ans, et Filloux Maurice, instituteur, vingt-sept ans','Seul l’instituteur signe.',z([1230,480,1590,512],[505,515,1590,548],[505,548,1590,582],[505,585,840,615]))],
+ ["L’an 1887 et le {date|cinq du mois de juillet, à dix heures du matin}, par-devant nous Auclair Jacques, maire de La Cellette, est comparu le sieur {pere|Rapinat Jean, cultivateur, âgé de trente-trois ans, demeurant à Villeveix}, lequel nous a présenté un enfant du sexe masculin, {ne|né le jour d’hier à deux heures du matin à Villeveix}, fils de lui déclarant et de {mere|Guillot Anne, son épouse, ménagère, âgée de vingt-huit ans}, auquel il a déclaré donner le prénom de {prenom|Jean}. En présence de {temoins|Audoux Clair, cultivateur, quarante ans, et Filloux Maurice, instituteur, vingt-sept ans}."],
+ cote=CR+'La Cellette, 4E47/11, vue 29, acte n° 10',
+ apports=[['Lu','La date, les parents et les témoins.'],['Recoupé','La date du 4 juillet 1887 concorde avec la fiche militaire et le jugement de 1921.']])
+
+i='naissance-marie-melanie-rapinat-1889';z=Z(1000,520,920)
+page(i,i,f(i),"Octobre 1889 : Marie, que la famille appellera Mélanie",[1005,525,1925,955],
+ "Une fille naît à Villeveix. La marge a gardé trace de son mariage en 1913 et de sa mort en 1977.",
+ [('date','lieu','La date','deux du mois d’octobre, à dix heures du matin ; l’enfant est née « hier »','',z([985,52,1540,95],[500,90,930,122])),
+  ('pere','parent','Le père','Rapinat Jean, cultivateur, âgé de trente-six ans, demeurant à Villeveix','',z([1310,160,1570,195],[500,190,1590,228],[500,222,790,252])),
+  ('mere','parent','La mère','Guillot Anne, son épouse, ménagère, âgée de trente ans','',z([545,315,1590,352],[500,350,1270,385])),
+  ('prenom','epoux','Le prénom','Marie','Appelée Mélanie aux recensements de 1901, 1906 et 1911.',z([1035,385,1180,422])),
+  ('marge','doute','Les mentions dans la marge','Mariée à Saint-Dizier le 5 avril 1913 à Pinet Jean Prosper ; décédée à Châtelus le 20 septembre 1977','Son mariage est aussi dans l’arbre.',z([95,610,420,745],[430,60,495,745])),
+  ('temoins','temoin','Les témoins','Audoux Clair, cultivateur, quarante-deux ans, et Godard Silvain, cinquante-cinq ans','Lecture du deuxième nom probable.',z([1085,430,1590,465],[505,460,1590,495],[505,492,1590,522])),
+  ('signe','temoin','La signature du père','Rapinat Jean','',z([1000,700,1320,745]))],
+ ["L’an 1889 et le {date|deux du mois d’octobre, à dix heures du matin}, par-devant nous Auclair Jacques, maire de La Cellette, est comparu le sieur {pere|Rapinat Jean, cultivateur, âgé de trente-six ans, demeurant à Villeveix}, lequel nous a présenté un enfant du sexe féminin, née hier à six heures du soir à Villeveix, fille de lui déclarant et de {mere|Guillot Anne, son épouse, ménagère, âgée de trente ans}, auquel il a déclaré donner le prénom de {prenom|Marie}. En présence de {temoins|Audoux Clair et Godard Silvain}. {signe|Rapinat Jean} (signature). Dans la marge : {marge|mariée à Saint-Dizier avec Pinet Jean Prosper, décédée à Châtelus-Malvaleix}."],
+ cote=CR+'La Cellette, 4E47/11, vue 41, acte n° 13',
+ apports=[['Lu','La date, les parents et les mentions de mariage et de décès.']])
+
+i='naissance-antoine-rapinat-1893';z=Z(90,940,900)
+page(i,i,f(i),"Octobre 1893 : c’est la tante qui court à la mairie",[95,945,995,1360],
+ "Antoine naît à Puy-Maury. Sa mère vient d’accoucher et son père est sans doute au loin sur un chantier : c’est Marie Guillot, la sœur d’Anne, qui fait la déclaration.",
+ [('date','lieu','La date','onze du mois d’octobre, à cinq heures du soir','',z([955,108,1560,150],[430,142,800,178])),
+  ('marie','parent','La tante','Guillot Marie, cultivatrice, âgée de trente-neuf ans, domiciliée à Puimaury, sœur de l’accouchée, présente au moment de l’accouchement','Une sœur d’Anne, qu’aucun autre papier de l’arbre ne nomme.',z([1275,238,1590,275],[405,262,1590,300],[405,292,880,325])),
+  ('ne','epoux','La naissance','un enfant du sexe masculin né hier à neuf heures du matin à Puy-Maury','',z([1025,330,1560,362],[405,362,1340,395])),
+  ('parents','parent','Les parents','Rapinat Jean, maçon, trente-neuf ans, et Guillot Anne, ménagère, trente-cinq ans','Jean est cette fois maçon, à Puy-Maury.',z([430,398,1590,432],[405,432,1590,468],[405,468,1125,500])),
+  ('prenom','epoux','Le prénom','Antoine','Il sera Alphonse pour les siens.',z([1135,495,1310,532])),
+  ('oncle','parent','L’oncle témoin','Fournier Antoine, maçon, quarante-quatre ans, domicilié à Puimaury, oncle du nouveau-né','C’est sans doute le mari de Marie, la tante : on les retrouve en 1919, où il est le « beau-frère » d’Anne.',z([1140,535,1590,572],[405,568,1590,602])),
+  ('voisin','temoin','L’autre témoin','Jacquet Jean, maçon, cinquante-six ans, voisin du nouveau-né','',z([420,602,1590,640],[405,636,860,668]))],
+ ["L’an 1893 et le {date|onze du mois d’octobre, à cinq heures du soir}, par-devant nous Fournier Silvain, maire de Saint-Dizier-les-Domaines, est comparue la nommée {marie|Guillot Marie, cultivatrice, âgée de trente-neuf ans, domiciliée à Puimaury, sœur de l’accouchée, présente au moment de l’accouchement}, laquelle nous a présenté {ne|un enfant du sexe masculin né hier à neuf heures du matin à Puy-Maury}, fils légitime de {parents|Rapinat Jean, maçon, trente-neuf ans, et de Guillot Anne, son épouse, ménagère, âgée de trente-cinq ans}, et au quel a déclaré donner le prénom de {prenom|Antoine}. En présence des sieurs {oncle|Fournier Antoine, maçon, quarante-quatre ans, domicilié à Puimaury, oncle du nouveau-né}, et {voisin|Jacquet Jean, maçon, cinquante-six ans, voisin du nouveau-né}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/14, vue 5, acte n° 11',
+ apports=[['Lu','La date, les parents et les déclarants.'],['Nouveau','Anne avait une sœur, Marie Guillot, née vers 1854.'],['Très probable','Antoine Fournier est le mari de Marie Guillot.']])
+
+# ---------- Les mariages des deux filles
+i='mariage-danton-rapinat-1901';z=Z(1240,290,640,1200);w=Z(1240,830,660,1200)
+page(i,i,f(i),"Janvier 1901 : Céline épouse Gabriel Danton",[1245,310,1890,1370],
+ "Céline a dix-sept ans, Gabriel vingt-six. Tous deux demeurent chez leurs parents, lui à Pradelette, elle à Puy-Maury. Un oncle de la mariée vient de la commune de Roches.",
+ [('date','lieu','La date','Du dix-neuf janvier mil neuf cent un, à une heure du soir','',z([95,88,810,140],[70,140,240,175])),
+  ('mari','epoux','Le marié','Danton Jean Gabriel, maçon, âgé de vingt-six ans, né à Clugnat le 31 octobre 1874','Il est le fils de feu Jean Danton et de Marie Chénevat.',z([95,195,1190,270],[75,240,1190,285],[70,280,1185,320])),
+  ('femme','epoux','La mariée','Rapinat Antoinette, sans profession, âgée de dix-sept ans, née à La Cellette le 20 février 1883','L’acte écrit « Rapina ».',z([95,395,1190,432],[75,438,1190,475])),
+  ('parents','parent','Les parents de la mariée','Rapinat Jean et Guillot Anne, cultivateurs, ici présents et consentants, avec lesquels elle demeure à Puy-Maury','Jean signe ; la mère ne sait pas.',z([75,475,1190,515],[75,515,1190,550])),
+  ('oncle','parent','L’oncle de la mariée','Faroche Gabriel, maçon, âgé de quarante ans, oncle de l’épouse, domicilié à Montagaud, commune de Roches','C’est très probablement Jean Gabriel Faroche, le mari de Marguerite Rapinat, sœur de Jean.',w([1140,615,1245,652],[75,655,1245,692],[75,690,520,722])),
+  ('cousin','parent','Le cousin','Amathieu Jean, cultivateur, vingt-sept ans, cousin de l’épouse, demeurant à Noizat','Un cousin qu’aucun autre papier de l’arbre ne nomme.',w([650,587,1245,622],[75,620,1110,657])),
+  ('amis','temoin','Les autres témoins','Chudet Jean, maçon, et Charteron Philippe, tailleur, amis de l’époux','',w([255,517,1245,552],[75,552,1245,587],[75,585,640,620])),
+  ('signe','temoin','Les signatures','Danton, Rapinat','',w([140,775,340,835],[115,850,915,945]))],
+ ["{date|Le dix-neuf janvier 1901, à une heure du soir}. Acte de mariage de {mari|Danton Jean Gabriel, maçon, âgé de vingt-six ans, né à Clugnat le 31 octobre 1874}, fils majeur et légitime de feu Jean Danton et de Marie Chénevat, et de {femme|Rapinat Antoinette, sans profession, âgée de dix-sept ans, née à La Cellette le 20 février 1883}, fille mineure de {parents|Rapinat Jean et de Guillot Anne, cultivateurs, ici présents et consentants, avec lesquels elle demeure à Puy-Maury}. En présence de {amis|Chudet Jean, maçon, et Charteron Philippe, tailleur, amis de l’époux}, {cousin|Amathieu Jean, cultivateur, vingt-sept ans, cousin de l’épouse}, et {oncle|Faroche Gabriel, maçon, quarante ans, oncle de l’épouse, domicilié à Montagaud, commune de Roches}. Signé : {signe|Danton, Rapinat}, Chénevat, Charteron, Chudet, Amathieu, Faroche."],
+ cote=CR+'Clugnat, 4E77/18, vue 337, acte n° 1',
+ apports=[['Lu','Les époux, leurs parents et les témoins.'],['Très probable','L’oncle Faroche est le mari de Marguerite Rapinat.']])
+
+i='mariage-pinet-rapinat-1913';z=Z(380,50,590,1200);w=Z(380,1030,590,1200)
+page(i,i,f(i),"Avril 1913 : Mélanie épouse Jean Prosper Pinet",[385,60,975,1400],
+ "La dernière grande fête avant la guerre. Deux oncles de la mariée sont là : un Guillot et un Fournier.",
+ [('date','lieu','La date','Du cinq avril mil neuf cent treize, à trois heures du soir','',z([130,85,700,135],[95,135,380,180])),
+  ('mari','epoux','Le marié','Pinet Jean Prosper, cultivateur, âgé de vingt-cinq ans, né à Ladapeyre le 4 juillet 1887','',z([420,218,1215,268],[80,268,1215,308])),
+  ('pinets','parent','Ses parents','Pinet François, cultivateur, et Turquet Anne, avec lesquels il est domicilié à la Vergne','',z([80,310,1215,350],[80,358,1215,398],[80,405,1215,448])),
+  ('femme','epoux','La mariée','Rapinat Marie, domestique, âgée de vingt-trois ans, née à La Cellette le 1er octobre 1889','Elle travaille à Châtelus.',z([150,525,1215,568],[80,575,1215,620])),
+  ('parents','parent','Les parents de la mariée','Rapinat Jean, maçon, cinquante-neuf ans, et Guillot Anne, domiciliés à Puy-Maury, ici présents et consentants','Anne ne sait pas signer.',z([80,625,1215,665],[80,670,1215,712],[80,718,1215,765],[80,765,540,800])),
+  ('oncles','parent','Les deux oncles de la mariée','Guillot Jean-Baptiste, cultivateur à Fromentaux, et Fournier Antoine, cultivateur à Puy-Maury','Le frère d’Anne et le mari de sa sœur Marie.',w([1045,300,1240,340],[115,340,1240,385],[115,385,1240,422],[115,425,1240,465])),
+  ('cousins','temoin','Les témoins du marié','Dufour Joseph, forgeron, son beau-frère, et Pinet François, maçon, son cousin germain','',w([320,222,1240,262],[115,262,1240,300],[115,300,1040,342])),
+  ('signe','temoin','Les signatures','Rapinat, Guillot, Fournier, Pinet, Dufour','',w([46,640,1240,750]))],
+ ["{date|Le cinq avril mil neuf cent treize, à trois heures du soir}, en mairie de Saint-Dizier-les-Domaines. Acte de mariage de {mari|Pinet Jean Prosper, cultivateur, âgé de vingt-cinq ans, né à Ladapeyre le 4 juillet 1887}, fils de {pinets|Pinet François, cultivateur, et de Turquet Anne, avec lesquels il est domicilié à la Vergne}, et de {femme|Rapinat Marie, domestique, âgée de vingt-trois ans, née à La Cellette le 1er octobre 1889}, fille de {parents|Rapinat Jean, maçon, cinquante-neuf ans, et de Guillot Anne, domiciliés à Puy-Maury, ici présents et consentants}. En présence de {cousins|Dufour Joseph, forgeron, beau-frère du futur, et Pinet François, maçon, cousin germain du futur}, {oncles|Guillot Jean-Baptiste, cultivateur à Fromentaux, et Fournier Antoine, cultivateur à Puy-Maury, tous deux oncles de la future}. {signe|Rapinat, Guillot, Fournier, Pinet, Dufour}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/16, vue 42, acte n° 2',
+ apports=[['Lu','Les époux, leurs parents et les témoins.'],['Recoupé','Fournier est bien un oncle : Marie Guillot, la sœur d’Anne, est sa femme.']])
+
+# ---------- Les Mazurier et les Guitard
+i='deces-anne-mazurier-1851';z=Z(1040,60,810)
+page(i,i,f(i),"Décembre 1851 : la tante restée fille",[1045,65,1855,485],
+ "Anne Mazurier, sœur de Marie, meurt à Puymaury à soixante-six ans, sans mari ni enfant.",
+ [('date','lieu','La date','vingt-sept du mois de décembre, à huit heures du matin','',z([935,78,1600,118],[455,135,830,165])),
+  ('voisins','temoin','Les voisins','Lauzanne, cultivateur, trente-cinq ans, et Lacoste Jean, cultivateur, tous les deux voisins','',z([1240,220,1575,258],[455,255,1575,330])),
+  ('anne','epoux','La défunte','Mazurier Anne, âgée de soixante-six ans, profession de fille','« Fille » veut dire qu’elle ne s’est jamais mariée.',z([760,362,1130,395],[1110,420,1530,455],[455,448,860,475],[1175,472,1400,500])),
+  ('parents','parent','Ses parents','fille de feu Mazurier Jean et de la défunte Agathe Parisé','Son père est en réalité Léonard ; « Jean » est le prénom de son grand-père.',z([1065,520,1590,560],[470,530,860,565])),
+  ('mort','lieu','La mort','le vingt-six de ce mois, à huit heures du soir, au lieu de Puimaury','',z([455,640,1320,690]))],
+ ["L’an 1851 et le {date|vingt-sept du mois de décembre, à huit heures du matin}, par-devant nous Jean Duchez, maire de Saint-Dizier-les-Domaines, sont comparus les sieurs {voisins|Lauzanne et Lacoste Jean, cultivateurs, voisins de la décédée}, lesquels nous ont déclaré que {anne|Mazurier Anne, âgée de soixante-six ans, profession de fille}, domiciliée à Puimaury, {parents|fille de feu Mazurier Jean et de la défunte Agathe Parisé}, est décédée {mort|le vingt-six de ce mois, à huit heures du soir, au lieu de Puimaury}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/9, vue 199, acte n° 18',
+ apports=[['Lu','La date, l’âge et les parents.'],['Écart','Le père est nommé « Jean » au lieu de Léonard.']])
+
+i='deces-jean-baptiste-mazurier-1854';z=Z(1060,480,840)
+page(i,i,f(i),"Février 1854 : le grand-oncle qui a déclaré la naissance d’Anne",[1065,485,1895,875],
+ "Jean-Baptiste Mazurier, maçon devenu cultivateur, meurt au Theil. En 1828, c’est lui qui avait déclaré la naissance d’Anne, la fille de sa sœur.",
+ [('date','lieu','La date','vingt-deux du mois de février, à neuf heures du matin','',z([955,60,1580,100],[455,115,800,150])),
+  ('voisins','temoin','Les voisins','Philippon Jean Baptiste, quarante et un ans, et Vaury Silvain, cinquante-quatre ans, cultivateurs au Theil','',z([1225,195,1575,235],[455,232,1575,305])),
+  ('jb','epoux','Le défunt','Mazurier Jean Baptiste, époux de feue Rapinat Marie, né à Puy-Maury, âgé de soixante-douze ans, cultivateur','Sa femme était une Rapinat : la famille Mazurier avait déjà croisé la famille Rapinat une génération plus tôt.',z([795,322,1575,358],[455,365,1575,410],[455,412,1570,450])),
+  ('parents','parent','Ses parents','fils de feu Léonard Mazurier et de feue Guette Parisée','« Guette » est le diminutif d’Agathe.',z([1055,445,1590,478],[455,485,1040,525])),
+  ('mort','lieu','La mort','au Theil, le vingt et un du présent mois, à huit heures du soir','',z([1210,495,1590,525],[455,540,900,575]))],
+ ["L’an 1854, le {date|vingt-deux du mois de février, à neuf heures du matin}, par-devant Jean Duchez, maire de Saint-Dizier-les-Domaines, sont comparus les sieurs {voisins|Philippon Jean Baptiste et Vaury Silvain, cultivateurs au Theil}, lesquels ont déclaré que {jb|Mazurier Jean Baptiste, époux de feue Rapinat Marie, né à Puy-Maury, âgé de soixante-douze ans, cultivateur}, {parents|fils de feu Léonard Mazurier et de feue Guette Parisée}, est décédé {mort|au Theil, le vingt et un du présent mois, à huit heures du soir}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/10, vue 189, acte n° 1',
+ apports=[['Lu','La date, l’âge, sa femme et ses parents.'],['Recoupé','Né en 1783 (baptême), il avait en réalité soixante-dix ans.']])
+
+i='naissance-marie-mazurier-1799';z=Z(390,790,620)
+page(i,i,f(i),"3 avril 1799 : la naissance de Marie Mazurier",[395,800,1010,1220],
+ "Le 14 germinal an VII, un maçon de Puymaury présente sa fille à l’agent municipal. Personne ne sait signer.",
+ [('date','lieu','La date','quatorze germinal, l’an sept de la République','C’est le 3 avril 1799.',z([525,95,1150,140],[1170,95,1460,135])),
+  ('pere','parent','Le père','Léonard Mazurier, demeurant à Puimori','Le curé ou l’agent écrit « Mazurié ».',z([360,240,1000,285],[375,385,1000,440])),
+  ('temoins','temoin','Les témoins','Jean Duché et Marie Larigaudie','',z([320,435,1350,475],[120,480,420,515])),
+  ('enfant','epoux','L’enfant','un enfant femelle, né le quatorze germinal à huit heures du matin, nommé Marie Mazurié','Elle sera la mère d’Anne Mazurier, la mère d’Anne Guillot.',z([1105,520,1460,555],[120,560,1150,600],[120,600,940,640],[130,640,880,680])),
+  ('parents','parent','Les parents','fille de Léonard Mazurié et d’Agathe Parisé','',z([950,640,1420,680],[120,690,1140,745]))],
+ ["Aujourd’hui {date|quatorze germinal, l’an sept} de la République française, devant nous, agent municipal de Saint-Dizier-les-Domaines, est comparu {pere|Léonard Mazurier}, demeurant à Puimori, assisté de {temoins|Jean Duché et Marie Larigaudie}, qui nous a présenté {enfant|un enfant femelle né le quatorze germinal à huit heures du matin, nommé Marie Mazurié}, {parents|fille de Léonard Mazurié et d’Agathe Parisé}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/4, vue 33',
+ apports=[['Très probable','C’est la Marie Mazurier qui sera la mère d’Anne : même hameau, et son frère Jean-Baptiste déclare la naissance d’Anne en 1828.']])
+
+i='naissance-anne-mazurier-1828';z=Z(990,570,960)
+page(i,i,f(i),"Mai 1828 : Anne, enfant naturelle",[995,575,1945,1135],
+ "C’est le frère de la mère, Jean-Baptiste, qui va déclarer l’enfant. Le père est « inconnu ».",
+ [('date','lieu','La date','le dixième jour du mois de mai 1828, à neuf heures du matin','',z([330,75,1540,130],[255,140,1015,185])),
+  ('oncle','parent','Le déclarant','Jean-Baptiste Mazurier, âgé de quarante et un ans, maçon, demeurant au lieu du Theil','Le frère de Marie.',z([255,320,1540,370],[255,385,1540,430])),
+  ('enfant','epoux','L’enfant','un enfant du sexe féminin, née le jour d’hier à trois heures du soir','',z([255,455,1540,505],[255,515,620,560])),
+  ('mere','parent','La mère','de Marie Mazurier, demeurant à Puimaury, et d’un père inconnu','L’enfant portera le nom de sa mère.',z([300,520,1480,570],[255,575,950,625])),
+  ('prenom','epoux','Le prénom','Anne','',z([255,638,370,690]))],
+ ["L’an mil huit cent vingt-huit, {date|le dixième jour du mois de mai, à neuf heures du matin}, […] a comparu {oncle|Jean-Baptiste Mazurier, âgé de quarante et un ans, maçon, demeurant au lieu du Theil}, lequel nous a présenté {enfant|un enfant du sexe féminin, née le jour d’hier à trois heures du soir}, {mere|de Marie Mazurier, demeurant à Puimaury, et d’un père inconnu}, et auquel il a déclaré vouloir donner le prénom d’{prenom|Anne}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/7, vue 31, acte n° 6',
+ apports=[['Lu','La date, la mère, le déclarant.'],['Inconnu','Le père d’Anne.']])
+
+i='naissance-jean-baptiste-mazurier-1783';z=Z(1085,945,850)
+page(i,i,f(i),"Décembre 1783 : le baptême de Jean-Baptiste",[1090,950,1935,1235],
+ "Le curé écrit « Mazouvier ». La marraine est la grande-tante de l’enfant.",
+ [('date','lieu','La date','le vingt-huit décembre mil sept cent quatre-vingt-trois','',z([330,40,1560,120])),
+  ('enfant','epoux','L’enfant','Jean Baptiste, né au village de Puymaury et baptisé le lendemain','',z([200,100,1560,185])),
+  ('parents','parent','Les parents','fils légitime de Léonard Mazouvier, maçon, et d’Agathe Parizé','C’est le même couple que dans l’acte de mariage de 1782.',z([330,215,1560,280],[360,290,700,330])),
+  ('parrains','temoin','Parrain et marraine','parrain maître Jean Baptiste Boyron, écolier ; marraine Anne Janeton, sa grande tante','L’écolier signe ; la marraine ne sait pas.',z([360,360,1560,440],[360,430,1560,500]))],
+ ["Baptême : {date|le vingt-huit décembre mil sept cent quatre-vingt-trois}, {enfant|Jean Baptiste, né au village de Puymaury et baptisé le lendemain}, {parents|fils légitime de Léonard Mazouvier, maçon, et d’Agathe Parizé}, dont le {parrains|parrain a été maître Jean Baptiste Boyron, écolier, et la marraine Anne Janeton, sa grande tante}, qui n’a su signer."],
+ cote=CR+'Saint-Dizier-les-Domaines, 151Edépôt/GG4, vue 40',
+ apports=[['Lu','La date et les parents.'],['Lecture incertaine','Le nom de la marraine, Janeton ou Jameton.']])
+
+i='naissance-marie-guitard-1800';z=Z(1090,600,670)
+page(i,i,f(i),"13 avril 1800 : la naissance de Marie Guitard",[1095,605,1765,1075],
+ "Le 24 germinal an VIII, des voisins de Rizat vont déclarer la petite Marie à Ladapeyre.",
+ [('date','lieu','La date','vingt-quatre germinal, l’an huit de la République ; née la veille à quatre heures du soir','',z([430,75,1040,125],[1180,95,1420,140],[740,495,900,545],[100,555,780,600])),
+  ('lieu','lieu','Le village','au lieu de Rizat, commune de Ladapeyre','',z([1120,455,1555,510],[930,600,1140,640])),
+  ('enfant','epoux','L’enfant','une fille, nommée Marie Guittard','',z([1110,535,1520,570],[380,625,790,675])),
+  ('parents','parent','Les parents','fille de Jean Guittard et de Jeanne Simonet','En 1825, l’acte de mariage appellera le père « Pierre ».',z([980,640,1560,690],[100,700,500,750]))],
+ ["Aujourd’hui {date|vingt-quatre germinal, l’an huit}, devant nous, agent municipal de Ladapeyre, sont comparus des cultivateurs de Rizat, qui nous ont présenté {enfant|une fille}, née la veille à quatre heures du soir {lieu|au lieu de Rizat, commune de Ladapeyre}, nommée Marie Guittard, {parents|fille de Jean Guittard et de Jeanne Simonet}."],
+ cote=CR+'Ladapeyre, 4E122/3, vue 155',
+ apports=[['Lu','La date, le village et les parents.'],['Écart','Le père est « Jean » ici et « Pierre » en 1825.']])
+
+i='mariage-mazurier-parise-1782';z=Z(180,450,950,1400)
+page(i,i,f(i,2),"Février 1782 : un maçon mineur épouse une fille de Puymaury",[185,455,1135,1300],
+ "Léonard Mazurier, originaire du Bost à Genouillac, est mineur : son futur beau-père est aussi son curateur. L’acte donne quatre parents qu’aucun autre papier ne nommait.",
+ [('date','lieu','La publication des bans','Semblables publications faites aussi régulièrement tant icy qu’à Genouilhac','La date est celle de l’acte qui précède : le 4 février 1782.',z([350,75,1375,122],[350,130,1375,175])),
+  ('leonard','epoux','Le marié','Léonard Mazouvier, fils mineur de défunt Jean Mazouvier, manœuvre, et de défunte Françoise Robin, du village du Bost, paroisse de Genouillac','Orphelin de ses deux parents.',z([750,230,1375,272],[350,278,1375,322],[350,330,1375,372],[350,385,720,420])),
+  ('curateur','parent','Son curateur','le dit futur procédant sous l’autorité de Silvain Parizé, son curateur','Un curateur représente un mineur orphelin : ici, le père de la mariée.',z([720,382,1375,422],[350,430,950,470])),
+  ('agathe','epoux','La mariée','Agathe Parizé, fille de Silvain Parizé, aussi manœuvre, et de défunte Jeanne Janicot, du village de Puymory','',z([950,432,1375,470],[350,478,1375,520],[350,528,1375,565])),
+  ('temoins','temoin','Les témoins','Jean et autre Jean de Lacoste, et les parents et amis des deux','Deux des témoins signent.',z([750,842,1375,890],[350,892,1375,948])),
+  ('signe','temoin','Les signatures','De Lacoste, de Baibet','Les époux ne savent pas signer.',z([780,1035,1375,1080],[750,1125,1200,1170]))],
+ ["[…] {date|Semblables publications faites aussi régulièrement tant icy qu’à Genouilhac}, ainsi que j’ai vu par le certificat du sieur vicaire, sur le mariage à contracter entre {leonard|Léonard Mazouvier, fils mineur de défunt Jean Mazouvier, manœuvre, et de défunte Françoise Robin, du village du Bost, paroisse de Genouillac}, {curateur|le dit futur procédant sous l’autorité de Silvain Parizé, son curateur}, avec {agathe|Agathe Parizé, fille de Silvain Parizé, aussi manœuvre, et de défunte Jeanne Janicot, du village de Puymory}. […] je les ai solennellement conjoints en mariage […] en présence de {temoins|Jean et autre Jean de Lacoste […] et de plusieurs autres parents et amis}. {signe|De Lacoste, de Baibet}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 151Edépôt/GG4, vues 24 et 25',
+ apports=[['Lu','Les mariés, leurs quatre parents et le curateur.'],['Recoupé','Le couple a des enfants en 1783 (Jean-Baptiste) et 1799 (Marie).']])
+
+# ---------- Puy-Maury : les recensements
+_m,q1,q2=montage('Rapinat-recensement-1901-montage.jpg',[(f('recensement-1901-puy-maury-rapinat',1),(1060,1250,1930,1345)),(f('recensement-1901-puy-maury-rapinat',2),(140,250,1010,420))])
+page('recensement-1901-puy-maury-rapinat','recensement-1901-puy-maury-rapinat',_m,"1901 : les Rapinat à Puy-Maury",[0,0,870,279],
+ "Les deux premières lignes sont en bas d’une page, les quatre enfants en haut de la suivante. Les deux aînées sont parties : Antoinette s’est mariée en janvier.",
+ [('parents','parent','Les parents','Rapinat Jean, 46 ans, chef de ménage, maçon ; Guillot Anne, 43 ans, sa femme','S. P. veut dire « sans profession ».',[q1(1270,1288,1870,1275,16),q1(1270,1325,1870,1312,16)]),
+  ('enfants','epoux','Les quatre enfants au foyer','Félix 16 ans, maçon ; Julien 13 ans, maçon ; Mélanie 9 ans ; Antoine 7 ans','Deux garçons de moins de dix-sept ans sont déjà maçons.',[q2(345,285,900,278,16),q2(345,327,900,320,16),q2(345,368,900,361,16),q2(345,408,900,401,16)])],
+ ["{parents|Rapinat Jean, 46 ans, maçon, chef de ménage, et Guillot Anne, 43 ans, sa femme}. {enfants|Rapinat Félix, 16 ans, fils, maçon ; Rapinat Julien, 13 ans, fils, maçon ; Rapinat Mélanie, 9 ans, fille ; Rapinat Antoine, 7 ans, fils}."],
+ cote=CR+'Saint-Dizier-les-Domaines, recensement de 1901, 6 M 145-2, vues 203 et 204',
+ apports=[['Lu','Les âges et les métiers de chacun.']],mots=[['S. P.','Sans profession.']])
+
+page('recensement-1906-puy-maury-rapinat','recensement-1906-puy-maury-rapinat',f('recensement-1906-puy-maury-rapinat'),"1906 : la veille de la naissance d’Yvonne",[190,900,1000,1125],
+ "Le recensement de 1906 note les années de naissance. Yvonne naîtra en juillet, après le passage de l’agent.",
+ [('parents','parent','Les parents','Rapinat Jean, 1854, chef, maçon ; Guillot Annette, 1859, femme','',[[460,915,940,955],[460,958,940,995]]),
+  ('enfants','epoux','Les quatre enfants','Félix 1885, maçon ; Julien 1887, maçon ; Antoine 1893 ; Mélanie 1889','',[[460,997,940,1035],[460,1032,940,1070],[460,1062,940,1100],[460,1095,940,1125]])],
+ ["{parents|Rapinat Jean, né en 1854, chef, maçon ; Guillot Annette, née en 1859, femme}. {enfants|Rapinat Félix, 1885, fils, maçon ; Rapinat Julien, 1887, fils ; Rapinat Antoine, 1893, fils ; Rapinat Mélanie, 1889, fille}."],
+ cote=CR+'Saint-Dizier-les-Domaines, recensement de 1906, 6 M 158-2, vue 224',
+ apports=[['Lu','Les années de naissance, qui concordent avec les actes.']])
+
+_m,q1,q2=montage('Rapinat-recensement-1911-montage.jpg',[(f('recensement-1911-puy-maury-rapinat',1),(1030,1150,1800,1200)),(f('recensement-1911-puy-maury-rapinat',2),(260,210,1000,445))])
+page('recensement-1911-puy-maury-rapinat','recensement-1911-puy-maury-rapinat',_m,"1911 : huit à la maison",[0,0,770,299],
+ "Le père est au bas de la page précédente. Yvonne a quatre ans, Céline est revenue au foyer.",
+ [('pere','parent','Le père','Rapinat Jean, 1854, né à Châtelus, chef, néant','« Néant » : aucun métier n’est noté.',[q1(1240,1170,1750,1183,18)]),
+  ('mere','parent','La mère','Rapinat Anne, 1856, née à Saint-Dizier, femme','L’agent lui donne le nom de son mari et se trompe de trois ans : Anne est née en 1859.',[q2(425,234,990,230,16)]),
+  ('enfants','epoux','Les enfants','Félix 25 ans, Julien 23 ans, Mélanie 21 ans, Alphonse 17 ans, Yvonne, 1907','Antoine est noté « Alphonse », Yvonne née « 1907 » au lieu de 1906.',[q2(425,262,990,257,16),q2(425,293,990,289,16),q2(425,330,990,324,16),q2(425,360,990,355,16),q2(425,393,990,388,16)]),
+  ('celine','doute','Céline','Danton Céline, 27 ans, « bru »','Céline est leur fille aînée, pas leur belle-fille.',[q2(425,425,990,420,16)])],
+ ["{pere|Rapinat Jean, né en 1854 à Châtelus, chef}. {mere|Rapinat Anne, 1856, née à Saint-Dizier, femme}. {enfants|Rapinat Félix, 25 ans, maçon ; Rapinat Julien, 23 ans ; Rapinat Mélanie, 21 ans, fille ; Rapinat Alphonse, 17 ans, maçon ; Rapinat Yvonne, 1907, fille}. {celine|Danton Céline, 27 ans, notée « bru »}."],
+ cote=CR+'Saint-Dizier-les-Domaines, recensement de 1911, 6 M 171-2, vues 216 et 217',
+ apports=[['Lu','La composition du foyer.'],['Écart','Céline est notée « bru » et non « fille ».']])

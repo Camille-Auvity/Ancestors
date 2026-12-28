@@ -457,7 +457,7 @@ R('recensement-1851-orange-pierre-vellein-rose-echevin',"Le recensement de 1851 
 R('recensement-vedene-1861-buisson',"Vedène, 1861 : les Buisson",
  "La famille de Rosalie, la seconde femme d’Antoine Roch, habite Vedène trois ans avant le mariage. Le père est mécanicien chez M. Verdet.",[90,990,730,1190],
  [('parent','Le père',"82. Buisson Claude, mécanicien chez M. Verdet, 42 ans","",[[145,1020,690,1057]]),
-  ('parent','La mère',"83. Saumade Suzanne, femme Buisson, 50 ans","Même nom qu’Élisabeth Saumade, la mère d’Antoine Roch : un lien n’est pas prouvé.",[[145,1058,690,1096]]),
+  ('parent','La mère',"83. Saumade Suzanne, femme Buisson, 50 ans","La sœur d’Élisabeth Saumade, la mère d’Antoine Roch. Rosalie est donc sa cousine germaine.",[[145,1058,690,1096]]),
   ('epoux','La fille',"84. Buisson Rosine, leur fille, 17 ans","Sans doute Rosalie, mariée en 1864.",[[145,1097,690,1129]]),
   ('parent','Le fils',"85. Buisson Gabriel, leur fils, 12 ans","",[[145,1131,690,1167]])])
 
@@ -498,3 +498,161 @@ R('recensement-1872-agnielles',"Agnielles, 1872 : Pierre et Eugénie",
  "Le second ménage de Pierre Pourchy, avec quatre enfants. Auguste, lui, est parti.",[40,260,480,430],
  [('parent','Les parents',"69. Pourchy Pierre, cultivateur, 33 ans ; 70. Dumas Eugénie, sa femme, 34 ans","",[[96,292,422,332]]),
   ('epoux','Les enfants',"71 à 74. Marie, 11 ans ; Émélie, 6 ans ; Auguste, 3 ans ; Agnès, 1 an","Auguste est le neveu : Pierre Auguste, né en 1869.",[[96,333,422,412]])])
+
+# ---------- les fiches militaires
+MIL=[['Fiche matricule',"Le dossier militaire de chaque homme : état civil, description et services."],['Conseil de révision',"Visite qui dit si le jeune homme est bon pour l’armée."]]
+V('registre-matricule-marius-claude-velay-frere-jules',"La fiche militaire de Marius Claude",
+ "Le frère de Jules s’engage à vingt ans dans la marine comme mécanicien, puis entre au chemin de fer.",[480,30,900,630],
+ [('epoux','Le nom',"Velay Marius Claude","",[[519,59,739,98]]),
+  ('date','La naissance',"Né le 10 décembre 1864 à Orange, mécanicien","",[[522,117,740,135]]),
+  ('parent','Les parents',"fils d’Antoine Roch et de Buisson Rosalie Claudine, domiciliés à Orange","",[[522,158,740,180]]),
+  ('temoin','La marine',"Engagé volontaire, aux équipages de la flotte, à la mairie d’Avignon le 10 mars 1885","Mécanicien, puis quartier-maître, l’équivalent de caporal dans la marine.",[[520,275,742,333]]),
+  ('parent','Le chemin de fer',"ajusteur au chemin de fer PLM, puis chauffeur à Avignon","Le PLM reliait Paris à la Méditerranée.",[[540,403,740,440]]),
+  ('date','La fin',"Libéré du service militaire le 10 mars 1910","",[[540,598,740,612]])],
+ apports=[['Lu',"La naissance, les parents, la marine et le chemin de fer."]],mots=MIL)
+V('registre-matricule-paul-auguste-velay-frere-jules',"La fiche militaire de Paul Auguste",
+ "Le dernier frère de Jules, trop petit pour l’armée à vingt ans. En 1915, il est fondé de pouvoirs à la trésorerie de Carcassonne.",[0,0,520,1180],
+ [('epoux','Le nom',"Velay Paul Auguste","",[[60,105,400,200]]),
+  ('date','La naissance',"Né le 30 août 1872 à Orange, résidant à Avignon, comptable","",[[50,235,467,310]]),
+  ('parent','Les parents',"fils de feu Antoine Roch et de Buisson Rosalie Claudine, domiciliés à Avignon","Antoine Roch est mort en 1888.",[[50,312,467,340]]),
+  ('temoin','L’armée',"Ajourné pour défaut de taille en 1893 et 1894. Exempté en 1895","Il mesure environ 1,48 m.",[[50,425,467,470]]),
+  ('temoin','En 1914',"Classé service auxiliaire pour « faiblesse » par le conseil de révision de l’Aude","",[[57,864,412,912]]),
+  ('lieu','Carcassonne',"Classé non disponible de la trésorerie générale de l’Aude comme fondé de pouvoirs, le 14 janvier 1915","Un fondé de pouvoirs signe à la place du trésorier.",[[57,995,412,1036]])],
+ apports=[['Lu',"La naissance, les parents, la taille et le métier à Carcassonne."]],mots=MIL)
+V('tirage-uzes-1840',"Jean Étienne au tirage au sort de 1840",
+ "La liste des jeunes gens du canton de Barcillonnette, l’année des vingt ans. Le père d’Angélique y est.",[230,260,960,560],
+ [('epoux','Le nom',"8. Uzès Jean Étienne","Le numéro tiré au sort est le 8.",[[318,365,550,500]]),
+  ('date','La naissance',"Né le 27 février 1820 à Vitrolles","",[[493,365,552,520]]),
+  ('parent','Les parents',"fils de Simon et de Robert Marie, domiciliés à Vitrolles","",[[555,475,715,530]]),
+  ('temoin','La décision',"propre au service","",[[912,372,960,416]])],
+ apports=[['Lu',"La naissance et les parents."]],mots=[['Tirage au sort',"Le numéro tiré décidait qui partait à l’armée."]])
+V('matricule-felix-antoine-vellein-classe-1898',"La fiche militaire de Félix Antoine",
+ "Un fils de Julien, cousin de Jules : jardinier à Orange, parti au génie en 1899 et vite réformé.",[220,60,900,1060],
+ [('epoux','Le nom',"Vellein Félix Antoine","",[[300,75,535,150]]),
+  ('date','La naissance',"Né le 24 mars 1878 à Orange, jardinier horticulteur","Il mesure 1,72 m.",[[255,197,672,267]]),
+  ('parent','Les parents',"fils de Julien et de Menu Marie Louise, domiciliés à Orange","Julien est le fils de Pierre, le frère d’Esprit.",[[255,268,672,288]]),
+  ('temoin','Le génie',"Parti pour le 7e régiment du génie le 16 novembre 1899. Réformé en décembre pour sa vue","",[[278,482,670,580]]),
+  ('temoin','La suite',"Exempté en 1914, puis maintenu en 1917, pour raisons de santé","",[[268,950,621,1046]])],
+ apports=[['Lu',"La naissance, les parents, le métier et le parcours."]],mots=MIL)
+
+# ---------- le cadastre d'Agnielles
+CAD=[['Cadastre',"Plan et registres qui disent qui possède chaque parcelle, pour l’impôt."],['Folio',"Page du registre : un compte par propriétaire."]]
+V('cadastre-pinet-registre-1',"Le compte de Jacques Pinet",
+ "Un Jacques Pinet possède des champs à Agnielles. Sa parenté avec Marie Pinet n’est pas établie.",[505,50,940,700],
+ [('parent','Le propriétaire',"Pinet Jacques, à Agnielles","Le nom est au milieu de la page.",[[532,365,636,400]])],
+ apports=[['Lu',"Le nom du propriétaire."],['Pas établi',"Son lien avec Marie Pinet."]],mots=CAD)
+V('cadastre-pinet-registre-2',"Le compte de Jacques Pinet, suite",
+ "Le même compte continue à la page suivante.",[40,50,500,700],
+ [('parent','Le propriétaire',"Suite de Pinet Jacques, à Agnielles","",[[80,315,178,358]])],
+ apports=[['Lu',"Le nom du propriétaire."]],mots=CAD)
+V('cadastre-pierre-michel-pourchy-suite',"Le compte des héritiers de Pierre Michel Pourchy, suite",
+ "La suite du compte, avec la maison du village. Pierre Michel est mort, ses héritiers gardent la maison.",[0,40,500,300],
+ [('parent','Le compte',"Suite du folio 293, au nom de Pourchy Pierre Michel (les hoirs), à Agnielles","« Les hoirs » : les héritiers.",[[89,98,184,170]]),
+  ('lieu','La maison',"D 1175, le Village, maison","La maison de la famille, sous l’église.",[[200,159,320,186]])],
+ apports=[['Lu',"Le nom du compte et la maison."]],mots=CAD)
+V('cadastre-pierre-pourchi',"Le compte de Pierre Pourchi",
+ "Des terres passent à Pierre Pourchi en 1901. C’est très probablement le frère d’Auguste.",[40,40,500,650],
+ [('parent','Le propriétaire',"Pourchi Pierre","",[[91,98,182,143]]),
+  ('date','L’année',"Suite du folio 234, 1901","",[[92,98,215,116]])],
+ apports=[['Très probable',"Que ce soit le frère d’Auguste."]],mots=CAD)
+V('cadastre-pierre-pourchi-salon',"Pierre Pourchi, parti à Salon",
+ "Le compte d’un Pierre Pourchi qui habite désormais Salon, dans les Bouches-du-Rhône.",[40,40,500,650],
+ [('parent','Le propriétaire',"Pourchi Pierre, à Salon (Bouches-du-Rhône), auparavant à Agnielles","Très probablement le frère d’Auguste, parti comme lui vers la plaine.",[[91,107,186,142]])],
+ apports=[['Lu',"Le nom et la nouvelle adresse."]],mots=CAD)
+V('cadastre-agnielles-plan',"Le plan d’Agnielles en 1828",
+ "Le village, au bord de la rivière. La maison des Pourchy, D 1175, est juste sous l’église.",[760,590,910,690],
+ [('lieu','L’église',"L’église, dans son enclos rond","",[[851,641,864,652]])],
+ apports=[['Lu',"Le plan et l’église."],['Pas lisible',"Le numéro de la maison, trop petit sur cette copie."]],mots=CAD)
+
+# ---------- les annonces de mariage (bans)
+BANS=[['Bans',"Annonces du mariage, faites à la porte de la mairie, pour que chacun puisse s’y opposer."]]
+V('bans-velay-combe-1855',"Les bans du premier mariage d’Antoine Roch",
+ "En août 1855, Avignon annonce le mariage d’Antoine Roch, employé au chemin de fer, avec Julie Marie Combe.",[60,365,500,600],
+ [('date','La date',"le dimanche douze août mil huit cent cinquante-cinq","",[[170,366,495,385]]),
+  ('epoux','Le marié',"Antoine Roch Velay, employé au chemin de fer, né à Orange","",[[180,457,495,492],[68,420,156,466]]),
+  ('parent','Ses parents',"fils majeur d’Esprit Antoine Velay, employé au chemin de fer, et d’Élisabeth Saumade","Le père travaille lui aussi au chemin de fer.",[[180,492,495,518]]),
+  ('epoux','La mariée',"demoiselle Julie Marie Combe, sans profession, rue Petite Saunerie","",[[180,524,495,560]]),
+  ('parent','Ses parents',"fille de Jean-Baptiste Combe, employé à la préfecture, et d’Anne Marguerite Allier (lecture incertaine)","",[[180,562,495,594]])],
+ apports=[['Lu',"Les futurs mariés, leurs métiers et leurs parents."]],mots=BANS)
+V('bans-velay-buisson-1864',"Les bans du second mariage d’Antoine Roch",
+ "Veuf, Antoine Roch annonce en janvier 1864 son mariage avec Rosalie Claudine Buisson, de Vedène.",[110,690,950,1150],
+ [('date','La date',"le dimanche trois janvier mil huit cent soixante-quatre","",[[300,692,945,752]]),
+  ('epoux','Le marié',"Antoine Roch Velay, mécanicien au chemin de fer, né et domicilié à Orange","",[[300,885,945,945],[120,752,300,940]]),
+  ('parent','Ses parents et sa première femme',"fils de feu Esprit Antoine Velay et d’Élisabeth Saumade, veuf de Marie Julie Combe","",[[300,945,945,1015]]),
+  ('epoux','La mariée',"demoiselle Rosalie Claudine Buisson, née à Avignon, domiciliée à Vedène","",[[300,1042,945,1090]]),
+  ('parent','Ses parents',"fille de Claude Lacroix Buisson, mécanicien, et de défunte Suzanne Saumade","Suzanne est la sœur d’Élisabeth : les mariés sont cousins germains.",[[300,1092,945,1140]])],
+ apports=[['Lu',"Les futurs mariés et leurs parents."],['Lu ailleurs',"Suzanne est la sœur d’Élisabeth Saumade (acte de décès de 1863)."]],mots=BANS)
+V('bans-velay-pourchy-1896',"Les bans de Jules et Joséphine",
+ "En novembre 1896, Veynes annonce deux fois le mariage de Jules, employé au chemin de fer, avec Joséphine Pourchy.",[60,0,900,590],
+ [('date','Première annonce',"le quinze novembre mil huit cent quatre-vingt-seize","La seconde annonce, à droite en haut, est du 22.",[[173,408,495,428]]),
+  ('epoux','Le marié',"Jules Louis Velay, 28 ans, employé au chemin de fer, domicilié à Veynes","",[[173,455,495,485],[76,428,170,486]]),
+  ('parent','Ses parents',"fils de feu Antoine Roch Velay, mécanicien, et de Rosalie Claudine Buisson","Antoine Roch est mort en 1888.",[[173,486,495,514]]),
+  ('epoux','La mariée',"demoiselle Joséphine Marie Pourchy, 21 ans, couturière, à Reillanne","",[[173,515,495,530]]),
+  ('parent','Ses parents',"fille de Jean Auguste Pourchy, poseur au chemin de fer, et de Thercide Angélique Uzet","Le poseur répare la voie.",[[173,531,495,562]]),
+  ('date','Seconde annonce',"N° 48, 2e publication, le 22 novembre","Le même texte, une semaine après.",[[503,47,585,110]])],
+ apports=[['Lu',"Les futurs mariés, leurs métiers et leurs parents."]],mots=BANS)
+V('publication-buisson-saumade-1841',"Les bans des parents de Rosalie",
+ "En décembre 1841, Avignon annonce le mariage de Claude Lacroix Buisson, ouvrier serrurier venu de Mâcon, avec Suzanne Saumade.",[60,70,500,290],
+ [('date','La date',"le dimanche dix-neuf décembre mil huit cent quarante-et-un","",[[170,70,495,92]]),
+  ('epoux','Le marié',"Claude Lacroix Buisson, ouvrier serrurier, né à Mâcon, rue Four de la Terre","",[[168,144,495,178],[84,122,165,168]]),
+  ('parent','Ses parents',"fils de feu Louis Buisson, tonnelier, et de Claudine Charcasset, à Saint-Clément-lès-Mâcon","La famille vient de Saône-et-Loire.",[[165,178,495,210]]),
+  ('epoux','La mariée',"demoiselle Suzanne Saumade, couturière, née à Orange","La sœur d’Élisabeth.",[[168,215,495,247]]),
+  ('parent','Ses parents',"fille de feu Jean Saumade, serrurier, et de défunte Jeanne Rouvier","Les mêmes parents qu’Élisabeth.",[[168,247,495,280]])],
+ apports=[['Lu',"Les futurs mariés et leurs parents."]],mots=BANS)
+
+# ---------- les mariages d'Orange
+MAR=[['Feu',"Se dit d’une personne décédée."],['Majeur',"Qui a l’âge de se marier sans la permission des parents."]]
+def M(fe,titre,resume,cadre,passages,n=1,apports=None,mots=MAR):
+    V(fe,titre,resume,cadre,passages,n=n,apports=apports or [['Lu',"Les mariés, leurs âges, leurs métiers et leurs parents."]],mots=mots)
+M('mariage-julien-vellein-marie-elisabeth-combe-orange-1865-02-22',"Le premier mariage de Julien",
+ "Julien, le fils de Pierre, jardinier, épouse Marie Élisabeth Combe en février 1865. Antoine Roch est témoin.",[60,20,950,1340],
+ [('date','La date',"L’an mil huit cent soixante-cinq, le vingt-deux février","",[[265,32,930,62]]),
+  ('epoux','Le marié',"Julien Vellein, jardinier, né à Orange le 9 janvier 1842","",[[265,165,930,228],[80,25,235,272]]),
+  ('parent','Ses parents',"fils de feu Pierre Vellein, mort en octobre 1863, et de Rose Echevin, présente","",[[265,230,930,312]]),
+  ('epoux','La mariée',"Marie Élisabeth Combe, couturière, née à Orange le 23 octobre 1845","",[[265,314,930,378]]),
+  ('parent','Ses parents',"fille de Pierre Combe, jardinier, et de Marie Joséphine Julian","",[[265,380,930,460]]),
+  ('temoin','Le cousin témoin',"Roch Vellein, mécanicien, trente-six ans","Antoine Roch, l’ancêtre de Camille.",[[265,985,930,1015]]),
+  ('parent','La signature',"Vellein","",[[300,1285,420,1320]])])
+M('mariage-julien-vellein-marie-louise-menu-orange-1876-07-05',"Le second mariage de Julien",
+ "Veuf depuis moins d’un an, Julien épouse Marie Louise Menu en juillet 1876.",[55,60,950,1400],
+ [('date','La date',"L’an mil huit cent soixante-seize et le cinq juillet","",[[280,88,930,112]]),
+  ('epoux','Le marié',"Julien Vellein, jardinier, né à Orange le 9 janvier 1842","",[[265,188,930,232],[75,262,205,362]]),
+  ('parent','Sa première femme',"veuf de Marie Élisabeth Combe, morte le 8 septembre 1875","",[[265,234,930,305]]),
+  ('parent','Ses parents',"fils de feu Pierre Vellein et de Rose Echevin","",[[265,308,930,424]]),
+  ('epoux','La mariée',"Marie Louise Menu, couturière, née à Orange le 23 mars 1853","",[[265,428,930,488],[70,494,205,550]]),
+  ('parent','Ses parents',"fille de Joseph Menu, cultivateur, et de Claire Chièze","",[[265,490,930,556]]),
+  ('temoin','Les témoins',"quatre habitants d’Orange, dont un coiffeur et un chapelier","",[[260,1030,930,1112]])])
+M('mariage-marius-velay-marie-dominique-orange-1891-05-30',"Le mariage de Marius Claude",
+ "Le frère de Jules, employé au chemin de fer, se marie à Orange en mai 1891. Julien, le cousin, est témoin.",[80,80,960,1270],
+ [('date','La date',"L’an mil huit cent quatre-vingt-onze et le trente mai","",[[300,108,940,162]]),
+  ('epoux','Le marié',"Marius Claude Velay, employé au chemin de fer, né à Orange le 10 décembre 1864","",[[290,202,940,265],[130,100,280,305]]),
+  ('parent','Ses parents',"fils de feu Antoine Roch Velay et de Rosalie Claudine Buisson, sa veuve","",[[290,268,940,352]]),
+  ('epoux','La mariée',"Marie Joséphine Henriette Dominique, née à Orange","Couturière, d’après l’arbre.",[[290,355,940,410]]),
+  ('parent','Ses parents',"fille d’Henri Dominique et d’Anne Adrienne Martin, sa mère morte","",[[290,414,940,522]]),
+  ('temoin','Le cousin témoin',"Julien Vellein, jardinier","",[[295,878,940,915]]),
+  ('parent','Les signatures',"Velay Marius, Joséphine Dominique, Henri Dominique, Rosalie Velay","La mère du marié signe de sa main.",[[300,1045,900,1180]])])
+M('mariage-pierre-vellein-rose-echevin-orange-1838-04-18',"Le mariage de Pierre et de Rose",
+ "Pierre, le frère d’Esprit, épouse Rose Echevin en avril 1838. Ils auront neuf enfants.",[130,30,980,1290],
+ [('date','La date',"le dix-huit avril mil huit cent trente-huit, à neuf heures du soir","",[[325,35,970,95]]),
+  ('epoux','Le marié',"Pierre Vellein, tisserand, né à Orange le 13 avril 1817","",[[325,168,970,250],[150,35,310,255]]),
+  ('parent','Ses parents',"fils d’Antoine Vellein, tisserand, et de feu Anne Marguerite Gazet, morte le 12 novembre 1832","",[[325,252,970,370]]),
+  ('epoux','La mariée',"Rose Echevin, ouvrière en soie, née à Orange le 3 février 1819","",[[325,372,970,452]]),
+  ('parent','Ses parents',"fille d’Antoine Raymond Echevin, agriculteur, et de Rose Lert (lecture incertaine)","",[[325,454,970,532]]),
+  ('parent','Les signatures',"Vellein","",[[370,1155,570,1250]])],
+ mots=MAR+[['Ouvrière en soie',"Elle travaille la soie, une activité importante à Orange."]])
+M('mariage-antoine-jacques-vellein-marie-coste-orange-1833-07-08-page1',"Le remariage d’Antoine Jacques",
+ "Veuf depuis huit mois, Antoine Jacques, tisserand, épouse Marie Coste, domestique, en juillet 1833.",[60,360,960,1340],
+ [('date','La date',"L’an mil huit cent trente-trois et le huit juillet","",[[265,375,930,440]]),
+  ('epoux','Le marié',"Antoine Jacques Vellein, tisserand, né à Orange le 1er juin 1780","",[[265,500,930,625],[62,465,235,700]]),
+  ('parent','Sa première femme',"veuf d’Anne Marguerite Gazet, morte à Orange le 12 novembre 1832","",[[265,626,930,682]]),
+  ('parent','Ses parents',"fils de feu Jacques Vellein et d’Esprite Berbiguier, morts en 1823 et en 1817","",[[265,684,930,760]]),
+  ('epoux','La mariée',"Marie Coste, domestique, née à Orsan (Gard) le 31 mai 1793","",[[265,815,930,922]]),
+  ('parent','Ses parents',"fille de feu André Coste et de Rose Coste, à Bagnols","",[[265,925,930,1008]]),
+  ('temoin','Le consentement',"la mère consent par un acte reçu chez Me Balmelle, notaire à Cavillargues","",[[265,1012,930,1078]])])
+M('mariage-antoine-jacques-vellein-marie-coste-orange-1833-07-08-page2',"Le remariage d’Antoine Jacques, la fin",
+ "La page qui termine l’acte : les témoins et la grande signature d’Antoine.",[260,60,960,610],
+ [('epoux','Le mariage',"Antoine Jacques Vellein et Marie Coste sont unis par le mariage","",[[270,118,940,195]]),
+  ('temoin','Les témoins',"Barthélemy Bizot, coutelier ; Jean Pinguet, tisserand ; Pierre Antoine Loursac, menuisier ; Claude Soubeyras, tisserand","Pinguet était déjà témoin à la naissance d’Antoine Roch.",[[270,210,940,410]]),
+  ('parent','Elle ne signe pas',"non l’épouse, qui a dit ne savoir signer","",[[270,412,940,458]]),
+  ('parent','La signature',"Vellein","Antoine signe en grandes lettres détachées.",[[315,478,505,530]])],
+ n=1,apports=[['Lu',"Les témoins et la signature d’Antoine."]],mots=[])
