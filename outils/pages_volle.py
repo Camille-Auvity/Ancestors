@@ -361,3 +361,20 @@ acte('cadastre-magnanoux-plan','Magnanoux en 1840 : trois groupes de maisons',"L
   ('sud','epoux','Le groupe du bas',"Les bâtiments du sud","Le plan seul ne dit pas lequel est celui des Aimé.",[(1945,1116,1972,1112,12),(1948,1140,1976,1140,14)])],
  ["{nom|Les Manianoux.}","{nord|Bâtiments du nord.} {milieu|Bâtiments du milieu.} {sud|Bâtiments du sud.}"],
  apports=[['Lu','La forme du hameau en 1840.']],date='1840',aide='Plan cadastral : la carte des parcelles de la commune, section par section.')
+
+# ---------- Paul Félix Conrozier, mari de Jeanne Volle (28/12)
+from pages import d,F
+d('paul-conrozier-1912',F+'volle/fratries/Naissance-Paul-Felix-Conrozier-1912-Dompnac-acte-11-page.jpg',"La naissance de Paul Félix, et ce que la mairie ajoute en marge",'16 octobre 1912','Dompnac (Ardèche)','conrp germainc mroussel jeannev',[0,40,824,1240],
+ "Paul Félix épouse Jeanne Volle en 1937 et meurt à la guerre en 1940. Son acte de naissance raconte les trois dates sur une seule page.",
+ [('mort','lieu','Sa mort',"Décédé le 26-5-1940, région de Maubeuge, Mort pour la France","Ajouté par la mairie pendant ou après la guerre.",[b(372,100,630,97,13),b(458,126,760,120,13),b(482,154,765,151,13)]),
+  ('date','lieu','La date',"le seize du mois d'octobre","Il est né la veille, le 15.",[b(232,276,600,274,12),b(195,297,720,292,12)]),
+  ('pere','parent','Le père',"Germain Conrozier, trente-six ans, cultivateur, à Pourcharesse","Pourcharesse est un hameau de Dompnac.",[b(215,447,490,440,13),b(168,474,700,470,13),b(168,499,780,494,13)]),
+  ('ne','epoux','La naissance',"né le quinze octobre à quatre heures du soir","",[b(200,548,730,542,13),b(166,571,760,565,13)]),
+  ('mere','parent','La mère',"Marie Roussel, trente-trois ans, ménagère","",[b(245,637,625,630,13),b(166,661,772,654,13)]),
+  ('prenom','epoux','Le prénom',"Paul Félix","",[b(215,699,385,695,16)]),
+  ('temoins','temoin','Les témoins',"Louis Reboul, cultivateur, et Jean Coudeyre, instituteur","",[b(168,741,350,737,12),b(168,806,420,800,12)]),
+  ('mariage','epoux','Son mariage',"Marié à Saint-Fortunat le 14 septembre 1937 avec Volle Jeanne Marie","Écrit de travers dans la marge, et reçu à Dompnac le 20 septembre.",[b(12,955,130,955,190)])],
+ ["{date|L’an mil neuf cent douze, le seize du mois d’octobre}, à onze heures du matin, devant Théodore Jouve, maire de Dompnac, est comparu {pere|Germain Conrozier, âgé de trente-six ans, cultivateur, demeurant à Pourcharesse}, lequel nous a présenté un enfant du sexe masculin, {ne|né le quinze octobre à quatre heures du soir}, enfant légitime de lui et de {mere|Marie Roussel, son épouse, âgée de trente-trois ans, ménagère}, auquel enfant il a déclaré donner les prénoms de {prenom|Paul Félix}. En présence de {temoins|Louis Reboul, cultivateur, et de Jean Coudeyre, instituteur}.",
+  "En marge : {mariage|Marié à Saint-Fortunat le 14 septembre 1937 avec Volle Jeanne Marie}.","En haut : {mort|Décédé le 26-5-1940, région de Maubeuge (Nord), Mort pour la France}."],
+ 'Archives départementales de l’Ardèche, Dompnac, naissances 1912, 4 E 2909 10, acte n° 11','https://archives.ardeche.fr/ark:/39673/1087991',
+ apports=[['Lu',"La date, le lieu, les parents, le mariage et la mort."],['Supposé',"Qu’il ait été séparé de son régiment : le 26 mai, le 14e zouaves combattait près de Douai, loin de Maubeuge."]])
