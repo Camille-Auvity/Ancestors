@@ -1294,12 +1294,12 @@ Jean est laboureur à Nouzerines. Sa fille Jeanne naît en 1772. Il est mort ava
 @mdoizon
 Marie est veuve de Jean Jannot, laboureur à Nouzerines. En janvier 1793, elle marie deux enfants le même matin, Pierre puis Jeanne, à une heure d'écart.
 @leonardr
-Léonard est le fils de Pierre Rapinat et de Catherine Aufort. Le 2 février 1761, à Saint-Dizier-les-Domaines, il épouse Jeanne Capton, qui est veuve. Leur fils Léonard naît en 1763 ; le père est alors métayer.
+Léonard est le fils de Pierre Rapinat et de Catherine Aufort. En janvier 1761, il passe un contrat de mariage chez un notaire de Châtelus ; il est alors laboureur. Le 2 février, à Saint-Dizier-les-Domaines, il épouse Jeanne Capton, qui est veuve. Leur fils Léonard naît en 1763 ; le père est alors métayer.
 On le retrouve laboureur au Batteix, à Châtelus-Malvaleix. Les Rapinat vivent encore dans ce hameau un siècle plus tard. Son fils se marie en 1785. Il est encore en vie en 1792.
 @caufort
 Catherine est la femme de Pierre Rapinat. On ne la connaît que par le mariage de son fils Léonard, en février 1761.
 @capton
-Jeanne a été mariée une première fois, à Jean Niaud. Veuve, elle épouse Léonard Rapinat le 2 février 1761 à Saint-Dizier-les-Domaines, et met au monde leur fils Léonard en 1763.
+Jeanne a été mariée une première fois, à Jean Niaud. Veuve, elle épouse Léonard Rapinat le 2 février 1761 à Saint-Dizier-les-Domaines, avec une dot de 300 livres en argent et en meubles, et met au monde leur fils Léonard en 1763.
 En octobre 1786, elle est la marraine de son petit-fils Pierre.
 @jemazurier0
 Jean est manœuvre au Bost, à Genouillac, dans la Creuse : il fait les travaux de force. Il est mort avant février 1782. Son fils Léonard, encore mineur, se marie alors sans père ni mère.

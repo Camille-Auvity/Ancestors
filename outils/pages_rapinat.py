@@ -1,6 +1,12 @@
 """Papiers Rapinat annotés (nuit du 28/12). Zones relevées sur des découpes affichées à 1568 px de large :
 Z(x0,y0,largeur) les remet en pixels de l'image d'origine (x0,y0 = coin de la découpe, décalage de la règle : 46,22)."""
-from pages import page,b,SI,montage,F
+import re
+from pages import page as _page,b,SI,montage,F,FE
+
+def page(id,feuille,*a,**k):
+    v=FE[feuille][8]      # page() ajoute déjà la vue à la cote : ne pas la répéter
+    if v and k.get('cote'):k['cote']=re.sub(rf',\s*vue {v}(?!\d)','',k['cote'])
+    _page(id,feuille,*a,**k)
 
 def Z(x0,y0,larg,W=1568):
     s=W/larg
@@ -577,6 +583,18 @@ page('rapinat-mariage-1761','mariage-rapinat-capton-1761',R61,"Février 1761 : L
  ["{date|Le second février mil sept cent soixante et un}, après les fiançailles et les trois publications des bans de mariage, ont contracté {leonard|Léonard Rapinat, fils de Pierre Rapinat et de Catherine Aufort}, et {jeanne|Jeanne Capton, veuve de Jean Niaud}, tous de cette paroisse. […] Ont assisté au dit mariage {parents|Pierre, autre Pierre et Léonard Rapinat, père et oncles du dit époux}, {autres|Jean Bongerand, Jean Galand et plusieurs autres, qui n’ont su signer}."],
  cote=CR+'Saint-Dizier-les-Domaines, 4E209/1, vue 120',
  apports=[['Lu','La date, les époux, les parents de Léonard et les témoins.'],['Nouveau','Catherine Aufort, femme de Pierre Rapinat, une ancêtre de plus.'],['Lecture probable','Niaud, le nom du premier mari de Jeanne.']])
+
+page('rapinat-contrat-1761','contrat-mariage-rapinat-capton-1761',montage('Contrat-Rapinat-Capton-1761-montage.jpg',[(F+'rapinat/Contrat-Mariage-Rapinat-Capton-1761-Chatelus.jpg',(0,190,2200,800))])[0],"Janvier 1761 : le contrat avant la noce",[0,0,2200,610],
+ "Deux semaines avant la noce, Léonard Rapinat et Jeanne Capton passent leur contrat chez un notaire de Châtelus. Le registre du contrôle des actes en garde le résumé.",
+ [('date','lieu','L’enregistrement',"Du vingt-huit, a été contrôlé un contrat de mariage","Le 28 janvier 1761. Le mois est écrit dans la marge.",[b(462,180,1788,178,24)]),
+  ('futurs','epoux','Les futurs époux',"de Léonard Rapinat laboureur et Jeanne Capton veuve","Le résumé ne nomme pas leurs parents.",[b(467,220,1815,210,22)]),
+  ('paroisse','lieu','La paroisse',"consenti par tous deux de la paroisse de Saint-Dizier","Saint-Dizier-les-Domaines.",[b(460,272,1309,256,22)]),
+  ('heritier','parent','L’héritage du marié',"le futur institué héritier […] jusqu’à trois cent soixante livres","Le passage est difficile à lire. La somme est une lecture incertaine.",[b(1331,258,1760,248,22),b(460,312,1771,292,20),b(460,356,1144,346,20)]),
+  ('dot','epoux','La dot de Jeanne',"la future s’est constitué la dot argent et meubles, de valeur le tout de trois cents livres","Ce qu’elle apporte dans son nouveau ménage.",[b(1155,348,1780,338,20),b(460,398,1715,382,20),b(460,432,1150,418,20)]),
+  ('notaire','temoin','Le notaire',"passé devant Aventurier, notaire à Châtelus, le dix-neuf","Le contrat date du 19 janvier. « Aventurier » est une lecture probable.",[b(460,478,1760,474,22)])],
+ ["{date|Du vingt-huit, a été contrôlé un contrat de mariage} {futurs|de Léonard Rapinat, laboureur, et Jeanne Capton, veuve}, {paroisse|consenti par tous deux de la paroisse de Saint-Dizier}, {heritier|le futur institué héritier […] jusqu’à trois cent soixante livres}, {dot|la future s’est constitué la dot argent et meubles, de valeur le tout de trois cents livres}, {notaire|passé devant Aventurier, notaire à Châtelus, le dix-neuf}."],
+ cote=CR+'contrôle des actes de Châtelus-Malvaleix, 2 C 23/39, vue 15',
+ apports=[['Lu','Les deux noms, leur paroisse, la dot de Jeanne et la date du contrat.'],['Lecture incertaine','Le nom du notaire et le passage sur l’héritage.'],['Manque','Le résumé ne nomme pas les parents de Jeanne. Le contrat complet, chez le notaire, les nommerait sans doute.']])
 
 page('rapinat-bapteme-1763','bapteme-leonard-rapinat-1763',F+'rapinat/Naissance-Leonard-Rapinat-1763-Saint-Dizier-vue140.jpg',"Juin 1763 : la naissance de Léonard",[240,1125,1220,1335],
  "Deux ans après le mariage, Jeanne Capton a un fils, Léonard. Il est baptisé le jour même, comme c’était l’usage.",
