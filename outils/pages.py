@@ -2965,6 +2965,8 @@ page('lepreux-matricule-edmond','registre-matricule-edmond-lepreux-frere-joseph'
 import pages_volle  # papiers Volle annotés (fichier à part)
 import pages_desjardins  # les enfants de Théophile (fichier à part)
 import pages_velay  # papiers Velay annotés (fichier à part)
+import pages_famille  # papiers de famille d’Auguste Velay
+import pages_famille  # papiers de famille d’Auguste Velay
 import pages_auvity  # papiers Auvity annotés (fichier à part)
 
 # ---------- Les Bourniche, de Pavant à La Chapelle-sur-Chézy (28/12/2026)
