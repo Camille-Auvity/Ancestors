@@ -3,7 +3,7 @@
 "id": "arbre",
 "f": "Poster-arbre-genealogique",
 "t": "Tout l’arbre",
-"q": "Les huit familles de Camille et les Hardy : 409 personnes sur un seul arbre.",
+"q": "Les huit familles de Camille et les Hardy : 404 personnes sur un seul arbre.",
 "mo": 1.8,
 "p": []
 },
@@ -36,7 +36,7 @@
 "f": "Poster-Claude",
 "t": "Claude et ses ancêtres",
 "q": "Le grand-père maternel : Velay, Volle et leurs familles.",
-"mo": 1.7,
+"mo": 1.8,
 "p": []
 },
 {
@@ -44,7 +44,7 @@
 "f": "Poster-Monique",
 "t": "Monique et ses ancêtres",
 "q": "La grand-mère maternelle : Lepreux, Desjardins, et les Hardy, sa famille de cœur.",
-"mo": 2.1,
+"mo": 2.3,
 "p": []
 }
 ]
