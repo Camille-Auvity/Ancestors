@@ -193,3 +193,5 @@ moderne="{date|Le 21 janvier 1882 à midi}, à Lucy-le-Bocage, {joseph|Joseph Th
 aide="L’acte tient sur trois pages, réunies ici sur une seule image. Les deux signatures « Lepreux » du haut sont celles du père et du fils ; l’acte ne dit pas laquelle est à qui.",
 mots=[["Fille de service","Domestique dans une maison ou un hôtel."],["Mineure","Moins de 21 ans pour une femme : il fallait l’accord des parents."],["Garde champêtre","Agent de la commune qui surveille les champs et les récoltes."]],
 apports=[["Prouvé","Joseph est le fils de Firmin et de Zoé ; Delphine est la fille de Louis Crouzet."],["Trouvé depuis","La mère de Delphine s’appelle Marie Kanglès. Son mariage, à Rodez en 1857, nomme aussi ses parents."]],source=SANS)
+
+for _a in LE:_a['personne']+=2      # la lignée affichée commence désormais à Antoine (construire.py)

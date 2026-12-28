@@ -2539,3 +2539,243 @@ d('jean-volle-1767',VA+'Deces-Jean-Volle-1767-Pralamotte-vue77.jpg',"La mort de 
   ('obseques','temoin','L’enterrement',"le lendemain son corps a été enterré dans le cimetière de l'église","",[b(780,821,870,820,11),b(100,868,860,843,11)])],
  ["{date|Le vingt cinquième de l'an mil sept cens soixante sept} {lieu|au mas du Pralamotte}, parroisse de Mezillac, est décédé après avoir été administré des sacrements {jean|Jean Vole agé d'environ vingt cinq ans} et {parents|fils légitime de Jaque et Marie Dumas}, habittant dudit lieu, et {obseques|le lendemain son corps a été enterré dans le cimetière de l'église} parroissialle dudit Mézillac, en présence entre autres d'Antoine […]."],
  AD7+'1764-1779, vue 77',BMS2+'77',apports=[['Lu',"L'âge, la maison et les parents."]])
+
+# ---------- Lepreux à Germigny (28/12/2026)
+def _G(k,ox=0,oy=0,h=11):
+    return lambda x0,y0,x1,y1,hh=h:b(ox+x0/k,oy+y0/k,ox+x1/k,oy+y1/k,hh)
+def _R(k,x0,y0,x1,y1,ox=0,oy=0):
+    return [ox+x0/k,oy+y0/k,ox+x1/k,oy+y1/k]
+A19=_G(2.206);B19=_G(2.206,640)
+_f=SI+'lepreux-mariage-1819-dhuisy-1.jpg'
+page('lepreux-mariage-1819','lepreux-mariage-1819-dhuisy',_f,"Dhuisy, 1819 : le mariage qu’on cherchait",[0,0,1280,907],
+ "Le 21 juin 1819, devant le maire de Dhuisy, Michel Lepreux épouse Marie Madeleine Fallet. L’acte nomme les quatre parents : c’est lui qui fait monter la lignée.",
+ [('date','lieu','La date',"L’an mil huit cent dix neuf le vingt un Juin","Le 21 juin 1819.",[A19(530,245,1400,250)]),
+  ('michel','epoux','Le marié',"Michel Eleonor Preu, majeur de vingt six ans","Né vers 1793. Le maire écrit « Preu » : le nom s’écrit de plusieurs façons.",[A19(560,445,1400,440)]),
+  ('pere','parent','Son père',"fils de pierre françois Preu Garde Moulin demeurant à Germigny","Pierre François Lepreux garde un moulin et habite Germigny. Il est présent et consent.",[A19(400,490,1400,485),A19(390,540,1400,530)]),
+  ('mere','parent','Sa mère',"de Geneviève Didet ses père et Mère","Les autres actes écrivent « Guidet ».",[A19(390,585,860,570)]),
+  ('epouse','epoux','La mariée',"Demoiselle Marie Madeleine Fallet fille Majeure","",[A19(620,625,1270,615),A19(390,675,660,668)]),
+  ('beaux','parent','Les parents de la mariée',"de Claude Fallet manouvrier demeurant à d’huisy et de Marie Madeleine Bazile Lecomte","Claude Fallet est ouvrier agricole.",[A19(660,672,1390,655),A19(390,718,1300,705),A19(390,770,620,766)]),
+  ('pub','lieu','Les bans',"la première le trente du mois de Mai […] la seconde le six Juin […] dans la Commune de Germigny que celle de d’huisy","Le mariage est annoncé deux dimanches, dans les deux villages.",[A19(390,1000,1400,985),A19(390,1052,1400,1028),A19(390,1105,1330,1085)]),
+  ('age','parent','L’âge du père',"pierre françois Preu agé de Cinquante cinq ans","Cinquante-cinq ans en 1819 : né vers 1763 ou 1764. C’est ce qui permet de chercher son baptême.",[B19(180,155,900,140)]),
+  ('claude','parent','L’âge de Claude',"Claude Fallet agé de quarante huit ans […] père de la future","Il est donc né vers 1771.",[B19(220,380,1210,375),B19(160,435,700,430)]),
+  ('signe','temoin','La signature',"Le preux","Quelqu’un signe « Le preux » à côté d’autres lettres mal formées. La mariée, elle, ne sait pas signer.",[_R(2.206,480,715,900,800,640)])],
+ ["{date|L’an mil huit cent dix neuf le vingt un Juin}, pardevant nous Claude Louis Blavot, maire et officier de l’état civil de la commune de Dhuisy […]",
+  "Sont comparus le sieur {michel|Michel Eleonor Preu, majeur de vingt six ans}, {pere|fils de pierre françois Preu, garde-moulin demeurant à Germigny}, ci présent et consentant, et {mere|de Geneviève Didet}, ses père et mère.",
+  "Et demoiselle {epouse|Marie Madeleine Fallet, fille majeure} {beaux|de Claude Fallet, manouvrier demeurant à Dhuisy, et de Marie Madeleine Bazile Lecomte}, ses père [et mère] ci présent et consentant.",
+  "Publications : {pub|la première le trente du mois de Mai, la seconde le six Juin, tant dans la commune de Germigny que celle de Dhuisy}.",
+  "Témoins : {age|1° pierre françois Preu, âgé de cinquante cinq ans}, père du futur. 2° Antoine Théodore Charpentier, parrain de la future. 3° {claude|Claude Fallet, âgé de quarante huit ans, père de la future}. 4° Pierre Rozalie Lecomte, manouvrier à La Loge, commune de Cocherel. {signe|Le preux}."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1819',cote="Dhuisy, 5 Mi 1854, acte 16",mots=[['Manouvrier',"Ouvrier agricole payé à la journée."],['Bans',"L’annonce publique du mariage avant la cérémonie."]],
+ apports=[['Lu',"Les quatre parents, leurs métiers et leurs âges."],['Recoupé',"Le recensement et l’acte de naissance de Firmin donnent les mêmes noms."]])
+
+B63=_G(2.6786,100)
+page('lepreux-bapteme-1763','lepreux-bapteme-1763-germigny',SI+'lepreux-bapteme-1763-germigny-1.jpg',"Germigny, 1763 : des jumeaux",[90,0,650,390],
+ "Le 16 juin 1763, Marie Anne Moussard accouche de deux enfants. La fille meurt le jour même. Le garçon reçoit le nom de François Pierre.",
+ [('fille','temoin','La jumelle',"est decedée & a été inhumée […] une fille","Ondoyée à la maison par la sage-femme, elle n’a pas de prénom dans l’acte.",[B63(80,140,1410,100),B63(70,185,1440,150)]),
+  ('date','lieu','La date',"L’an mil sept cent soixante & trois le seize juin est né","",[B63(90,705,1410,650)]),
+  ('nom','epoux','L’enfant',"& a été baptisé François Pierre","Très probablement le « Pierre François » qui marie son fils en 1819.",[B63(80,750,900,715)]),
+  ('pere','parent','Le père',"de Nicolas Lepreux Chartier","Il conduit les charrettes.",[B63(100,795,1410,735)]),
+  ('mere','parent','La mère',"& de Marie Anne Moussart son Epouse","",[B63(100,840,900,810)]),
+  ('parrain','temoin','Le parrain',"Pierre Jean Baptiste Villette Mannouvrier","Il signe sous l’acte.",[B63(100,890,1400,840)]),
+  ('marraine','temoin','La marraine',"Françoise Elizabeth Forée","Elle déclare ne savoir signer.",[B63(105,940,1380,880),B63(105,990,400,980)])],
+ ["L’an mil sept cent soixante et trois le seize juin {fille|est décédée et a été inhumée au cimetière de cette paroisse une fille} du légitime mariage de Nicolas Lepreux, chartier, et de Marie Anne Moussart, baptisée à la maison par la sage femme […]",
+  "{date|L’an mil sept cent soixante et trois le seize juin est né} et {nom|a été baptisé François Pierre}, fils du légitime mariage de {pere|Nicolas Lepreux, chartier} demeurant en ce lieu, et {mere|de Marie Anne Moussart, son épouse}. Le parrain a été {parrain|Pierre Jean Baptiste Villette, manouvrier}, qui a signé, et la marraine {marraine|Françoise Elizabeth Forée}, qui a déclaré ne savoir signer. Goussard, curé."],
+ lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date='1763',cote="Germigny, 5 Mi 3334",mots=[['Chartier',"Charretier."],['Inhumée',"Enterrée."]],
+ apports=[['Lu',"La date, les parents, la mort de la jumelle."],['Très probable',"Que François Pierre soit le Pierre François de 1819 : l’âge concorde, mais aucun acte ne le dit."]])
+
+K=1.1719;_p1=SI+'lepreux-mariage-1750-germigny-1.jpg';_p2=SI+'lepreux-mariage-1750-germigny-2.jpg'
+_m,_t1,_t2=montage('Lepreux-mariage-1750.jpg',[(_p1,(700,590,1260,780)),(_p2,(100,0,660,700))])
+page('lepreux-mariage-1750','lepreux-mariage-1750-germigny',_m,"Germigny, 1750 : Nicolas et Marie Anne",[0,0,560,904],
+ "Le 22 juin 1750, Nicolas Lepreux, vingt-quatre ans, épouse Marie Anne Moussard, dix-sept ans. L’acte commence au bas d’une page et se poursuit sur la suivante : les deux morceaux sont mis bout à bout.",
+ [('date','lieu','La date',"L’an mil sept cent cinquante le vingt deux Juin","",[_t1(718,654,1193,638)]),
+  ('nicolas','epoux','Le marié',"Nicolas Lepreux chartier agé d’environ vingt quatre ans neuf mois","Cela le fait naître vers septembre 1725. Son baptême, du 9 septembre 1725, a été retrouvé : les deux actes concordent.",[_t1(722,690,1218,670),_t1(720,712,830,706)]),
+  ('antoine','parent','Son père',"fils de deffunct Antoine Lepreux Laboureur","Antoine est mort avant le mariage. Un laboureur possède ses bêtes et cultive pour son compte.",[_t1(835,704,1186,690)]),
+  ('marg','parent','Sa mère',"& de Margueritte Desaunois sa femme","Elle est vivante et présente.",[_t1(720,731,1206,706)]),
+  ('coul','lieu','Les deux paroisses',"la parroisse de Coulombs pour le domicile de fait & de cette parroisse pour le domicile de droit","Il habite Coulombs, mais son domicile légal est Germigny.",[_t1(723,751,1164,726),_t2(139,41,617,30)]),
+  ('anne','epoux','La mariée',"Marie Anne Moussard agée d’environ dix sept ans trois mois","",[_t2(139,65,621,49),_t2(139,86,380,77)]),
+  ('beaux','parent','Les parents de la mariée',"fille de deffunt Joseph Moussard Mannouvrier & d’Anne Poncet sa femme","Joseph est mort, lui aussi.",[_t2(380,77,615,67),_t2(141,106,615,88)]),
+  ('disp','lieu','La dispense',"ayant obtenue dispense du troisieme ban","L’évêché de Meaux les dispense de la troisième annonce à l’église.",[_t2(155,291,623,258)]),
+  ('temoins','temoin','Les témoins',"Pierre Moussard Mannouvrier […] d’Augustin Couillard […] de François Ducler mareschal & de Pierre Bocheron","Pierre Moussard est sans doute un parent de la mariée.",[_t2(162,491,637,465),_t2(162,520,630,489),_t2(162,543,604,509),_t2(162,561,641,530)]),
+  ('signe','temoin','Qui sait signer',"ladite Desaunois & ladite Poncet avec le contractant ont déclaré ne sçavoir signer","La mariée signe « Marie Anne Moussard ». Nicolas et les deux mères ne savent pas.",[_t2(163,604,623,575),_t2(163,621,544,591),[_t2(162,606,638,681)[0],_t2(162,606,638,681)[1],_t2(162,606,638,681)[2],_t2(162,606,638,681)[3]]])],
+ ["{date|L’an mil sept cent cinquante le vingt deux juin}, après la publication des bans de mariage entre {nicolas|Nicolas Lepreux, chartier, âgé d’environ vingt quatre ans neuf mois}, {antoine|fils de défunt Antoine Lepreux, laboureur}, {marg|et de Marguerite Desaunois, sa femme}, de {coul|la paroisse de Coulombs pour le domicile de fait, et de cette paroisse pour le domicile de droit},",
+  "d’une part, et {anne|Marie Anne Moussard, âgée d’environ dix sept ans trois mois}, {beaux|fille de défunt Joseph Moussard, manouvrier, et d’Anne Poncet, sa femme}, de cette paroisse, d’autre part […] les parties {disp|ayant obtenue dispense du troisième ban} […]",
+  "En présence de {temoins|Pierre Moussard, manouvrier à Saint-Gengoulph, d’Augustin Couillard, manouvrier, de François Ducler, maréchal, et de Pierre Bocheron, maître d’école} […] {signe|ladite Desaunois et ladite Poncet, avec le contractant, ont déclaré ne savoir signer}."],
+ lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date='1750',cote="Germigny, 5 Mi 3333",mots=[['Laboureur',"Au XVIIIe siècle, un paysan aisé qui a des chevaux et une charrue."],['Domicile de droit',"La paroisse dont on dépend officiellement."],['Ban',"L’annonce du mariage à la messe, trois dimanches de suite."]],
+ apports=[['Lu',"Les quatre parents et les témoins."],['Recoupé',"L’âge de Nicolas correspond à son baptême de 1725."]])
+
+C=_G(1.1719,0,0,9)
+_n1=SI+'lepreux-bapteme-1725-germigny-1.jpg';_n2=SI+'lepreux-bapteme-1725-germigny-2.jpg'
+_m,_u1,_u2=montage('Lepreux-bapteme-1725.jpg',[(_n1,(80,610,650,800)),(_n2,(0,30,640,200))])
+def _z(t,x0,y0,x1,y1,h=11): return t(x0,y0,x1,y1,h)
+page('lepreux-bapteme-1725','lepreux-bapteme-1725-germigny',_m,"Germigny, 1725 : le baptême de Nicolas",[0,0,640,374],
+ "Le 9 septembre 1725, un dimanche, le curé Masnières baptise un garçon. Son père s’appelle Antoine, sa mère Marguerite : c’est le plus ancien acte lu de la lignée Lepreux.",
+ [('date','lieu','La date',"L’an de grace mil sept cent vingt et cinq […] neufvième de Septembre","La date est écrite en toutes lettres, avec le rang du dimanche après la Pentecôte.",[_z(_u1,192,629,597,629),_z(_u1,196,653,619,650),_z(_u1,198,683,330,681)]),
+  ('antoine','parent','Le père',"du Légitime Mariage d’Antoine Le preux","",[_z(_u1,196,715,619,704)]),
+  ('marg','parent','La mère',"et de Marguerite des Aunois","Plus tard écrite « Desaunois » ou « Desaulnois ».",[_z(_u1,198,744,560,732)]),
+  ('nicolas','epoux','L’enfant',"a été nommé Nicolas","Antoine avait déjà eu un premier Nicolas, né le 23 décembre 1723 et mort le lendemain.",[_z(_u1,198,775,420,766)]),
+  ('parrain','temoin','Les parrain et marraine',"Fiacre Le Bon […] Poncet qui ne sçait signer","La fin de l’acte est sur la page suivante. La marraine est une Poncet, le nom de la future belle-mère de Nicolas. Rien ne prouve qu’elles soient parentes.",[_z(_u2,182,77,593,65),_u2(196,93,560,196,0)[:4] if False else [_u2(196,93,560,185,0)[0],_u2(196,93,560,185,0)[1],_u2(196,93,560,185,0)[2],_u2(196,93,560,185,0)[3]]])],
+ ["{date|L’an de grâce mil sept cent vingt et cinq, seizième dimanche après la Pentecôte, neuvième de septembre}, par nous, prêtre curé, a été baptisé un enfant mâle {antoine|du légitime mariage d’Antoine Le Preux} {marg|et de Marguerite des Aunois}, et {nicolas|a été nommé Nicolas}. Ses parrains ont été […]",
+  "[…] {parrain|Poncet, qui ne sait signer, en présence de François Clément Gillet. Fiacre Le Bon}. Ch. Masnières, curé."],
+ lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date='1725',cote="Germigny, 5 Mi 3332",mots=[['Germigny-sous-Coulombs',"Le curé écrit « Germigny sous Coulombs » : la paroisse voisine de Coulombs."]],
+ apports=[['Lu',"Les parents, la date et le prénom."],['Lecture incertaine',"Les noms des parrain et marraine."]])
+
+A25=_G(2.344,640,0,10);B25=_G(2.344,640,600,10);L25=_G(1.1719,0,0,10)
+_q1=SI+'lepreux-mariage-1825-germigny-1.jpg';_q2=SI+'lepreux-mariage-1825-germigny-2.jpg'
+page('lepreux-mariage-1825','lepreux-mariage-1825-germigny',_q1,"Germigny, 1825 : le mariage de la sœur",[0,500,660,937],
+ "Marie Antoinette, la sœur de Michel, épouse Pierre Remy Leclert. L’acte donne l’âge des parents et nomme un autre frère, Thomas.",
+ [('date','lieu','La date',"L’an mil huit Vingt cinq le mercredy vingt six Janvier","",[L25(230,605,760,608)]),
+  ('mari','temoin','Le marié',"Pierre Remy le clert né à torcy le quinze thermidor an sept","Fils d’un propriétaire de Belleau.",[L25(230,855,760,855)])],
+ ["{date|L’an mil huit cent vingt cinq, le mercredi vingt six janvier} […] sont comparus pour contracter mariage {mari|Pierre Remy Leclert, né à Torcy le quinze thermidor an sept} […]"],
+ lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date='1825',cote="Germigny, 1 Mi 1220",apports=[['Lu',"La date et le marié."],['Voir',"La suite sur l’image suivante : la mariée, les parents et le frère."]])
+page('lepreux-mariage-1825-suite','lepreux-mariage-1825-germigny',_q1,"1825 : les parents et le frère",[640,0,1280,900],
+ "La même page, à droite : la mariée, Pierre François et Geneviève, et le témoin Thomas.",
+ [('mariee','epoux','La mariée',"demoiselle marie Antoinette le preux agé de vingt six ans née à Germigny s. Coulombs le vingt six messidor an six","Le 26 messidor an VI, c’est le 14 juillet 1798.",[A25(345,205,1450,215),A25(315,275,1450,290),A25(300,345,1460,340)]),
+  ('pere','parent','Le père',"fille majeure et légitime de pierre françois le preux Agé de soixante deux ans profession de manouvrier","Soixante-deux ans en 1825 : né vers 1763.",[A25(250,420,1430,420),A25(270,480,1360,485)]),
+  ('mere','parent','La mère',"et Geneviève Guidet agé de cinquante deux ans","Née vers 1773.",[A25(270,545,1450,550),A25(290,605,460,605)]),
+  ('thomas','temoin','Le frère',"de Thomas le preux agé de trente un ans profession de chartier Résidant à la commune de d’huzy frère de la future","Thomas, né vers 1794, est charretier à Dhuisy.",[B25(280,320,1430,305),B25(300,385,1430,375),B25(300,440,1430,430)])],
+ ["Et de {mariee|demoiselle Marie Antoinette Lepreux, âgée de vingt six ans, née à Germigny-sous-Coulombs le vingt six messidor an six de la République française}, {pere|fille majeure et légitime de Pierre François Lepreux, âgé de soixante deux ans, profession de manouvrier} {mere|et de Geneviève Guidet, âgée de cinquante deux ans}, ses père et mère […]",
+  "Témoins : […] {thomas|Thomas Lepreux, âgé de trente un ans, chartier, résidant à la commune de Dhuisy, frère de la future} […]"],
+ lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date='1825',cote="Germigny, 1 Mi 1220",apports=[['Lu',"Les âges et le nom du frère."]])
+
+N=lambda x0,y0,x1,y1,h=10:b(660+x0/2.5,y0/2.5,660+x1/2.5,y1/2.5,h)
+page('lepreux-naissance-1798','lepreux-naissance-1798-germigny',SI+'lepreux-naissance-1798-germigny-1.jpg',"Germigny, an VI : la naissance de Marie Antoinette",[660,0,1260,400],
+ "Sous la Révolution, les naissances sont déclarées à un agent de la commune. L’encre est très pâle, mais on lit encore les parents.",
+ [('marge','lieu','La marge',"naissance Marie Antoinette","Le nom de l’enfant, dans la marge.",[[660,135,715,200]]),
+  ('pere','parent','Le père',"le Citoyen pierre françois Lepreux Mannouvrier","Il vient déclarer lui-même sa fille.",[N(440,465,1480,430)]),
+  ('mere','parent','La mère',"Guidet son Epouse","",[N(150,665,900,645)]),
+  ('nom','epoux','L’enfant',"marie antoinette Lepreux","",[N(150,755,720,740)])],
+ ["Naissance Marie Antoinette [Lepreux]. {marge|naissance Marie Antoinette}.",
+  "[…] en mon domicile {pere|le citoyen Pierre François Lepreux, manouvrier} […] m’ont déclaré que {mere|Guidet son épouse} est accouchée […] d’une fille femelle à laquelle il a donné le prénom de {nom|Marie Antoinette Lepreux} […]"],
+ lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date='an VI (1798)',cote="Germigny, 5 Mi 3337",apports=[['Lu',"Les parents et le prénom."],['Lecture incertaine',"L’encre est pâle : la date vient de l’acte de mariage de 1825."]])
+
+D48=lambda x0,y0,x1,y1,h=10:b(x0/1.1719,y0/1.1719,x1/1.1719,y1/1.1719,h)
+page('lepreux-deces-lecomte','lepreux-deces-lecomte-1848',SI+'lepreux-deces-lecomte-1848-1.jpg',"Germigny, 1848 : une belle-mère chez Michel",[50,50,660,350],
+ "Le 12 mars 1848, Marie Madeleine Lecomte, la mère de Marie Madeleine Fallet, meurt chez son gendre. L’acte dit où elle est née et qui étaient ses parents.",
+ [('marge','lieu','La marge',"N° 16 Décès de Marie Madeleine Lecomte 12 mars 1848","",[[68,95,235,235]]),
+  ('gendre','parent','Chez Michel',"est décédée au domicile de son gendre, Michel Eléonore Le Preux","Michel a 53 ans. Il héberge la mère de sa femme.",[D48(285,145,755,145),D48(285,180,755,180)]),
+  ('nee','lieu','Sa naissance',"Marie Madeleine Lecomte, née à Dhuisy le quinze avril mil sept cent soixante douze","Elle avait 75 ans.",[D48(600,205,755,205),D48(285,232,755,232),D48(285,260,460,260)]),
+  ('parents','parent','Ses parents',"fille de Pierre Lecomte et de Marie Jeanne Girault, décédés","Une génération de plus de ce côté.",[D48(460,260,755,260),D48(285,292,590,290)]),
+  ('veuve','epoux','Veuve',"veuve de Claude Fallet","Claude est mort avant elle.",[D48(590,292,755,290)])],
+ ["{marge|N° 16. Décès de Marie Madeleine Lecomte, 12 mars 1848.}",
+  "L’an mil huit cent quarante huit, le douze mars, {gendre|est décédée au domicile de son gendre, Michel Eléonore Le Preux}, âgé de cinquante trois ans, manouvrier, domicilié en cette commune, {nee|Marie Madeleine Lecomte, née à Dhuisy le quinze avril mil sept cent soixante douze}, {parents|fille de Pierre Lecomte et de Marie Jeanne Girault, décédés}, {veuve|veuve de Claude Fallet}. Dressé le treize mars sur la déclaration du gendre."],
+ lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date='1848',cote="Germigny, 6 E 216/3, acte 16",apports=[['Lu',"La date, la naissance et les parents."]])
+
+def _cens(y,feu,x0,x1,hy0,hy1,fy0,fy1,rows,titre,resume,passages,lignes,cote,apports,id_):
+    f=SI+feu+'-1.jpg'
+    m,h_,t_=montage(f'Lepreux-recensement-{y}.jpg',[(f,(x0,hy0,x1,hy1)),(f,(x0,fy0,x1,fy1))])
+    H=(hy1-hy0)+14+(fy1-fy0)
+    P_=[(a,ty,nom,lu,note,[t_(*r,11) for r in zs]) for a,ty,nom,lu,note,zs in passages]
+    page(id_,feu,m,titre,[0,0,x1-x0,H],resume,P_,lignes,lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date=str(y),cote=cote,apports=apports)
+_cens(1841,'lepreux-recensement-1841-germigny',80,640,75,150,480,602,0,"Le recensement de 1841",
+ "Michel est manouvrier à Germigny. Cinq personnes vivent dans la maison. Les lignes sont pâles : l’image est contrastée.",
+ [('michel','epoux','Le père',"Le Preux Michel Eleonor manouvrier","",[(117,494,405,494)]),
+  ('femme','epoux','Sa femme',"Fallet marie madelaine Sa femme","Elle garde son nom de jeune fille sur la liste.",[(117,517,405,517)]),
+  ('aine','temoin','L’aîné',"Le Preux Eléonore leur 1er fils","Un garçon, malgré le prénom.",[(117,540,405,540)]),
+  ('firmin','parent','Firmin',"Le Preux firmin leur 2e fils","Il a onze ans : c’est l’ancêtre de Camille.",[(117,564,405,564)]),
+  ('victor','temoin','Le petit',"Le Preux françois victor leur 3e fils","",[(117,588,405,588)])],
+ ["{michel|162. Le Preux Michel Eleonor, manouvrier.}","{femme|163. Fallet Marie Madelaine, sa femme.}","{aine|164. Le Preux Eléonore, leur 1er fils.}","{firmin|165. Le Preux Firmin, leur 2e fils.}","{victor|166. Le Preux François Victor, leur 3e fils.}"],
+ "Germigny, recensement de 1841",[['Lu',"Les cinq membres du foyer."]],'lepreux-rec-1841')
+_cens(1846,'lepreux-recensement-1846-germigny',80,620,77,166,696,792,0,"Le recensement de 1846",
+ "La famille habite ruelle Tailler. Quatre personnes restent à la maison : les aînés sont partis.",
+ [('michel','epoux','Le père',"Le Preux Michel, chef de ménage, 53 ans","",[(177,708,535,708)]),
+  ('femme','epoux','Sa femme',"Fallet Victoire [?], sa femme, 51 ans","Le prénom est difficile à lire.",[(177,731,535,731)]),
+  ('firmin','parent','Firmin',"Le Preux Firmin, leur fils, 15 ans","",[(177,754,535,754)]),
+  ('victor','temoin','Victor',"Le Preux Victor, 2e fils, 10 ans","",[(177,776,535,776)])],
+ ["{michel|265. Le Preux Michel, manouvrier, chef de ménage, 53 ans.}","{femme|266. Fallet [prénom mal lu], sa femme, 51 ans.}","{firmin|267. Le Preux Firmin, leur fils, 15 ans.}","{victor|268. Le Preux Victor, 2e fils, 10 ans.}"],
+ "Germigny, recensement de 1846",[['Lu',"Les âges et la composition du foyer."],['Lecture incertaine',"Le prénom de la mère."]],'lepreux-rec-1846')
+_cens(1851,'lepreux-recensement-1851-germigny',80,640,68,162,205,262,0,"Le recensement de 1851 : la veuve",
+ "Michel est mort en 1849. Sa veuve vit seule avec son dernier fils, qui a seize ans.",
+ [('veuve','epoux','La veuve',"Fallet femme Lepreux Marie Madelaine, marchande de volaille [?]","La mention est difficile à lire : manouvrière ou marchande.",[(176,226,558,226)]),
+  ('fils','temoin','Le fils',"Le Preux François Victor, son fils, 16 ans","",[(176,249,558,249)])],
+ ["{veuve|Fallet, femme Lepreux, Marie Madelaine.}","{fils|Le Preux François Victor, son fils, 16 ans.}"],
+ "Germigny, recensement de 1851",[['Lu',"La veuve et son fils."],['Lecture incertaine',"Son métier."]],'lepreux-rec-1851')
+
+d('lepreux-mariage-1698',SI+'lepreux-mariage-richard-1698-1.jpg',"Germigny, 1698 : la fille du notaire",'8 avril 1698','Germigny-sous-Coulombs (Seine-et-Marne)','',[680,560,1260,830],
+ "Avant Antoine, on trouve déjà des Lepreux à Germigny. Jeanne, fille d’un notaire, se marie en 1698. On ne sait pas si elle est parente d’Antoine.",
+ [('date','lieu','La date',"Le Mardy huitième jour d’Avril 1698","",[b(640+180/2.2,519+210/2.2,640+1180/2.2,519+160/2.2,9)]),
+  ('jeanne','parent','La mariée',"Jeanne Le Preux fille de feu Vincent Le Preux vivant notaire et de Jeanne Vignette","Son père, mort, était notaire.",[b(640+195/2.2,519+455/2.2,640+1230/2.2,519+385/2.2,9),b(640+175/2.2,519+500/2.2,640+1230/2.2,519+420/2.2,9),b(640+170/2.2,519+535/2.2,640+700/2.2,519+505/2.2,9)]),
+  ('mari','temoin','Le marié',"Nicolas Richard fils de feu Antoine Richard vivant manouvrier","",[b(640+180/2.2,519+375/2.2,640+1340/2.2,519+300/2.2,9),b(640+190/2.2,519+415/2.2,640+1350/2.2,519+345/2.2,9)])],
+ ["{date|Le mardi huitième jour d’avril 1698}, après les fiançailles et la publication des bans […] ont été mariés {mari|Nicolas Richard, fils de feu Antoine Richard, vivant manouvrier}, et de défunte Jeanne Huiart, et {jeanne|Jeanne Le Preux, fille de feu Vincent Le Preux, vivant notaire, et de Jeanne Vignette}, tous de cette paroisse."],
+ 'Germigny, 5 Mi 3331, vue 134','https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139992/870:991974:18219:139992/900/1440',
+ apports=[['Lu',"Les noms des mariés et de leurs parents."],['Pas établi',"Un lien avec Antoine Lepreux."]])
+import pages_volle  # papiers Volle annotés (fichier à part)
+
+# ---------- Les Bourniche, de Pavant à La Chapelle-sur-Chézy (28/12/2026)
+BOU=SI+'naissance-francois-constant-bourniche-1793-1.jpg'
+page('bourniche-1793','naissance-francois-constant-bourniche-1793',BOU,"Pavant, 1793 : la naissance de François Constant",[340,160,1010,720],
+ "La République a deux ans et compte avec son nouveau calendrier. Le père vient déclarer son fils le jour même.",
+ [('date','lieu','La date',"Tridi le vingt trois frimaire de l'an second, treize décembre mil sept cent quatre vingt treize","L'acte donne les deux calendriers.",[b(355,192,1000,180,13),b(352,212,1000,202,12)]),
+  ('pere','parent','Le père',"Louis François Bourniche, cultivateur en cette commune","Il signe à la fin de l'acte.",[b(590,283,1002,272,13),[530,685,642,722]]),
+  ('temoins','temoin','Les deux femmes témoins',"Marie Jeanne Péricart, femme de Blaise Hubier, âgée de soixante six ans, et Thérèse Hubier, femme de Nicolas Pilard, âgée de trente deux ans","L'acte ne dit pas leur lien avec l'enfant. Ce sont très probablement sa grand-mère et sa tante maternelles.",[b(625,312,1000,305,13),b(352,338,1000,328,13),b(352,362,760,355,13)]),
+  ('mere','parent','La mère',"Catherine Constance Hubier sa femme","",[b(640,477,1000,470,13),b(362,505,600,500,13)]),
+  ('enfant','epoux',"L'enfant","les prénoms de François Constant","",[b(362,532,665,527,13)])],
+ ["{date|Cejourd'hui tridi le vingt trois frimaire de l'an second de la république française une et indivisible, et treize décembre mil sept cent quatre vingt treize (vieux style)}, à cinq heures du soir, a été apporté au lieu public servant aux séances de la commune de Pavant un enfant qui nous a été présenté par {pere|Louis François Bourniche, cultivateur en cette commune}, assisté de {temoins|Marie Jeanne Péricart femme de Blaise Hubier âgée de soixante six ans et de Thérèse Hubier femme de Nicolas Pilard âgée de trente deux ans}, tous deux vignerons en cette commune, témoins.",
+  "[…] nous a dit que cet enfant est un garçon né aujourd'hui à neuf heures du matin, qu'il en est le père et {mere|Catherine Constance Hubier sa femme} la mère, auquel enfant lesdits témoins ont imposé {enfant|les prénoms de François Constant} […]"],
+ cote='Archives départementales de l’Aisne, Pavant, registre 1780-an XI',mots=[['Tridi',"Le troisième jour de la décade républicaine."],['Frimaire',"Le mois des frimas, de la fin novembre à la fin décembre."]],
+ apports=[['Lu',"La date, les parents et les deux témoins."],['Très probable',"Que les témoins soient la grand-mère et la tante de l'enfant."]])
+
+page('bourniche-garde','registre-garde-francois-constant-bourniche',SI+'registre-garde-francois-constant-bourniche-1.jpg',"1813 : un voltigeur de la Garde impériale",[80,1600,1970,2045],
+ "En novembre 1813, l'armée de Napoléon manque d'hommes. Des conscrits de vingt ans entrent dans la Garde. Le registre donne tout le visage de celui-ci.",
+ [('nom','epoux','Le soldat',"N° 1354, Bourniche, prénoms : Louis Constance","Le registre écrit « Louis Constance » ; la date, le lieu et les parents sont ceux de François Constant.",[[112,1618,690,1668],[90,1668,560,1702]]),
+  ('parents','parent','Ses parents',"fils de Louis François et de Catherine Constance Hubier","",[[90,1702,695,1737]]),
+  ('ne','lieu','Né',"né le 13 Xbre 1793 à Pavant","Xbre veut dire décembre.",[[90,1737,500,1775]]),
+  ('corps','temoin','Son signalement',"1 m 73, visage ovale, front bas, yeux gris, nez pointu, bouche moyenne, menton rond, cheveux et sourcils châtains","Les marques particulières sont notées « P. V. », peut-être des traces de petite vérole.",[[90,1845,540,2030]]),
+  ('entree','lieu',"L'entrée dans la Garde","Entré le 18 9bre 1813, conscrit de l'an 1813 du département de l'Aisne, profession de cultivateur","9bre veut dire novembre.",[[560,1618,1005,1668],[560,1668,1005,1702],[560,1765,860,1805]]),
+  ('grade','parent','Son corps',"Voltigeur, 2e bataillon, 2e compagnie","Les voltigeurs sont des soldats d'infanterie légère, placés en avant.",[[1185,1618,1400,1662],[1415,1618,1530,1662]]),
+  ('sortie','temoin','La fin',"Passé au 28e de ligne le 6 juillet 1814","Après la première abdication de Napoléon, la Garde est réorganisée.",[[1690,1655,1940,1770]])],
+ ["{nom|N° 1354. Bourniche. Prénoms : Louis Constance}. {parents|Fils de Louis François et de Catherine Constance Hubier}, {ne|né le 13 Xbre 1793 à Pavant}, arrondissement de Charly, département de l'Aisne.",
+  "{corps|Taille d'un mètre 73 centimètres, visage ovale, front bas, yeux gris, nez pointu, bouche moyenne, menton rond, cheveux et sourcils châtains. Marques particulières : P. V.}",
+  "{entree|Entré le 18 9bre 1813, conscrit de l'an 1813 du département de l'Aisne ; profession de cultivateur}. {grade|Voltigeur, 2e bataillon, 2e compagnie}. {sortie|Passé au 28e de ligne le 6 juillet 1814.}"],
+ cote='Service historique de la Défense, GR 20 YC 93 (© Ministère des armées)',
+ apports=[['Lu',"Son signalement, son entrée dans la Garde et son passage au 28e de ligne."],['Inconnu',"Les batailles où il a été : le registre n'en note aucune."]])
+
+_m,p1,p2=montage('Bourniche-deces-1802-montage.jpg',[(SI+'deces-francois-bourniche-1802-1.jpg',(1080,825,1710,1115)),(SI+'deces-francois-bourniche-1802-2.jpg',(380,225,985,425))])
+page('bourniche-1802','deces-francois-bourniche-1802',_m,"1802 : François Bourniche, né à Dhuisy",[0,0,630,504],
+ "Un formulaire imprimé, rempli à la main. La fin de l'acte est sur la page suivante : les deux morceaux sont mis bout à bout.",
+ [('defunt','epoux','Le défunt',"François Bourniche, cultivateur, âgé de soixante dix six ans","",[p1(1110,900,1560,900,18),p1(1095,1002,1700,998,14)]),
+  ('dhuisy','lieu','Où il est né',"né à Dhuisy, département de Seine et Marne","Dhuisy est aussi le village d'une branche des Lepreux, les ancêtres de Camille. C'est une coïncidence de lieu, pas un lien de famille.",[p1(1090,1030,1665,1026,14)]),
+  ('femme','parent','Sa femme',"marié avec Catherine Leredde, survivante","",[p1(1100,1053,1690,1049,13),p1(995,1072,1110,1071,12)]),
+  ('parents','parent','Ses parents',"fils de François Bourniche et de Félicité Sénicourt ses père et mère","Ils sont nés au tout début du XVIIIe siècle, ou avant.",[p1(1110,1076,1690,1072,13),p1(1090,1100,1400,1100,12)]),
+  ('fils','temoin','Son fils le déclare',"Louis François Bourniche, cultivateur à Pavant, âgé de quarante six ans, qui a dit être fils du défunt","",[p2(385,243,975,240,12),p2(385,285,975,281,13),p2(385,265,975,261,11)]),
+  ('beaufils','temoin','Et un beau-fils',"Pierre Vincent Legros, bourgeois à Torcy, âgé de quarante trois ans","Lecture probable du nom. François avait donc aussi une fille.",[p2(385,305,975,303,12),p2(385,347,900,345,12),p2(385,325,975,323,11)])],
+ ["{defunt|Acte de décès de François Bourniche, décédé le vingt trois à sept heures du soir, profession de cultivateur, âgé de soixante dix six ans}, {dhuisy|né à Dhuisy, département de Seine et Marne}, demeurant en cette commune, {femme|marié avec Catherine Leredde, survivante}, {parents|fils de François Bourniche et de Félicité Sénicourt ses père et mère}.",
+  "Sur la déclaration à moi faite par le citoyen {fils|Louis François Bourniche, demeurant à Pavant, profession de cultivateur, âgé de quarante six ans, qui a dit être fils du défunt}, et par le citoyen {beaufils|Pierre Vincent Legros, demeurant à Torcy, profession de bourgeois, âgé de quarante trois ans, qui a dit être beau-fils du défunt}, et ont signé."],
+ cote='Archives départementales de l’Aisne, Pavant, registre 1780-an XI',mots=[['Pluviôse an X',"Février 1802."],['Citoyen',"La formule de la Révolution."]],
+ apports=[['Lu',"Le lieu de naissance, la femme, les parents et les déclarants."]])
+
+_m,n1,n2=montage('Bourniche-naissance-1822-montage.jpg',[(SI+'naissance-louis-prosper-bourniche-1822-1.jpg',(360,965,1000,1300)),(SI+'naissance-louis-prosper-bourniche-1822-1.jpg',(1190,130,1830,525))])
+page('bourniche-1822','naissance-louis-prosper-bourniche-1822',_m,"Nogent-l’Artaud, 1822 : la signature de François Constant",[0,0,640,744],
+ "Neuf ans après la Garde, on le retrouve cultivateur et marié. L'acte commence sur une page et finit sur la suivante.",
+ [('date','lieu','La date',"Du trois mai mil huit cent vingt deux","",[n1(395,988,925,984,14)]),
+  ('enfant','epoux',"L'enfant","Louis Constant Prosper Bourniche","Il sera le grand-père de Marie Zélia Bourniche, la mère d'Henri Hardy.",[n1(380,1150,990,1140,18)]),
+  ('pere','parent','Le père',"François Constant Bourniche, cultivateur","",[n1(810,1192,990,1190,15),n1(375,1230,860,1222,17)]),
+  ('mere','parent','La mère',"Louise Augustine Adélaïde Fouquet, son épouse","Leur mariage n'est pas encore trouvé.",[n1(860,1228,990,1226,16),n1(375,1272,975,1262,18)]),
+  ('signe','temoin','Sa signature',"Signature « Bourniche »","En bas à droite, avec un grand paraphe.",[n2(1565,480,1815,478,36)])],
+ ["{date|Du trois mai mil huit cent vingt deux.} Pardevant moi Pierre Robert Béchard, adjoint au maire de la commune de Nogent l'Artaud, […] a été présenté {enfant|Louis Constant Prosper Bourniche}, né aujourd'hui à sept heures du matin, fils de sieur {pere|François Constant Bourniche, cultivateur}, et de {mere|Louise Augustine Adélaïde Fouquet, son épouse}, demeurant en cette commune.",
+  "[…] {signe|Bourniche} (signature)."],
+ cote='Archives départementales de l’Aisne, Nogent-l’Artaud, naissances de 1822',
+ apports=[['Lu',"La date, les parents et la signature du père."],['Très probable',"Que ce père soit le voltigeur né à Pavant : même double prénom, âge qui concorde, communes voisines."]])
+
+page('legrand-1848','mariage-legrand-mangeot-1848',SI+'mariage-legrand-mangeot-1848-1.jpg',"1848 : une mariée de dix-sept ans",[1085,140,1720,1010],
+ "À La Chapelle-sur-Chézy, un manouvrier épouse une jeune fille venue de la Marne. Leur fille Félicie sera la mère de Marie Zélia Bourniche.",
+ [('mari','epoux','Le marié',"Vincent Joseph Legrand, manouvrier, né en cette commune le 23 janvier 1826","",[[1110,160,1695,225],[1110,230,1695,300]]),
+  ('pm','parent','Ses parents',"Pierre Antoine Legrand, manouvrier, et Rosalie Joséphine Couvry","",[[1105,305,1695,475]]),
+  ('mariee','epoux','La mariée',"Louise Rosalie Eulalie Mangeot, âgée de dix sept ans et un mois, née à Gionges le 24 mars 1831","Gionges est dans la Marne, près d'Avize.",[[1095,525,1695,700]]),
+  ('pf','parent','Ses parents',"Louis Maurice Mangeot, manouvrier, et Augustine Rosalie Richon","Le père est né dans la Meuse, à Boinville, d'après son acte de décès.",[[1095,715,1695,910]])],
+ ["Ont comparu {mari|Vincent Joseph Legrand, profession de manouvrier, âgé de vingt deux ans trois mois, né en cette commune le vingt trois janvier mil huit cent vingt six}, fils mineur de {pm|Pierre Antoine Legrand, âgé de cinquante et un ans, manouvrier, et de Rosalie Joséphine Couvry, âgée de cinquante trois ans}, ses père et mère ici présents et consentants, d'une part.",
+  "Et demoiselle {mariee|Louise Rosalie Eulalie Mangeot, sans profession, âgée de dix sept ans et un mois, née à Gionges, canton d'Avize, arrondissement d'Épernay, département de la Marne, le vingt quatre mars mil huit cent trente et un}, fille mineure de {pf|Louis Maurice Mangeot, manouvrier, et de Augustine Rosalie Richon, âgée de quarante cinq ans} […]"],
+ cote='Archives départementales de l’Aisne, La Chapelle-sur-Chézy, mariages de 1848, n° 12',
+ apports=[['Lu',"Les époux, leurs âges et leurs parents."],['Lecture incertaine',"Le nom Richon."]])
+
+_m,q1,q2=montage('Bourniche-mariage-1872-montage.jpg',[(SI+'mariage-bourniche-legrand-1872-2.jpg',(395,160,995,710)),(SI+'mariage-bourniche-legrand-1872-2.jpg',(1135,630,1705,885))])
+page('bourniche-1872','mariage-bourniche-legrand-1872',_m,"1872 : un mariage et un fils reconnu",[0,0,600,819],
+ "Deux morceaux d'une double page : les deux familles en haut, la reconnaissance de leur fils en bas.",
+ [('pere','parent','Le père du marié',"Louis Prosper Constant Bourniche, âgé de quarante neuf ans, propriétaire","Il n'est pas là : il a donné son accord devant un notaire de Chézy-sur-Marne, deux jours avant.",[q1(400,200,990,192,14),q1(400,235,990,228,14),q1(400,295,990,288,13),q1(400,325,900,320,13)]),
+  ('mere','parent','La mère du marié',"feue Marie Louise Joséphine Masson, décédée à Essômes le 8 octobre 1854","",[q1(400,360,990,352,14),q1(400,395,990,388,14)]),
+  ('mariee','epoux','La mariée',"Félicie Eulalie Legrand, âgée de vingt trois ans, née à La Chapelle-sur-Chézy","",[q1(430,497,990,488,14),q1(400,528,990,520,14),q1(400,560,900,555,14)]),
+  ('beaux','parent','Les parents de la mariée',"Vincent Joseph Legrand, aubergiste, et Louise Rosalie Eulalie Mangeot, ménagère","",[q1(400,628,990,615,14),q1(400,660,990,648,14),q1(400,690,850,682,14)]),
+  ('enfant','epoux','Leur fils',"Bourniche Edmond Ernest Émile, inscrit le douze juillet mil huit cent soixante onze","Le mariage le rend légitime. Il sera dragon, puis mobilisé de 1914 à 1918.",[q2(1150,660,1700,655,14),q2(1150,722,1690,716,14),q2(1150,748,1700,742,14),q2(1150,780,1640,774,14)])],
+ ["[…] {pere|fils majeur de Louis Prosper Constant Bourniche, âgé de quarante neuf ans, propriétaire, domicilié aussi à Essômes, consentant ainsi qu'il résulte de sa procuration passée devant M. Cavalier de Mocomble, notaire à Chézy-sur-Marne, le seize mars présent mois}, et de {mere|défunte Marie Louise Joséphine Masson, décédée à Essômes le huit octobre mil huit cent cinquante quatre} […]",
+  "Et demoiselle {mariee|Félicie Eulalie Legrand, sans profession, âgée de vingt trois ans, née à La Chapelle sur Chézy}, fille majeure de {beaux|Vincent Joseph Legrand, âgé de quarante six ans, aubergiste, et de Louise Rosalie Eulalie Mangeot, âgée de quarante ans, ménagère} […]",
+  "Lesdits contractants nous ont déclaré qu'antérieurement à leur présent mariage, il est issu d'eux un enfant du sexe masculin qui a été inscrit le douze juillet mil huit cent soixante onze sur les registres de cette commune sous les nom et prénoms de {enfant|Bourniche Edmond Ernest Émile}, […] qu'ils reconnaissent cet enfant comme leur fils."],
+ cote='Archives départementales de l’Aisne, La Chapelle-sur-Chézy, mariages de 1872, n° 3',
+ apports=[['Lu',"Les parents, la procuration et la reconnaissance d'Edmond."],['À chercher',"La procuration chez le notaire de Chézy."]])

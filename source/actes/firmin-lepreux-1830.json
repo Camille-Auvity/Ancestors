@@ -27,7 +27,7 @@
   ]
  ],
  "source": "Image du dossier de famille, sans cote ni numéro de vue notés.",
- "personne": 2,
+ "personne": 4,
  "image": "images/firmin-lepreux-1830.jpg",
  "largeur": 3000,
  "hauteur": 1913,
@@ -684,8 +684,16 @@
  ],
  "lignee": [
   [
-   "François",
-   "mort avant 1849"
+   "Antoine",
+   "mort avant 1750"
+  ],
+  [
+   "Nicolas",
+   "1725"
+  ],
+  [
+   "Pierre François",
+   "1763, très probable"
   ],
   [
    "Michel",
@@ -704,6 +712,6 @@
    "1884"
   ]
  ],
- "ligneeTitre": "La lignée, de François Lepreux à Camille",
+ "ligneeTitre": "La lignée, d’Antoine Lepreux à Camille",
  "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Camille, par son fils Maurice et sa petite-fille Monique."
 }

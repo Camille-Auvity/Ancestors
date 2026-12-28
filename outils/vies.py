@@ -395,7 +395,7 @@ Edmond mesure 1,82 m, très grand pour l'époque. Il sert trois ans dans l'artil
 @firmin
 Firmin a 6 ans au recensement de 1836, à Germigny-sous-Coulombs. Il est domestique de ferme. En décembre 1852, il épouse Zoé Lepreux, qui porte déjà son nom. L'acte ne dit pas qu'ils soient parents.
 @michell
-Michel est charretier : il conduit les chevaux et les voitures d'une ferme. Il se déplace entre Dhuisy et Germigny-sous-Coulombs, en Seine-et-Marne. En 1836, quatre de ses enfants vivent avec lui, de 16 ans à 18 mois.
+Michel est charretier : il conduit les chevaux et les voitures d'une ferme. Né vers 1793, il épouse Marie Madeleine Fallet à Dhuisy le 21 juin 1819. Il vit entre Dhuisy et Germigny-sous-Coulombs, en Seine-et-Marne, et habite ruelle Tailler en 1846. En 1848, il accueille la mère de sa femme, qui meurt chez lui. Il meurt en juillet 1849.
 @georges
 Georges est domestique de culture à Celles-sur-Aisne : il travaille dans la ferme d'un autre. Il fait deux ans de service au 54e régiment d'infanterie et y retourne le 4 août 1914.
 En septembre 1914, une balle le frappe à la mâchoire. Un mois après, il est de nouveau au front. En juin 1916, il passe au 287e régiment. Le 16 avril 1917, au premier jour du Chemin des Dames, il est cité pour sa « belle attitude au feu ». Son régiment a perdu ce jour-là 36 tués et plus de 160 blessés.
@@ -775,7 +775,7 @@ Pierre est connu par un seul acte : le mariage de sa fille Henriette, à Mézilh
 @ffratier
 Françoise est veuve quand sa fille Henriette se marie, à Mézilhac, en 1856. Elle est présente, et l'acte la dit ménagère. On ne sait rien de plus.
 @fallet
-Marie Madeleine est la mère de Firmin Lepreux, né en 1830. Elle a au moins trois autres enfants : Éléonore, Victoire et François Victor. Son mari, Michel, meurt en 1849. Elle est encore en vie en décembre 1852, au mariage de Firmin. Son propre mariage n'est pas retrouvé.
+Marie Madeleine est la fille de Claude Fallet, ouvrier agricole à Dhuisy, et de Marie Madeleine Lecomte. Elle épouse Michel Lepreux en 1819. Le mariage précise qu'elle ne signe pas. Veuve en 1849, elle vit encore à Germigny en 1851 avec son dernier fils, et elle est à Lucy-le-Bocage en décembre 1852 au mariage de Firmin.
 @protais
 Joseph Protais est maçon. Il est présent en 1852 au mariage de sa fille Zoé, qui épouse un autre Lepreux. En 1856, à environ 50 ans, il est encore cité à la naissance de son petit-fils Joseph.
 @leclert
@@ -873,9 +873,9 @@ Joseph est propriétaire. Il est encore en vie quand sa fille Marianne se marie 
 @schasson
 Suzanne est la femme de Joseph Souteyrand, propriétaire. Elle est encore en vie en février 1823, au mariage de sa fille Marianne à Marcols.
 @francoisl
-François est le plus ancien Lepreux connu de cette lignée. Son nom vient de l'acte de décès de son fils Michel, en 1849. Aucun acte sur lui n'est encore trouvé.
+Pierre François garde un moulin à Germigny-sous-Coulombs, puis travaille à la journée. En 1819, à 55 ans, il est présent au mariage de son fils Michel, et en 1825 à celui de sa fille. C'est très probablement le garçon baptisé François Pierre le 16 juin 1763, jumeau d'une fille morte le jour même. Aucun acte ne relie encore ces deux noms.
 @guidet
-Marie Geneviève est la mère de Michel Lepreux. Elle est nommée par l'acte de décès de son fils, en juillet 1849. On ne sait rien de plus.
+Geneviève, née vers 1773, est la femme de Pierre François Lepreux et la mère de Michel, de Marie Antoinette et de Thomas. Elle est encore en vie en 1825. Son mariage n'est pas trouvé.
 @pcrouzet
 Pierre est maçon à Saint-Laurent-d'Olt, dans l'Aveyron. Il y meurt en mai 1816. Son fils Louis a environ 14 ans.
 @mjvayssade
@@ -1459,6 +1459,22 @@ Première femme de François Marot, elle meurt à Charly en 1792.
 Père d’Adèle Rosalie Lavechin. Il meurt en 1815.
 @armentel
 Mère d’Adèle Rosalie Lavechin. Elle meurt en 1832.
+@nicolas
+Nicolas est baptisé à Germigny le 9 septembre 1725. Charretier, il habite Coulombs quand il épouse Marie Anne Moussard, le 22 juin 1750. Il ne sait pas signer. En 1763, sa femme met au monde des jumeaux : seul le garçon, François Pierre, survit.
+@moussard
+Marie Anne a dix-sept ans quand elle épouse Nicolas Lepreux, en 1750. Son père est déjà mort. Elle sait signer, ce que ni son mari ni sa mère ne savent faire.
+@antoinel
+Antoine est laboureur, un paysan qui a ses chevaux et cultive pour son compte. Il est le père de Nicolas, baptisé en 1725. Il est mort avant juin 1750. C'est le plus ancien Lepreux relié à la famille par un acte.
+@desaunois
+Marguerite Desaunois est la mère de Nicolas. Elle perd un premier fils nommé Nicolas à un jour, en décembre 1723. En 1750, elle est présente au mariage du second. Elle ne sait pas signer.
+@claudef
+Claude est ouvrier agricole à Dhuisy. Au mariage de sa fille, en 1819, il a 48 ans. Il est mort avant 1848.
+@lecomte
+Née à Dhuisy le 15 avril 1772, fille de Pierre Lecomte et de Marie Jeanne Girault, elle épouse Claude Fallet. Veuve, elle vit chez sa fille et son gendre Michel Lepreux à Germigny, où elle meurt le 12 mars 1848.
+@josephm
+Joseph Moussard est manouvrier, c'est-à-dire ouvrier à la journée. Il est mort quand sa fille Marie Anne se marie, en 1750.
+@annep
+Anne Poncet est la femme de Joseph Moussard. Veuve, elle assiste au mariage de sa fille en 1750. Elle ne sait pas signer.
 '''
 def vies(P):
     o={};k=None

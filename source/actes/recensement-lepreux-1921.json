@@ -26,7 +26,7 @@
   ]
  ],
  "source": "Recensement de 1921. Image du dossier de famille, sans cote ni numéro de vue notés.",
- "personne": 4,
+ "personne": 6,
  "image": "images/recensement-lepreux-1921.jpg",
  "largeur": 1424,
  "hauteur": 322,
@@ -410,8 +410,16 @@
  ],
  "lignee": [
   [
-   "François",
-   "mort avant 1849"
+   "Antoine",
+   "mort avant 1750"
+  ],
+  [
+   "Nicolas",
+   "1725"
+  ],
+  [
+   "Pierre François",
+   "1763, très probable"
   ],
   [
    "Michel",
@@ -430,6 +438,6 @@
    "1884"
   ]
  ],
- "ligneeTitre": "La lignée, de François Lepreux à Camille",
+ "ligneeTitre": "La lignée, d’Antoine Lepreux à Camille",
  "ligneeFin": "Louis Lepreux est l’arrière-arrière-grand-père de Camille, par son fils Maurice et sa petite-fille Monique."
 }
