@@ -3117,3 +3117,4 @@ page('bourniche-1875','deces-zelie-marie-emile-bourniche-1875',_m,"Octobre et no
 import pages_rapinat  # papiers Rapinat annotés (fichier à part)
 import pages_floquet  # papiers Floquet annotés (fichier à part)
 import pages_beaujard  # papiers Beaujard annotés (fichier à part)
+import pages_beaujard_free  # actes Beaujard photographiés par des particuliers, source citée
