@@ -618,7 +618,7 @@ Elle suit Louis à Saint-Laurent-d'Olt. En 1876, sept enfants vivent avec eux. E
 @askangle
 Antoine Sébastien naît à Rodez, fils d'un cordonnier. Il devient menuisier et se marie à Saint-Laurent-d'Olt en 1836. En 1857, il est revenu vivre à Rodez.
 @lcrouzet0
-Louis est menuisier, puis charpentier, fils d'un maçon. Il épouse Marguerite Aldebert le 31 décembre 1827. Il meurt chez lui, à Saint-Laurent-d'Olt, en décembre 1873, à sept heures du matin. Il est de nouveau dit menuisier, à 73 ans.
+Louis est menuisier, puis charpentier, fils d'un maçon. Il épouse Marguerite Aldebert le 31 décembre 1827. Il meurt chez lui, à Saint-Laurent-d'Olt, en décembre 1873, à sept heures du matin. L’acte le redit menuisier et lui donne 63 ans ; né en 1802, il en avait en réalité 71.
 @jbeydon
 Jean Pierre naît à Mézilhac, dans la montagne ardéchoise, le 2 janvier 1805. Ses deux parents s'appellent Beydon. Il est cultivateur, puis propriétaire, au mas de Saint-Brint : une seule maison, au milieu des prés.
 En 1846 et en 1851, il est maire. En 1847, il signe lui-même l'acte de naissance de sa fille Élisa. Il a aussi cinq fils. Veuf, il vit encore à Saint-Brint en 1866, avec deux de ses enfants et deux domestiques. Il meurt à 82 ans.

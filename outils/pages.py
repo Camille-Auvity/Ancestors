@@ -2803,6 +2803,75 @@ page('lepreux-naissance-prevost-1843','naissance-angelique-prevost-1843',SI+'nai
  ["{date|L’an mil huit cent quarante-trois, le deuxième jour du mois de février}, à huit heures du matin, […] a comparu {pere|Pierre Théodore Prévost, âgé de quarante-huit ans, manouvrier}, […] lequel nous a présenté {enfant|un enfant du sexe féminin, né le premier jour du mois de février à deux heures de relevée}, de lui déclarant et {mere|d’Anastasie Lefèvre, âgée de quarante ans, son épouse}, […] auquel enfant {enfant|il a été donné le prénom d’Angélique}."],
  lieu='Nanteuil-Vichel (Aisne)')
 
+def _d(y0,y1=None,x1=1815): return b(376,y0,x1,y0 if y1 is None else y1,28)
+page('lepreux-naissance-crouzet-1863','naissance-delphine-crouzet-1863',SI+'naissance-delphine-crouzet-1863-1.jpg',"Saint-Laurent-d’Olt, 1863 : la naissance de Delphine",[0,1160,1848,2500],
+ "L’acte numéro 10. La petite Delphine épousera Joseph Lepreux dix-neuf ans plus tard, à l’autre bout de la France.",
+ [('date','lieu','La date',"mil huit cent soixante trois et le neuf Février","",[_d(1246,1262),_d(1282,1298)]),
+  ('pere','parent','Le père',"Louis Crouzet cultivateur âgé trente deux ans","Il a quitté l’armée ; il sera plus tard garde champêtre.",[_d(1442,1446),_d(1502,1506)]),
+  ('enfant','epoux','L’enfant',"un enfant de sexe féminin […] le prénom de Delphine","Née le matin à deux heures.",[_d(1576,1580),_d(1634,1638),_d(1756,1760,1500)]),
+  ('mere','parent','La mère',"et de Marie Kanglès son épouse","",[_d(1694,1698)]),
+  ('temoins','temoin','Les témoins',"Pascal Pierre instituteur public […] Louis garde champêtre","",[_d(1814,1820),_d(1874,1880),_d(1944,1950)])],
+ ["{date|L’an mil huit cent soixante-trois et le neuf février}, à deux heures de l’après-midi, […] est comparu {pere|Louis Crouzet, cultivateur, âgé de trente-deux ans}, demeurant audit Saint-Laurent-d’Olt, lequel nous a présenté {enfant|un enfant de sexe féminin né le matin à deux heures} dans son domicile, de lui déclarant {mere|et de Marie Kanglès son épouse}, auquel il a déclaré vouloir donner {enfant|le prénom de Delphine}. Lesdites déclaration et représentation faites en présence de {temoins|Pascal Pierre, instituteur public, âgé de quarante-neuf ans, et de Grousset Louis, garde champêtre, âgé de soixante et un ans}."],
+ lieu='Saint-Laurent-d’Olt (Aveyron)')
+
+def _e(y0,y1=None,x0=315,x1=1125,h=18): return b(x0,y0,x1,y0 if y1 is None else y1,h)
+page('lepreux-deces-crouzet-1873','deces-louis-crouzet-pere-1873',SI+'deces-louis-crouzet-pere-1873-1.jpg',"Saint-Laurent-d’Olt, 1873 : la mort de Louis, le menuisier",[0,0,1211,930],
+ "L’acte numéro 123. Louis Crouzet est le grand-père de Delphine.",
+ [('date','lieu','La date',"mil huit cent soixante treize et le huit Décembre à midi","Il est mort le matin même, à sept heures.",[_e(56,64),_e(92,100)]),
+  ('temoins','temoin','Les déclarants',"Pisson Pierre notre secrétaire […] et Magne Joseph","L’acte précise qu’ils ne sont ni parents ni voisins.",[_e(194,198),_e(236,240),_e(278,282),_e(319,323)]),
+  ('lcrouzet0','epoux','Le défunt',"Crouzet Louis menuisier âgé de soixante trois ans","Né en mars 1802, il avait en réalité 71 ans. Les déclarants le connaissent mal.",[_e(466,458)]),
+  ('maldebert','epoux','Sa femme',"époux de Marguerite Aldebert","Mariés depuis quarante-six ans.",[_e(498,496),_e(534,532,315,760)]),
+  ('parents','parent','Ses parents',"fils de défunts Pierre Crouzet et de Marie Jeanne Vayssade","",[_e(534,532,760,1125),_e(572,570)])],
+ ["{date|L’an mil huit cent soixante-treize et le huit décembre à midi}, […] sont comparus {temoins|Pisson Pierre, notre secrétaire, âgé de soixante ans, et Magne Joseph, âgé de soixante-dix ans, non parents ni voisins du décédé}, […] lesquels nous ont déclaré que ce matin à sept heures est décédé dans sa maison d’habitation {lcrouzet0|Crouzet Louis, menuisier, âgé de soixante-trois ans}, originaire dudit Saint-Laurent, {maldebert|époux de Marguerite Aldebert}, et {parents|fils de défunts Pierre Crouzet et de Marie Jeanne Vayssade}."],
+ lieu='Saint-Laurent-d’Olt (Aveyron)',apports=[['Écart',"L’âge écrit, 63 ans, ne colle pas avec la naissance de 1802."]])
+
+def _f(y,x0=343,x1=955,h=16): return b(x0,int(y*1.4286),x1,int(y*1.4286),h)
+page('lepreux-deces-lhermitte-1877','deces-victor-lhermitte-1877',SI+'deces-victor-lhermitte-1877-1.jpg',"Sommelans, 1877 : la mort de Victor Bonaventure",[60,80,975,1120],
+ "L’acte numéro 4, sur la page de gauche. Ses deux fils viennent le déclarer à la mairie.",
+ [('date','lieu','La date',"le quatrième jour du mois d’Août","",[_f(236),_f(258)]),
+  ('fils','temoin','Ses deux fils',"Félix Eugène Lhermitte, âgé de trente six ans, manouvrier, et Charles Edouard Victor Lhermitte âgé de vingt six ans, domestique","Deux frères de Victor Émile.",[_f(368),_f(390),_f(412)]),
+  ('vblher','epoux','Le défunt',"Victor Bonaventure Lhermitte, âgé de soixante dix ans, manouvrier","",[_f(434),_f(456)]),
+  ('femme','epoux','Sa femme',"marié à Félicité Françoise Dugué, âgée de soixante cinq ans","",[_f(478),_f(500),_f(522)]),
+  ('parents','parent','Ses parents',"fils des défunds Aléxis Lhermitte et Pétronille Giraüld","Son acte de naissance de 1807 dit François et Marie Jeanne Girault. Soixante-dix ans après, ses fils se trompent sur les prénoms.",[_f(544),_f(566)])],
+ ["{date|L’an mil huit cent soixante-dix-sept, le quatrième jour du mois d’août}, […] ont comparu {fils|Félix Eugène Lhermitte, âgé de trente-six ans, manouvrier, et Charles Édouard Victor Lhermitte, âgé de vingt-six ans, domestique}, […] lesquels nous ont déclaré que {vblher|Victor Bonaventure Lhermitte, âgé de soixante-dix ans, manouvrier}, demeurant à Sommelans, {femme|marié à Félicité Françoise Dugué, âgée de soixante-cinq ans}, […] {parents|fils des défunts Alexis Lhermitte et Pétronille Giraüld}, est décédé en sa demeure."],
+ lieu='Sommelans (Aisne)',apports=[['Nouveau',"Deux fils : Félix Eugène (vers 1841) et Charles Édouard Victor (vers 1851)."]])
+
+def _g(y,x0=161,x1=1146,h=13): return b(x0,int(y/1.2387)+1560,x1,int(y/1.2387)+1560,h)
+page('lepreux-deces-aldebert-1887','deces-marguerite-aldebert-1887',SI+'deces-marguerite-aldebert-1887-1.jpg',"Saint-Laurent-d’Olt, 1887 : la mort de Marguerite",[0,1555,1211,1845],
+ "L’acte numéro 7, tout en bas de la page. Deux voisins viennent déclarer la mort de la veuve de Louis Crouzet.",
+ [('date','lieu','La date',"mil huit cent quatre vingt sept et le huit janvier","Elle est morte la veille.",[_g(44)]),
+  ('temoins','temoin','Les voisins',"instituteur âgé de soixante sept et Joseph Retournat chantre âgé de cinquante quatre ans","Un ancien instituteur, Sylvain Fayet, et un chantre.",[_g(100)]),
+  ('maldebert','epoux','La défunte',"Marguerite Aldebert leur voisine sans profession âgée de quatre vingt quatre ans veuve de Louis Crouzet","",[_g(130)]),
+  ('parents','parent','Ses parents',"fille de feu Jean Aldebert et Anne Marcillac","L’acte de mariage de 1827 appelle sa mère Marie Marcillac.",[_g(161)])],
+ ["{date|L’an mil huit cent quatre-vingt-sept et le huit janvier}, à sept heures du matin, […] sont comparus Sylvain Fayet, ancien {temoins|instituteur, âgé de soixante-sept ans, et Joseph Retournat, chantre, âgé de cinquante-quatre ans}, qui nous ont déclaré que {maldebert|Marguerite Aldebert, leur voisine, sans profession, âgée de quatre-vingt-quatre ans, veuve de Louis Crouzet} et {parents|fille de feu Jean Aldebert et Anne Marcillac}, est décédée dans sa maison à Saint-Laurent-d’Olt hier à six heures du matin."],
+ lieu='Saint-Laurent-d’Olt (Aveyron)')
+
+def _h(y0,y1,x0=279,x1=1146,h=15): return b(x0,int(y0/1.2387)+780,x1,int(y1/1.2387)+780,h)
+page('lepreux-deces-kangles-1894','deces-marie-kangles-1894',SI+'deces-marie-kangles-1894-1.jpg',"Saint-Laurent-d’Olt, 1894 : la mort de Marie Kanglès",[0,780,1211,1190],
+ "L’acte numéro 31. C’est la mère de Delphine Lepreux ; elle n’a pas quitté son village de l’Aveyron.",
+ [('date','lieu','La date',"mil huit cent quatre vingt quatorze et le sept mai","Elle est morte la veille au soir.",[_h(55,68)]),
+  ('temoins','temoin','Les déclarants',"Lagalie Auguste tailleur d’habits […] et Blanc Joseph propriétaire","",[_h(166,180),_h(207,224)]),
+  ('kunglas','epoux','La défunte',"Kanglès Marie, ménagère âgée cinquante six ans originaire du dit Saint Laurent","",[_h(368,386),_h(413,438,279,520)]),
+  ('parents','parent','Ses parents',"fille des défunts Kanglès Antoine et Lacas Marie","",[_h(422,440,520,1146),_h(457,463,279,420)]),
+  ('lcrouzet','epoux','Son mari',"et épouse de Crouzet Louis","Louis lui survit.",[_h(463,478,420,850)])],
+ ["{date|L’an mil huit cent quatre-vingt-quatorze et le sept mai}, à huit heures du matin, […] sont comparus {temoins|Lagalie Auguste, tailleur d’habits, âgé de quarante-trois ans, et Blanc Joseph, propriétaire, âgé de vingt-trois ans}, lesquels nous ont déclaré que hier à six heures du soir est décédée dans sa maison d’habitation {kunglas|Kanglès Marie, ménagère, âgée de cinquante-six ans, originaire dudit Saint-Laurent}, {parents|fille des défunts Kanglès Antoine et Lacas Marie} {lcrouzet|et épouse de Crouzet Louis}."],
+ lieu='Saint-Laurent-d’Olt (Aveyron)')
+
+def _k(y,x0=170,x1=1040,h=22): return b(x0,int(y*1.211),x1,int(y*1.211),h)
+page('lepreux-rec-crouzet-1881','recensement-1881-crouzet',SI+'recensement-1881-crouzet-1.jpg',"Saint-Laurent-d’Olt, 1881 : la maison du garde champêtre",[110,95,1180,800],
+ "Au hameau de Condamas, la famille de Delphine, sans elle : à dix-huit ans, elle n’est plus à la maison.",
+ [('lcrouzet','epoux','Le père',"Crouzet Louis, 50, Garde-Champêtre, Chef","",[_k(250)]),
+  ('kunglas','epoux','La mère',"Kangle Marie, 43, sa femme","",[_k(290)]),
+  ('enfants','parent','Les frères et sœurs de Delphine',"Rosalie 15, Élise 12, Phanie 2, Louis 10, Henri 7","Cinq enfants, que les fiches ne connaissaient pas. Le prénom de la petite se lit mal.",[_k(328),_k(366),_k(406),_k(446),_k(486)])],
+ ["{lcrouzet|Crouzet, Louis, 50 ans, garde champêtre, chef} ; {kunglas|Kangle, Marie, 43 ans, sa femme} ; {enfants|Rosalie, 15 ans, Élise, 12 ans, Phanie, 2 ans, leurs filles ; Louis, 10 ans, Henri, 7 ans, leurs fils}."],
+ lieu='Saint-Laurent-d’Olt (Aveyron)',date='1881',apports=[['Nouveau',"Cinq frères et sœurs de Delphine."],['Lecture incertaine',"« Phanie »."]])
+page('lepreux-rec-lucy-1906','recensement-1906-lucy',SI+'recensement-1906-lucy-1.jpg',"Lucy-le-Bocage, 1906 : Zoé seule, rue de Marigny",[40,50,1000,900],
+ "Le village de Lucy, rue de Marigny. Zoé, veuve de Firmin Lepreux, vit seule.",
+ [('rue','lieu','La rue',"Le Village, rue de Marigny","Écrit à la verticale sur toute la page.",[[90,330,150,900]]),
+  ('zoe','epoux','Zoé',"Lepreux Zoé, 1833, née à Lucy-le-Bocage, chef de ménage, néant","Elle a environ 73 ans et ne déclare plus de travail.",[b(231,721,950,721,17)])],
+ ["Le Village, rue de Marigny. 13. {zoe|Lepreux, Zoé, née en 1833 à Lucy-le-Bocage, chef de ménage, sans profession}."],
+ lieu='Lucy-le-Bocage (Aisne)',date='1906')
+
 import pages_volle  # papiers Volle annotés (fichier à part)
 import pages_desjardins  # les enfants de Théophile (fichier à part)
 import pages_velay  # papiers Velay annotés (fichier à part)

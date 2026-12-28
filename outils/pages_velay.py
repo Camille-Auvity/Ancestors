@@ -141,3 +141,53 @@ T('table-decenale-deces-antoine-velay-vellein',"La table des décès : cinq Vell
   "Vellein Antoine Jacques, 13 février 1860","Le grand-père.",
   extra=[('parent','Son fils',"Vellein Esprit Antoine, 29 juillet 1860","Mort cinq mois après son père.",[[125,297,400,317]]),
          ('parent','Les enfants',"Eugène (1855), Jean Baptiste Marie Roch (1858) et Anne Marguerite (1861)","Trois enfants morts en bas âge.",[[125,237,400,276],[125,318,400,338]])])
+T('table-decennale-deces-velay-vellein-orange-1863-1872',"La table : les décès de 1863 à 1872","Quatre lignes de la famille dans la liste des décès.",[60,240,510,360],[[93,281,414,302]],
+  "Vellein Pierre, 3 octobre 1863","Pierre, le frère d’Esprit.",
+  extra=[('parent','Des enfants',"Velay Marie Marguerite (1868), Vellein Rose Berthe (1868), Vellein Julienne Joséphine Françoise (1870)","",[[93,260,414,280],[93,303,414,347]])])
+T('table-decennale-naissances-velay-vellein-orange-1863-1872',"La table : les naissances de 1863 à 1872","Les enfants Velay et Vellein nés à Orange en dix ans.",[500,140,890,320],[[527,198,836,216]],
+  "Velay Jules Louis, 6 mai 1869","Jules, l’ancêtre de Camille. Il entrera au chemin de fer à Avignon.",
+  extra=[('parent','Ses frères et sœur',"Marius Claude (1864), Marie Marguerite (1866), Paul Auguste (1872)","Les enfants d’Antoine Roch et de Rosalie.",[[527,156,836,197],[527,217,836,238]]),
+         ('parent','Les cousins',"Vellein Rose Berthe (1867), Julienne Joséphine (1870), Marie Françoise (1871)","Les enfants de Julien, cousin d’Antoine Roch.",[[527,239,836,301]])])
+T('table-decennale-deces-vellein-orange-1873-1882',"La table : les décès de 1873 à 1882","Trois lignes Vellein, dont la sœur d’Esprit.",[60,120,460,240],[[104,153,403,175]],
+  "Vellein Jeanne Marguerite, 31 janvier 1876","La sœur d’Esprit.",
+  extra=[('parent','Les enfants',"Vellein Julienne Rose (1878) et Auguste Louis (1882)","Deux enfants de Julien.",[[104,176,403,216]])])
+T('table-decennale-naissances-vellein-orange-1873-1882',"La table : les enfants de Julien","Cinq naissances Vellein entre 1877 et 1881.",[60,370,460,500],[[87,383,397,486]],
+  "Auguste Louis (1881), Félix Antoine (1878), Julienne Rose (1877), Marius Basile (1880), Rose Eugène (1879)","Le registre écrit « Rose Eugène » : c’est un garçon, Roch Eugène, d’après sa mort quatre mois plus tard.")
+T('table-decennale-deces-velay-orange-1883-1892',"La table : la mort d’Antoine Roch","Antoine Roch dans la liste des décès de 1883 à 1892.",[480,400,940,540],[[502,463,823,486]],
+  "Velay Antoine Roch, 9 mai 1888","")
+T('table-decennale-mariages-velay-orange-1883-1892',"La table : le mariage de Marius","Le mariage de Marius dans la liste des mariages.",[480,250,940,370],[[502,288,823,325]],
+  "Velay Marius, marié à Dominique Marie, 30 mai 1891","Marius est le frère aîné de Jules.")
+T('table-decennale-naissances-velay-vellein-orange-1883-1892',"La table : Henri et Louis","Les deux dernières lignes de la page de gauche.",[50,590,420,690],[[73,637,401,655],[73,655,401,674]],
+  "Velay Henri Eugène, 1er mars 1892, et Vellein Louis Pierre Marius, 4 août 1887","La table ne nomme pas les parents.")
+SUC=[['Table des successions',"Tenue par le bureau de l’enregistrement, pour l’impôt sur les héritages."]]
+T('table-successions-orange-1861-anne-marguerite-vellein',"La table des successions : Anne Marguerite","Même une enfant de seize mois figure dans la table : la colonne dit que ses père et mère sont vivants.",[50,480,950,580],[[65,533,930,553]],
+  "41. Vellein Anne Margte, Orange, 16 mois, 19 novembre 1861, père et mère vivants","Elle ne laisse rien.",mots=SUC)
+T('table-successions-orange-1863-pierre-vellein',"La table des successions : Pierre","Pierre Vellein, le frère d’Esprit, meurt en 1863.",[50,390,950,490],[[65,429,928,450]],
+  "84. Vellein Pierre, tisserand, Orange, 46 ans, 3 octobre 1863","Il laisse un peu de mobilier à déclarer.",mots=SUC)
+T('table-successions-orange-1876-jeanne-marguerite-vellein',"La table des successions : Jeanne Marguerite","La sœur aînée d’Esprit, mariée à Jean Pierre Grely.",[80,610,960,700],[[89,653,890,674]],
+  "68. Vellein Jeanne Marguerite, Orange, 72 ans, 30 janvier 1876, épouse Grely","",mots=SUC)
+T('table-successions-orange-1878-julienne-rose-vellein',"La table des successions : Julienne Rose","Une fille de Julien, morte à seize mois.",[80,520,960,610],[[89,554,900,572]],
+  "110. Vellein Julienne Rose, sans profession, Orange, 2 septembre 1878, enfant","La colonne dit « père et mère vivants ».",mots=SUC)
+T('table-successions-orange-1879-roch-eugene-vellein',"La table des successions : Roch Eugène","Le petit garçon de Julien, mort à Violès à quatre mois.",[80,430,950,520],[[89,422,410,443],[640,418,900,440]],
+  "13. Vellein Roch Eugène, né à Orange, décédé à Violès, 4 mois, 13 septembre 1879, enfant","On l’envoie peut-être en nourrice à Violès : ce n’est pas prouvé.",mots=SUC)
+T('table-successions-orange-1880-elisabeth-saumade-veuve-velay',"La table des successions : Élisabeth","Élisabeth Saumade, veuve d’Esprit, meurt en juillet 1880. Son fils vient déclarer la succession.",[80,260,1000,370],[[89,279,410,299],[640,274,930,296]],
+  "31. Saumade Élisabeth, Orange, 13 juillet 1880, veuve Velay ; déclaration du 11 janvier 1881 par Roch Velay, son fils","La déclaration elle-même est aux Archives à Avignon, cote 19 Q 8629.",mots=SUC)
+T('table-successions-orange-1882-auguste-louis-vellein',"La table des successions : Auguste Louis","Un fils de Julien, mort dans sa première année.",[80,150,950,240],[[89,169,410,191],[640,166,900,188]],
+  "73. Vellein Auguste Louis, Orange, 10 mois, août 1882","La colonne dit « ascendants vivants ».",mots=SUC)
+T('table-successions-orange-1888-antoine-roch-velay',"La table des successions : Antoine Roch","Antoine Roch meurt en 1888. La table note ses trois enfants.",[80,400,950,490],[[89,389,500,411],[640,386,930,408]],
+  "131. Velay Antoine Roch, mai 1888 ; « les trois enfants » ; déclaration en novembre 1888","La déclaration est aux Archives à Avignon, cote 19 Q 8639.",mots=SUC)
+T('table-contrats-mariage-orange-1864-vellein-buisson',"La table des contrats : le second mariage","Le contrat d’Antoine Roch avec Rosalie Buisson. La colonne des biens est vide.",[60,240,920,290],[[66,246,540,270],[690,246,870,270]],
+  "Velay Antoine Roch, mécanicien, Orange, future Buisson, 9 janvier 1864, Me Beauchamp","Ni argent ni terres : ils se marient sans rien.",mots=[['Contrat de mariage',"Acte chez le notaire, qui dit ce que chacun apporte."]])
+T('table-decenale-naissance-jules-velay-orange',"La table : la naissance de Jules","Jules, l’ancêtre de Camille, dans la liste des naissances.",[500,140,890,260],[[527,200,836,218]],
+  "Velay Jules Louis, 6 mai 1869","",
+  extra=[('parent','Ses frères et sœur',"Marius Claude, Marie Marguerite, Paul Auguste","",[[527,160,836,199],[527,220,836,240]])])
+T('table-decenale-deces-antoine-roch-velay',"La table des décès : Antoine Roch","La mort d’Antoine Roch, en mai 1888.",[500,400,940,520],[[555,462,900,482]],
+  "Velay Antoine Roch, 9 mai 1888","Il avait 60 ans.")
+T('table-publications-velay-pourchy-1896',"La liste des mariages annoncés en 1896","Avant le mariage, la mairie annonce les futurs époux. Jules Velay et Joséphine Pourchy sont là.",[540,220,985,310],[[570,255,960,285]],
+  "47 et 48. Velay Jules Louis et Pourchy Joséphine Marie, 15 et 22 [mois]","Deux annonces, à une semaine d’intervalle.",mots=[['Publications',"Annonces du mariage, affichées à la mairie."],['id.',"La même chose."]])
+T('table-decenale-naissance-marius-jean-velay-1907-avignon',"La table : Marius Jean, né en 1907","Seule la ligne de Marius est montrée. Les autres noms sont floutés.",[60,70,500,180],[[70,134,480,158]],
+  "425. Velay Marius Jean, 23 juin 07","Un frère d’Auguste.")
+T('table-decenale-naissance-suzanne-renee-augustine-velay-1915',"La table : Suzanne, née en 1915","Seule la ligne de Suzanne est montrée. Les autres noms sont floutés.",[60,640,500,700],[[68,658,480,686]],
+  "104. Velay Suzanne Renée Augustine, 19 janvier 15","La sœur d’Auguste.")
+T('table-matricules-classe-1927-marius-jean-velay-numero-1489-v',"La liste des conscrits de 1927","La liste alphabétique des jeunes gens nés en 1907. Marius est en tête de colonne.",[60,200,310,270],[[72,229,285,253]],
+  "Velay Marius Jean, 1489, 3e","Sa fiche militaire porte le numéro 1489, dans le troisième volume.",mots=[['Classe',"L’année des vingt ans."],['Matricule',"Numéro du soldat."]])
