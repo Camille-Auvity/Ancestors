@@ -2,10 +2,14 @@
 from PIL import Image
 from pages import page,b,SI,montage
 
+class R(tuple):
+    """Un rectangle (plan, bloc), et non une ligne penchée."""
+
 def lire(fe,titre,resume,cadre,vue,passages,lignes,n=1,apports=None,aide='',mots=None,fichier=None,doc=None,qui='',h=22):
     """vue = (x0,y0,échelle) de l'agrandissement ; passages = (id,clé,étiquette,texte,note,[lignes (x0,y0,x1,y1[,h]) lues sur l'agrandissement])."""
     x0,y0,s=vue
     def z(l):
+        if isinstance(l,R): return [int(x0+l[0]/s),int(y0+l[1]/s),int(x0+l[2]/s),int(y0+l[3]/s)]     # rectangle
         a,c,d,e=l[:4];hh=l[4] if len(l)>4 else h
         return (int(x0+a/s),int(y0+c/s),int(x0+d/s),int(y0+e/s),max(8,int(hh/s)))
     page(doc or fe,fe,fichier or SI+f'{fe}-{n}.jpg',titre,cadre,resume,
@@ -191,7 +195,7 @@ def B(d,ls): return [(a,c+d,e,f+d) for a,c,e,f in ls]
 lire('mariage-furet-brody-1802',"Jean Furet épouse Marie Brody, brumaire an XI",
  "Les parents de Marie Furet se marient à Saint-Silvain-Bas-le-Roc le 4 brumaire an XI. Personne ne sait signer.",
  [285,45,1020,1150],(280,40,1.8421),
- [('date','lieu','La date',"Du quatrième jour du mois de Brumaire, l’an onze","Le 26 octobre 1802. Le mot écrit sur la page ressemble à « quatorzième » : la date du registre reste à vérifier.",[(120,85,620,80),(640,85,1000,90)]),
+ [('date','lieu','La date',"Du quatrième jour du mois de Brumaire, l’an onze","Le 26 octobre 1802.",[(120,85,620,80),(640,85,1000,90)]),
   ('jean','epoux','Le marié',"Jean Furet, âgé de trente ans, né à Saint-Silvain-Bas-le-Roc le vingt neuf mars 1772, cultivateur à La Roche","",[(385,160,1100,150),(80,200,700,185),(80,240,1250,240),(80,285,620,280),(80,310,420,310),(380,315,1330,300)]),
   ('pj','parent','Les parents du marié',"fils de Jean et de Jeanne Bouresse, ses père et mère","Les grands-parents Furet, vivants en 1802, demeurent aussi à La Roche.",[(555,345,1340,345),(555,385,1340,370),(340,415,770,410)]),
   ('marie','epoux','La mariée',"Marie Brody, fille majeure, âgée de vingt cinq ans, née à La Roussille le vingt neuf avril 1778","",[(775,430,1340,430),(95,480,480,475),(620,480,880,470),(80,520,590,515),(80,550,890,550),(80,590,520,590),(640,590,1100,585),(80,630,370,620),(540,630,900,615)]),
@@ -412,3 +416,92 @@ lire('tabledecenale-naissance-floquet-ernestine',"Table des naissances : Ernesti
   ('jean','temoin','Jean André',"Floquet Jean André, 12 mars 1902","Un frère, ou un cousin : la table ne nomme pas les parents.",Z(13,(1000,396,1198,394),(1385,396,1540,394)))],
  ["{ernestine|Floquet Angèle Ernestine : 22 septembre 1900}.","{jean|Floquet Jean André : 12 mars 1902}."],
  apports=[['Lu',"Les deux noms et les dates."],['Nouveau',"Un Jean André Floquet, né deux ans après Ernestine dans la même commune."]])
+
+# ---------- cadastre : états de section, plans et matrices
+ET=[['État de section',"La liste, dressée avec le plan, de chaque parcelle et de son propriétaire."],['Mn et cour',"Maison et cour."]]
+def cad(fe,titre,resume,cadre,passages,lignes,apports,mots=ET,n=1):
+    lire(fe,titre,resume,cadre,O,passages,lignes,n=n,apports=apports,mots=mots)
+
+cad('cadastre-faye-chapon-parcelles-1',"La Faye-Chapon : les Demaison","La liste des parcelles du hameau, avec leur propriétaire. Jean et Charles Demaison y ont des jardins et une part de maison.",
+ [390,180,1010,1130],
+ [('jardin','parent','Le jardin de Jean',"Desmaisons Jean, n° 1173, jardin","",Z(14,(407,482,999,478))),
+  ('indivis','parent','Un jardin à deux',"Jean et Charles Desmaisons, n° 1174, jardin","Chacun en a la moitié.",[R((405,512,999,590))]),
+  ('maison','epoux','La maison',"Jean et Charles Desmaisons et Jean Desnoyers, n° 1175, maison","La maison est partagée à trois.",[R((405,605,999,708))]),
+  ('geoffroy','temoin','Un autre Geoffroy',"Geoffroid Gilbert, n° 1176, maison","Parenté avec Charles non établie.",Z(14,(407,741,999,737)))],
+ ["{jardin|Desmaisons Jean, aîné, n° 1173, jardin.} {indivis|Desmaisons Jean et Desmaisons Charles, n° 1174, jardin.}","{maison|Desmaisons Jean, Desmaisons Charles et Desnoyers Jean, n° 1175, maison.} {geoffroy|Geoffroid Gilbert, n° 1176, maison.}"],
+ [['Lu',"Les noms et les numéros."],['À voir',"La même maison sur le plan du cadastre."]])
+
+cad('cadastre-faye-chapon-parcelles-2',"La Faye-Chapon : les terres de Charles Demaison","La suite de la liste. La maison de Charles Geoffroy (n° 1198) est alors à la famille Jouandin ; il l’achète en 1858.",
+ [390,180,1700,1160],
+ [('charles','parent','Le jardin de Charles',"Desmaisons Charles à La Faye-Chapon, n° 1196, jardin","",Z(15,(418,321,998,314))),
+  ('future','lieu','La future maison Geoffroy',"n° 1198, maison, grange et cour : propriétaire Jouandin Charles (lecture)","Charles Geoffroy la détient à partir de 1858.",Z(16,(418,400,998,398))),
+  ('chataig','parent','Deux châtaigneraies',"Desmaisons Charles, n° 1211, et Desmaisons Jean, n° 1212, châtaigneraies","",Z(14,(418,999,998,999),(418,1041,998,1041))),
+  ('terres','parent','Deux terres',"Desmaisons Charles, n° 1229, terre ; Desmaisons Jean, n° 1230","",Z(14,(1026,1074,1597,1072),(1026,1116,1597,1114)))],
+ ["{charles|Desmaisons Charles à la Faye Chapon, n° 1196, jardin.} {future|Jouandin Charles, n° 1198, maison, grange et cour.}","{chataig|Desmaisons Charles, n° 1211, châtaigneraie. Desmaisons Jean, n° 1212, châtaigneraie.} {terres|Desmaisons Charles, n° 1229, terre. Desmaisons Jean, n° 1230.}"],
+ [['Lu',"Les noms et les numéros."],['Lecture probable',"Le nom Jouandin."]])
+
+cad('cadastre-courtiaux-parcelles-1',"Les Courtiaux : les Berthomier","La liste des parcelles des Courtiaux. Jean Berthomier le père et Jean le fils y ont chacun une maison.",
+ [1030,180,1620,1160],
+ [('cheneviere','parent','La chènevière',"Barthomier Jean père, aîné, n° 269, chènevière","Une chènevière est un champ de chanvre.",Z(16,(1046,396,1610,396))),
+  ('fils','epoux','La maison du fils',"Barthomier Jean fils, aîné, n° 277, maison et cour","Notée démolie en 1879.",Z(18,(1046,773,1610,773))),
+  ('pere','epoux','Le père',"Barthomier Jean père, n° 281, jardin, et n° 282, maison et cour","",Z(18,(1046,1025,1610,1025),(1046,1064,1610,1064)))],
+ ["{cheneviere|Barthomier Jean père, n° 269, chènevière.}","{fils|Barthomier Jean fils, aîné, au Courtioux, n° 277, maison et cour.} {pere|Barthomier Jean père, n° 281, jardin ; n° 282, maison et cour.}"],
+ [['Lu',"Les trois numéros de la famille."]],mots=ET+[['Chènevière',"Un petit champ de chanvre près de la maison."]])
+
+cad('cadastre-courtiaux-parcelles-2',"Les Courtiaux : Clément Berthomier","La suite de la liste : Clément, frère de Jean, a sa maison au n° 388 et plusieurs terres.",
+ [390,180,1660,1160],
+ [('t354','parent','Des terres',"Barthomier Clément, aîné, n° 354, terre, et n° 356, bruyère","",Z(14,(406,388,990,386),(406,466,990,462),(406,486,700,484))),
+  ('pature','parent','Une pâture',"Barthomier Clément, aîné, n° 374, pâture","",Z(16,(1047,400,1649,400))),
+  ('maison','epoux','La maison',"Barthomier Clément, aîné, au Courtioux, n° 388, maison, grange et cour","Elle passe à son fils Sébastien, qui la vend en 1856.",Z(20,(1047,1028,1649,1024))),
+  ('jardin','parent','Le jardin',"n° 389, jardin","",Z(14,(1047,1108,1649,1106)))],
+ ["{t354|Barthomier Clément, n° 354, terre, et n° 356, bruyère.} {pature|N° 374, pâture.}","{maison|Barthomier Clément aîné, au Courtioux, n° 388, maison, grange et cour.} {jardin|N° 389, jardin.}"],
+ [['Lu',"Les numéros et la maison."]])
+
+cad('cadastre-faye-chapon-plan',"Le plan de La Faye-Chapon","Le plan du cadastre : le médaillon agrandit le hameau, maison par maison.",
+ [2400,340,2950,680],
+ [('g','epoux','La maison de Charles Geoffroy',"le bâtiment n° 1198","C’est là qu’il meurt en 1880, puis Jeanne Demaison en 1896.",[R((2708,369,2766,406))]),
+  ('d','parent','La maison des Demaison',"le bâtiment n° 1175","",[R((2638,563,2663,589))])],
+ ["{g|N° 1198 : la maison de Charles Geoffroy.}","{d|N° 1175 : la maison des Demaison.}"],
+ [['Lu',"Les numéros sur le plan."],['Aujourd’hui',"Le bâtiment n° 1198 est toujours là."]],mots=[['Médaillon',"Un hameau redessiné à plus grande échelle dans un coin du plan."]])
+
+cad('cadastre-courtiaux-plan',"Le plan des Courtiaux","Le médaillon du hameau montre les trois maisons des Berthomier.",
+ [60,1390,780,1860],
+ [('clement','epoux','La maison de Clément',"le bâtiment n° 388","",[R((295,1522,339,1568))]),
+  ('fils','epoux','La maison de Jean fils',"le n° 277","Notée démolie en 1879.",[R((600,1708,625,1731))]),
+  ('pere','epoux','La maison de Jean père',"le n° 282","",[R((694,1661,737,1706))])],
+ ["{clement|N° 388 : la maison de Clément.}","{fils|N° 277 : la maison de Jean fils.} {pere|N° 282 : la maison de Jean père.}"],
+ [['Lu',"Les trois numéros sur le plan."]],mots=[['Médaillon',"Un hameau redessiné à plus grande échelle dans un coin du plan."]])
+
+cad('cadastre-heritiers-geoffroy',"Les héritiers de Charles Geoffroy","La page du propriétaire : le nom barré est celui des héritiers de Charles Geoffroy, le grand-père. Leurs neuf parcelles sont vendues en 1846.",
+ [1000,40,1950,760],
+ [('nom','epoux','Le propriétaire barré',"Geoffroy, les héritiers de Charles, à La Faye-Chapon","Charles l’aîné est mort en 1807.",Z(18,(1160,104,1612,106))),
+  ('parcelles','lieu','Les neuf parcelles',"Bruyère, terres, pâture et pré, sections E","",[R((1081,322,1580,560))]),
+  ('total','doute','Le total',"3 hectares 43 ares 20 centiares","",Z(16,(1482,322,1545,322))),
+  ('vente','parent','La vente',"1846 : les parcelles passent à d’autres folios","",[R((1040,318,1078,560))])],
+ ["{nom|Geoffroy, les héritiers de Charles, à La Faye-Chapon.}","{parcelles|E 457, 458, 1047, 1658, 1066, 1067, 1084, 1118, 1819 : bruyère, terres, pâture, pré.} {total|Total : 3 hectares 43 ares 20 centiares.} {vente|Vendu en 1846.}"],
+ [['Lu',"Le nom, les parcelles et la surface."]],mots=[['Folio',"La page d’un propriétaire dans le registre."],['Are',"Cent mètres carrés."]])
+
+cad('cadastre-dumery-chazeix-registre',"Les terres de Jean Dumery le jeune","La page de Jean Dumery « jeune », à Chazeix : sa maison, ses prés et ses terres. Tout est vendu en 1846 et 1850.",
+ [0,0,1211,1798],
+ [('nom','epoux','Le propriétaire',"Dumery Jean jeune, à Chazeix","« Jeune » pour le distinguer de son demi-frère.",[R((139,236,290,345))]),
+  ('maison','epoux','La maison',"B 676, Chazeix, maison, et sa cour","",Z(14,(415,448,942,448),(415,482,942,482))),
+  ('terres','parent','Les terres et les prés',"Des pâtures, des prés et des terres, de Las Poulles à la Grange","",[R((309,250,942,420)),R((309,500,942,720))]),
+  ('vente','doute','La vente',"Années de la vente : 1846 et 1850","",[R((345,250,385,720))])],
+ ["{nom|Dumery Jean jeune, à Chazeix.}","{terres|B 675 à B 678 et les pâtures, prés et terres voisins.} {maison|B 676, Chazeix, maison et cour.} {vente|Vendus en 1846 et 1850.}"],
+ [['Lu',"Le nom, la maison n° 676 et les années de vente."]],mots=[['Matrice',"Le registre qui suit les terres de chaque propriétaire au fil des ventes."]])
+
+cad('cadastre-chazeix-plan',"Le plan de Chazeix (1829)","Le hameau de Chazeix, à Lavaufranche. Les deux Dumery y ont chacun leur maison.",
+ [200,200,880,600],
+ [('jeune','epoux','La maison de Jean jeune',"le bâtiment n° 676","",[R((752,297,772,318))]),
+  ('frere','parent','La maison du demi-frère',"le bâtiment n° 738","",[R((772,456,813,481))])],
+ ["{jeune|N° 676 : la maison de Jean Dumery le jeune.}","{frere|N° 738 : la maison de son demi-frère.}"],
+ [['Lu',"Les numéros sur le plan."],['Voir aussi',"La feuille entière, avec Chazeix au milieu."]],mots=[['Plan',"La première carte à la parcelle, levée sous Charles X."]])
+
+cad('cadastre-dumery-maillerie-registre',"La maillerie à drap de Jean Dumery","La page de « Demery Jean jeune, à Chazeix » à Boussac-Bourg. Il a une maillerie à drap, un moulin à fouler le tissu.",
+ [0,0,1194,1816],
+ [('nom','epoux','Le propriétaire',"Demery Jean jeune, à Chazeix","",[R((131,240,280,348))]),
+  ('pres','parent','Les trois prés',"E 349, 351, 408, 418 : pré, terre et jardin","",[R((293,240,1150,372))]),
+  ('moulin','lieu','La maillerie',"E 425, Coulauroux, maillerie à drap","Le moulin à fouler les draps.",Z(16,(293,404,1150,404),(293,444,1150,444))),
+  ('dates','doute','Acquis et vendu',"Acquis en 1835, cédé en 1837","",[R((293,240,382,455))])],
+ ["{nom|Demery Jean jeune, à Chazeix.}","{pres|E 349 à E 418 : un pré, une terre, un jardin.} {moulin|E 425, maillerie à drap.} {dates|Acquis en 1835 et cédé en 1837.}"],
+ [['Lu',"La maillerie et les deux dates."]],mots=[['Maillerie',"Un moulin qui foule les draps avec des maillets."]])

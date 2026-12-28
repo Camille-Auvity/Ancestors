@@ -10,7 +10,7 @@ def pg(cle,fe,titre,cadre,resume,passages,lignes,f,n=1,**k):
          [(a,b,c,d,e,Z(f,z)) for a,b,c,d,e,z in passages],lignes,**k)
 
 # ---------- Fiches matricules
-pg('victor-fiche','registre-matricule-victor-auvity',"La fiche militaire de Victor : la balle de 1914",[95,0,1180,1998],
+pg('av-victor-matricule','registre-matricule-victor-auvity',"La fiche militaire de Victor : la balle de 1914",[95,0,1180,1998],
  "Une fiche remplie de 1913 à 1940. Victor est blessé à l’épaule dès le troisième mois de la guerre, puis part pour l’Orient.",
  [('ne','epoux','Sa naissance',"Né le 22 septembre 1893, à Préveranges","",[[135,185,750,228]]),
   ('parents','parent','Ses parents',"fils de Louis et de Dagois Catherine, domiciliés à Saint-Dizier-les-Domaines","La fiche écrit « Dajois ».",[[135,283,750,332]]),
@@ -37,7 +37,7 @@ pg('victor-fiche','registre-matricule-victor-auvity',"La fiche militaire de Vict
  apports=[['Lu',"La blessure, l’Orient, la pension et les adresses."],['Lecture incertaine',"La commune de la première adresse de 1921."]],
  mots=[['Service auxiliaire',"Apte à servir, mais pas au combat."],['Réquisition hippique',"La saisie des chevaux pour l’armée."]])
 
-pg('jean-fiche','registre-matricule-jean-auvity-frere-victor',"La fiche militaire de Jean : quatre ans prisonnier",[100,0,1290,1900],
+pg('av-jean-matricule','registre-matricule-jean-auvity-frere-victor',"La fiche militaire de Jean : quatre ans prisonnier",[100,0,1290,1900],
  "Frère de Victor. Parti le 3 août 1914, disparu dès le 20 septembre, il rentre d’Allemagne en janvier 1919.",
  [('ne','epoux','Sa naissance',"Né le 18 juin 1886, à Préveranges ; cultivateur, à Boussac-Bourg","",[[150,290,850,375]]),
   ('parents','parent','Ses parents',"fils de Louis et de Dagois Catherine, domiciliés à Boussac-Bourg","",[[150,420,850,490]]),
@@ -60,7 +60,7 @@ pg('jean-fiche','registre-matricule-jean-auvity-frere-victor',"La fiche militair
  apports=[['Lu',"Le service, la captivité et les adresses."],['Lecture incertaine',"Le nom « Martinet » de la ferme."]],
  mots=[['Soutien de famille',"Un fils dont les parents ont besoin pour vivre : il fait un service plus court."]])
 
-pg('ferdinand-fiche','registre-matricule-ferdinand-auvity-frere-victor',"La fiche militaire de Ferdinand : réformé après un mois",[100,0,1450,1900],
+pg('av-ferdinand-matricule','registre-matricule-ferdinand-auvity-frere-victor',"La fiche militaire de Ferdinand : réformé après un mois",[100,0,1450,1900],
  "Frère de Victor. Rappelé le 3 août 1914, il est réformé dès septembre pour une bronchite chronique.",
  [('ne','epoux','Sa naissance',"Né le 16 février 1888, à Préveranges ; résidant à Boussac-Bourg, cultivateur","",[[160,290,875,395]]),
   ('parents','parent','Ses parents',"fils de Louis et de Dagois Catherine, domiciliés à Boussac-Bourg","",[[160,420,875,495]]),
@@ -80,7 +80,7 @@ pg('ferdinand-fiche','registre-matricule-ferdinand-auvity-frere-victor',"La fich
  apports=[['Lu',"Le service, la réforme et les deux adresses."],['Lecture incertaine',"Le nom du château de Givrette."]],
  mots=[['Escadron du train',"Les transports de l’armée, avec des chevaux."]])
 
-pg('paul-fiche','registre-matricule-paul-auvity-frere-victor',"La fiche militaire de Paul : prisonnier à dix-neuf ans",[85,0,1270,1650],
+pg('av-paul-matricule','registre-matricule-paul-auvity-frere-victor',"La fiche militaire de Paul : prisonnier à dix-neuf ans",[85,0,1270,1650],
  "Le plus jeune frère de Victor mobilisé en 14-18. Incorporé en mai 1917, pris en juillet 1918 dans l’Aisne.",
  [('ne','epoux','Sa naissance',"Né le 1er novembre 1898, à Préveranges ; cultivateur, à Saint-Dizier","",[[150,245,810,355]]),
   ('parents','parent','Ses parents',"fils de Louis et de Dagois Catherine, domiciliés à Saint-Dizier-les-Domaines","",[[150,360,810,425]]),
@@ -100,7 +100,7 @@ pg('paul-fiche','registre-matricule-paul-auvity-frere-victor',"La fiche militair
  1.2,date='1917-1940',lieu='Guéret (Creuse)',cote='Archives départementales de la Creuse, registre matricule, classe 1918, matricule 534',
  apports=[['Lu',"La disparition, le retour et la guerre de 1939-1940."],['Lecture incertaine',"Les dates de 1939, rayées et réécrites."]])
 
-pg('louis1857-fiche','registre-matricule-louis-auvity-1857',"1877 : Louis, tisserand, ajourné pour faiblesse",[60,120,1900,1400],
+pg('av-louis1857-matricule','registre-matricule-louis-auvity-1857',"1877 : Louis, tisserand, ajourné pour faiblesse",[60,120,1900,1400],
  "Le registre du Cher met plusieurs conscrits sur la même double page. La ligne de Louis est la troisième.",
  [('ligne','epoux','Son numéro',"N° 1503, numéro 3 au tirage, canton de Châteaumeillant","",[[100,740,345,930]]),
   ('nom','epoux','Son état civil',"Auvity, Louis, né le 17 janvier 1857 à Préveranges, résidant à Préveranges","",[[352,715,645,800]]),

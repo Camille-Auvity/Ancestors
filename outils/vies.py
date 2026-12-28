@@ -116,7 +116,7 @@ Veuve en 1951, elle meurt à Châtelus-Malvaleix le 19 mai 1966, à 92 ans. Elle
 @michelf93
 Michel est le frère aîné d'Ernestine. Il entre au 78e régiment d'infanterie en novembre 1913 et devient caporal en octobre 1915.
 Le 9 avril 1916, il est à Verdun, à la côte du Poivre. Les obus tombent dès 5 h 30, l'assaut arrive à 18 heures. Son régiment perd 211 disparus ce jour-là, et il en fait partie. Il est prisonnier.
-Les listes de la Croix-Rouge le suivent à Giessen, puis à Gardelegen, puis à Zerbst, en juin 1916. Il rentre le 20 janvier 1919 et n'est libéré de l'armée qu'en septembre. En 1923, il a deux enfants. En 1925, il habite Genouillac.
+Les listes de la Croix-Rouge le suivent à Giessen, puis à Gardelegen, puis à Zerbst, en juin 1916. Il rentre le 20 janvier 1919 et n'est libéré de l'armée qu'en septembre. Trois mois après sa démobilisation, le 2 décembre 1919, il épouse Marie Germaine Gendraux à Châtelus. En 1923, il a deux enfants. En 1925, il habite Genouillac, au village de Fromenteau. Il y meurt le 23 juin 1965, à 72 ans.
 @pierref41
 Pierre naît aux Coussières, à Saint-Marien. Quand il se marie, en 1868, il a 27 ans et dépend toujours de l'armée : l'acte cite l'autorisation du général de la 21e division, donnée le 3 juillet. Son régiment n'est pas connu.
 Il s'installe au Grand Boisse, à Préveranges. Ses quatre fils connus ont eu affaire à l'armée pendant la guerre de 1914, tous à l'arrière.
@@ -174,7 +174,7 @@ Antoine naît au Puits, à Nouzerines. Il vit à Viviers, à Tercillat, puis au 
 Il vit encore en 1901. Il habite alors La Forge, à Bussière-Saint-Georges, avec son petit-fils Jacques et son arrière-petit-fils Justin, un bébé de 7 mois. Ils sont treize dans la maison.
 @gabrielb
 Gabriel naît au lieu-dit La Bourse, à Bussière-Saint-Georges, le 12 thermidor an II. Robespierre est tombé trois jours plus tôt.
-Il se marie le 31 décembre 1814 avec Marie Bourdeau. Le même jour, sa sœur Marie épouse Clément Chatelin. Veuf, il se remarie en 1830 avec Anne Bebon.
+Il se marie le 31 décembre 1814 avec Marie Bourdeau. Le même jour, sa sœur Marie épouse Clément Chatelin. Veuf, il se remarie à Vijon en 1830 avec Anne Bebon. Le même matin, son neveu François Paquet épouse une autre Anne Bebon.
 En 1866, veuf de nouveau, il vit au Verger chez son fils Antoine. Il meurt à 83 ans. L'acte lui en donne 85.
 @etienneb
 Étienne épouse Marguerite Dussous le 13 février 1776. Son père René est présent. Son baptême n'a pas été retrouvé : les arbres en ligne disent 1754, mais son frère Gilbert naît en octobre 1756.

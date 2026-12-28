@@ -750,3 +750,114 @@ P_('mariage-saumade-senegat-1793',"La mariée, Marguerite Sénégat",
   ('epoux','La mariée',"a été marié avec Marguerite Sénégat, âgée de trente-sept ans, native de Montpellier","",[[15,46,475,108]]),
   ('temoin','Les témoins',"des habitants de Claret, dont un tisserand de cadis et un aubergiste","Le cadis est un drap de laine.",[[15,110,475,188]]),
   ('parent','Les signatures',"Sénégat, Saumade","",[[25,315,170,350]])],n=2,suf='-suite',mots=[['Cadis',"Drap de laine grossier."]])
+
+# ---------- Rasteau : les Colombet, Fauriol, Chaumard (en latin)
+RA=[['Latin',"Les curés de Rasteau écrivent en latin jusqu’au XVIIIe siècle."],['Celebratum fuit matrimonium',"« Le mariage a été célébré »."]]
+P_('mariage-colombet-bremond-1665',"Le mariage d’Esprit Colombet et Marguerite Bremond",
+ "En octobre 1665, à Rasteau, Esprit Colombet épouse Marguerite Bremond.",[30,295,500,465],
+ [('date','La date',"Anno quo supra, mense octobris","« La même année, au mois d’octobre ».",[[105,315,490,335]]),
+  ('epoux','Le marié',"Spiritum Colombet, filium naturalem et legitimum Christophori et Elizabeth [Gouarde]","Esprit, fils de Christophe Colombet et d’Élisabeth Girard.",[[135,335,490,372],[38,335,115,396]]),
+  ('epoux','La mariée',"honestam Margaretam Bremond, filiam Claudij","Marguerite, fille de Claude Bremond.",[[135,360,490,398]]),
+  ('temoin','Les témoins',"Esprit Bourgeaud et Pierre Fauriol","",[[135,415,490,450]])],mots=RA)
+P_('mariage-fauriol-mourier-1666',"Le mariage de Pierre Fauriol et Jeanne Mourier",
+ "Le 9 août 1666, Pierre, venu du village de Buisson, épouse Jeanne Mourier de Rasteau.",[30,540,500,700],
+ [('date','La date',"die nona Augusti","« Le 9 août ».",[[195,552,300,575]]),
+  ('epoux','Le marié',"Petrum Fauriau, filium Claudij et Catharinae [Aubert], loci Buissonij","Pierre, fils de Claude et de Catherine, du village de Buisson.",[[138,572,492,622],[38,562,128,615]]),
+  ('epoux','La mariée',"honestam filiam Joannam Mouriere, filiam Petri et Margaretae Mancipe","Jeanne, fille de Pierre Mourier et de Marguerite Mancip.",[[138,620,492,658]]),
+  ('temoin','Les témoins',"Henri Mancip et Barthélemy Bremond","",[[138,668,492,700]])],mots=RA)
+P_('mariage-colombet-ducret-1679',"Le second mariage d’Esprit Colombet",
+ "En février 1679, Esprit, veuf, épouse Marguerite Ducret, veuve de Valréas.",[500,495,960,670],
+ [('date','La date',"die vigesima prima februarij","« Le 21 février », de la même année 1679.",[[680,497,915,522]]),
+  ('epoux','Le marié',"Spiritum Colombet, viduum, filium Christophori et Elizabeth Giraude","Esprit, veuf, fils de Christophe et d’Élisabeth.",[[595,522,955,578],[515,515,605,575]]),
+  ('epoux','La mariée',"Margaretam Ducrette, viduam Valreacij","Marguerite, veuve, de Valréas.",[[700,548,955,575]]),
+  ('temoin','Les témoins',"Jean Bourgeaud et Antoine Bremond","Antoine Bremond est fils de Claude, comme sa première femme : sans doute le frère de celle-ci.",[[595,622,955,662]])],mots=RA+[['Viduus',"« Veuf »."]])
+P_('mariage-chaumard-fauriol-1686',"Le mariage de François Chaumard et Clémence Fauriol",
+ "Le 26 septembre 1686, François, venu de Chaudebonne dans la Drôme, épouse Clémence Fauriol.",[30,125,500,312],
+ [('date','La date',"die vigesima sexta 7bris","« Le 26 septembre ».",[[140,132,490,162]]),
+  ('epoux','Le marié',"Franciscum Chaumard, filium Martini et Margaretae [Neyron], Chaudebonnae in Delphinatu","François, fils de Martin et de Marguerite, de Chaudebonne en Dauphiné.",[[140,162,490,215],[38,160,130,226]]),
+  ('epoux','La mariée',"Clementiam Fauriol, filiam Petri et Joannae Mourier","Clémence, fille de Pierre et de Jeanne.",[[140,215,490,255]]),
+  ('temoin','Les témoins',"Charles Bremond, Antoine Isnard, Antoine Mancip","",[[140,265,490,300]])],mots=RA)
+BL=RA+[['Baptisata, baptisatus',"« Baptisée », « baptisé »."],['Patrinus, matrina',"Parrain et marraine."]]
+P_('bapteme-clemence-fauriol-1667',"Le baptême de Clémence Fauriol",
+ "Le 1er décembre 1667, Pierre Fauriol et Jeanne Mourier font baptiser leur fille Clémence.",[35,185,500,300],
+ [('date','La date',"Eodem anno et die prima Decembris","« La même année, le 1er décembre ».",[[140,193,490,213]]),
+  ('epoux','L’enfant',"Clementia Faurielle, filia naturalis nec non legitima","Clémence, fille légitime.",[[140,213,490,234],[40,205,140,268]]),
+  ('parent','Les parents',"Petri et Joannae Mouriere coniugum","De Pierre et de Jeanne Mourier, mariés.",[[140,233,490,252]]),
+  ('temoin','Le parrain',"Claudius Bremond notarius","Claude Bremond, notaire du village.",[[140,252,490,268]])],mots=BL)
+P_('bapteme-christophe-colombet-1674',"Le baptême de Christophe Colombet",
+ "En avril 1674 naît Christophe, fils d’Esprit Colombet et de Marguerite Bremond.",[35,370,500,500],
+ [('date','La date',"Anno quo supra et die prima mensis Aprilis","« La même année, le 1er avril ».",[[140,378,490,398]]),
+  ('epoux','L’enfant',"Christophorus Collombet, filius naturalis nec non legitimus","Christophe, fils légitime.",[[140,396,490,420],[40,405,135,480]]),
+  ('parent','Les parents',"Spiritus et Margaretae Bremonde coniugum","D’Esprit et de Marguerite Bremond.",[[140,418,490,440]]),
+  ('temoin','Parrain et marraine',"Anthonius Bremond, Claudij filius ; Joanna Bommenelle","Antoine Bremond, fils de Claude, et Jeanne Bommenel.",[[140,438,490,485]])],mots=BL)
+P_('bapteme-magdeleine-chaumard-1690',"Le baptême de Magdeleine Chaumard",
+ "En janvier 1690, François Chaumard et Clémence Fauriol font baptiser leur fille Magdeleine.",[505,295,985,410],
+ [('date','La date',"die duodecima Januarij","« Le 12 janvier ».",[[605,298,965,318]]),
+  ('epoux','L’enfant',"Magdalena Chaumard, filia naturalis et legitima","",[[595,318,965,348],[505,318,600,355]]),
+  ('parent','Les parents',"Francisci et Clementiae Fauriol coniugum","",[[605,348,965,366]]),
+  ('temoin','Parrain et marraine',"Antonius Girard ; Magdalena Mege","",[[605,366,965,390]])],mots=BL)
+P_('bapteme-anne-marie-colombet-1716',"Le baptême d’Anne Marie Colombet",
+ "En mars 1716 naît la première des filles Colombet que l’arbre connaît.",[505,260,990,400],
+ [('date','La date',"die decima quinta martij","« Le 15 mars ».",[[605,262,965,285]]),
+  ('epoux','L’enfant',"Anna Maria Colombet, filia naturalis et legitima","",[[605,283,965,316],[525,268,605,335]]),
+  ('parent','Les parents',"Christophori et Magdalenae Chaumart coniugum","",[[605,314,965,338]]),
+  ('temoin','Parrain et marraine',"Joseph Bremond ; Anna Aubert","",[[605,336,965,375]])],mots=BL)
+P_('bapteme-marie-magdeleine-colombet-1719',"Le baptême de Marie Magdeleine Colombet",
+ "Le 15 janvier 1719, Christophe et Magdeleine font baptiser Marie Magdeleine, qui sera la mère d’Esprite Berbiguier.",[505,30,990,230],
+ [('date','La date',"Anno Domini millesimo septingentesimo decimo nono et die decima quinta Januarij","« L’an 1719, le 15 janvier ».",[[600,35,970,95]]),
+  ('epoux','L’enfant',"Maria Magdalena Colombet, filia naturalis et legitima","",[[600,95,970,135],[515,60,610,170]]),
+  ('parent','Les parents',"Christophori et Magdalena Chaumar coniugum","",[[600,135,970,165]]),
+  ('temoin','Parrain et marraine',"Joseph Bommenel, faber ferrarius ; Gabriela Rol","Joseph Bommenel, forgeron, et Gabrielle Rol.",[[600,165,970,205]])],mots=BL+[['Faber ferrarius',"« Forgeron »."]])
+
+# ---------- Orange : les Berbiguier ; La Faurie : les Grimaud ; Vienne : les Vellay
+OR=[['Illettré',"Qui ne sait pas signer."],['Naturelle et légitime',"Née des deux époux mariés."]]
+P_('bapteme-elisabeth-berbiguier-1721',"Le baptême d’Élisabeth Berbiguier",
+ "En avril 1721, à Orange, Esprit Berbiguier et Esprite Compagre font baptiser Élisabeth, la sœur d’Antoine.",[500,95,945,310],
+ [('date','La date',"le treizième avril de l’année mille sept cent vingt-un","",[[610,100,940,160]]),
+  ('epoux','L’enfant',"a été baptisée Élisabeth Berbeguier","",[[610,158,940,188],[505,130,605,178]]),
+  ('parent','Les parents',"fille naturelle et légitime d’Esprit Berbeguier et de Esprite Compagre","",[[610,190,940,235]]),
+  ('date','La naissance',"née le jour d’hier sur les neuf heures du soir","",[[610,235,940,262]]),
+  ('temoin','Parrain et marraine',"Joseph Michel et demoiselle Élisabeth [Catrin] (lecture incertaine)","",[[610,262,940,305]])],mots=OR)
+P_('bapteme-esprite-berbiguier-1745',"Le baptême d’Esprite Berbiguier",
+ "Le 10 décembre 1745, à Orange. Esprite est très probablement la femme de Jacques Velay.",[540,205,950,325],
+ [('epoux','L’enfant',"Esprite Berbiguier, fille naturelle et légitime","",[[580,213,940,235]]),
+  ('parent','Les parents',"d’Antoine Berbiguier et de Marie Magdelaine Colombet","La mère est celle baptisée à Rasteau en 1719.",[[580,235,940,258]]),
+  ('date','La date',"née hier, a été baptisée le dixième décembre","",[[580,258,940,278]]),
+  ('temoin','Parrain et marraine',"Esprit Berbiguier et demoiselle Catherine Berbiguier, tous illettrés","",[[580,278,940,318]])],mots=OR)
+P_('mariage-grimaud-roux-1805',"Le mariage de Jean Pierre Grimaud et Marie Madeleine Roux",
+ "Le 29 janvier 1805, à la mairie de La Faurie. Ce sont les parents de Louise Grimaud.",[525,240,985,700],
+ [('date','La date',"Du neuf pluviôse an treize","Le 29 janvier 1805.",[[640,245,960,270]]),
+  ('epoux','Le marié',"Jean Pierre Grimaud, fils de Jean et de Louise Laurent, cultivateur","",[[598,270,975,298],[528,318,600,425]]),
+  ('epoux','La mariée',"Marie Madeleine Roux, fille de feu Pierre et de Marguerite Bermond","",[[598,298,975,332]]),
+  ('parent','Les parents présents',"Jean Grimaud, père du marié, et Marguerite Bermond, mère de la mariée","",[[598,457,975,490]]),
+  ('temoin','Les témoins',"Jean Pierre Girard, Jean Garnier, Jean Joseph Antoine Bernard et un autre","",[[598,500,975,548]]),
+  ('parent','Les signatures',"Jean Grimaud, Jean Garnier, Pierre Girard","La famille signe.",[[580,628,960,658]])],
+ mots=[['Pluviôse',"Mois du calendrier républicain, janvier-février."]])
+VI=[['Vellet, Velley, Vellein',"Le même nom : chaque curé l’écrit comme il l’entend."],['Ayeul',"Grand-père."]]
+P_('naissance-francoise-vellay-1739',"Le baptême de Françoise Vellay",
+ "En février 1739, à Vienne, la première fille connue de Claude et de Pernette Rossillion.",[100,220,520,330],
+ [('date','La date',"Le quatrième de février [1739], née et baptisée le 5","",[[200,222,505,236]]),
+  ('epoux','L’enfant',"Françoise Vellet, fille naturelle et légitime","",[[195,236,505,250],[100,248,190,298]]),
+  ('parent','Les parents',"de Claude Vellet, vigneron, et de Pernette Rossillion","",[[195,251,505,267]]),
+  ('temoin','Le parrain',"Louis Vellet son aïeul paternel","Le grand-père, Louis.",[[195,267,505,282]]),
+  ('temoin','La marraine',"Françoise Barbier, veuve de feu Jean Rossillion, son aïeule maternelle","La grand-mère maternelle.",[[195,283,505,314]])],mots=VI)
+P_('naissance-louise-vellay-1740',"Le baptême de Louise Vellay",
+ "En novembre 1740, à Vienne, naît la seconde fille connue.",[525,260,1000,395],
+ [('date','La date',"Le septième dudit mois, née et baptisée","Le 7 novembre 1740.",[[660,262,962,282]]),
+  ('epoux','L’enfant',"Louise Velley, fille naturelle et légitime de Claude Velley","",[[625,280,962,300],[535,292,605,350]]),
+  ('parent','Les parents',"vigneron, et de Pernette Rossillion, ses père et mère","",[[625,300,962,320]]),
+  ('temoin','Le parrain',"Jean Quillier (lecture incertaine), vigneron","",[[625,320,962,337]]),
+  ('temoin','La marraine',"Louise Rossillion, fille de feu Jean Rossillion, sa tante maternelle","",[[625,338,962,372]])],mots=VI)
+P_('naissance-claudine-vellay-1743',"Le baptême de Claudine Vellay",
+ "En février 1743, à Vienne, le curé écrit cette fois « Vellein ».",[90,495,520,625],
+ [('date','La date',"Le cinquième dudit mois, née, et le 6 baptisée","Le 6 février 1743.",[[205,498,505,516]]),
+  ('epoux','L’enfant',"Claudine Vellein, fille naturelle et légitime de Claude","",[[200,516,510,533],[100,520,192,582]]),
+  ('parent','Les parents',"Vellein, vigneron, et de Pernette Rossillion","",[[200,533,510,556]]),
+  ('temoin','Le parrain',"Philibert Vellein son oncle paternel","",[[200,556,510,582]]),
+  ('temoin','La marraine',"Anne Eymer, fille de Laurent Eymer, vigneron","",[[200,583,510,602]])],mots=VI)
+P_('mariage-philibert-vellay-rossillion-1744',"Le mariage de Philibert Vellay et Anne Rossillion",
+ "Le 14 janvier 1744, à Vienne, Philibert épouse Anne, la sœur de sa belle-sœur.",[100,150,520,350],
+ [('date','La date',"Ce mardi quatorzième de janvier [1744]","",[[200,155,515,172]]),
+  ('epoux','Le marié',"Philibert Vellay, vigneron, fils de Louis, vigneron, et de Claudine Coche","",[[200,172,515,220],[105,182,202,290]]),
+  ('epoux','La mariée',"Anne Rossillion, veuve de Jean Guillot, fille de feu Jean et de Françoise Barbier","Pernette, femme de Claude, est sa sœur.",[[200,224,515,276]]),
+  ('temoin','Les témoins',"Claude Vellay, frère de l’époux, Jean Logre, François et Laurent Eymer","",[[200,278,515,325]])],mots=VI)

@@ -471,3 +471,91 @@ page(i,i,_m,"Le lendemain : ce que les mines ont fait",[0,0,1050,904],
   "{effet|Ces fourneaux ont fait sauter nos tranchées ou les ont recouvertes, chacun sur une cinquantaine de mètres de long, enterrant sur ces étendues des sections entières que les travaux de déblaiement découvrent}."],
  cote='Service historique de la Défense, 26 N 864/13, journal du 7e régiment d’infanterie coloniale',
  apports=[['Lu','Comment les tranchées ont disparu ce soir-là.']])
+
+i='cadastre-le-theil-plan'
+page(i,i,f(i),"Le plan du Theil, où vivait Louis Guillot",[0,0,3000,1990],
+ "Le géomètre a dessiné chaque bâtiment et chaque champ, avec un numéro. Ces numéros renvoient aux registres des propriétaires.",
+ [('hameau','lieu','Le hameau du Theil','Le teil','Le nom est écrit à côté des maisons, en bas de la feuille.',[[1830,1445,1960,1665]]),
+  ('maison','doute','La maison de Louis Guillot','N° A 204','Elle est dans le petit groupe de bâtiments au nord du hameau. À cette échelle, les chiffres se lisent mal.',[[1884,1552,1924,1582]])],
+ ["{hameau|Le teil}, section A2 de la commune de Saint-Dizier. {maison|La maison de Louis Guillot porte le numéro A 204}."],
+ cote=CR+'plan du cadastre de Saint-Dizier-les-Domaines, 3 P 1926',
+ apports=[['Lu','L’emplacement du hameau.']])
+
+i='cadastre-puy-maury-plan'
+page(i,i,f(i),"Le plan de Puy-Maury, maison par maison",[0,0,3000,1980],
+ "Le hameau où vivent les Guillot, puis les Rapinat. Il est dessiné deux fois : à sa place, et agrandi à droite.",
+ [('village','lieu','Le hameau','puy maury à l’échelle d’un à 1250','',[[2560,1025,2830,1330]]),
+  ('b88','epoux','Les numéros B 88 à B 90','88, 89, 90','Trois bâtiments mitoyens, ceux de la famille.',[[2710,1093,2766,1142]]),
+  ('b106','parent','Le numéro B 106','106','Le premier bâtiment de la rangée du bas.',[[2604,1158,2630,1188]])],
+ ["{village|puy maury à l’échelle d’un à 1250}. Les bâtiments de la famille : {b88|88, 89, 90} et {b106|106}."],
+ cote=CR+'plan du cadastre de Saint-Dizier-les-Domaines, 3 P 1926',
+ apports=[['Lu','L’emplacement exact des bâtiments.']])
+
+i='cadastre-coulandon'
+page(i,i,f(i),"La maison change de compte : le registre de Jean Coulandon",[0,0,2000,1541],
+ "Le registre des propriétaires suit chaque parcelle. Une ligne barrée veut dire que le bien est passé à quelqu’un d’autre.",
+ [('nom','parent','Le titulaire','Coulaudon Jean, à Puy-maury','Le nom est barré : le compte est clos.',[[300,140,720,205]]),
+  ('maison','lieu','La maison de Puy-Maury','1850 — B 88 — Puy maury — Maison — tiré de 250','« Tiré de 250 » : la maison vient du compte n° 250, celui de Jeanne Maldant.',[[115,618,1000,655]]),
+  ('sol','doute','Le sol','1850 — 88 — Puy maury — Sol — tiré de 250','',[[115,650,1000,690]])],
+ ["{nom|M. Coulaudon Jean, à Puy-maury}. {maison|1850, B 88, Puy maury, Maison, tiré de 250}. {sol|1850, 88, Puy maury, Sol, tiré de 250}."],
+ cote=CR+'registre des propriétaires de Saint-Dizier-les-Domaines, 3 P 1669, folio 416',
+ apports=[['Lu','L’année où la maison change de propriétaire.']])
+
+i='cadastre-jean-baptiste-mazurier'
+page(i,i,f(i),"Jean-Baptiste Mazurier, propriétaire au Theil",[0,0,2000,1507],
+ "Page de droite. Jean-Baptiste a une maison et des champs au Theil. Tout part à partir de 1864.",
+ [('nom','epoux','Le titulaire','Mazurier (Jean Baptiste) au Teil','Très probablement le frère de Marie Mazurier.',[[1265,105,1745,142]]),
+  ('suite','temoin','Celui qui reprend le compte','Robert Silvain, journalier, aux Chaumes','',[[1290,140,1785,175]]),
+  ('maison','lieu','La maison et les terres','1864 à 1867 — A 214 — Le Teil — Maison et cour ; prés, terres, chènevière','',[[1085,305,1860,540]])],
+ ["{nom|M. Mazurier (Jean Baptiste) au Teil}. {suite|Robert Silvain, journalier, aux Chaumes}. {maison|A 214, Le Teil, maison et cour ; 218, pré ; 219, terre ; B 399, terre ; 795, terre ; 797, chènevière ; vendus de 1864 à 1867}."],
+ cote=CR+'registre des propriétaires de Saint-Dizier-les-Domaines, 3 P 1668, folio 259',
+ apports=[['Lu','Ses biens au Theil et leur vente.']])
+
+i='cadastre-maisons-silvestre-rapinat-1882'
+page(i,i,f(i),"Les deux maisons de Silvestre au Batteix",[0,0,2000,1459],
+ "Page de droite, case 237. Le registre des maisons compte les ouvertures, parce qu’on payait un impôt sur les portes et les fenêtres.",
+ [('nom','epoux','Le propriétaire','Rapinat, Silvain à Batteix','Silvestre est ici appelé Silvain.',[[1140,292,1650,348]]),
+  ('une','lieu','La maison de la parcelle 15','B 15 — Batteix — maison — 1 ouverture ; de 1882 à 1887','',[[1070,468,1890,515]]),
+  ('deux','doute','La seconde maison','B 15 p — idem — maison ; de 1882','',[[1070,515,1890,558]])],
+ ["{nom|M. Rapinat, Silvain à Batteix}. {une|B, 15, Batteix, maison, classe 5, revenu 1 franc, sortie en 1887}. {deux|B, 15 p, idem, maison, classe 8, revenu 1 franc}."],
+ cote=CR+'Cadastre, 3 P 1640',
+ apports=[['Lu','Une seule ouverture par maison.']])
+
+i='cadastre-le-batteix-proprietaires-1836'
+page(i,i,f(i),"1836 : qui possède Le Batteix ?",[0,0,2000,1333],
+ "La liste des parcelles et de leurs propriétaires, vingt-cinq ans avant que Silvestre achète. Aucun Rapinat ni Mégret, mais un Lauzanne.",
+ [('lauzanne','parent','Étienne Lauzanne','N° 8, 12 et 16 : Lauzanne Étienne, au Battey','C’est très probablement le père de Jeanne Lauzanne, donc le grand-père maternel de Catherine Mégret, la femme de Silvestre.',
+    [[340,582,890,630],[340,772,890,820],[340,1005,890,1050]]),
+  ('jean','temoin','Jean Lauzanne aîné','N° 19 et 20 : Lauzanne Jean aîné, au Battey — maison et jardin','Un autre Lauzanne, sans doute un parent. Le lien n’est pas établi.',[[1040,368,1495,450]]),
+  ('quinze','lieu','La future maison','N° 15 : Denis Gilbert, à Saint-Dizier — grange et écurie, 36 mètres carrés','C’est sur cette parcelle 15 que Silvestre aura sa maison.',[[340,955,890,1005]])],
+ ["{lauzanne|8 : Lauzanne Étienne au Battey, pâture. 12 : Lauzanne Étienne au Battey, jardin. 16 : Lauzanne Étienne au Battey, grange-écurie et cour}.",
+  "{jean|19 : Lauzanne Jean aîné au Battey, maison. 20 : le même, derrière la maison, jardin}.",
+  "{quinze|15 : Denis Gilbert à Saint-Dizier, grange-écurie, 36 centiares}."],
+ cote=CR+'Cadastre, 3 P 1643',
+ apports=[['Nouveau','Étienne Lauzanne possède trois parcelles au Batteix : la famille de Catherine y était déjà.']])
+
+i='mariage-megret-lauzanne-1825'
+_m,q1,q2=montage('Rapinat-mariage-megret-1825-montage.jpg',[(f(i,1),(1000,590,2000,1010)),(f(i,2),(250,170,1100,400))])
+page(i,i,_m,"1825 : la mère de Silvain est une Rapinat",[0,0,1000,664],
+ "Silvain Mégret, veuf, épouse Jeanne Lauzanne, qui vit au Batteix chez ses parents. Catherine, leur fille, épousera Silvestre Rapinat.",
+ [('silvain','epoux','Le marié','Silvain Megret, né le vingt-quatre septembre 1782 à Châtelus, cultivateur','',[[140,145,900,212]]),
+  ('parents','parent','Ses parents','fils de Jean, décédé le dix décembre 1812, et de Marie Rapinat, décédée le vingt-trois mars 1816','Silvain est donc un Rapinat par sa mère. Veuf de Marie Assimon depuis 1823.',[[140,212,900,310]]),
+  ('jeanne','epoux','La mariée','Jeanne Lauzanne, née le seize novembre 1790 à Châtelus','',[[140,295,900,340]]),
+  ('famille','parent','Au Batteix','fille d’Étienne Lauzanne et de Marguerite Nigron, demeurant au Batai','« Batai » est le Batteix. Le nom de sa mère se lit mal.',[[140,335,900,415]]),
+  ('temoins','temoin','Les témoins','Rapinat Antoine, 27 ans, cultivateur ; Jean Faroche, 48 ans, maçon, parents de l’époux ; Étienne Lauzanne, 63 ans, père de l’épouse','Un Antoine Rapinat et un Faroche sont là pour le marié. Les Faroche épouseront plus tard une Rapinat.',[[40,440,840,664]])],
+ ["{silvain|Silvain Megret, né le vingt quatre septembre mil sept cent quatre vingt deux à Châtelus et y demeurant, cultivateur}, {parents|majeur, fils de Jean décédé le dix décembre dix huit cent douze et de Marie Rapinat décédée le vingt trois mars dix huit cent seize, veuf de Marie Assimon décédée le quatre avril mil huit cent vingt trois}, et {jeanne|Jeanne Lauzanne née le seize novembre mil sept cent quatre vingt dix à Châtelus et y demeurant, fille majeure} {famille|d’Étienne Lauzanne ci présent et consentant, et de Marguerite Nigron, demeurant au Batai en cette commune}.",
+  "{temoins|En présence de Rapinat Antoine âgé de vingt sept ans, cultivateur, de Jean Faroche âgé de quarante huit ans, maçon, parent de l’époux, d’Étienne Lauzanne âgé de soixante trois ans, cultivateur, demeurant au Batai, père de l’épouse, et de Jean Misouret âgé de soixante deux ans, cultivateur, ami de l’épouse}."],
+ cote=CR+'Châtelus-Malvaleix, 4E70/7, acte n° 1, vues 112 et 113',
+ apports=[['Lu','La mère de Silvain s’appelle Marie Rapinat.'],['Nouveau','Deux témoins sont des parents du marié : Antoine Rapinat et Jean Faroche.']])
+
+i='emprunts-guillot-1790'
+page(i,i,f(i),"1790 : deux emprunts et une quittance le même jour",[0,0,2000,1514],
+ "Le « contrôle des actes » est un registre fiscal : chaque acte passé chez un notaire y est résumé en quelques lignes. Page de droite, articles 1, 2 et 4.",
+ [('premier','epoux','Le premier emprunt','Obligation de deux cent vingt-cinq livres par Louis Simonet et Silvain Guillot, laboureur du Teil, à Jean Bergeron le jeune, voiturier','Silvain est le père de Louis Guillot. L’acte a été passé le 5 février chez le notaire de Châtelus.',[[1165,110,1790,258]]),
+  ('second','parent','Le second','Obligation de cent livres par les mêmes à Pierre Jaquet, couvreur du Teil','',[[1165,262,1790,398]]),
+  ('quittance','temoin','La quittance','Quittance de 355 livres par Jean Bergeron et Pierre Jaquet à Louis Simonet et Guillot, pour le contrat de mariage d’Antoine Vimont et Marguerite Combaud','Les deux voituriers reconnaissent avoir reçu 355 livres, une dette née d’un contrat de mariage. Le nom « Vimont » est une lecture probable, et son lien avec la famille n’est pas établi.',[[1165,528,1790,665]])],
+ ["{premier|1. Du seize février 1790. Obligation de deux cent vingt-cinq livres pour prêt par Louis Simonet et Silvain Guillot, laboureur du Teil, paroisse de Saint-Dizier, à Jean Bergeron le jeune, voiturier}.",
+  "{second|2. Du même jour, obligation de cent livres pour prêt par les dits Simonet et Guillot à Pierre Jaquet, couvreur du Teil, paroisse de Saint-Dizier}.",
+  "{quittance|4. Du même jour, quittance finale et totale de trois cent cinquante-cinq livres par Jean Bergeron et Pierre Jaquet à Louis Simonet et Guillot, pour les causes en principal et accessoires du contrat de mariage d’Antoine Vimont et Marguerite Combaud}."],
+ cote=CR+'contrôle des actes de Châtelus-Malvaleix, 2 C 23/58, vue 192',
+ apports=[['Lu','Deux emprunts et une quittance le même jour.']])
