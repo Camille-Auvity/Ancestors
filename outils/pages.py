@@ -2844,6 +2844,7 @@ page('lepreux-deces-aldebert-1887','deces-marguerite-aldebert-1887',SI+'deces-ma
   ('maldebert','epoux','La défunte',"Marguerite Aldebert leur voisine sans profession âgée de quatre vingt quatre ans veuve de Louis Crouzet","",[_g(130)]),
   ('parents','parent','Ses parents',"fille de feu Jean Aldebert et Anne Marcillac","L’acte de mariage de 1827 appelle sa mère Marie Marcillac.",[_g(161)])],
  ["{date|L’an mil huit cent quatre-vingt-sept et le huit janvier}, à sept heures du matin, […] sont comparus Sylvain Fayet, ancien {temoins|instituteur, âgé de soixante-sept ans, et Joseph Retournat, chantre, âgé de cinquante-quatre ans}, qui nous ont déclaré que {maldebert|Marguerite Aldebert, leur voisine, sans profession, âgée de quatre-vingt-quatre ans, veuve de Louis Crouzet} et {parents|fille de feu Jean Aldebert et Anne Marcillac}, est décédée dans sa maison à Saint-Laurent-d’Olt hier à six heures du matin."],
+ apports=[['Écart',"84 ans écrit ; née en novembre 1806, elle en avait 80."]],
  lieu='Saint-Laurent-d’Olt (Aveyron)')
 
 def _h(y0,y1,x0=279,x1=1146,h=15): return b(x0,int(y0/1.2387)+780,x1,int(y1/1.2387)+780,h)
@@ -2869,7 +2870,7 @@ page('lepreux-rec-lucy-1906','recensement-1906-lucy',SI+'recensement-1906-lucy-1
  "Le village de Lucy, rue de Marigny. Zoé, veuve de Firmin Lepreux, vit seule.",
  [('rue','lieu','La rue',"Le Village, rue de Marigny","Écrit à la verticale sur toute la page.",[[90,330,150,900]]),
   ('zoe','epoux','Zoé',"Lepreux Zoé, 1833, née à Lucy-le-Bocage, chef de ménage, néant","Elle a environ 73 ans et ne déclare plus de travail.",[b(231,721,950,721,17)])],
- ["Le Village, rue de Marigny. 13. {zoe|Lepreux, Zoé, née en 1833 à Lucy-le-Bocage, chef de ménage, sans profession}."],
+ ["{rue|Le Village, rue de Marigny}. 13. {zoe|Lepreux, Zoé, née en 1833 à Lucy-le-Bocage, chef de ménage, sans profession}."],
  lieu='Lucy-le-Bocage (Aisne)',date='1906')
 
 # --- Lepreux, côté Lhermitte : mariages
@@ -2891,6 +2892,70 @@ page('lepreux-mariage-prevost-1836','mariage-prevost-lefevre-1836',_mp,"Nanteuil
  ["{date|L’an mil huit cent trente-six, le vingt-huitième jour du mois de septembre}, […] est comparu {ptprevost|Pierre Théodore Prévost, âgé de quarante-deux ans, manouvrier}, né à Nanteuil-Vichel {ne|le quatre fructidor an trois}, {veuf|veuf de Marie Angélique Darré, décédée le vingt-neuf juillet 1836}, {parents|fils majeur de défunts Jean Louis Prévost et Marie Madeleine Bricoteau}, […]",
   "Et {alefevre|Anastasie Lefèvre, âgée de trente-deux ans, journalière, née à Nanteuil-Vichel le quinze prairial an treize}, {parents2|fille majeure d’Antoine Lefèvre, manouvrier, et de défunte Marie Anne Gadiot}. […] En présence de {temoins|Prince Joseph Lequeux, oncle de l’époux, et Jean Baptiste Claret, maréchal, cousin […]}."],
  lieu='Nanteuil-Vichel (Aisne)',apports=[['Écart',"Les deux dates républicaines sont mal traduites : an III est 1795, an XIII est 1805."]])
+
+# --- Lepreux, côté Aveyron : 1827
+_A=SI+'deces-louis-aldebert-enfant-1827-1.jpg';_B=SI+'mariage-crouzet-aldebert-1827-1.jpg';_C=SI+'mariage-crouzet-aldebert-1827-2.jpg'
+_ma,_a1,_a2=montage('lepreux-deces-louis-1827.jpg',[(_A,(0,2330,1848,2840)),(_B,(0,150,1848,620))])
+def _p(y,x0=370,x1=1800): return _a1(x0,y-24,x1,y+24)[:4]
+def _q(y,x0=220,x1=1760): return _a2(x0,y-22,x1,y+22)[:4]
+page('lepreux-deces-louis-1827','deces-louis-aldebert-enfant-1827',_ma,"Saint-Laurent-d’Olt, décembre 1827 : le premier enfant de Marguerite",[0,0,1848,996],
+ "L’acte numéro 115, à cheval sur deux pages mises ici bout à bout. Huit jours après, Marguerite épousera Louis Crouzet.",
+ [('date','lieu','La date',"mil huit cent vingt sept et le vingt quatre décembre à neuf heures du matin","La veille de Noël.",[_p(2452),_p(2508)]),
+  ('mm','parent','La grand-mère',"marie Marcillac veuve de feu Jean Aldebert propriétaire habitante au village du Tour","C’est elle qui vient déclarer la mort.",[_p(2631),_p(2686)]),
+  ('louisald','epoux','L’enfant',"Louis enfant naturel de Margueritte Aldebert sa fille et d’un père inconnu est décédé hier à onze heures du soir […] âgé d’environ un mois","Rien ne dit qui est le père.",[_q(280),_q(331),_q(382)])],
+ ["{date|L’an mil huit cent vingt-sept et le vingt-quatre décembre à neuf heures du matin}, […] s’est présentée {mm|Marie Marcillac, veuve de feu Jean Aldebert, propriétaire habitante au village du Tour} […]",
+  "laquelle nous a déclaré que {louisald|Louis, enfant naturel de Marguerite Aldebert sa fille et d’un père inconnu, est décédé hier à onze heures du soir en sa maison d’habitation, âgé d’environ un mois}."],
+ apports=[['Nouveau',"Un premier enfant, que rien n’annonçait."]])
+_mm,_m1,_m2=montage('lepreux-mariage-crouzet-1827.jpg',[(_B,(0,1320,1848,2864)),(_C,(0,0,1848,800))])
+def _w(y0,y1,x0=200,x1=1780,h=27): return b(x0,int(y0*1.68),x1,int(y1*1.68),h)
+page('lepreux-mariage-crouzet-1827','mariage-crouzet-aldebert-1827',_mm,"Saint-Laurent-d’Olt, 31 décembre 1827 : un mariage de fin d’année",[0,0,1848,2358],
+ "L’acte numéro 117. La fin de la première page et le haut de la seconde, mis bout à bout.",
+ [('date','lieu','La date',"mille huit cent vingt sept et le trente et un décembre à dix heures du matin","",[_w(28,40)]),
+  ('lcrouzet0','epoux','Le marié',"Louis Crouzet menuisier […] né le huit germinal an dix","Le 8 germinal an X est le 29 mars 1802.",[_w(122,132),_w(158,170)]),
+  ('pere1','parent','Ses parents',"De feu Pierre Crouzet maçon […] et de marie jeanne vayssade","Le père est mort en 1816.",[_w(188,205),_w(222,238)]),
+  ('maldebert','epoux','La mariée',"Margueritte Aldebert sans profession née le cinq novembre mille huit cent six","Elle a vingt et un ans. Son premier enfant est mort huit jours plus tôt.",[_w(265,290),_w(298,318,200,760)]),
+  ('pere2','parent','Ses parents à elle',"feu Jean Aldebert propriétaire cultivateur décédé au village du tour haut […] et de marie Marcillac","Elle vit avec sa mère au Tour haut.",[_w(298,318,760,1780),_w(330,350),_w(360,380)]),
+  ('temoins','temoin','Les témoins',"Cyprien Valentin cordonnier […] Pierre jean Riquier cultivateur […] amable Barnier potier","",[b(386,1818,1772,1824,30),b(386,1868,1772,1874,30),b(386,1927,1772,1933,30)])],
+ ["{date|L’an mil huit cent vingt-sept et le trente et un décembre à dix heures du matin}, […] est comparu {lcrouzet0|Louis Crouzet, menuisier, né le huit germinal an dix}, du légitime mariage {pere1|de feu Pierre Crouzet, maçon, et de Marie Jeanne Vayssade},",
+  "et {maldebert|Marguerite Aldebert, sans profession, née le cinq novembre mil huit cent six}, du légitime mariage {pere2|de feu Jean Aldebert, propriétaire cultivateur, et de Marie Marcillac}. […] En présence de {temoins|Cyprien Valentin, cordonnier, Pierre Jean Riquier, cultivateur, Amable Barnier, potier}, et d’un chaudronnier."],
+ apports=[['Nouveau',"La mariée est née en 1806, pas en 1802."]])
+
+def _t(y0,y1,x0=168,x1=938,h=12,f=1.968): return b(int(x0*f),int(y0*f),int(x1*f),int(y1*f),int(h*f))
+page('lepreux-mariage-kangle-1836','mariage-kangle-lacas-1836',SI+'mariage-kangle-lacas-1836-1.jpg',"Saint-Laurent-d’Olt, 1836 : un menuisier de Rodez",[0,680,1968,2240],
+ "L’acte numéro 52, au milieu de la page. Ce sont les grands-parents maternels de Delphine Lepreux.",
+ [('date','lieu','La date',"mil huit cent trente six et le vingt quatre mai à sept heures du matin","",[_t(382,376)]),
+  ('askangle','epoux','Le marié',"antoine Sébastien Kangle menuisier […] né à Rodez le vingt janvier mil huit cent douze","",[_t(440,436),_t(466,460,168,700)]),
+  ('parents','parent','Ses parents',"Matthieu Kangle cordonnier et marie jeanne […] mariés habitants à Rodez","Le nom de la mère se lit mal.",[_t(466,460,700,938),_t(490,484,168,760)]),
+  ('mlacas','epoux','La mariée',"Marie Lacas sans profession […] née à St Laurent le premier août mil huit cent quatorze","",[_t(490,484,760,938),_t(515,510),_t(538,533,168,420)]),
+  ('parents2','parent','Ses parents à elle',"Etienne Lacas et Marianne Grousset mariés","",[_t(538,533,420,938)]),
+  ('temoins','temoin','Les témoins',"Louis Grousset cordonnier […] Louis Bernon cordonnier […] Philippe Grousset menuisier","Le marié signe « Kangle ». La mariée et ses parents ne savent pas signer.",[_t(994,988),_t(1017,1011),_t(1041,1035)])],
+ ["{date|L’an mil huit cent trente-six et le vingt-quatre mai à sept heures du matin}, […] sont comparus {askangle|Antoine Sébastien Kangle, menuisier, né à Rodez le vingt janvier mil huit cent douze}, et légitime à {parents|Matthieu Kangle, cordonnier, et à Marie Jeanne […], mariés habitants à Rodez}, d’une part, et {mlacas|Marie Lacas, sans profession, domiciliée à Saint-Laurent-d’Olt, née le premier août mil huit cent quatorze}, légitime à {parents2|Étienne Lacas et à Marianne Grousset, mariés}. […] En présence de {temoins|Louis Grousset, cordonnier, Louis Bernon, cordonnier, et Philippe Grousset, menuisier}."],
+ lieu='Saint-Laurent-d’Olt (Aveyron)')
+def _u(y0,y1,x0=195,x1=940,h=13): return _t(y0,y1,x0,x1,h,2.0)
+page('lepreux-publications-1857','publications-crouzet-kangles-1857',SI+'publications-crouzet-kangles-1857-1.jpg',"Saint-Laurent-d’Olt, 1857 : le mariage annoncé deux dimanches",[0,1000,2000,2749],
+ "Actes numéros 35 et 36 : la mairie affiche deux fois l’annonce, le 25 octobre puis le 1er novembre.",
+ [('date','lieu','La première annonce',"mil huit cent cinquante sept et le vingt cinq octobre jour de dimanche","",[_u(528,542),_u(550,566,195,600)]),
+  ('lcrouzet','epoux','Le futur',"Louis Crouzet ancien militaire retraité domicilié à St Laurent","Il a vingt-six ans et une pension de l’armée.",[_u(628,640)]),
+  ('parents','parent','Ses parents',"fils majeur de Louis Crouzet menuisier et de Marguerite Aldebert","",[_u(652,662),_u(675,685,195,560)]),
+  ('kunglas','epoux','La future',"Marie Kanglés couturière fille mineure et légitime de Kanglés antoine et de Marie Lacas demeurant à Rodez","Elle a dix-huit ans.",[_u(703,713),_u(730,740),_u(755,765,195,420)]),
+  ('seconde','lieu','La seconde annonce',"mil huit cent cinquante sept et le premier novembre","",[_u(970,982)])],
+ ["{date|L’an mil huit cent cinquante-sept et le vingt-cinq octobre, jour de dimanche}, […] a été publié et affiché pour la première fois le mariage qui doit être célébré entre {lcrouzet|Louis Crouzet, ancien militaire retraité, domicilié à Saint-Laurent}, {parents|fils majeur de Louis Crouzet, menuisier, et de Marguerite Aldebert, son épouse}, d’une part, et {kunglas|Marie Kanglès, couturière, fille mineure et légitime de Kanglès Antoine et de Marie Lacas, demeurant à Rodez}, d’autre part.",
+  "{seconde|L’an mil huit cent cinquante-sept et le premier novembre}, […] pour la seconde fois."],
+ lieu='Saint-Laurent-d’Olt (Aveyron)')
+
+def _v(x0,y0,x1,y1): return [int(x0*1.416),int(y0*1.416),int(x1*1.416),int(y1*1.416)]
+page('lepreux-matricule-edmond','registre-matricule-edmond-lepreux-frere-joseph',SI+'registre-matricule-edmond-lepreux-frere-joseph-1.jpg',"Edmond, le frère de Joseph : sa fiche militaire",[100,190,1400,2110],
+ "Matricule 535, classe 1887. Edmond, né en 1867, part de Lucy-le-Bocage et finit sergent de ville à Joinville.",
+ [('ne','lieu','Sa naissance',"Né le […] Novembre 1867 à Domptin […] fils de firmin Théodore et de Lepreux françoise Félicité Zoé","Profession : domestique.",[_v(118,292,660,318),_v(118,392,660,420)]),
+  ('signalement','temoin','Son signalement',"yeux bleus […] front ordinaire […] Taille 1 m. 82 cent.","Il est très grand pour son temps.",[_v(672,300,975,450)]),
+  ('service','parent','Son service',"Incorporé au 17e Régiment d’Artillerie […] canonnier-conducteur […] Certificat de Bonne Conduite","Trois ans dans l’artillerie, à partir de novembre 1888.",[_v(150,668,660,818)]),
+  ('adresses','lieu','Ses adresses',"Lucy le Bocage […] Paris R. de Plaisance […] Joinville le Pont rue de Paris […] Paris […] St Ours","De la ferme à Paris, puis en Auvergne.",[_v(660,990,940,1140)]),
+  ('police','epoux','Son métier',"Sergent de ville à Joinville du 1er Novembre 1901 au 15 Avril 1909","La police le dispense des périodes militaires.",[_v(150,1262,590,1328)])],
+ ["{ne|Né le […] novembre 1867 à Domptin, domestique, fils de Firmin Théodore et de Françoise Félicité Zoé Lepreux}.",
+  "{signalement|Cheveux et sourcils châtains, yeux bleus, front ordinaire, visage ovale, taille 1 m 82}.",
+  "{service|Incorporé au 17e régiment d’artillerie, canonnier-conducteur, envoyé en congé en septembre 1891, certificat de bonne conduite}.",
+  "{adresses|1891, Paris, rue de Plaisance ; 1892, Joinville-le-Pont, rue de Paris ; 1894, Paris, rue des Amandiers ; 1909, Saint-Ours}. {police|Sergent de ville à Joinville du 1er novembre 1901 au 15 avril 1909}."],
+ apports=[['Lu',"Sa taille, 1,82 m, et ses adresses."]])
 
 import pages_volle  # papiers Volle annotés (fichier à part)
 import pages_desjardins  # les enfants de Théophile (fichier à part)

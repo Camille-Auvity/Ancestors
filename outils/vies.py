@@ -781,8 +781,8 @@ Joseph Protais est maçon. Il est présent en 1852 au mariage de sa fille Zoé, 
 @leclert
 Apolline est la mère de Zoé Lepreux. Elle a environ 50 ans quand sa fille se marie, en décembre 1852. Son prénom est presque effacé sur l'acte : c'est peut-être Hélène.
 @maldebert
-Marguerite se marie un soir de réveillon, le 31 décembre 1827, à Saint-Laurent-d'Olt, dans l'Aveyron. Elle épouse Louis Crouzet, un fils de maçon. Son père, propriétaire cultivateur, est mort depuis douze ans. Leur fils Louis naît en 1831.
-Veuve en 1873, elle meurt en janvier 1887, à 84 ans. Deux voisins vont la déclarer : un ancien instituteur et le chantre de l'église.
+Marguerite se marie un soir de réveillon, le 31 décembre 1827, à Saint-Laurent-d'Olt, dans l'Aveyron. Elle épouse Louis Crouzet, un fils de maçon. Elle a vingt et un ans, et son père, propriétaire cultivateur, est mort depuis douze ans. Huit jours plus tôt, elle a perdu un premier enfant d’un mois, Louis, dont le père n’est pas nommé. Leur fils Louis naît en 1831.
+Veuve en 1873, elle meurt en janvier 1887. L’acte lui donne 84 ans ; née en 1806, elle en avait 80. Deux voisins vont la déclarer : un ancien instituteur et le chantre de l'église.
 @mlacas
 Marie naît à Saint-Laurent-d'Olt. À 21 ans, elle y épouse Antoine Kanglès, un menuisier venu de Rodez. Leur fille Marie naît en 1838. Elle est encore en vie en 1857, quand cette fille se marie à son tour.
 @frlher
