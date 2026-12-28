@@ -323,11 +323,11 @@ Julie naît au mas de Combe de Mars, à Saint-Genest-Lachamp. Elle a deux préno
 @andreaug
 André Auguste sert trois ans au 8e chasseurs à cheval, de 1894 à 1897. En août 1914, il est appelé, renvoyé au bout de deux semaines, puis rappelé en septembre. Il passe la guerre dans les hussards et rentre en janvier 1919. Sa fiche ne dit pas s'il est allé au front.
 @andreeug
-Exempté en 1899, André Eugène est repris en 1914. Il passe par les chasseurs à pied, puis l'armée l'envoie fabriquer de la poudre, à Saint-Chamas en 1915, à Saint-Fons en 1917. Il est réformé en mars 1918.
+Exempté en 1899, André Eugène est repris en 1914. Il passe par les chasseurs à pied, puis l'armée l'envoie fabriquer de la poudre, à Saint-Chamas en 1915, à Saint-Fons en 1917. Il est réformé en mars 1918. Entre 1921 et 1926, il épouse Marie Curinier. Il reste à Mézilhac, où son père vit chez lui. Il meurt à Aubenas en 1960.
 @andrev48
-André est tailleur, puis cabaretier à Mézilhac, comme son père. En 1911, à 63 ans, il tient toujours le cabaret. Ses fils André Auguste et André Eugène vivent encore au village.
+André est tailleur, puis cabaretier à Mézilhac, comme son père. En 1911, à 63 ans, il tient toujours le cabaret. Avec Elisa Beydon, il a eu au moins neuf enfants. En 1921, il est encore cafetier. Veuf en 1924, il vit en 1931 chez son fils Eugène. Il meurt avant le recensement de 1936.
 @andrev08
-André a 23 ans quand il va déclarer la mort de son père Pierre, en mars 1831. Il devient cabaretier à Mézilhac.
+André a 23 ans quand il va déclarer la mort de son père Pierre, en mars 1831. Il devient cabaretier à Mézilhac. Avec Victoire Sanial, il a au moins six enfants, nés de 1838 à 1848.
 Son propre acte de décès, en 1893, lui donne d'autres parents. C'est une erreur : son mariage et le décès de Pierre disent la même chose, et contredisent cet acte.
 @pierrev
 Pierre meurt au mas de La Feuille, à Mézilhac, à environ 53 ans. Son fils André fait la déclaration. Sa femme le suit l'année d'après.

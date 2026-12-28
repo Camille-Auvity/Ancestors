@@ -48,7 +48,7 @@ for i,pg,cadre,y,n,e,k,no in HARDY:
 sg.sort(key=lambda s:s['a'])
 T={r['id']:r for r in lire('tailles.csv')};tl=[]
 SUP={'P609':('François Cotineau',1840),'P528':('Jean Rapinat',1858),'P530':('Pierre Rapinat',1862),'P514':('Jean Gabriel Danton',1874),'P563':('Charles Geoffroy',1878),
- 'P584':('Henri Victor Aimé',1881),'P601':('Auguste Dagois',1882),'P594':('Pierre Auguste Pourchy',1869),'P596':('Félix Émile Lhermitte',1866),'P296':('Émile Ernest Hardy',1864),'P568':('François Telle',1851),'P361':('Pierre François Telle',1823),'P571':('Gilbert Dagois',1840),'P575':('Jean Dagois',1849),'P294':('Pierre Michiel',1863),'P307':('Sosthène Hardy',1853),'P302':('Louis Constant Bourniche',1847),'P832':('Edmond Bourniche',1871),'P833':('Gustave Bourniche',1880)}
+ 'P584':('Henri Victor Aimé',1881),'P601':('Auguste Dagois',1882),'P594':('Pierre Auguste Pourchy',1869),'P596':('Félix Émile Lhermitte',1866),'P296':('Émile Ernest Hardy',1864),'P568':('François Telle',1851),'P361':('Pierre François Telle',1823),'P571':('Gilbert Dagois',1840),'P575':('Jean Dagois',1849),'P294':('Pierre Michiel',1863),'P307':('Sosthène Hardy',1853),'P302':('Louis Constant Bourniche',1847),'P832':('Edmond Bourniche',1871),'P833':('Gustave Bourniche',1880),'P100':('Aymé Volle',1888),'P553':('André Marius Volle',1899)}
 FE={os.path.basename(x['f']) if 'f' in x else x['id']:x for x in J('donnees/feuilles.json')}
 for l in data.TA.strip().split('\n'):
     i,cm,ch,yx,ins,no,fi,co,vu,li=(l.split('|')+['']*10)[:10]
