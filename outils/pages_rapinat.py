@@ -294,3 +294,180 @@ page('recensement-1911-puy-maury-rapinat','recensement-1911-puy-maury-rapinat',_
  ["{pere|Rapinat Jean, né en 1854 à Châtelus, chef}. {mere|Rapinat Anne, 1856, née à Saint-Dizier, femme}. {enfants|Rapinat Félix, 25 ans, maçon ; Rapinat Julien, 23 ans ; Rapinat Mélanie, 21 ans, fille ; Rapinat Alphonse, 17 ans, maçon ; Rapinat Yvonne, 1907, fille}. {celine|Danton Céline, 27 ans, notée « bru »}."],
  cote=CR+'Saint-Dizier-les-Domaines, recensement de 1911, 6 M 171-2, vues 216 et 217',
  apports=[['Lu','La composition du foyer.'],['Écart','Céline est notée « bru » et non « fille ».']])
+
+# ---------- Le Batteix : les recensements
+i='recensement-1872-le-batteix-rapinat';z=Z(1000,280,890,1400)
+page(i,i,f(i),"1872 : la maison de Silvestre",[1005,285,1890,640],
+ "Au recensement de 1872 (classé 1871), Silvestre, né à Bétête, est noté « émigrant » : un maçon qui part travailler au loin une partie de l’année.",
+ [('voisin','temoin','Le voisin','Apert Jean, maçon, 60 ans, et son fils Étienne','Un témoin à la naissance du petit Jean, en 1854.',[[1140,296,1850,332],[1140,334,1850,368]]),
+  ('pere','parent','Le père','Rapinat Sylvestre, maçon, chef de ménage, marié, 46 ans, né à Bétête, émigrant','',[[1140,433,1850,470]]),
+  ('mere','parent','La mère','Mégret Catherine, sa femme, 46 ans, née à Châtelus','',[[1140,474,1850,508]]),
+  ('enfants','epoux','Les enfants','Jean 18 ans, maçon ; Marguerite 16 ans ; Jean 14 ans','La suite du foyer est au bas de la page.',[[1140,513,1850,548],[1140,552,1850,585],[1140,589,1850,622]])],
+ ["{voisin|Apert Jean, 60 ans, maçon, et son fils Étienne, 33 ans, maçon}. {pere|Rapinat Sylvestre, maçon, chef de ménage, 46 ans, né à Bétête, émigrant} ; {mere|Mégret Catherine, sa femme, 46 ans, née à Châtelus}. {enfants|Rapinat Jean, 18 ans, maçon ; Marguerite, 16 ans ; Jean, 14 ans}."],
+ cote=CR+'Châtelus-Malvaleix, recensement de 1872 (classé 1871), 6 M 63-2, vue 54',
+ apports=[['Lu','Le foyer de Silvestre.'],['Recoupé','Le même couple qu’en 1866, où le père est écrit « Sylvain ».']])
+
+i='recensement-1876-le-batteix-rapinat';z=Z(190,1120,810,1400)
+page(i,i,f(i),"1876 : les fils grandissent",[195,1125,1000,1430],
+ "Quatre ans plus tard, Silvain (Silvestre) et Catherine ont encore quatre enfants à la maison. Deux fils s’appellent Jean.",
+ [('pere','parent','Le père','Rapinat Silvain, maçon, chef de ménage','',[b(280,1130,880,1118,16)]),
+  ('mere','parent','La mère','Mégret Catherine, sa femme, 50 ans, née à Châtelus','',[b(280,1165,900,1153,16)]),
+  ('enfants','epoux','Les enfants','Jean 22 ans, Jean 18 ans, Pierre 14 ans, Marie 12 ans','',[b(280,1203,900,1190,16),b(280,1238,900,1225,16),b(280,1272,900,1259,16),b(280,1307,900,1294,16)])],
+ ["{pere|Rapinat Silvain, maçon, chef de ménage} ; {mere|Mégret Catherine, sa femme, 50 ans, née à Châtelus}. {enfants|Rapinat Jean, leur fils, 22 ans ; Jean, 18 ans ; Pierre, 14 ans ; Marie, 12 ans, leur fille}."],
+ cote=CR+'Châtelus-Malvaleix, recensement de 1876, 6 M 78-2, vue 61',
+ apports=[['Lu','Les âges des enfants.']])
+
+i='recensement-1886-le-batteix-faroche';z=Z(90,520,840,1400)
+page(i,i,f(i),"1886 : Marguerite et Jean Faroche au Batteix",[95,590,900,790],
+ "Silvestre est mort en 1882. Sa fille Marguerite vit au Batteix avec son mari, maçon, et leurs deux petits garçons.",
+ [('mari','parent','Le mari','Faroche Jean, 28 ans, maçon, chef de ménage','Il sera l’oncle témoin au mariage de Céline, en 1901.',[b(355,645,830,610,17)]),
+  ('femme','parent','Marguerite','Rapinat Marguerite, 29 ans, sa femme','La sœur de Jean, née vers 1856.',[b(355,686,830,652,17)]),
+  ('enfants','epoux','Les deux garçons','Jean, 3 ans ; Silvain, 11 mois','',[b(355,725,830,690,17),b(355,765,830,730,17)])],
+ ["{mari|Faroche Jean, 28 ans, maçon, chef de ménage}. {femme|Rapinat Marguerite, 29 ans, sa femme}. {enfants|Faroche Jean, 3 ans, fils ; Faroche Silvain, 11 mois, fils}."],
+ cote=CR+'Châtelus-Malvaleix, recensement de 1886, 6 M 105-2, vue 61',
+ apports=[['Lu','Le foyer de Marguerite Rapinat.']])
+
+# ---------- Les fiches militaires
+def T(k):return lambda *zs:[[int(a*k),int(c*k),int(d*k),int(e*k)] for a,c,d,e in zs]
+i='registre-matricule-jean-rapinat-1854';t=T(1680/770)
+page(i,i,f(i),"Classe 1874 : Jean Rapinat au conseil de révision",[390,1525,1550,2080],
+ "La première page : son état civil et son portrait physique. Il n’y a ni photo ni dessin, mais les mots de l’agent donnent un visage.",
+ [('nom','epoux','Jean Rapinat','Rapinat Jean, né le 5 septembre 1854 à Châtelus, fils de Silvain et de Mégret Catherine, maçon','L’agent écrit « Silvain » pour Silvestre, et le 6 septembre au lieu du 5.',t([180,695,400,740],[180,740,400,765],[180,765,400,830])),
+  ('taille','lieu','La taille et le métier','1 m 59, maçon','Il était de petite taille.',t([405,740,470,760],[405,795,470,815])),
+  ('portrait','doute','Le portrait','Cheveux et sourcils châtains, yeux roux, front ordinaire, nez et bouche moyens, menton rond, visage ovale','Degré d’instruction « 0 » : à vingt ans il ne savait pas lire. En 1880, il signe l’acte de naissance de son fils.',t([180,830,400,895],[405,840,470,860])),
+  ('service','parent','La décision','Propre au service','',t([472,790,570,815]))],
+ ["{nom|Rapinat Jean, né le 6 septembre 1854 à Châtelus, fils de Silvain et de Mégret Catherine}. {taille|1 m 59, maçon}. {portrait|Cheveux et sourcils châtains, yeux roux, front ordinaire, nez moyen, bouche moyenne, menton rond, visage ovale ; instruction : 0}. {service|Propre au service}."],
+ cote=CR+'Guéret, registre matricule 1 R 369, matricule 424, vue 171',
+ apports=[['Lu','Sa taille, sa description et son métier.'],['Écart','Naissance écrite au 6 septembre ; l’acte dit le 5.']])
+
+i='registre-matricule-jean-rapinat-1887-frere-yvonne';t=T(1714/786)
+page(i,i,f(i),"Jean Rapinat : la fiche s’arrête le 15 mai 1915",[195,0,1600,2150],
+ "De son enrôlement en 1908 au jugement de 1921. La mention « Décédé » est ajoutée dans la case du régiment.",
+ [('nom','epoux','Le soldat','Rapinat Jean, né le 4 juillet 1887 à La Cellette, fils de Jean et de Guillot Anne, maçon, numéro 354','',t([95,15,480,70],[95,70,480,110],[95,150,480,260])),
+  ('portrait','doute','Le portrait','Cheveux et sourcils châtains, yeux bruns, front ordinaire, menton rond, visage ovale, taille 1 m 61','',t([490,150,715,270])),
+  ('avant','lieu','Le service avant la guerre','Incorporé au 28e bataillon de chasseurs à pied le 8 octobre 1908 ; chasseur de 1re classe en 1910','',t([90,405,470,450],[90,450,470,485])),
+  ('guerre','parent','La guerre','Rappelé le 1er août 1914, dirigé sur le 7e régiment d’infanterie coloniale','',t([90,485,470,530])),
+  ('disparu','epoux','Le 15 mai 1915','Disparu le 15 mai 1915 à Ville-sur-Tourbe ; décès fixé par jugement du 8 juillet 1921, transcrit à Saint-Dizier le 21 juillet','',t([90,532,470,610])),
+  ('domiciles','lieu','Ses derniers domiciles','Saint-Mandé, puis Montreuil-sous-Bois, 121 rue Marceau (1914)','Il travaillait comme maçon près de Paris.',t([478,660,720,750])),
+  ('campagne','parent','La campagne','Contre l’Allemagne, du 4 août 1914 au 15 mai 1915','',t([90,800,275,850]))],
+ ["{nom|Rapinat Jean, né le 4 juillet 1887 à La Cellette, fils de Jean et de Guillot Anne, maçon, matricule 354}. {portrait|Cheveux châtains, yeux bruns, taille 1 m 61}. {avant|Incorporé au 28e bataillon de chasseurs à pied le 8 octobre 1908, 1re classe en 1910}. {guerre|Rappelé en août 1914 et dirigé sur le 7e régiment d’infanterie coloniale}. {disparu|Disparu le 15 mai 1915 à Ville-sur-Tourbe ; décès fixé par jugement du 8 juillet 1921}. {domiciles|Saint-Mandé, puis Montreuil, 121 rue Marceau}. {campagne|Campagne contre l’Allemagne du 4 août 1914 au 15 mai 1915}."],
+ cote=CR+'Guéret, registre matricule 1 R 527, matricule 354',
+ apports=[['Lu','Le service, la disparition et les domiciles.'],['Nouveau','En 1914, il habitait 121 rue Marceau à Montreuil.']])
+
+i='registre-matricule-felix-rapinat-frere-yvonne';t=T(1585/726)
+page(i,i,f(i),"Félix Rapinat : une bronchite de guerre, une pension",[0,0,1585,2400],
+ "Rappelé en 1914, évacué en 1915, réformé, puis repris dans l’industrie de guerre. La bande de papier collée raconte sa maladie.",
+ [('nom','epoux','Le soldat','Rapinat Félix, né le 27 juin 1885 à La Cellette, fils de Jean et de Guillot Anne, maçon, matricule 936','',t([100,15,440,75],[65,70,440,130],[65,130,440,265])),
+  ('service','lieu','Avant la guerre','Incorporé au 78e régiment d’infanterie le 9 octobre 1906 ; certificat de bonne conduite','Classé « soutien de famille ».',t([95,285,440,330],[95,355,440,470])),
+  ('evacue','parent','1915 : la bronchite','Aux armées le 14 octobre 1914, évacué le 20 mars 1915 pour bronchite, réformé temporairement','',t([100,580,420,660])),
+  ('atelier','temoin','Vincennes','Service auxiliaire en 1917, détaché à l’atelier de fabrication de Vincennes ; démobilisé le 11 mars 1919','',t([100,700,420,870])),
+  ('pension','doute','La pension','Réformé n°1, puis pension de 30 % pour séquelles aux poumons, permanente en 1931','',t([100,870,420,960],[100,960,420,1010])),
+  ('adresses','lieu','Ses adresses','22 rue Dupleix (1910), 10 rue Defrance à Vincennes (1912), 5 rue des Laitières (1914), Saint-Mandé, 196 rue de Fontenay (1917), Villiers, commune de Noiseau (1931)','La dernière adresse est écrite au crayon.',t([430,550,640,700],[430,700,640,770]))],
+ ["{nom|Rapinat Félix, né le 27 juin 1885 à La Cellette, fils de Jean et de Guillot Anne, maçon}. {service|Au 78e régiment d’infanterie de 1906 à 1908, soutien de famille}. {evacue|Aux armées le 14 octobre 1914, évacué le 20 mars 1915 pour bronchite, réformé temporairement}. {atelier|Classé dans le service auxiliaire en 1917, à l’atelier de fabrication de Vincennes, démobilisé le 11 mars 1919}. {pension|Réformé n°1, pension pour les poumons, permanente en 1931}. {adresses|Domiciles successifs à Paris, Vincennes, Saint-Mandé, puis Noiseau}."],
+ cote=CR+'Guéret, registre matricule 1 R 514, matricule 936',
+ apports=[['Lu','Le service, la maladie et les adresses.'],['Nouveau','En 1931, il vivait à Villiers, commune de Noiseau (Seine-et-Oise).']])
+
+i='registre-matricule-antoine-rapinat-frere-yvonne'
+page(i,i,f(i),"Antoine Rapinat : la fiche d’un soldat de métier",[0,0,939,1360],
+ "Ouverte à vingt ans, la fiche suit Antoine jusqu’à sa retraite militaire. Ici : l’état civil, le portrait et ses premières années. Ses blessures sont racontées dans les histoires.",
+ [('nom','epoux','Le soldat','Rapinat Antoine, né le 10 octobre 1893 à Saint-Dizier-les-Domaines, fils de Jean et de Guillot Anne, matricule 801','Il se dit « résidant à Pecquigny », dans la Somme, et la profession de maçon est rayée.',[[55,50,560,100],[55,165,540,295]]),
+  ('portrait','doute','Le portrait','Cheveux châtains, yeux marron clair, front moyen, nez moyen, visage ovale, taille 1 m 70','Onze centimètres de plus que son père.',[[550,173,850,330]]),
+  ('soutien','lieu','Soutien de famille','Inscrit comme « soutien de famille » le 11 novembre 1913','La dispense aurait permis de le garder près des siens ; la guerre en décide autrement.',[[55,382,540,455]]),
+  ('regiments','parent','Les régiments','Incorporé le 28 septembre 1913, passé au 121e d’infanterie, puis au 4e tirailleurs algériens','',[[42,506,540,556],[550,442,790,545]]),
+  ('blessures','temoin','Les quatre blessures','Sarrebourg 1914, Ypres 1914, Aubérive 1917, Ambleny 1918','Racontées en détail dans les histoires.',[[40,1013,640,1340]])],
+ ["{nom|Rapinat Antoine, né le 10 octobre 1893 à Saint-Dizier-les-Domaines, fils de Jean et de Guillot Anne ; matricule 801}. {portrait|Cheveux châtains, yeux marron clair, front et nez moyens, visage ovale, taille 1 m 70}. {soutien|Classé soutien de famille le 11 novembre 1913}. {regiments|Incorporé le 28 septembre 1913, passé au 121e régiment d’infanterie, puis au 4e tirailleurs algériens}. {blessures|Blessé à Sarrebourg, à Ypres, à Aubérive et à Ambleny}."],
+ cote=CR+'Guéret, registre matricule 1 R 572, matricule 801',
+ apports=[['Lu','L’état civil, le portrait, les régiments et les blessures.'],['Recoupé','Les blessures concordent avec son dossier de Légion d’honneur.']])
+
+i='legion-honneur-antoine-rapinat-page13-lettre-grande-chancell';t=T(1154/878)
+page(i,i,f(i),"Novembre 1961 : la lettre du Grand Chancelier",[0,0,1154,1445],
+ "La grande chancellerie écrit à Antoine, qui a soixante-huit ans : sa réception dans la Légion d’honneur est enregistrée.",
+ [('date','lieu','La date','Paris, le 18 novembre 1961','',t([510,115,720,140])),
+  ('recu','epoux','La réception','Le procès-verbal attestant votre réception dans l’Ordre National vient de me parvenir','',t([270,380,790,410])),
+  ('traitement','parent','Le traitement','Il doit rendre le livret de sa Médaille militaire : les deux traitements ne sont pas cumulables','Le décret date de 1852.',t([270,430,790,585])),
+  ('nom','epoux','Le destinataire','M. Antoine Rapinat','Ajouté à la main.',t([55,935,310,975]))],
+ ["{date|Paris, le 18 novembre 1961}. Monsieur, {recu|le procès-verbal attestant votre réception dans l’Ordre National vient de me parvenir}. {traitement|Afin de me permettre d’établir à votre nom un titre de paiement du traitement de Chevalier, je vous prie de m’adresser le livret à coupons de votre traitement de Médaillé Militaire : les deux traitements ne sont pas cumulables}. {nom|M. Antoine Rapinat}."],
+ cote='Archives nationales, base Léonore, dossier de Légion d’honneur',
+ apports=[['Lu','La date et le contenu de la lettre.']])
+
+i='legion-honneur-antoine-rapinat-page09-renseignements';t=T(1154/878)
+page(i,i,f(i),"Ses services résumés en quelques chiffres",[0,0,1154,1449],
+ "Pour proposer Antoine à la Légion d’honneur, l’armée remplit un formulaire : il y a passé près de trente ans.",
+ [('nom','epoux','Antoine Rapinat','Rapinat Antoine, né le 10 octobre 1893 à Saint-Dizier-les-Domaines (Creuse)','La date est écrite « 10.10.93 ».',t([230,308,780,358])),
+  ('domicile','lieu','Il vit à Pons','Pons, Charente-Maritime','',t([280,372,620,390])),
+  ('grade','parent','Son grade','Sergent, infanterie de marine, classe 1913, recrutement de Guéret','',t([260,430,640,485],[440,555,530,605])),
+  ('duree','doute','Quarante ans de services et campagnes','Services 29 ans 8 mois ; campagnes 11 ans 2 mois 2 jours ; total 40 ans 10 mois 2 jours','Les campagnes comptent en plus : une année de guerre vaut davantage qu’une année de caserne.',t([415,710,620,730],[430,825,610,845],[365,885,620,905]))],
+ ["{nom|Nom et prénoms : Rapinat Antoine, né le 10 octobre 1893 à Saint-Dizier-les-Domaines, Creuse}. {domicile|Domicile : Pons, Charente-Maritime}. {grade|Sergent, infanterie de marine, classe 1913, recrutement de Guéret}. {duree|Durée des services militaires : 29 ans 8 mois ; des campagnes : 11 ans 2 mois 2 jours ; total : 40 ans 10 mois 2 jours}."],
+ cote='Archives nationales, base Léonore, dossier de Légion d’honneur',
+ apports=[['Lu','Sa résidence et la durée de ses services.']])
+
+i='legion-honneur-antoine-rapinat-page11-etat-nominatif';t=T(1154/878)
+page(i,i,f(i),"1960 : le casier judiciaire du candidat",[0,0,1154,1449],
+ "Avant de décorer un homme, le ministère demande au tribunal son casier. Le tampon répond « néant » : rien à signaler.",
+ [('neant','epoux','Casier vierge','Bulletin n° 2 : néant','Le 20 décembre 1960.',t([540,200,800,235])),
+  ('candidat','parent','La demande','Candidat à la Légion d’honneur, né le 10 octobre 1893 à Saint-Dizier-les-Domaines','',t([120,600,495,700],[495,590,660,695])),
+  ('parents','parent','Ses parents','Jean et Guillot Anne','',t([660,590,800,645])),
+  ('dates','lieu','Les tampons','Paris, 15 décembre 1960 ; retour de Guéret le 20 décembre 1960','',t([150,785,370,850],[470,815,800,850]))],
+ ["{neant|Bulletin n° 2 : néant}. {candidat|Candidat à la Légion d’honneur : Rapinat Antoine, né le 10 octobre 1893 à Saint-Dizier-les-Domaines (Creuse)}, {parents|fils de Jean et d’Anne Guillot}. {dates|Envoyé le 15 décembre 1960, retourné de Guéret le 20 décembre}."],
+ cote='Archives nationales, base Léonore, dossier de Légion d’honneur',
+ apports=[['Lu','La demande et le résultat.']])
+
+i='legion-honneur-antoine-rapinat-page03-extrait-acte-de-deces'
+page(i,i,f(i),"1974 : la mort d’Antoine à Pons",[0,0,1154,952],
+ "Dernière pièce de son dossier. Elle apprend un mariage qu’aucun autre document de l’arbre ne montre.",
+ [('mort','lieu','La mort','Onze novembre mil neuf cent soixante-quatorze, à cinq heures, 60 rue Émile Combes à Pons','Il est mort un 11 novembre, anniversaire de l’armistice.',[[238,282,1070,385]]),
+  ('antoine','epoux','Le défunt','Antoine Rapinat, retraité militaire, né à Saint-Dizier-les-Domaines le 10 octobre 1893','',[[238,362,1070,470]]),
+  ('parents','parent','Ses parents','fils de Jean Rapinat et d’Anne Guillot, époux décédés','',[[238,580,900,605]]),
+  ('femme','epoux','Sa femme','Veuf de Marie Louise Henriette Drouillard','Antoine s’était donc marié. L’acte de ce mariage reste à trouver.',[[265,620,910,645]])],
+ ["{mort|Le 11 novembre 1974, à cinq heures, au n° 60 rue Émile Combes, Pons}, est décédé {antoine|Antoine Rapinat, retraité militaire, né à Saint-Dizier-les-Domaines le 10 octobre 1893}, {parents|fils de Jean Rapinat et d’Anne Guillot}, {femme|veuf de Marie Louise Henriette Drouillard}."],
+ cote='Archives nationales, base Léonore, dossier de Légion d’honneur ; mairie de Pons, acte n° 40 de 1974',
+ apports=[['Lu','La date, l’adresse et les parents.'],['Nouveau','Antoine était veuf de Marie Louise Henriette Drouillard.']])
+
+i='certificat-deces-antoine-rapinat';t=T(1154/798)
+page(i,i,f(i),"1975 : la Trésorerie clôt le traitement",[0,0,1154,1590],
+ "La Trésorerie générale de la Charente-Maritime avertit la grande chancellerie : le traitement de chevalier s’arrête.",
+ [('pension','parent','Le traitement','Traitement de chevalier de la Légion d’honneur, numéro d’inscription 4868','',t([190,365,710,400],[190,420,710,440])),
+  ('nom','epoux','Antoine Rapinat','Rapinat Antoine, né le 10 octobre 1893 à Saint-Dizier-les-Domaines (Creuse)','',t([190,437,660,520])),
+  ('mort','lieu','La mort','décédé à Pons (17) le 11 novembre 1974','',t([190,645,640,690]))],
+ ["{pension|Pension : traitement de chevalier de la Légion d’honneur, numéro d’inscription 4868}, au nom de {nom|M. Rapinat Antoine, né le 10 octobre 1893 à Saint-Dizier-les-Domaines (Creuse)}. Le Trésorier-Payeur certifie que le titulaire est {mort|décédé à Pons (17) le 11 novembre 1974}."],
+ cote='Archives nationales, base Léonore, dossier de Légion d’honneur',
+ apports=[['Lu','La date et le lieu de la mort.']])
+
+i='bulletin-naissance-antoine-rapinat'
+page(i,i,f(i),"1961 : la mairie recopie sa naissance",[0,0,1154,777],
+ "Pour son dossier, la mairie de Saint-Dizier recopie en 1961 l’acte de 1893.",
+ [('naissance','epoux','L’enfant','Le dix octobre mil huit cent quatre-vingt-treize est né en cette commune Rapinat Antoine','',[[390,240,1070,345]]),
+  ('parents','parent','Les parents','de Rapinat Jean, maçon, âgé de trente-neuf ans, et de Anne Guillot, son épouse, âgée de trente-cinq ans, domiciliés à Puy-Maury','',[[385,365,1100,475]]),
+  ('delivre','lieu','La copie','En mairie, le vingt-neuf juillet mil neuf cent soixante et un','',[[430,515,1100,555]])],
+ ["{naissance|Le dix octobre mil huit cent quatre-vingt-treize est né en cette commune Rapinat Antoine}, {parents|de Rapinat Jean, maçon, âgé de trente-neuf ans, et de Anne Guillot, son épouse, âgée de trente-cinq ans, domiciliés ensemble à Puy-Maury en cette commune}. {delivre|En mairie, le vingt-neuf juillet 1961}."],
+ cote='Archives nationales, base Léonore, dossier de Légion d’honneur',
+ apports=[['Lu','Sa naissance et ses parents.']])
+
+i='dossier-legion-honneur-antoine-rapinat-autres-pages'
+_m,q1,q2=montage('Rapinat-legion-dossier-montage.jpg',[(f(i,1),(0,50,1154,1480)),(f(i,3),(0,60,1154,1560))])
+_p=lambda x0,y0,x1,y1:[x0,y0-50,x1,y1-50]            # couverture
+_t=lambda x0,y0,x1,y1:[x0,y0+1384,x1,y1+1384]         # titre de traitement
+page(i,i,_m,"1961 : la couverture du dossier et le titre de paiement",[0,0,1154,2944],
+ "En haut, la couverture du dossier. En bas, le titre qui permet à Antoine de toucher son traitement à la perception de Pons. Il y signe lui-même, à 68 ans.",
+ [('nom','epoux','Antoine Rapinat','Nom : Rapinat ; prénoms : Antoine ; né le 10 octobre 1893 à Saint-Dizier-les-Domaines (Creuse)','',[_p(390,125,1090,390)]),
+  ('decret','parent','La Légion d’honneur','Chevalier : décret du 7 juillet 1961, Journal officiel du 11 ; ministère des Armées, 5 titres de guerre ; sergent d’infanterie de marine, à Pons','',[_p(200,495,1035,650)]),
+  ('mort','lieu','La mort','DCD le 11-11-74','Ajouté en rouge après sa mort, pour fermer le dossier.',[_p(715,1305,1085,1375)]),
+  ('signature','epoux','Sa signature','A. Rapinat','',[_t(620,420,1030,520)]),
+  ('residence','lieu','Il habite Pons','Résidence : Pons (Charente-Maritime)','',[_t(185,410,420,515)]),
+  ('somme','parent','Ce que cela rapporte','10 nouveaux francs par an à partir du 1er janvier 1962, puis 20 à partir de 1964','',[_t(430,825,1010,920)]),
+  ('medaille','temoin','Il avait déjà la Médaille militaire','Était titulaire du traitement de M.M. n° 165.317','',[_t(185,1010,385,1200)])],
+ ["Couverture : {nom|Rapinat Antoine, né le 10 octobre 1893 à Saint-Dizier-les-Domaines, Creuse}. {decret|Chevalier : décret du 7 juillet 1961 ; ministère des Armées, 5 titres de guerre ; sergent d’infanterie de marine, Pons, Charente-Maritime}. {mort|DCD le 11-11-74}.",
+  "Titre de traitement : {signature|A. Rapinat}. {residence|Résidence : Pons, Charente-Maritime}. {somme|Somme annuelle : 10 NF ; 20,00 à compter du 1-1-64}. {medaille|Était titulaire du traitement de Médaille militaire n° 165.317}."],
+ cote='Archives nationales, base Léonore, dossier de Légion d’honneur',
+ apports=[['Lu','Sa signature, sa résidence et son numéro de Médaille militaire.']])
+
+i='journal-7e-colonial-1915-05-16'
+_m,q1,q2=montage('Rapinat-journal-7e-1915-montage.jpg',[(f(i,1),(1000,740,2000,1260)),(f(i,2),(0,130,1050,500))])
+page(i,i,_m,"Le lendemain : ce que les mines ont fait",[0,0,1050,904],
+ "Après la reprise des tranchées, le colonel refait le récit du 15 mai avec ce qu’il a appris des prisonniers et en inspectant les lieux.",
+ [('mines','lieu','Trois mines','L’ennemi a fait exploser sous nos tranchées trois grands fourneaux de mines','Un « fourneau » est une charge posée au bout d’une galerie creusée sous les lignes.',[[180,150,990,370]]),
+  ('effet','doute','Des sections ensevelies','Ces fourneaux ont recouvert les tranchées, chacun sur une cinquantaine de mètres de long, enterrant des sections entières','Jean disparaît ce jour-là. Il est peut-être resté sous ces terres, mais aucun document ne le dit.',[[180,375,990,520],[225,549,995,640]])],
+ ["{mines|L’ennemi a fait exploser sous nos tranchées trois grands fourneaux de mines : l’un, le plus puissant, à peu près au centre de la face Nord, un plus à l’Est, entre le précédent et la route de Vouziers, le troisième à l’Ouest devant le pan coupé}.",
+  "{effet|Ces fourneaux ont fait sauter nos tranchées ou les ont recouvertes, chacun sur une cinquantaine de mètres de long, enterrant sur ces étendues des sections entières que les travaux de déblaiement découvrent}."],
+ cote='Service historique de la Défense, 26 N 864/13, journal du 7e régiment d’infanterie coloniale',
+ apports=[['Lu','Comment les tranchées ont disparu ce soir-là.']])

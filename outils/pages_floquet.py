@@ -1,4 +1,5 @@
 """Papiers Floquet annotés (nuit du 28/12). Coordonnées lues sur un agrandissement : (x0,y0,échelle) les ramène à l'image."""
+from PIL import Image
 from pages import page,b,SI,montage
 
 def lire(fe,titre,resume,cadre,vue,passages,lignes,n=1,apports=None,aide='',mots=None,fichier=None,doc=None,qui='',h=22):
@@ -237,7 +238,7 @@ lire('mariage-charles-geoffroy-demaison-1843',"Charles Geoffroy, maçon, épouse
 # ---------- fiches matricules (coordonnées lues sur une vue de 1100 px de large)
 V1=(0,0,0.6471);V2=(0,0,0.6344)
 def fiche(fe,titre,resume,passages,lignes,vue,cadre=None,apports=None,mots=None,h=14):
-    lire(fe,titre,resume,cadre or [120,60,1560,2300],vue,passages,lignes,apports=apports,mots=mots,h=h)
+    lire(fe,titre,resume,cadre or [0,0,*Image.open(SI+fe+'-1.jpg').size],vue,passages,lignes,apports=apports,mots=mots,h=h)
 
 fiche('registre-matricule-francois-floquet-1879-frere-pierre',"François, le frère condamné puis réhabilité",
  "La fiche militaire de François, frère de Pierre. Elle raconte une condamnation à 16 ans, deux ans et demi d’Algérie, une réhabilitation et la poste.",
@@ -247,7 +248,7 @@ fiche('registre-matricule-francois-floquet-1879-frere-pierre',"François, le fr�
   ('corps','temoin','Son physique',"1 m 62, cheveux et yeux châtain foncé, menton à fossette, visage ovale","",[(670,235,1000,235),(670,255,1000,255),(670,278,1000,278),(670,303,900,303)]),
   ('peine','doute','La condamnation',"Condamné le 27 octobre 1895 par la cour d’assises de la Creuse à un an de prison pour vol, admis à la libération conditionnelle","Il avait 16 ans.",[(125,600,650,600),(125,623,640,623),(125,645,660,645),(125,668,660,668),(125,690,450,690)]),
   ('algerie','lieu','Le service en Algérie',"Incorporé au 1er bataillon d’infanterie légère d’Afrique le 7 décembre 1900 ; campagne en Algérie jusqu’au 19 janvier 1903","Les « bataillons d’Afrique » recevaient les jeunes gens déjà condamnés.",[(125,708,540,708),(135,750,620,750),(135,772,625,772),(135,793,630,793),(125,815,650,815),(125,833,650,833)]),
-  ('rehab','temoin','La réhabilitation',"Réhabilité par la cour d’appel d’Agen le 4 novembre 1903","La condamnation est effacée.",[(185,916,620,916),(115,938,625,938),(150,962,600,962),(150,983,560,983)]),
+  ('rehab','temoin','La réhabilitation',"Réhabilité par la cour d’appel d’Agen le 4 novembre 1903","La condamnation est effacée. Agen, sans doute parce que le 7e de ligne était en garnison à Cahors.",[(185,916,620,916),(115,938,625,938),(150,962,600,962),(150,983,560,983)]),
   ('postes','lieu','La poste',"Facteur à Bétête ; affecté au Trésor et postes aux armées en 1917 ; libéré le 10 novembre 1928","",[(120,1018,580,1018),(130,1195,560,1195),(130,1222,560,1222),(130,1245,560,1245),(130,1265,560,1265),(130,1286,560,1286),(320,1390,470,1390)])],
  ["{nom|Floquet François, matricule 934}. {ne|Né le 15 juin 1879 à Boussac-Bourg, résidant à La Cellette, cultivateur}, {parents|fils de Pierre et de Dumery Madeleine}. {corps|1 m 62, cheveux et yeux châtain foncé, menton à fossette, visage ovale}.",
   "{peine|Condamné le 27 octobre 1895 par la cour d’assises de la Creuse à un an de prison pour vol (libération conditionnelle)}. {algerie|Incorporé au 1er bataillon d’infanterie légère d’Afrique le 7 décembre 1900, puis au 7e de ligne, en congé le 19 septembre 1903}.",
@@ -308,7 +309,106 @@ fiche('registre-matricule-pierre-gabriel-floquet-1876-frere-pierre',"Pierre Gabr
   ('exempt','doute','Exempté',"Exempté en 1897 pour « arthrite chronique du coude droit et pointe de hernie à droite »","",[(100,462,620,462),(100,485,580,485)]),
   ('aux','lieu','Repris en 1917',"Classé service auxiliaire le 27 mars 1917 pour « ankylose incomplète du coude droit » ; incorporé au 112e d’artillerie","",[(105,1173,555,1173),(105,1192,555,1192),(105,1210,555,1210),(105,1228,555,1228),(105,1248,555,1248)]),
   ('agri','lieu','À la ferme',"Détaché agricole à La Cellette le 1er décembre 1917 ; démobilisé le 7 février 1919","",[(105,1268,555,1268),(105,1290,555,1290),(105,1308,555,1308),(105,1328,555,1328),(105,1348,300,1348)]),
-  ('medaille','temoin','La médaille',"Certificat de bonne conduite et médaille commémorative","",[(115,1372,560,1372),(115,1452,520,1452)])],
+  ('medaille','temoin','La médaille',"Certificat de bonne conduite et médaille commémorative","",[(115,1372,560,1372),(115,1434,520,1434)])],
  ["{nom|Floquet Pierre Gabriel, matricule 1856}. {ne|Né le 18 novembre 1876 à Boussac-Bourg, résidant à Tercillat, cultivateur}, {parents|fils de Pierre et de Dumery Madeleine}.",
   "{exempt|Exempté en 1897 pour une arthrite du coude droit et une hernie}. {aux|Classé service auxiliaire le 27 mars 1917, incorporé au 112e d’artillerie}. {agri|Détaché agricole à La Cellette le 1er décembre 1917, démobilisé le 7 février 1919}. {medaille|Certificat de bonne conduite, médaille commémorative}."],V2,
  apports=[['Lu',"Son exemption, son service et sa démobilisation."]])
+
+# ---------- baptêmes et naissances (coordonnées de l'image d'origine)
+O=(0,0,1)
+lire('bapteme-jeanne-floquet-1676-vijon',"Jeanne, fille de Silvain (1676)",
+ "Le baptême de Jeanne, en novembre 1676 à Vijon. Ses deux parents sont nommés, et mariés.",
+ [1045,995,1925,1280],O,
+ [('date','lieu','La date',"Le 9 novembre 1676 a été baptisée Jeanne","",[(1115,1088,1875,1055,14)]),
+  ('parents','parent','Les parents',"fille de Silvain Floquet et de Marguerite Desbordes, sa femme","Le même couple que les parents de Jean, l’ancêtre direct.",[(1115,1116,1880,1072,14)]),
+  ('marraine','temoin','La marraine',"Parrain (nom mal lisible) et marraine, Jeanne Desbordes (lecture probable)","Sans doute une parente de la mère.",[(1117,1140,1750,1093,13)]),
+  ('cure','temoin','Le curé',"fait par moi, curé soussigné ; le parrain et la marraine ne savent pas signer","",[(1120,1164,1868,1114,13),(1120,1188,1720,1153,13)])],
+ ["{date|Le 9 novembre 1676 a été baptisée Jeanne}, {parents|fille de Silvain Floquet et de Marguerite Desbordes, sa femme}. {marraine|Son parrain … et sa marraine Jeanne Desbordes}. {cure|Fait par moi, curé de Vijon ; le parrain et la marraine ont dit ne savoir signer}."],
+ apports=[['Lu',"Les prénoms, les parents et la date."],['Lecture probable',"Le nom de la marraine."]],
+ mots=[['Marguillier',"Celui qui tient les comptes de l’église."]])
+
+lire('bapteme-jeanne-floquet-1680-vijon',"Une autre Jeanne (1680)",
+ "En mars 1680, Silvain et Marguerite font baptiser une autre fille appelée Jeanne. Le curé a laissé en blanc le nom de la mère.",
+ [1045,590,1825,800],O,
+ [('date','lieu','La date',"Le treizième de mars 1680 a été baptisée Jeanne","",[(1085,650,1755,616,14)]),
+  ('parents','parent','Les parents',"fille de Silvain Floquet et de Marguerite … sa femme","Le nom de famille de la mère est resté en blanc : un trait le remplace.",[(1078,676,1785,636,14)]),
+  ('cure','temoin','Le curé',"Signé par le curé ; les parrain et marraine ne savent pas signer","",[(1078,701,1780,663,13),(1078,722,1760,683,13),(1078,742,1760,705,13)])],
+ ["{date|Le 13 mars 1680 a été baptisée Jeanne}, {parents|fille de Silvain Floquet et de Marguerite …, sa femme}. {cure|Fait par moi, curé ; le parrain et la marraine ont dit ne savoir signer}."],
+ apports=[['Lu',"Les prénoms, le père et la date."],['Non écrit',"Le nom de famille de la mère."]])
+
+def Z(h,*ls): return [(a,b_,c,d,h) for a,b_,c,d in ls]
+
+lire('naissance-leonard-floquet-1769',"Léonard, fils de François et de Berthe (1769)",
+ "Le baptême de Léonard à Clugnat. Son père est métayer, son parrain est son grand-père Savignat.",
+ [415,772,1110,1032],O,
+ [('date','lieu','La date',"Le 6 janvier 1769 est né et a été baptisé","",Z(14,(438,803,1056,787),(435,840,1042,821))),
+  ('parents','parent','Les parents',"Léonard, fils de François Floquet et de Gilberthe Savignat, sa femme, métayer","Au mariage de 1768, sa mère est appelée Berthe.",Z(14,(433,877,1093,848))),
+  ('lieu','lieu','La métairie',"au domaine de Bussière, en cette paroisse","",Z(14,(438,914,720,903))),
+  ('parrain','temoin','Le parrain et la marraine',"Léonard Savignat, son grand-père, et Anne Grandjean, sa tante par alliance, qui ne savent signer","Anne Grandjean s’est mariée le même jour que Berthe, avec René Savignat.",Z(14,(730,903,1078,890),(433,951,1067,930),(433,985,1083,959),(430,1019,620,1012)))],
+ ["{date|Le 6 janvier 1769 est né et a été baptisé} {parents|Léonard, fils de François Floquet et de Gilberthe Savignat sa femme, métayer} {lieu|au domaine de Bussière en cette paroisse}. {parrain|A été parrain Léonard Savignat son grand-père, et marraine Anne Grandjean sa tante par alliance, lesquels n’ont su signer}."],
+ apports=[['Lu',"Les parents, le lieu et le parrain."],['Confirme',"Le mariage de 1768 : le grand-père est bien Léonard Savignat."]],
+ mots=[['Métayer',"Il cultive la terre d’un autre et partage la récolte."]])
+
+lire('naissance-michel-floquet-frere-ernestine',"Michel, le frère aîné d’Ernestine",
+ "L’acte de naissance de Michel en 1893. En marge, son mariage de 1919 et son décès de 1965.",
+ [20,90,1040,530],O,
+ [('date','lieu','La date',"Le 18 février 1893, à 2 heures du matin, au domicile de son père à Viviers","",Z(12,(337,108,1005,112),(337,190,1005,197),(337,206,720,210),(337,247,760,250))),
+  ('parents','parent','Les parents',"de Pierre Floquet, cultivateur, 24 ans, et de Zélie Geoffroy, son épouse, 19 ans","",Z(12,(337,268,1005,278),(337,294,800,298))),
+  ('prenom','epoux','L’enfant',"prénom de Michel","",Z(12,(337,325,720,328))),
+  ('grandpere','temoin','Le grand-père témoin',"Floquet Pierre, fermier, 52 ans, à Viviers, grand-père paternel ; il ne sait pas signer","",Z(12,(337,347,1005,352),(337,369,1005,374),(337,389,620,393),(337,478,1000,490))),
+  ('mariage','epoux','En marge : le mariage',"Marié à Châtelus le 2 décembre 1919 avec Marie Germaine Gendraux","Une épouse que l’arbre ne connaissait pas encore.",Z(11,(97,284,172,246),(86,333,260,236),(86,371,292,246),(94,390,247,317))),
+  ('deces','parent','En marge : le décès',"Décédé à Genouillac le 23 juin 1965","",Z(11,(127,446,322,386),(146,480,315,423)))],
+ ["{date|Le 18 février 1893, deux heures du matin, à Viviers}, {parents|de lui déclarant, Pierre Floquet, cultivateur, et de Zélie Geoffroy son épouse, 19 ans}, a été déclaré {prenom|Michel}.",
+  "{grandpere|En présence de Floquet Pierre, fermier, 52 ans, grand-père paternel, qui a dit ne savoir signer}. {mariage|En marge : marié à Châtelus le 2 décembre 1919 avec Marie Germaine Gendraux}. {deces|Décédé à Genouillac le 23 juin 1965}."],
+ apports=[['Nouveau',"Sa femme et la date de sa mort."],['Lu',"L’adresse de la famille en 1893 : Viviers, à Tercillat."]])
+
+lire('naissance-zelie-geoffroy',"La naissance de Zélie (1873)",
+ "L’acte de Marie-Zélie Geoffroy, née à Clugnat en 1873. La marge donne sa mort en 1966.",
+ [30,885,940,1310],O,
+ [('date','lieu','La date et le lieu',"Déclarée le 6 septembre 1873 ; née le jour même à 7 heures du matin, au Courtioux","",Z(11,(309,923,919,923),(309,1045,919,1047),(287,1067,900,1068))),
+  ('pere','parent','Le père',"Étienne Geoffroy, maçon, 28 ans, au Courtioux","",Z(11,(706,997,926,997),(287,1021,925,1022))),
+  ('mere','parent','La mère',"Marie Berthomier, 22 ans, sa femme","",Z(11,(296,1093,935,1095),(287,1117,720,1118))),
+  ('prenom','epoux','L’enfant',"prénoms de Marie-Zélie","",Z(11,(300,1140,880,1142))),
+  ('temoins','temoin','Les témoins',"Louis Brunet, instituteur, et Claude Cousset, limonadier","",Z(11,(290,1165,925,1167),(287,1188,925,1190))),
+  ('deces','parent','En marge',"Décédée à Châtelus-Malvaleix le 19 mai 1966","Cela concorde avec la table des successions.",Z(11,(68,1064,240,1064),(68,1088,240,1088),(68,1113,278,1113))),
+  ('signe','temoin','La signature',"Geoffroy","Étienne signe.",Z(16,(322,1292,440,1292)))],
+ ["{date|Le 6 septembre 1873, née le jour même au Courtioux}. {pere|Comparant Étienne Geoffroy, maçon, 28 ans}, {mere|et Marie Berthomier sa femme, 22 ans}. {prenom|Prénoms : Marie-Zélie}. {temoins|Témoins : Louis Brunet, instituteur, et Claude Cousset, limonadier}. {signe|Signé Geoffroy}. {deces|En marge : décédée à Châtelus-Malvaleix le 19 mai 1966}."],
+ apports=[['Lu',"Ses parents, son village et la date de sa mort."]])
+
+_m,m1,m2=montage('Furet-naissance-1813-montage.jpg',[(SI+'naissance-marie-furet-1813-1.jpg',(1180,1180,1970,1400)),(SI+'naissance-marie-furet-1813-2.jpg',(60,20,960,400))])
+page('naissance-marie-furet-1813','naissance-marie-furet-1813',_m,"La naissance de Marie Furet (1813)",[0,0,900,614],
+ "L’acte commence au bas d’une page et se termine en haut de la suivante. Les deux bandes sont mises bout à bout.",
+ [('date','lieu','La date',"Le 26 octobre 1813, à 10 heures, à Saint-Silvain-Bas-le-Roc","",[m1(1222,1208,1942,1200,14),m1(1220,1251,1947,1236,14),m1(1220,1284,1945,1270,14)]),
+  ('pere','parent','Le père',"Jean Furet, 40 ans, cultivateur à La Roche","",[m1(1222,1318,1950,1304,14),m1(1220,1349,1914,1335,14)]),
+  ('enfant','epoux','L’enfant',"une fille née le jour même à 4 heures du matin","",[m1(1222,1375,1942,1361,12),m2(291,68,921,55,14)]),
+  ('mere','parent','La mère',"Marie Brody, son épouse","",[m2(278,104,921,94,14)]),
+  ('prenom','epoux','Le prénom',"Marie Furet","Son acte de mariage la dit née en 1816 ; c’est celui-ci qui a raison.",[m2(285,139,928,129,14),m2(89,145,246,180,16)]),
+  ('temoins','temoin','Les témoins',"Antoine Bonneaud, 40 ans, cultivateur, et Gilbert Chambreaud, 50 ans, tisserand à La Roche ; personne ne signe","",[m2(288,171,934,161,14),m2(288,206,953,190,14),m2(288,235,895,226,14),m2(288,264,953,251,14),m2(288,300,895,283,14)])],
+ ["{date|Le vingt-six octobre 1813, devant le maire de Saint-Silvain-Bas-le-Roc}, {pere|a comparu Jean Furet, quarante ans, cultivateur à La Roche}, {enfant|qui a présenté une enfant du sexe féminin née à quatre heures du matin}, {mere|de Marie Brody son épouse}, {prenom|prénommée Marie Furet}. {temoins|Témoins : Antoine Bonneaud et Gilbert Chambreaud ; le père et les témoins ne savent signer}."],
+ apports=[['Lu',"La date exacte et les parents."]])
+
+# ---------- tables décennales
+lire('table-decenale-mariage-floquet-dumery',"Table des mariages : Floquet et Dumery",
+ "La liste des mariages de Préveranges sur dix ans. Deux Floquet s’y marient : Pierre en 1868, et une Marie en 1869.",
+ [960,60,1730,960],O,
+ [('pierre','epoux','Le mariage de 1868',"Floquet, Pierre et Dumery, Madeleine, 10 août 1868","Les grands-parents d’Ernestine.",Z(17,(980,934,1712,917))),
+  ('marie','temoin','Une Marie Floquet',"Dumontet, Jacques et Floquet, Marie, 15 novembre 1869","Le lien avec Pierre n’est pas établi.",Z(17,(980,748,1712,731)))],
+ ["{marie|Dumontet, Jacques et Floquet, Marie : 15 novembre 1869}.","{pierre|Floquet, Pierre et Dumery, Madeleine : 10 août 1868}."],
+ apports=[['Lu',"Les noms et la date."],['À chercher',"Qui était cette Marie Floquet."]],
+ mots=[['Table décennale',"La liste, sur dix ans, des naissances, mariages et décès d’une commune."]])
+
+lire('table-decenale-naissance-pierre-floquet',"Table des naissances : Pierre Floquet",
+ "La liste des naissances de Préveranges. Pierre y est, avec d’autres Floquet nés ces années-là.",
+ [215,795,810,980],O,
+ [('pierre','epoux','Pierre',"Floquet Pierre, 27 août 1868","Le père d’Ernestine. Il est né dix-sept jours après le mariage de ses parents.",Z(14,(322,948,775,944))),
+  ('autres','temoin','D’autres Floquet',"Joseph, 25 août 1868 ; Solange Madeleine, 12 novembre 1864 ; Marie, 10 juin 1872 ; Marie, 29 mai 1872","Plusieurs familles Floquet vivent à Préveranges ; aucun lien n’est établi ici.",Z(14,(322,822,775,820),(322,855,780,852),(322,886,775,884),(322,917,775,914)))],
+ ["{autres|Floquet Joseph, 25 août 1868. Floquet Solange Madeleine, 12 novembre 1864. Floquet Marie, 10 juin 1872. Floquet Marie, 29 mai 1872.}","{pierre|Floquet Pierre, 27 août 1868.}"],
+ apports=[['Lu',"Les noms et les dates."],['Non dit',"La table ne nomme pas les parents."]])
+
+lire('tabledecenale-naissance-floquet-ernestine',"Table des naissances : Ernestine et Jean André",
+ "La liste des naissances de La Cellette. Sous Ernestine, un Jean André né en 1902 que l’arbre ne connaissait pas.",
+ [945,255,1610,430],O,
+ [('ernestine','epoux','Ernestine',"Floquet Angèle Ernestine, 22 septembre 1900","",Z(13,(1000,367,1545,367))),
+  ('jean','temoin','Jean André',"Floquet Jean André, 12 mars 1902","Un frère, ou un cousin : la table ne nomme pas les parents.",Z(13,(1000,396,1198,394),(1385,396,1540,394)))],
+ ["{ernestine|Floquet Angèle Ernestine : 22 septembre 1900}.","{jean|Floquet Jean André : 12 mars 1902}."],
+ apports=[['Lu',"Les deux noms et les dates."],['Nouveau',"Un Jean André Floquet, né deux ans après Ernestine dans la même commune."]])

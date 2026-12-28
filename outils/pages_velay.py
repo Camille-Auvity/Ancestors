@@ -2,11 +2,11 @@
 from PIL import Image
 from pages import page,SI
 
-def V(fe,titre,resume,cadre,passages,n=1,apports=None,mots=None,lignes=None,aide=''):
+def V(fe,titre,resume,cadre,passages,n=1,apports=None,mots=None,lignes=None,aide='',suf=''):
     """passages = (role, label, lu, note, [zones x0,y0,x1,y1]) ; role : epoux, parent, temoin, lieu, date, doute."""
     f=SI+f'{fe}-{n}.jpg';w,h=Image.open(f).size;k=max(w/1000,h/1400)
     P=[(f'p{i}','lieu' if r=='date' else r,lab,lu,note,z) for i,(r,lab,lu,note,z) in enumerate(passages)]
-    page(fe,fe,f,titre,cadre,resume,P,lignes or ['{p%d|%s}'%(i,p[3]) for i,p in enumerate(P)],k=k,mots=mots or [],apports=apports or [],aide=aide)
+    page(fe+suf,fe,f,titre,cadre,resume,P,lignes or ['{p%d|%s}'%(i,p[3]) for i,p in enumerate(P)],k=k,mots=mots or [],apports=apports or [],aide=aide)
 
 LAT=[['Latin',"Les curés de Rasteau écrivent en latin jusqu’au XVIIIe siècle."]]
 
@@ -656,3 +656,97 @@ M('mariage-antoine-jacques-vellein-marie-coste-orange-1833-07-08-page2',"Le rema
   ('parent','Elle ne signe pas',"non l’épouse, qui a dit ne savoir signer","",[[270,412,940,458]]),
   ('parent','La signature',"Vellein","Antoine signe en grandes lettres détachées.",[[315,478,505,530]])],
  n=1,apports=[['Lu',"Les témoins et la signature d’Antoine."]],mots=[])
+
+# ---------- les Saumade de Pompignan (Gard)
+SAU=[['Vicaire',"Le prêtre qui seconde le curé."],['Parrin, marrine',"Parrain et marraine, dans la langue du Midi."]]
+def P_(fe,titre,resume,cadre,passages,apports=None,mots=SAU,n=1,suf=''):
+    V(fe,titre,resume,cadre,passages,n=n,suf=suf,apports=apports or [['Lu',"Les passages surlignés."]],mots=mots)
+P_('bapteme-gratie-saumade-1642',"Le baptême de Gratie Saumade",
+ "En mars 1642, à Pompignan, Antoine Saumade et Jeanne Alary font baptiser une fille.",[60,60,505,260],
+ [('date','La date',"L’an mil six cent quarante-deux et le quatrième jour du mois de mars","",[[140,92,500,150]]),
+  ('epoux','L’enfant',"a été baptisée Gratie Saumade","",[[135,138,500,162]]),
+  ('parent','Les parents',"fille d’Antoine [Saumade] et Jeanne Alary","Le curé écrit « Jaune Alari ».",[[135,160,500,184]]),
+  ('temoin','Parrain et marraine',"le parrin Pierre Couret, la marrine Gratie Bruguière","L’enfant reçoit le prénom de sa marraine.",[[135,184,500,224]])])
+P_('bapteme-antoine-saumade-1665',"Le baptême d’Antoine Saumade",
+ "Antoine naît le 2 avril 1665 et est baptisé le 7. Il est le fils de Louis et de Françoise Bouvier.",[545,225,880,340],
+ [('date','La naissance',"Le second avril est né","",[[560,243,720,262]]),
+  ('epoux','L’enfant',"Anth[oine] Saumade, fils légitime","",[[720,243,878,262]]),
+  ('parent','Les parents',"de Louis et Françoise Bouvière, de Guillauman","Guillauman est le mas de la famille.",[[558,262,878,281]]),
+  ('date','Le baptême',"et a été baptisé le 7e du courant","",[[558,281,878,297]]),
+  ('temoin','Parrain et marraine',"son parrain Anth[oine] Saumade, sa marraine Cath[erine] Cavalière","",[[558,298,878,317]])])
+P_('bapteme-louis-saumade-1697',"Le baptême de Louis Saumade",
+ "L’aîné connu d’Antoine et de Marie Granier, baptisé en janvier 1697.",[495,165,955,285],
+ [('date','La date',"l’an mil six cent quatre-vingt dix-sept et le dix-septième janvier","",[[565,176,945,200]]),
+  ('epoux','L’enfant',"baptisé Louis Saumade, né le onzième dudit mois","",[[562,200,945,222],[500,192,555,232]]),
+  ('parent','Les parents',"fils d’Antoine et de Marie Granier, sa femme","",[[562,212,945,232]]),
+  ('temoin','Parrain et marraine',"son parrain Louis Saumade, sa marraine Marguerite Teyssèdre de Ferrières","",[[562,220,945,250]]),
+  ('parent','Les signatures',"Saumade, Granier","La famille sait signer.",[[600,248,925,280]])])
+P_('bapteme-antoine-saumade-1699',"Le baptême d’Antoine Saumade, en 1699",
+ "Un autre fils d’Antoine, baptisé en octobre 1699. La marge dit qu’il meurt en août 1707, à sept ans.",[495,245,950,360],
+ [('date','La date',"l’an mil six cent quatre-vingt dix-neuf, le sept d’octobre est né","",[[570,262,945,282]]),
+  ('epoux','L’enfant',"Antoine Saumade","",[[570,276,780,296],[500,252,575,292]]),
+  ('parent','Les parents',"fils de Louis et Marie Granier, sa femme, de Guillauman","Le curé se trompe : le père est Antoine, Louis est le grand-père.",[[700,276,945,298]]),
+  ('temoin','Parrain et marraine',"son parrain le sieur Jean Granier de Ferrières, sa marraine Jeanne Alary sa grand-mère","Jeanne est en fait son arrière-grand-mère.",[[570,294,945,320]]),
+  ('parent','Les signatures',"Saumade, Granier","",[[640,322,940,352]])])
+P_('bapteme-joseph-saumade-1714',"Le baptême de Joseph Saumade",
+ "Joseph, fils d’Antoine et de Marie Granier, naît en janvier 1714. Il aura deux fils, Jean et Joseph.",[80,130,505,245],
+ [('date','La naissance',"Le 28 de jan[vier] de l’an 1714 est né","",[[195,154,350,176]]),
+  ('epoux','L’enfant',"Joseph Saumade","",[[350,154,500,176],[95,142,192,176]]),
+  ('parent','Les parents',"fils [d’Antoine] et Marie Granier, sa femme","",[[195,168,500,190]]),
+  ('temoin','Parrain et marraine',"son parrain Louis Saumade, sa marraine Jeanne Garone","",[[195,182,500,215]])])
+P_('mariage-roussel-saumade-1636',"Le mariage de Françoise Saumade",
+ "Le plus vieil acte de la famille Saumade, en latin : en 1636, Françoise épouse Étienne Roussel.",[60,60,520,590],
+ [('date','Le premier ban',"Anno millesimo sexcentesimo trigesimo sexto et die quarta mensis maii","« L’an 1636, le 4 mai » : première annonce.",[[135,78,505,126]]),
+  ('epoux','Le marié',"Stephanum Roussel, filium Joannis et Joannae Barinae","Étienne Roussel, fils de Jean et de Jeanne Barin.",[[135,145,515,180]]),
+  ('epoux','La mariée',"Franciscam Saumade, filiam quondam Joannis et Gratiae","Françoise, fille de feu Jean Saumade et de Gratie.",[[135,180,515,218]]),
+  ('date','Le mariage',"die decima octava mensis Junii","Le 18 juin.",[[135,310,515,352]]),
+  ('temoin','Les témoins',"Pierre Roussel et Antoine Barin","",[[135,470,515,535]]),
+  ('temoin','Le prêtre',"Bernardus, vicarius","Le vicaire Bernard.",[[200,538,500,580]])],
+ mots=[['Quondam',"« Feu », en latin."],['Ban',"Annonce du mariage à l’église."]])
+
+# ---------- les Saumade au XVIIIe siècle (Pompignan) et les Dufour (Claret)
+P_('bapteme-jean-saumade-1746',"Le baptême de Jean Saumade",
+ "Jean, fils de Joseph Saumade, cardeur, naît en octobre 1746. L’acte commence en bas de la page.",[510,500,895,562],
+ [('epoux','L’enfant',"Bapt[ême] de Jean Saumade","Dans la marge.",[[515,512,600,540]]),
+  ('date','La date',"L’an mil sept cens quarante six et le vingt et six octobre","",[[596,511,893,524]]),
+  ('parent','Le père',"a été baptisé Jean Saumade né le jour d’hier, fils naturel et légitime de Joseph Saumade, cardeur de Pompignan","Le cardeur démêle la laine avant qu’on la file. La mère est nommée à la page suivante.",[[594,523,893,552]])],
+ mots=[['Cardeur',"Ouvrier qui démêle la laine."]])
+P_('bapteme-jean-saumade-1746',"La suite du baptême de Jean",
+ "La page suivante nomme la mère et les parrain et marraine.",[100,0,520,110],
+ [('parent','La mère',"et de Marguerite Baume Frezol","",[[190,32,440,48]]),
+  ('temoin','Parrain et marraine',"son parrain Jean Saumade son oncle, ménager de Guillauman ; sa marraine Claire Baume Frezol sa tante","",[[190,48,520,76]]),
+  ('parent','Les signatures',"Saumade, Saumade","La famille signe.",[[375,78,505,102]])],n=2,suf='-suite',mots=[])
+P_('bapteme-joseph-saumade-1748',"Le baptême de Joseph Saumade, le menuisier",
+ "Deux ans après Jean, Joseph naît en décembre 1748. Il sera menuisier à Claret, et c’est l’ancêtre des Saumade d’Orange.",[505,215,900,335],
+ [('epoux','L’enfant',"B. de Joseph Saumade","Dans la marge.",[[505,226,575,258]]),
+  ('date','La date',"L’an mil sept cens quarante huit et le deuxième de décembre","",[[585,226,895,246]]),
+  ('parent','Les parents',"Joseph, fils de Joseph Saumade, cardeur, et de Marguerite Baume Frezol","",[[585,244,895,270]]),
+  ('temoin','Parrain et marraine',"son parrain Jean François Pépin, fermier à Valflaunès ; sa marraine Jeanne Aurières sa cousine","",[[590,268,895,305]])],
+ mots=[['Cardeur',"Ouvrier qui démêle la laine."],['Illittéré',"Qui ne sait pas signer."]])
+P_('bapteme-marie-rose-dufour-1772',"Le baptême de Marie Rose Dufour",
+ "En août 1772, à Claret, Joseph Saumade est parrain de la fille de Guillaume Dufour, aubergiste. L’acte commence en bas de la page de gauche.",[20,30,960,610],
+ [('epoux','L’enfant',"a été baptisée Marie Rose, née le jour d’hier","",[[70,542,490,566]]),
+  ('parent','Les parents',"fille de Guillaume Dufour, aubergiste, et de Marguerite Vitte","",[[70,564,490,590]]),
+  ('temoin','Le parrain',"Joseph Saumade, menuisier","L’homme qui épousera Marie Dufour, sa sœur.",[[550,42,750,62]]),
+  ('temoin','La marraine',"Marie Dufour, germaine de la baptisée","« Germaine » : sa sœur.",[[750,42,945,82]]),
+  ('parent','Les signatures',"Dufour, Saumade","",[[700,100,925,122]])],
+ mots=[['Germaine',"Sœur de sang."]])
+P_('bapteme-marie-rose-dufour-1789',"Le baptême d’une autre Marie Rose Dufour",
+ "En décembre 1789, Marie Dufour, femme de Joseph Saumade, est marraine. C’est la dernière fois qu’on la voit vivante.",[505,200,955,335],
+ [('epoux','L’enfant',"a été baptisée Marie Rose, née le trente du mois dernier","",[[550,205,950,232]]),
+  ('parent','Les parents',"fille de Joseph Dufour, fermier de la métairie de Millargues, et de Marie Teissier","",[[550,230,950,262]]),
+  ('temoin','Le parrain',"Jean Saumade, fermier du mas Neuf","",[[550,262,950,280]]),
+  ('temoin','La marraine',"Marie Dufour, épouse de Joseph Saumade, menuisier","",[[550,276,950,302]]),
+  ('parent','La signature',"Saumade","",[[820,300,940,322]])],mots=[['Métairie',"Ferme louée à un fermier."]])
+P_('mariage-saumade-senegat-1793',"Le second mariage de Joseph Saumade",
+ "Le 8 septembre 1793, sous la République, Joseph Saumade, menuisier veuf, épouse Marguerite Sénégat. L’acte commence en bas de page.",[490,700,985,810],
+ [('date','La date',"L’an mil sept cent quatre vingt treize et le huit septembre, l’an second de la République","",[[500,704,975,732]]),
+  ('epoux','Le marié',"Joseph Saumade, menuisier, âgé de quarante-cinq ans, natif de Pompignan","",[[500,728,975,756]]),
+  ('parent','Ses parents',"habitant à Claret, fils de Joseph Saumade, fermier de la métairie de Millargues","",[[500,754,975,808]])],
+ mots=[['L’an second',"La deuxième année de la République, 1793."]])
+P_('mariage-saumade-senegat-1793',"La mariée, Marguerite Sénégat",
+ "La page suivante nomme la mère du marié et la mariée.",[10,20,500,390],
+ [('parent','La mère du marié',"et de Marguerite Baume Frezol","",[[15,25,360,48]]),
+  ('epoux','La mariée',"a été marié avec Marguerite Sénégat, âgée de trente-sept ans, native de Montpellier","",[[15,46,475,108]]),
+  ('temoin','Les témoins',"des habitants de Claret, dont un tisserand de cadis et un aubergiste","Le cadis est un drap de laine.",[[15,110,475,188]]),
+  ('parent','Les signatures',"Sénégat, Saumade","",[[25,315,170,350]])],n=2,suf='-suite',mots=[['Cadis',"Drap de laine grossier."]])

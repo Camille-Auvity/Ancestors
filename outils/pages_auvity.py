@@ -307,9 +307,108 @@ pg('cotineau-touzet-1829','mariage-cotineau-touzet-1829',"Septembre 1829 : Vince
   ('mari','epoux','Lui',"Vincent Cotineau, né le 20 fructidor an IX, couvreur à Déguilly, fils de Michel, mort le 26 avril 1807, et de Jeanne Brun, morte en 1817","",[[400,748,1060,900]]),
   ('femme','epoux','Elle',"Marguerite Touzet, née le 20 juin 1813, fille de Jean Touzet, foulonnier, et de Catherine Boursault, morte le 10 décembre 1818","Elle vit avec son père au moulin des Paumes.",[[420,905,1050,1075]]),
   ('deces','date','Un décès oublié',"le décès de Jeanne Brun, à Déguilly, n’est pas au registre","Les témoins l’attestent.",[[1200,135,1840,265]]),
-  ('freres','temoin','Les frères de Vincent',"Gilbert Cotineau, laboureur, 32 ans, et Jean Cotineau, maçon, 28 ans, frères de l’époux","Avec deux autres Cotineau, propriétaires.",[[1200,428,1840,535]])],
+  ('freres','temoin','Les frères de Vincent',"Gilbert Cotineau, laboureur, 32 ans, et Jean Cotineau, maçon, 28 ans, frères de l’époux","Avec deux autres Cotineau, propriétaires.",[[1200,512,1840,610]])],
  ["{date|L’an mil huit cent vingt neuf le premier septembre} […] sont comparus 1° {mari|Vincent Cotineau né en cette commune le vingt fructidor an neuf, fils de Michel décédé en cette commune le vingt six avril mil huit cent sept, de Jeanne Brun décédée en cette commune en mil huit cent dix sept, couvreur demeurant à Déguilly} ;",
   "2° {femme|Marguerite Touzet née en cette commune le vingt juin mil huit cent treize, fille de Jean Touzet foulonnier et de Catherine Boursault décédée en cette commune le dix décembre mil huit cent dix huit} […] {deces|le décès de Jeanne Brun mère du futur époux […] ne se trouvant pas consigné au registre} […]",
   "[…] en présence de {freres|Gilbert Cotineau laboureur, âgé de trente deux ans, de Jean Cotineau maçon, âgé de vingt huit ans, frères de l’époux, demeurant à Déguilly}, d’un autre Jean Cotineau propriétaire à Déguilly et de Martin Louis Cotineau propriétaire au Monté."],
  1,cote='Archives départementales du Cher, Préveranges, 3E 1834, acte n° 21, vue 312',
  apports=[['Lu',"Les deux frères de Vincent et la mort de Michel en 1807."],['Lu',"Jeanne Brun est morte en 1817, sans acte au registre."]])
+
+# Tables décennales (coordonnées lues sur une réduction à 1600 px : f=1.125)
+pg('td-deces-denis','table-decenale-deces-auvitit-denis',"Table des décès : Denis Auvity, 1837",[60,40,1540,1090],
+ "La table de Saint-Palais range Denis en tête des A. La ligne du dessous donne une Françoise Auvity, morte en 1842.",
+ [('denis','date','Denis',"Auvity Denis, 24 décembre 1837","",[[145,198,775,233]]),
+  ('francoise','doute','Une Françoise',"Auvity Françoise, 5 août 1842","Peut-être une fille de Denis. L’acte reste à lire.",[[145,236,775,271]])],
+ ["N° 349. {denis|Auvity Denis, 24 décembre 1837}.","N° 350. {francoise|Auvity Françoise, 5 août 1842}."],
+ 1.125,apports=[['Lu',"La date du décès de Denis."],['À chercher',"L’acte de Françoise, Saint-Palais, 1842."]])
+
+pg('td-deces-gabriel','table-decenale-deces-gabriel-auvity',"Table des décès : Gabriel Auvity, 1895",[40,30,1560,1080],
+ "Gabriel meurt à L’Âge au début de 1895.",
+ [('gabriel','date','Gabriel',"Auvity Gabriel, 4 mars 1895","",[[70,392,780,428]])],
+ ["{gabriel|Auvity Gabriel, 4 mars 1895}."],
+ 1.125,apports=[['Lu',"La date du décès."]])
+
+pg('td-naissance-gabriel','table-decenale-naissance-gabriel-auvity',"Table des naissances : Gabriel Auvity, 1827",[10,40,1580,1150],
+ "Sur une page, les premières lettres de dix années de naissances à Préveranges. Les Auvity y sont nombreux ; Augustin, deux ans après Gabriel, est sans doute son frère.",
+ [('gabriel','date','Gabriel',"Auvity Gabriel, 13 novembre 1827","L’acte dit né le 11.",[[800,858,1330,896]]),
+  ('augustin','doute','Augustin',"Auvity Augustin, 6 septembre 1829","Probablement le fils de Denis recensé à Saint-Palais.",[[815,444,1340,482]])],
+ ["{augustin|Auvity Augustin, 6 septembre 1829} […] {gabriel|Auvity Gabriel, 13 novembre 1827}."],
+ 1.125,apports=[['Lu',"La date portée à la table."],['Probable',"Augustin, frère de Gabriel."]])
+
+pg('td-mariage-dagois','table-decenale-mariage-auvity-dagois',"Table des mariages : Louis et Catherine, 1881",[30,40,1560,1070],
+ "Les mariages de Préveranges, lettre A : cinq Auvity se marient entre 1876 et 1881.",
+ [('louis','epoux','Louis et Catherine',"Auvity Louis et Dagois Catherine, 8 novembre 1881","",[[135,216,750,264]])],
+ ["{louis|Auvity Louis et Dagois Catherine, 8 novembre 1881}."],
+ 1.125,apports=[['Lu',"La date du mariage."]])
+
+pg('td-naissance-louis','table-decenale-naissance-louis-auvity',"Table des naissances : Louis Auvity, 1857",[60,30,1560,1010],
+ "La table de 1853 à 1862 aligne les enfants Auvity, dont Louis et probablement son frère Jean.",
+ [('louis','date','Louis',"Auvity Louis, 18 janvier 1857","L’acte dit né le 17.",[[115,804,690,838]]),
+  ('jean','doute','Jean',"Auvity Jean, 24 mars 1854","Sans doute le frère de Louis, témoin à son mariage à 27 ans. Un autre Jean naît en 1856.",[[835,132,1340,166]])],
+ ["{louis|Auvity Louis, 18 janvier 1857}.","{jean|Auvity Jean, 24 mars 1854}."],
+ 1.125,apports=[['Lu',"La date portée à la table."],['Probable',"La naissance de Jean en 1854."]])
+
+pg('td-naissances-1863','table-naissances-auvity-preveranges-1863-1872',"Dix ans de naissances Auvity à Préveranges",[0,0,991,670],
+ "Au bas de la première page, deux enfants nés le même jour : Auguste et Louise, les jumeaux de Gabriel.",
+ [('jumeaux','parent','Des jumeaux',"Auvity Auguste et Auvity Louise, 22 mars 1863","Le recensement de 1872 leur donnait 9 ans à tous les deux.",[[60,560,405,605]]),
+  ('francois','doute','François',"Auvity François, 30 juillet 1867","Probablement le frère de Louis qui déclare la mort de Gabriel.",[[60,404,405,428]])],
+ ["{francois|Auvity François, 30 juillet 1867}.","{jumeaux|Auvity Auguste, 22 mars 1863. Auvity Louise, 22 mars 1863.}"],
+ 1,apports=[['Lu',"La naissance d’Auguste et de Louise le même jour."],['Probable',"La naissance de François."]])
+
+pg('td-mariage-alphonse','table-decenale-mariage-auvity-floquet-1924-chatelus-malvalei',"1924 et 1925 : deux mariages sur la même page",[230,190,1330,950],
+ "À Châtelus-Malvaleix, Alphonse Auvity épouse Léonie Floquet en décembre 1924. La ligne du dessous est le mariage de Justin Beaujard et d’Yvonne Rapinat, six semaines plus tard.",
+ [('alphonse','epoux','Alphonse et Léonie',"Auvity Alphonse et Floquet Léonie, 20 décembre 1924","Alphonse est le plus jeune frère de Victor.",[[260,722,1290,826]]),
+  ('beaujard','epoux','Justin et Yvonne',"Beaujard Justin et Rapinat Yvonne, 31 janvier 1925","D’autres ancêtres de la famille, côté Beaujard.",[[260,828,1290,922]])],
+ ["N° 2. {alphonse|Auvity Alphonse et Floquet Léonie, 20 décembre 1924}.","N° 3. {beaujard|Beaujard Justin et Rapinat Yvonne, 31 janvier 1925}."],
+ 1.199,apports=[['Lu',"Les deux dates."]])
+
+# Plans cadastraux (coordonnées lues sur une réduction à 1400 px)
+def plan(cle,fe,titre,resume,passages,lignes,l=3000,cadre=(0,0,1400,968),**k):
+    pg(cle,fe,titre,list(cadre),resume,[(a,'lieu',b,c,d,[z]) for a,b,c,d,z in passages],lignes,l/1400,**k)
+
+plan('plan-l-age','cadastre-l-age-plan',"Le plan de L’Âge",
+ "La section D de Préveranges, au début du XIXe siècle. Gabriel est métayer à L’Âge en 1872 ; Victor y naît en 1893, Gabriel y meurt en 1895.",
+ [('age','Le village de l’Âge',"« Vge de l’âge »","Quelques maisons en rouge. On ne sait pas laquelle était la leur.",[575,755,750,852]),
+  ('villeneuve','Villeneuve',"« Vge de Villeneuve »","Le hameau voisin.",[700,455,870,565])],
+ ["{age|Village de l’Âge}. {villeneuve|Village de Villeneuve}."],l=2000,
+ cote='Archives départementales du Cher, plan cadastral de Préveranges, 3 P 2626/19, section D2')
+
+plan('plan-mont','cadastre-mont-plan',"Le plan de Mont",
+ "La section E de Préveranges. La famille de Gabriel est recensée à Mont en 1861.",
+ [('mont','Le village de Mont',"« Mont Vge »","Les maisons sont en rouge. Aucune n’est identifiée comme la leur.",[490,500,705,645])],
+ ["{mont|Mont, village}."],l=2000,cote='Archives départementales du Cher, plan cadastral de Préveranges, 3 P 2626/21, section E2')
+
+plan('plan-petit-mallet','cadastre-petit-mallet-plan',"Le plan du Petit Mallet",
+ "Saint-Saturnin, section D3. Louis y est fermier quand naît Alphonse, en 1901.",
+ [('mallet','Le Petit Mallet',"« Vge du Pt Mallet »","",[335,80,485,270])],
+ ["{mallet|Village du Petit Mallet}."],l=2000,cadre=(0,0,1400,975),cote='Archives départementales du Cher, plan cadastral de Saint-Saturnin, 3 P 2673/21, section D3')
+
+plan('plan-simonet','cadastre-le-simonet-plan',"Le plan du Simonet",
+ "Saint-Palais, dans l’Allier. Denis meurt au Simonnet en 1837 ; Gabriel y est recensé en 1846 avec sa mère.",
+ [('simonet','Le Simonet',"« Le Simonet »","Deux bâtiments en rouge, près d’un chemin.",[560,528,712,572])],
+ ["{simonet|Le Simonet}."],l=2000,cadre=(0,0,1400,893),cote='Archives départementales de l’Allier, 3 P 3253, section A1')
+
+plan('plan-louze3','cadastre-louze-plan-b3',"Le plan de Louze",
+ "Préveranges, section B3. Louze est le hameau des Dagois, la famille de Catherine.",
+ [('louze','Le village de Louze',"« Vge de Louze »","",[792,690,962,790])],
+ ["{louze|Village de Louze}."],cadre=(0,0,1400,978),cote='Archives départementales du Cher, plan cadastral de Préveranges, 3 P 2626/09')
+
+plan('plan-louze4','cadastre-louze-plan-b4',"Le plan de Guilly",
+ "La feuille suivante de la section B montre Guilly, sans doute le Déguilly des actes, où vivent les Cotineau et les Rupon au début du XIXe siècle.",
+ [('guilly','Guilly',"« Vge de Guilly »","Très probablement Déguilly.",[152,195,300,247])],
+ ["{guilly|Village de Guilly}."],cadre=(0,0,1400,970),cote='Archives départementales du Cher, plan cadastral de Préveranges, 3 P 2626/10')
+
+plan('plan-villeneuve','cadastre-villeneuve-plan',"Le plan de Villeneuve",
+ "Préveranges, section D1. Le hameau où Catherine Dagois grandit.",
+ [('villeneuve','Villeneuve',"« Vge de Villeneuve »","",[345,712,492,795])],
+ ["{villeneuve|Village de Villeneuve}."],cadre=(0,0,1400,991),cote='Archives départementales du Cher, plan cadastral de Préveranges, 3 P 2626/18')
+
+plan('plan-loge-lande','cadastre-loge-lande-plan',"La loge de la Lande",
+ "Saint-Marien, section A1, à la limite du Cher. La loge de Michel Ripon porte le numéro A 55.",
+ [('loge','La loge de Michel Ripon',"« loge de la lande », parcelle 55","Une cabane et ses quelques parcelles, au bord d’un chemin.",[795,342,875,375])],
+ ["{loge|loge de la lande, 55}."],cadre=(0,0,1400,933),cote='Archives départementales de la Creuse, plan cadastral de Saint-Marien, 3 P 1940')
+
+plan('plan-loge-bougnat','cadastre-loge-bougnat-plan',"La loge du Grand Bougnat",
+ "Saint-Marien, section A4. La loge porte le numéro A 438.",
+ [('loge','La loge',"« loge du gd Bougnat »","",[490,725,582,755])],
+ ["{loge|loge du grand Bougnat}."],cadre=(0,0,1400,924),cote='Archives départementales de la Creuse, plan cadastral de Saint-Marien, 3 P 1940')

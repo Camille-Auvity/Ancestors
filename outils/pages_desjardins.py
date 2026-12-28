@@ -359,7 +359,7 @@ T2('deces-jacques-paul-tison-1776','tison-deces-1776',1,'La mort de Jacques Paul
  "Le curé Debrun note, en bas de la page de gauche, la mort d’un homme de soixante-dix ans. En haut à droite, une jeune femme dont Mathias Bara est l’oncle.",
  [('date','date','La date',"L’an mil sept cent septante-six, le vingt-quatre de décembre, est décédé à sept heures du matin","",[b(95,434,565,430,11),b(95,457,565,453,11)]),
   ('mort','epoux','Le défunt',"Jacques Paul Tison, âgé de septante ans","Septante : soixante-dix.",[b(95,479,565,475,11)]),
-  ('femme','parent','Sa femme',"Époux de Catherine Carrain, de cette paroisse","",[b(95,500,565,497,11)]),
+  ('femme','parent','Sa femme',"Époux de Catherine Carrain, de cette paroisse","Marie Thérèse, mariée en 1757, est fille de Marie Antoinette Cheval : Catherine Carrain est très probablement une seconde femme.",[b(95,500,565,497,11)]),
   ('enterre','lieu','L’enterrement',"Inhumé le vingt-cinq au cimetière de l’église","",[b(95,523,565,519,11),b(95,546,565,542,11)]),
   ('fils','parent','Son fils',"Jacques Tison, son fils, ouvrier","",[b(95,568,565,565,11)]),
   ('beaufils','parent','Le gendre',"Mathias Bara, son beau-fils, ouvrier","« Beau-fils » veut dire ici le mari de sa fille. Mathias a épousé Marie Thérèse Tison en 1757.",[b(95,590,565,588,11)]),
