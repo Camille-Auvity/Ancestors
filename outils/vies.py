@@ -1314,7 +1314,7 @@ Silvain est manœuvre à Puymaury, à Saint-Dizier-les-Domaines. En février 178
 @jejanicot
 Jeanne est la femme de Silvain Parisé, manœuvre à Puymaury. Elle est morte avant février 1782, quand sa fille Agathe se marie.
 @meardon
-Anne est la femme d'un Gilbert Auvity, au début du XVIIIe siècle. Leur fils Pierre naît vers 1710. Elle est morte avant mars 1734. Son nom est aussi écrit Merdon ou Mardon. Son mariage n'est pas retrouvé.
+Anne est la femme d'un Gilbert Auvity, au début du XVIIIe siècle. Leur fils Pierre naît sans doute à Culan en août 1717. Elle meurt probablement en janvier 1727 : un relevé signale à Culan, le 21, l'inhumation d'une Anne Meardon. Son nom est aussi écrit Merdon ou Mardon. Son mariage n'est pas retrouvé.
 @macotineau
 Martin est le père de Gilbert Cotineau, sabotier. Il est nommé au mariage de son fils à Préveranges, en février 1755. On ne sait rien de plus.
 @mgadeix

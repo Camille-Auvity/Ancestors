@@ -38,12 +38,12 @@ export function arbreEntier(){
  const vue={t:'L’arbre entier',plein:1,h,prend:(r,x)=>r==='arbre'&&/^entier/.test(x)};
  vue.apres=(r)=>{const racine=r.querySelector('.vivant'),b=r.querySelector('.tout'),s=b.querySelector('svg'),bu=b.querySelector('#bulle'),vo=r.querySelector('.volet'),et=[...r.querySelectorAll('.etages li')],ci=[...s.querySelectorAll('.cimes text')],tel=innerWidth<=860;
   const loin=T.map(()=>false);let W=b.clientWidth,Hh=b.clientHeight,k=1,cx=0,cy=0,vol=0,repos=1;
-  const marge=tel?0:250,base=()=>Math.min((W-marge)/(X1-X0),Hh/(Y1-Y0)),borne=z=>Math.min(3,Math.max(base()*.8,z));
+  const marge=tel?0:310,base=()=>Math.min((W-marge)/(X1-X0),Hh/(Y1-Y0)),borne=z=>Math.min(3,Math.max(base()*.8,z));
   const pose=()=>{s.setAttribute('viewBox',`${(cx-W/2/k).toFixed(1)} ${(cy-Hh/2/k).toFixed(1)} ${(W/k).toFixed(1)} ${(Hh/k).toFixed(1)}`);bu.hidden=true;for(let g=0;g<=G;g++)if(loin[g]!==(k*22*T[g]<7.5)){loin[g]=!loin[g];s.classList.toggle('l'+g,loin[g])}b.classList.toggle('libre',!repos);
    const z=Math.min(tel?15:27,12+k*60);ci.forEach((t,i)=>{const c=cimes[i];t.setAttribute('x',c.x);t.setAttribute('y',c.y0-12/k);t.setAttribute('font-size',z/k)});
    let haut=1e9;et.forEach((e,g)=>{const y=Hh/2+(Y[g]-cy)*k;e.hidden=!g||k>base()*1.7||haut-y<24||y<12||y>Hh-12;if(!e.hidden)haut=y;e.style.top=y+'px'})};
   const va=(x,y,z,ms=850)=>{cancelAnimationFrame(vol);const a=[cx,cy,k];if(doux()||document.hidden){[cx,cy,k]=[x,y,z];return pose()}const t0=performance.now(),f=t=>{let u=Math.min(1,Math.max(0,(t-t0)/ms));u=u*u*(3-2*u);const q=a[2]*(z/a[2])**u,w=Math.abs(z-a[2])<1e-6?u:(1/a[2]-1/q)/(1/a[2]-1/z);cx=a[0]+(x-a[0])*w;cy=a[1]+(y-a[1])*w;k=q;pose();if(u<1&&b.isConnected)vol=requestAnimationFrame(f)};vol=requestAnimationFrame(f)};
-  const tout=ms=>{repos=1;va((X0+X1)/2-(tel?0:65)/base(),(Y0+Y1)/2,base(),ms)},pied=ms=>{repos=0;const w=2*O[2].x;va(0,(Y1+Y[2]-H*T[2])/2,W/(Math.abs(w)+L*T[1]+200),ms)};
+  const tout=ms=>{repos=1;va((X0+X1)/2-(tel?0:100)/base(),(Y0+Y1)/2,base(),ms)},pied=ms=>{repos=0;const w=2*O[2].x;va(0,(Y1+Y[2]-H*T[2])/2,W/(Math.abs(w)+L*T[1]+200),ms)};
   const zoom=(f,px=W/2,py=Hh/2,lent)=>{repos=0;const n=borne(k*f),x=cx+(px-W/2)*(1/k-1/n),y=cy+(py-Hh/2)*(1/k-1/n);if(lent)return va(x,y,n,320);cancelAnimationFrame(vol);[cx,cy,k]=[x,y,n];pose()};
   const vers=f=>{const c=cimes.find(c=>c.f===f);repos=0;const z=Math.min(1.1,(W-(tel?20:160))/(c.x1-c.x0),(Hh-60)/(c.y1-c.y0));va((c.x0+c.x1)/2,(c.y0+c.y1)/2-18/z,z)};
   const maj=x=>{const id=x.startsWith('entier-')&&par[x.slice(7)]&&x.slice(7);racine.dataset.mode=id?'fiche':'';
