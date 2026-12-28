@@ -272,7 +272,7 @@ Il reçoit la croix de guerre avec étoile d'argent, la médaille de la Liberté
 @mariusj
 Marius est le plus jeune des trois frères. Il naît chemin des Sources, à Avignon, le 23 juin 1907, à dix heures et demie du matin. Il a 4 ans au recensement de 1911, et il est électricien à ceux de 1931 et de 1936. Il avait 32 ans en 1939, mais on ne sait rien de sa guerre : sa fiche militaire, classe 1927, numéro 1489, existe aux archives de Vaucluse et n’est pas en ligne. Il épouse Éléonore Francine Midavaine à Avignon le 7 septembre 1946 et y meurt en 1988, à 80 ans.
 @suzannev
-Suzanne est la petite sœur. Elle naît en pleine guerre, rue Krüger, dix-sept ans après Auguste. Elle est modiste quand elle vit encore chez ses parents, en 1931 et en 1936. Elle épouse Tullio Aldo Carlo Cesa à Avignon le 5 avril 1947 et meurt à Barbentane en 1995, à 80 ans.
+Suzanne est la petite sœur. Elle naît en pleine guerre, rue Krüger, dix-sept ans après Auguste. Elle est modiste quand elle vit encore chez ses parents, en 1931 et en 1936. Elle épouse Tullio Aldo Carlo Cesa à Avignon le 5 avril 1947. Elle meurt veuve, chez elle, au 2, rue Pujade à Barbentane, le 30 juillet 1995, à 80 ans.
 @jules
 Jules naît rue des Arènes, à Orange. Son père est déjà au chemin de fer. Il fait son service au 141e régiment d'infanterie, de 1891 à 1893, comme soldat armurier.
 Ajusteur mécanicien à la compagnie PLM, il travaille à Veynes, puis à Avignon, où il devient brigadier. Pendant toute la guerre de 1914, l'armée le laisse à son poste : les trains ne peuvent pas se passer de lui.
