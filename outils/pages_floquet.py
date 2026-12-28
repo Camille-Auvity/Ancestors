@@ -505,3 +505,59 @@ cad('cadastre-dumery-maillerie-registre',"La maillerie à drap de Jean Dumery","
   ('dates','doute','Acquis et vendu',"Acquis en 1835, cédé en 1837","",[R((293,240,382,455))])],
  ["{nom|Demery Jean jeune, à Chazeix.}","{pres|E 349 à E 418 : un pré, une terre, un jardin.} {moulin|E 425, maillerie à drap.} {dates|Acquis en 1835 et cédé en 1837.}"],
  [['Lu',"La maillerie et les deux dates."]],mots=[['Maillerie',"Un moulin qui foule les draps avec des maillets."]])
+
+# ---------- les quatre mariages de Clugnat (1767-1785), lus le 28/12
+lire('mariage-geoffroy-aupetit-1767',"Charles et Jeanne, le 2 mars 1767",
+ "Charles Geoffroy, de La Faye-Chapon, épouse Jeanne Aupetit, de la Riberolle. L’acte nomme leurs quatre parents : une génération de plus.",
+ [1000,330,1960,760],(1000,280,1.2),
+ [('date','lieu','La date',"le deux mars mil sept cent soixante sept","Juste avant le Carême, à l’église de Clugnat.",[(235,145,1070,132)]),
+  ('charles','epoux','Le marié',"Charles Geoffroy, fils majeur","Il est majeur et orphelin.",[(600,228,1105,212)]),
+  ('pg','parent','Ses parents',"de défunt Clément Geoffroy et de défunte Jeanne Soeton","Deux ancêtres de plus. Martial et Jean Soeton, cousins, sont témoins à la page suivante.",[(245,278,1055,256)]),
+  ('lieu','lieu','Son village',"du village de la Faye Chapon en cette paroisse","La Faye-Chapon, où Charles vit encore en 1790.",[(250,328,1100,304)]),
+  ('jeanne','epoux','La mariée',"Jeanne Aupetit, fille de Pierre Aupetit et de défunte Marie Desmaisons","Son père vit encore. Son oncle maternel Étienne Desmaisons est témoin.",[(235,375,1110,350),(245,415,330,412)]),
+  ('rib','lieu','Son village',"du village de la Riberolle aussi en cette paroisse","",[(400,412,1100,390)])],
+ ["Le {date|deux mars mil sept cent soixante sept}, en l’église paroissiale de Clugnat, après les fiançailles et la publication des bans de mariage entre {charles|Charles Geoffroy, fils majeur de}",
+  "{pg|défunt Clément Geoffroy et de défunte Jeanne Soeton}, {lieu|du village de la Faye Chapon en cette paroisse}, d’une part, et {jeanne|Jeanne Aupetit, fille de Pierre Aupetit et de défunte Marie Desmaisons}, {rib|du village de la Riberolle aussi en cette paroisse}, d’autre part."],
+ apports=[['Lu',"La date, les villages et les quatre parents."],['Lecture incertaine',"L’orthographe de « Soeton »."]])
+
+MB=montage('Mariage-Berthomier-Galland-1776-montage.jpg',[(SI+'mariage-berthomier-galland-1776-1.jpg',(40,950,1040,1250)),(SI+'mariage-berthomier-galland-1776-1.jpg',(980,30,1980,540))])
+def D2(l): return [(a,c+377,d,e+377) for a,c,d,e in l]
+lire('mariage-berthomier-galland-1776',"Jean Berthomier épouse une veuve",
+ "Le 15 février 1776, Jean Berthomier, mineur et orphelin, épouse Jeanne Galland, veuve. Son oncle est son tuteur.",
+ [0,0,1000,824],(0,0,1.2),
+ [('date','lieu','La date',"le quinze février mil sept cent soixante seize","Quelques jours avant le Carême.",[(270,166,1110,158)]),
+  ('jb','epoux','Le marié',"Jean Berthomier, fils mineur de défunt Jean Berthomier, laboureur, et de défunte Jeanne Vernaudon","Mineur : il a moins de 25 ans. Ses deux parents sont morts.",[(250,318,1110,300)]+D2([(200,105,970,85)])),
+  ('tut','parent','Son tuteur',"Jean Berthomier, son oncle et tuteur, du village du Courtioux","L’oncle porte le même prénom que le père.",D2([(200,138,900,140),(200,178,1060,195)])),
+  ('jg','epoux','La mariée',"Jeanne Galland, veuve de Jean Jamet, laboureur","Deux fois ancêtre de Camille, comme son mari, par leurs fils Clément et Jean.",D2([(800,238,1060,246),(200,286,1080,286)])),
+  ('tem','temoin','Les témoins',"Jean Berthomier, oncle et tuteur, François Jamet, Simon Galand, frère de l’épouse, Jean Desfossés, cousin","Personne ne signe, sauf le chanoine.",D2([(195,468,1120,470),(200,510,1130,500),(200,553,1000,535)]))],
+ ["Le {date|quinze février mil sept cent soixante seize}, après les fiançailles et la publication des bans, entre {jb|Jean Berthomier, fils mineur de défunt Jean Berthomier, laboureur, et de défunte Jeanne Vernaudon}, ses père et mère,",
+  "procédant sous l’autorité de {tut|Jean Berthomier, son oncle et tuteur, du village du Courtioux} en cette paroisse, d’une part, et {jg|Jeanne Galland, veuve de Jean Jamet, laboureur}, d’autre part…",
+  "… la bénédiction nuptiale en présence de {tem|Jean Berthomier, oncle et tuteur de l’époux, François Jamet, Simon Galand, frère de l’épouse, Jean Desfossés, cousin germain de l’épouse}."],
+ apports=[['Lu',"La date, les parents du marié, son tuteur et le premier mariage de la mariée."],['Lecture incertaine',"Le village de Jeanne et le nom Desfossés."]],fichier=MB[0])
+
+lire('mariage-adenis-portet-1782',"Trois frères, trois sœurs, un seul acte",
+ "Le 11 février 1782, les trois fils de Silvain Adenis épousent les trois filles d’Antoine Portet. Camille descend de Jean et de Marie.",
+ [1000,270,1940,1010],(1000,260,1.2766),
+ [('date','lieu','La date',"le onze février mil sept cent quatre vingt deux","Juste avant le Carême.",[(175,72,1100,100)]),
+  ('jean','epoux','Le premier couple',"Jean Adenis, fils de Silvain Adenis, laboureur, et de défunte Marie Bambrie","La mère des trois frères n’était nommée nulle part avant.",[(700,165,1050,180),(170,195,1055,218)]),
+  ('lieu','lieu','Leur village',"du village de la Faye Chapon en cette paroisse","",[(170,234,620,238)]),
+  ('marie','epoux','La mariée',"Marie Portet, fille majeure de défunt Antoine Portet et de défunte Marie Cambret","Veuve en 1789, elle épousera Charles Geoffroy.",[(640,240,1040,246),(175,272,1045,290)]),
+  ('claude','temoin','Le deuxième couple',"Claude Adenis et Anne Portet","",[(170,350,1090,372),(170,390,1000,405)]),
+  ('marg','temoin','Le troisième couple',"Jean Adenis, aussi fils de Silvain, et Marguerite Portet","Deux frères s’appellent Jean.",[(170,480,1025,490),(170,520,1090,530)]),
+  ('tem','temoin','Les témoins',"Silvain Adenis, père des époux, Jean Bambrie, oncle, Antoine Jamet, tuteur des épouses","",[(165,780,1090,780),(180,822,1110,822),(175,865,1115,855)])],
+ ["Le {date|onze février mil sept cent quatre vingt deux}, entre {jean|Jean Adenis, fils de Silvain Adenis, laboureur, et de défunte Marie Bambrie}, {lieu|du village de la Faye Chapon}, et {marie|Marie Portet, fille majeure de défunt Antoine Portet et de défunte Marie Cambret} ;",
+  "plus entre {claude|Claude Adenis, fils dudit Silvain, et Anne Portet, fille mineure dudit défunt Antoine} ; plus entre {marg|Jean Adenis, aussi fils dudit Silvain, et Marguerite Portet}…",
+  "… en présence de {tem|Silvain Adenis, père des époux, Jean Bambrie, autre oncle des époux, Antoine Jamet, tuteur des épouses}."],
+ apports=[['Lu',"Les trois couples et leurs parents."],['Lecture incertaine',"Les noms Bambrie et Cambret."]],h=18)
+
+lire('mariage-brunet-jamet-1785',"Pierre et Jeanne, des Courtiaux",
+ "Le 18 janvier 1785, Pierre Brunet, orphelin, épouse Jeanne Jamet. L’acte donne leurs quatre parents.",
+ [230,780,1070,1200],(230,780,1.4286),
+ [('date','lieu','La date',"Le même jour et an que dessus","C’est le 18 janvier 1785, écrit sur la page d’avant.",[(215,62,1100,102)]),
+  ('pb','epoux','Le marié',"Pierre Brunet, fils de défunt Blaise Brunet","La fin de « Brunet » ressemble à « Bonnet » ; le contrat et l’acte de 1810 disent Brunet.",[(780,115,1115,140),(215,155,900,185)]),
+  ('mere','parent','Sa mère',"et de défunte Léonarde Landuret, du village de Poussanges","",[(910,180,1100,175),(215,200,1060,235)]),
+  ('jj','epoux','La mariée',"Jeanne Jamet, fille de Gilbert Jamet et de feue Catherine Tallot","Son père vit. L’acte de 1810 l’appelle Jannet.",[(220,246,1120,248),(215,288,520,295)]),
+  ('lieu','lieu','Son village',"du village des Courtiaux, tous de cette paroisse","Leur fille Anne y naîtra en 1790.",[(540,295,1085,310),(215,335,370,335)])],
+ ["{date|Le même jour et an que dessus}, après les fiançailles et la publication des bans de mariage entre {pb|Pierre Brunet, fils de défunt Blaise Brunet} {mere|et de défunte Léonarde Landuret, du village de Poussanges}, d’une part,",
+  "et {jj|Jeanne Jamet, fille de Gilbert Jamet et de feue Catherine Tallot} {lieu|du village des Courtiaux, tous de cette paroisse}, d’autre part…"],
+ apports=[['Lu',"Les quatre parents et les deux villages."],['Lecture incertaine',"Les noms Brunet et Landuret."]])

@@ -481,3 +481,25 @@ C('cadastre-gendreau-registre',"Ce que possède Silvain Gendreau",
   ('vers','temoin','Où tout passe',"7, 168","Les pages des nouveaux propriétaires.",[[1100,315,1175,385]])],
  ["{nom|Gendreau Silvain, au Bois-Chevron.}","{annee|1872.} C {maison|218, au Bois-Chevron, maison.} Passé aux folios {vers|7, 168}."],
  mots=MC,apports=[LU("Le nom, le numéro 218 et l'année 1872."),['Pas dit',"Si Silvain est mort ou s'il a vendu."]],aide=BARRE)
+
+# ---------- les parents de Marie Bourdeau : leur mariage de 1786, trouvé le 28/12
+from pieces import d
+d('mariage-bourdeau-lamore-1786','/mnt/project-files/actes-beaujard/lignee/Mariage-Bourdeau-Lamore-1786.jpg',
+ 'Jean Bourdeau épouse Antoinette Lamore','27 février 1786','Bussière-Saint-Georges (Creuse)','jbourdeau lacore alamore fgoutille',
+ [85,70,1000,1120],
+ "Un charpentier de Tercillat épouse une jeune femme de La Bétoulière. Ce sont les parents de Marie Bourdeau. L'acte nomme leurs quatre parents.",
+ [('date','lieu','Le jour',"Le 27 février 1786","",[b(275,118,935,106,15),b(270,152,465,149,15)]),
+  ('mari','epoux','Le marié',"Jean Bourdeau, environ 31 ans, charpentier au bourg de Tercillat","",[b(530,186,932,178,15),b(268,222,610,215,15)]),
+  ('peremari','parent','Ses parents',"Jean Bourdeau et Françoise Gaillard, tous deux morts","",[b(625,215,900,208,14),b(268,257,625,250,15)]),
+  ('femme','epoux','La mariée',"Antoinette Lamore, environ 25 ans","L'acte de 1814 écrit son nom de façon peu lisible.",[b(640,249,915,242,14),b(268,291,550,284,15)]),
+  ('perefemme','parent','Ses parents',"Antoine Lamore et Françoise Goutille, laboureurs","Le nom de la mère est écrit « Goustille ».",[b(565,283,900,276,14),b(268,324,540,316,15)]),
+  ('bet','lieu','Où vit la mariée',"Au village de La Bétoulière","Marie Bourdeau y habite encore à son mariage, en 1814.",[b(545,313,920,306,15),b(268,357,385,353,15)]),
+  ('accord','parent','Le consentement',"Antoine Lamore, père de la mariée, donne son accord","",[b(268,646,690,636,16)]),
+  ('cousin','temoin','Un témoin',"Joseph Goutille, des Villattes (Boussac-les-Églises), cousin du côté de la mère","Il signe en bas de l'acte.",[b(700,636,915,628,15),b(268,678,890,668,16),b(268,712,495,708,16),b(338,1036,462,1020,30)])],
+ ["{date|L’an mil sept cent quatre vingt six et le vingt septième jour du mois de février} après la publication des bans de futur mariage proposé entre {mari|Jean Bourdeau de l’âge d’environ trente un an charpentier demeurant au bourg de Tercillat} {peremari|et fils de défunt Jean Bourdeau et de défunte Françoise Gaillard}",
+  "et {femme|Antoinette Lamore de l’âge d’environ vingt cinq ans} {perefemme|fille d’Antoine Lamore et de Françoise Goustille gens de labeur} {bet|au village de la Bétoulière en cette paroisse}, […]",
+  "en présence et {accord|du consentement d’Antoine Lamore père de la contractée} et encore en présence de {cousin|Joseph Goustille habitant aux Villattes paroisse de Boussac les Églises et cousin issu de germain maternel}, […]"],
+ 'Archives départementales de la Creuse, Bussière-Saint-Georges, 35Edépôt/GG7, vue 39.',
+ 'https://archives.creuse.fr/ark:22575/s005b3df958390f5/5b3df9584dbab.fiche=arko_fiche_60818a45ad48e.moteur=arko_default_6089614c0e9ed',1.4,
+ [['Bans',"Les annonces du mariage, faites à la messe."],['Laboureur',"Paysan qui travaille la terre."]],
+ [['Lu',"Les deux mariés et leurs quatre parents."],['Recoupé',"La Bétoulière est aussi le village de Marie Bourdeau en 1814."],['Manque',"Les baptêmes des mariés et le mariage de leurs parents."]])

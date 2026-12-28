@@ -1463,7 +1463,7 @@ dict(id='quarante-kilometres',titre='Deux siècles dans quarante kilomètres',qu
  ('t','Les Beaujard bougent encore moins. De 1700 à 1900, presque toutes leurs naissances et leurs morts connues sont à Bussière-Saint-Georges ou à Nouzerines, juste à côté. En 1866, trois générations vivent sous le même toit au Verger.'),
  ('d','verger-1866'),
  ('h','Les Rapinat : un hameau, cent ans'),
- ('t','À la fin du XVIIIe siècle, Léonard Rapinat est laboureur au Batteix, un hameau de Châtelus-Malvaleix. En 1882, Silvestre, son arrière-petit-fils, meurt au même endroit. Il est maçon, et la maison est à lui.'),
+ ('t','En 1761, à Saint-Dizier-les-Domaines, Léonard Rapinat épouse une veuve, Jeanne Capton. Plus tard, il est laboureur au Batteix, un hameau de Châtelus-Malvaleix. En 1882, Silvestre, son arrière-petit-fils, meurt au même endroit. Il est maçon, et la maison est à lui.'),
  ('d','batteix-1866'),
  ('h','Quand les familles se rencontrent'),
  ('t','À force de vivre si près, elles finissent par se croiser. En 1920, Victor Auvity épouse Ernestine Floquet. En janvier 1925, Justin Beaujard épouse Yvonne Rapinat. Ce sont les quatre grands-parents du père de Camille.'),

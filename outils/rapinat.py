@@ -29,7 +29,7 @@ lignes=["{date|Lan mil sept cens quatre vingt cinq Et le sixieme jour}","{date|D
 signatures="{cure|Charlat curé de Chatelus}",
 moderne="{date|Le 6 septembre 1785}, après les fiançailles et la publication des bans, le curé a marié {leonard|Léonard Rapinat}, fils de {pere|Léonard Rapinat, laboureur}, et de {mere|Jeanne Capton}, {batt|du village du Batteix}, et {henr|Henriette Gouyet}, fille de {pma|Jacques Gouyet} et de {mma|feue Marguerite Le Cocq}, {jal|du bourg de Jalesches}. Témoins : {gp|Pierre et Léonard Rapinat, grand-père et père de l’époux}, {gouy|Jacques et Jean Gouyet, père et oncle de l’épouse}. Personne ne sait signer. {cure|Charlat, curé de Châtelus}.",
 mots=[["Labr","Abréviation de laboureur : un paysan qui possède son attelage."],["Bans","L’annonce du mariage, faite à l’église les dimanches d’avant."],["De ce enquis","Après qu’on leur a posé la question."]],
-apports=[["Prouvé","Léonard est le fils de Léonard Rapinat et de Jeanne Capton, et le petit-fils de Pierre Rapinat."],["Manque","Le baptême de Léonard, vers 1764, et le mariage de ses parents ne sont pas trouvés. Pierre vit encore en 1785, sa mort n’est pas retrouvée."]],
+apports=[["Prouvé","Léonard est le fils de Léonard Rapinat et de Jeanne Capton, et le petit-fils de Pierre Rapinat."],["Trouvé depuis","Le mariage des parents, le 2 février 1761, et le baptême de Léonard, le 15 juin 1763, à Saint-Dizier-les-Domaines."],["Manque","Pierre vit encore en 1785, sa mort n’est pas retrouvée."]],
 source=CH+"4E70/2, vue 129. "+AD+".",lien=ark("s005b3615755f021/5b361575962d0.fiche=arko_fiche_60818838b82b6"))
 
 v=V(1370,510,810)

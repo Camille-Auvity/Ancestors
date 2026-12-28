@@ -861,3 +861,23 @@ P_('mariage-philibert-vellay-rossillion-1744',"Le mariage de Philibert Vellay et
   ('epoux','Le marié',"Philibert Vellay, vigneron, fils de Louis, vigneron, et de Claudine Coche","",[[200,172,515,220],[105,182,202,290]]),
   ('epoux','La mariée',"Anne Rossillion, veuve de Jean Guillot, fille de feu Jean et de Françoise Barbier","Pernette, femme de Claude, est sa sœur.",[[200,224,515,276]]),
   ('temoin','Les témoins',"Claude Vellay, frère de l’époux, Jean Logre, François et Laurent Eymer","",[[200,278,515,325]])],mots=VI)
+
+# ---------- les parents de Claude Buisson (Saône-et-Loire)
+V('mariage-buisson-charcosset-1820',"Mâcon, 1820 : les parents de Claude Buisson",
+ "Le 16 août 1820, un tonnelier veuf de 57 ans épouse une femme de 30 ans née à Tramayes. L’acte nomme leurs quatre parents.",[520,55,945,580],
+ [('date','La date',"Du seize août an mil huit cent vingt","",[[585,62,935,80]]),
+  ('epoux','Le marié',"Claude Louis Buisson, veuf de Catherine Burdin, 57 ans, né à Montagnat le 16 décembre 1763, tonnelier à Mâcon","L’acte place Montagnat dans le Jura. La commune de ce nom est dans l’Ain.",[[585,83,935,122]]),
+  ('parent','Ses parents',"fils de défunt Pierre Buisson, cultivateur à Montagnat, et de Marie Greffot","La fin du nom de la mère se lit mal.",[[585,122,935,150]]),
+  ('epoux','La mariée',"demoiselle Claudine Charcosset, 30 ans, née à Tramayes le 13 juin 1790","",[[585,151,935,185]]),
+  ('parent','Ses parents',"fille de défunt Jean Charcosset, tailleur de pierres à Tramayes, et de Benoîte Duvernay, vivante","",[[585,186,935,213]]),
+  ('parent','La mère consent',"le consentement de la mère de l’épouse, par acte reçu chez un notaire à Mâcon","",[[590,265,935,293]]),
+  ('temoin','Les témoins',"Un agent de police, un concierge et deux garçons de bureau","Des employés de la ville, pas des parents.",[[588,398,935,478]]),
+  ('epoux','Les signatures',"les époux qui ont déclaré ne le savoir","Aucun des deux ne sait signer.",[[583,551,810,566]])],
+ apports=[['Lu',"Les mariés, leurs âges, leurs lieux de naissance et leurs quatre parents."],['Lecture incertaine',"Le nom Greffot."]],mots=MAR)
+
+V('bapteme-claudine-charcosset-1790',"Tramayes, 1790 : le baptême de Claudine",
+ "Claudine Charcosset est baptisée à Tramayes le jour de sa naissance. Son acte est sur la page de droite, vers le bas.",[530,285,880,370],
+ [('epoux','L’enfant',"Claudine, fille légitime de Jean Charcosset et de Benoîte Duvernay","",[[535,290,862,316],[468,290,522,335]]),
+  ('date','La date',"est née et a été baptisée le treize juin mil sept cent quatre-vingt-dix","Le mariage de 1820 donne la même date.",[[600,303,865,317],[535,316,680,329]]),
+  ('temoin','Parrain et marraine',"Le parrain Jean Larochette, la marraine Claudine Luquet","La marraine signe, pas le parrain.",[[680,316,862,329],[535,327,862,345]])],
+ apports=[['Lu',"Les parents et la date."],['Lecture incertaine',"Le nom du parrain."]],mots=[['Légitime',"Né de parents mariés."]])

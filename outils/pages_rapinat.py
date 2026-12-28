@@ -1,6 +1,6 @@
 """Papiers Rapinat annotés (nuit du 28/12). Zones relevées sur des découpes affichées à 1568 px de large :
 Z(x0,y0,largeur) les remet en pixels de l'image d'origine (x0,y0 = coin de la découpe, décalage de la règle : 46,22)."""
-from pages import page,b,SI,montage
+from pages import page,b,SI,montage,F
 
 def Z(x0,y0,larg,W=1568):
     s=W/larg
@@ -562,3 +562,28 @@ page(i,i,f(i),"1790 : deux emprunts et une quittance le même jour",[0,0,2000,15
   "{quittance|4. Du même jour, quittance finale et totale de trois cent cinquante-cinq livres par Jean Bergeron et Pierre Jaquet à Louis Simonet et Guillot, pour les causes en principal et accessoires du contrat de mariage d’Antoine Vimont et Marguerite Combaud}."],
  cote=CR+'contrôle des actes de Châtelus-Malvaleix, 2 C 23/58, vue 192',
  apports=[['Lu','Deux emprunts et une quittance le même jour.']])
+
+# ---------- 1761-1763 : Saint-Dizier-les-Domaines (28/12)
+R61=montage('Mariage-Rapinat-Capton-1761-montage.jpg',[(F+'rapinat/Mariage-Rapinat-Capton-1761-Saint-Dizier-vue120.jpg',(230,1150,1200,1670)),(F+'rapinat/Mariage-Rapinat-Capton-1761-Saint-Dizier-vue120.jpg',(1200,280,2170,430))])[0]
+g=lambda *zs:[[a-230,c-1150,d-230,e-1150] for a,c,d,e in zs]     # bas de la page de gauche
+h=lambda *zs:[[a-1200,c-280+534,d-1200,e-280+534] for a,c,d,e in zs]  # haut de la page de droite
+page('rapinat-mariage-1761','mariage-rapinat-capton-1761',R61,"Février 1761 : Léonard épouse une veuve",[0,0,970,684],
+ "Léonard Rapinat épouse Jeanne Capton à Saint-Dizier-les-Domaines. Cet acte nomme sa mère, Catherine Aufort, inconnue jusque-là.",
+ [('date','lieu','La date',"Le second février mil sept cent soixante et un","Les bans ont été publiés trois fois à la messe.",g([465,1170,1160,1208])),
+  ('leonard','epoux','Le marié',"Léonard Rapinat fils de Pierre Rapinat et de Catherine Aufort","Écrit « Rapina ». Ses parents apparaissent ici : une génération de plus.",g([455,1315,1150,1355],[455,1342,555,1378])),
+  ('jeanne','epoux','La mariée',"Jeanne Capton, veuve de Jean Niaud","Elle a déjà été mariée. « Niaud » est une lecture probable.",g([630,1340,1140,1375],[455,1378,775,1413])),
+  ('parents','parent','Trois Rapinat',"Pierre, autre Pierre et Léonard Rapinat, père et oncles du dit époux","Le père du marié est vivant, et deux oncles sont là.",g([760,1588,1140,1625],[455,1625,1140,1666])),
+  ('autres','temoin','Les autres témoins',"Jean Bongerand, Jean Galand et plusieurs autres, qui n’ont su signer","En haut de la page de droite. Seul le curé Boyron signe.",h([1430,322,2025,358],[1430,360,2000,392]))],
+ ["{date|Le second février mil sept cent soixante et un}, après les fiançailles et les trois publications des bans de mariage, ont contracté {leonard|Léonard Rapinat, fils de Pierre Rapinat et de Catherine Aufort}, et {jeanne|Jeanne Capton, veuve de Jean Niaud}, tous de cette paroisse. […] Ont assisté au dit mariage {parents|Pierre, autre Pierre et Léonard Rapinat, père et oncles du dit époux}, {autres|Jean Bongerand, Jean Galand et plusieurs autres, qui n’ont su signer}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/1, vue 120',
+ apports=[['Lu','La date, les époux, les parents de Léonard et les témoins.'],['Nouveau','Catherine Aufort, femme de Pierre Rapinat, une ancêtre de plus.'],['Lecture probable','Niaud, le nom du premier mari de Jeanne.']])
+
+page('rapinat-bapteme-1763','bapteme-leonard-rapinat-1763',F+'rapinat/Naissance-Leonard-Rapinat-1763-Saint-Dizier-vue140.jpg',"Juin 1763 : la naissance de Léonard",[240,1125,1220,1335],
+ "Deux ans après le mariage, Jeanne Capton a un fils, Léonard. Il est baptisé le jour même, comme c’était l’usage.",
+ [('date','lieu','La naissance',"Le quinze juin mil sept cent soixante-trois est né au village de la Rigauderie","Le nom du village est difficile à lire.",[b(375,1176,1160,1161,13),b(385,1199,1085,1186,13)]),
+  ('enfant','epoux','L’enfant',"Léonard fils de Léonard Rapinat métayer et de Jeanne Capton sa femme","Il mourra à 29 ans, fin 1792. Son acte de décès dit 28.",[b(330,1224,1160,1210,13),b(330,1248,1180,1236,13)]),
+  ('parrains','temoin','Le parrain et la marraine',"le parrain a été Léonard Rapinat son oncle et la marraine Marguerite Capton","Un oncle du côté Rapinat, une parente du côté Capton.",[b(360,1286,1125,1282,13)]),
+  ('signe','temoin','Personne ne signe',"qui n’ont su signer de ce enquis","Le curé Boyron signe seul.",[b(330,1311,900,1320,13)])],
+ ["{date|Le quinze juin mil sept cent soixante-trois est né au village de la Rigauderie} et le même jour a été baptisé par moi, curé soussigné, dans cette église paroissiale, {enfant|Léonard, fils de Léonard Rapinat, métayer, et de Jeanne Capton sa femme} ; {parrains|le parrain a été Léonard Rapinat son oncle et la marraine Marguerite Capton}, {signe|qui n’ont su signer de ce enquis}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/1, vue 140',
+ apports=[['Lu','La date, les parents, le parrain et la marraine.'],['Lecture incertaine','Le village de naissance, la Rigauderie.']])

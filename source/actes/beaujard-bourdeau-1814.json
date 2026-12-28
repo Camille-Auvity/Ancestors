@@ -491,8 +491,8 @@
    "id": "mma",
    "type": "parent",
    "nom": "La mère de la mariée",
-   "lu": "d’antoinette Lacore",
-   "note": "Antoinette Lacore.",
+   "lu": "d’antoinette Lamore",
+   "note": "Antoinette Lamore. Le nom se lit mal ici ; son acte de mariage de 1786 donne Lamore.",
    "zones": [
     {
      "p": [
@@ -651,7 +651,7 @@
   [
    {
     "p": "mma",
-    "t": "d’antoinette Lacore"
+    "t": "d’antoinette Lamore"
    },
    " ses perre et merre demeurant ",
    {
@@ -750,7 +750,7 @@
   ", et ",
   {
    "p": "mma",
-   "t": "d’Antoinette Lacore"
+   "t": "d’Antoinette Lamore"
   },
   ", demeurant ",
   {
@@ -766,7 +766,7 @@
   },
   {
    "statut": "Prouvé",
-   "texte": "Marie est la fille de Jean Bourdeau, mort en 1803, et d’Antoinette Lacore."
+   "texte": "Marie est la fille de Jean Bourdeau, mort en 1803, et d’Antoinette Lamore."
   },
   {
    "statut": "Manque",

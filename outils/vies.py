@@ -243,9 +243,10 @@ Il meurt au Batteix le 17 juin 1882, à 56 ans. Son fils Jean va le déclarer.
 Pierre naît au Batteix. Sa grand-mère, Jeanne Capton, est sa marraine. Il a 6 ans quand son père meurt.
 Il se marie deux fois, avec Thérèse Aureille puis, en 1825, avec Marie Guitard. En 1826, il est « colon » à Bétête : il cultive une terre qui n'est pas à lui et partage la récolte avec le propriétaire.
 @leonardr64
-Léonard se marie au Batteix en septembre 1785. Son père et son grand-père Pierre sont là : trois générations dans la même église. Il est métayer et meurt à 28 ans, deux jours après Noël 1792.
+Léonard naît le 15 juin 1763 à Saint-Dizier-les-Domaines, dans un village que l’on lit « la Rigauderie ». Son père est métayer.
+Il se marie au Batteix en septembre 1785. Son père et son grand-père Pierre sont là : trois générations dans la même église. Il est métayer à son tour et meurt à 29 ans, deux jours après Noël 1792.
 @pierrer
-Le plus ancien Rapinat connu. Il n'apparaît qu'une fois, vivant, au mariage de son petit-fils Léonard, en 1785. Il devait alors être très âgé.
+Le plus ancien Rapinat connu. Sa femme s’appelle Catherine Aufort. En février 1761, il est là quand son fils Léonard épouse Jeanne Capton. En septembre 1785, il est encore là pour le mariage de son petit-fils. Il devait alors être très âgé.
 @auguste
 Auguste naît à Veynes, dans les Hautes-Alpes, où son père est ajusteur au chemin de fer. En 1911, la famille vit chemin des Sources, à Avignon.
 En 1917 et 1918, l'armée l'ajourne deux fois pour faiblesse, puis l'exempte. Il n'a donc pas combattu. Il est alors mécanicien à la compagnie PLM, comme son père et son grand-père.
@@ -609,7 +610,7 @@ Deux de ses filles comptent dans l'arbre : Élisabeth, la mère d'Antoine Roch V
 @ssaumade
 Suzanne est couturière à Avignon quand elle épouse Claude Buisson, un serrurier plus jeune qu'elle. Elle meurt en 1863 à Vedène, à l'usine de Beauport, une grande fabrique de teinture rouge. Onze mois plus tard, sa fille Rosalie épouse Antoine Roch Velay, le fils de sa sœur.
 @cbuisson
-Claude vient de Mâcon. À la fin de 1841, il est ouvrier serrurier à Avignon, rue Four de la Terre. Il est encore mineur, donc de moins de 25 ans. Au mariage de sa fille, en 1864, il est mécanicien.
+Claude vient de Mâcon, où ses parents se sont mariés en 1820. À la fin de 1841, il est ouvrier serrurier à Avignon, rue Four de la Terre. Il est encore mineur, donc de moins de 25 ans. Au mariage de sa fille, en 1864, il est mécanicien.
 @lcrouzet
 Louis naît à Saint-Laurent-d'Olt en 1831, fils de menuisier. Il est soldat au 95e régiment de ligne pendant deux ans et cinq mois, avec deux campagnes, probablement en Crimée. Il y perd l'usage d'un membre, un bras ou une jambe, on ne sait pas. À partir d'août 1856, il touche une pension de 388 francs par an. Quand il se marie à Rodez, en 1857, il est « militaire retraité », à 26 ans.
 Il revient au village, où il est cultivateur, puis garde champêtre. En 1876, il a sept enfants à la maison. En 1880, il signe comme témoin presque tous les décès de la commune. En 1891, il se dit « ex militaire ». La date de sa mort reste à trouver.
@@ -735,9 +736,11 @@ Anne Marguerite naît à Orange. Le dernier jour de 1797, elle épouse Antoine V
 Jeanne se marie à 16 ans, en décembre 1792, avec Jean Saumade, un serrurier venu de Claret, dans l'Hérault. Leurs filles Élisabeth et Suzanne sont toutes les deux des ancêtres de Camille.
 Son mari meurt en 1832. Elle meurt à son tour en 1836, rue Justerie, à Orange, à 60 ans. L'acte en compte 61.
 @lbuisson
-Louis est tonnelier : il fabrique des tonneaux. On ne le connaît que par l'annonce du mariage de son fils Claude, à Avignon, en décembre 1841. Il était déjà mort. Claude est né à Mâcon.
+Claude Louis est tonnelier : il fabrique des tonneaux. Il naît à Montagnat le 16 décembre 1763, d’un père cultivateur. Veuf de Catherine Burdin, il se remarie à Mâcon le 16 août 1820, à 57 ans, avec Claudine Charcosset, qui en a 30. Il ne sait pas signer. Il est mort avant décembre 1841, quand son fils Claude se marie à Avignon.
+@jcharcosset
+Jean est tailleur de pierres à Tramayes. Sa fille Claudine y naît en juin 1790. Il est mort avant le mariage de celle-ci, en 1820.
 @ccharcasset
-En décembre 1841, quand son fils Claude se marie à Avignon, Claudine vit à Saint-Clément-lès-Mâcon. Elle est veuve de Louis Buisson, un tonnelier. C'est tout ce qu'on sait d'elle, et son nom est difficile à lire : Charcasset ou Charcosset.
+Claudine naît à Tramayes, en Saône-et-Loire, le 13 juin 1790. Son père est tailleur de pierres. À 30 ans, elle épouse à Mâcon un tonnelier veuf, Claude Louis Buisson. En décembre 1841, veuve à son tour, elle vit à Saint-Clément-lès-Mâcon. Elle ne sait pas signer.
 @jopourchy
 Joseph est cultivateur à Agnielles, dans les Hautes-Alpes. En 1836, il a 56 ans. Trois générations vivent sous son toit, dans une maison juste sous l'église. Il était présent au mariage de son fils Pierre Michel, en 1832.
 @faubepin
@@ -1261,9 +1264,17 @@ Marie habite au Theix, dans la Creuse, avec Jean Vernaudon. Elle assiste au mari
 Marguerite épouse Étienne Beaujard à Bussière-Saint-Georges, en février 1776. Son père, un couvreur de Bétête, est déjà mort. Elle a au moins quatre enfants. Gabriel, l'ancêtre de Camille, naît en 1794. Deux de ses filles s'appellent Marie : on dit « la jeune » pour la seconde.
 Dans son contrat de mariage, elle apporte 90 livres et des meubles.
 @jbourdeau
-Jean meurt à Bussière-Saint-Georges, dans la Creuse, le 4 mars 1803. Ses deux filles, appelées toutes les deux Marie, se marient le même jour, le 31 décembre 1814.
+Jean est charpentier à Tercillat quand il épouse Antoinette Lamore, en février 1786. Il meurt à Bussière-Saint-Georges, dans la Creuse, le 4 mars 1803. Ses deux filles, appelées toutes les deux Marie, se marient le même jour, le 31 décembre 1814.
 @lacore
-Antoinette est la mère de Marie Bourdeau. Elle est nommée au mariage de sa fille à Nouzerines, le 31 décembre 1814. Son nom est difficile à lire.
+Antoinette épouse Jean Bourdeau à Bussière-Saint-Georges le 27 février 1786, vers 25 ans. Elle vit alors à La Bétoulière. Elle est la mère de Marie, mariée à Gabriel Beaujard en 1814.
+@jbourdeau0
+Jean meurt avant le 27 février 1786 : son fils se marie ce jour-là et l'acte le dit défunt.
+@fgaillard
+Françoise meurt avant le mariage de son fils Jean, en février 1786.
+@alamore
+Antoine est laboureur à La Bétoulière, à Bussière-Saint-Georges. En 1786, il consent au mariage de sa fille Antoinette.
+@fgoutille
+Françoise est la mère d'Antoinette Lamore. L'acte de 1786 écrit son nom « Goustille ».
 @jladet
 Jean est propriétaire à Nouzerines, dans la Creuse, au hameau de Montjoint. Il est veuf quand son fils Barthélemy se marie, en février 1823. Le registre du cadastre y donne une ferme de dix hectares à « Jean Ladet et ses neveux ». On ne sait pas si c'est lui ou un parent du même nom.
 @gladure
@@ -1283,9 +1294,13 @@ Jean est laboureur à Nouzerines. Sa fille Jeanne naît en 1772. Il est mort ava
 @mdoizon
 Marie est veuve de Jean Jannot, laboureur à Nouzerines. En janvier 1793, elle marie deux enfants le même matin, Pierre puis Jeanne, à une heure d'écart.
 @leonardr
-Léonard est laboureur au Batteix, à Châtelus-Malvaleix. Les Rapinat vivent encore dans ce hameau un siècle plus tard. Son fils, Léonard aussi, se marie en 1785. Il est encore en vie en 1792.
+Léonard est le fils de Pierre Rapinat et de Catherine Aufort. Le 2 février 1761, à Saint-Dizier-les-Domaines, il épouse Jeanne Capton, qui est veuve. Leur fils Léonard naît en 1763 ; le père est alors métayer.
+On le retrouve laboureur au Batteix, à Châtelus-Malvaleix. Les Rapinat vivent encore dans ce hameau un siècle plus tard. Son fils se marie en 1785. Il est encore en vie en 1792.
+@caufort
+Catherine est la femme de Pierre Rapinat. On ne la connaît que par le mariage de son fils Léonard, en février 1761.
 @capton
-Jeanne est la femme de Léonard Rapinat, laboureur au Batteix. En octobre 1786, elle est la marraine de son petit-fils Pierre. Son mariage n'est pas retrouvé.
+Jeanne a été mariée une première fois, à Jean Niaud. Veuve, elle épouse Léonard Rapinat le 2 février 1761 à Saint-Dizier-les-Domaines, et met au monde leur fils Léonard en 1763.
+En octobre 1786, elle est la marraine de son petit-fils Pierre.
 @jemazurier0
 Jean est manœuvre au Bost, à Genouillac, dans la Creuse : il fait les travaux de force. Il est mort avant février 1782. Son fils Léonard, encore mineur, se marie alors sans père ni mère.
 @frrobin
