@@ -378,3 +378,24 @@ d('paul-conrozier-1912',F+'volle/fratries/Naissance-Paul-Felix-Conrozier-1912-Do
   "En marge : {mariage|Marié à Saint-Fortunat le 14 septembre 1937 avec Volle Jeanne Marie}.","En haut : {mort|Décédé le 26-5-1940, région de Maubeuge (Nord), Mort pour la France}."],
  'Archives départementales de l’Ardèche, Dompnac, naissances 1912, 4 E 2909 10, acte n° 11','https://archives.ardeche.fr/ark:/39673/1087991',
  apports=[['Lu',"La date, le lieu, les parents, le mariage et la mort."],['Supposé',"Qu’il ait été séparé de son régiment : le 26 mai, le 14e zouaves combattait près de Douai, loin de Maubeuge."]])
+
+# ---------- Fiche matricule de Maurice Charles Volle, envoyée par les Archives de l'Ardèche (28/12)
+from pages import page
+_Z=lambda x0,y0,x1,y1:[[x0,y0,x1,y1]]
+page('maurice-fiche','fiche-matricule-maurice-volle',F+'volle/Matricule-Maurice-Charles-Volle-1935-n269-FRAD007_1R327_0393.jpg',"La fiche militaire de Maurice, le frère d'Élise",[75,25,1400,1960],
+ "Boulanger à Avignon, incorporé en 1936, rappelé en 1939. La fiche s'arrête au 10 septembre 1939.",
+ [('nom','epoux','Maurice',"Volle, Maurice Charles, matricule 269","",_Z(130,35,650,170)),
+  ('etat','lieu','Sa naissance',"Né le 4 mai 1915 à Saint-Fortunat","",_Z(140,232,835,258)),
+  ('avignon','lieu','Avignon',"résidant à Avignon, rue des Teinturiers, 67, profession de boulanger","Son adresse vers 1935.",_Z(140,295,835,350)),
+  ('parents','parent','Ses parents',"fils de feu Marius Ernest et d'Aimé Julie Mélanie, domiciliés à Saint-Fortunat","« Feu » : son père est déjà mort.",_Z(140,355,835,400)),
+  ('portrait','temoin','Son signalement',"Cheveux noirs, yeux bleus, visage rond, 1 mètre 66","",_Z(840,240,1265,400)),
+  ('corps','parent','Le bataillon',"Affecté au 27e bataillon de chasseurs à pied, arrivé au corps le 19 octobre 1936","C'est le bataillon d'Annecy.",_Z(140,702,735,745)),
+  ('sante','temoin','Le service auxiliaire',"Classé service auxiliaire par la commission de réforme d'Annecy du 9 novembre 1936 pour « exostose […] gros orteil gauche. Insuffisance musculaire des membres inférieurs »","Une excroissance d'os au gros orteil et des jambes jugées faibles : il est écarté du service armé.",_Z(140,748,850,830)),
+  ('conge','lieu','Le retour',"Envoyé en congé le 14 octobre 1938 (…) se retire à Saint-Fortunat","Certificat de bonne conduite accordé.",_Z(140,832,840,903)),
+  ('rappel','parent','Le rappel',"Convoqué le 24 mars 1939 au 27e bataillon de chasseurs à pied","Cinq mois avant la guerre.",_Z(140,905,835,962)),
+  ('mort','epoux','Sa mort',"Décédé accidentellement à Annecy le 10 septembre 1939","La fiche ne dit pas comment. La liste des morts de 1939-1945 dit : noyade, à Pringy, la commune voisine.",_Z(140,975,845,1033)),
+  ('campagne','lieu','Une semaine de guerre',"Zone des armées du 2 au 10 septembre 1939","",_Z(140,1430,480,1478))],
+ ["{nom|Volle, Maurice Charles}. {etat|Né le 4 mai 1915 à Saint-Fortunat}, {avignon|résidant à Avignon, rue des Teinturiers, 67, profession de boulanger}, {parents|fils de feu Marius Ernest et d'Aimé Julie Mélanie, domiciliés à Saint-Fortunat}. {portrait|Cheveux noirs, yeux bleus, visage rond, 1 m 66}.",
+  "{corps|Affecté au 27e bataillon de chasseurs à pied, arrivé au corps le 19 octobre 1936}. {sante|Classé service auxiliaire le 9 novembre 1936 pour « exostose au niveau de l'articulation métacarpophalangienne gros orteil gauche. Insuffisance musculaire des membres inférieurs »}. {conge|Envoyé en congé le 14 octobre 1938, se retire à Saint-Fortunat}. {rappel|Convoqué le 24 mars 1939 au 27e bataillon de chasseurs à pied}.",
+  "{mort|Décédé accidentellement à Annecy le 10 septembre 1939}. {campagne|Zone des armées du 2 au 10 septembre 1939}."],
+ k=2058/1437,apports=[['Lu',"Son métier, son adresse à Avignon, son service et la date de sa mort."],['Recoupé',"Mémoire des hommes donne la même date, et précise la noyade."]])
