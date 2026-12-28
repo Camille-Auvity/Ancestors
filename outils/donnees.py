@@ -326,7 +326,7 @@ def lien_camille(h):
     if n and n.bit_length()-1<=5:return f"{nom} est l’{min}, du côté de sa {cote(n)}." if min[0]=='a' and cote(n)=='mère' else f"{nom} est {'l’' if min[0]=='a' else 'la ' if f else 'le '}{min}, du côté de son {cote(n)}." if cote(n)=='père' else f"{nom} est {'la' if f else 'le'} {min}, du côté de sa mère."
     if n:
         g=n.bit_length()-1;b=SO[n>>(g-3)];return f"{nom} est {'une' if f else 'un'} ancêtre de Camille, {g} générations plus haut, par {_nom(b)}, {'son arrière-grand-mère' if F(b) else 'son arrière-grand-père'}."
-    if 'André Hardy' in r:return f"{nom} est {'la' if f else 'le'} {min}, le second mari d’Yvette Desjardins, l’arrière-grand-mère de Camille."
+    if 'André Hardy' in r:return f"{nom} est {'l’' if min[0]=='a' else 'la ' if f else 'le '}{min}, le second mari d’Yvette Desjardins, l’arrière-grand-mère de Camille."
     return f"{nom} est {'la' if f else 'le'} {re.sub(r', (arrière|ancêtre|grand)',lambda m:', l’'+m[1] if m[1]!='grand' else ', le grand',min,count=1)}."
 # Mots d'autrefois : expliqués à la fin de chaque histoire qui les emploie
 LEX=[(r'cadastre','Le cadastre','Le plan et le registre de toutes les terres et de toutes les maisons, avec le nom des propriétaires. Il servait à calculer l’impôt.'),
