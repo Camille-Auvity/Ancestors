@@ -2872,6 +2872,26 @@ page('lepreux-rec-lucy-1906','recensement-1906-lucy',SI+'recensement-1906-lucy-1
  ["Le Village, rue de Marigny. 13. {zoe|Lepreux, Zoé, née en 1833 à Lucy-le-Bocage, chef de ménage, sans profession}."],
  lieu='Lucy-le-Bocage (Aisne)',date='1906')
 
+# --- Lepreux, côté Lhermitte : mariages
+def _o(y): return int(y*1.4286)
+_S=SI+'mariage-prevost-lefevre-1836-%d.jpg'
+_mp,_p1,_p2=montage('lepreux-mariage-prevost-1836.jpg',[(_S%1,(1050,_o(385),1860,_o(860))),(_S%2,(495,_o(80),1085,_o(860)))])
+def _a(y): return _p1(1232,_o(y)-16,1832,_o(y)+16)[:4]
+def _b(y): return _p2(510,_o(y)-16,1075,_o(y)+16)[:4]
+page('lepreux-mariage-prevost-1836','mariage-prevost-lefevre-1836',_mp,"Nanteuil-Vichel, 1836 : Pierre Théodore se remarie",[0,0,810,_o(475)+14+_o(780)],
+ "L’acte numéro 18 tient sur deux pages, mises ici bout à bout. Le marié est veuf depuis deux mois.",
+ [('date','lieu','La date',"le vingt huitième jour du mois de Septembre","",[_a(440)]),
+  ('ptprevost','epoux','Le marié',"Pierre Théodore Prevost âgé de quarante deux ans, manouvrier","",[_a(562),_a(586)]),
+  ('ne','lieu','Sa naissance',"le quatre fructidor an trois de la République française (20 août 1794)","La date républicaine et sa traduction ne concordent pas : le 4 fructidor an III tombe en 1795.",[_a(634),_a(658)]),
+  ('veuf','epoux','Son premier mariage',"veuf en premières noces de défunte Marie angélique Darré, décédée à Nanteuil Vichel, le vingt neuf Juillet","",[_a(683),_a(706),_a(728)]),
+  ('parents','parent','Ses parents',"fils majeur de défunt Jean Louis Prévost et de défunte marie Madeleine Bricoteau","",[_a(775),_a(800)]),
+  ('alefevre','epoux','La mariée',"Anasthasie Lefèvre âgée de trente deux ans journalière […] née à Nanteuil Vichel le quinze Prairial an treize […] (4 Juin 1804)","Encore un calcul faux : le 15 prairial an XIII tombe en 1805.",[_b(95),_b(118),_b(140)]),
+  ('parents2','parent','Ses parents à elle',"fille majeure de Antoine Lefèvre manouvrier […] et de défunte marie anne Gadiot","Son père est là et consent.",[_b(186),_b(208),_b(231)]),
+  ('temoins','temoin','Les témoins',"Prince Joseph Lequeux […] Oncle de l’époux et Jean Baptiste Claret […] maréchal […] cousin","",[_b(714),_b(736),_b(758),_b(780)])],
+ ["{date|L’an mil huit cent trente-six, le vingt-huitième jour du mois de septembre}, […] est comparu {ptprevost|Pierre Théodore Prévost, âgé de quarante-deux ans, manouvrier}, né à Nanteuil-Vichel {ne|le quatre fructidor an trois}, {veuf|veuf de Marie Angélique Darré, décédée le vingt-neuf juillet 1836}, {parents|fils majeur de défunts Jean Louis Prévost et Marie Madeleine Bricoteau}, […]",
+  "Et {alefevre|Anastasie Lefèvre, âgée de trente-deux ans, journalière, née à Nanteuil-Vichel le quinze prairial an treize}, {parents2|fille majeure d’Antoine Lefèvre, manouvrier, et de défunte Marie Anne Gadiot}. […] En présence de {temoins|Prince Joseph Lequeux, oncle de l’époux, et Jean Baptiste Claret, maréchal, cousin […]}."],
+ lieu='Nanteuil-Vichel (Aisne)',apports=[['Écart',"Les deux dates républicaines sont mal traduites : an III est 1795, an XIII est 1805."]])
+
 import pages_volle  # papiers Volle annotés (fichier à part)
 import pages_desjardins  # les enfants de Théophile (fichier à part)
 import pages_velay  # papiers Velay annotés (fichier à part)

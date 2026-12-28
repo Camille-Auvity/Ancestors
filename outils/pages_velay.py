@@ -168,23 +168,23 @@ T('table-successions-orange-1876-jeanne-marguerite-vellein',"La table des succes
   "68. Vellein Jeanne Marguerite, Orange, 72 ans, 30 janvier 1876, épouse Grely","",mots=SUC)
 T('table-successions-orange-1878-julienne-rose-vellein',"La table des successions : Julienne Rose","Une fille de Julien, morte à seize mois.",[80,520,960,610],[[89,554,900,572]],
   "110. Vellein Julienne Rose, sans profession, Orange, 2 septembre 1878, enfant","La colonne dit « père et mère vivants ».",mots=SUC)
-T('table-successions-orange-1879-roch-eugene-vellein',"La table des successions : Roch Eugène","Le petit garçon de Julien, mort à Violès à quatre mois.",[80,430,950,520],[[89,422,410,443],[640,418,900,440]],
+T('table-successions-orange-1879-roch-eugene-vellein',"La table des successions : Roch Eugène","Le petit garçon de Julien, mort à Violès à quatre mois.",[80,390,950,470],[[89,422,410,443],[640,418,900,440]],
   "13. Vellein Roch Eugène, né à Orange, décédé à Violès, 4 mois, 13 septembre 1879, enfant","On l’envoie peut-être en nourrice à Violès : ce n’est pas prouvé.",mots=SUC)
-T('table-successions-orange-1880-elisabeth-saumade-veuve-velay',"La table des successions : Élisabeth","Élisabeth Saumade, veuve d’Esprit, meurt en juillet 1880. Son fils vient déclarer la succession.",[80,260,1000,370],[[89,279,410,299],[640,274,930,296]],
+T('table-successions-orange-1880-elisabeth-saumade-veuve-velay',"La table des successions : Élisabeth","Élisabeth Saumade, veuve d’Esprit, meurt en juillet 1880. Son fils vient déclarer la succession.",[80,250,1000,330],[[89,279,410,299],[640,274,930,296]],
   "31. Saumade Élisabeth, Orange, 13 juillet 1880, veuve Velay ; déclaration du 11 janvier 1881 par Roch Velay, son fils","La déclaration elle-même est aux Archives à Avignon, cote 19 Q 8629.",mots=SUC)
-T('table-successions-orange-1882-auguste-louis-vellein',"La table des successions : Auguste Louis","Un fils de Julien, mort dans sa première année.",[80,150,950,240],[[89,169,410,191],[640,166,900,188]],
+T('table-successions-orange-1882-auguste-louis-vellein',"La table des successions : Auguste Louis","Un fils de Julien, mort dans sa première année.",[80,140,950,220],[[89,169,410,191],[640,166,900,188]],
   "73. Vellein Auguste Louis, Orange, 10 mois, août 1882","La colonne dit « ascendants vivants ».",mots=SUC)
-T('table-successions-orange-1888-antoine-roch-velay',"La table des successions : Antoine Roch","Antoine Roch meurt en 1888. La table note ses trois enfants.",[80,400,950,490],[[89,389,500,411],[640,386,930,408]],
+T('table-successions-orange-1888-antoine-roch-velay',"La table des successions : Antoine Roch","Antoine Roch meurt en 1888. La table note ses trois enfants.",[80,360,950,440],[[89,389,500,411],[640,386,930,408]],
   "131. Velay Antoine Roch, mai 1888 ; « les trois enfants » ; déclaration en novembre 1888","La déclaration est aux Archives à Avignon, cote 19 Q 8639.",mots=SUC)
-T('table-contrats-mariage-orange-1864-vellein-buisson',"La table des contrats : le second mariage","Le contrat d’Antoine Roch avec Rosalie Buisson. La colonne des biens est vide.",[60,240,920,290],[[66,246,540,270],[690,246,870,270]],
+T('table-contrats-mariage-orange-1864-vellein-buisson',"La table des contrats : le second mariage","Le contrat d’Antoine Roch avec Rosalie Buisson. La colonne des biens est vide.",[60,200,920,300],[[66,232,540,254],[690,232,870,254]],
   "Velay Antoine Roch, mécanicien, Orange, future Buisson, 9 janvier 1864, Me Beauchamp","Ni argent ni terres : ils se marient sans rien.",mots=[['Contrat de mariage',"Acte chez le notaire, qui dit ce que chacun apporte."]])
 T('table-decenale-naissance-jules-velay-orange',"La table : la naissance de Jules","Jules, l’ancêtre de Camille, dans la liste des naissances.",[500,140,890,260],[[527,200,836,218]],
   "Velay Jules Louis, 6 mai 1869","",
   extra=[('parent','Ses frères et sœur',"Marius Claude, Marie Marguerite, Paul Auguste","",[[527,160,836,199],[527,220,836,240]])])
 T('table-decenale-deces-antoine-roch-velay',"La table des décès : Antoine Roch","La mort d’Antoine Roch, en mai 1888.",[500,400,940,520],[[555,462,900,482]],
   "Velay Antoine Roch, 9 mai 1888","Il avait 60 ans.")
-T('table-publications-velay-pourchy-1896',"La liste des mariages annoncés en 1896","Avant le mariage, la mairie annonce les futurs époux. Jules Velay et Joséphine Pourchy sont là.",[540,220,985,310],[[570,255,960,285]],
-  "47 et 48. Velay Jules Louis et Pourchy Joséphine Marie, 15 et 22 [mois]","Deux annonces, à une semaine d’intervalle.",mots=[['Publications',"Annonces du mariage, affichées à la mairie."],['id.',"La même chose."]])
+T('table-publications-velay-pourchy-1896',"La liste des mariages annoncés en 1896","Avant le mariage, la mairie annonce les futurs époux. Jules Velay et Joséphine Pourchy sont là.",[500,190,930,310],[[505,236,900,266]],
+  "47 et 48. Velay Jules Louis et Pourchy Joséphine Marie, 15 et 22 [novembre]","Deux annonces, à une semaine d’intervalle.",mots=[['Publications',"Annonces du mariage, affichées à la mairie."],['id.',"La même chose."]])
 T('table-decenale-naissance-marius-jean-velay-1907-avignon',"La table : Marius Jean, né en 1907","Seule la ligne de Marius est montrée. Les autres noms sont floutés.",[60,70,500,180],[[70,134,480,158]],
   "425. Velay Marius Jean, 23 juin 07","Un frère d’Auguste.")
 T('table-decenale-naissance-suzanne-renee-augustine-velay-1915',"La table : Suzanne, née en 1915","Seule la ligne de Suzanne est montrée. Les autres noms sont floutés.",[60,640,500,700],[[68,658,480,686]],
