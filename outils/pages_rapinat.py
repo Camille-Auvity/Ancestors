@@ -56,16 +56,19 @@ page('deces-jean-rapinat-1922',i,f(i),"Octobre 1922 : Jean s’éteint chez sa f
  apports=[['Lu','La date, le lieu et les déclarants.']])
 
 i='jugement-deces-jean-rapinat-1921';z=Z(30,30,890)
-page('jugement-deces-jean-rapinat-1921',i,f(i),"1921 : le jugement qui déclare la mort de Jean",[35,35,925,505],
- "Jean disparaît au combat le 15 mai 1915. Il faut attendre six ans pour que le tribunal de Chambon le déclare mort.",
+page('jugement-deces-jean-rapinat-1921',i,f(i),"1921 : le jugement qui déclare la mort de Jean",[35,35,945,1345],
+ "Jean disparaît au combat le 15 mai 1915. Il faut attendre six ans pour que le tribunal de Chambon le déclare mort. En bas de la même page, son oncle Jean-Baptiste Guillot, mort en septembre.",
  [('disparu','lieu','La disparition','Rapinat Jean, disparu le 15 mai 1915 à Ville-sur-Tourbe (Marne) au cours du combat','Ville-sur-Tourbe : trois mines allemandes ont explosé sous la première ligne ce soir-là.',z([425,235,1590,265])),
   ('sansnouvelle','temoin','Plus de deux ans sans nouvelle','plus de deux années se sont écoulées sans qu’on ait reçu aucune nouvelle de lui','Le tribunal en conclut qu’il a trouvé la mort dans ce combat.',z([425,270,1590,300])),
   ('identite','epoux','L’identité','soldat au 7e régiment d’infanterie coloniale, né à La Cellette le 4 juillet 1887, fils de Jean et de Guillot Jeanne, célibataire','Le greffier écrit « Jeanne » au lieu d’Anne.',z([425,345,1590,375],[425,380,1590,410])),
   ('mpf','epoux','Mort pour la France','mort pour la France le 15 mai 1915 à Ville-sur-Tourbe','',z([425,415,1125,445])),
-  ('dernier','lieu','Son dernier domicile','commune de Saint-Dizier-les-Domaines (Creuse), dernier domicile','Le jugement est recopié là où il habitait.',z([425,450,1590,480]))],
- ["Jugement du huit juillet 1921 du tribunal civil de Chambon (Creuse) : attendu qu’il est établi que {disparu|Rapinat Jean, disparu le 15 mai 1915 à Ville-sur-Tourbe (Marne) au cours du combat}, et que depuis cette époque {sansnouvelle|plus de deux années se sont écoulées sans qu’on ait reçu aucune nouvelle de lui}, […] déclare que Rapinat Jean, {identite|soldat au 7e régiment d’infanterie coloniale, né à La Cellette le 4 juillet 1887, fils de Jean et de Guillot Jeanne, célibataire}, est {mpf|mort pour la France le 15 mai 1915 à Ville-sur-Tourbe}. Il sera transcrit sur les registres de la {dernier|commune de Saint-Dizier-les-Domaines (Creuse), dernier domicile}."],
- cote=CR+'Saint-Dizier-les-Domaines, 4E209/16, vue 110, acte n° 9',
- apports=[['Lu','La date du jugement, les faits et la filiation.'],['Écart','Le nom de la mère est écrit « Jeanne ».']])
+  ('dernier','lieu','Son dernier domicile','commune de Saint-Dizier-les-Domaines (Creuse), dernier domicile','Le jugement est recopié là où il habitait.',z([425,450,1590,480])),
+  ('oncle','parent','Sur la même page : son oncle','Jean Baptiste Guillot, né à Saint-Dizier le vingt-six septembre 1852, fils de Pierre Guillot et d’Anne Mazurier, veuf de Solange Marie Rapinat','Le frère d’Anne Guillot avait lui aussi épousé une Rapinat. Il meurt à Fromentaux le 2 septembre 1921.',[[260,955,940,1190]]),
+  ('cousins','temoin','Les déclarants','Félix Guillot, quarante ans, fils du défunt, et Émile Chartron, trente-cinq ans, maçon, neveu du défunt','',[[260,1205,940,1292]])],
+ ["Jugement du huit juillet 1921 du tribunal civil de Chambon (Creuse) : attendu qu’il est établi que {disparu|Rapinat Jean, disparu le 15 mai 1915 à Ville-sur-Tourbe (Marne) au cours du combat}, et que depuis cette époque {sansnouvelle|plus de deux années se sont écoulées sans qu’on ait reçu aucune nouvelle de lui}, […] déclare que Rapinat Jean, {identite|soldat au 7e régiment d’infanterie coloniale, né à La Cellette le 4 juillet 1887, fils de Jean et de Guillot Jeanne, célibataire}, est {mpf|mort pour la France le 15 mai 1915 à Ville-sur-Tourbe}. Il sera transcrit sur les registres de la {dernier|commune de Saint-Dizier-les-Domaines (Creuse), dernier domicile}.",
+  "Acte n° 11 : le deux septembre 1921, {oncle|Jean Baptiste Guillot, né à Saint-Dizier-les-Domaines le vingt-six septembre mil huit cent cinquante-deux, cultivateur, fils de Pierre Guillot, décédé, et de Anne Mazurier, décédée, veuf de Solange Marie Rapinat}, est décédé à Fromentaux. Sur la déclaration de {cousins|Félix Guillot, quarante ans, cultivateur, fils du défunt, et de Emile Chartron, trente cinq ans, maçon, neveu du défunt}."],
+ cote=CR+'Saint-Dizier-les-Domaines, 4E209/16, vue 110, actes n° 9 et 11',
+ apports=[['Lu','La date du jugement, les faits et la filiation.'],['Écart','Le nom de la mère est écrit « Jeanne ».'],['Nouveau','Jean-Baptiste Guillot, frère d’Anne, était veuf de Solange Marie Rapinat et père de Félix.']])
 
 # ---------- Les naissances des enfants de Jean et d'Anne
 i='naissance-pierre-rapinat-1880';z=Z(1000,50,890)

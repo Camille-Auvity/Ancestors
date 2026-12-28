@@ -209,7 +209,7 @@ Il perd Anne en 1919. Il meurt trois ans après, le 2 octobre 1922, à 68 ans, �
 @guillot
 Anne perd sa mère à 5 ans et son père à 10 ans. Son père, Pierre, maçon, meurt loin de chez lui, à Tantonville, en Lorraine.
 Elle se marie à 18 ans. Elle a sept enfants : le premier, Pierre, meurt à 2 ans, et la dernière, Yvonne, naît quand elle a 46 ans.
-Elle a au moins un frère, Jean-Baptiste, maçon à Fromentaux, et une sœur, Marie, qui reste à Puy-Maury.
+Elle a au moins un frère, Jean-Baptiste, qui vit à Fromentaux, a épousé une Rapinat et meurt en 1921, et une sœur, Marie, qui reste à Puy-Maury.
 Elle meurt à Puy-Maury le 7 octobre 1919, à 59 ans. Yvonne n'a que 13 ans. Le tribunal n'a pas encore reconnu la mort de son fils Jean, disparu en 1915.
 @felixr
 Félix naît à Villeveix, à La Cellette. Il est maçon. Il fait son service de 1906 à 1908 au 78e régiment d'infanterie, comme soutien de famille.
