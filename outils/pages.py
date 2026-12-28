@@ -3081,6 +3081,18 @@ page('bourniche-1858','mariage-marie-emile-bourniche-1858',_m,"1858 : épouser l
  cote='Archives départementales de l’Aisne, Essises, mariages de 1858, n° 8',
  apports=[['Lu',"Les époux, leurs parents, la dispense et les témoins."],['Lecture incertaine',"Le nom de la ferme de Frédéric."],['À chercher',"L’ordonnance de dispense aux Archives nationales."]])
 
+_m,q1,q2=montage('Bourniche-deces-1871-montage.jpg',[(SI+'deces-louise-augustine-adelaide-fouquet-1871-1.jpg',(205,765,985,1095)),(SI+'deces-louise-augustine-adelaide-fouquet-1871-1.jpg',(1000,160,1780,765))])
+page('bourniche-1871','deces-louise-augustine-adelaide-fouquet-1871',_m,"1871 : Adélaïde meurt à la Nouette",[0,0,780,949],
+ "Le début de l’acte est au bas d’une page, la suite en haut de la suivante : les voici bout à bout. C’est son fils aîné qui déclare sa mort.",
+ [('fils','parent','Son fils',"Bourniche Louis Constant Prosper, âgé de quarante-neuf ans, cultivateur à la ferme de la Nouette","Elle vivait chez lui.",[q2(1255,197,1695,197,17),q2(1255,227,1690,227,17)]),
+  ('morte','epoux','La défunte',"Louise Augustine Adélaïde Fouquet, âgée de soixante et onze ans, rentière","",[q2(1250,343,1690,343,17),q2(1250,373,1690,373,17)]),
+  ('nee','epoux','Sa naissance',"née à Connigis le vingt sept mars mil huit cent","L’acte de naissance lui-même n’a pas été retrouvé.",[q2(1250,402,1690,402,17),q2(1250,432,1500,432,17)]),
+  ('parents','parent','Ses parents',"Fille de feu Pierre Prosper Fouquet et de défunte Marie Louise Jaunneau","Une génération de plus. Le nom de la mère est lu Jaunneau.",[q2(1500,432,1690,432,17),q2(1250,462,1690,462,17),q2(1250,492,1420,492,17)]),
+  ('mari','epoux','Son mari',"Veuve de François Constant Bourniche","Il est donc mort avant elle. Son acte de décès n’est pas trouvé.",[q2(1425,492,1690,492,17),q2(1250,521,1370,521,17)])],
+ ["Ont comparu {fils|Bourniche Louis Constant Prosper, âgé de quarante-neuf ans, cultivateur à la ferme de la Nouette, commune d’Essômes}, et Servoise Louis, âgé de quarante-cinq ans, instituteur,",
+  "lesquels nous ont déclaré que dame {morte|Louise Augustine Adélaïde Fouquet, âgée de soixante et onze ans, rentière}, demeurant en la susdite ferme de la Nouette, {nee|née à Connigis le vingt sept mars mil huit cent}, {parents|fille de feu Pierre Prosper Fouquet et de défunte Marie Louise Jaunneau}, {mari|veuve de François Constant Bourniche}, est décédée en sa demeure hier à six heures du soir."],
+ cote='Archives départementales de l’Aisne, Essômes-sur-Marne, décès de 1871, n° 80',
+ apports=[['Lu',"Sa date et son lieu de naissance, ses parents, la date de sa mort."],['Lecture incertaine',"Le nom Jaunneau."],['Déduit',"François Constant est mort entre avril 1858 et octobre 1871."]])
 page('bourniche-1875-stelle','deces-marie-stelle-bourniche-1875',SI+'deces-marie-stelle-bourniche-1875-1.jpg',"Septembre 1875 : Marie Stelle",[950,355,1690,1100],
  "Elle a dix-neuf ans. C’est son mari, Edmond Bourniche, qui déclare sa mort.",
  [('mari','parent','Son mari',"Edmond Bourniche, âgé de vingt cinq ans, cultivateur","Il est aussi son cousin.",[[1150,598,1680,660]]),
