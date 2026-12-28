@@ -347,7 +347,7 @@ Ni son baptême ni son mariage n'ont été retrouvés, malgré la lecture des re
 @michel
 Jeanne naît à Mézilhac le 30 septembre 1767 et elle est baptisée le lendemain. Son grand-père Vincent Volle est son parrain. En 1809, elle vit au mas de La Feuille : elle est témoin de la naissance de Marianne Michel, sans doute sa nièce. Elle meurt en 1832.
 @jacquesvo
-Jacques vit à La Feuille en 1754, puis à la grange de Combechave, à Mézilhac. Il a au moins neuf enfants avec Suzanne Chambonnet, dont les jumeaux Jean et Marie, nés en juin 1775. Il est probablement le fils d'un autre Jacques Volle, du mas de Pralamotte, mais aucun acte lu ne le dit.
+Jacques vit à La Feuille en 1754, puis à la grange de Combechave, à Mézilhac. Il a au moins neuf enfants avec Suzanne Chambonnet, dont les jumeaux Jean et Marie, nés en juin 1775. Il est très probablement le second fils Jacques de Gabriel Volle et d'Antoinette Nury, né au Pré la Motte le 4 mars 1725. Son frère aîné, Jacques lui aussi, vit au mas de Pralamotte avec Marie Dumas. Aucun acte lu ne nomme les parents du mari de Suzanne.
 @louisl
 Louis naît à Lucy-le-Bocage, dans l'Aisne. Il mesure 1,73 m et fait son service au 67e régiment d'infanterie, de 1905 à 1907.
 Il entre à la Compagnie de l'Est. En 1912, il est lampiste : il s'occupe des lampes des gares et des trains. Pendant toute la guerre, l'armée le laisse au chemin de fer.
@@ -842,8 +842,14 @@ Louise est la mère de Jean Pierre Grimaud. Elle est nommée à son mariage, à 
 Pierre habite La Faurie, dans les Hautes-Alpes. Il est nommé en 1805 au mariage de sa fille Marie Madeleine. On ne sait rien de plus.
 @mbermond
 Marguerite est la femme de Pierre Roux, de La Faurie. On la connaît par le mariage de sa fille Marie Madeleine, en 1805.
+@jacques1711
+Jacques naît au Pré la Motte le 1er novembre 1711. C'est très probablement lui qui épouse Marie Dumas en 1735 et vit à Pralamotte. Son fils André se marie en 1772 avec Marie Anne Chambonnet. C'est une branche cousine de celle de Camille.
+@pchamb
+Pierre est le fils de Jacques Chambonnet et de Françoise Charreyre. Il épouse Jeanne Ville en 1727 et vit à La Feuille. Il est très probablement le père de Suzanne.
+@jville
+Jeanne est la femme de Pierre Chambonnet. Elle a Françoise en 1728 et Suzanne en 1732. En 1754, une Jeanne Ville est marraine du fils aîné connu de Suzanne.
 @chambonnet
-Suzanne vit à Combechave, un hameau de Mézilhac, avec Jacques Volle. Entre 1772 et 1778, elle fait baptiser au moins cinq enfants, dont des jumeaux, Jean et Marie, nés le 17 juin 1775. Les aînés servent de parrain et de marraine aux petits. Son fils Pierre est l'ancêtre de Camille.
+Suzanne est très probablement née à La Feuille le 18 février 1732, de Pierre Chambonnet et de Jeanne Ville. Elle vit à Combechave, un hameau de Mézilhac, avec Jacques Volle. Entre 1772 et 1778, elle fait baptiser au moins cinq enfants, dont des jumeaux, Jean et Marie, nés le 17 juin 1775. Les aînés servent de parrain et de marraine aux petits. Son fils Pierre est l'ancêtre de Camille.
 @jacquesmi
 Jacques est le père de Jeanne Michel, baptisée à Mézilhac en 1767. C'est très probablement lui aussi qui fait baptiser un fils, Jean Antoine, en août 1773.
 @jeannevo

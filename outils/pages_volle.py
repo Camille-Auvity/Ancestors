@@ -421,3 +421,188 @@ d('volle-chastagnier-1828',F+'site/pieces/Mariage-Volle-Chastagnier-1828.jpg',"L
   "{unis|jean antoine volle et henriette Chastagnier sont unis en mariage}. Témoins : Claude Chanut, jean Chasson, {freres|jean antoine et jaque Chastagnier, frères de la future}."],
  'Archives départementales de l’Ardèche, Mézilhac, mariages 1828, 4 E 158 6, acte n° 1','https://archives.ardeche.fr/ark:/39673/vta1ccb50ee1f177ac0',
  apports=[['Prouvé',"Pierre Volle et Jeanne Michel ont un autre fils, Jean Antoine, né vers 1798."],['Prouvé',"Pierre est aussi appelé Jean Pierre."],['Manque',"Son baptême et son mariage avec Jeanne Michel restent introuvables."]])
+
+# ---------- Les Volle et les Chambonnet, 1672-1854 (dernière passe du 28/12)
+def _L(x0,y0,x1,y1,h=12):
+    """ligne penchée qui va de (x0,y0) à (x1,y1) ; renvoie le morceau entre les abscisses a et c."""
+    y=lambda x:round(y0+(y1-y0)*(x-x0)/(x1-x0))
+    return lambda a,c:b(a,y(a),c,y(c),h)
+_AN=F+'volle/anciens/';_AD='Archives départementales de l’Ardèche, Mézilhac, ';_K='https://archives.ardeche.fr/ark:/39673/'
+_R0=_AD+'registre paroissial 1670-1703, vue ';_L0=_K+'26e03d9c93865c8cd8aff86c40973d9d/daogrp/0/'
+_R1=_AD+'registre paroissial 1703-1736, vue ';_L1=_K+'84166bf1d662c6787bd8ab134ebf5e61/daogrp/0/'
+_B1=_K+'aefc59935fc7448516d9459e4ccf1992/daogrp/0/';_B2=_K+'dec1775fd17499ec7edff183b25fdd25/daogrp/0/'
+_PR=['Présents illitérés',"Des témoins qui ne savent pas écrire."]
+_FA=['Fille naelle et légitime',"« Naturelle et légitime » : née du couple marié."]
+
+# 1672
+l=[_L(114,365,627,363,10),_L(135,386,602,374,10),_L(139,409,602,392,10),_L(148,428,598,408,10),_L(148,447,602,426,10),_L(139,465,610,444,10),_L(141,482,618,457,10),_L(148,580,622,555,10)]
+d('volle-mariage-1672',_AN+'Mariage-Jhean-Volle-x-Delphine-Chiraussel-1672-Mezilhac-vue37.jpg',"Le mariage de Jhean Volle et Delphine Chiraussel",'1er août 1672','Mézilhac (Ardèche)','jheanv chiraussel gabv1625 louysev achirau cfaure',[100,350,640,600],
+ "C’est le plus ancien mariage Volle lu. Il nomme quatre parents, tous morts sauf peut-être la mère du marié.",
+ [('date','lieu','La date',"le premier jour d'aoust","1672, sous Louis XIV.",[l[0](150,620)]),
+  ('marie','epoux','Le marié',"Jhean Volle fils naturel et legitime a feu Gabriel et a Louyse","Son père Gabriel est mort. Le mot qui suit le prénom de sa mère est lu avec peine.",[l[2](145,598),l[3](150,220)]),
+  ('lieu','lieu','Son métier',"habitant a Lanfraux, parroisse de Mezilhac, travailleur","Un travailleur vit du travail de ses bras, souvent à la journée.",[l[3](225,594)]),
+  ('mariee','epoux','La mariée',"Delphine Chiraussel fille a feu Anthoyne et a feu Catherine Faure","Elle habite le Pré la Motte, et a environ vingt-cinq ans.",[l[4](380,598),l[5](145,600),l[6](145,300)]),
+  ('temoins','temoin','Les témoins',"françois et Jhean Volle","D’autres Volle assistent au mariage.",[l[7](150,400)])],
+ ["L'an mil six cens septante deux et {date|le premier jour d'aoust} (…) a esté beny le mariage d'entre {marie|Jhean Volle fils naturel et legitime a feu Gabriel et a Louyse […]}, {lieu|habitant a Lanfraux, parroisse de Mezilhac, travailleur}, agé de vingt sept ans d'une part, et de {mariee|Delphine Chiraussel legitime fille a feu Anthoyne et a feu Catherine Faure, habitante du Pré la Motte}, agée de vingt cinq ans d'autre (…). Présents {temoins|françois et Jhean Volle} (…), illitérés."],
+ _R0+'37',_L0+'37',mots=[['Feu, feue',"Déjà mort, déjà morte."],['Illitéré',"Qui ne sait pas écrire."]],apports=[['Lu',"Les âges et les quatre parents."],['Lecture incertaine',"Le nom de la mère du marié et le hameau."]])
+
+# 1678
+l=[_L(101,376,637,354,9),_L(101,395,637,370,9),_L(87,413,637,385,9),_L(87,429,637,404,9),_L(87,445,637,420,9),_L(92,458,615,438,9)]
+d('volle-bapteme-1678',_AN+'Bapteme-Gabriel-Volle-1678-Mezilhac-vue101.jpg',"Le baptême de Gabriel",'4 septembre 1678','Mézilhac (Ardèche)','gabv1678 jheanv chiraussel',[60,340,650,480],
+ "Six ans après leur mariage, Jhean et Delphine font baptiser Gabriel. Il est né au Pré la Motte, la maison de sa mère.",
+ [('date','lieu','La date',"Le quatriesme jour du mois de septembre annee 1678","",[l[0](105,480)]),
+  ('gabriel','epoux','Gabriel',"Gabriel Volle fils","Né le 1er septembre.",[l[1](430,630)]),
+  ('parents','parent','Ses parents',"a Jean et a Delphine Chiraussel maries","Le mariage de 1672 se retrouve ici.",[l[2](300,560)]),
+  ('lieu','lieu','La maison',"au lieu de Pré la Motte","La famille y restera au moins jusqu’en 1747.",[l[3](90,330)]),
+  ('parrains','temoin','Parrain et marraine',"Bertrand Volle, Jeanne Volle","Deux Volle qui habitent les Meynix.",[l[4](280,630),l[5](95,200)])],
+ ["{date|Le quatriesme jour du mois de septembre annee 1678} a esté baptisé par moy Jean Reynaud, prestre et prieur de Mezilhac, {gabriel|Gabriel Volle fils} naturel et legitime {parents|a Jean et a Delphine Chiraussel maries} habitant {lieu|au lieu de Pré la Motte}, née le premier jour dud. mois. {parrains|Son parrain a esté Bertrand Volle, sa marraine Jeanne Volle}, habitant au lieu des Meynix (…), illitérés."],
+ _R0+'101',_L0+'101',mots=[['Prieur',"Le prêtre qui dirige la paroisse."]],apports=[['Lu',"La naissance, les parents et la maison."]])
+
+# 1702
+l=[_L(53,584,668,548,9),_L(56,599,668,564,9),_L(56,616,676,578,9),_L(56,634,676,592,9),_L(56,655,676,606,9),_L(59,710,694,666,9),_L(59,728,530,696,9)]
+d('volle-mariage-1702',_AN+'Mariage-Gabriel-Volle-x-Antoinette-Nury-1702-Mezilhac-vue284.jpg',"Le mariage de Gabriel Volle et Antoinette Nury",'29 novembre 1702','Mézilhac (Ardèche)','gabv1678 nury',[30,540,713,745],
+ "Gabriel a vingt-quatre ans. Il épouse Antoinette Nury, de la Viole. Ils auront au moins deux filles et deux fils prénommés Jacques.",
+ [('date','lieu','La date',"Le vinteneufviesme nouvembre de l'an mil sept cens deux","",[l[0](60,665)]),
+  ('marie','epoux','Le marié',"quabriel Vole habitant au Pré la Mote","« Quabriel » : Gabriel, écrit comme on le disait.",[l[2](215,600)]),
+  ('mariee','epoux','La mariée',"antoinete Nury de la Viole","",[l[3](150,450)]),
+  ('temoins','temoin','Les témoins',"Jean Nury et Jaques Chasson, Jean et Simon Malartre","Aucun ne signe.",[l[5](300,690),l[6](62,330)])],
+ ["{date|Le vinteneufviesme nouvembre de l'an mil sept cens deux}, apres les fiancailles faites et bans de mariage publiés (…) entre {marie|quabriel Vole habitant au Pré la Mote} d'une part, et {mariee|antoinete Nury de la Viole}, d'eux tous deux de cette parroisse, d'aultre (…), les ay mariés (…) en presence de {temoins|Jean Nury et Jaques Chasson, Jean Malartre et Simon Malartre}, illiteres. Teyssier, prieur."],
+ _R0+'284',_L0+'284',mots=[['Bans',"L’annonce du mariage à l’église, plusieurs dimanches de suite."]],apports=[['Lu',"Les deux époux et leurs lieux."],['Non nommés',"Leurs parents."]])
+
+# 1705
+l=[_L(70,782,1050,768),_L(70,818,1055,800),_L(65,850,1050,832),_L(60,880,1000,862),_L(60,912,960,893),_L(140,1000,640,996),_L(140,1026,640,1022)]
+d('volle-bapteme-1705',_AN+'Bapteme-AnneHelix-Volle-1705-Mezilhac-vue22-23.jpg',"Anne Hélix, la première fille de Gabriel",'23 août 1705','Mézilhac (Ardèche)','annehelix gabv1678 nury',[40,750,1100,1045],
+ "Une fille qu’aucun papier de famille ne citait. L’acte se termine en haut de la page suivante, raccordée ici.",
+ [('date','lieu','La date',"mil sept cens cinq et le vintetroisiesme aoust","",[l[0](280,940)]),
+  ('fille','epoux','L’enfant',"ame helis Vole","Anne Hélix, née le 21 août.",[l[1](185,480)]),
+  ('parents','parent','Ses parents',"legitime a quabriel et antoinete Nury","",[l[1](830,1050),l[2](70,335)]),
+  ('lieu','lieu','La maison',"habitans au Pré la Motte","",[l[2](345,760)]),
+  ('parrains','temoin','Parrain et marraine',"Pierre Nury, Anne Vole","Un Nury et une Vole, un de chaque côté.",[l[4](65,950)])],
+ ["L'an {date|mil sept cens cinq et le vintetroisiesme aoust} a esté baptisée {fille|Ame Helis Vole}, fille naelle et {parents|legitime a quabriel et antoinete Nury}, {lieu|habitans au Pré la Motte} de cette parroisse de Mesilhac, née le vinteuniesme dud. mois et an. {parrains|Son parrain a esté Pierre Nury, sa marraine Anne Vole}, presents Jaques Nury et Jean […], illiteres."],
+ _R1+'22-23',_L1+'22',mots=[_FA,_PR],apports=[['Lu',"Le prénom, la naissance et les parents."]])
+
+# 1707
+l=[_L(130,745,1110,718),_L(130,777,1100,750),_L(125,806,1110,780),_L(125,835,1110,808),_L(120,862,1110,840),_L(120,892,1110,868)]
+d('volle-bapteme-1707',_AN+'Bapteme-Louise-Volle-1707-Mezilhac-vue39.jpg',"Louise, née au Pré la Motte",'6 novembre 1707','Mézilhac (Ardèche)','louise1707 gabv1678 nury',[100,695,1150,945],
+ "Le curé Teyssier écrit, se trompe d’un mot, le barre, puis continue.",
+ [('date','lieu','La date',"mil sept cens sept et le sixiesme nouvembre","",[l[0](240,1000)]),
+  ('fille','epoux','L’enfant',"Louise Vole","Née le 2 novembre.",[l[1](135,260),l[1](525,600)]),
+  ('parents','parent','Ses parents',"legitime a quabriel et antoinete Nuris","",[l[1](760,1095),l[2](130,370)]),
+  ('lieu','lieu','La maison',"habitans au Pré la Mote","",[l[2](380,800)]),
+  ('parrains','temoin','Parrain et marraine',"Jaques Chassons, Louise Vole","La marraine donne son prénom à l’enfant.",[l[4](125,800)])],
+ ["L'an {date|mil sept cens sept et le sixiesme nouvembre} a esté baptisée {fille|Louise […] Vole}, fille naelle et {parents|legitime a quabriel et antoinete Nuris}, {lieu|habitans au Pré la Mote} de cette parroisse de Mesilhac, née le second dud. mois et an. {parrains|Son parrain a esté Jaques Chassons, sa marraine Louise Vole}, presents Andre Chassons et Antoine Teyssier."],
+ _R1+'39',_L1+'39',mots=[_FA],apports=[['Lu',"Le prénom, la naissance et les parents."],['Pas établi',"Qu’elle soit la Louise mariée à Pierre Rieu en 1735 : ce mariage n’a pas été relu."]])
+
+# 1711
+l=[_L(180,812,1075,773,16),_L(170,858,1040,818,16),_L(170,905,1075,860,16),_L(170,945,1055,912,16),_L(170,995,1070,952,16),_L(180,1040,1090,1000,16)]
+d('volle-bapteme-1711',_AN+'Bapteme-Jacques-Volle-aine-1711-Mezilhac-vue61.jpg',"Jacques, l’aîné des deux",'1er novembre 1711','Mézilhac (Ardèche)','jacques1711 gabv1678 nury',[140,755,1110,1060],
+ "Voici le premier Jacques de Gabriel et Antoinette. Un second naîtra en 1725. C’est ce baptême qui permet de les séparer.",
+ [('date','lieu','La date',"Le premier nouvembre (…) mil sept cens onse","La date est écrite au début, l’année à la fin.",[l[0](180,520),l[5](190,520)]),
+  ('fils','epoux','Jacques',"Jacques Volle fils legitime","Né et baptisé le même jour.",[l[1](170,900)]),
+  ('parents','parent','Ses parents',"a Gabriel et a antoinette Nury","",[l[2](175,820)]),
+  ('lieu','lieu','La maison',"habt au Prat la Motte","Le Pré la Motte, écrit « Prat », comme en occitan.",[l[2](830,1070),l[3](170,340)]),
+  ('parrains','temoin','Parrain et marraine',"Jacques Nury, Felix Aulanier","Le parrain donne son prénom.",[l[3](360,1050),l[4](170,700)])],
+ ["{date|Le premier nouvembre} est né et le même jour baptisé {fils|Jacques Volle fils legitime} {parents|a Gabriel et a Antoinette Nury}, {lieu|habitans au Prat la Motte}. {parrains|Son parain a esté Jacques Nury, sa maraine Felix Aulanier}, tous illiteres. {date|Mil sept cens onse}. Deydier, prieur."],
+ _R1+'61',_L1+'61',apports=[['Lu',"La date, les parents et la maison."],['Très probable',"Que ce soit lui qui épouse Marie Dumas en 1735 : en 1735, l’autre Jacques a dix ans."]])
+
+# 1725
+l=[_L(173,588,1040,558),_L(160,611,1047,575),_L(156,634,1043,590),_L(156,657,1030,610),_L(151,679,669,653)]
+d('volle-bapteme-1725',_AN+'Bapteme-Jacques-Volle-1725-Mezilhac-vue185.jpg',"Jacques, le second, au Prat la Mounte",'5 mars 1725','Mézilhac (Ardèche)','jacquesvo gabv1678 nury',[130,540,1070,710],
+ "Treize ans après l’aîné, Gabriel et Antoinette ont un autre Jacques. C’est très probablement l’ancêtre de Camille, marié à Suzanne Chambonnet.",
+ [('date','lieu','La date',"le cinquiesme jour du mois de mars","1725.",[l[0](540,940)]),
+  ('fils','epoux','Jacques',"Jacques Vole né le jour d'hyer","Il est donc né le 4 mars.",[l[1](290,610)]),
+  ('parents','parent','Ses parents',"legitime de Gabriel et Anthoinette Nury","",[l[1](625,1045),l[2](160,280)]),
+  ('lieu','lieu','La maison',"du lieu de Prat la Mounte","",[l[2](395,610)]),
+  ('parrains','temoin','Parrain et marraine',"Jacques Brieude, Louise Nogier","",[l[3](165,650)])],
+ ["L'an mille sept cent vingtcinq et {date|le cinquiesme jour du mois de mars} par moy soubsigné a été baptisé {fils|Jacques Vole né le jour d'hyer}, fils naturel et {parents|legitime de Gabriel et Anthoinette Nury}, mariés {lieu|du lieu de Prat la Mounte}, parroisse de Mesilhac. {parrains|Son parrain a été Jacques Brieude, sa marraine Louise Nogier}, presents Pierre Roche et Pierre Nury (…)."],
+ _R1+'185',_L1+'185',apports=[['Lu',"La date, les parents et la maison."],['Très probable',"Que ce soit le mari de Suzanne : aucun acte lu ne le dit."]])
+
+# 1727
+l=[_L(250,382,1060,398),_L(130,412,1080,430),_L(250,455,1080,462),_L(250,492,1060,505),_L(180,668,1000,648),_L(170,708,1000,700),_L(180,750,1000,750),_L(180,795,960,800),_L(180,838,960,845)]
+d('chambonnet-mariage-1727',_AN+'Mariage-Pierre-Chambonnet-x-Jeanne-Ville-1727-Mezilhac-vue199-200.jpg',"Les parents de Suzanne se marient",'8 juin 1727','Mézilhac (Ardèche)','pchamb jville jacqch fcharreyre evi chambonnet',[0,360,1155,890],
+ "L’acte commence en bas d’une page et continue en haut de la suivante. Il donne les quatre parents des mariés.",
+ [('date','lieu','La date',"mil sept cens vingt sept et le huitieme juin","",[l[0](330,860)]),
+  ('marie','epoux','Le marié',"pierre chambonnet fils legitime a feu jaques et francoise charreyre","Son père Jacques est déjà mort.",[l[3](650,1050),l[4](190,860)]),
+  ('mariee','epoux','La mariée',"jeanne ville fille legitime a Estienne et a feue […] marion","Sa mère, une Marion, est morte. Son prénom ne se lit pas.",[l[5](250,990),l[6](185,290)]),
+  ('temoins','temoin','Les témoins',"mathieu chambonnet, Estienne ville, pierre chaze, louis charreyre","Les deux familles sont là.",[l[6](640,990),l[7](185,900)])],
+ ["L'an {date|mil sept cens vingt sept et le huitieme juin} apres les trois publications (…) a été beni par moy soussigné le mariage contracté entre {marie|Pierre Chambonnet fils legitime a feu Jaques et Francoise Charreyre}, du lieu de la Feuille, et entre {mariee|Jeanne Ville fille legitime a Estienne et a feue […] Marion}, tous de la parroisse de Mesillac ; presents {temoins|Mathieu Chambonnet, Estienne Ville, Pierre Chaze et Louis Charreyre}. Crozier, prestre commis."],
+ _R1+'199-200',_L1+'199',mots=[['Commis',"Un prêtre qui remplace le curé."]],apports=[['Lu',"Les époux et leurs quatre parents."],['Très probable',"Que ce soient les parents de la Suzanne de Jacques Volle."]])
+
+# 1728
+l=[_L(130,262,1060,192,13),_L(110,298,1110,225,13),_L(110,322,1110,255,13),_L(110,350,1100,285,13),_L(120,383,1100,315,13)]
+d('chambonnet-bapteme-1728',_AN+'Bapteme-Francoise-Chambonnet-1728-Mezilhac-vue210.jpg',"Françoise, la sœur aînée de Suzanne",'25 décembre 1728','Mézilhac (Ardèche)','francoisech pchamb jville',[80,180,1150,420],
+ "Née la veille de Noël à La Feuille. Trente ans plus tard, une Françoise Chambonnet est marraine chez les Volle.",
+ [('date','lieu','La date',"le vingt cinquieme jour du mois de decembre","1728.",[l[0](560,1050),l[1](115,230)]),
+  ('fille','epoux','L’enfant',"francoise chambonnet née le jour d'hyer","Elle est donc née le 24.",[l[1](560,1105)]),
+  ('parents','parent','Ses parents',"fille de pierre et jeanne ville","",[l[2](115,420)]),
+  ('lieu','lieu','Le mas',"du lieu de la feuille","La Feuille, où naîtra le fils aîné de Suzanne.",[l[2](560,860)]),
+  ('parrains','temoin','Parrain et marraine',"estienne ville, francoise charreyre","Le grand-père maternel et, très probablement, la grand-mère paternelle.",[l[3](115,900)])],
+ ["L'an mil sept cens vingt huit et {date|le vingt cinquieme jour du mois de decembre} par moy soubsigné a été baptisée {fille|Francoise Chambonnet née le jour d'hyer}, {parents|fille de Pierre et Jeanne Ville} mariés {lieu|du lieu de la Feuille} (…). {parrains|Son parrain a été Estienne Ville, la marraine Francoise Charreyre}, presents Mathieu Chambonnet et Jean Arnaud (…)."],
+ _R1+'210',_L1+'210',apports=[['Lu',"La date, le lieu et les parents."]])
+
+# 1732
+l=[_L(130,1162,1100,1097,13),_L(120,1192,1140,1122,13),_L(120,1214,1145,1148,13),_L(120,1240,1135,1178,13),_L(125,1265,1135,1205,13)]
+d('chambonnet-bapteme-1732',_AN+'Bapteme-Suzanne-Chambonnet-1732-Mezilhac-vue230.jpg',"Le baptême de Suzanne Chambonnet",'19 février 1732','Mézilhac (Ardèche)','chambonnet pchamb jville',[90,1070,1155,1300],
+ "Suzanne, la femme de Jacques Volle, n’avait pas de parents connus. Une Suzanne Chambonnet naît à La Feuille en 1732 : c’est très probablement elle.",
+ [('date','lieu','La date',"le dixneuvieme jour du mois de feuvrier","1732.",[l[0](600,1100)]),
+  ('fille','epoux','Suzanne',"susanne chambonnet née le jour d'hyer","Née le 18 février.",[l[1](400,930)]),
+  ('parents','parent','Ses parents',"legitime de pierre et jeanne ville","",[l[2](125,500)]),
+  ('lieu','lieu','Le mas',"du lieu de la feuille","Son premier enfant connu naîtra au même endroit.",[l[2](640,890)]),
+  ('parrains','temoin','Parrain et marraine',"mathieu chambonnet, susanne roche","La marraine donne son prénom.",[l[3](125,1000)])],
+ ["L'an mil sept cens trentedeux et {date|le dixneuvieme jour du mois de feuvrier} par moy a été baptisée {fille|Susanne Chambonnet née le jour d'hyer}, fille naturelle et {parents|legitime de Pierre et Jeanne Ville}, mariés {lieu|du lieu de la Feuille}, parroisse de Mesilhac. {parrains|Son parrain a été Mathieu Chambonnet, la marraine Susanne Roche}, presents Anthoine Degouis et Pierre Roche (…)."],
+ _R1+'230',_L1+'230',apports=[['Lu',"La date, le lieu et les parents."],['Très probable',"Que ce soit la femme de Jacques Volle : même hameau, et Jeanne Ville est marraine de son fils en 1754."]])
+
+# 1735
+l=[_L(110,352,1110,295,10),_L(120,380,1120,318,10),_L(60,405,1130,332,10),_L(60,428,1030,362,10),_L(60,450,1000,395,10),_L(60,478,700,450,10)]
+d('volle-mariage-1735',_AN+'Mariage-Jacques-Volle-aine-x-Marie-Dumas-1735-Mezilhac-vue255.jpg',"Jacques l’aîné épouse Marie Dumas",'9 août 1735','Mézilhac (Ardèche)','jacques1711 mdumas',[0,260,1155,500],
+ "La page est très abîmée. On lit les époux, la date et les témoins, pas les parents.",
+ [('date','lieu','La date',"mil sept cens trentecinq et le neufviesme jour du mois d'aoust","",[l[0](130,900)]),
+  ('marie','epoux','Le marié',"Jacques Vole de […] la Motte","",[l[1](520,900)]),
+  ('mariee','epoux','La mariée',"marie dumas","",[l[2](215,420)]),
+  ('temoins','temoin','Les témoins',"anthoine chautinon, pierre rieu, Jacques nury, claude Duchan","Un Rieu et un Nury, des familles liées aux Volle.",[l[4](140,990)])],
+ ["L'an mille sept cens {date|trentecinq et le neufviesme jour du mois d'aoust} (…) ay receu le mutuel consentement de {marie|Jacques Vole de […] la Motte} (…) et de {mariee|Marie Dumas} (…), les bans duement publiés (…) presents {temoins|Anthoine Chautinon, Pierre Rieu, Jacques Nury et Claude Duchan} (…)."],
+ _R1+'255',_L1+'255',apports=[['Lu',"La date, les époux et les témoins."],['Lecture incertaine',"Plusieurs passages sont illisibles."],['Très probable',"Que le marié soit le Jacques né en 1711."]])
+
+# 1747
+l=[_L(42,253,650,218,9),_L(42,272,628,234,9),_L(36,294,628,253,9),_L(36,311,650,268,9),_L(39,330,650,281,9),_L(39,344,583,294,9)]
+d('volle-deces-1747',_AN+'Deces-Gabriel-Volle-1747-Mezilhac-vue81.jpg',"La mort de Gabriel",'26 janvier 1747','Mézilhac (Ardèche)','gabv1678 nury',[25,205,660,375],
+ "Gabriel meurt au Pré la Motte, où il était né. Il est enterré le lendemain à l’église de Mézilhac.",
+ [('date','lieu','La date',"le vingtsixieme jour du mois de janvier","1747.",[l[0](390,645),l[1](45,120)]),
+  ('gabriel','epoux','Gabriel',"est decedé Gabriel Vole","",[l[1](125,330)]),
+  ('lieu','lieu','La maison',"de la grange du Prat la Mounte","",[l[1](335,620)]),
+  ('age','parent','Son âge',"agé d'environ septante cinq ans","Le curé compte large : d’après son baptême, il a 68 ans.",[l[2](260,610)]),
+  ('temoins','temoin','À l’enterrement',"francois chambonnet et gilles chiraussel","Un Chiraussel, le nom de sa mère.",[l[4](410,645),l[5](42,200)])],
+ ["L'an mille sept cens quarante sept et {date|le vingtsixieme jour du mois de janvier} {gabriel|est decedé Gabriel Vole} {lieu|de la grange du Prat la Mounte}, parroisse de Mezilhac, {age|agé d'environ septante cinq ans}, et a été enterré (…) le vingt sept, ayant reçeu tous les sacrements ; presents a l'enterrement {temoins|Francois Chambonnet et Gilles Chiraussel} (…)."],
+ _AD+'BMS 1737-1763, vue 81',_B1+'81',mots=[['Septante',"Soixante-dix."]],apports=[['Lu',"La date, la maison et l’âge approché."]])
+
+# 1772
+l=[_L(255,222,1085,188,13),_L(255,262,1095,222,13),_L(250,297,1115,250,13),_L(250,328,1110,285,13),_L(245,362,1110,318,13),_L(250,548,1110,495,13),_L(250,580,900,545,13)]
+d('volle-mariage-1772',_AN+'Mariage-Andre-Volle-x-Marie-Anne-Chambonnet-1772-Mezilhac-vue152.jpg',"André, le cousin, épouse une autre Chambonnet",'3 mars 1772','Mézilhac (Ardèche)','jacques1711 mdumas',[100,170,1145,640],
+ "D’anciennes recherches faisaient passer la lignée par ce mariage. L’acte est juste, mais c’est une branche cousine : André est le fils de l’aîné.",
+ [('date','lieu','La date',"mil sept cens soixante douze et le troisieme mars","",[l[0](330,800)]),
+  ('andre','epoux','Le marié',"andré volle fils legitime de jacques et de marie du mas du Pré la Mote","Jacques l’aîné et Marie Dumas.",[l[2](250,1100)]),
+  ('mariee','epoux','La mariée',"marie anne chambonnet fille de francois et marie anne Saussac","Une Chambonnet de La Feuille, comme Suzanne, mais d’un autre père.",[l[3](640,1105),l[4](250,1000)]),
+  ('temoins','temoin','Les témoins',"gabriel volle, francois chambonnet, jacques volle, andré dumas","",[l[5](440,1100),l[6](255,500)])],
+ ["L'an {date|mil sept cens soixante douze et le troisieme mars} apres avoir publié pendant deux dimanches (…) les bans de mariage entre {andre|André Volle fils legitime de Jacques et de Marie, du mas du Pré la Mote} d'une part, et {mariee|Marie Anne Chambonnet fille aussi legitime de Francois et Marie Anne Saussac, du lieu de la Feuille} (…) en presence de {temoins|Gabriel Volle, Francois Chambonnet, Jacques Volle, André Dumas} (…). Michel, prieur."],
+ _AD+'BMS 1764-1779, vue 152',_B2+'152',apports=[['Lu',"Les époux et leurs parents."],['Écarté',"Que Pierre Volle, mort en 1831, soit un fils d’André : son acte de décès nomme Jacques et Suzanne."]])
+
+# 1835
+_V=lambda x0,y0,x1,y1:b(x0,y0,x1,y1,13)
+d('volle-riou-1835',_AN+'Mariage-Magdeleine-Volle-x-Etienne-Riou-1835-Mezilhac-vue5.jpg',"Magdeleine épouse Étienne Riou",'27 février 1835','Mézilhac (Ardèche)','magdv pierrev michel',[0,0,1122,833],
+ "Magdeleine est une fille de Pierre et de Jeanne Michel. Ses parents sont morts depuis quelques années.",
+ [('date','lieu','La date',"mil huit cent trente cinq, le vingt sept du mois de février","À trois heures du soir.",[_V(215,180,550,180),_V(225,200,540,200)]),
+  ('mari','epoux','Le marié',"Étienne Riou, trente un ans","Fils de feu Étienne Riou et de Suzanne Charreyre.",[_V(200,288,370,288),_V(195,306,300,306)]),
+  ('mag','epoux','La mariée',"Magdelaine Volle, trente trois ans, ménagère, au mas de La Feuille","Elle vit toujours à La Feuille.",[_V(185,556,450,548),_V(195,580,500,578),_V(370,600,550,600)]),
+  ('parents','parent','Ses parents',"fille légitime de feu Pierre Volle et de feue Jeanne Marie Michel","",[_V(230,622,450,622),_V(230,650,460,650)])],
+ ["L'an {date|mil huit cent trente cinq, le vingt sept du mois de février} à trois heures du soir (…) sont comparus : {mari|Étienne Riou, de trente un ans}, (…) et {mag|Magdelaine Volle, de trente trois ans, ménagère, domiciliée au mas de La Feuille}, {parents|fille légitime de feu Pierre Volle et de feue Jeanne Marie Michel}."],
+ _AD+'mariages 1835, NC 16795, acte n° 4',_K+'vta07129876e1c751db',apports=[['Lu',"Les époux et leurs parents."]])
+
+# 1854
+d('volle-deces-1854',_AN+'Deces-Jean-Antoine-Volle-1854-Mezilhac-n33.jpg',"La mort de Jean Antoine",'20 octobre 1854','Mézilhac (Ardèche)','jeanantv chastag pierrev michel',[548,150,1089,590],
+ "La mairie l’appelle seulement Antoine. C’est Jean Antoine : sa femme et ses parents sont les mêmes.",
+ [('qui','epoux','Le défunt',"Volle Antoine, âgé de cinquante sept ans, cultivateur à la Feuille","",[_V(740,377,900,377),_V(860,392,1020,392),_V(700,408,1010,406)]),
+  ('femme','temoin','Sa femme',"époux de Henriette Chastanier","Mariés en 1828.",[_V(660,416,900,414)]),
+  ('parents','parent','Ses parents',"fils de feu Volle Jean Pierre et de feue Marie Jeanne Michel","Le père est appelé Jean Pierre, comme en 1828.",[_V(700,433,900,431),_V(690,470,920,468)]),
+  ('mort','lieu','La mort',"décédé le vingt du mois d'octobre (…) dans sa maison située à la Feuille","À quatre heures du matin.",[_V(700,512,1000,510),_V(660,532,1060,530),_V(650,548,760,548)])],
+ ["(…) Lesquels nous ont déclaré que {qui|Volle Antoine, âgé de cinquante sept ans, cultivateur demeurant à la Feuille}, {femme|époux de Henriette Chastanier}, {parents|fils de feu Volle Jean Pierre et de feue Marie Jeanne Michel}, est {mort|décédé le vingt du mois d'octobre à quatre heures du matin dans sa maison située à la Feuille}."],
+ _AD+'décès 1854, NC 17053, acte n° 33',_K+'vta283490902f13ae4a',apports=[['Lu',"L’âge, la femme, les parents et le lieu."]])
