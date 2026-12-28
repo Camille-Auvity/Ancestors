@@ -587,7 +587,7 @@ d('volle-mariage-1772',_AN+'Mariage-Andre-Volle-x-Marie-Anne-Chambonnet-1772-Mez
  _AD+'BMS 1764-1779, vue 152',_B2+'152',apports=[['Lu',"Les époux et leurs parents."],['Écarté',"Que Pierre Volle, mort en 1831, soit un fils d’André : son acte de décès nomme Jacques et Suzanne."]])
 
 # 1760
-l=[_L(90,147,835,152,13),_L(80,174,820,188,13),_L(80,200,835,214,13),_L(80,230,835,250,13),_L(80,258,835,276,13),_L(80,284,835,302,13),_L(80,314,830,334,13)]
+l=[_L(90,147,835,152,13),_L(80,174,820,188,13),_L(80,210,835,224,13),_L(80,240,835,260,13),_L(80,267,835,285,13),_L(80,293,835,311,13),_L(80,321,830,341,13)]
 d('volle-bapteme-1760',_AN+'Naissance-Jean-Jacques-Volle-1760-Mezilhac-vue190.jpg',"Jean Jacques, né à la grange de Combechave",'11 février 1760','Mézilhac (Ardèche)','jeanjacqvo jacquesvo chambonnet',[0,120,842,355],
  "Un fils de Jacques et de Suzanne qu’on ne connaissait pas. Le parrain est un Gabriel Volle, le prénom du père supposé de Jacques.",
  [('date','lieu','La date',"le onziesme du mois de fevrier mil sept cens soixante","",[l[0](90,830)]),
