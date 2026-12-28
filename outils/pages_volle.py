@@ -312,3 +312,52 @@ table('table-mariages-andre-auguste-volle-1904','1904 : André Auguste se marie'
 table('table-deces-mezilhac-elisa-beydon-1924','1924 : la mort d’Elisa Beydon',"La femme d’André Volle meurt en janvier 1924. La table l’inscrit sous son nom de naissance.",[150,100,1050,720],
  [('elisa','epoux','Elisa',"Beydon Elisa, 28 janvier 1924","La mère de Marius, à environ 76 ans.",[(230,643,1000,640,25)])],
  ["Mézilhac, décès 1923-1932. {elisa|Beydon Elisa, 28 janvier 1924.}"],[['Lu','La date de l’acte.']],'28 janvier 1924')
+# ---------- Fiches matricules
+def L(*r,h=16):return [(x0,y,x1,y-3,h) for x0,x1,y in r]
+def fiche(fe,titre,resume,cadre,liste,texte,apports,date,mots=None):
+    acte(fe,titre,resume,cadre,K(0,0,1),liste,texte,apports=apports,date=date,mots=mots or [],aide='La fiche matricule suit un homme de ses 20 ans à la fin de ses obligations militaires.')
+fiche('registre-matricule-marius-volle','Marius, le cantonnier : sa fiche militaire',"Des orteils en marteau le font verser dans le service auxiliaire. Pendant la Grande Guerre, il reste cantonnier aux chemins de fer de la Haute-Loire.",[100,150,1661,2250],
+ [('naissance','parent','Sa naissance',"Né le 26 août 1875 à Mézilhac, fils d’André et de Beydon Eliza, cultivateur","",L((265,1068,345),(246,1068,455),(246,1068,490),(246,1068,522),h=18)),
+  ('signal','epoux','Son portrait',"Cheveux et sourcils noirs, yeux bruns, front couvert, nez rond, bouche grande, menton rond, visage large, 1 m 58","C’est la seule description de lui que l’on ait.",L((1078,1546,352),(1078,1546,378),(1078,1546,404),(1078,1546,430),(1078,1546,456),h=13)),
+  ('decision','temoin','La décision',"Service auxiliaire, orteils en marteau","Des orteils repliés, gênants pour la marche.",L((246,1063,735),h=38)),
+  ('rail','lieu','Le rail',"Classé non affecté de la compagnie des chemins de fer départementaux de la Haute-Loire, comme cantonnier à Dunières, du 26 mars 1907 au 21 mai 1919","Le cantonnier entretient la voie.",L((298,979,1363),(298,979,1397),(298,979,1430),h=18)),
+  ('fin','temoin','En 1919',"Démissionnaire le 21 mai 1919, affecté au 61e régiment d’infanterie le 11 juillet 1919","",L((298,974,1490),(298,974,1523),h=17)),
+  ('domiciles','lieu','Ses domiciles',"Gluiras, Beauchastel, puis la Haute-Loire, Dunières en 1903, et Saint-Fortunat en 1922, au hameau du Pont","Son fils André Marius sera à son tour cantonnier à Saint-Fortunat.",L((1073,1531,1405),(1073,1531,1436),(1073,1531,1466),(1073,1531,1495),(1073,1531,1524),(1073,1531,1554),h=14)),
+  ('libre','epoux','La libération',"Libéré du service militaire le 10 novembre 1924","",L((308,964,2078),h=20))],
+ ["{naissance|Né le 26 août 1875 à Mézilhac, fils d’André et de Beydon Eliza, cultivateur.} {signal|Cheveux et sourcils noirs, yeux bruns, 1 m 58.}","{decision|Service auxiliaire, orteils en marteau.}","{rail|Cantonnier à Dunières pour les chemins de fer départementaux de la Haute-Loire, 1907-1919.} {fin|Démissionnaire le 21 mai 1919, affecté au 61e régiment d’infanterie.}","{domiciles|Gluiras, Beauchastel, Dunières, Saint-Fortunat.} {libre|Libéré le 10 novembre 1924.}"],
+ [['Lu','Son signalement, son métier et ses domiciles.'],['Lecture incertaine','Les noms de lieux-dits de la liste des domiciles.']],'classe 1895',
+ [['Service auxiliaire','Un soldat jugé apte aux travaux de l’arrière, pas au combat.']])
+fiche('registre-matricule-andre-auguste-volle-frere-marius','André Auguste, le hussard',"Le frère aîné de Marius fait trois ans de cavalerie, puis s’installe à Lyon. Rappelé en 1914, il reste sous les drapeaux jusqu’en janvier 1919.",[100,150,1460,2300],
+ [('naissance','parent','Sa naissance',"Né le 14 octobre 1873 à Mézilhac, fils d’André et de Beydon Marie Eliza","",L((138,923,405),(116,923,545),(116,923,578),h=18)),
+  ('signal','epoux','Son portrait',"Sourcils bruns, yeux châtains, visage large, 1 m 62","",L((945,1402,402),(945,1402,428),(945,1402,451),(945,1402,473),(945,1402,499),h=13)),
+  ('active','temoin','Son service',"Incorporé le 15 novembre 1894, chasseur de 2e classe, envoyé en congé le 19 septembre 1897. Certificat de bonne conduite accordé","Au 8e régiment de chasseurs à cheval.",L((175,923,948),(175,923,979),(175,923,1009),h=17)),
+  ('lyon','lieu','Lyon',"Rue Cuvier, puis 6 rue Pasteur à partir de juin 1910","",L((945,1419,1430),(945,1419,1462),(945,1419,1492),(945,1419,1522),h=14)),
+  ('demob','epoux','La démobilisation',"En congé illimité de démobilisation le 14 janvier 1919, se retire à Lyon, 6 rue Pasteur","",L((165,843,1410),(165,843,1441),(165,843,1470),(165,843,1498),h=16)),
+  ('campagne','temoin','La guerre',"Campagne contre l’Allemagne du 6 au 21 août 1914, puis du 4 septembre 1914 au 14 janvier 1919","Il a 40 ans à la mobilisation.",L((175,843,1556),(175,843,1587),(175,843,1619),h=17)),
+  ('rappel','temoin','Le rappel',"Arrivé au 11e Hussards le 6 août 1914, renvoyé chez lui le 21, rappelé le 4 septembre, passé au 8e Hussards le 8 novembre 1915, puis au 11e en septembre 1917","",L((186,843,1822),(186,843,1861),(186,843,1898),(186,843,1931),(186,843,1962),h=18))],
+ ["{naissance|Né le 14 octobre 1873 à Mézilhac, fils d’André et de Beydon Marie Eliza.} {signal|Sourcils bruns, yeux châtains, 1 m 62.}","{active|Incorporé le 15 novembre 1894, certificat de bonne conduite.} {lyon|Domicilié à Lyon, rue Cuvier puis rue Pasteur.}","{rappel|Arrivé au 11e Hussards le 6 août 1914, rappelé le 4 septembre.} {campagne|Campagne contre l’Allemagne de 1914 à 1919.} {demob|Démobilisé le 14 janvier 1919, se retire à Lyon.}"],
+ [['Lu','Son service, ses domiciles et ses campagnes.']],'classe 1893')
+fiche('registre-matricule-andre-eugene-volle-frere-marius','André Eugène et les poudreries',"Exempté en 1899, repris en 1914, il passe une partie de la guerre dans deux poudreries, où l’on fabrique les explosifs.",[60,200,1460,2200],
+ [('naissance','parent','Sa naissance',"Né le 10 janvier 1878 à Mézilhac, fils d’André et de Beydon Elisa Hortense, cultivateur","",L((171,951,378),(174,945,514),(174,945,546),h=18)),
+  ('signal','epoux','Son portrait',"Cheveux, sourcils et yeux noirs, front haut, nez fort, visage ovale, 1 m 65","",L((967,1405,373),(967,1405,400),(967,1405,423),(967,1405,446),(967,1405,469),h=13)),
+  ('exempt','temoin','En 1899',"Exempté en 1899","Le motif est flouté.",L((171,495,727),h=30)),
+  ('appel','temoin','En 1914 et 1915',"Reconnu bon pour le service armé en 1914, incorporé au 24e bataillon de chasseurs à pied, arrivé le 15 mars 1915","",L((224,860,1764),(224,860,1796),(224,860,1826),h=16)),
+  ('poudre','lieu','Les poudreries',"Détaché à la poudrerie de Saint-Chamas le 13 octobre 1915, puis à la poudrerie nationale de Saint-Fons le 21 janvier 1917","Saint-Chamas est dans les Bouches-du-Rhône, Saint-Fons près de Lyon.",L((246,860,1855),(246,860,1884),(246,860,1911),h=15)),
+  ('fin','epoux','La fin',"Passé au 84e régiment d’artillerie lourde le 1er juillet 1917, réformé n° 2 le 25 mars 1918","« Réformé n° 2 » : renvoyé chez lui sans pension.",L((235,860,1938),(235,860,1967),(240,855,1999),(240,855,2028),h=15))],
+ ["{naissance|Né le 10 janvier 1878 à Mézilhac, fils d’André et de Beydon Elisa Hortense.} {signal|Yeux noirs, 1 m 65.}","{exempt|Exempté en 1899.} {appel|Incorporé au 24e bataillon de chasseurs, arrivé le 15 mars 1915.}","{poudre|Poudrerie de Saint-Chamas en 1915, de Saint-Fons en 1917.} {fin|84e régiment d’artillerie lourde, réformé le 25 mars 1918.}"],
+ [['Lu','Son service pendant la guerre.'],['Flouté','Les mentions médicales.']],'classe 1898',
+ [['Poudrerie','Usine d’État qui fabrique poudres et explosifs.']])
+# ---------- Plans
+acte('cadastre-combe-de-mars-plan','Combe de Mars en 1840 : la maison B 351',"Le plan du cadastre dessine chaque parcelle avec son numéro. La maison des Aimé à Combe de Mars porte le numéro B 351.",[2300,480,2900,980],K(0,0,1),
+ [('nom','lieu','Le quartier',"Combe Chaude et Combe de Mars","Le nom que le géomètre donne à ce coin de la commune.",[(2315,602,2735,594,13)]),
+  ('maison','epoux','La maison',"B 351","Elle est teintée en rose, avec un petit bâtiment juste en dessous.",[(2754,780,2782,780,9)]),
+  ('chemin','lieu','Le chemin',"Le chemin qui descend vers la maison","Il longe les parcelles 348 à 350.",[(2632,858,2670,878,7),(2670,878,2715,866,7),(2715,866,2790,775,7)])],
+ ["{nom|Combe Chaude et Combe de Mars.} {maison|Maison B 351.} {chemin|Chemin d’accès.}"],
+ apports=[['Lu','La place exacte de la parcelle sur le plan.']],date='1840',aide='Plan cadastral : la carte des parcelles de la commune, section par section.')
+acte('cadastre-magnanoux-plan','Magnanoux en 1840 : trois groupes de maisons',"Le hameau des Aimé avant leur installation à Combe de Mars. Le plan écrit « les Manianoux » et montre trois petits groupes de bâtiments le long du chemin.",[1650,880,2200,1340],K(0,0,1),
+ [('nom','lieu','Le nom',"Les Manianoux","L’orthographe du géomètre ; on écrit aujourd’hui Magnanoux.",[(1895,1284,2128,1284,22)]),
+  ('nord','epoux','Le groupe du haut',"Les bâtiments du nord","",[(1987,928,2028,928,20)]),
+  ('milieu','epoux','Le groupe du milieu',"Les bâtiments du milieu","",[(1922,1057,1956,1057,13),(1922,1078,1955,1082,9)]),
+  ('sud','epoux','Le groupe du bas',"Les bâtiments du sud","Le plan seul ne dit pas lequel est celui des Aimé.",[(1945,1116,1972,1112,12),(1948,1140,1976,1140,14)])],
+ ["{nom|Les Manianoux.}","{nord|Bâtiments du nord.} {milieu|Bâtiments du milieu.} {sud|Bâtiments du sud.}"],
+ apports=[['Lu','La forme du hameau en 1840.']],date='1840',aide='Plan cadastral : la carte des parcelles de la commune, section par section.')

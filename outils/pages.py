@@ -2721,6 +2721,88 @@ d('lepreux-bapteme-francois-1714',SI+'lepreux-bapteme-francois-1714-1.jpg',"Germ
  'Germigny, 5 Mi 3332, vue 58','https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139993/870:991974:18219:139993/900/1440',
  apports=[['Lu',"La date et les parents."]])
 
+# --- Lepreux : les tables décennales, annotées (28/12/2026)
+_T=SI+'%s-1.jpg'
+def _tab(id_,f,titre,cadre,resume,passages,lignes,apports=[]):
+    page(id_,f,_T%f,titre,cadre,resume,passages,lignes,apports=apports)
+_tab('lepreux-table-dhuisy','table-decenale-naissance-firmin-lepreux-dhaisy',"Dhuisy : deux naissances Lepreux dans la table",[90,110,1310,1800],
+ "Tous les dix ans, la mairie dresse la liste alphabétique des actes. Celle de Dhuisy porte deux enfants de Michel.",
+ [('victoirel','epoux','La sœur',"Lepreux, marie victoire, 28 août 1825","Née cinq ans avant Firmin.",[b(230,376,1215,356,24)]),
+  ('firmin','epoux','Firmin',"Lepreux, firmin Théodore, 7 mars","L’année, 1830, est donnée par les lignes voisines. L’acte dit qu’il est né le 6 mars.",[b(215,998,1200,972,26)])],
+ ["59. {victoirel|Lepreux, Marie Victoire, 28 août 1825}","[…] 70. {firmin|Lepreux, Firmin Théodore, 7 mars [1830]}"],
+ [['Ce que ça apporte',"La date de naissance de Marie Victoire."]])
+_tab('lepreux-table-michel','table-decenale-deces-michel-lepreux',"Germigny, 1849 : la mort de Michel dans la table",[120,130,1270,1850],
+ "La liste des décès de Germigny sur dix ans. Michel et la mère de sa femme s’y suivent presque.",
+ [('lecomte','parent','La belle-mère',"Lecomte Marie Madeleine Bazile Ve Claude, 13 dito dito","Le « dito » renvoie aux lignes au-dessus : mars 1848.",[b(190,1325,1225,1312,22)]),
+  ('michell','epoux','Michel',"Le Preux Michel Léonore, 9 juillet 1849","Son nom est écrit en deux mots.",[b(190,1388,1225,1376,24)])],
+ ["58. {lecomte|Lecomte, Marie Madeleine Bazile, veuve Claude, 13 [mars 1848]}","59. {michell|Le Preux, Michel Léonore, 9 juillet 1849}"])
+_tab('lepreux-table-mariage-1852','table-decenale-lepreux-francoise-zoe-felicite-mariage',"Lucy-le-Bocage, 1852 : Lepreux épouse Lepreux",[60,40,900,1200],
+ "La liste des mariages de la commune, sur dix ans.",
+ [('firmin zoe','epoux','Les mariés',"Lepreux firmin Théodore et Lepreux françoise félicité Zoé, 30 Xbre","Xbre veut dire décembre. L’année, 1852, est reportée d’une ligne à l’autre.",[b(218,485,885,475,30)])],
+ ["19. {firmin zoe|Lepreux, Firmin Théodore, et Lepreux, Françoise Félicité Zoé, 30 décembre [1852]}"])
+_tab('lepreux-table-naissance-1856','table-decenale-joseph-lepreux-lucylebocage',"Lucy-le-Bocage : trois enfants de Firmin dans la table",[860,40,1760,1190],
+ "La liste des naissances de la commune, sur dix ans. Les trois Lepreux s’y suivent.",
+ [('josephl','epoux','Joseph',"Lepreux Joseph Théodore, 28 décembre 1856","Le mois est écrit « 10bre » : décembre.",[b(945,402,1600,398,18)])],
+ ["37. Lepreux, Victoire Hélène, 16 […] 1853","Lepreux, Firmin Victor, 26 juillet 1855","{josephl|Lepreux, Joseph Théodore, 28 décembre 1856}"],
+ [['Ce que ça apporte',"Une sœur et un frère de Joseph : Victoire Hélène (1853) et Firmin Victor (1855)."]])
+_tab('lepreux-table-mariage-1882','table-decenale-mariage-lepreux-joseph',"Lucy-le-Bocage, 1882 : Joseph épouse Delphine",[60,40,900,1225],
+ "La liste des mariages de la commune, sur dix ans.",
+ [('josephl crouzet','epoux','Les mariés',"Lepreux Joseph Théodore et Crouzet Delphine, 21 Janvier 1882","",[b(208,672,888,668,34)])],
+ ["9. {josephl crouzet|Lepreux, Joseph Théodore, et Crouzet, Delphine, 21 janvier 1882}"])
+_tab('lepreux-table-louis-1884','table-decenale-louis-lepreux-naissance-lucy-le-bocage',"Lucy-le-Bocage, 1884 : Louis dans la table",[40,40,910,1250],
+ "La liste des naissances de la commune, sur dix ans.",
+ [('louisl','epoux','Louis',"Lepreux Louis Théodore, 25 Avril 1884","Le fils de Joseph et de Delphine.",[b(192,866,895,870,18)])],
+ ["22. {louisl|Lepreux, Louis Théodore, 25 avril 1884}"])
+_tab('lepreux-table-deces-1899','table-decenale-deces-firmin-lepreux',"Lucy-le-Bocage, 1899 : la mort de Firmin dans la table",[880,40,1750,1200],
+ "La liste des décès de la commune, sur dix ans.",
+ [('firmin','epoux','Firmin',"Lepreux Firmin Théodore, 26 Août 1899","Il avait 69 ans.",[b(915,805,1540,815,20)])],
+ ["{firmin|Lepreux, Firmin Théodore, 26 août 1899}"])
+_tab('lepreux-table-1908','tabledecenale-lepreux-lhermite',"Vichel-Nanteuil : le mariage de Louis et Angèle, et un enfant perdu",[40,40,1760,1250],
+ "La table des mariages et des décès de la commune. On y lit le mariage de 1908, puis, parmi les morts, un René Louis Lepreux.",
+ [('louisl lhermitte','epoux','Les mariés',"Lepreux Louis Théodore et Lhermitte Angèle Lucie, 20 Janvier 1908","",[b(106,300,880,308,44)]),
+  ('renelouisl','parent','L’enfant mort',"Lepreux René Louis, 27 mai 1910","La table ne nomme pas ses parents. Qu’il soit le fils de Louis et d’Angèle est probable.",[b(925,494,1730,494,22)])],
+ ["{louisl lhermitte|Lepreux, Louis Théodore, et Lhermitte, Angèle Lucie, 20 janvier 1908}","[…] Décès. {renelouisl|Lepreux, René Louis, 27 mai 1910}"])
+
+# --- Lepreux, côté Lhermitte : naissances
+def _L(y): return [360,int(y*1.538)-17,935,int(y*1.538)+15]
+def _R2(y): return [1160,int(y*1.538)-17,1748,int(y*1.538)+15]
+page('lepreux-naissance-lhermitte-1807','naissance-victor-bonaventure-lhermitte-1807',SI+'naissance-victor-bonaventure-lhermitte-1807-1.jpg',"Sommelans, 1807 : la naissance de Victor Bonaventure",[320,190,1790,1190],
+ "Une copie tapée à la machine d’un acte de 1807. Il est à cheval sur les deux pages.",
+ [('date','lieu','La date',"le seize juin à six heures du soir","Sommelans est un village de l’Aisne, près de Neuilly-Saint-Front.",[_L(599),_L(622)]),
+  ('pere','parent','Le père',"françois LHERMITTE manouvrier […] agé de quarente et un ans","Il déclare ne pas savoir signer.",[_L(690),_L(712),_L(736)]),
+  ('mere','parent','La mère',"marie jeanne GIRAULT son épouse agée de quarente un ans","",[_R2(172),_R2(195)]),
+  ('enfant','epoux','L’enfant',"les prénoms de victor bonaventure","Le second prénom vient sans doute du premier témoin, Jean Bonaventure Ocry.",[_R2(150),_R2(218)])],
+ ["{date|L’an mil huit cent sept, le seize juin à six heures du soir}, […] est comparu {pere|François Lhermitte, manouvrier, âgé de quarante et un ans}, lequel nous a présenté un enfant {enfant|né le seize juin à cinq heures après midi}, de lui déclarant et {mere|de Marie Jeanne Girault son épouse, âgée de quarante et un ans}, auquel il a déclaré vouloir donner {enfant|les prénoms de Victor Bonaventure}."],
+ lieu='Sommelans (Aisne)')
+page('lepreux-naissance-dugue-1812','naissance-felicite-dugue-1812',SI+'naissance-felicite-dugue-1812-1.jpg',"Neuilly-Saint-Front, 1812 : la naissance de Félicité",[290,10,1040,700],
+ "L’acte numéro 27, à gauche. La fillette est née le jour même.",
+ [('date','lieu','La date',"le vingt trois mars","",[b(392,88,992,62,18)]),
+  ('pere','parent','Le père',"Louis Sébastien Dugué âgé de trente trois ans manouvrier","Il demeure dans un hameau de Neuilly.",[b(392,182,1007,146,18)]),
+  ('mere','parent','La mère',"Marie Magdeleine Bollet son épouse","",[b(392,317,1007,283,18)]),
+  ('enfant','epoux','L’enfant',"les prénoms de Félicité Françoise","Très probablement la femme de Victor Bonaventure Lhermitte. Aucun acte ne les relie encore.",[b(392,350,1007,318,17),b(392,384,615,372,17)])],
+ ["{date|L’an mil huit cent douze, le vingt-trois mars}, […] est comparu {pere|Louis Sébastien Dugué, âgé de trente-trois ans, manouvrier}, […] lequel nous a présenté un enfant du sexe féminin, né ce jour à trois heures après midi, de lui présentant et de {mere|Marie Magdeleine Bollet son épouse}, auquel enfant il a déclaré vouloir donner {enfant|les prénoms de Félicité Françoise}."],
+ lieu='Neuilly-Saint-Front (Aisne)',apports=[['Lecture incertaine',"Le nom du hameau et celui de la mère."]])
+
+def _l(x0,y0,x1,y1,h=18): return b(int(x0*1.538),int(y0*1.538),int(x1*1.538),int(y1*1.538),h)
+page('lepreux-naissance-lhermitte-1838','naissance-victor-emile-lhermitte-1838',SI+'naissance-victor-emile-lhermitte-1838-1.jpg',"Sommelans, 1838 : la naissance de Victor Émile",[960,100,1860,1290],
+ "L’acte numéro 1, sur la page de droite. La mention en travers date de 1930 : le registre a été recopié après la guerre.",
+ [('date','lieu','La date',"le troisième jour du mois de février","",[_l(757,388,1140,378),_l(757,414,1140,404)]),
+  ('pere','parent','Le père',"L’hermite Victor Bonnaventure âgé de trente et un an profession de Valet de Charrue","Un valet de charrue conduit l’attelage d’une ferme.",[_l(757,486,1140,476),_l(757,510,1140,500),_l(757,534,1140,524)]),
+  ('mere','parent','La mère',"Françoise Félicité son épouse Dugué âgée de vingt six ans","Son nom confirme le mariage de Victor avec Félicité Dugué.",[_l(757,606,1140,596),_l(757,630,900,627)]),
+  ('enfant','epoux','L’enfant',"les prénoms de Victor Emile","",[_l(757,655,1140,645)]),
+  ('temoins','temoin','Les témoins',"Champ Victor […] Berger […] et Louis Viel […] cultivateur","",[_l(757,680,1140,670),_l(757,705,1140,695)])],
+ ["{date|L’an mil huit cent trente-huit, le troisième jour du mois de février} à six heures du matin, […] a comparu {pere|L’Hermite Victor Bonaventure, âgé de trente et un ans, profession de valet de charrue}, […] lequel nous a présenté un enfant du sexe masculin, né à Sommelans, […] de lui déclarant et de {mere|Françoise Félicité Dugué son épouse, âgée de vingt-six ans}, […] auquel enfant il a donné {enfant|les prénoms de Victor Émile}. […] en présence de {temoins|Champ Victor, berger, et de Louis Viel, cultivateur}."],
+ lieu='Sommelans (Aisne)')
+def _m(x0,y0,x1,y1,h=16): return b(int(x0*1.538),int((y0-910)*1.538),int(x1*1.538),int((y1-910)*1.538),h)
+page('lepreux-naissance-prevost-1843','naissance-angelique-prevost-1843',SI+'naissance-angelique-prevost-1843-1.jpg',"Nanteuil-Vichel, 1843 : la naissance d’Angélique",[1010,200,1730,1247],
+ "Le premier acte de l’année dans la commune.",
+ [('date','lieu','La date',"le deuxième jour du mois de février","",[_m(785,1247,1095,1240),_m(745,1269,1095,1262)]),
+  ('pere','parent','Le père',"Pierre, Théodore Prevost, âgé de quarante huit ans, manouvrier","",[_m(735,1367,1105,1362),_m(735,1389,1105,1384)]),
+  ('mere','parent','La mère',"Anastasie Lefevre, âgée de quarante ans, son épouse","",[_m(735,1468,1105,1462),_m(735,1488,880,1486)]),
+  ('enfant','epoux','L’enfant',"du sexe féminin […] le prénom de Angélique","Née la veille, le premier février, à deux heures de l’après-midi.",[_m(735,1428,1105,1421),_m(735,1447,1105,1440),_m(735,1508,1020,1504)])],
+ ["{date|L’an mil huit cent quarante-trois, le deuxième jour du mois de février}, à huit heures du matin, […] a comparu {pere|Pierre Théodore Prévost, âgé de quarante-huit ans, manouvrier}, […] lequel nous a présenté {enfant|un enfant du sexe féminin, né le premier jour du mois de février à deux heures de relevée}, de lui déclarant et {mere|d’Anastasie Lefèvre, âgée de quarante ans, son épouse}, […] auquel enfant {enfant|il a été donné le prénom d’Angélique}."],
+ lieu='Nanteuil-Vichel (Aisne)')
+
 import pages_volle  # papiers Volle annotés (fichier à part)
 import pages_desjardins  # les enfants de Théophile (fichier à part)
 import pages_velay  # papiers Velay annotés (fichier à part)
@@ -2805,3 +2887,63 @@ page('bourniche-1872','mariage-bourniche-legrand-1872',_m,"1872 : un mariage et 
   "Lesdits contractants nous ont déclaré qu'antérieurement à leur présent mariage, il est issu d'eux un enfant du sexe masculin qui a été inscrit le douze juillet mil huit cent soixante onze sur les registres de cette commune sous les nom et prénoms de {enfant|Bourniche Edmond Ernest Émile}, […] qu'ils reconnaissent cet enfant comme leur fils."],
  cote='Archives départementales de l’Aisne, La Chapelle-sur-Chézy, mariages de 1872, n° 3',
  apports=[['Lu',"Les parents, la procuration et la reconnaissance d'Edmond."],['À chercher',"La procuration chez le notaire de Chézy."]])
+
+# ---------- Hardy : la fratrie de Louis Prosper Bourniche (28/12/2026)
+page('bourniche-gabrielle-1823','naissance-gabrielle-bourniche-1823',SI+'naissance-gabrielle-bourniche-1823-1.jpg',"1823 : une sœur, à Nogent",[190,415,1000,990],
+ "Un an et demi après Louis Prosper, François Constant déclare une fille.",
+ [('enfant','epoux','L’enfant',"Gabriel Stéphanie Bourniche, née aujourd’hui à neuf heures du matin","Le secrétaire écrit « Gabriel » sans le e.",[[380,538,995,590]]),
+  ('parents','parent','Les parents',"François Constant Bourniche, cultivateur, et Louise Augustine Adélaïde Fouquet","",[[370,592,998,655]]),
+  ('signe','temoin','La signature',"C. Bourniche","Le père sait signer.",[[760,860,995,925]])],
+ ["[…] a été présentée {enfant|Gabriel Stéphanie Bourniche, née aujourd’hui à neuf heures du matin}, fille de {parents|François Constant Bourniche, cultivateur, et de Louise Augustine Adélaïde Fouquet, son épouse}, demeurant en cette commune. […] {signe|C. Bourniche} (signature)."],
+ cote='Archives départementales de l’Aisne, Nogent-l’Artaud, naissances de 1823',
+ apports=[['Lu',"La date et les parents."]])
+
+_m,q1,q2=montage('Bourniche-naissance-1836-montage.jpg',[(SI+'naissance-marie-emile-bourniche-1836-1.jpg',(230,1050,1005,1300)),(SI+'naissance-marie-emile-bourniche-1836-1.jpg',(1150,150,1710,620))])
+page('bourniche-1836','naissance-marie-emile-bourniche-1836',_m,"1836 : Marie Émile, le dernier enfant trouvé",[0,0,775,734],
+ "L’acte est coupé en deux : le début au bas d’une page, la suite en haut de la suivante.",
+ [('pere','parent','Le père',"François Constant Bourniche, âgé de quarante deux ans, cultivateur","L’âge concorde avec une naissance en décembre 1793.",[q1(400,1239,1000,1244,18),q1(400,1279,1000,1284,18)]),
+  ('mere','parent','La mère',"Louise Augustine Adélaïde Fouquet, âgée de trente six ans","Elle est donc née vers 1800.",[q2(1160,252,1695,258,18)]),
+  ('enfant','epoux','L’enfant',"Marie Émile","Un prénom double, donné ici à un garçon.",[q2(1160,340,1360,343,18)]),
+  ('signe','temoin','La signature',"C. Bourniche","",[q2(1175,582,1420,587,28)])],
+ ["[…] est comparu {pere|François Constant Bourniche, âgé de quarante deux ans, cultivateur}, demeurant en cette commune, lequel nous a présenté un enfant du sexe masculin né aujourd’hui à trois heures après midi, de lui déclarant et de {mere|Louise Augustine Adélaïde Fouquet, âgée de trente six ans}, son épouse, auquel enfant il a été donné les prénoms de {enfant|Marie Émile}. […] {signe|C. Bourniche} (signature)."],
+ cote='Archives départementales de l’Aisne, Nogent-l’Artaud, naissances de 1836, n° 21',
+ apports=[['Lu',"La date, les parents et leurs âges."]])
+
+_m,q1,q2=montage('Bourniche-mariage-1858-montage.jpg',[(SI+'mariage-marie-emile-bourniche-1858-1.jpg',(1015,415,1810,1180)),(SI+'mariage-marie-emile-bourniche-1858-2.jpg',(505,420,1005,815))])
+page('bourniche-1858','mariage-marie-emile-bourniche-1858',_m,"1858 : épouser la veuve de son frère",[0,0,795,1174],
+ "Marie Émile Bourniche épouse Eulalie Bélin, veuve de son frère François Auguste Amand. La loi l’interdisait : il a fallu l’autorisation de l’Empereur.",
+ [('mari','epoux','Le marié',"Marie Émile Bourniche, cultivateur, âgé de vingt deux ans, né à Nogent-l’Artaud","Il habite chez ses parents, à La Bisgauderie, commune de Montfaucon.",[q1(1178,538,1800,540,11),q1(1178,560,1800,562,11)]),
+  ('parents','parent','Ses parents',"François Constant Bourniche, soixante quatre ans, et Louise Augustine Adélaïde Fouquet, cinquante huit ans","Tous les deux sont là.",[q1(1178,627,1800,631,11),q1(1178,650,1800,654,11),q1(1178,672,1800,676,11)]),
+  ('mariee','epoux','La mariée',"Eulalie Anastasie Bélin, âgée de dix neuf ans huit mois, née à Essises","",[q1(1178,694,1800,698,11),q1(1178,716,1800,720,11),q1(1178,737,1800,741,11)]),
+  ('veuve','temoin','Veuve à dix-sept ans',"Veuve en premières noces de François Auguste Amand Bourniche, mort le seize juin 1856","C’est le frère du marié.",[q1(1178,780,1800,784,11),q1(1178,803,1800,807,11),q1(1178,826,1800,830,11)]),
+  ('dispense','parent','L’autorisation',"Ordonnance impériale de Sa Majesté Napoléon III, le 24 février 1858","Le Code Napoléon interdisait le mariage entre beau-frère et belle-sœur (article 162). Depuis 1832, le chef de l’État pouvait lever cet interdit.",[q1(1178,946,1800,950,11),q1(1178,966,1800,970,11),q1(1178,987,1800,991,11),q1(1178,1009,1800,1013,11),q1(1178,1074,1800,1076,11),q1(1178,1103,1800,1105,11)]),
+  ('freres','temoin','Les frères témoins',"Louis Constant Prosper, ferme de Nouette à Essômes ; Frédéric Prosper, à Montfaucon","Louis Prosper est le grand-père de Marie Zélia.",[q2(510,452,1000,452,20),q2(510,474,1000,474,20),q2(510,495,1000,495,20),q2(510,516,1000,516,20),q2(510,537,1000,537,20)]),
+  ('signe','temoin','La signature de la mère',"Adélaïde Fouquet","Elle signe de sa main.",[q2(510,782,760,782,30)])],
+ ["Ont comparu {mari|Marie Émile Bourniche, cultivateur, âgé de vingt deux ans et vingt jours, né en la commune de Nogent-l’Artaud}, […] domicilié avec ses père et mère à la Bisgauderie, commune de Montfaucon, fils de {parents|François Constant Bourniche, âgé de soixante quatre ans, et de Louise Augustine Adélaïde Fouquet, son épouse, âgée de cinquante huit ans}, cultivateurs, ici présents et consentants […]",
+  "Et de {mariee|Eulalie Anastasie Bélin, sans profession, âgée de dix neuf ans huit mois et vingt quatre jours, née le dix huit juillet 1838}, […] {veuve|veuve en premières noces de François Auguste Amand Bourniche, de son vivant manouvrier, décédé le seize juin 1856} […]",
+  "Les dits futurs époux sont {dispense|autorisés à contracter mariage par ordonnance impériale, rendue par Sa Majesté Napoléon trois, Empereur des Français, le vingt quatrième jour du mois de février 1858, […] levant la prohibition portée par l’article cent soixante deux du code Napoléon}.",
+  "[…] en présence de {freres|Louis Constant Prosper Bourniche, âgé de trente cinq ans, cultivateur à la ferme de Nouette, commune d’Essômes, frère germain de l’époux ; Frédéric Prosper Bourniche, âgé de trente deux ans, cultivateur […] à Montfaucon, aussi frère germain de l’époux} […] {signe|Adélaïde Fouquet} (signature)."],
+ cote='Archives départementales de l’Aisne, Essises, mariages de 1858, n° 8',
+ apports=[['Lu',"Les époux, leurs parents, la dispense et les témoins."],['Lecture incertaine',"Le nom de la ferme de Frédéric."],['À chercher',"L’ordonnance de dispense aux Archives nationales."]])
+
+page('bourniche-1875-stelle','deces-marie-stelle-bourniche-1875',SI+'deces-marie-stelle-bourniche-1875-1.jpg',"Septembre 1875 : Marie Stelle",[950,355,1690,1100],
+ "Elle a dix-neuf ans. C’est son mari, Edmond Bourniche, qui déclare sa mort.",
+ [('mari','parent','Son mari',"Edmond Bourniche, âgé de vingt cinq ans, cultivateur","Il est aussi son cousin.",[[1150,598,1680,660]]),
+  ('morte','epoux','La défunte',"Marie Stelle Bourniche, âgée de dix neuf ans dix mois, née à Essises le 29 octobre 1855","",[[1145,728,1680,860]]),
+  ('parents','parent','Ses parents',"Défunt François Auguste Amand Bourniche et Eulalie Anastasie Bélin","La mère s’est remariée avec Marie Émile, frère du père.",[[1145,860,1680,925]])],
+ ["Ont comparu {mari|Edmond Bourniche, âgé de vingt cinq ans, cultivateur}, et Édouard Rémy Bruneaux […], domiciliés à La Ville-Chamblon, lesquels nous ont déclaré que {morte|Marie Stelle Bourniche, âgée de dix neuf ans dix mois, sans profession, mariée au premier comparant, née à Essises le vingt neuf octobre 1855}, fille de {parents|défunt François Auguste Amand Bourniche et de Eulalie Anastasie Bélin}, est décédée en sa demeure […]"],
+ cote='Archives départementales de l’Aisne, Montfaucon, décès de 1875, n° 12',
+ apports=[['Lu',"Son âge, sa naissance et ses parents."],['Inconnu',"La cause de la mort."]])
+
+_m,q1,q2=montage('Bourniche-deces-1875-montage.jpg',[(SI+'deces-zelie-marie-emile-bourniche-1875-1.jpg',(200,335,945,1100)),(SI+'deces-zelie-marie-emile-bourniche-1875-1.jpg',(955,275,1695,1090))])
+page('bourniche-1875','deces-zelie-marie-emile-bourniche-1875',_m,"Octobre et novembre 1875 : la fille, puis le père",[0,0,745,1594],
+ "En haut l’acte de Zélie, en bas celui de son père, seize jours plus tard. Le second est dressé par un autre frère, adjoint au maire.",
+ [('zelie','epoux','La fille',"Zélie Adélaïde Bourniche, âgée de dix sept ans, née à Essises","Demi-sœur de Marie Stelle.",[q1(420,698,940,702,18),q1(420,732,940,736,18),q1(420,765,940,769,18),q1(420,800,940,806,18)]),
+  ('adjoint','temoin','Le maire adjoint',"Éléonore Frédéric Prosper Bourniche, adjoint","Il dresse l’acte de décès de son propre frère.",[q2(1125,350,1690,356,20),q2(1125,382,1690,388,20)]),
+  ('emile','epoux','Le père',"Marie Émile Bourniche, âgé de trente neuf ans, domestique, né à Nogent-l’Artaud","",[q2(1125,676,1690,682,18),q2(1125,708,1690,714,18)]),
+  ('parents','parent','Ses parents, tous deux morts',"Feu François Constant Bourniche et défunte Louise Augustine Adélaïde Fouquet","C’est la preuve qu’ils sont morts avant novembre 1875.",[q2(1125,835,1690,842,18),q2(1125,867,1690,874,18)]),
+  ('neveu','parent','Le déclarant',"Edmond Bourniche, neveu du défunt du côté paternel","",[q2(1125,1062,1690,1068,20)])],
+ ["Ont comparu Edmond Bourniche […] et Édouard Rémy Bruneaux […], lesquels nous ont déclaré que {zelie|Zélie Adélaïde Bourniche, âgée de dix sept ans, sans profession, née à Essises, domiciliée à La Ville-Chamblon, fille de Marie Émile Bourniche} […] et d’Eulalie Anastasie Bélin, […] est décédée.",
+  "[…] pardevant nous {adjoint|Éléonore Frédéric Prosper Bourniche, adjoint, remplissant en l’absence de Monsieur le Maire} les fonctions d’officier de l’état civil, […] ont déclaré que {emile|Marie Émile Bourniche, âgé de trente neuf ans, domestique, né à Nogent-l’Artaud}, marié à Eulalie Anastasie Bélin, fils de {parents|feu François Constant Bourniche et de défunte Louise Augustine Adélaïde Fouquet}, est décédé […] le premier déclarant {neveu|neveu du défunt du côté paternel}."],
+ cote='Archives départementales de l’Aisne, Montfaucon, décès de 1875, n° 13 et 14',
+ apports=[['Lu',"Les deux décès, les parents et le rôle de Frédéric."],['Inconnu',"La cause de ces morts."]])
