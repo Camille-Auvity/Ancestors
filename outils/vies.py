@@ -329,13 +329,19 @@ André est tailleur, puis cabaretier à Mézilhac, comme son père. En 1911, à 
 @andrev08
 André a 23 ans quand il va déclarer la mort de son père Pierre, en mars 1831. Il devient cabaretier à Mézilhac. Avec Victoire Sanial, il a au moins six enfants, nés de 1838 à 1848.
 Son propre acte de décès, en 1893, lui donne d'autres parents. C'est une erreur : son mariage et le décès de Pierre disent la même chose, et contredisent cet acte.
+@vincentv
+Vincent est le grand-père de Jeanne Michel. On ne le connaît que par le baptême de 1767, où il est son parrain.
+@jacquesvo2
+Jacques naît à La Feuille le 17 février 1754. Il épouse Anne Chabrial en 1777.
+@mariannevo
+Marianne naît à la grange de Combechave le 25 janvier 1758.
 @pierrev
 Pierre meurt au mas de La Feuille, à Mézilhac, à environ 53 ans. Son fils André fait la déclaration. Sa femme le suit l'année d'après.
 Ni son baptême ni son mariage n'ont été retrouvés, malgré la lecture des registres de 1764 à 1792. Il en manque beaucoup de pages. Le mariage date peut-être de l'an IV, une année absente du registre.
 @michel
-Jeanne Marie vit au mas de La Feuille dès 1809 : elle est témoin, cette année-là, de la naissance de Marianne Michel, sans doute sa nièce. Sa mère s'appelait déjà Volle.
+Jeanne naît à Mézilhac le 30 septembre 1767 et elle est baptisée le lendemain. Son grand-père Vincent Volle est son parrain. En 1809, elle vit au mas de La Feuille : elle est témoin de la naissance de Marianne Michel, sans doute sa nièce. Elle meurt en 1832.
 @jacquesvo
-Jacques vit au mas de Combechave, à Mézilhac. Il a au moins sept enfants avec Suzanne Chambonnet, dont les jumeaux Jean et Marie, nés en juin 1775.
+Jacques vit à La Feuille en 1754, puis à la grange de Combechave, à Mézilhac. Il a au moins neuf enfants avec Suzanne Chambonnet, dont les jumeaux Jean et Marie, nés en juin 1775. Il est probablement le fils d'un autre Jacques Volle, du mas de Pralamotte, mais aucun acte lu ne le dit.
 @louisl
 Louis naît à Lucy-le-Bocage, dans l'Aisne. Il mesure 1,73 m et fait son service au 67e régiment d'infanterie, de 1905 à 1907.
 Il entre à la Compagnie de l'Est. En 1912, il est lampiste : il s'occupe des lampes des gares et des trains. Pendant toute la guerre, l'armée le laisse au chemin de fer.
@@ -831,9 +837,9 @@ Marguerite est la femme de Pierre Roux, de La Faurie. On la connaît par le mari
 @chambonnet
 Suzanne vit à Combechave, un hameau de Mézilhac, avec Jacques Volle. Entre 1772 et 1778, elle fait baptiser au moins cinq enfants, dont des jumeaux, Jean et Marie, nés le 17 juin 1775. Les aînés servent de parrain et de marraine aux petits. Son fils Pierre est l'ancêtre de Camille.
 @jacquesmi
-Jacques est le père de Jeanne Michel. L'acte de décès de sa fille, en 1832, donne son nom. C'est très probablement lui aussi qui fait baptiser un fils, Jean Antoine, en août 1773.
+Jacques est le père de Jeanne Michel, baptisée à Mézilhac en 1767. C'est très probablement lui aussi qui fait baptiser un fils, Jean Antoine, en août 1773.
 @jeannevo
-Jeanne est née Volle, et sa fille Jeanne Michel épousera un Volle. On ne sait pas si les deux familles étaient parentes. Elle est nommée par l'acte de décès de sa fille, en 1832.
+Jeanne est la fille de Vincent Volle. Elle épouse Jacques Michel ; leur fille Jeanne épousera un Volle. On ne sait pas si les deux familles Volle étaient parentes.
 @jpsanial
 Jean Pierre est tisserand, et son fils Jean apprend le même métier. On le connaît par le mariage de ce fils à Mézilhac, en octobre 1810.
 @msara

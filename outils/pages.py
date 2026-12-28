@@ -2466,3 +2466,35 @@ page('henri-aime-carte','carte-combattant-henri-victor-aime-1929',VF+'Carte-comb
   ('signature','temoin','Sa signature',"Aimé","",[[730,585,915,628]])],
  ["Office national du combattant. Comité départemental de l'Ardèche. Carte du combattant n° 8695.","Délivrée à {nom|M. Aimé, prénoms : Henri Victor}. {domicile|Domicile : Saint-Genest-Lachamp. Né le 15-6-1881 à Saint-Genest-Lachamp}.","{date|À Privas, en juin 1929}. {photo|[Photo]}. Le titulaire : {signature|Aimé}."],
  apports=[['Lu',"Le nom, la naissance et le domicile."],['Lecture incertaine',"Le jour de juin."]])
+
+# ---------- Les Volle avant la Révolution (28/12)
+VA=F+'volle/anciens/';AD7='Archives départementales de l’Ardèche, Mézilhac, BMS ';BMS1='https://archives.ardeche.fr/ark:/39673/aefc59935fc7448516d9459e4ccf1992/daogrp/0/';BMS2='https://archives.ardeche.fr/ark:/39673/dec1775fd17499ec7edff183b25fdd25/daogrp/0/'
+d('jeanne-michel-1767',VA+'Naissance-Jeanne-Michel-1767-Mezilhac-vue87.jpg',"Le baptême de Jeanne Michel, et son grand-père Vincent",'1er octobre 1767','Mézilhac (Ardèche)','michel jacquesmi jeannevo vincentv',[0,640,885,870],
+ "La femme de Pierre Volle n’avait ni baptême ni date de naissance connus. Le voici : elle est née la veille, le 30 septembre 1767, et son parrain est son grand-père, un Volle.",
+ [('date','lieu','La date',"Le premier du mois d'octobre mil sept cens soixante sept","Le registre dit aussi qu'elle est née « le jour précédent ».",[b(93,702,815,682,11)]),
+  ('jeanne','epoux','Jeanne',"Jeanne Michel née le jour précédent","Elle deviendra la femme de Pierre Volle.",[b(93,750,340,743,11)]),
+  ('parents','parent','Ses parents',"fille légitime de Jaque et de Jeanne Volle","Jeanne Michel a une mère née Volle, et épousera un Volle.",[b(350,742,820,727,11),b(93,772,150,771,11)]),
+  ('grandpere','parent','Le grand-père',"son porrain a été Vincens Volle son grand père","Le père de sa mère. C'est une génération de plus, qu'aucun autre acte lu ne donne.",[b(590,761,795,755,10),b(93,795,345,788,11)]),
+  ('marraine','temoin','La marraine',"sa marrene Jeanne Michel sa tante","Une sœur de Jacques, sans doute.",[b(350,788,770,777,11)])],
+ ["{date|Le premier du mois d'octobre mil sept cens soixante sept} dans l'église parroissialle de Mézillac par moy soussigné a été baptisée {jeanne|Jeanne Michel née le jour précédent}, {parents|fille légitime de Jaque et de Jeanne Volle}, demeurants au lieu et parroisse dudit Mézillac. {grandpere|Son porrain a été Vincens Volle son grand père}, {marraine|sa marrene Jeanne Michel sa tante}. Présents Vincens Moulin, illitéré, et Jean Pierre Michel, signé."],
+ AD7+'1764-1779, vue 87',BMS2+'87',mots=[['Porrain, marrene',"Parrain, marraine."],['Illitéré',"Qui ne sait pas écrire."]],apports=[['Lu',"La date, les parents et le grand-père."],['Très probable',"Que ce soit elle qui ait épousé Pierre Volle : les parents concordent."]])
+d('jacques-volle-1754',VA+'Naissance-Jacques-Volle-fils-1754-Mezilhac-vue139.jpg',"Le baptême de Jacques fils, à La Feuille",'18 février 1754','Mézilhac (Ardèche)','jacquesvo2 jacquesvo chambonnet',[0,70,881,260],
+ "Jacques, le plus ancien fils connu de Jacques et de Suzanne, est né à La Feuille, soixante-dix-sept ans avant que son frère Pierre y meure.",
+ [('date','lieu','La date',"L'an mille sept cent cinquante quatre et le dix huitième jour du mois de février","",[b(40,128,880,84,11),b(40,145,420,128,10)]),
+  ('jacques','epoux','Jacques',"Jacques Volle né le jour d'hyer","Il épousera Anne Chabrial en 1777.",[b(40,172,430,153,10)]),
+  ('parents','parent','Ses parents',"fils légitime d'autre Jacques et Susanne Chambonnet","Le père s'appelle Jacques lui aussi : « autre » veut dire « un autre du même nom ».",[b(440,153,875,134,10),b(40,190,260,180,10)]),
+  ('lieu','lieu','Le mas',"mariés demeurant à la Feuille","La Feuille est le hameau où Pierre mourra en 1831.",[b(265,180,560,166,10)]),
+  ('parrain','temoin','Le parrain',"autre Jacques Volle","Un troisième Jacques, peut-être le grand-père.",[b(40,212,325,199,10)]),
+  ('marraine','temoin','La marraine',"la marraine Jeanne Ville","",[b(330,198,630,184,10)])],
+ ["{date|L'an mille sept cent cinquante quatre et le dix huitième jour du mois de février} dans l'église parroissiale de Mezilhac a été batisé {jacques|Jacques Volle né le jour d'hyer}, {parents|fils légitime d'autre Jacques et Susanne Chambonnet} {lieu|mariés demeurant à la Feuille} de cette paroisse. {parrain|Le parrain a été autre Jacques Volle}, {marraine|la marraine Jeanne Ville}. Présents François Chambonnet et Claude Michel, tous illitérés."],
+ AD7+'1737-1763, vue 139',BMS1+'139',apports=[['Lu',"La date, le lieu et les parents."],['Pas établi',"Qui est le parrain."]])
+d('gabriel-volle-1766',VA+'Mariage-Gabriel-Volle-x-Francoise-Vigne-1766-Mezilhac-vue46.jpg',"Le mariage de Gabriel, un frère de Pralamotte",'février 1766','Mézilhac (Ardèche)','jacquesvo',[0,240,885,1140],
+ "Au mas de Pralamotte vit un autre Jacques Volle, marié à Marie Dumas. Son fils Gabriel est témoin chez notre Jacques en 1777 et parrain de sa fille en 1772.",
+ [('date','lieu','La date',"l'an mil sept cens soixante six et le […] février","Le jour est resté en blanc.",[b(105,267,600,257,12),b(755,268,862,266,12)]),
+  ('gabriel','epoux','Gabriel',"Gabriel Volle fils","",[b(628,318,878,332,13)]),
+  ('parents','parent','Ses parents',"légitime de Jacques et Marie Dumas de Pralamotte","Probablement aussi les parents de notre Jacques, mais aucun acte lu ne le dit.",[b(108,355,450,345,12),b(450,345,805,356,12)]),
+  ('epouse','temoin','La mariée',"Françoise Vigne fille aussi légitime de Mathieu et Marianne Chaneac","De la Prévenche, à Marcols.",[b(598,373,878,394,13),b(108,417,420,405,12),b(420,405,808,418,12)]),
+  ('temoins','temoin','Les témoins',"André Dumas, Jean Pierre Mouyon, André Volle et Jean Chassons","",[b(115,925,800,897,13),b(125,952,800,922,13)])],
+ ["{date|L'an mil sept cens soixante six et le […] février} dans l'église parroissialle de Mézillac, après deux publications de bans de mariage à contracter entre {gabriel|Gabriel Volle fils} {parents|légitime de Jacques et Marie Dumas de Pralamotte}, parroisse dudit Mézillac, d'une part, et {epouse|Françoise Vigne fille aussi légitime de Mathieu et Marianne Chaneac}, du mas de la Prévenche, parroisse de Marcols, d'autre (…).",
+  "En présence de {temoins|André Dumas, Jean Pierre Mouyon, André Volle et Jean Chassons}, les deux premiers signés, les autres illitérés."],
+ AD7+'1764-1779, vue 46',BMS2+'46',mots=[['Bans',"L'annonce du mariage à l'église, plusieurs dimanches de suite."],['Mas',"Ferme ou petit hameau."]],apports=[['Lu',"Les parents de Gabriel et leur mas."],['Probable',"Que Gabriel soit le frère de notre Jacques."]])
