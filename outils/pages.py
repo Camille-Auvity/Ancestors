@@ -2361,6 +2361,36 @@ page('henri-insoumis','matricule-henri-eugene-velay-classe-1912',VF+'Matricule-H
   "{insoumis|Appelé au 52e régiment d’infanterie à Montélimar. Manque à l’appel. Déclaré insoumis le 4 décembre 1913. Mobilisation générale du 2 août 1914. N’a pas rejoint.} {mort|Rayé du contrôle de l’insoumission le 5 novembre 1925, étant décédé à Avignon le 26 mars 1899.}"],
  apports=[['Lu',"La naissance, les parents, l’insoumission et la date de la mort."]])
 
+# ---------- Velay : la condamnation de Louis, le décès d'Élisabeth, le contrat de 1823
+VE_='/mnt/project-files/velay/'
+page('louis-condamnation','matricule-louis-pierre-marius-vellein-classe-1907',VE_+'fratries-orange/Matricule-Louis-Vellein-classe-1907-feuillet-rapporte.jpg',"Le feuillet collé sur la fiche de Louis",
+ [150,30,590,965],"Un papier ajouté sur la fiche militaire : en 1940, Louis, boucher, est condamné pour avoir vendu du porc trop cher.",
+ [('qui','epoux','Louis',"Vellein Louis Pierre Marius, boucher","La fiche garde l’orthographe de sa naissance. Son surnom est « Velay ».",[[186,42,520,98]]),
+  ('juge','temoin','Le jugement',"Jugement par défaut du tribunal correctionnel d’Orange, 28 décembre 1940","« Par défaut » veut dire qu’il n’était pas à l’audience. Le jugement lui est remis en main propre le 19 février 1941.",[[180,736,525,776]]),
+  ('peine','parent','La peine',"Vingt-cinq jours de prison avec sursis, cent francs d’amende et les frais","Avec le sursis, il ne va pas en prison.",[[178,778,525,819]]),
+  ('motif','parent','Le motif',"Hausse illicite (viande de porc), le 17 septembre 1940","Il a vendu au-dessus du prix autorisé.",[[178,805,525,833]])],
+ ["{qui|Vellein. Louis Pierre Marius, surnom Velay.} Condamnations. {juge|Condamné par jugement par défaut du tribunal correctionnel d’Orange du 28-12-1940, signifié le 19-2-1941 à personne,} {peine|à vingt cinq jours d’emprisonnement, à cent francs d’amende et aux dépens, avec sursis pour la prison,} {motif|pour hausse illicite (viande de porc) commis le 17-9-1940}, (…)"],
+ date='1940',mots=[['Par défaut',"Jugé sans être présent."],['Sursis',"La peine n’est pas exécutée, sauf nouvelle condamnation."],['Hausse illicite',"Vendre plus cher que le prix fixé par les autorités."]],
+ apports=[['Lu',"La date, le tribunal, la peine et le motif."],['Pas lu',"Le jugement lui-même, qui n’est pas en ligne."]])
+page('elisabeth-1880','deces-elisabeth-saumade-1880',VE_+'enregistrement/Deces-Elisabeth-Saumade-1880.jpg',"Le décès d’Élisabeth, rue Grande-Fusterie",
+ [0,90,1400,720],"Élisabeth Saumade, veuve d’Esprit, meurt à 76 ans dans la maison de son fils Antoine Roch.",
+ [('date','temoin','Le jour',"Treize juillet 1880","",[[420,108,1280,150]]),
+  ('elle','epoux','Élisabeth',"Élisabeth Saumade, sans profession, âgée de soixante-seize ans","Son nom est écrit en grand, pour le retrouver.",[[320,312,1340,405]]),
+  ('parents','parent','Ses parents',"Fille de feu Jean Saumade et de défunte Jeanne Rouvier","« Feu » et « défunte » : ils sont morts tous les deux.",[[320,398,1340,436]]),
+  ('mari','epoux','Son mari',"Veuve d’Esprit Antoine Vellein","",[[320,434,1340,472]]),
+  ('maison','temoin','La maison',"Dans son domicile, rue Grande Fusterie n° trente-cinq","La même adresse que son fils aux recensements.",[[320,474,1340,515]])],
+ ["N° 126. L’an mil huit cent quatre-vingt, et le {date|treize juillet} (…) nous ont déclaré que {elle|Élisabeth Saumade, sans profession, âgée de soixante-seize ans}, née et domiciliée à Orange, {parents|fille de feu Jean Saumade et de défunte Jeanne Rouvier} son épouse, {mari|veuve d’Esprit Antoine Vellein}, est décédée aujourd’hui à dix heures du matin, {maison|dans son domicile, rue Grande Fusterie n° trente cinq}."],
+ apports=[['Lu',"La date exacte de sa mort, qu’on ne connaissait pas, et l’adresse."]])
+page('contrat-velay-1823','table-contrats-mariage-orange-1823-vellein-saumade',VE_+'enregistrement/Table-Contrats-mariage-Orange-1823-Vellein-Saumade.jpg',"Le contrat d’Esprit : un métier à tisser et une vigne",
+ [140,130,1720,700],"Trois jours avant le mariage, Esprit et Élisabeth passent chez le notaire. Le bureau de l’enregistrement résume l’acte en une ligne.",
+ [('qui','epoux','Esprit',"Velay Antoine Esprit, tisseur, Orange, et Saumade","Ici le nom est déjà écrit Velay.",[[150,545,700,610]]),
+  ('meubles','parent','Les meubles',"Donation mobilière : un métier de tisserand et deux draps de lit, 26 francs","",[[700,545,900,615]]),
+  ('vigne','parent','La vigne',"Donation immobilière : 26 ares 75 centiares de vigne à Orange","La surface est une lecture probable, et le nom du quartier n’est pas lisible.",[[930,545,1150,620]]),
+  ('notaire','temoin','Le notaire',"16 novembre 1823, maître Meissonnier","",[[1150,555,1430,595]])],
+ ["{qui|Velay. Antoine Esprit, tisseur, Orange. Saumade.} {meubles|Donation mobilière un métier de tisserand et 2 draps de lit, 26 F.} {vigne|Donation immobilière : 26 ares 75 centiares vigne à Orange, quartier (…)} {notaire|16 novembre 1823, Meissonnier, 24 novembre 1823.}"],
+ mots=[['Donation',"Ce que les parents donnent à leur enfant au moment du mariage."],['Are',"100 mètres carrés. La vigne fait donc environ un quart d’hectare."]],
+ apports=[['Lu',"Le notaire, la date et ce qu’Esprit reçoit."],['Pas en ligne',"Le contrat lui-même, chez le notaire."]])
+
 # ---------- Volle, les frères de Marius (27/12)
 VF='/mnt/project-files/volle/fratries/';VS='/mnt/project-files/site/pieces/volle/'
 page('ayme-carte','carte-combattant-ayme-volle-1929',VF+'Carte-combattant-Ayme-Volle-1888(frere-Marius).jpg',"La carte du combattant d'Aymé, avec sa photo",[20,20,1032,660],
