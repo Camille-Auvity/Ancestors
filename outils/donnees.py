@@ -25,7 +25,7 @@ if P['antoineb']['de']=='>1866':P['antoineb']['de']='>1901'      # recensement d
 if P['ladet']['de']=='>1866':P['ladet']['de']='>1891'      # recensement de 1891, Le Verger
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
-VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh',*DEMI}
+VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh','jlvagnoux','thibautv','jonasv','cedrica','solenea',*DEMI}
 VIV-={'maurice'}      # décès inconnu, publié avec l'accord de Camille (24/12/2026)
 MOIS='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
 def date(s,mort=False):
@@ -147,7 +147,7 @@ def rel2(k):
     for q in(p['pere'],p['mere']):
         if q:return ('Fille' if F(k) else 'Fils')+f' {de(prenom(q))}'+(f' {nomf(q)}' if q not in VIV else '')
     return 'Famille Hardy, par alliance' if p['fam']=='Hardy' else 'Lien exact inconnu'
-rel2_=lambda k:{'demi1':'Demi-frère de Monique, grand-mère de Camille','demi2':'Demi-frère de Monique, grand-mère de Camille','moniquejj':'Sœur de Claude, grand-père de Camille','renev':'Frère de Claude, grand-père de Camille','denisenoel':'Seconde femme de Maurice, arrière-grand-père de Camille','robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','raymondav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
+rel2_=lambda k:{'patrick':'Oncle de Camille, frère de Thierry','catherinev':'Tante de Camille, sœur de Sylvie','jlvagnoux':'Oncle de Camille, avec Catherine','thibautv':'Cousin de Camille, fils de Catherine et Jean-Luc','jonasv':'Cousin de Camille, fils de Catherine et Jean-Luc','cedrica':'Cousin de Camille, fils de Patrick','solenea':'Cousine de Camille, fille de Patrick','demi1':'Demi-frère de Monique, grand-mère de Camille','demi2':'Demi-frère de Monique, grand-mère de Camille','moniquejj':'Sœur de Claude, grand-père de Camille','renev':'Frère de Claude, grand-père de Camille','denisenoel':'Seconde femme de Maurice, arrière-grand-père de Camille','robertav':'Frère de Camille Roger, grand-père de Camille','georgesav':'Frère de Camille Roger, grand-père de Camille','mauriceav':'Cousin germain de Camille Roger, grand-père de Camille','raymondav':'Cousin germain de Camille Roger, grand-père de Camille','claudeh':'De la famille Hardy','hardya':'Second mari d’Yvette, arrière-grand-mère de Camille'}.get(k) or rel2(k)
 nomf=lambda k:cap(P[k]['nom'].split(' puis ')[-1]).replace("Aujourd'Hui",'Aujourd’hui').replace("D'Allonville",'d’Allonville')
 def aff(k):
     if k in VIV:return prenom(k)

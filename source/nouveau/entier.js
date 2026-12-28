@@ -1,5 +1,5 @@
 // L'arbre entier, dessiné comme un arbre : Camille au pied, une génération par étage, les Hardy à côté d'Yvette.
-import {P,SOSA,HA,esc,ico,annees,fiche} from './app.js';
+import {P,SOSA,HA,esc,ico,annees,fiche,fratrie} from './app.js';
 import {usage,vues} from './arbre.js';
 const NF=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins'];
 // Le tronc porte de grandes cases, les cimes de petites : l'arbre entier reste lisible d'un seul regard
@@ -27,6 +27,9 @@ export function arbreEntier(){
  const cimes=[...NF,'Hardy'].map(f=>{const l=N.filter(q=>q.f===f),x0=Math.min(...l.map(q=>q.x)),x1=Math.max(...l.map(q=>q.x)),y0=Math.min(...l.map(q=>q.y)),gm=Math.max(...l.map(q=>q.g)),h=l.filter(q=>q.g>gm-2);return{f,x0:x0-L*2,x1:x1+L*2,y0:y0-H/2,y1:Math.max(...l.map(q=>q.y))+H*T[3]/2,x:h.reduce((s,q)=>s+q.x,0)/h.length}});
  const X0=Math.min(...N.map(q=>q.x))-L,X1=Math.max(...N.map(q=>q.x))+L,Y0=Math.min(...N.map(q=>q.y))-H*2.6,Y1=H*T[0]*.6,G=Math.max(...N.map(q=>q.g));
  const moy=g=>{const l=N.filter(q=>q.g===g&&P[q.id].a).map(q=>P[q.id].a).sort((a,b)=>a-b);return l.length?Math.round(l[l.length>>1]/10)*10:0};
+ // La sœur jumelle, au pied de l'arbre à côté de Camille
+ const so=fratrie(SOSA[1])[0],c1=O[1];if(so){const x=c1.x+L*T[0]+90;branches.push(`<path class="jumeaux" d="M${c1.x+L*T[0]/2} ${c1.y}H${x-L*T[0]/2}"/>`);
+  cases.push(`<a href="#personne-${so}" data-n="${esc(P[so].n)}" data-i="${esc(P[so].r)}" aria-label="${esc(P[so].n+', '+P[so].r)}" transform="translate(${x} ${c1.y}) scale(${T[0]})" class="g0 racine"><rect x="${-L/2}" y="${-H/2}" width="${L}" height="${H}" rx="7"/><text class="gros" y="8" font-size="28">${esc(P[so].c)}</text></a>`)}
  const h=`<div class="vivant entier"><header class="e-tete"><h1>L’arbre entier</h1>${vues('entier')}<div class="v-chips" role="group" aria-label="Aller à une famille">${cimes.map(c=>`<button class="chip" data-f="${c.f}" style="--c:var(--${c.f})">${c.f}</button>`).join('')}</div></header>
  <div class="tout"><svg class="grand" role="group" aria-label="Arbre entier, Camille en bas"><g class="branches">${branches.join('')}${noce}</g>${cases.join('')}<g class="cimes">${cimes.map(c=>`<text data-f="${c.f}" style="fill:color-mix(in srgb,var(--${c.f}) 82%,#000)">${c.f}</text>`).join('')}</g></svg>
  <ol class="etages" aria-hidden="true">${Array.from({length:G+1},(_,g)=>`<li>${g?`<b>${ETAGES[g]||g+'e génération'}</b>${g>1&&moy(g)?` nés vers ${moy(g)}`:''}`:''}</li>`).join('')}</ol>

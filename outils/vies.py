@@ -24,8 +24,12 @@ Camille Roger naît à Genouillac et grandit à Chereix, un hameau de Châtelus-
 La maison est pleine. Deux sœurs Floquet y ont épousé deux frères Auvity. Camille Roger y grandit avec ses frères Robert et Georges, et avec Maurice et Raymond, ses cousins par leur père et par leur mère. Tous sont inscrits comme « petits-fils ».
 Il a 4 ans quand sa mère Ernestine meurt, en février 1929. Ses grands-parents continuent de l'élever. Son père Victor travaille à Ladapeyre et meurt en novembre 1944 : Camille Roger a 20 ans.
 En 1946, il a 21 ans et vit toujours à Chereix, chez son oncle Alphonse. Il est manœuvre.
-Il devient maçon, comme beaucoup d'hommes de la Creuse, et vit ensuite à Montluçon. Il y meurt le 1er avril 2011, à 86 ans.
+Il devient maçon, comme beaucoup d'hommes de la Creuse, et vit ensuite à Montluçon. Il épouse Lucette Beaujard à Genouillac le 7 septembre 1954. Il meurt à Montluçon le 1er avril 2011, à 86 ans.
 On ne sait pas encore ce qu'il a fait pendant la guerre de 1939-1945. Il avait 15 ans à son début.
+@lucette
+Lucette Paulette naît à Genouillac le 2 février 1936, chez Justin Beaujard et Yvonne Rapinat. Le recensement de 1936 la trouve bébé à Beaufonds, chez ses grands-parents.
+Elle est couturière. Le 7 septembre 1954, elle épouse Camille Roger Auvity à Genouillac.
+Elle meurt à Montluçon le 23 novembre 2020, à 84 ans.
 @robertav
 À l'état civil, il s'appelle Pierre Robert. Les recensements hésitent : il est Robert en 1926 et en 1936, Pierre en 1931. Il naît treize mois après le mariage de Victor et d'Ernestine : c'est leur fils aîné connu.
 Il a 7 ans quand sa mère meurt. Il grandit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères et ses cousins. Il meurt à Bonnat, à une vingtaine de kilomètres de là, à 92 ans.

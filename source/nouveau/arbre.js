@@ -1,5 +1,5 @@
 // L'arbre en éventail : l'accueil et la vue d'ensemble.
-import {P,SOSA as TOUS,HA,esc,ico,annees,coul,fiche,accueilVolet} from './app.js';
+import {P,SOSA as TOUS,HA,esc,ico,annees,coul,fiche,accueilVolet,fratrie} from './app.js';
 import {geo} from './theme.js';
 const NF=['Auvity','Floquet','Beaujard','Rapinat','Velay','Volle','Lepreux','Desjardins'];
 const gen=n=>31-Math.clz32(n);
@@ -42,8 +42,10 @@ export function eventail({gens,petit,nu,entier,hardy,part:sien,couleur}){
  const Z=R[gens];
  const num=n=>cad&&entier&&!hardy?`<tspan class="no">${n}</tspan> `:'';
  if(entier){if(cad&&!hardy)plan.cotes(Math.PI/2,Math.PI/2+2*Math.PI*(poids[2]||0)/((poids[2]||0)+(poids[3]||0)));part(1,Math.PI/2,Math.PI*2.5)}else part(1,Math.PI,2*Math.PI);
- const coeur=nu?`<circle r="${R[0]}" fill="var(--parent)"/>`:`<a href="#arbre${entier?'-tout':''}-${SOSA[1]}"${entier?` data-id="${SOSA[1]}" data-s="1"`:''} aria-label="${P[SOSA[1]].c}, le point de départ"><circle r="${R[0]-3}" fill="var(--parent)"/><text class="gros" y="${entier?12:-R[0]*.3}" text-anchor="middle" font-size="${Math.min(entier?50:petit?34:29,R[0]*3.7/P[SOSA[1]].c.length)}">${P[SOSA[1]].c}</text></a>`;
- return`<svg class="eventail" viewBox="${-Z-4} ${-Z-4} ${2*Z+8} ${entier?2*Z+8:Z+6}"${nu?' preserveAspectRatio="xMidYMax slice" aria-hidden="true"':' role="group" aria-label="Arbre en éventail"'}><defs>${t.join('')}</defs><clipPath id="demi${hardy?2:petit?1:0}"><rect x="${-Z-4}" y="${-Z-4}" width="${2*Z+8}" height="${Z+4}"/></clipPath>${cad?`<path class="lisere" d="${fond.join('')}"/>${plan.riviere(Z)}`:''}${o.join('')}${entier?coeur:`<g clip-path="url(#demi${hardy?2:petit?1:0})">${coeur}</g>`}</svg>`}
+ // La sœur jumelle de Camille, à ses côtés au cœur de l'arbre
+ const jum=!nu&&!sien&&!hardy?fratrie(SOSA[1])[0]:null,et=jum?`<a href="#personne-${jum}" data-n="${esc(P[jum].n)}" data-i="${esc(P[jum].r)}" aria-label="${esc(P[jum].c+', '+P[jum].r)}"><text class="gros" y="${entier?36:-R[0]*.1}" text-anchor="middle" font-size="${entier?30:petit?22:20}">et ${esc(P[jum].c)}</text></a>`:'';
+ const coeur=nu?`<circle r="${R[0]}" fill="var(--parent)"/>`:`<a href="#arbre${entier?'-tout':''}-${SOSA[1]}"${entier?` data-id="${SOSA[1]}" data-s="1"`:''} aria-label="${P[SOSA[1]].c}, le point de départ"><circle r="${R[0]-3}" fill="var(--parent)"/><text class="gros" y="${entier?(jum?-8:12):-R[0]*(jum?.45:.3)}" text-anchor="middle" font-size="${Math.min(entier?50:petit?34:29,R[0]*3.7/P[SOSA[1]].c.length)}">${P[SOSA[1]].c}</text></a>`;
+ return`<svg class="eventail" viewBox="${-Z-4} ${-Z-4} ${2*Z+8} ${entier?2*Z+8:Z+6}"${nu?' preserveAspectRatio="xMidYMax slice" aria-hidden="true"':' role="group" aria-label="Arbre en éventail"'}><defs>${t.join('')}</defs><clipPath id="demi${hardy?2:petit?1:0}"><rect x="${-Z-4}" y="${-Z-4}" width="${2*Z+8}" height="${Z+4}"/></clipPath>${cad?`<path class="lisere" d="${fond.join('')}"/>${plan.riviere(Z)}`:''}${o.join('')}${entier?coeur+et:`<g clip-path="url(#demi${hardy?2:petit?1:0})">${coeur}</g>${et}`}</svg>`}
 
 // Les deux façons de regarder l'arbre
 export const vues=ici=>`<nav class="choix vues" aria-label="Façons de voir l’arbre">${(geo()?[['accueil','Le plan'],['arbre-tout','En cercle'],['arbre-entier','Arbre entier']]:[['accueil','En cercle'],['arbre-entier','Arbre entier']]).map(([h,t])=>`<a href="#${h}"${ici===h.replace('arbre-','')?' aria-current="page"':''}>${t}</a>`).join('')}</nav>`;
