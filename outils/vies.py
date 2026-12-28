@@ -347,7 +347,7 @@ Ni son baptême ni son mariage n'ont été retrouvés, malgré la lecture des re
 @michel
 Jeanne naît à Mézilhac le 30 septembre 1767 et elle est baptisée le lendemain. Son grand-père Vincent Volle est son parrain. En 1809, elle vit au mas de La Feuille : elle est témoin de la naissance de Marianne Michel, sans doute sa nièce. Elle meurt en 1832.
 @jacquesvo
-Jacques vit à La Feuille en 1754, puis à la grange de Combechave, à Mézilhac. Il a au moins neuf enfants avec Suzanne Chambonnet, dont les jumeaux Jean et Marie, nés en juin 1775. Il est très probablement le second fils Jacques de Gabriel Volle et d'Antoinette Nury, né au Pré la Motte le 4 mars 1725. Son frère aîné, Jacques lui aussi, vit au mas de Pralamotte avec Marie Dumas. Aucun acte lu ne nomme les parents du mari de Suzanne.
+Jacques vit à La Feuille en 1754, puis à la grange de Combechave, à Mézilhac. Il a au moins onze enfants avec Suzanne Chambonnet, dont les jumeaux Jean et Marie, nés en juin 1775. Une première Françoise meurt en 1773, à environ 18 ans. Il est très probablement le second fils Jacques de Gabriel Volle et d'Antoinette Nury, né au Pré la Motte le 4 mars 1725. Son frère aîné, Jacques lui aussi, vit au mas de Pralamotte avec Marie Dumas et meurt en 1773. Le Jacques Volle mort à Sardiges en 1784 est un autre homme, marié à Anne Maza. Aucun acte lu ne nomme les parents du mari de Suzanne.
 @louisl
 Louis naît à Lucy-le-Bocage, dans l'Aisne. Il mesure 1,73 m et fait son service au 67e régiment d'infanterie, de 1905 à 1907.
 Il entre à la Compagnie de l'Est. En 1912, il est lampiste : il s'occupe des lampes des gares et des trains. Pendant toute la guerre, l'armée le laisse au chemin de fer.

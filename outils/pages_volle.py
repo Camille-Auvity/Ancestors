@@ -586,6 +586,84 @@ d('volle-mariage-1772',_AN+'Mariage-Andre-Volle-x-Marie-Anne-Chambonnet-1772-Mez
  ["L'an {date|mil sept cens soixante douze et le troisieme mars} apres avoir publié pendant deux dimanches (…) les bans de mariage entre {andre|André Volle fils legitime de Jacques et de Marie, du mas du Pré la Mote} d'une part, et {mariee|Marie Anne Chambonnet fille aussi legitime de Francois et Marie Anne Saussac, du lieu de la Feuille} (…) en presence de {temoins|Gabriel Volle, Francois Chambonnet, Jacques Volle, André Dumas} (…). Michel, prieur."],
  _AD+'BMS 1764-1779, vue 152',_B2+'152',apports=[['Lu',"Les époux et leurs parents."],['Écarté',"Que Pierre Volle, mort en 1831, soit un fils d’André : son acte de décès nomme Jacques et Suzanne."]])
 
+# 1760
+l=[_L(90,147,835,152,13),_L(80,174,820,188,13),_L(80,200,835,214,13),_L(80,230,835,250,13),_L(80,258,835,276,13),_L(80,284,835,302,13),_L(80,314,830,334,13)]
+d('volle-bapteme-1760',_AN+'Naissance-Jean-Jacques-Volle-1760-Mezilhac-vue190.jpg',"Jean Jacques, né à la grange de Combechave",'11 février 1760','Mézilhac (Ardèche)','jeanjacqvo jacquesvo chambonnet',[0,120,842,355],
+ "Un fils de Jacques et de Suzanne qu’on ne connaissait pas. Le parrain est un Gabriel Volle, le prénom du père supposé de Jacques.",
+ [('date','lieu','La date',"le onziesme du mois de fevrier mil sept cens soixante","",[l[0](90,830)]),
+  ('enfant','epoux','L’enfant',"jean jacques vole né le meme jour","",[l[2](80,520)]),
+  ('parents','parent','Ses parents',"fils legitime de jacques vole et de Suzanne chambonnet","",[l[2](530,835),l[3](80,460)]),
+  ('lieu','lieu','La maison',"a la grange de Combechave","La famille y loue la terre.",[l[3](480,835),l[4](80,330)]),
+  ('parrains','temoin','Parrain et marraine',"gabriel vole, Isabeau chambonnet","Un Volle et une Chambonnet.",[l[4](520,835),l[5](80,520)])],
+ ["Le {date|onziesme du mois de fevrier mil sept cens soixante} (…) a été baptisé {enfant|Jean Jacques Vole né le même jour}, {parents|fils legitime de Jacques Vole et de Suzanne Chambonnet}, demeurants pour rentiers {lieu|a la grange de Combechave}. {parrains|Son parrain a été Gabriel Vole et sa marraine Isabeau Chambonnet} (…). Courtial, prieur."],
+ _AD+'BMS 1737-1763, vue 190',_B1+'190',mots=[['Rentiers',"Ceux qui tiennent une terre en payant une rente."]],apports=[['Lu',"La date, les parents, la maison, le parrain."]])
+
+# 1762
+l=[_L(80,166,835,193,13),_L(80,192,830,218,13),_L(80,218,800,242,13),_L(80,244,790,264,13),_L(75,270,825,292,13),_L(75,298,830,318,13),_L(80,322,815,343,13)]
+d('volle-bapteme-1762',_AN+'Naissance-Jeanne-Marie-Volle-1762-Mezilhac-vue224.jpg',"Jeanne Marie Volle",'11 février 1762','Mézilhac (Ardèche)','jeannemarievo jacquesvo chambonnet',[0,135,842,440],
+ "Encore une fille qu’on ne connaissait pas. Cette fois le parrain est un André Volle.",
+ [('date','lieu','La date',"le onziesme jour du mois de fevrier mil sept cens soixante deux","Elle est née la veille, le 10.",[l[0](80,835),l[1](80,150)]),
+  ('enfant','epoux','L’enfant',"jeanne marie volle","",[l[2](440,720)]),
+  ('parents','parent','Ses parents',"fille legitime de jacques volle et de Suzanne chambonnet","",[l[3](320,790),l[4](75,370)]),
+  ('lieu','lieu','La maison',"demeurants a combechave","",[l[4](390,825)]),
+  ('parrains','temoin','Parrain et marraine',"andré volle, marianne ville","",[l[5](440,830),l[6](80,300)])],
+ ["Le {date|onziesme jour du mois de fevrier mil sept cens soixante deux} (…) a été baptisée {enfant|Jeanne Marie Volle} née le jour precedent, {parents|fille legitime de Jacques Volle et de Suzanne Chambonnet}, {lieu|demeurants a Combechave} (…) {parrains|son parrain a été André Volle et sa marraine Marianne Ville} (…). Courtial, prieur."],
+ _AD+'BMS 1737-1763, vue 224',_B1+'224',apports=[['Lu',"La date, les parents, la maison, le parrain."]])
+
+# 1764
+l=[_L(85,719,830,714,13),_L(80,745,830,742,13),_L(80,772,835,771,13),_L(80,800,835,800,13),_L(80,829,800,826,13),_L(95,860,825,855,13)]
+d('volle-bapteme-1764',_AN+'Naissance-Jean-Pierre-Volle-1764-Mezilhac-vue8.jpg',"Un fils nommé Jean Pierre",'16 avril 1764','Mézilhac (Ardèche)','jeanpierrevo64 jacquesvo chambonnet',[0,690,842,940],
+ "Est-ce Pierre, le mari de Jeanne Michel ? Le prénom colle, l’âge à sa mort ne colle pas. La question reste ouverte.",
+ [('date','lieu','La date',"le seiziesme d’avril mil sept cens soixante quatre","",[l[0](130,830)]),
+  ('enfant','epoux','L’enfant',"jean pierre volle né le meme jour","",[l[2](200,640)]),
+  ('parents','parent','Ses parents',"de jacques et Suzanne chambonnet mariés","",[l[3](80,560)]),
+  ('lieu','lieu','La maison',"a la grange de combechave","",[l[3](660,835),l[4](80,300)]),
+  ('parrains','temoin','Parrain et marraine',"jean jacques chasson, louise volle","",[l[5](95,720)])],
+ ["Le {date|seiziesme d’avril mil sept cens soixante quatre} (…) a été baptisé {enfant|Jean Pierre Volle né le même jour}, fils légitime {parents|de Jacques et Suzanne Chambonnet mariés}, demeurants {lieu|à la grange de Combechave} (…) {parrains|son parrain a été Jean Jacques Chasson et sa marraine Louise Volle} (…). Courtial, prieur."],
+ _AD+'BMS 1764-1779, vue 8',_B2+'8',apports=[['Lu',"La date, les parents et la maison."],['Incertain',"Que ce soit Pierre : à sa mort en 1831 on lui donne 53 ans, il en aurait eu 67."]])
+
+# 1773
+l=[_L(135,547,700,545,11),_L(130,573,710,571,11),_L(130,600,720,596,11),_L(130,626,720,621,11),_L(130,651,715,648,11)]
+d('volle-deces-francoise-1773',_AN+'Deces-Francoise-Volle-1773-Mezilhac-vue173.jpg',"La mort de Françoise, dix-huit ans",'4 juin 1773','Mézilhac (Ardèche)','francoisevo55 jacquesvo chambonnet',[40,525,745,690],
+ "Une fille aînée inconnue jusqu’ici, née vers 1755. Cinq ans plus tard, une autre fille reçoit le même prénom.",
+ [('date','lieu','La date',"le quatrieme juin","",[l[0](470,700)]),
+  ('fille','epoux','Françoise',"francoise volle fille de jacques et de Suzanne chambonnet","",[l[1](130,710)]),
+  ('lieu','lieu','La maison',"a combechave","",[l[2](130,330)]),
+  ('age','parent','Son âge',"agée d’environ dix huit ans","",[l[2](420,720)]),
+  ('temoins','temoin','À l’enterrement',"gabriel volle et de françois chambonnet","",[l[4](360,715)])],
+ ["L’an mil sept cens soixante treize et {date|le quatrieme juin} est decedée {fille|Francoise Volle fille de Jacques et de Suzanne Chambonnet}, habitants {lieu|a Combechave}, {age|agée d’environ dix huit ans} (…) en presence de {temoins|Gabriel Volle et de François Chambonnet} (…). Michel, prieur."],
+ _AD+'BMS 1764-1779, vue 173',_B2+'173',apports=[['Lu',"La date, les parents, l’âge approché."]])
+
+l=[_L(150,345,720,338,11),_L(150,368,710,361,11),_L(150,391,720,384,11),_L(150,415,705,408,11),_L(150,438,690,431,11)]
+d('volle-deces-1773',_AN+'Deces-Jacques-Volle-aine-1773-Mezilhac-vue174.jpg',"La mort du frère aîné",'28 juillet 1773','Mézilhac (Ardèche)','jacques1711',[40,320,745,455],
+ "Jacques l’aîné meurt au Prat la Motte en 1773. Suzanne a encore une fille en 1778 : son mari n’est donc pas lui.",
+ [('date','lieu','La date',"le vingt huit juillet","1773.",[l[0](430,630)]),
+  ('jacques','epoux','Jacques',"est decedé jacques volle","",[l[0](630,720),l[1](150,240)]),
+  ('lieu','lieu','La maison',"du mas du pré la mote","Là où il est né.",[l[1](240,470)]),
+  ('age','parent','Son âge',"agé d’environ soixante trois ans","Né en 1711, il en a 61.",[l[1](500,710),l[2](150,330)])],
+ ["L’an mil sept cens soixante treize et {date|le vingt huit juillet} {jacques|est decedé Jacques Volle} {lieu|du mas du Pré la Mote}, parroisse de Mezilhac, {age|agé d’environ soixante trois ans} (…) en presence de Jean Pierre Faure et Pierre Faure illiterés. Michel, prieur."],
+ _AD+'BMS 1764-1779, vue 174',_B2+'174',apports=[['Lu',"La date, la maison et l’âge approché."],['Très probable',"Que ce soit le Jacques né en 1711."],['Écarté',"Que le mari de Suzanne soit l’aîné."]])
+
+# 1784
+l=[_L(160,292,690,298,11),_L(165,316,800,323,11),_L(165,339,810,346,11),_L(165,362,790,370,11)]
+d('volle-homonyme-1784',_AN+'Deces-Jacques-Volle-Sardiges-1784-autre-homme-Mezilhac-vue77.jpg',"Un troisième Jacques Volle, à Sardiges",'13 mars 1784','Mézilhac (Ardèche)','jacquesvo',[30,270,842,400],
+ "Cet homme n’est pas le mari de Suzanne : on le voit à la page suivante, par sa fille. Il est montré pour ne pas les confondre.",
+ [('date','lieu','La date',"le treize mars","1784.",[l[0](520,690)]),
+  ('jacques','epoux','L’homme',"jacques volle agé d’environ cinquante cinq ans","",[l[1](165,510)]),
+  ('lieu','lieu','Son lieu',"de Sardiges","Le mari de Suzanne vit à Combechave.",[l[2](165,290)])],
+ ["L’an mil sept cens quatre vingt quatre et {date|le treize mars} est decedé {jacques|Jacques Volle agé d’environ cinquante cinq ans}, muni des sacrements, du lieu {lieu|de Sardiges} (…). Michel, prieur."],
+ _AD+'BMS 1780-1792, vue 77',_K+'39037d24b5267929bcc7099473e8aef3/daogrp/0/77',apports=[['Lu',"La date, le lieu et l’âge."],['Écarté',"Que ce soit le mari de Suzanne Chambonnet."]])
+
+l=[_L(190,421,690,412,12),_L(150,447,800,436,12),_L(150,473,800,460,12),_L(145,498,780,485,12),_L(145,523,800,511,12)]
+d('volle-homonyme-1786',_AN+'Deces-Marie-Anne-Volle-fille-de-Anne-Maza-1786-Mezilhac-vue105.jpg',"Sa fille le distingue",'31 mai 1786','Mézilhac (Ardèche)','jacquesvo',[30,395,842,590],
+ "La fille de ce Jacques de Sardiges a pour mère Anne Maza, et non Suzanne Chambonnet.",
+ [('date','lieu','La date',"le trente unieme may","1786.",[l[0](580,690),l[1](150,290)]),
+  ('fille','epoux','La fille',"marie anne volle","",[l[1](440,660)]),
+  ('parents','parent','Ses parents',"fille de feu jacques et anne maza","C’est la preuve : une autre femme, donc un autre Jacques.",[l[1](670,800),l[2](150,380)]),
+  ('lieu','lieu','Son lieu',"de Sardiges","",[l[3](145,290)])],
+ ["L’an mil sept cens quatre vingt six et {date|le trente unieme may} est decedée {fille|Marie Anne Volle}, {parents|fille de feu Jacques et Anne Maza}, agée d’environ vingt ans, du lieu {lieu|de Sardiges} (…). Michel, prieur."],
+ _AD+'BMS 1780-1792, vue 105',_K+'39037d24b5267929bcc7099473e8aef3/daogrp/0/105',apports=[['Lu',"La fille et ses parents."]])
+
 # 1835
 _V=lambda x0,y0,x1,y1:b(x0,y0,x1,y1,13)
 d('volle-riou-1835',_AN+'Mariage-Magdeleine-Volle-x-Etienne-Riou-1835-Mezilhac-vue5.jpg',"Magdeleine épouse Étienne Riou",'27 février 1835','Mézilhac (Ardèche)','magdv pierrev michel',[0,0,1122,833],
