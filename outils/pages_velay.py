@@ -432,3 +432,69 @@ R('recensement-1841-orange-rue-du-fond-du-sac-jeanne-velay',"Le recensement de 1
  "La sœur d’Esprit vit alors seule rue du Fond-du-Sac.",[130,200,950,1070],
  [('lieu','La rue',"Suite de la rue du Fond-du-Sac","",[[300,212,720,248]]),
   ('epoux','Jeanne',"498. Velay Jeanne, couturière, fille","",[[150,968,880,1000]])])
+R('recensement-1841-orange-rue-de-l-eveche-rose-velay',"Le recensement de 1841 : Rose, rue de l’Évêché",
+ "Cinq ans après, Rose Velay est toujours couturière. Elle n’est plus notée avec sa fille.",[40,180,700,1080],
+ [('lieu','La rue',"Suite de la rue de l’Évêché","",[[290,190,580,222]]),
+  ('epoux','Rose',"275. Velay Rose, couturière, fille","",[[60,1016,650,1050]])])
+R('recensement-1846-orange-rue-des-carmes-pierre-velay',"Le recensement de 1846 : Pierre, rue des Carmes",
+ "Pierre et Rose sont revenus rue des Carmes, avec deux enfants.",[100,240,850,540],
+ [('lieu','La rue',"Rue des Carmes","",[[115,262,205,298]]),
+  ('epoux','Pierre',"2705. Velay Pierre, tisserand, 30 ans","",[[207,393,815,423]]),
+  ('epoux','Rose',"2706. Echevin Rose, sa femme, 28 ans","",[[207,424,815,454]]),
+  ('parent','Les enfants',"2707. Velay Julien, 4 ans ; 2708. Velay Jeanne, 2 ans","",[[207,455,815,510]])])
+R('recensement-1851-orange-rue-du-pont-neuf-esprit-velay-page1',"Le recensement de 1851 : Esprit, rue du Pont-Neuf",
+ "Esprit est redevenu tisserand. Sa famille commence au bas de cette page et continue sur la suivante.",[40,380,520,720],
+ [('epoux','Esprit',"2490. Velay Antoine, tisserand, homme marié, 49 ans","Le recenseur l’appelle par son second prénom.",[[168,656,490,684]])])
+R('recensement-1851-orange-rue-du-pont-neuf-esprit-velay-page2',"Le recensement de 1851 : Élisabeth et Roch",
+ "La suite du ménage d’Esprit : sa femme et leur fils.",[40,20,520,230],
+ [('epoux','Élisabeth',"2491. Saumade Élisabeth, couturière, 47 ans","",[[172,87,500,111]]),
+  ('parent','Le fils',"2492. Velay Roche, serrurier, 23 ans","Antoine Roch, l’ancêtre de Camille.",[[172,111,500,134]])])
+R('recensement-1851-orange-pierre-vellein-rose-echevin',"Le recensement de 1851 : la famille de Pierre",
+ "Pierre, Rose et deux enfants, toujours au Pont-Neuf, rue des Carmes. Le recenseur écrit « Vellein ».",[60,360,520,520],
+ [('epoux','Pierre',"Vellein Pierre, tisserand, 35 ans","",[[168,411,495,431]]),
+  ('epoux','Rose',"Echevin Rose","",[[168,431,495,451]]),
+  ('parent','Les enfants',"Vellein Julien, 9 ans ; Vellein Jeanne, 7 ans","",[[168,451,495,490]])])
+R('recensement-vedene-1861-buisson',"Vedène, 1861 : les Buisson",
+ "La famille de Rosalie, la seconde femme d’Antoine Roch, habite Vedène trois ans avant le mariage. Le père est mécanicien chez M. Verdet.",[90,990,730,1190],
+ [('parent','Le père',"82. Buisson Claude, mécanicien chez M. Verdet, 42 ans","",[[145,1020,690,1057]]),
+  ('parent','La mère',"83. Saumade Suzanne, femme Buisson, 50 ans","Même nom qu’Élisabeth Saumade, la mère d’Antoine Roch : un lien n’est pas prouvé.",[[145,1058,690,1096]]),
+  ('epoux','La fille',"84. Buisson Rosine, leur fille, 17 ans","Sans doute Rosalie, mariée en 1864.",[[145,1097,690,1129]]),
+  ('parent','Le fils',"85. Buisson Gabriel, leur fils, 12 ans","",[[145,1131,690,1167]])])
+
+# ---------- les recensements des Alpes : Pourchy à Agnielles, Uzès à La Faurie
+R('recensement-1841-agnielles',"Agnielles, 1841 : les Pourchy",
+ "Le ménage de Pierre Michel Pourchy et de Marie Pinet. Auguste n’y est pas encore : il naît en décembre.",[50,60,480,400],
+ [('parent','Le père',"95. Pourchin Pierre Michel, cultivateur","",[[102,241,390,257]]),
+  ('parent','La mère',"96. Pinet, sa femme, Marie","",[[102,259,390,275]]),
+  ('epoux','Les enfants',"97 à 99. Pourchin fils Pierre, Joseph, Marie","",[[102,277,390,328]])])
+R('recensement-1846-agnielles',"Agnielles, 1846 : Auguste a cinq ans",
+ "Première fois qu’Auguste, le père de Joséphine, apparaît dans un recensement.",[50,60,480,420],
+ [('parent','Les parents',"122. Pourchi Pierre, cultivateur, 41 ans ; 123. Marie, sa femme, 37 ans","",[[180,163,415,197]]),
+  ('parent','Les aînés',"124 à 126. Marie, 12 ans ; Joseph, 11 ans ; Pierre, 7 ans","",[[180,198,415,250]]),
+  ('epoux','Auguste',"127. Pourchi Auguste, fils, 5 ans","",[[180,252,415,270]])])
+R('recensement-1856-la-faurie',"La Faurie, 1856 : les Uzès",
+ "Au hameau de Notre-Dame, le ménage d’Étienne Uzès et de Louise Grimaud.",[200,960,860,1140],
+ [('parent','Le père',"24. Uzès Étienne, cultivateur, chef de ménage, 40 ans","Les âges du recensement sont approximatifs : il en a 36.",[[300,1003,800,1033]]),
+  ('parent','La mère',"25. Grimaud Louise, sa femme, 49 ans","",[[300,1035,800,1065]]),
+  ('epoux','La fille',"26. Uzès Zéline (lecture incertaine), leur fille, 10 ans","Très probablement Angélique, la future femme d’Auguste Pourchy.",[[300,1066,800,1096]]),
+  ('parent','Le fils',"27. Uzès Joseph, leur fils, 1 an","Jean Étienne Joseph, né en 1854. Il meurt à l’automne.",[[300,1097,800,1128]])])
+R('recensement-1861-la-faurie',"La Faurie, 1861 : Angélique a treize ans",
+ "Cinq ans plus tard, il ne reste qu’Angélique à la maison.",[150,640,850,840],
+ [('parent','Les parents',"16. Uzès Étienne, cultivateur, 41 ans ; 17. Grimaud, sa femme, Louise, 50 ans","",[[350,720,820,780]]),
+  ('epoux','Angélique',"18. Uzès Angéline, leur fille, 13 ans","Le prénom est bien celui de la future mère de Joséphine.",[[350,781,820,812]])])
+R('recensement-1861-agnielles',"Agnielles, 1861 : Pierre et sa mère",
+ "Le grand frère d’Auguste tient la maison, avec sa femme et leur mère veuve.",[490,20,940,260],
+ [('parent','Le frère',"1. Pourchi Pierre, cultivateur, chef de ménage, 25 ans","",[[590,109,852,125]]),
+  ('parent','Sa femme',"2. Piot Rosalie, sa femme, 25 ans","",[[590,126,852,140]]),
+  ('epoux','Leur mère',"3. Pinet Marie, leur mère, 56 ans, veuve","La mère d’Auguste.",[[590,141,852,157]])])
+R('recensement-1866-agnielles',"Agnielles, 1866 : le début du ménage de Pierre",
+ "Le ménage de Pierre Pourchy commence à la dernière ligne de la page et continue sur la suivante.",[500,520,940,660],
+ [('parent','Le frère',"30. Pourci Pierre, cultivateur, chef de ménage, 28 ans","Auguste n’y est plus.",[[590,631,856,649]])])
+R('recensement-1866-agnielles-suite',"Agnielles, 1866 : la suite",
+ "Les deux premières lignes de la page terminent le ménage de Pierre.",[50,40,480,240],
+ [('parent','La fille',"1. Pourci Marie, fille du précédent, 4 ans","",[[200,129,442,146]]),
+  ('epoux','La grand-mère',"2. Pinet Marie, mère du chef de ménage, veuve","La mère d’Auguste vit toujours à Agnielles.",[[200,147,442,165]])])
+R('recensement-1872-agnielles',"Agnielles, 1872 : Pierre et Eugénie",
+ "Le second ménage de Pierre Pourchy, avec quatre enfants. Auguste, lui, est parti.",[40,260,480,430],
+ [('parent','Les parents',"69. Pourchy Pierre, cultivateur, 33 ans ; 70. Dumas Eugénie, sa femme, 34 ans","",[[96,292,422,332]]),
+  ('epoux','Les enfants',"71 à 74. Marie, 11 ans ; Émélie, 6 ans ; Auguste, 3 ans ; Agnès, 1 an","Auguste est le neveu : Pierre Auguste, né en 1869.",[[96,333,422,412]])])
