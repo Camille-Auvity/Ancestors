@@ -2698,6 +2698,7 @@ d('lepreux-mariage-1698',SI+'lepreux-mariage-richard-1698-1.jpg',"Germigny, 1698
  'Germigny, 5 Mi 3331, vue 134','https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139992/870:991974:18219:139992/900/1440',
  apports=[['Lu',"Les noms des mariés et de leurs parents."],['Pas établi',"Un lien avec Antoine Lepreux."]])
 import pages_volle  # papiers Volle annotés (fichier à part)
+import pages_desjardins  # les enfants de Théophile (fichier à part)
 
 # ---------- Les Bourniche, de Pavant à La Chapelle-sur-Chézy (28/12/2026)
 BOU=SI+'naissance-francois-constant-bourniche-1793-1.jpg'

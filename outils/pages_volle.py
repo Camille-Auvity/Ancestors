@@ -107,3 +107,142 @@ page('naissance-elisa-beydon-1847','naissance-elisa-beydon-1847',SI+'naissance-e
   ('temoins','temoin','Les témoins',"Nicolas Florenge, garde forestier, et Jean Pierre Bonnaud, instituteur","",Z(_k,[(460,1195,950,1180),(440,1250,1420,1220),(440,1295,1300,1270),(440,1335,950,1320),(440,1385,1200,1350),(440,1420,1060,1390)]))],
  ["{date|L’an mil huit cent quarante sept, le dix du mois de mars, à deux heures du soir}, par devant nous {maire|Jean Pierre Laffont premier conseiller en l’absence de l’adjoint, le maire empêché}, est comparu le {pere|Sieur Jean Pierre Beydon maire, âgé de quarante deux ans, cultivateur, demeurant au mas de Saint-Brint}, lequel nous a présenté un enfant {ne|du sexe féminin, née le jour précédent à quatre heures du matin} au mas de Saint-Brint, de lui déclarant et de {mere|Marie Hortense Valette, ménagère, âgée de quarante ans}, auquel enfant il a déclaré donner les prénoms de {prenom|Marie Henriette Elizat}. En présence de {temoins|Nicolas Florenge, garde forestier, et de Jean Pierre Bonnaud, instituteur}. Le déclarant et les témoins ont signé."],
  apports=[['Lu','La naissance est du 9 mars, déclarée le 10.'],['Lu','Jean Pierre Beydon est maire et cultivateur à Saint-Brint.']],date='10 mars 1847')
+# ---------- décès
+def acte(fe,titre,resume,cadre,k,liste,texte,n=1,doc=None,apports=None,aide='',mots=None,fichier=None,date=''):
+    """liste = [(clé, genre, libellé, lu, note, [zones sur l'agrandissement])]."""
+    page(doc or fe,fe,fichier or SI+f'{fe}-{n}.jpg',titre,cadre,resume,[(c,g,l,q,no,Z(k,z)) for c,g,l,q,no,z in liste],texte,apports=apports or [],aide=aide,mots=mots or [],date=date)
+
+acte('deces-jean-pierre-aime-1864','La mort de Jean Pierre Aimé, à Combe de Mars',"Jean Pierre Aimé meurt chez lui à 52 ans. Son beau-frère et un voisin vont à la mairie.",[60,150,980,1210],K(0,150,1.5),
+ [('date','lieu','La déclaration',"le cinq du mois de juillet, à six heures du matin","",[(470,270,1440,255),(435,315,1420,305)]),
+  ('temoins','temoin','Les témoins',"François Saurel, beau-frère, et Louis Descours, non parent","Ils ont tous deux 55 ans.",[(440,530,900,525),(440,625,1200,615),(440,668,900,660),(445,755,1200,745)]),
+  ('mort','epoux','Le défunt',"Jean Pierre Aimé, âgé de cinquante deux ans, cultivateur à Combe de Mars","",[(930,800,1420,795),(850,838,1430,835),(450,892,1430,885)]),
+  ('femme','temoin','Sa femme',"époux de Jeanne Chambonnet","L’acte de naissance d’Henri, en 1855, écrit « Chambon ».",[(450,940,1100,925)]),
+  ('parents','parent','Ses parents',"fils de feu Jean Pierre Aimé et de feue Jeanne Berthiaud","Leur mariage de 1807 est aussi sur le site.",[(450,980,1150,965),(450,1070,1150,1052)]),
+  ('heure','lieu','La mort',"le jour d’hier quatre juillet, à dix heures du matin, dans sa maison","",[(450,1148,1440,1140),(450,1198,1440,1188),(430,1245,1440,1232)])],
+ ["L’an mil huit cent soixante quatre, {date|le cinq du mois de juillet, à six heures du matin}, à la mairie de Saint-Genest-Lachamp, sont comparus {temoins|François Saurel, cinquante cinq ans, beau-frère du défunt, et Louis Descours, cinquante cinq ans, non parent}, qui ont déclaré que {mort|Jean Pierre Aimé, âgé de cinquante deux ans, cultivateur demeurant à Combe de Mars}, {femme|époux de Jeanne Chambonnet}, {parents|fils de feu Jean Pierre Aimé et de feue Jeanne Berthiaud}, est décédé {heure|le jour d’hier quatre juillet, à dix heures du matin, dans sa maison au mas de Combe de Mars}. Les témoins ont dit ne savoir signer."],
+ apports=[['Lu','La date et le lieu de la mort, les parents et la femme.']],date='5 juillet 1864')
+acte('deces-jean-pierre-beydon-1887','La mort de Jean Pierre Beydon, l’ancien maire',"L’ancien maire de Mézilhac meurt à Pata en 1887. Ses deux fils déclarent le décès.",[800,80,1600,1000],K(800,80,1.875),
+ [('date','lieu','La déclaration',"le quatre octobre, à cinq heures du soir","",[(300,300,1160,295),(270,335,1210,335)]),
+  ('temoins','temoin','Les déclarants',"Gustave Beydon, cinquante ans, et un second fils, quarante ans","Le prénom du second se lit mal.",[(270,575,870,570),(270,615,1330,620),(270,700,710,695),(270,740,1330,740)]),
+  ('mort','parent','Le défunt',"Jean Pierre Beydon, âgé de quatre vingt quatre ans, cultivateur","Né en janvier 1805, il avait en réalité 82 ans.",[(270,820,1340,822),(810,862,1340,865),(270,898,1340,898),(270,938,690,935)]),
+  ('femme','temoin','Sa femme',"veuf de feu Hortense Valette","",[(270,975,1050,972)]),
+  ('parents','parent','Ses parents',"fils de feu Jean Pierre Beydon et de défunte Suzanne Beydon","Son père et sa mère portaient le même nom.",[(270,1015,1120,1012),(270,1110,1130,1100)]),
+  ('heure','lieu','La mort',"le quatre octobre à une heure du soir, dans sa maison à Pata","",[(270,1185,1190,1185),(270,1225,1330,1225),(300,1265,1100,1265),(270,1310,800,1310)])],
+ ["L’an mil huit cent quatre vingt sept, {date|le quatre octobre, à cinq heures du soir}, sont comparus {temoins|Gustave Beydon, âgé de cinquante ans, et […] Beydon, âgé de quarante ans, cultivateurs à Pata, fils du défunt}, lesquels ont déclaré que {mort|Jean Pierre Beydon, âgé de quatre vingt quatre ans, cultivateur, né à Mézilhac}, {femme|veuf de feu Hortense Valette}, {parents|fils de feu Jean Pierre Beydon et de défunte Suzanne Beydon}, est décédé {heure|le quatre octobre à une heure du soir, dans sa maison d’habitation située à Pata, commune de Mézilhac}."],
+ apports=[['Lu','La date, le lieu et les parents.'],['Lu','Un fils prénommé Gustave.']],date='4 octobre 1887')
+acte('deces-henri-aime-1916','La mort d’Henri Aimé, en 1916',"Henri Aimé meurt à Combe de Mars à 60 ans. Le garde champêtre et un voisin déclarent le décès.",[100,130,1000,900],K(0,100,1.5),
+ [('date','lieu','La mort',"le quinze avril mil neuf cent seize à huit heures du soir","",[(590,225,1490,210),(420,280,720,270)]),
+  ('mort','epoux','Le défunt',"Aymé Henri, né à Saint-Genest-Lachamp le treize juin mil huit cent cinquante cinq","La date concorde avec son acte de naissance.",[(720,285,1140,275),(420,325,1490,320),(420,370,1420,365)]),
+  ('parents','parent','Ses parents',"fils de feu Jean Pierre Aymé et de Jeanne Chambonnet","",[(420,420,1470,420),(420,462,700,460)]),
+  ('lieu','lieu','La maison',"décédé en son domicile de Combe de Mars","La même maison que son père en 1864.",[(700,462,1490,460),(420,510,1000,505)]),
+  ('temoins','temoin','Les déclarants',"Avenas Henri, garde champêtre, et Cholvy Louis, voisin","Le garde champêtre est l’agent de police de la commune.",[(590,645,1480,645),(420,690,1150,695),(610,750,1430,745),(510,800,1330,800)])],
+ ["Le {date|quinze avril mil neuf cent seize à huit heures du soir}, {mort|Aymé Henri, né à Saint-Genest-Lachamp le treize juin mil huit cent cinquante cinq}, {parents|fils de feu Jean Pierre Aymé et de Jeanne Chambonnet}, est {lieu|décédé en son domicile de Combe de Mars}. Dressé le seize avril à cinq heures du soir, sur la déclaration de {temoins|Avenas Henri, garde champêtre, âgé de quarante huit ans, et de Cholvy Louis, âgé de vingt quatre ans, voisin du défunt}."],
+ apports=[['Lu','La date et le lieu de sa mort.']],date='15 avril 1916')
+# ---------- naissance de Jean Pierre Beydon, calendrier républicain
+acte('naissance-jean-pierre-beydon-1805','Jean Pierre Beydon, né un 12 nivôse',"Le futur maire de Mézilhac naît au mas de Saint-Brint, sous le calendrier républicain.",[50,90,800,950],K(0,80,1.852),
+ [('date','lieu','La date',"Du douze jour du mois de nivôse l’an treize","C’est le 2 janvier 1805.",[(310,420,1010,430),(310,478,900,478)]),
+  ('enfant','parent','L’enfant',"Jean Pierre Beydon, né le même jour à dix heures du matin","",[(340,540,1070,525),(300,595,1100,590),(300,780,1000,780)]),
+  ('parents','parent','Ses parents',"fils de Jean Pierre Beydon et de Sousanne Beydon","Les deux parents portent le même nom.",[(300,640,1330,635)]),
+  ('lieu','lieu','La maison',"mariés au mas de Saint Brint","Il y vivra encore en 1847.",[(300,685,1350,690)]),
+  ('temoins','temoin','Les témoins',"Jacques Bouges, cinquante ans, et Chambonnet, quarante six ans","",[(300,845,1000,830),(300,890,1150,885),(300,940,720,940),(300,1010,1140,990),(290,1050,1360,1045),(290,1110,720,1105)])],
+ ["{date|Du douze jour du mois de nivôse l’an treize de la République française}. Acte de naissance de {enfant|Jean Pierre Beydon, né le même jour à dix heures du matin}, {parents|fils de Jean Pierre Beydon et de Sousanne Beydon}, {lieu|mariés au mas de Saint Brint, commune de Mézilhac}. {temoins|Premier témoin, le citoyen Jacques Bouges, âgé de cinquante ans ; second témoin, le citoyen […] Chambonnet, âgé de quarante six ans}, cultivateurs, qui ont déclaré ne savoir signer."],
+ mots=[['Nivôse',"Le quatrième mois du calendrier républicain, de fin décembre à fin janvier."],['C.en',"Citoyen."]],apports=[['Lu','La date, la maison et les parents.']],date='2 janvier 1805')
+# ---------- mariages
+acte('mariage-jean-antoine-michel-souche-1803','Jean Antoine Michel se marie',"Le frère très probable de Jeanne Michel épouse Madeleine Souche, sa voisine du mas de Grange. Sa mère est Jeanne Volle.",[40,0,540,786],K(40,0,2),
+ [('date','lieu','La date',"Du premier jour du mois de ventôse l’an onze","C’est le 20 février 1803.",[(105,438,830,445),(105,475,560,475)]),
+  ('mari','epoux','Le marié',"Jean Antoine Michel, âgé de vingt neuf ans, cultivateur au mas de Grange","Il dit être né le 4 août 1773, ce que confirme son baptême.",[(135,535,860,535),(110,580,870,578),(110,618,900,620),(110,655,1000,665),(110,690,930,700)]),
+  ('parents','parent','Ses parents',"fils à feu Jean Jacques Michel et de Jeanne Volle","Les parents de Jeanne Michel, la femme de Pierre Volle.",[(515,728,920,735),(545,798,840,800)]),
+  ('mariee','temoin','La mariée',"Madeleine Souche, âgée de vingt un ans, née au mas de Grange","",[(130,855,940,858),(105,895,900,900),(100,935,990,930),(100,968,920,975)]),
+  ('beaux','temoin','Ses parents à elle',"fille légitime de feu Jean Antoine Souche et de Marie […]","",[(100,1000,920,1000),(500,1075,850,1075)])],
+ ["{date|Du premier jour du mois de ventôse l’an onze de la République française}. Acte de mariage de {mari|Jean Antoine Michel, âgé de vingt neuf ans, né au lieu de Mézilhac, le quatrième jour du mois d’août mil sept cent soixante treize, cultivateur au mas de Grange}, {parents|fils à feu Jean Jacques Michel et de Jeanne Volle}. Et de {mariee|Madeleine Souche, âgée de vingt un ans, née au mas de Grange}, {beaux|fille légitime de feu Jean Antoine Souche et de Marie […]}."],
+ mots=[['Ventôse',"Sixième mois du calendrier républicain, fin février à fin mars."]],apports=[['Lu','Les parents du marié.'],['Très probable','Que ce soit le frère de Jeanne Michel.']],date='20 février 1803',aide='La première page de l’acte. La seconde porte les témoins.')
+acte('mariage-chambonnet-collange-1805','Le mariage de Jean Pierre Chambonnet et Suzanne Collange',"Un mariage à Saint-Genest-Lachamp en janvier 1805, précédé d’un contrat chez un notaire du Cheylard.",[40,80,1000,1360],K(0,80,1.5),
+ [('date','lieu','La date',"Du dix neuf jour du mois de nivôse l’an treize","C’est le 9 janvier 1805.",[(260,390,1370,410),(260,462,870,462)]),
+  ('mari','temoin','Le marié',"Jean Pierre Chambonnet, majeur, âgé de vingt huit ans, cultivateur à Molines, commune d’Accons","",[(290,535,1410,532),(255,585,640,585),(245,752,1460,760)]),
+  ('pm','temoin','Ses parents',"fils légitime de feu Jacques et de Anne Deylay","",[(245,860,620,862),(810,815,1220,815),(840,925,1180,925)]),
+  ('femme','temoin','La mariée',"Suzanne Collange, âgée de vingt six ans, née à Saint-Genest-Lachamp","",[(275,995,1360,990),(240,1045,1340,1048),(240,1150,1280,1150)]),
+  ('pf','temoin','Ses parents à elle',"fille légitime de Pierre Collange, cultivateur, et de Louise Molle","",[(240,1215,1460,1222),(240,1265,1000,1265),(240,1320,1210,1325)]),
+  ('contrat','lieu','Le contrat de mariage',"promesses de mariage des dites parties passées devant le notaire du Cheylard le vingt trois frimaire dernier","Un contrat du 14 décembre 1804, chez un notaire dont le nom se lit mal.",[(240,1620,1490,1620),(240,1680,1350,1690)])],
+ ["{date|Du dix neuf jour du mois de nivôse l’an treize de la République française}. Acte de mariage de {mari|Jean Pierre Chambonnet, majeur, âgé de vingt huit ans, cultivateur demeurant au lieu de Molines, commune d’Accons}, {pm|fils légitime de feu Jacques et de Anne Deylay}. Et de {femme|Suzanne Collange, âgée de vingt six ans, née à Saint-Genest-Lachamp}, {pf|fille légitime de Pierre Collange, cultivateur, et de Louise Molle}. (…) Vu {contrat|les promesses de mariage des dites parties passées devant un notaire du Cheylard le vingt trois frimaire dernier}."],
+ mots=[['Promesses de mariage',"Le contrat signé chez le notaire avant la cérémonie."],['Frimaire',"Troisième mois du calendrier républicain."]],apports=[['Lu','Les parents des deux mariés et l’existence d’un contrat.'],['À faire','Demander le contrat aux Archives de l’Ardèche (minutes du notaire du Cheylard).']],date='9 janvier 1805')
+acte('mariage-aime-berthiaud-1807','Le mariage de Jean Pierre Aimé et Jeanne Berthiaud',"Le père de Jean Pierre Aimé, mort en 1864, se marie à Gluiras en août 1807.",[40,100,1000,1310],K(0,100,1.5),
+ [('date','lieu','La date',"L’an mil huit cent sept et le quatrième jour du mois d’août","",[(215,320,1370,315),(215,380,640,378)]),
+  ('mari','temoin','Le marié',"Jean Pierre Aimé, âgé de vingt deux ans, cultivateur, natif de Saint-Genest-Lachamp, domicilié au lieu du Champ","",[(215,530,960,528),(215,585,1470,578),(215,635,1470,628)]),
+  ('pm','temoin','Ses parents',"fils majeur de Joachim Aimé, décédé, et de Magdeleine Avons, vivante","Sa mère consent au mariage.",[(215,690,1140,685),(215,740,1400,730),(215,790,1280,785),(215,840,1450,830),(215,895,1420,890)]),
+  ('femme','temoin','La mariée',"Jeanne Berthiaud, âgée de vingt six ans, native de Gluiras, domiciliée à La Croix","",[(250,1228,1290,1215),(215,1292,1430,1275),(215,1345,1390,1340)]),
+  ('pf','temoin','Ses parents à elle',"fille majeure de feu Jean Pierre Berthiaud et de Marguerite Hillaire, vivante","",[(215,1395,1250,1390),(215,1445,880,1445),(215,1500,800,1500),(215,1548,1470,1535),(215,1600,1430,1595)])],
+ ["{date|L’an mil huit cent sept et le quatrième jour du mois d’août}, par devant nous Jacques Marze, maire de Gluiras, sont comparus {mari|Jean Pierre Aimé, âgé de vingt deux ans, cultivateur, natif de la commune de Saint-Genest-Lachamp, domicilié au lieu du Champ, commune de Saint-Pierreville}, {pm|fils majeur de Joachim Aimé, décédé, et de Magdeleine Avons, vivante}. Et {femme|Jeanne Berthiaud, âgée de vingt six ans, native de la commune de Gluiras, domiciliée à La Croix}, {pf|fille majeure de feu Jean Pierre Berthiaud, cultivateur, et de vivante Marguerite Hillaire}."],
+ apports=[['Lu','Les parents des deux mariés.']],date='4 août 1807')
+acte('mariage-sanial-armandon-1810','Le mariage de Jean Sanial et Rose Armandon',"Les parents de Victoire Sanial se marient à Mézilhac en octobre 1810. Lui est tisserand à Sardige.",[840,90,1565,880],K(0,80,0.9375),
+ [('date','lieu','La date',"L’an mil huit cent dix et le quatre jour du mois d’octobre","",[(795,130,1360,130),(795,165,900,165)]),
+  ('mari','temoin','Le marié',"Jean Sanial, âgé de trente un ans, tisserand, natif de Sardige","",[(795,240,1080,237),(795,270,1440,266),(1060,294,1390,291)]),
+  ('pm','temoin','Ses parents',"fils de Jean Pierre Sanial, tisserand, et de Marie Sara","Le nom de la mère se lit mal.",[(795,322,1090,320),(795,346,985,345),(795,370,1020,368),(795,397,1450,400)]),
+  ('femme','temoin','La mariée',"Rose Armandon, âgée de trente cinq ans, native de Mézilhac","",[(810,575,1180,575),(795,600,1180,600),(795,626,1120,625)]),
+  ('pf','temoin','Ses parents à elle',"fille de Jean Pierre Armandon, cultivateur, et de feue Marie Cial","",[(795,655,1220,655),(795,682,1290,680),(795,712,1240,712)])],
+ ["{date|L’an mil huit cent dix et le quatre jour du mois d’octobre}, par devant nous Jacques Aulagnier, maire de Mézilhac, sont comparus {mari|Jean Sanial, âgé de trente un ans, tisserand, natif de Sardige, domicilié au lieu de Sardige}, {pm|fils de Jean Pierre Sanial, tisserand, et de Marie Sara}. Et {femme|Rose Armandon, âgée de trente cinq ans, native de Mézilhac, domiciliée au lieu de Sardige}, {pf|fille de Jean Pierre Armandon, cultivateur, et de feue Marie Cial}."],
+ apports=[['Lu','Les parents des deux mariés.'],['Incertain','Les noms « Sara » et « Cial », d’une encre très pâle.']],date='4 octobre 1810',aide='La page de droite. L’encre est très pâle.')
+acte('mariage-monteil-souteyrand-1823','Le mariage de Jacques Monteil et Marianne Souteyrand',"Un mariage à Marcols en février 1823, entre deux familles de propriétaires.",[1020,100,1900,1180],K(1000,80,1.667),
+ [('date','lieu','La date',"L’an mille huit cent vingt trois, et le dixième jour du mois de février","",[(50,385,1150,372),(50,440,300,435)]),
+  ('mari','temoin','Le marié',"Jacques Monteil, âgé de vingt quatre ans, cultivateur, natif de Marcols","",[(50,590,760,575),(50,640,1490,625),(50,688,1190,678)]),
+  ('pm','temoin','Ses parents',"fils légitime de Pierre Monteil, propriétaire, et de Anne Lestrait","Ils consentent au mariage.",[(50,738,1130,728),(50,788,1310,778),(50,838,800,835),(50,888,1490,885)]),
+  ('femme','temoin','La mariée',"Marianne Souteyrand, âgée de vingt quatre ans, native de Marcols","",[(75,1270,720,1262),(50,1328,1420,1315),(50,1378,640,1370)]),
+  ('pf','temoin','Ses parents à elle',"fille légitime de Joseph Souteyrand, propriétaire, et de Suzanne Chasson","",[(50,1440,560,1430),(50,1488,1370,1478),(50,1540,500,1535),(50,1590,800,1580)])],
+ ["{date|L’an mille huit cent vingt trois, et le dixième jour du mois de février}, par devant nous Adolphe de Lavalette, maire de Marcols, sont comparus {mari|Jacques Monteil, âgé de vingt quatre ans, cultivateur, natif de la commune de Marcols}, {pm|fils légitime de Pierre Monteil, propriétaire, et de Anne Lestrait}. Et {femme|Marianne Souteyrand, âgée de vingt quatre ans, native de la même commune}, {pf|fille légitime de Joseph Souteyrand, propriétaire, et de Suzanne Chasson}."],
+ apports=[['Lu','Les parents des deux mariés.']],date='10 février 1823',aide='La première page de l’acte.')
+acte('mariage-monteil-chaussabel-1856','Le mariage de Jacques Monteil et Henriette Chaussabel',"Le fils des mariés de 1823 épouse Henriette Chaussabel à Mézilhac.",[1000,120,1900,1300],K(850,80,1.4286),
+ [('date','lieu','La date',"L’an mil huit cent cinquante six, le cinq du mois d’octobre","",[(450,430,1330,422),(415,470,1390,470)]),
+  ('mari','temoin','Le marié',"Jacques Monteil, âgé de vingt sept ans, cultivateur, natif de Marcols, domicilié à Mézilhac","",[(415,682,1440,676),(415,724,1400,720),(415,766,1420,765)]),
+  ('pm','temoin','Ses parents',"fils majeur de Jacques Monteil et de Marianne Souteyrand","Présents au mariage.",[(415,808,1440,806),(415,852,1410,850),(415,896,1440,892),(415,938,1390,938),(415,982,1460,980),(400,1024,1090,1024)]),
+  ('femme','temoin','La mariée',"Henriette Chaussabel, âgée de vingt huit ans, native de Mézilhac","Elle se fera appeler Victoire.",[(420,1310,1360,1310),(415,1360,1450,1360),(415,1404,1470,1404)]),
+  ('pf','temoin','Ses parents à elle',"fille majeure de feu Pierre Chaussabel et de Françoise Fratier","La mère consent au mariage.",[(415,1448,1470,1448),(415,1492,1420,1490),(415,1535,1470,1535),(415,1578,1420,1578),(415,1622,1490,1620),(415,1665,800,1665)])],
+ ["{date|L’an mil huit cent cinquante six, le cinq du mois d’octobre}, à trois heures du soir, par devant nous Jean Pierre Mathon, maire de Mézilhac, sont comparus {mari|Jacques Monteil, âgé de vingt sept ans, cultivateur, natif de Marcols, domicilié à Mézilhac}, {pm|fils majeur de Jacques Monteil, cultivateur, et de Marianne Souteyrand, ménagère}. {femme|Et Henriette Chaussabel, âgée de vingt huit ans, ménagère, native de Mézilhac}, {pf|fille majeure de feu Pierre Chaussabel et de Françoise Fratier, ménagère}."],
+ apports=[['Lu','Les parents des deux mariés.']],date='5 octobre 1856',aide='La première page de l’acte.')
+# ---------- baptêmes des années 1770 : lignes données par leurs deux bouts, sur un agrandissement
+def lignes_(x0,y0,s,*bouts,h=16):
+    """renvoie seg(n,a,b) : la part a..b (de 0 à 1) de la ligne n."""
+    L=[(x0+p[0]/s,y0+p[1]/s,x0+p[2]/s,y0+p[3]/s) for p in bouts]
+    def seg(n,a=0,b=1):
+        X0,Y0,X1,Y1=L[n-1];f=lambda t:(X0+(X1-X0)*t,Y0+(Y1-Y0)*t)
+        (u,v),(w,z)=f(a),f(b);return (int(u),int(v),int(w),int(z),h)
+    return seg
+def bapt(fe,titre,resume,cadre,liste,texte,date,apports,mots=[]):
+    page(fe,fe,SI+f'{fe}-1.jpg',titre,cadre,resume,liste,texte,date=date,apports=apports,mots=mots)
+S=lignes_(0,0,1,(383,338,1505,366),(392,380,1474,406),(392,416,1495,455),(396,460,1471,492),(396,507,1413,532),h=17)
+bapt('naissance-jean-antoine-michel-1773','Jean Antoine Michel, fils de Jeanne Volle',"Un garçon de Jacques Michel et Jeanne Volle, très probablement le frère de Jeanne Michel, femme de Pierre Volle.",[150,300,1580,590],
+ [('date','lieu','La date',"le quatrième aoust est né et baptisé le cinq","Né le 4 août 1773, baptisé le 5.",[S(1),S(2,0,.13)]),
+  ('enfant','parent','L’enfant',"Jean Antoine Michel","",[S(2,.14,.37)]),
+  ('parents','parent','Ses parents',"fils légitime de Jacques et de Jeanne Volle","Jeanne Volle est la fille de Vincent Volle.",[S(2,.38,1)]),
+  ('lieu','lieu','La maison',"habitants au lieu des Ribes","",[S(3,0,.36)]),
+  ('parrain','temoin','Le parrain',"son parrain a été Pierre Michel son oncle","",[S(3,.52,1),S(4,0,.17)]),
+  ('marraine','temoin','La marraine',"Jeanne Vialle sa grand mère","Une grand-mère de plus : femme de Vincent Volle ou mère de Jacques Michel, l’acte ne le dit pas.",[S(4,.37,.79)])],
+ ["{date|L’an mil sept cens soixante treize et le quatrième aoust est né et baptisé le cinq} {enfant|Jean Antoine Michel}, {parents|fils légitime de Jacques et de Jeanne Volle}, {lieu|habitants au lieu des Ribes}, parroisse de Mesillac. {parrain|Son parrain a été Pierre Michel son oncle} et {marraine|sa marraine Jeanne Vialle sa grand mère}. Présents Claude Lafont et Mathieu Chiroussel, illitérés."],
+ '4 août 1773',[['Lu','La date, les parents, le parrain et la marraine.'],['Pas établi','De quel côté Jeanne Vialle est la grand-mère.']])
+S=lignes_(150,240,1.111,(260,130,1420,100),(260,208,1490,130),(240,262,1340,188),(260,322,1490,235),(240,378,1490,285),(240,428,1420,340),h=17)
+bapt('naissance-jacques-antoine-volle-1774','Jacques Antoine, né à Combechave',"Un fils de Jacques et de Suzanne, porté au baptême par son frère et sa sœur.",[150,300,1520,640],
+ [('date','lieu','La date',"le quatorzième janvier","",[S(1)]),
+  ('enfant','parent','L’enfant',"Jacques Antoine Volle","",[S(2,.21,.51)]),
+  ('parents','parent','Ses parents',"fils légitime de Jacques et de Susanne Chambonnet","Les parents de Pierre.",[S(2,.52,1),S(3,0,.37)]),
+  ('lieu','lieu','La maison',"habitants à la grange de Combechave","",[S(3,.38,1)]),
+  ('parrain','temoin','Le parrain',"Jacques Volle son frère","Le frère né en 1754.",[S(4,.36,1)]),
+  ('marraine','temoin','La marraine',"Marianne Volle sa sœur","La sœur née en 1758.",[S(5,0,.6)])],
+ ["L’an mil sept cens soixante quatorze et {date|le quatorzième janvier} est né et baptisé {enfant|Jacques Antoine Volle}, {parents|fils légitime de Jacques et de Susanne Chambonnet}, {lieu|habitants à la grange de Combechave}, parroisse de Mezillac. Son parrain a été {parrain|Jacques Volle son frère} et sa marraine {marraine|Marianne Volle sa sœur}. Présents Claude Chasson et Jean Jacques Volle, illitérés."],
+ '14 janvier 1774',[['Lu','La date, la maison et les parents.'],['Lu','Un frère de plus, Jean Jacques Volle.']])
+S=lignes_(80,620,1.056,(270,180,1440,122),(265,235,1420,168),(260,282,1420,222),(265,332,1490,286),(265,378,1450,332),(265,428,1460,386),h=18)
+bapt('naissance-jean-et-marie-volle-1775','Des jumeaux à Combechave',"Jean et Marie naissent le même jour de juin 1775. Leurs aînés sont leurs parrains et marraines.",[150,700,1520,1080],
+ [('date','lieu','La date',"le dix septième juin sont nés et baptisés le dix huit","",[S(1,.33,1),S(2,0,.2)]),
+  ('jumeaux','parent','Les jumeaux',"Jean Volle et Marie Volle jumeaux","",[S(2,.22,.83)]),
+  ('parents','parent','Leurs parents',"de Jacques et de Susanne Chambonnet","",[S(3,0,.62)]),
+  ('lieu','lieu','La maison',"habitants au mas de Combe Chave","",[S(3,.63,1),S(4,0,.18)]),
+  ('pj','temoin','Pour Jean',"le parrain de Jean, Jean Jacques Volle son frère et sa marraine Marie Anne Volle sa sœur","",[S(4,.52,1),S(5,0,.62)]),
+  ('pm','temoin','Pour Marie',"le parrain de Marie Jacques Volle son frère et sa marraine Susanne Chasson","",[S(5,.64,1),S(6,0,.75)])],
+ ["L’an mil sept cens soixante quinze et {date|le dix septième juin sont nés et baptisés le dix huit} {jumeaux|Jean Volle et Marie Volle jumeaux}, enfants légitimes {parents|de Jacques et de Susanne Chambonnet}, {lieu|habitants au mas de Combe Chave}, parroisse de Mezillac. {pj|Le parrain de Jean, Jean Jacques Volle son frère, et sa marraine Marie Anne Volle sa sœur}. {pm|Le parrain de Marie, Jacques Volle son frère, et sa marraine Susanne Chasson}."],
+ '17 juin 1775',[['Lu','La date, la maison et les parents.'],['Lu','Au moins deux frères, Jacques et Jean Jacques, et une sœur, Marianne.']])
+# ---------- 1809 : Jeanne Michel témoin
+acte('temoin-jeanne-michel-la-feuille-1809','Jeanne Michel, témoin à une naissance',"En février 1809, la femme de Pierre Volle est témoin de la naissance d’une fille d’Antoine Michel. Elle habite déjà La Feuille.",[1040,130,1920,1080],K(1000,100,1.5),
+ [('date','lieu','La date',"L’an 1809, le cinq jour du mois de février","",[(140,330,1110,322),(140,382,1110,380)]),
+  ('pere','parent','Le père',"Antoine Michel, âgé de trente six ans, voiturier","Très probablement Jean Antoine Michel, le frère de Jeanne.",[(140,590,760,585),(140,635,1010,632),(140,682,740,680)]),
+  ('mere','parent','La mère',"Madeleine Souche, son épouse","La mariée de 1803.",[(140,835,1100,828),(140,882,640,878)]),
+  ('enfant','parent','L’enfant',"Marianne","Née la veille, le 4 février.",[(140,940,1110,935)]),
+  ('jeanne','epoux','Jeanne Michel',"Jeanne Michel, ménagère, âgée de quarante ans, au mas de La Feuille","Elle est le second témoin : une femme, ce qui est rare à la mairie.",[(430,1140,1110,1135),(140,1190,1240,1185),(140,1238,720,1232)])],
+ ["{date|L’an 1809, le cinq jour du mois de février}, est comparu {pere|Antoine Michel, âgé de trente six ans, voiturier}, lequel nous a présenté un enfant du sexe féminin né le jour ci devant, de lui déclarant et de {mere|Madeleine Souche, son épouse}, et auquel il a déclaré donner le prénom de {enfant|Marianne}. En présence de Louis Souchon, âgé de vingt neuf ans, cultivateur, et de {jeanne|Jeanne Michel, ménagère, âgée de quarante ans, demeurant au mas de La Feuille}."],
+ apports=[['Lu','Jeanne Michel habite La Feuille en 1809.'],['Très probable','Que Marianne soit sa nièce.']],date='5 février 1809',aide='La page de droite.')
