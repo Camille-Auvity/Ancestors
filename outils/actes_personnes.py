@@ -34,7 +34,7 @@ gabriel-1878:gabrielb
 silvain-1885:silvainb jeanb84
 beaujard-jannot-1899:jacquesb jannot bjannot aussanaire
 justin-1900:justin jacquesb jannot
-rapinat-gouyet-1785:leonardr64 gouyet leonardr
+rapinat-gouyet-1785:leonardr64 gouyet leonardr jgouyet mlecocq
 pierre-rapinat-1786:pierrer86 leonardr64 gouyet capton
 leonard-rapinat-1792:leonardr64
 rapinat-guitard-1825:pierrer86 guitard pguitard simonet

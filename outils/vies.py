@@ -209,6 +209,7 @@ Il perd Anne en 1919. Il meurt trois ans après, le 2 octobre 1922, à 68 ans, �
 @guillot
 Anne perd sa mère à 5 ans et son père à 10 ans. Son père, Pierre, maçon, meurt loin de chez lui, à Tantonville, en Lorraine.
 Elle se marie à 18 ans. Elle a sept enfants : le premier, Pierre, meurt à 2 ans, et la dernière, Yvonne, naît quand elle a 46 ans.
+Elle a au moins un frère, Jean-Baptiste, maçon à Fromentaux, et une sœur, Marie, qui reste à Puy-Maury.
 Elle meurt à Puy-Maury le 7 octobre 1919, à 59 ans. Yvonne n'a que 13 ans. Le tribunal n'a pas encore reconnu la mort de son fils Jean, disparu en 1915.
 @felixr
 Félix naît à Villeveix, à La Cellette. Il est maçon. Il fait son service de 1906 à 1908 au 78e régiment d'infanterie, comme soutien de famille.
@@ -1137,7 +1138,7 @@ Nicolas possède environ 48 hectares, une maison et une grange à La Faye, à No
 @mbouchonnet
 Marie est la femme de Nicolas Darquet, qui possède des terres à La Faye, à Nouzerines. Elle assiste au mariage de sa fille Élisabeth, en 1829. On ne connaît pas ses dates.
 @gouyet
-Henriette vient de Jalesches, dans la Creuse. En septembre 1785, elle épouse Léonard Rapinat à Châtelus-Malvaleix. Leur fils Pierre est baptisé en octobre 1786, avec sa grand-mère Jeanne Capton pour marraine.
+Henriette vient de Jalesches, dans la Creuse. Elle est la fille de Jacques Gouyet et de Marguerite Le Cocq, morte avant son mariage. En septembre 1785, elle épouse Léonard Rapinat à Châtelus-Malvaleix. Leur fils Pierre est baptisé en octobre 1786, avec sa grand-mère Jeanne Capton pour marraine.
 Son contrat de mariage lui promet la même part d'héritage qu'à ses frères et sœurs.
 @pguitard
 Jean vit à Rizat, un hameau de Ladapeyre, dans la Creuse. Il y fait baptiser des enfants dès 1785, et sa fille Marie y naît en 1800. L'acte de mariage de Marie l'appelle Pierre. C'est une erreur : l'acte de naissance dit bien Jean.
@@ -1148,7 +1149,7 @@ Jean est le père de Silvain Mégret, né en 1782. Il meurt en décembre 1812. O
 @mrapinat0
 Marie est née Rapinat, et sa petite-fille Catherine Mégret épousera un Rapinat, Silvestre. Les deux familles étaient peut-être parentes, mais rien ne le prouve encore. Elle serait morte en mars 1816 : l'année reste à confirmer.
 @elauzanne
-Étienne est cultivateur à Châtelus-Malvaleix. Il a 63 ans en février 1825, quand sa fille Jeanne se marie. Son hameau se lit « le Ratai ».
+Étienne est cultivateur à Châtelus-Malvaleix. Il a 63 ans en février 1825, quand sa fille Jeanne se marie. Il vit au Batai, c'est-à-dire au Batteix. En 1836, un Étienne Lauzanne y possède encore trois parcelles : c'est très probablement lui. C'est dans ce hameau que sa petite-fille Catherine et son mari Silvestre Rapinat auront leur maison.
 @mnigron
 Marguerite est la femme d'Étienne Lauzanne, cultivateur, et la mère de Jeanne, née en 1790. On la connaît par le mariage de sa fille, en 1825. Son nom est difficile à lire.
 @siguillot
@@ -1475,6 +1476,10 @@ Née à Dhuisy le 15 avril 1772, fille de Pierre Lecomte et de Marie Jeanne Gira
 Joseph Moussard est manouvrier, c'est-à-dire ouvrier à la journée. Il est mort quand sa fille Marie Anne se marie, en 1750.
 @annep
 Anne Poncet est la femme de Joseph Moussard. Veuve, elle assiste au mariage de sa fille en 1750. Elle ne sait pas signer.
+@jgouyet
+Jacques vit sans doute à Jalesches, dans la Creuse, le village de sa fille Henriette. En septembre 1785, il est à son mariage avec Léonard Rapinat, à Châtelus-Malvaleix, avec son frère Jean. Il est alors veuf de Marguerite Le Cocq.
+@mlecocq
+Marguerite est la femme de Jacques Gouyet et la mère d'Henriette. On la connaît par une seule phrase du curé, au mariage de sa fille en 1785 : elle est « défunte ».
 '''
 def vies(P):
     o={};k=None
