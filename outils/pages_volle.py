@@ -644,6 +644,43 @@ d('volle-deces-1773',_AN+'Deces-Jacques-Volle-aine-1773-Mezilhac-vue174.jpg',"La
  ["L’an mil sept cens soixante treize et {date|le vingt huit juillet} {jacques|est decedé Jacques Volle} {lieu|du mas du Pré la Mote}, parroisse de Mezilhac, {age|agé d’environ soixante trois ans} (…) en presence de Jean Pierre Faure et Pierre Faure illiterés. Michel, prieur."],
  _AD+'BMS 1764-1779, vue 174',_B2+'174',apports=[['Lu',"La date, la maison et l’âge approché."],['Très probable',"Que ce soit le Jacques né en 1711."],['Écarté',"Que le mari de Suzanne soit l’aîné."]])
 
+# 1793 : Marie, fille de Jacques et Suzanne
+_V9='https://archives.ardeche.fr/ark:/39673/vta80abee52430a01b4/daogrp/0/'
+l=[_L(132,246,772,290,15),_L(128,282,800,328,15),_L(128,318,795,362,15),_L(128,490,778,548,15),_L(128,524,768,582,15),_L(128,558,780,612,15),_L(130,594,790,660,15),_L(130,630,788,697,15),_L(132,668,758,733,15),_L(132,706,792,773,15),_L(132,746,778,810,15),_L(128,790,776,856,15)]
+d('volle-deces-marie-1793',_AN+'Deces-Marie-Volle-1793-Mezilhac-vue273.jpg',"La mort de Marie, dix-huit ans",'13 octobre 1793','Mézilhac (Ardèche)','marievo jacquesvo chambonnet',[90,215,815,830],
+ "En 1793, ce n’est plus le curé qui écrit mais un élu de la commune. Deux voisins viennent déclarer la mort de Marie, née en 1775 avec son jumeau Jean.",
+ [('date','lieu','La déclaration',"quatorze jour du mois d’octobre mil sept cens quatre vingt treize","Elle est morte la veille, le 13.",[l[0](330,772),l[1](128,500)]),
+  ('temoins','temoin','Les voisins',"Claude Chasson, voiturier, et François Chambonnet, cultivateur","François porte le nom de la mère de Marie.",[l[3](290,778),l[4](128,720)]),
+  ('fille','epoux','Marie',"marie volle agée de dix huit ans","",[l[6](410,790),l[7](128,195)]),
+  ('parents','parent','Ses parents',"fille de jacque volle et de suzanne chambonne","",[l[7](195,788)]),
+  ('lieu','lieu','La maison',"au mas de la chave","À sept heures du soir.",[l[10](470,778),l[11](128,232)])],
+ ["Aujourd’hui {date|quatorze jour du mois d’octobre mil sept cens quatre vingt treize}, l’an second de la République (…) sont comparus {temoins|Claude Chasson, voiturier, âgé de trente ans, et François Chambonnet, cultivateur, âgé de quarante cinq ans}, voisins de {fille|Marie Volle âgée de dix huit ans}, {parents|fille de Jacques Volle et de Suzanne Chambonnet}, lesquels m’ont déclaré que ladite Marie Volle est morte hier à sept heures du soir en son domicile {lieu|au mas de la Chave}."],
+ _AD+'état civil 1793-1803, vue 273',_V9+'273',apports=[['Lu',"La date, l’âge, les parents et la maison."]])
+
+# 1793 : la veuve de Jacques l’aîné
+l=[_L(118,126,795,130,15),_L(118,158,785,160,15),_L(130,420,795,418,15),_L(130,456,795,455,15),_L(135,530,782,541,15),_L(135,565,790,580,15),_L(145,631,788,668,15),_L(148,668,780,710,15),_L(155,708,790,746,15)]
+d('volle-deces-marie-dumas-1793',_AN+'Deces-Marie-Dumas-veuve-Volle-1793-Mezilhac-vue276.jpg',"La mort de Marie Dumas, veuve de Jacques",'1er décembre 1793','Mézilhac (Ardèche)','mdumas jacques1711',[90,90,815,750],
+ "La femme de Jacques l’aîné meurt vingt ans après son mari, dans la même maison, au Pré la Motte.",
+ [('date','lieu','La déclaration',"second jour du mois de dexambre mil sept cens quatre vingt trege","Elle est morte la veille.",[l[0](290,795),l[1](118,450)]),
+  ('femme','epoux','Marie',"marie dumas agee de septante huit ans","",[l[4](290,782),l[5](135,285)]),
+  ('mari','parent','Son mari',"espouse de feu jacque volle","« Feu » : il est déjà mort, en 1773.",[l[5](285,690)]),
+  ('lieu','lieu','La maison',"au mas du pre lamotte","",[l[7](530,780),l[8](155,260)])],
+ ["Aujourd’hui {date|second jour du mois de décembre mil sept cens quatre vingt treize} (…) sont comparus Jacques Michel, cultivateur, et Jacques Verne, chabotier, voisins de {femme|Marie Dumas âgée de septante huit ans}, {mari|épouse de feu Jacques Volle}, lesquels m’ont déclaré que ladite Marie Dumas est morte hier à une heure du soir en son domicile {lieu|au mas du Pré la Motte}."],
+ _AD+'état civil 1793-1803, vue 276',_V9+'276',apports=[['Lu',"La date, l’âge, le veuvage et la maison."]])
+
+# 1789 : Vincent, le grand-père de Jeanne Michel
+_V8='https://archives.ardeche.fr/ark:/39673/39037d24b5267929bcc7099473e8aef3/daogrp/0/'
+l=[_L(92,1026,822,1014,14),_L(94,1054,798,1045,14),_L(92,1090,816,1069,14),_L(92,1125,802,1103,14),_L(92,1160,782,1133,14)]
+d('volle-deces-vincent-1789',_AN+'Deces-Vincent-Volle-1789-Mezilhac-vue157.jpg',"La mort de Vincent Volle",'13 décembre 1789','Mézilhac (Ardèche)','vincentv jeannevo',[30,980,850,1185],
+ "Au bas d’une page du curé, le parrain de Jeanne Michel en 1767 : son grand-père, mort à environ 80 ans.",
+ [('date','lieu','La date',"le trezieme decembre","1789.",[l[0](495,822)]),
+  ('vincent','epoux','Vincent',"vincent volle","",[l[1](590,798)]),
+  ('lieu','lieu','La maison',"au mas du sarraillé","",[l[1](185,440)]),
+  ('age','parent','Son âge',"agé d’environ quatre vingts ans","Il serait né vers 1709.",[l[2](92,465)]),
+  ('temoins','temoin','À l’enterrement',"jacques michel et jacques berton","Jacques Michel est très probablement son gendre, le père de Jeanne.",[l[4](92,450)])],
+ ["L’an mil sept cens quatre vingts neuf et {date|le treizième décembre} est decedé {lieu|au mas du Sarraillé}, parroisse de Mezillac, {vincent|Vincent Volle}, {age|agé d’environ quatre vingts ans} (…) en presence de {temoins|Jacques Michel et Jacques Berton} illiterés. Michel, prieur."],
+ _AD+'BMS 1780-1792, vue 157',_V8+'157',apports=[['Lu',"La date, la maison et l’âge approché."]])
+
 # 1784
 l=[_L(160,292,690,298,11),_L(165,316,800,323,11),_L(165,339,810,346,11),_L(165,362,790,370,11)]
 d('volle-homonyme-1784',_AN+'Deces-Jacques-Volle-Sardiges-1784-autre-homme-Mezilhac-vue77.jpg',"Un troisième Jacques Volle, à Sardiges",'13 mars 1784','Mézilhac (Ardèche)','jacquesvo',[30,270,842,400],
