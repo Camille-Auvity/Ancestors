@@ -1,12 +1,6 @@
 """Papiers Rapinat annotés (nuit du 28/12). Zones relevées sur des découpes affichées à 1568 px de large :
 Z(x0,y0,largeur) les remet en pixels de l'image d'origine (x0,y0 = coin de la découpe, décalage de la règle : 46,22)."""
-import re
-from pages import page as _page,b,SI,montage,F,FE
-
-def page(id,feuille,*a,**k):
-    v=FE[feuille][8]      # page() ajoute déjà la vue à la cote : ne pas la répéter
-    if v and k.get('cote'):k['cote']=re.sub(rf',\s*vue {v}(?!\d)','',k['cote'])
-    _page(id,feuille,*a,**k)
+from pages import page,b,SI,montage,F
 
 def Z(x0,y0,larg,W=1568):
     s=W/larg

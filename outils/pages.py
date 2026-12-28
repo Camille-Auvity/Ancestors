@@ -1,7 +1,7 @@
 """Pages de registres des récits (cadastre, recensements, actes, fiches), lues et surlignées.
 Même principe que pieces.py, qui importe ce fichier. La date, le lieu, la cote et le lien viennent de feuilles.py.
 Zone : [x0,haut,x1,bas], ou b(x0,y0,x1,y1,h) pour une ligne penchée. Mesures en pixels de l'image, multipliées par k."""
-import os,glob
+import os,glob,re
 from PIL import Image,ImageFilter
 from feuilles import FEUILLES
 from pieces import d,F
@@ -9,9 +9,14 @@ Image.MAX_IMAGE_PIXELS=None
 FE={x[0]:x for x in FEUILLES};PAPIER={};SP=F+'site/pieces/';SI=F+'site/source/images/feuilles/'
 RB=F+'rapinat/maison-le-batteix/';BM=F+'beaujard/maisons/registres/';FV=F+'fins-de-vie/';AU=F+'auvity/'
 b=lambda x0,y0,x1,y1,h=20:(x0,y0,x1,y1,h)
+def cote_vue(c,vue):
+    "Ajoute la vue à la cote, sauf si la cote la donne déjà (vue 12, vues 24 et 25)."
+    vus={n for g in re.findall(r'\bvues? (\d+(?:(?: et | à |-)\d+)*)',c) for n in re.findall(r'\d+',g)}
+    nums=set(re.findall(r'\d+',str(vue or '')))
+    return c if not vue or (nums and nums<=vus) else f'{c}, vue {vue}'
 def page(id,feuille,fichier,titre,cadre,resume,passages,lignes,k=1,qui='',date='',lieu='',mots=[],apports=[],aide='',cote=''):
     _,g,t,da,li,ks,no,co,vue,lien,n=FE[feuille];PAPIER.setdefault(feuille,id)      # le papier entier renvoie à la page expliquée
-    d(id,fichier,titre,date or da,lieu or li or 'Châtelus-Malvaleix (Creuse)',qui or ks,cadre,resume,passages,lignes,(cote or co)+(f', vue {vue}' if vue else ''),lien,k,mots,apports,aide)
+    d(id,fichier,titre,date or da,lieu or li or 'Châtelus-Malvaleix (Creuse)',qui or ks,cadre,resume,passages,lignes,cote_vue(cote or co,vue),lien,k,mots,apports,aide)
 def montage(nom,morceaux,cache=()):
     """Met bout à bout des bandes de même largeur, prises dans des pages différentes (sans les voisins)."""
     s=SP+nom
