@@ -223,7 +223,7 @@ Il faut attendre le 8 juillet 1921 pour qu'un tribunal, à Chambon, fixe la date
 Antoine est le dernier des fils. Au recensement de 1911, il est très probablement le garçon appelé Alphonse. Il est maçon, puis soldat pendant presque trente ans, campagnes comprises.
 Il est blessé quatre fois : à Sarrebourg en août 1914, à Ypres en décembre, à Aubérive en avril 1917 et à Ambleny en juin 1918. Il est cité deux fois, puis rejoint les chars d'assaut.
 Après la guerre, il choisit de rester. L'armée l'envoie à Wiesbaden, à Tombouctou, à Haïphong, puis à Shanghai, où il débarque le 16 avril 1927. Il prend sa retraite en novembre 1928 et s'installe à Pons, en Charente-Maritime.
-Il épouse Marie Louise Henriette Drouillard et lui survit. En 1961, le maire de Pons lui remet la Légion d'honneur. Il meurt treize ans après, jour pour jour, au 60 de la rue Émile-Combes.
+Il épouse Marie Louise Henriette Drouillard, née à Pons en décembre 1893, et lui survit : elle meurt à Pons en avril 1973. En 1961, le maire de Pons lui remet la Légion d'honneur. Il meurt treize ans après, jour pour jour, au 60 de la rue Émile-Combes.
 @celiner
 Céline est son prénom de tous les jours. À l'état civil, elle s'appelle Antoinette. Elle naît à Villeveix, à La Cellette.
 Elle se marie à 17 ans, en 1901, avec Jean Gabriel Danton, un maçon de Clugnat. Ils vivent à Pradelette.
