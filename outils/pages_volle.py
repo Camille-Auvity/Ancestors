@@ -399,3 +399,25 @@ page('maurice-fiche','fiche-matricule-maurice-volle',F+'volle/Matricule-Maurice-
   "{corps|Affecté au 27e bataillon de chasseurs à pied, arrivé au corps le 19 octobre 1936}. {sante|Classé service auxiliaire le 9 novembre 1936 pour « exostose au niveau de l'articulation métacarpophalangienne gros orteil gauche. Insuffisance musculaire des membres inférieurs »}. {conge|Envoyé en congé le 14 octobre 1938, se retire à Saint-Fortunat}. {rappel|Convoqué le 24 mars 1939 au 27e bataillon de chasseurs à pied}.",
   "{mort|Décédé accidentellement à Annecy le 10 septembre 1939}. {campagne|Zone des armées du 2 au 10 septembre 1939}."],
  k=2058/1437,apports=[['Lu',"Son métier, son adresse à Avignon, son service et la date de sa mort."],['Recoupé',"Mémoire des hommes donne la même date, et précise la noyade."]])
+
+# ---------- Mariage de Jean Antoine Volle, 1828 (les deux pages de l'acte mises côte à côte)
+_q=lambda *z:[b(*[round(v*.601) for v in z[:4]],round((z[4] if len(z)>4 else 17)*.601))]
+def _Q(*l):return [_q(*z)[0] for z in l]
+d('volle-chastagnier-1828',F+'site/pieces/Mariage-Volle-Chastagnier-1828.jpg',"Le mariage qui redonne à Pierre son prénom",'2 février 1828','Mézilhac (Ardèche)','pierrev michel jeanantv chastag',[0,0,1202,866],
+ "Jean Antoine Volle, fils de Pierre et de Jeanne Michel, épouse Henriette Chastagnier. Ses deux parents sont là. La mairie appelle son père Jean Pierre.",
+ [('date','lieu','La date',"mil huit cent vingt huit, le second du mois de février","Le 2 février 1828, à dix heures du matin.",_Q((232,344,672,358),(228,381,478,380))),
+  ('maire','temoin','Le maire',"Benoît Célestin Beydon","Un Beydon, comme la femme qu'épousera le neveu de Jean Antoine en 1873. Le lien entre les deux n'est pas cherché.",_Q((465,425,812,420),(525,455,640,448))),
+  ('ja','epoux','Le marié',"Jean Antoine Volle, trente ans, cultivateur, au lieu de la Feuille","Le frère d'André, l'ancêtre de Camille. Il est donc né vers 1798.",_Q((262,520,690,532),(268,548,500,550),(640,568,880,570),(660,602,918,602))),
+  ('jp','parent','Son père',"Jean Pierre Volle, cultivateur, domicilié à Mézilhac","C'est le Pierre Volle mort en 1831. Ce prénom double n'était dans aucun autre acte lu.",_Q((410,612,722,620),(640,645,795,640))),
+  ('mere','parent','Sa mère',"Jeanne Marie Michel, au lieu de la Feuille","Elle est vivante et présente.",_Q((310,667,622,672),(625,698,912,712))),
+  ('accord','parent',"L'accord des parents","son père et sa mère ici présents et acceptants","Les deux parents de Jean Antoine assistent au mariage.",_Q((755,732,912,748),(212,755,795,768))),
+  ('hc','epoux','La mariée',"Henriette Chastagnier, vingt deux ans, ménagère","Sa famille habite la Mothe.",_Q((275,965,745,962),(268,998,430,998))),
+  ('hp','parent','Les parents de la mariée',"Jacques Chastagnier, cultivateur, et feue Jeanne Saussac","La mère est morte avant le mariage.",_Q((400,1060,750,1062),(285,1118,575,1122))),
+  ('unis','lieu','La déclaration',"jean antoine volle et henriette Chastagnier sont unis en mariage","",_Q((1385,520,1792,522),(1268,552,1682,552))),
+  ('freres','temoin','Les témoins',"Jean Antoine et Jacques Chastagnier, frères de la future","Avec eux, Claude Chanut et Jean Chasson, des voisins.",_Q((1360,705,1645,705),(1360,803,1600,803),(1365,903,1735,903),(1355,1010,1645,1010),(1600,975,1975,978),(1600,1083,1960,1083)))],
+ ["L'an {date|mil huit cent vingt huit, le second du mois de février} à dix heures du matin, par-devant nous {maire|Benoît Célestin Beydon}, officier de l'état civil de la commune de Mézilhac, canton d'Antraigues, sont comparus :",
+  "1° {ja|jean antoine volle}, âgé de {ja|trente} ans, profession de cultivateur, natif de la commune de Mézilhac, domicilié {ja|au lieu de la Feuille}, fils majeur de {jp|jean pierre volle}, profession de cultivateur, domicilié à Mézilhac, et de {mere|jeane Marie Michel}, profession de ménagère, domiciliée {mere|au lieu de la Feuille}, ledit comparant ayant le consentement de {accord|son père et de sa mère ici présents et acceptants}.",
+  "2° {hc|henriette Chastagnier}, âgée de {hc|vingt deux} ans, profession de ménagère, fille majeure de {hp|jaque Chastagnier}, cultivateur, et de {hp|feue jeanne Saussac}.",
+  "{unis|jean antoine volle et henriette Chastagnier sont unis en mariage}. Témoins : Claude Chanut, jean Chasson, {freres|jean antoine et jaque Chastagnier, frères de la future}."],
+ 'Archives départementales de l’Ardèche, Mézilhac, mariages 1828, 4 E 158 6, acte n° 1','https://archives.ardeche.fr/ark:/39673/vta1ccb50ee1f177ac0',
+ apports=[['Prouvé',"Pierre Volle et Jeanne Michel ont un autre fils, Jean Antoine, né vers 1798."],['Prouvé',"Pierre est aussi appelé Jean Pierre."],['Manque',"Son baptême et son mariage avec Jeanne Michel restent introuvables."]])
