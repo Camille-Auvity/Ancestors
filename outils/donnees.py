@@ -25,7 +25,7 @@ if P['antoineb']['de']=='>1866':P['antoineb']['de']='>1901'      # recensement d
 if P['ladet']['de']=='>1866':P['ladet']['de']='>1891'      # recensement de 1891, Le Verger
 an=lambda s:int(re.search(r'\d{4}',s)[0]) if re.search(r'\d{4}',s or '') else None
 ANNEE=2026
-VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh','jlvagnoux','thibautv','jonasv','cedrica','solenea',*DEMI}
+VIV={k for k,p in P.items() if not p['de'] and (an(p['ne']) or 0)>=ANNEE-115}|{'claudeh','jlvagnoux','thibautv','jonasv','cedrica','solenea','charlesc',*DEMI}
 VIV-={'maurice'}      # décès inconnu, publié avec l'accord de Camille (24/12/2026)
 MOIS='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
 def date(s,mort=False):
