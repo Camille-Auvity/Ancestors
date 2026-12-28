@@ -9,3 +9,5 @@ h=re.sub(r'href="nouveau/(\w+\.css)(\?v=\w+)?"',lambda x:f'href="nouveau/{x[1]}?
 assert '<script type="module">' in h
 open(S+'index.html','w').write(h.replace('<script type="module">',carte+'<script type="module">'))
 print('version :',len(J),'modules')
+# Poids du site (GitHub Pages : 1 Go) : les images nouvelles sont allégées avant chaque publication.
+import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import alleger;alleger.main()
