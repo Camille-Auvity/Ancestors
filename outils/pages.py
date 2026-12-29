@@ -2967,6 +2967,7 @@ import pages_desjardins  # les enfants de Théophile (fichier à part)
 import pages_velay  # papiers Velay annotés (fichier à part)
 import pages_famille  # papiers de famille d’Auguste Velay
 import pages_famille  # papiers de famille d’Auguste Velay
+import pages_actes29  # actes reçus des mairies le 29/12
 import pages_auvity  # papiers Auvity annotés (fichier à part)
 
 # ---------- Les Bourniche, de Pavant à La Chapelle-sur-Chézy (28/12/2026)
