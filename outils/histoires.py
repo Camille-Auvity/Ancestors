@@ -606,7 +606,7 @@ dict(id='cent-cinq-ans',titre='Marie Philomène, 105 ans',quand='1887-1992',fam=
  ('t','Le couple a sept enfants connus, de Marcelle, en 1905, à Roger, en 1925. Georges fait toute la guerre et en revient avec une blessure au visage. André meurt en 1932, à 18 ans. Georges meurt deux ans plus tard, à 48 ans. Le plus jeune des enfants en a 9.'),
  ('d','roger-1925'),
  ('h','Les deux filles de Nanteuil'),
- ('t','En 1917, Georges est mobilisé, et la famille est à Nanteuil-sur-Marne. Georgette y naît cette année-là, Lucie en 1919. Georgette épouse Jean Motté en 1939. Lucie se marie à 17 ans, en 1936, divorce en 1946 et se remarie en 1948, dans la Drôme, très probablement avec Roger Cabanel. Elle tiendra le restaurant Cabanel à Portes-lès-Valence.'),
+ ('t','En 1917, Georges est mobilisé, et la famille est à Nanteuil-sur-Marne. Georgette y naît cette année-là, Lucie en 1919. Georgette épouse Jean Motté, né à Montlevon, en 1939. Lucie se marie à 17 ans, en 1936, avec Jean Bellier, de Château-Thierry, divorce en 1946 et se remarie en 1948, dans la Drôme, très probablement avec Roger Cabanel. Elle tiendra le restaurant Cabanel à Portes-lès-Valence.'),
  ('d','naissance-georgette-desjardins-1917'),
  ('d','naissance-lucie-desjardins-1919'),
  ('h','La plus longue vie de la famille'),
