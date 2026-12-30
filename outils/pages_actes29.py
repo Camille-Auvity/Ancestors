@@ -25,7 +25,7 @@ F('naissance-lucie-desjardins-1919','Naissance-Lucie-Desjardins-1919-Nanteuil-su
   ('temoin','Les témoins',"Gustave Adrien Lemistre et Albert Jules Clovis Lecointre, employés de chemin de fer","Lecointre était déjà là pour Georgette.",[[405,540,1395,730]]),
   ('lieu','Premier mariage',"A contracté mariage à Château-Thierry le 10 octobre 1936 avec Jean René Bellier","Elle vient d'avoir 17 ans.",[[35,540,400,775]]),
   ('date','Le divorce',"Mariage dissous par jugement de divorce rendu le 31 mai 1946 par le tribunal civil de Château-Thierry","",[[35,850,570,975]]),
-  ('doute','Second mariage',"Par acte en date du 29 septembre 1948, à Malataverne (Drôme), a contracté mariage avec…","Le nom du mari est sur la ligne coupée en bas de la copie.",[[35,1000,690,1062]]),
+  ('doute','Second mariage',"Par acte en date du 29 septembre 1948, à Malataverne (Drôme), a contracté mariage avec…","Le nom du mari est sur la ligne coupée. C'est très probablement Roger Cabanel, que l'acte de décès de sa mère dit son gendre.",[[35,1000,690,1062]]),
   ('date','Sa mort',"Décédée à Béziers (Hérault) le 14 janvier 2019","Elle avait 99 ans.",[[415,1165,1455,1300]])],
  [['Prouvé',"Lucie est la fille de Georges Desjardins et de Marie Philomène Telle."],['Lu',"Ses deux mariages, son divorce et sa mort."]],NAN)
 
@@ -39,3 +39,14 @@ F('mariage-hardy-desjardins-1947','Mariage-Hardy-Desjardins-1947-Saint-Etienne.j
   ('parent','Le premier mariage',"Divorcée de Maurice Marcel Lepreux","",[z(420,355,1640,380)]),
   ('temoin','Les témoins',"Adrien Devillière, transporteur, et Philomène Grange épouse Marmeys, employée aux hospices","",[z(420,530,1940,635)])],
  [['Lu',"L'acte entier, l'adresse d'André et d'Yvette, et le métier de monteur d'André."]],'Mairie de Saint-Étienne, copie intégrale délivrée le 29 décembre 2026')
+
+def y(x0,y0,x1,y1): return [int(v*1241/1075) for v in (x0,y0,x1,y1)]
+P='/mnt/project-files/site/pieces/actes30/'
+F('deces-telle-1992','Deces-Marie-Philomene-Telle-1992-Portiragnes.jpg',"1992 : Marie Philomène meurt à 105 ans",'1er décembre 1992','Portiragnes','telle lucied cabanel georges mltelle',(1241,1754),
+ "L'acte écrit à la main à la mairie de Portiragnes. Il dit où elle vivait à la fin, et qui est venu la déclarer.",
+ [('date','La date',"Le premier décembre mil neuf cent quatre vingt douze à onze heures","",[y(320,65,945,200)]),
+  ('lieu','Chez sa fille',"est décédée chez sa fille 23, Chemin de la Procession à Portiragnes","L'acte ne donne pas le prénom de sa fille.",[y(320,165,945,295)]),
+  ('epoux','Marie Philomène',"Marie, Philomène Telle, retraitée, née le trente mai mil huit cent quatre vingt sept à Ham (Somme)","",[y(320,255,945,440)]),
+  ('parent','Sa famille',"veuve de Georges, Gaston Desjardins, fille de Marie Louise Philomène Telle","Aucun père n'est nommé.",[y(320,405,945,555)]),
+  ('temoin','Le déclarant',"de son beau-fils Roger Cabanel, retraité, soixante sept ans","« Beau-fils » veut ici dire gendre. Cabanel est le nom du restaurant de Lucie.",[y(320,778,945,885)])],
+ [['Lu',"L'heure, le lieu et le nom du gendre."],['Déduit',"La fille chez qui elle vit est très probablement Lucie."]],'Mairie de Portiragnes, copie reçue le 29 décembre 2026')
