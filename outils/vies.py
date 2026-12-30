@@ -887,9 +887,9 @@ Joseph est propriétaire. Il est encore en vie quand sa fille Marianne se marie 
 @schasson
 Suzanne est la femme de Joseph Souteyrand, propriétaire. Elle est encore en vie en février 1823, au mariage de sa fille Marianne à Marcols.
 @francoisl
-Pierre François garde un moulin à Germigny-sous-Coulombs, puis travaille à la journée. En 1819, à 55 ans, il est présent au mariage de son fils Michel, et en 1825 à celui de sa fille. C'est très probablement le garçon baptisé François Pierre le 16 juin 1763, jumeau d'une fille morte le jour même. Aucun acte ne relie encore ces deux noms.
+Pierre François naît à Germigny-sous-Coulombs le 16 juin 1763. Sa sœur jumelle meurt le jour même. En 1792, garçon meunier, il épouse Marie Geneviève Guidet à Arcy-Sainte-Restitue. Il garde ensuite un moulin à Germigny, puis travaille à la journée, et marie son fils Michel en 1819 et sa fille en 1825. Remarié avec Véronique Borel, il est encore domestique à 74 ans. Il meurt à Brumetz, à la ferme de la Grange Cauret, le 22 août 1836.
 @guidet
-Geneviève, née vers 1773, est la femme de Pierre François Lepreux et la mère de Michel, de Marie Antoinette et de Thomas. Elle est encore en vie en 1825. Son mariage n'est pas trouvé.
+Marie Geneviève est la fille de Nicolas Guidet et de Marie Marguerite Droux. Encore mineure, elle épouse Pierre François Lepreux à Arcy-Sainte-Restitue en 1792. Elle est la mère de Michel, de Marie Antoinette et de Thomas. Elle vit encore en 1825 et meurt avant 1836.
 @pcrouzet
 Pierre est maçon à Saint-Laurent-d'Olt, dans l'Aveyron. Il y meurt en mai 1816. Son fils Louis a environ 14 ans.
 @mjvayssade
@@ -1488,11 +1488,11 @@ Mère d’Adèle Rosalie Lavechin. Elle meurt en 1832.
 @nicolas
 Nicolas est baptisé à Germigny le 9 septembre 1725. Charretier, il habite Coulombs quand il épouse Marie Anne Moussard, le 22 juin 1750. Il ne sait pas signer. En 1763, sa femme met au monde des jumeaux : seul le garçon, François Pierre, survit.
 @moussard
-Marie Anne a dix-sept ans quand elle épouse Nicolas Lepreux, en 1750. Son père est déjà mort. Elle sait signer, ce que ni son mari ni sa mère ne savent faire.
+Marie Anne a dix-sept ans quand elle épouse Nicolas Lepreux, en 1750. Son père est déjà mort. Elle sait signer, ce que ni son mari ni sa mère ne savent faire. En 1792, elle ne peut pas venir au mariage de son fils à Arcy et donne son accord par écrit.
 @antoinel
-Antoine est laboureur, un paysan qui a ses chevaux et cultive pour son compte. Il est le père de Nicolas, baptisé en 1725. Ils ont au moins quatre fils, entre 1714 et 1725. Antoine sait signer. En 1714, il perd très probablement son frère Jean, fermier à Germigny. Il est mort avant juin 1750. C'est le plus ancien Lepreux relié à la famille par un acte.
+Antoine naît à Germigny le 10 octobre 1669. Il a 35 ans quand il épouse Marguerite des Aulnois, en 1704, et ses parents sont déjà morts. Il est laboureur, un paysan qui a ses chevaux et cultive pour son compte, et il sait signer. Il a au moins quatre fils entre 1714 et 1725. En 1742, à 72 ans, il signe à l’enterrement de sa belle-mère. Il est mort avant juin 1750.
 @desaunois
-Marguerite Desaunois est la mère de Nicolas. Elle perd un premier fils nommé Nicolas à un jour, en décembre 1723. En 1750, elle est présente au mariage du second. Elle ne sait pas signer.
+Marguerite est la fille de Louis Desaunois, maréchal-ferrant, et de Marguerite Lourdelet. Elle épouse Antoine Lepreux à 18 ans, en 1704. Elle perd un fils nommé Nicolas à un jour, en décembre 1723, puis en a un second, qu’elle accompagne à son mariage en 1750. Elle ne sait pas signer.
 @claudefa
 Claude est ouvrier agricole à Dhuisy. Au mariage de sa fille, en 1819, il a 48 ans. Il est mort avant 1848.
 @lecomte
@@ -1505,6 +1505,24 @@ Anne Poncet est la femme de Joseph Moussard. Veuve, elle assiste au mariage de s
 Jacques vit sans doute à Jalesches, dans la Creuse, le village de sa fille Henriette. En septembre 1785, il est à son mariage avec Léonard Rapinat, à Châtelus-Malvaleix, avec son frère Jean. Il est alors veuf de Marguerite Le Cocq.
 @mlecocq
 Marguerite est la femme de Jacques Gouyet et la mère d'Henriette. On la connaît par une seule phrase du curé, au mariage de sa fille en 1785 : elle est « défunte ».
+@faron25
+Faron est baptisé à Germigny le 21 mars 1625, sous Louis XIII. Saint Faron est un évêque de Meaux, et le prénom est courant dans la région. Il sait signer. Il a épousé Anne Mouson, qui meurt en 1691. En 1695, il signe au mariage de son neveu et filleul, un autre Faron. Il est mort avant le mariage de son fils Antoine, en 1704.
+@mouson
+Anne est la femme de Faron Lepreux et la mère d’Antoine, né en 1669. Elle meurt à Germigny le 18 janvier 1691, à environ 55 ans.
+@antoine00
+Antoine vit à Germigny sous Louis XIII. Lui et Jeanne du Vaucher ont Faron en 1625, puis au moins une fille et deux autres fils. Il est encore vivant en novembre 1656, aux fiançailles de son fils Vincent. C’est le plus ancien Lepreux de la famille lu dans un acte.
+@vaucher
+Jeanne est la mère de Faron, baptisé en 1625, et d’une fille baptisée en 1628. On ne la connaît que par les actes de ses enfants.
+@ldesaulnois
+Louis est maréchal-ferrant. Il épouse Marguerite Lourdelet à Vendrest en 1686, et marie sa fille à Germigny en 1704. Il signe « Louis Desaulnoi ». Il meurt le 5 janvier 1732, à environ 71 ans.
+@lourdelet
+Marguerite épouse Louis Desaunois à Vendrest en 1686. Elle ne sait pas signer. Veuve en 1732, elle meurt à Germigny le 19 mai 1742, vers 83 ans, entourée de son fils Jean et de ses gendres.
+@nguidet
+Nicolas Guidet est le père de Marie Geneviève, qui épouse Pierre François Lepreux à Arcy-Sainte-Restitue en 1792.
+@droux
+Marie Marguerite Droux est la mère de Marie Geneviève Guidet, mariée à Arcy-Sainte-Restitue en 1792.
+@borel
+Véronique est la seconde femme de Pierre François Lepreux. Elle a 57 ans quand il meurt, à Brumetz, en 1836.
 '''
 def vies(P):
     o={};k=None

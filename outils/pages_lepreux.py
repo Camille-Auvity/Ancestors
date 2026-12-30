@@ -1,0 +1,130 @@
+"""Actes Lepreux lus le 30/12 : de Pierre François (1792, 1836) à Faron (1625). Coordonnées lues sur un agrandissement."""
+from pages import page,b,SI
+
+def K(s,x0=0,y0=0,h=12):
+    """ligne lue sur l'agrandissement (échelle s, coin x0,y0) -> ligne de l'image."""
+    return lambda a,c,d,e,hh=h:b(int(x0+a/s),int(y0+c/s),int(x0+d/s),int(y0+e/s),hh)
+def P(id,feuille,titre,cadre,resume,passages,lignes,**kw):
+    page(id,feuille,SI+feuille+'-1.jpg',titre,cadre,resume,passages,lignes,**kw)
+
+G='Germigny-sous-Coulombs (Seine-et-Marne)'
+
+z=K(1.1719,h=13)
+P('lepreux-mariage-1792','lepreux-mariage-1792-arcy',"Arcy, 1792 : le maillon qui manquait",[0,0,1280,949],
+ "Le 7 août 1792, à Arcy-Sainte-Restitue, dans l’Aisne, un garçon meunier de Germigny épouse une jeune fille du village. L’acte nomme ses parents, Nicolas Lepreux et Marie Anne Moussard : c’est lui qui relie les Lepreux du XIXe siècle à ceux d’avant la Révolution.",
+ [('date','lieu','La date',"L’an mil sept cent quatre vingt douze le sept Aoust","",[z(225,130,1130,122)]),
+  ('francois','epoux','Le marié',"Francois Lepreux, Garçon Meunier","Plus tard appelé Pierre François. Au mariage de son fils, en 1819, il est garde-moulin.",[z(195,162,1160,155)]),
+  ('parents','parent','Ses parents',"fils majeur de Nicolas Lepreux et de Marie Anne Moussart","Il est donc le François Pierre baptisé à Germigny le 16 juin 1763.",[z(195,192,1155,185),z(195,218,1200,215)]),
+  ('epouse','epoux','La mariée',"Marie genevieve Guidé, fille mineure","Elle a moins de vingt et un ans. On écrit ensuite son nom « Guidet ».",[z(195,248,1140,248)]),
+  ('beaux','parent','Les parents de la mariée',"de Nicolas Guidé, et de Marie Margueritte Droux","Une génération de plus dans la famille.",[z(195,283,1240,285)]),
+  ('mere','parent','La mère absente',"le consentement par ecrit de la mere du susdit epoux laquelle n’a pu assister","Marie Anne Moussard vit encore, mais ne peut pas venir de Germigny : elle donne son accord par écrit.",[z(225,720,1280,738),z(225,752,345,752)]),
+  ('frere','temoin','Un témoin',"Guidet frere de l’epouse","Le frère de la mariée signe.",[z(610,772,1050,772,18)])],
+ ["{date|L’an mil sept cent quatre vingt douze le sept août}, après la publication d’un ban du futur mariage entre {francois|François Lepreux, garçon meunier}, {parents|fils majeur de Nicolas Lepreux et de Marie Anne Moussart, ses père et mère, de la paroisse de Germigny-sous-Coulombs}, d’une part,",
+  "et entre {epouse|Marie Geneviève Guidé, fille mineure} {beaux|de Nicolas Guidé et de Marie Marguerite Droux}, de celle-ci, d’autre part […] vu la dispense de la publication des deux autres bans […]",
+  "[…] {mere|et vu le consentement par écrit de la mère du susdit époux, laquelle n’a pu assister à la cérémonie du mariage}. {frere|Guidet, frère de l’épouse}."],
+ lieu='Arcy-Sainte-Restitue (Aisne)',date='1792',mots=[['Ban',"L’annonce du mariage à la messe."],['Majeur',"Âgé de plus de vingt et un ans."]],
+ apports=[['Prouvé',"Pierre François est le fils de Nicolas Lepreux et de Marie Anne Moussard."],['Nouveau',"Les parents de Geneviève Guidet."]])
+
+z=K(1.6667,h=11)
+P('lepreux-deces-1836','lepreux-deces-1836-brumetz',"Brumetz, 1836 : la mort de Pierre François",[0,0,900,932],
+ "Le 22 août 1836, Pierre François meurt chez son patron, à la ferme de la Grange Cauret. Il a 74 ans et il travaille encore. L’acte dit où il est né et de qui.",
+ [('date','lieu','La date',"le Vingt deuxieme jour du mois d’Août","",[z(570,235,1495,200),z(590,272,1495,238)]),
+  ('decl','temoin','Qui déclare',"Théodore Laurent Hermand […] et Pierre Remy Leclerc","Le premier est son patron, le second son gendre, le mari de Marie Antoinette.",[z(585,545,1495,510),z(590,668,1495,638)]),
+  ('defunt','epoux','Le mort',"Pierre Francois Lepreux âgé de soixante quatorze ans","",[z(590,757,1495,722)]),
+  ('femme','temoin','Sa seconde femme',"marié à Veronique Borel","Geneviève Guidet est donc morte entre 1825 et 1836.",[z(590,838,1495,805)]),
+  ('ne','lieu','Sa naissance',"né à Germigny sous Coulombs","",[z(590,878,1495,845)]),
+  ('metier','lieu','Son travail',"domestique à la Grange Cauret","",[z(590,918,1100,900)]),
+  ('parents','parent','Ses parents',"fils de feu Nicolas Lepreux et Marie Moussard","La même filiation qu’au mariage de 1792.",[z(590,960,1495,925),z(590,1000,800,995)])],
+ ["L’an mil huit cent trente six, {date|le vingt deuxième jour du mois d’août} […] ont comparu {decl|Théodore Laurent Hermand, cultivateur à la Grange Cauret, et Pierre Remy Leclerc, manouvrier à Torcy},",
+  "lesquels nous ont déclaré que {defunt|Pierre François Lepreux, âgé de soixante quatorze ans}, domicilié à la Liguetrie, commune de Chézy-en-Orxois, {femme|marié à Véronique Borel}, âgée de cinquante sept ans, {ne|né à Germigny-sous-Coulombs}, {metier|domestique à la Grange Cauret}, {parents|fils de feu Nicolas Lepreux et de Marie Moussard}, est décédé en la demeure du sieur Hermand."],
+ lieu='Brumetz (Aisne)',date='1836',mots=[['Gendre',"Le mari de sa fille."],['Manouvrier',"Ouvrier payé à la journée."]],
+ apports=[['Prouvé',"La date et le lieu de sa mort, et sa filiation."],['Nouveau',"Son second mariage avec Véronique Borel."]])
+
+z=K(1.1719,h=10)
+P('lepreux-mariage-1704','lepreux-mariage-1704-germigny',"Germigny, 1704 : Antoine et Marguerite",[0,0,1280,849],
+ "Le 29 octobre 1704, Antoine Le Preux, 35 ans, épouse Marguerite des Aulnois, 18 ans. L’acte commence en bas de la page de gauche et finit en haut de celle de droite, où le feu a abîmé le registre.",
+ [('date','lieu','La date',"Le Mercredy vingt neufiesme D’Octobre 1704","",[b(205,666,655,662,9)]),
+  ('antoine','epoux','Le marié',"Antoine le Preux agé de 35 ans ou environ","",[b(560,718,680,716,9),b(205,739,470,734,9)]),
+  ('parents','parent','Ses parents',"fils de feu Faron le Preux et de deffuncte Anne Mouson","Ses deux parents sont morts avant le mariage.",[b(470,734,682,731,9),b(205,756,480,750,9)]),
+  ('marg','epoux','La mariée',"et Marguerite des Aulnois agee de 18 ans","",[b(480,750,682,747,9),b(205,774,420,769,9)]),
+  ('beaux','parent','Ses parents à elle',"fille de Louis des Aulnois mareschal et de Marguerite Lourdelet","Le père est maréchal : il ferre les chevaux.",[b(420,769,680,765,9),b(205,790,500,785,9)]),
+  ('freres','temoin','La famille',"[Jacq]ues et Jean les Preux freres de l’epoux","",[b(751,143,1170,141,10)]),
+  ('signe','temoin','Qui signe',"Anthoinne Le preux","Antoine signe de sa main. Sa femme et sa belle-mère ne savent pas.",[b(1000,212,1162,208,11)])],
+ ["{date|Le mercredi vingt neuvième d’octobre 1704}, après les fiançailles et la publication des bans […] ont été mariés {antoine|Antoine Le Preux, âgé de 35 ans ou environ}, {parents|fils de feu Faron Le Preux et de défunte Anne Mouson}, {marg|et Marguerite des Aulnois, âgée de 18 ans}, {beaux|fille de Louis des Aulnois, maréchal, et de Marguerite Lourdelet} […]",
+  "[…] père et mère de l’épouse, {freres|Jacques et Jean Les Preux, frères de l’époux} […] témoins {signe|qui ont avec nous et les contractants signé, excepté ladite des Aulnois et Lourdelet sa mère. Anthoinne Le Preux}."],
+ lieu=G,date='1704',mots=[['Maréchal',"Le maréchal-ferrant."],['Défunte',"Morte."]],
+ apports=[['Lu',"Les quatre parents."],['Nouveau',"Une génération de plus des deux côtés."]])
+
+z=K(1.1719,h=10)
+P('lepreux-bapteme-1669','lepreux-bapteme-1669-germigny',"Germigny, 1669 : le baptême d’Antoine",[0,0,1280,918],
+ "Le dimanche 13 octobre 1669, on baptise à Germigny un garçon né le 10. C’est Antoine. L’acte est sur la page de droite, au milieu.",
+ [('date','lieu','La date',"Le dimanche treiziesme d’Octobre 1669","",[z(915,265,1400,258)]),
+  ('enfant','epoux','L’enfant',"nay le 10 Anthoine","",[z(920,290,1420,285)]),
+  ('parents','parent','Les parents',"fils legitime de Faron le Preux, et d’Anne Mouson","",[z(920,315,1420,310)]),
+  ('parrains','temoin','Parrain et marraine',"Pierre Collet et Catherine le Tendre","Ils ne savent pas signer.",[z(920,342,1400,338),z(920,368,1420,362)])],
+ ["{date|Le dimanche treizième d’octobre 1669} est baptisé et {enfant|né le 10, Antoine}, {parents|fils légitime de Faron Le Preux et d’Anne Mouson}. {parrains|Son parrain Pierre Collet, et Catherine Le Tendre la marraine}, lesquels ont déclaré ne savoir signer. Lamy."],
+ lieu=G,date='1669',apports=[['Lu',"La date et les parents."],['Recoupé',"Il a 35 ans à son mariage de 1704."]])
+
+z=K(2.419,640,100,h=9)
+P('lepreux-bapteme-1625','lepreux-bapteme-1625-germigny',"Germigny, 1625 : le baptême de Faron",[640,30,1260,500],
+ "Le 21 mars 1625, sous Louis XIII, on baptise Faron, fils d’Antoine Le Preux et de Jeanne du Vaucher. Saint Faron est un évêque de Meaux, et le prénom est courant dans la région.",
+ [('date','lieu','La date',"Le vingt uniesme jour du mois de mars mil six cens vingt cinq","",[z(400,135,1450,128),z(400,175,650,172)]),
+  ('enfant','epoux','L’enfant',"a esté baptizé Faron","",[z(650,172,1000,170)]),
+  ('parents','parent','Les parents',"fils de Anthoine le preux et de Jeanne du Vaucher","Ce sont les plus anciens ancêtres Lepreux lus dans un acte.",[z(1000,170,1470,165),z(440,218,1150,210)]),
+  ('parrains','temoin','Parrain et marraine',"Faron Dumont et Anthoinette le preux","La marraine porte le nom de la famille.",[z(440,262,1470,245)])],
+ ["{date|Le vingt et unième jour du mois de mars mil six cent vingt cinq} {enfant|a été baptisé Faron}, {parents|fils d’Antoine Le Preux et de Jeanne du Vaucher} ses père et mère. {parrains|Son parrain Faron Dumont, et Antoinette Le Preux sa marraine}."],
+ lieu=G,date='1625',apports=[['Lu',"La date et les parents."],['Lecture incertaine',"Le nom du Vaucher."]])
+
+z=K(1.1719,h=10)
+P('lepreux-deces-mouson-1691','lepreux-deces-mouson-1691',"Germigny, 1691 : la mort d’Anne Mouson",[0,0,1280,866],
+ "Anne Mouson meurt le 18 janvier 1691, à environ 55 ans. Son mari Faron est vivant : il est à l’enterrement et il signe.",
+ [('date','lieu','La date',"Le Jeudy dixhuitiesme jour de Janvier 1691","",[z(875,296,1400,290)]),
+  ('anne','epoux','La morte',"Anne Mouson","",[z(1200,342,1400,338)]),
+  ('mari','parent','Son mari',"femme de Faron le Preux agee de cinquante cinq ans ou environ","",[z(870,365,1420,360),z(870,388,1000,388)]),
+  ('neveu','temoin','La famille',"Nicolas Moisson son nepveu","",[z(870,435,1220,432)]),
+  ('signe','temoin','La signature de Faron',"F. Le Preux","La même signature se retrouve en 1695, où un Faron Le Preux est dit oncle et parrain du marié. C’est ce qui permet de rattacher le mari d’Anne au Faron baptisé en 1625.",[z(975,545,1140,545,20)])],
+ ["{date|Le jeudi dix huitième jour de janvier 1691} est décédée et fut inhumée au cimetière de céans […] {anne|Anne Mouson}, {mari|femme de Faron Le Preux, âgée de cinquante cinq ans ou environ} […] ledit Le Preux son mari, {neveu|Nicolas Moisson son neveu} et autres de ses parents et amis ont assisté à son convoi.",
+  "{signe|F. Le Preux}."],
+ lieu=G,date='1691',apports=[['Lu',"La date, l’âge et le mari."],['Très probable',"Que ce Faron soit celui qui est baptisé en 1625."]])
+
+z=K(1.1719,h=9)
+P('lepreux-mariage-1695','lepreux-mariage-1695-germigny',"Germigny, 1695 : l’oncle Faron",[0,0,660,560],
+ "Ce mariage est celui d’un neveu. Il compte parce qu’un second Faron Le Preux, son oncle, y signe.",
+ [('date','lieu','La date',"Le Lundy trente et uniesme et dernier jour de Janvier 1695","",[z(200,45,740,45)]),
+  ('neveu','epoux','Le marié',"Faron Le preux fils de feu Vincent Le Preux","Il porte le prénom de son oncle. Vincent est un frère de Faron.",[z(175,114,700,112)]),
+  ('oncle','parent','L’oncle',"Faron Le Preux son Oncle et Parrein","",[z(170,230,720,226)]),
+  ('signe','temoin','Les deux signatures',"F. Le preux","En haut, le marié. Plus bas, avec un grand paraphe, l’oncle : c’est la même signature qu’à l’enterrement d’Anne Mouson.",[z(310,398,480,398,14),z(380,440,560,440,18)])],
+ ["{date|Le lundi trente et unième et dernier jour de janvier 1695} […] ont été mariés {neveu|Faron Le Preux, fils de feu Vincent Le Preux et de Jeanne Vignette}, âgé de vingt sept ans, et Anne Goussart […] en présence de ladite Jeanne Vignette, et de {oncle|Faron Le Preux son oncle et parrain}.",
+  "{signe|F. Le Preux}."],
+ lieu=G,date='1695',apports=[['Recoupé',"L’oncle signe comme le mari d’Anne Mouson."]])
+
+z=K(3.261,200,230,h=8)
+P('lepreux-mariage-1686','lepreux-mariage-1686-vendrest',"Vendrest, 1686 : quatre lignes pour un mariage",[160,230,700,640],
+ "En février 1686, à Vendrest, Louis des Aulnois épouse Marguerite Lourdelet. Le curé ne nomme pas leurs parents. Les signatures en disent un peu plus.",
+ [('date','lieu','La date',"Le dix neuf feb[vrie]r","Le jour se lit mal.",[z(210,85,620,80)]),
+  ('mari','epoux','Le marié',"Louys des Aulnois","",[z(900,135,1400,122)]),
+  ('femme','epoux','La mariée',"et Marguerite Lourdelet mes paroissiens","",[z(210,178,1100,165)]),
+  ('signe','temoin','Les signatures',"Louis desaulnoi […] Lourdellet […] Claude desaulnoi","Un Julien Lourdelet signe. Marguerite, fille de Pierre Lourdelet et de Chrestienne Capin, baptisée en 1661, avait un frère Julien : c’est peut-être elle.",[z(790,225,1190,232,11),z(200,335,760,340,11),z(840,320,1400,300,11),z(250,440,780,440,11)])],
+ ["{date|Le dix neuf février} 1686 ont été mariés avec toutes les saintes cérémonies de l’Église {mari|Louis des Aulnois} {femme|et Marguerite Lourdelet, mes paroissiens}, en présence des témoins soussignés.",
+  "{signe|Louis Desaulnois, Lourdelet, Julien Lourdelet, Claude Desaulnois}. Caset, curé."],
+ lieu='Vendrest (Seine-et-Marne)',date='1686',apports=[['Lu',"Le mariage et les signatures."],['Probable',"Les parents de Marguerite, d’après un baptême de 1661."]])
+
+z=K(2.344,640,120,h=10)
+P('lepreux-deces-1732','lepreux-deces-aulnois-1732',"Germigny, 1732 : la mort de Louis",[640,100,1280,480],
+ "Louis Desaunois meurt le 5 janvier 1732, à environ 71 ans : il est donc né vers 1661.",
+ [('date','lieu','La date',"L’an mil sept cent trente deux le cinquieme Janvier","",[z(150,285,1300,270)]),
+  ('louis','epoux','Le mort',"Louis Desaunois Laboureur age d’environ soixante & onze ans","",[z(400,322,1330,308),z(150,362,420,358)]),
+  ('famille','parent','Son fils et son gendre',"Jean Desaunois […] son fils & de Nicolas Poncet […] son gendre","Jean a repris le métier de maréchal.",[z(1100,402,1380,398),z(150,478,1350,470),z(150,515,620,510)])],
+ ["{date|L’an mil sept cent trente deux, le cinquième janvier}, est décédé {louis|Louis Desaunois, laboureur, âgé d’environ soixante et onze ans}, après avoir reçu les sacrements, inhumé le même jour en présence de {famille|Jean Desaunois, ci-devant maréchal, son fils, et de Nicolas Poncet, laboureur, son gendre}."],
+ lieu=G,date='1732',apports=[['Lu',"La date et l’âge."]])
+
+z=K(2.344,640,480,h=10)
+P('lepreux-deces-1742','lepreux-deces-lourdelet-1742',"Germigny, 1742 : la mort de Marguerite",[640,470,1280,790],
+ "Dix ans après son mari, Marguerite Lourdelet meurt à environ 83 ans. Ses deux gendres sont là, et Antoine Le Preux signe une dernière fois.",
+ [('date','lieu','La date',"le dix neuf may","L’acte est de 1742.",[z(150,200,1300,190)]),
+  ('marg','epoux','La morte',"Marguerite Lourdelet agée d’environ quatre vingt trois ans veuve de deffunt Louis Desaunois","",[z(700,320,1400,305),z(150,358,1350,345),z(150,437,400,434)]),
+  ('antoine','parent','Ses gendres',"d’Antoine Lepreux & Nicolas Poncet tous deux gendres","Antoine a 72 ans.",[z(1000,432,1400,425),z(150,510,1350,498)]),
+  ('signe','temoin','Les signatures',"Antoine Le preux","La dernière trace écrite d’Antoine vivant.",[z(700,600,1100,590,14)])],
+ ["L’an mil sept cent quarante deux, {date|le dix neuf mai}, est décédée et a été inhumée le lendemain {marg|Marguerite Lourdelet, âgée d’environ quatre vingt trois ans, veuve de défunt Louis Desaunois, maréchal}, en présence de Jean Desaunois son fils, {antoine|d’Antoine Le Preux et Nicolas Poncet, tous deux gendres de la défunte}.",
+  "{signe|Antoine Le Preux}."],
+ lieu=G,date='1742',apports=[['Lu',"La date, l’âge et les gendres."]])

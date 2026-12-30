@@ -2695,25 +2695,25 @@ _cens(1851,'lepreux-recensement-1851-germigny',80,640,68,162,205,262,0,"Le recen
  "Germigny, recensement de 1851",[['Lu',"La veuve et son fils."],['Lecture incertaine',"Son métier."]],'lepreux-rec-1851')
 
 d('lepreux-mariage-1698',SI+'lepreux-mariage-richard-1698-1.jpg',"Germigny, 1698 : la fille du notaire",'8 avril 1698','Germigny-sous-Coulombs (Seine-et-Marne)','',[680,560,1260,830],
- "Avant Antoine, on trouve déjà des Lepreux à Germigny. Jeanne, fille d’un notaire, se marie en 1698. On ne sait pas si elle est parente d’Antoine.",
+ "Avant Antoine, on trouve déjà des Lepreux à Germigny. Jeanne, fille d’un notaire, se marie en 1698. Son père est un frère de Faron : c’est une cousine germaine d’Antoine.",
  [('date','lieu','La date',"Le Mardy huitième jour d’Avril 1698","",[b(640+180/2.2,519+210/2.2,640+1180/2.2,519+160/2.2,9)]),
   ('jeanne','parent','La mariée',"Jeanne Le Preux fille de feu Vincent Le Preux vivant notaire et de Jeanne Vignette","Son père, mort, était notaire.",[b(640+195/2.2,519+455/2.2,640+1230/2.2,519+385/2.2,9),b(640+175/2.2,519+500/2.2,640+1230/2.2,519+420/2.2,9),b(640+170/2.2,519+535/2.2,640+700/2.2,519+505/2.2,9)]),
   ('mari','temoin','Le marié',"Nicolas Richard fils de feu Antoine Richard vivant manouvrier","",[b(640+180/2.2,519+375/2.2,640+1340/2.2,519+300/2.2,9),b(640+190/2.2,519+415/2.2,640+1350/2.2,519+345/2.2,9)])],
  ["{date|Le mardi huitième jour d’avril 1698}, après les fiançailles et la publication des bans […] ont été mariés {mari|Nicolas Richard, fils de feu Antoine Richard, vivant manouvrier}, et de défunte Jeanne Huiart, et {jeanne|Jeanne Le Preux, fille de feu Vincent Le Preux, vivant notaire, et de Jeanne Vignette}, tous de cette paroisse."],
  'Germigny, 5 Mi 3331, vue 134','https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139992/870:991974:18219:139992/900/1440',
- apports=[['Lu',"Les noms des mariés et de leurs parents."],['Pas établi',"Un lien avec Antoine Lepreux."]])
+ apports=[['Lu',"Les noms des mariés et de leurs parents."],['Recoupé',"Cousine d’Antoine, né en 1669."]])
 d('lepreux-deces-jean-1714',SI+'lepreux-deces-jean-1714-1.jpg',"Germigny, 1714 : la mort de Jean",'28 janvier 1714','Germigny-sous-Coulombs (Seine-et-Marne)','',[100,20,660,300],
- "Jean Lepreux, fermier, meurt à trente-six ans. Sa femme et trois frères l’accompagnent au cimetière : Jacques, Antoine et Caron.",
+ "Jean Lepreux, fermier, meurt à trente-six ans. Sa femme et trois frères l’accompagnent au cimetière : Jacques, Antoine et Faron.",
  [('date','lieu','La date',"Le Dimanche vingt huit Janvier 1714","",[b(165,66,640,72,11)]),
   ('jean','epoux','Le mort',"Jean Le Preux fermier de bois Boulare agé de trente six ans","Il est né vers 1678. Boulare est un lieu de la paroisse de Germigny.",[b(172,128,645,132,11),b(172,148,645,152,11)]),
   ('femme','temoin','Sa femme',"Catherine Mareau sa femme","",[b(172,169,482,173,11)]),
-  ('freres','parent','Les frères',"Jacques Antoine et Caron les Preux ses frères","Très probablement l’Antoine de la lignée : c’est le seul Antoine Lepreux adulte que l’on voit alors à Germigny.",[b(484,170,645,173,11),b(172,190,500,194,11)]),
+  ('freres','parent','Les frères',"Jacques Antoine et Faron les Preux ses frères","C’est l’Antoine de la famille : à son mariage, en 1704, Jacques et Jean sont dits ses frères.",[b(484,170,645,173,11),b(172,190,500,194,11)]),
   ('signe','temoin','Les signatures',"Jacques Le Preux […] Antoine Le Preux","Antoine sait signer.",[b(420,258,620,262,13),b(420,283,620,287,13)])],
- ["{date|Le dimanche vingt huit janvier 1714}, à une heure après minuit, décéda après avoir reçu le saint viatique et l’extrême-onction, et fut inhumé le vingt neuf, {jean|Jean Le Preux, fermier de Bois-Boulare, âgé de trente six ans}. {femme|Catherine Mareau sa femme}, {freres|Jacques, Antoine et Caron les Preux ses frères} ont assisté à son inhumation et signé, excepté ladite Mareau qui a dit ne savoir signer.",
+ ["{date|Le dimanche vingt huit janvier 1714}, à une heure après minuit, décéda après avoir reçu le saint viatique et l’extrême-onction, et fut inhumé le vingt neuf, {jean|Jean Le Preux, fermier de Bois-Boulare, âgé de trente six ans}. {femme|Catherine Mareau sa femme}, {freres|Jacques, Antoine et Faron les Preux ses frères} ont assisté à son inhumation et signé, excepté ladite Mareau qui a dit ne savoir signer.",
   "{signe|Jacques Le Preux, Antoine Le Preux}."],
  'Germigny, 5 Mi 3332, vue 57','https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/139993/870:991974:18219:139993/900/1440',
  mots=[['Viatique',"La communion donnée à un mourant."]],
- apports=[['Lu',"La mort de Jean et ses trois frères."],['Très probable',"Que cet Antoine soit le père de Nicolas."]])
+ apports=[['Lu',"La mort de Jean et ses trois frères."],['Recoupé',"Cet Antoine est le père de Nicolas."]])
 
 d('lepreux-bapteme-francois-1714',SI+'lepreux-bapteme-francois-1714-1.jpg',"Germigny, 1714 : le frère aîné de Nicolas",'22 septembre 1714','Germigny-sous-Coulombs (Seine-et-Marne)','',[40,515,660,720],
  "Onze ans avant Nicolas, Antoine et Marguerite ont déjà un fils, François.",
@@ -3126,3 +3126,4 @@ import pages_rapinat  # papiers Rapinat annotés (fichier à part)
 import pages_floquet  # papiers Floquet annotés (fichier à part)
 import pages_beaujard  # papiers Beaujard annotés (fichier à part)
 import pages_beaujard_free  # actes Beaujard photographiés par des particuliers, source citée
+import pages_lepreux  # actes Lepreux du 30/12
