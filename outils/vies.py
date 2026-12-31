@@ -347,7 +347,7 @@ Ni son baptême ni son mariage n'ont été retrouvés, malgré la lecture des re
 @michel
 Jeanne naît à Mézilhac le 30 septembre 1767 et elle est baptisée le lendemain. Son grand-père Vincent Volle est son parrain. En 1809, elle vit au mas de La Feuille : elle est témoin de la naissance de Marianne Michel, sans doute sa nièce. Elle meurt en 1832.
 @jacquesvo
-Jacques vit à La Feuille en 1754, puis à la grange de Combechave, à Mézilhac. Il a au moins onze enfants avec Suzanne Chambonnet, dont les jumeaux Jean et Marie, nés en juin 1775. Une première Françoise meurt en 1773, à environ 18 ans. Il est très probablement le second fils Jacques de Gabriel Volle et d'Antoinette Nury, né au Pré la Motte le 4 mars 1725. Son frère aîné, Jacques lui aussi, vit au mas de Pralamotte avec Marie Dumas et meurt en 1773. Le Jacques Volle mort à Sardiges en 1784 est un autre homme, marié à Anne Maza. Aucun acte lu ne nomme les parents du mari de Suzanne.
+Jacques vit à La Feuille en 1754, puis à la grange de Combechave, à Mézilhac. Il a au moins onze enfants avec Suzanne Chambonnet, dont les jumeaux Jean et Marie, nés en juin 1775. Une première Françoise meurt en 1773, à environ 18 ans. Son contrat de mariage, du 23 janvier 1753, le dit fils de Gabriel Volle et d'Antoinette Nury : c'est le second des deux Jacques, né au Pré la Motte le 4 mars 1725. Son frère aîné, Jacques lui aussi, vit au mas de Pralamotte avec Marie Dumas et meurt en 1773. Le Jacques Volle mort à Sardiges en 1784 est un autre homme, marié à Anne Maza.
 @louisl
 Louis naît à Lucy-le-Bocage, dans l'Aisne. Il mesure 1,73 m et fait son service au 67e régiment d'infanterie, de 1905 à 1907.
 Il entre à la Compagnie de l'Est. En 1912, il est lampiste : il s'occupe des lampes des gares et des trains. Pendant toute la guerre, l'armée le laisse au chemin de fer.
@@ -855,11 +855,11 @@ Marguerite est la femme de Pierre Roux, de La Faurie. On la connaît par le mari
 @jacques1711
 Jacques naît au Pré la Motte le 1er novembre 1711. C'est très probablement lui qui épouse Marie Dumas en 1735 et vit à Pralamotte. Son fils André se marie en 1772 avec Marie Anne Chambonnet. C'est une branche cousine de celle de Camille.
 @pchamb
-Pierre est le fils de Jacques Chambonnet et de Françoise Charreyre. Il épouse Jeanne Ville en 1727 et vit à La Feuille. Il est très probablement le père de Suzanne.
+Pierre est le fils de Jacques Chambonnet et de Françoise Charreyre. Il épouse Jeanne Ville en 1727 et vit à La Feuille. Il est le père de Suzanne, et meurt avant son contrat de mariage de janvier 1753.
 @jville
 Jeanne est la femme de Pierre Chambonnet. Elle a Françoise en 1728 et Suzanne en 1732. En 1754, une Jeanne Ville est marraine du fils aîné connu de Suzanne.
 @chambonnet
-Suzanne est très probablement née à La Feuille le 18 février 1732, de Pierre Chambonnet et de Jeanne Ville. Elle vit à Combechave, un hameau de Mézilhac, avec Jacques Volle. Entre 1772 et 1778, elle fait baptiser au moins cinq enfants, dont des jumeaux, Jean et Marie, nés le 17 juin 1775. Les aînés servent de parrain et de marraine aux petits. Son fils Pierre est l'ancêtre de Camille.
+Suzanne est née à La Feuille le 18 février 1732, de Pierre Chambonnet et de Jeanne Ville. Elle épouse Jacques Volle avec un contrat signé le 23 janvier 1753. Elle vit à Combechave, un hameau de Mézilhac, avec Jacques Volle. Entre 1772 et 1778, elle fait baptiser au moins cinq enfants, dont des jumeaux, Jean et Marie, nés le 17 juin 1775. Les aînés servent de parrain et de marraine aux petits. Son fils Pierre est l'ancêtre de Camille.
 @jacquesmi
 Jacques est le père de Jeanne Michel, baptisée à Mézilhac en 1767. C'est très probablement lui aussi qui fait baptiser un fils, Jean Antoine, en août 1773.
 @jeannevo
@@ -1574,19 +1574,23 @@ Michel Girault est manouvrier à Dhuisy. Veuf de Marie Poupart, il consent en 17
 @claudefc
 Claude Fallet naît à Vendrest le 9 novembre 1724. Orphelin et mineur, il épouse Madeleine Maillard à Dhuisy en janvier 1747, avec son oncle maternel François Vol pour curateur. Leur fils Claude naît en 1748. Il ne signe pas.
 @mmaillard
-Madeleine Maillard est la fille de Pierre Maillard et de Madeleine Sort. Elle épouse Claude Fallet à Dhuisy en 1747, à 26 ans. Son père est déjà mort, sa mère est présente.
+Madeleine Maillard est la fille de Pierre Maillard et de Madeleine Noel. Elle épouse Claude Fallet à Dhuisy en 1747, à 26 ans. Son père est déjà mort, sa mère est présente.
 @sebfallet
-Sébastien Fallet est baptisé à Vendrest en janvier 1688, fils de Jean Fallet et de Marguerite Levasseur. Avec Marie Vol, il a un fils, Claude, né en 1724. Il est mort avant le mariage de celui-ci, en 1747.
+Sébastien Fallet est baptisé à Vendrest en janvier 1688, fils de Jean Fallet et de Marguerite Levasseur. Il est déjà veuf quand il épouse Marie Madeleine Lalitte à Chamigny, en septembre 1711, et il signe. Plus tard, avec Marie Vol, il a un fils, Claude, né en 1724. Il est mort avant le mariage de celui-ci, en 1747.
 @marievol
 Marie Vol, qu’on écrit aussi Volle, est la femme de Sébastien Fallet et la sœur de François Vol, laboureur à Crépoil. Elle est morte avant 1747.
 @jeanfallet
-Jean Fallet et Marguerite Levasseur font baptiser leur fils Sébastien à Vendrest en 1688. Ce sont les plus anciens Fallet de la famille lus dans un acte.
+Jean Fallet épouse Marguerite Levasseur à Vendrest le 18 juin 1685, et il signe l’acte. Leur fils Sébastien y est baptisé en 1688. Ce sont les plus anciens Fallet de la famille lus dans les actes.
 @mlevasseur
-Marguerite Levasseur est la femme de Jean Fallet et la mère de Sébastien, baptisé à Vendrest en 1688.
+Marguerite Levasseur épouse Jean Fallet à Vendrest en juin 1685. Elle est la mère de Sébastien, baptisé en 1688.
 @pmaillard
 Pierre Maillard est le père de Madeleine. Il est mort avant son mariage, en 1747.
-@msort
-Madeleine Sort est la veuve de Pierre Maillard. En 1747, à Dhuisy, elle consent au mariage de sa fille.
+@mpoupart
+Marie Poupart est la femme de Michel Girault, manouvrier à Dhuisy, et la mère de Madeleine. Elle meurt en décembre 1734, à 58 ans. Son frère Louis est à son enterrement.
+@mmlalitte
+Marie Madeleine Lalitte, fille de feu Pierre Lalitte, épouse Sébastien Fallet à Chamigny en 1711. Elle n’est pas une ancêtre : Claude, né en 1724, est le fils de Marie Vol.
+@mnoel
+Madeleine Noel est la veuve de Pierre Maillard. En 1747, à Dhuisy, elle consent au mariage de sa fille.
 @vguidet
 Vincent Guidet est manouvrier à Courmont. Avec Marie Anne Vaudron, il a un fils, Nicolas, né en 1739. Il meurt le 27 octobre 1750, à 56 ans environ. Ses parents ne sont pas trouvés : le registre a des lacunes.
 @mavaudron

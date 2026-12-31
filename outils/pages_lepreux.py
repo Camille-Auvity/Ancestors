@@ -230,8 +230,8 @@ P('fallet-mariage-1747','fallet-mariage-1747-dhuisy',"Dhuisy, 1747 : Claude et M
   ('epoux','epoux','Le marié',"Claude Fallet fils mineur agé de vingt deux ans","Il est mineur : on l’est alors jusqu’à 25 ans.",[b(990,640,1228,642,11),b(712,659,900,664,11)]),
   ('parents','parent','Ses parents',"de deffunt Sebastien Fallet et de deffunte Marie vol","Les deux sont morts.",[b(905,664,1245,675,11),b(712,682,830,686,11)]),
   ('mariee','epoux','La mariée',"Madeleine Mailliart fille majeure agé de vingt six ans","",[b(1060,698,1232,702,11),b(712,712,940,719,11)]),
-  ('beaux','parent','Ses parents à elle',"de deffunt Pierre Mailliart et de Madeleine Sort","Sa mère est vivante : elle est présente.",[b(945,719,1235,728,11),b(712,737,900,741,11)])],
- ["{date|L’an mil sept cent quarante sept, le neuvième janvier}, après la publication du ban du futur mariage entre {epoux|Claude Fallet, fils mineur âgé de vingt deux ans}, {parents|de défunt Sébastien Fallet et de défunte Marie Vol, ses père et mère}, d’une part, et {mariee|Madeleine Maillard, fille majeure âgée de vingt six ans}, {beaux|de défunt Pierre Maillard et de Madeleine Sort, ses père et mère}, d’autre part […]"],
+  ('beaux','parent','Ses parents à elle',"de deffunt Pierre Mailliart et de Madeleine Noel","Sa mère est vivante : elle est présente. Son nom est le même que celui d’un témoin, Roch Noel.",[b(945,719,1235,728,11),b(712,737,900,741,11)])],
+ ["{date|L’an mil sept cent quarante sept, le neuvième janvier}, après la publication du ban du futur mariage entre {epoux|Claude Fallet, fils mineur âgé de vingt deux ans}, {parents|de défunt Sébastien Fallet et de défunte Marie Vol, ses père et mère}, d’une part, et {mariee|Madeleine Maillard, fille majeure âgée de vingt six ans}, {beaux|de défunt Pierre Maillard et de Madeleine Noel, ses père et mère}, d’autre part […]"],
  lieu='Dhuisy (Seine-et-Marne)',date='1747',mots=[['Ban',"L’annonce du mariage à la messe."],['Défunt',"Mort avant ce jour."]],
  apports=[['Nouveau',"Les parents de Claude Fallet et de Madeleine Maillard."]])
 
@@ -239,9 +239,9 @@ page('fallet-mariage-1747-suite','fallet-mariage-1747-dhuisy',SI+'fallet-mariage
  "La suite de l’acte : l’oncle de Claude, frère de sa mère, est son curateur. La mère de la mariée consent, et son frère signe parmi les témoins.",
  [('curateur','parent','L’oncle curateur',"du consentement de François vol oncle maternel et Curateur de l’époux","Un curateur veille sur un mineur orphelin.",[b(75,104,617,90,12),b(75,132,330,124,12)]),
   ('laboureur','lieu','Où il vit',"laboureur demeurant à Crepoil","Ajouté en renvoi à la fin de l’acte.",[b(420,434,620,427,12),b(85,462,330,457,12)]),
-  ('mere','parent','La mère de la mariée',"presente et consentante Madeleine Sort mere de l’epouse","",[b(75,187,617,160,12)]),
+  ('mere','parent','La mère de la mariée',"presente et consentante Madeleine Noel mere de l’epouse","",[b(75,187,617,160,12)]),
   ('temoins','temoin','Les témoins',"Roch Mailliart frere de ladite epouse […] Antoine Bonnet maitre d’ecole","Le frère, des manouvriers, un berger et le maître d’école.",[b(78,212,617,190,12),b(85,240,620,220,12),b(85,262,620,248,12)])],
- ["[…] par paroles de présent audit mariage, et leur ai donné la bénédiction nuptiale, {curateur|du consentement de François Vol, oncle maternel et curateur de l’époux}, {laboureur|laboureur demeurant à Crépoil}, {mere|présente et consentante Madeleine Sort, mère de l’épouse}, en présence de {temoins|Roch Maillard, frère de ladite épouse, de Roch Noël, d’Antoine Pogart, manouvriers de cette paroisse, de Jean Toupry, berger, d’Antoine Bonnet, maître d’école} […]"],
+ ["[…] par paroles de présent audit mariage, et leur ai donné la bénédiction nuptiale, {curateur|du consentement de François Vol, oncle maternel et curateur de l’époux}, {laboureur|laboureur demeurant à Crépoil}, {mere|présente et consentante Madeleine Noel, mère de l’épouse}, en présence de {temoins|Roch Maillard, frère de ladite épouse, de Roch Noel, d’Antoine Pogart, manouvriers de cette paroisse, de Jean Toupry, berger, d’Antoine Bonnet, maître d’école} […]"],
  lieu='Dhuisy (Seine-et-Marne)',date='1747',mots=[['Curateur',"Celui qui veille sur les intérêts d’un mineur sans parents."],['Manouvrier',"Ouvrier payé à la journée."]],
  apports=[['Nouveau',"François Vol, oncle maternel, laboureur à Crépoil."]])
 
@@ -309,3 +309,34 @@ P('dolle-bapteme-1776','dolle-bapteme-1776-priez',"Priez, 1776 : un fils Dollé"
  ["{date|L’an mil sept cent soixante seize, le onzième jour de janvier}, […] acquiesçant à la demande {cure|que nous a fait faire le sieur Druillet, curé de Neuilly Saint Front}, a été baptisé dans notre église {enfant|Jean Baptiste, né du même jour au matin}, du légitime mariage de {parents|François Dolé, manouvrier à Remontvoisin, paroisse dudit Neuilly, et de Marie Madeleine Claret sa femme}. {parrain|Le parrain a été Jean Baptiste Claret, fils de Jean Claret, aussi manouvrier, qui a signé avec nous} ; {marraine|la marraine Marie Jeanne Bourguin, fille de Louis Bourguin, charpentier} […]"],
  lieu='Priez (Aisne)',date='1776',mots=[['Acquiesçant',"Acceptant."],['Manouvrier',"Ouvrier payé à la journée."]],
  apports=[['Nouveau',"La naissance de Jean Baptiste, et les Dollé à Remontvoisin dès 1776."]])
+
+P('fallet-mariage-1711','fallet-mariage-1711-chamigny',"Chamigny, 1711 : Sébastien, veuf",[70,515,650,845],
+ "Le 22 septembre 1711, à Chamigny, Sébastien Fallet, de Vendrest, épouse Marie Madeleine Lalitte. L’acte le dit déjà veuf : il a donc été marié avant 23 ans. Elle n’est pas une ancêtre.",
+ [('date','lieu','La date',"Aujourd’huy 22e du mois et an que dessus","Septembre 1711.",[b(100,527,610,524,11)]),
+  ('epoux','epoux','Le marié',"Sebastien Falet homme vefue de la paroisse de Vendrest","« Vefue » : veuf.",[b(95,625,600,625,11),b(95,649,210,649,11)]),
+  ('mariee','epoux','La mariée',"Marie magdelaine lalitte fille majeur","",[b(230,647,590,645,11)]),
+  ('beaux','parent','Ses parents à elle',"de feu pierre lalitte et de marie […] sa femme","Le nom de la mère est taché.",[b(95,674,620,672,11),b(95,697,260,698,11)]),
+  ('signature','temoin','Il signe',"sebastien falle","La signature du marié, au bas de l’acte.",[b(140,806,500,797,20)])],
+ ["{date|Le vingt deuxième du mois de septembre 1711}, après les fiançailles célébrées et les bans publiés comme de coutume, j’ai, prêtre curé soussigné, reçu au sacrement de mariage {epoux|Sébastien Falet, homme veuf de la paroisse de Vendrest}, et {mariee|Marie Magdelaine Lalitte, fille majeure} {beaux|de feu Pierre Lalitte et de Marie […] sa femme}, de cette paroisse, en présence des parents et amis des deux parties, qui ont signé avec nous, à l’exception de l’épouse […] {signature|Sébastien Falle} (signature)"],
+ lieu='Chamigny (Seine-et-Marne)',date='1711',mots=[['Ban',"L’annonce du mariage à la messe."],['Feu',"Mort."]],
+ apports=[['Nouveau',"Sébastien a été marié au moins trois fois : avant 1711, en 1711, puis avec Marie Vol."]])
+
+P('fallet-mariage-1685','fallet-mariage-1685-vendrest',"Vendrest, 1685 : Jean et Marguerite",[285,630,645,745],
+ "Le 18 juin 1685, à Vendrest, Jean Fallet épouse Marguerite Levasseur. L’acte tient en trois lignes et ne nomme pas leurs parents. Jean signe.",
+ [('date','lieu','La date',"Le 18. juin","L’année est écrite en tête de la page voisine et du registre.",[b(315,648,400,646,9)]),
+  ('epoux','epoux','Les mariés',"Jean falla et marguerit Levasseur","",[b(465,661,625,657,9),b(305,678,380,677,9)]),
+  ('temoins','temoin','Les témoins',"en presence des temoins soubsignez","",[b(385,676,600,670,9)]),
+  ('signature','temoin','Il signe',"Jean falla","Le plus ancien Fallet dont on voie l’écriture.",[b(330,708,425,702,13)])],
+ ["{date|Le 18 juin} ont été mariés avec toutes les saintes cérémonies de l’Église {epoux|Jean Falla et Marguerite Levasseur} {temoins|en présence des témoins soussignés}. {signature|Jean Falla} (signature)"],
+ lieu='Vendrest (Seine-et-Marne)',date='1685',apports=[['Nouveau',"La date du mariage des plus anciens Fallet lus dans les actes."]])
+
+P('poupart-deces-1734','poupart-deces-1734-dhuisy',"Dhuisy, 1734 : la mort de Marie Poupart",[680,395,1225,595],
+ "Le 6 décembre 1734, à Dhuisy, on enterre Marie Poupart, femme de Michel Girault, à 58 ans. Son mari et son frère Louis sont présents.",
+ [('date','lieu','La date',"Le sixieme decembre mil sept cent trente quatre","",[b(712,402,1195,415,11)]),
+  ('defunte','epoux','La défunte',"Marie Poupart femme de Michel Giraut","",[b(890,455,1195,465,11),b(700,476,800,478,11)]),
+  ('age','epoux','Son âge',"aagée de cinquante huit ans","Elle est donc née vers 1676.",[b(1105,488,1215,490,11),b(700,500,870,503,11)]),
+  ('famille','parent','Son mari et son frère',"en presence dudit son mari de Louis Poupart son frere","Le frère n’était pas connu.",[b(875,505,1215,512,11),b(700,522,1000,526,11)]),
+  ('signature','temoin','Les signatures',"Michel Giraut  Nicolas Charbonnier","Michel Girault sait signer.",[b(850,575,1215,582,15)])],
+ ["{date|Le sixième décembre mil sept cent trente quatre} est décédée et a été inhumée dans le cimetière de cette paroisse {defunte|Marie Poupart, femme de Michel Giraut}, manouvrier de cette paroisse, {age|âgée de cinquante huit ans}, {famille|en présence dudit son mari, de Louis Poupart, son frère}, de Nicolas Charbonnier, manouvrier de cette paroisse, qui ont signé. {signature|Michel Giraut, Nicolas Charbonnier} (signatures)"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1734',mots=[['Manouvrier',"Ouvrier payé à la journée."]],
+ apports=[['Nouveau',"La mort de Marie Poupart, son âge et son frère Louis."]])

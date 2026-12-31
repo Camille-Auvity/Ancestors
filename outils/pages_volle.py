@@ -467,7 +467,57 @@ d('volle-mariage-1702',_AN+'Mariage-Gabriel-Volle-x-Antoinette-Nury-1702-Mezilha
   ('mariee','epoux','La mariée',"antoinete Nury de la Viole","",[l[3](150,450)]),
   ('temoins','temoin','Les témoins',"Jean Nury et Jaques Chasson, Jean et Simon Malartre","Aucun ne signe.",[l[5](300,690),l[6](62,330)])],
  ["{date|Le vinteneufviesme nouvembre de l'an mil sept cens deux}, apres les fiancailles faites et bans de mariage publiés (…) entre {marie|quabriel Vole habitant au Pré la Mote} d'une part, et {mariee|antoinete Nury de la Viole}, d'eux tous deux de cette parroisse, d'aultre (…), les ay mariés (…) en presence de {temoins|Jean Nury et Jaques Chasson, Jean Malartre et Simon Malartre}, illiteres. Teyssier, prieur."],
- _R0+'284',_L0+'284',mots=[['Bans',"L’annonce du mariage à l’église, plusieurs dimanches de suite."]],apports=[['Lu',"Les deux époux et leurs lieux."],['Non nommés',"Leurs parents."]])
+ _R0+'284',_L0+'284',mots=[['Bans',"L’annonce du mariage à l’église, plusieurs dimanches de suite."]],apports=[['Lu',"Les deux époux et leurs lieux."],['Non nommés',"Leurs parents. Le contrat du 9 novembre 1702 les donne."]])
+
+# ---------- Les contrats chez les notaires de Marcols (31/12) : 1702 et 1753
+_C53=_AN+'Contrat-mariage-Jacques-Volle-x-Suzanne-Chambonnet-1753-Lafont-2E9217-'
+_C02=_AN+'Contrat-mariage-Gabriel-Volle-x-Antoinette-Nury-1702-Gerland-2E9209-'
+_SL='Archives départementales de l’Ardèche, notaire Pierre Lafont, à Marcols, 2 E 9217, ';_KL=_K+'vtaf064c5bb62c42c87'
+_SG='Archives départementales de l’Ardèche, notaire Jacques Gerland, à Marcols, 2 E 9209, ';_KG=_K+'vta49c1408f99dfe076'
+l=[_L(250,337,1078,323),_L(250,384,1075,351),_L(250,426,1043,398),_L(253,467,1082,441),_L(250,509,1078,487),_L(250,548,1086,526),_L(250,590,1057,562),_L(250,630,1043,601),_L(246,665,1036,641),_L(246,708,1029,680),_L(246,737,993,723),_L(246,773,1043,759)]
+m=[_L(243,1112,1060,1097),_L(243,1159,1000,1142),_L(243,1198,1071,1184),_L(243,1241,979,1234),_L(243,1284,1050,1266),_L(243,1326,1086,1309)]
+d('volle-contrat-1753',_C53+'f140v.jpg',"Le contrat de Jacques et de Suzanne",'23 janvier 1753','Mézilhac (Ardèche)','jacquesvo chambonnet gabv1678 nury pchamb jville jacques1711 francoisech',[190,295,1110,1345],
+ "La page qui manquait. Avant de se marier, Jacques et Suzanne passent devant le notaire, et le notaire nomme leurs parents. La date du 23 janvier est écrite en bas de la page précédente.",
+ [('jacques','epoux','Le marié',"Jacques Volle fils legitime de feu gabriel et antoinete nury","Son père est mort. Il habite le mas de Pralamotte.",[l[2](545,1043),l[3](255,700)]),
+  ('suzanne','epoux','La mariée',"Susanne Chambonnet fille legitime de feu pierre et Jeanne ville","Elle habite La Feuille. Son père est mort lui aussi.",[l[4](610,1078),l[5](250,900)]),
+  ('frere','parent','Le frère',"de Jacques Volle son frere dud mas de pelamote","Le marié vient avec son frère aîné, qui s’appelle comme lui.",[l[8](250,1036)]),
+  ('mere','parent','La mère et le futur beau-frère',"lad Ville sa mere, andre chassons, fiance de francoise Chambonnet","André Chasson doit épouser Françoise, la sœur de Suzanne.",[l[10](250,993),l[11](250,1043)]),
+  ('dot','lieu','La part du marié',"la somme de trois cens trente livres","Le frère aîné donne à Jacques sa part de l’héritage de leur père.",[m[4](800,1050),m[5](245,520)])],
+ ["Jour du mois de Janvier avant midy, pardevant nous notaire royal (…), establys en leurs personnes {jacques|Jacques Volle fils legitime de feu Gabriel et Antoinete Nury}, du mas de Prelamote, paroisse de Mesilhac, d’une part, et {suzanne|Susanne Chambonnet, aussy fille legitime de feu Pierre et Jeanne Ville}, du mas de la Feuille (…), procedant led. Volle de l’avis et conseil {frere|de Jacques Volle son frere dud. mas de Pelamote}, ici present, et lad. Chambonnet de celuy {mere|de lad. Ville sa mere, d’André Chassons (…), fiancé de Francoise Chambonnet, sœur de la susd.} (…)",
+  "(…) led. Jacques Volle (…) a donné et constitué aud. Jacques Volle son frere, fiancé, pour ses droits de legitime paternelle ou interets d’iceux, {dot|la somme de trois cens trente livres} (…)."],
+ _SL+'f° 140 v° (vue 283)',_KL,
+ mots=[['Feu, feue',"Déjà mort, déjà morte."],['Mas',"Une ferme isolée ou un petit hameau."],['Légitime',"La part minimale de l’héritage des parents qui revient à chaque enfant."],['Livre',"La monnaie avant la Révolution."]],
+ apports=[['Prouvé',"Les quatre parents, et que le mari de Suzanne est le Jacques né en 1725."],['Lu',"Le frère, la sœur et son fiancé."]])
+
+n=[_L(144,904,940,880),_L(140,946,960,924),_L(152,988,984,956),_L(148,1032,1000,1000),_L(148,1072,1008,1040),_L(140,1116,992,1076),_L(140,1156,1008,1116)]
+d('volle-contrat-1753-dot',_C53+'f141.jpg',"La dot de Suzanne",'23 janvier 1753','Mézilhac (Ardèche)','chambonnet pchamb jville francoisech',[90,860,1090,1280],
+ "La page suivante. Du côté de Suzanne, ce sont sa mère et le fiancé de sa sœur qui paient, car sa sœur Françoise hérite du père.",
+ [('payeurs','parent','Qui paie',"lad Ville et led andre chassons futur espoux de lad francoise chambonnet","La mère et le futur beau-frère.",[n[0](330,940),n[1](145,700)]),
+  ('heritiere','parent','L’héritière',"heritiere […] du feu pierre chambonnet leur pere","Françoise reçoit les biens du père, à charge de payer la part de sa sœur.",[n[1](700,960),n[2](150,720)]),
+  ('dot','lieu','La somme',"la somme de deux cens cinquante livres","La part de Suzanne sur les biens de son père, payée en trois fois jusqu’en 1754.",[n[5](150,740)])],
+ ["(…) {payeurs|lad. Ville et led. André Chassons, futur espoux de lad. Françoise Chambonnet}, {heritiere|heritiere (…) dud. feu Pierre Chambonnet leur pere}, lesquels de leur bon gré ont donné et constitué a lad. Susanne Chambonnet fiancée, pour ses droits de legitime paternelle, {dot|la somme de deux cens cinquante livres}, laquelle led. André Chassons promet payer aud. Volle fiancé (…)."],
+ _SL+'f° 141 (vue 284)',_KL,apports=[['Lu',"La somme, ceux qui la paient et les échéances."]])
+
+c=[_L(300,1083,1104,1095),_L(308,1118,1108,1137),_L(308,1152,1108,1183),_L(308,1195,1100,1222),_L(312,1229,1108,1256),_L(315,1297,1100,1297),_L(319,1328,1120,1332),_L(315,1370,1100,1374),_L(315,1412,1100,1405)]
+d('volle-contrat-1702',_C02+'f56v.jpg',"Le contrat de Gabriel et d’Antoinette",'9 novembre 1702','Marcols (Ardèche)','gabv1678 nury jheanv chiraussel jnury aulanier',[260,980,1125,1450],
+ "Vingt jours avant leur mariage à l’église, Gabriel et Antoinette signent leur contrat chez le notaire. Il nomme leurs quatre parents.",
+ [('gabriel','epoux','Le marié',"gabriel Volle fils naturel et legitime de feu Jean et delphine Chiraussel","Jhean est mort en 1701.",[c[2](640,1108),c[3](310,860)]),
+  ('antoinette','epoux','La mariée',"antoinette nurit aussy fille legitime de Jacques et felix aulanier","Félix est ici un prénom de femme.",[c[4](660,1108),c[5](315,780)]),
+  ('lieu','lieu','Leurs maisons',"du lieu du prelamotte … habitante de la grange de la Vialle","Le Pré la Motte pour lui, la grange de la Viole pour elle.",[c[3](870,1100),c[5](790,1100),c[6](320,560)]),
+  ('oncle','temoin','L’oncle',"de lavis et permission de Jacques Chiraussel son oncle","Gabriel n’a plus son père : son oncle lui donne la permission.",[c[7](320,1100),c[8](315,620)])],
+ ["Mariage de Gabriel Volle et Antoinette Nurit.","L’an mil sept cens deux et le neufviesme jour du mois de novembre apres midy (…), establys en leurs personnes {gabriel|Gabriel Volle fils naturel et legitime de feu Jean et Delphine Chiraussel}, du lieu du Prelamotte, paroisse de Mesilhac, d’une part, et {antoinette|Antoinette Nurit, aussy fille legitime de Jacques et Felix Aulanier}, {lieu|habitante de la grange de la Vialle} (…), {oncle|led. Gabriel Volle de l’avis et permission de Jacques Chiraussel son oncle} (…)."],
+ _SG+'f° 56 v° (vue 265)',_KG,
+ mots=[['Contrat de mariage',"L’accord sur les biens, signé chez le notaire avant la cérémonie."]],apports=[['Lu',"Les quatre parents, les deux maisons et l’oncle."]])
+
+q=[_L(140,332,852,308),_L(192,372,860,340),_L(192,416,908,384),_L(192,464,908,428),_L(192,504,1032,472),_L(192,552,1036,512),_L(192,596,1036,564),_L(192,644,1028,608),_L(192,688,1028,652)]
+d('aulanier-quittance-1702',_AN+'Quittance-Nury-Bonnefoy-succession-Aulanier-1702-Gerland-2E9209-f42v.jpg',"Une génération de plus : les Aulanier",'2 mars 1702','Marcols (Ardèche)','aulanier jnury paulan lgiraud',[90,170,1090,700],
+ "Huit mois avant le mariage de sa fille, Jacques Nury vend la part d’héritage de sa femme. L’acte nomme les parents de Félix, déjà morts.",
+ [('date','lieu','La date',"mil sept cens deux et le second jour du mois de mars","",[q[0](330,852),q[1](200,330)]),
+  ('maris','epoux','Les deux maris',"Jacques nurit mary de felix aulanier et louis bonnefoy mary de louise aulanier","Ils agissent pour leurs femmes, deux sœurs.",[q[2](660,908),q[3](195,908)]),
+  ('parents','parent','Les parents',"biens de feus pierre aulagnier et louise giraude leur pere et mere","Pierre Aulanier et Louise Giraud sont les plus anciens de cette branche.",[q[8](192,1028)])],
+ ["L’an {date|mil sept cens deux et le second jour du mois de mars} avant midy (…), establis en leurs personnes {maris|Jacques Nurit mary de Felix Aulanier et Louis Bonnefoy mary de Louise Aulanier}, habitans de la paroisse de Mesilhac (…), ont remis, cedé et transporté a Estienne Chaudouard (…) les droitz de legitime appartenant ausd. Aulagniers leurs femmes sur les {parents|biens de feus Pierre Aulagnier et Louise Giraude, leur pere et mere} (…)."],
+ _SG+'f° 42 v° (vue 250)',_KG,
+ mots=[['Cession de droits',"Vendre à un autre la part qu’on attend d’un héritage."]],apports=[['Lu',"Les parents de Félix Aulanier et sa sœur Louise."],['Prix',"63 livres pour les deux sœurs."]])
 
 # 1705
 l=[_L(70,782,1050,768),_L(70,818,1055,800),_L(65,850,1050,832),_L(60,880,1000,862),_L(60,912,960,893),_L(140,1000,640,996),_L(140,1026,640,1022)]
@@ -508,14 +558,14 @@ d('volle-bapteme-1711',_AN+'Bapteme-Jacques-Volle-aine-1711-Mezilhac-vue61.jpg',
 # 1725
 l=[_L(173,588,1040,558),_L(160,611,1047,575),_L(156,634,1043,590),_L(156,657,1030,610),_L(151,679,669,653)]
 d('volle-bapteme-1725',_AN+'Bapteme-Jacques-Volle-1725-Mezilhac-vue185.jpg',"Jacques, le second, au Prat la Mounte",'5 mars 1725','Mézilhac (Ardèche)','jacquesvo gabv1678 nury',[130,540,1070,710],
- "Treize ans après l’aîné, Gabriel et Antoinette ont un autre Jacques. C’est très probablement l’ancêtre de Camille, marié à Suzanne Chambonnet.",
+ "Treize ans après l’aîné, Gabriel et Antoinette ont un autre Jacques. C’est l’ancêtre de Camille, marié à Suzanne Chambonnet.",
  [('date','lieu','La date',"le cinquiesme jour du mois de mars","1725.",[l[0](540,940)]),
   ('fils','epoux','Jacques',"Jacques Vole né le jour d'hyer","Il est donc né le 4 mars.",[l[1](290,610)]),
   ('parents','parent','Ses parents',"legitime de Gabriel et Anthoinette Nury","",[l[1](625,1045),l[2](160,280)]),
   ('lieu','lieu','La maison',"du lieu de Prat la Mounte","",[l[2](395,610)]),
   ('parrains','temoin','Parrain et marraine',"Jacques Brieude, Louise Nogier","",[l[3](165,650)])],
  ["L'an mille sept cent vingtcinq et {date|le cinquiesme jour du mois de mars} par moy soubsigné a été baptisé {fils|Jacques Vole né le jour d'hyer}, fils naturel et {parents|legitime de Gabriel et Anthoinette Nury}, mariés {lieu|du lieu de Prat la Mounte}, parroisse de Mesilhac. {parrains|Son parrain a été Jacques Brieude, sa marraine Louise Nogier}, presents Pierre Roche et Pierre Nury (…)."],
- _R1+'185',_L1+'185',apports=[['Lu',"La date, les parents et la maison."],['Très probable',"Que ce soit le mari de Suzanne : aucun acte lu ne le dit."]])
+ _R1+'185',_L1+'185',apports=[['Lu',"La date, les parents et la maison."],['Prouvé',"Que ce soit le mari de Suzanne : leur contrat de 1753, et le frère aîné déjà marié en 1735."]])
 
 # 1704
 l=[_L(75,61,800,39,11),_L(70,83,815,61,11),_L(66,107,860,87,11),_L(63,130,830,110,11),_L(65,218,780,204,11),_L(68,241,720,230,11)]
@@ -566,14 +616,14 @@ d('chambonnet-bapteme-1728',_AN+'Bapteme-Francoise-Chambonnet-1728-Mezilhac-vue2
 # 1732
 l=[_L(130,1162,1100,1097,13),_L(120,1192,1140,1122,13),_L(120,1214,1145,1148,13),_L(120,1240,1135,1178,13),_L(125,1265,1135,1205,13)]
 d('chambonnet-bapteme-1732',_AN+'Bapteme-Suzanne-Chambonnet-1732-Mezilhac-vue230.jpg',"Le baptême de Suzanne Chambonnet",'19 février 1732','Mézilhac (Ardèche)','chambonnet pchamb jville',[90,1070,1155,1300],
- "Suzanne, la femme de Jacques Volle, n’avait pas de parents connus. Une Suzanne Chambonnet naît à La Feuille en 1732 : c’est très probablement elle.",
+ "Suzanne, la femme de Jacques Volle, naît à La Feuille en 1732. Son contrat de mariage, en 1753, nomme les mêmes parents.",
  [('date','lieu','La date',"le dixneuvieme jour du mois de feuvrier","1732.",[l[0](600,1100)]),
   ('fille','epoux','Suzanne',"susanne chambonnet née le jour d'hyer","Née le 18 février.",[l[1](400,930)]),
   ('parents','parent','Ses parents',"legitime de pierre et jeanne ville","",[l[2](125,500)]),
   ('lieu','lieu','Le mas',"du lieu de la feuille","Son premier enfant connu naîtra au même endroit.",[l[2](640,890)]),
   ('parrains','temoin','Parrain et marraine',"mathieu chambonnet, susanne roche","La marraine donne son prénom.",[l[3](125,1000)])],
  ["L'an mil sept cens trentedeux et {date|le dixneuvieme jour du mois de feuvrier} par moy a été baptisée {fille|Susanne Chambonnet née le jour d'hyer}, fille naturelle et {parents|legitime de Pierre et Jeanne Ville}, mariés {lieu|du lieu de la Feuille}, parroisse de Mesilhac. {parrains|Son parrain a été Mathieu Chambonnet, la marraine Susanne Roche}, presents Anthoine Degouis et Pierre Roche (…)."],
- _R1+'230',_L1+'230',apports=[['Lu',"La date, le lieu et les parents."],['Très probable',"Que ce soit la femme de Jacques Volle : même hameau, et Jeanne Ville est marraine de son fils en 1754."]])
+ _R1+'230',_L1+'230',apports=[['Lu',"La date, le lieu et les parents."],['Recoupé',"C’est la femme de Jacques Volle : son contrat de 1753 nomme les mêmes parents, au même hameau."]])
 
 # 1735
 l=[_L(110,352,1110,295,10),_L(120,380,1120,318,10),_L(60,405,1130,332,10),_L(60,428,1030,362,10),_L(60,450,1000,395,10),_L(60,478,700,450,10)]
@@ -612,7 +662,7 @@ d('volle-mariage-1772',_AN+'Mariage-Andre-Volle-x-Marie-Anne-Chambonnet-1772-Mez
 # 1760
 l=[_L(90,147,835,152,13),_L(80,174,820,188,13),_L(80,210,835,224,13),_L(80,240,835,260,13),_L(80,267,835,285,13),_L(80,293,835,311,13),_L(80,321,830,341,13)]
 d('volle-bapteme-1760',_AN+'Naissance-Jean-Jacques-Volle-1760-Mezilhac-vue190.jpg',"Jean Jacques, né à la grange de Combechave",'11 février 1760','Mézilhac (Ardèche)','jeanjacqvo jacquesvo chambonnet',[0,120,842,355],
- "Un fils de Jacques et de Suzanne qu’on ne connaissait pas. Le parrain est un Gabriel Volle, le prénom du père supposé de Jacques.",
+ "Un fils de Jacques et de Suzanne qu’on ne connaissait pas. Le parrain est un Gabriel Volle, comme le père de Jacques.",
  [('date','lieu','La date',"le onziesme du mois de fevrier mil sept cens soixante","",[l[0](90,830)]),
   ('enfant','epoux','L’enfant',"jean jacques vole né le meme jour","",[l[2](80,520)]),
   ('parents','parent','Ses parents',"fils legitime de jacques vole et de Suzanne chambonnet","",[l[2](530,835),l[3](80,460)]),
