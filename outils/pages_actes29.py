@@ -50,3 +50,14 @@ F('deces-telle-1992','Deces-Marie-Philomene-Telle-1992-Portiragnes.jpg',"1992 : 
   ('parent','Sa famille',"veuve de Georges, Gaston Desjardins, fille de Marie Louise Philomène Telle","Aucun père n'est nommé.",[y(320,405,945,555)]),
   ('temoin','Le déclarant',"de son beau-fils Roger Cabanel, retraité, soixante sept ans","« Beau-fils » veut ici dire gendre. Cabanel est le nom du restaurant de Lucie.",[y(320,778,945,885)])],
  [['Lu',"L'heure, le lieu et le nom du gendre."],['Déduit',"La fille chez qui elle vit est très probablement Lucie."]],'Mairie de Portiragnes, copie reçue le 29 décembre 2026')
+
+def w(x0,y0,x1,y1): return [x0,y0,x1,y1]
+P='/mnt/project-files/site/pieces/actes31/'
+F('naissance-robert-auvity-1921','Naissance-Pierre-Robert-Auvity-1921-Genouillac.jpg',"Robert, né à Pommeroux",'3 juin 1921','Genouillac','robertav victor ernestine pierref68 sbigouret',(1773,1245),
+ "L'acte n° 18 de Genouillac. Il prouve que Robert est le fils de Victor et d'Ernestine, et la marge résume la suite de sa vie.",
+ [('date','La naissance',"Le trois juin mil neuf cent vingt-et-un, huit heures, est né à Pommeroux Pierre Robert Auvity","",[w(630,365,1485,440)]),
+  ('parent','Les parents',"Victor Marius Auvity, vingt sept ans, et Angèle Ernestine Floquet, vingt ans, tous deux cultivateurs","Ils habitent Pommeroux, un village de Genouillac.",[w(630,440,1490,550)]),
+  ('temoin','Les témoins',"Pierre Floquet, cinquante deux ans, cultivateur à Chereix, et Lucien Aumaréchal, maréchal-ferrant","Pierre Floquet est le père d'Ernestine.",[w(640,695,1485,820)]),
+  ('lieu','Son mariage',"Marié le 11 décembre 1943 à Saint-Dizier-les-Domaines avec Suzanne Renée Bigouret","Ajouté en marge. Le nom se lit aussi « Bigauret » ; l'Insee écrit Bigouret.",[w(145,750,610,860)]),
+  ('date','Sa mort',"Décédé le 30 janvier 2014 à Bonnat","",[w(145,860,610,925)])],
+ [['Prouvé',"Robert est le fils de Victor Auvity et d'Ernestine Floquet, donc le frère de Camille Roger."],['Lu',"Son mariage de 1943."]],'Mairie de Genouillac, photocopie certifiée du 28 décembre 2026')

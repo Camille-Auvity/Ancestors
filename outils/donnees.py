@@ -77,7 +77,7 @@ PQ={'moniquejj':'Recensement de 1936, à Montfavet (Avignon), qui la dit fille d
 'renev':'Frère de Claude, selon la famille. Dates : fichier des décès de l’Insee, qui ne nomme pas ses parents. Aucun acte n’a encore été lu.',
 'alphonse':'Acte de naissance n° 4 de Saint-Saturnin (3E 6812, vue 99), avec son décès noté en marge, et fiche matricule n° 975 de la classe 1921 (Guéret). Les deux nomment ses parents.',
 'raymondav':'Recensement de 1946, qui le dit fils d’Alphonse Auvity, dont Léonie Floquet est l’épouse. La famille le confirme. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
-'robertav':'Recensements de 1926, 1931 et 1936, qui le disent petit-fils de Pierre Floquet. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
+'robertav':'Son acte de naissance de 1921 le dit fils de Victor Auvity et d’Ernestine Floquet. Les recensements de 1926, 1931 et 1936 le montrent chez ses grands-parents Floquet.',
 'georgesav':'Recensements de 1931 et 1936, qui le disent petit-fils de Pierre Floquet, et de 1946, qui le dit neveu d’Alphonse Auvity, comme Camille Roger. Frère de Camille Roger, selon la famille. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'mauriceav':'Recensement de 1946, qui le dit fils d’Alphonse Auvity, dont Léonie Floquet est l’épouse. La famille le confirme. Dates : fichier des décès de l’Insee. Son acte de naissance n’a pas encore été lu.',
 'camille':'Livret de famille.','suzannev':'Acte de naissance, avec ses mentions en marge, et acte de décès.','yvonne':'Acte de naissance et livret de famille.','justin':'Acte de naissance, avec mention du décès.',

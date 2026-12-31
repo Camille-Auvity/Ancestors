@@ -31,8 +31,8 @@ Lucette Paulette naît à Genouillac le 2 février 1936, chez Justin Beaujard et
 Elle est couturière. Le 7 septembre 1954, elle épouse Camille Roger Auvity à Genouillac.
 Elle meurt à Montluçon le 23 novembre 2020, à 84 ans.
 @robertav
-À l'état civil, il s'appelle Pierre Robert. Les recensements hésitent : il est Robert en 1926 et en 1936, Pierre en 1931. Il naît treize mois après le mariage de Victor et d'Ernestine : c'est leur fils aîné connu.
-Il a 7 ans quand sa mère meurt. Il grandit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères et ses cousins. Il meurt à Bonnat, à une vingtaine de kilomètres de là, à 92 ans.
+Pierre Robert naît le 3 juin 1921 à Pommeroux, commune de Genouillac. Les recensements hésitent sur son prénom : il est Robert en 1926 et en 1936, Pierre en 1931. Il naît treize mois après le mariage de Victor et d'Ernestine : c'est leur fils aîné connu.
+Il a 7 ans quand sa mère meurt. Il grandit à Chereix, à Châtelus-Malvaleix, chez ses grands-parents Floquet, avec ses frères et ses cousins. Il meurt à Bonnat, à une vingtaine de kilomètres de là, à 92 ans. En 1943, à Saint-Dizier-les-Domaines, il avait épousé Suzanne Bigouret.
 Son nom n'apparaît dans aucune liste de soldats, de résistants ou de déportés de Mémoire des hommes.
 @georgesav
 Georges est le plus jeune des trois frères connus. En 1931, le recensement le dit né en 1928. Le fichier des décès donne le 10 février 1927, et la table des naissances de Châtelus-Malvaleix le confirme.
