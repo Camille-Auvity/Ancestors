@@ -957,11 +957,11 @@ Pierre est le père d’Alexis, baptisé à La Neuville-Sire-Bernard en 1706. Av
 @magboitel
 Magdelaine est la femme de Pierre Thibauville et la mère d’Alexis. Elle est morte avant le mariage de son fils, en 1750.
 @henrydeq
-Henry est clerc de la paroisse de La Neuville-Sire-Bernard. Il signe comme témoin un grand nombre d’actes du village. En 1750, il marie sa fille Catherine à Alexis Thibauville ; en 1757, il est à son enterrement.
+Henry vit au Quesnel entre 1726 et 1730 : Catherine Sené et lui y font baptiser au moins quatre enfants, dont Catherine. On le retrouve ensuite clerc de la paroisse de La Neuville-Sire-Bernard. Il signe comme témoin un grand nombre d’actes du village. En 1750, il marie sa fille Catherine à Alexis Thibauville ; en 1757, il est à son enterrement.
 @csene
 Catherine est la femme d’Henry Dequehaigny. Au mariage de sa fille, en 1750, elle signe d’une croix.
 @cdequeh
-Catherine est la fille d’Henry Dequehaigny, clerc de la paroisse, et de Catherine Sené. Elle se marie vers 20 ans avec Alexis Thibauville, qui en a 43.
+Catherine est baptisée Marie Catherine au Quesnel, le 10 février 1730. Elle est la fille d’Henry Dequehaigny, clerc, et de Catherine Sené. À 20 ans, à La Neuville-Sire-Bernard, elle épouse Alexis Thibauville, qui en a 43.
 Elle meurt le 22 janvier 1757, à 27 ans. Son fils François a trois ans.
 @jnentre
 Jacques épouse Marie Anne Lescuyer à La Neuville-Sire-Bernard le 9 février 1740. Il ne sait pas signer. Il devient garde-chasse du comte de Villers.
