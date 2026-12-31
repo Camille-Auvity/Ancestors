@@ -950,9 +950,19 @@ Fidèle meurt à Sorel, dans la Somme, en août 1825. On connaît cette date par
 @mmrobert
 Marie Magdeleine est la femme de Fidèle Cazé. Elle meurt à Sorel, dans la Somme, en mai 1832, sept ans après lui.
 @alexthib0
-Alexis est laboureur à La Neuville-Sire-Bernard. Il est déjà mort quand son fils François se marie, en 1779. Un Alexis Thibauville, sans doute un autre de ses fils, est maire du village en 1791.
+Alexis Pierre naît à La Neuville-Sire-Bernard en octobre 1706. Il est laboureur et il sait signer. À 43 ans, le 10 février 1750, il épouse Catherine Dequehaigny, la fille du clerc de la paroisse. Ses frères Firmin et Joseph sont là.
+Ils ont un fils, Alexis, dès octobre 1750, puis François en 1753. Catherine meurt en janvier 1757. Alexis est mort quand François se marie, en 1779.
+@pierrethib
+Pierre est le père d’Alexis, baptisé à La Neuville-Sire-Bernard en 1706. Avec Magdelaine Boitel, il a aussi Firmin, Joseph et Florimond. Tous deux sont morts avant 1750.
+@magboitel
+Magdelaine est la femme de Pierre Thibauville et la mère d’Alexis. Elle est morte avant le mariage de son fils, en 1750.
+@henrydeq
+Henry est clerc de la paroisse de La Neuville-Sire-Bernard. Il signe comme témoin un grand nombre d’actes du village. En 1750, il marie sa fille Catherine à Alexis Thibauville ; en 1757, il est à son enterrement.
+@csene
+Catherine est la femme d’Henry Dequehaigny. Au mariage de sa fille, en 1750, elle signe d’une croix.
 @cdequeh
-Catherine est la femme d’Alexis Thibauville. Elle est morte avant le mariage de son fils, en 1779.
+Catherine est la fille d’Henry Dequehaigny, clerc de la paroisse, et de Catherine Sené. Elle se marie vers 20 ans avec Alexis Thibauville, qui en a 43.
+Elle meurt le 22 janvier 1757, à 27 ans. Son fils François a trois ans.
 @jnentre
 Jacques épouse Marie Anne Lescuyer à La Neuville-Sire-Bernard le 9 février 1740. Il ne sait pas signer. Il devient garde-chasse du comte de Villers.
 En 1779, il assiste au mariage de sa fille Marguerite avec François Thibauville. Il a aussi pour gendre un Alexis Thibauville.
@@ -963,6 +973,7 @@ Adrien est manouvrier à La Neuville-Sire-Bernard, comme son père. Il s’y mar
 Claire épouse Adrien Neutre le 29 mai 1713. En février 1740, veuve, elle assiste au mariage de son fils Jacques.
 @marneutre
 Martin est manouvrier à La Neuville-Sire-Bernard. Sa femme, Magdelaine Buquet, meurt le 5 juillet 1698. Le 29 du même mois, il est au mariage de son fils Adrien.
+Il meurt chez lui le 29 mars 1701, le mardi de Pâques.
 C’est le plus ancien Neutre retrouvé dans les registres.
 @mbuquet
 Magdelaine est la femme de Martin Neutre. Elle meurt le 5 juillet 1698. Elle est probablement la mère d’Adrien, mais aucun acte lu ne le dit.
