@@ -827,15 +827,16 @@ Marguerite est fileuse. Elle épouse Jean-Baptiste Simon à Hordain, en 1807, à
 @pcaze
 Philippine épouse Pierre François Telle à Sorel, dans la Somme, en février 1813. Le haut de l'acte est déchiré. Elle ne sait pas signer, mais l'un de ses oncles, Rémy Cazé, est huissier. Elle meurt à Saint-Quentin en 1838. En 1823, à la naissance de son fils, l'acte l'appelle Joséphine.
 @maherb
-Marie Magdeleine Justine naît le 4 juin 1786. Son père, Louis Hubaut, est sabotier. Sa mère s’appelle Marie Anne Ducoin. Les actes écrivent Hubeaux, Hubaud ou Hubaut, et l’appellent aussi Marie Augustine.
+Marie Magdeleine Justine naît le 4 juin 1786. Son père, Jean Louis Hubaut, est sabotier. Sa mère s’appelle Marie Anne Ducoin. Les actes écrivent Hubeaux, Hubaud ou Hubaut, et l’appellent aussi Marie Augustine.
 Elle vit à Ham. En avril 1812, elle y a une première fille avec François Thibauville. Ils se marient en décembre 1813, à La Neuville-Sire-Bernard. Elle ne sait pas signer.
 Une fille naît à Ham en 1814 ; elle meurt au village l’été suivant. Deux autres naissent à Ham en 1817 et 1819, très probablement les leurs. Elle a 39 ans à la naissance de Marie Louise Franceline, en 1825.
 Veuve en 1839, elle est présente au mariage de sa fille à Saint-Quentin, en 1846. Elle meurt à l’hospice de Ham le 5 février 1870, à 83 ans.
 @phhubaut
-Louis est sabotier. En décembre 1813, il donne son accord au mariage de sa fille par une procuration passée à Ham devant notaire.
-L’acte de décès de sa fille, en 1870, l’appelle Pierre Honoré. C’est l’acte de mariage, fait de son vivant, qui est retenu ici.
+Jean Louis est sabotier à Ham. En décembre 1813, il donne son accord au mariage de sa fille par une procuration passée à Ham devant notaire.
+Il meurt très probablement à Ham le 27 septembre 1816 : c’est la date que donne la table des décès. L’acte de décès de sa fille, en 1870, l’appelle Pierre Honoré, à tort.
 @maducoin
-Marie Anne est la femme de Louis Hubaut. En 1813, elle consent avec lui au mariage de leur fille.
+Marie Anne est la femme de Jean Louis Hubaut, sabotier. En 1813, elle consent avec lui au mariage de leur fille.
+Veuve, elle meurt à l’hospice de Ham le 24 décembre 1835, à 83 ans.
 @mgazet
 Michel est le père d'Anne Marguerite, née à Orange en 1779. Il est mort avant qu'elle se marie, le 31 décembre 1797. On ne sait rien de plus.
 @deloye
