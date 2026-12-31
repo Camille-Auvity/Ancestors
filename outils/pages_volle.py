@@ -531,14 +531,14 @@ d('chambonnet-mariage-1704',_AN+'Mariage-Jacques-Chambonnet-Francoise-Charreyre-
 # 1705
 l=[_L(128,243,862,260,11),_L(125,266,868,284,11),_L(120,296,860,312,11),_L(118,321,866,336,11),_L(116,343,866,357,11),_L(113,366,830,379,11)]
 d('chambonnet-bapteme-1705',_AN+'Bapteme-Pierre-Chambonnet-1705-Mezilhac-vue18.jpg',"Pierre, le père de Suzanne, vient de naître",'22 mars 1705','Mézilhac (Ardèche)','pchamb jacqch fcharreyre',[60,215,900,400],
- "Neuf mois après le mariage, Jacques et Françoise font baptiser Pierre. Le parrain et la marraine sont peut-être ses grands-parents, mais l’acte ne le dit pas.",
+ "Neuf mois après le mariage, Jacques et Françoise font baptiser Pierre. Son parrain est Pierre Charreyre, sa marraine Claire Ribeyre. L’acte ne dit pas leur lien avec l’enfant.",
  [('date','lieu','La date',"le vinte deuxiesme mars","1705.",[l[0](480,860)]),
   ('fils','epoux','L’enfant',"pierre chambonnet (…) né le le vintiesme","Il est né le 20 mars.",[l[1](215,510),l[3](230,560)]),
   ('parents','parent','Ses parents',"legitime a Jaques et francoise charriere","Charriere et Charreyre sont le même nom.",[l[1](690,868),l[2](120,490)]),
   ('lieu','lieu','La maison',"habitans a la feuille","La Feuille.",[l[2](500,760)]),
-  ('parrains','temoin','Parrain et marraine',"pierre charriere, claire ribeyre","Une piste pour les grands-parents.",[l[4](135,790)])],
+  ('parrains','temoin','Parrain et marraine',"pierre charriere, claire ribeyre","L’acte ne dit pas leur lien avec l’enfant.",[l[4](135,790)])],
  ["L’an mil sept cens cinq et {date|le vinte deuxiesme mars} a esté baptisé {fils|Pierre Chambonnet} fils naturel et {parents|legitime a Jaques et Francoise Charriere}, {lieu|habitans a la Feuille} de cette parroisse, {fils|né le vintiesme} dudit mois. {parrains|Son parrain a esté Pierre Charriere, sa marraine Claire Ribeyre}, presens Mathieu et Claude Charreyre, tous illitérés. Teyssier, prieur."],
- _R1+'18',_L1+'18',apports=[['Lu',"La naissance, les parents et la maison."],['Piste',"Que Claire Ribeyre soit une grand-mère."]])
+ _R1+'18',_L1+'18',apports=[['Lu',"La naissance, les parents et la maison."],['Pas établi',"Le lien du parrain et de la marraine avec l’enfant."]])
 
 # 1727
 l=[_L(250,382,1060,398),_L(130,412,1080,430),_L(250,455,1080,462),_L(250,492,1060,505),_L(180,668,1000,648),_L(170,708,1000,700),_L(180,750,1000,750),_L(180,795,960,800),_L(180,838,960,845)]
