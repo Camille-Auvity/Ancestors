@@ -396,3 +396,50 @@ P('maillard-bapteme-1649','maillard-bapteme-1649-dhuisy',"Dhuisy, 1649 : le plus
   ('parrain','temoin','Parrain et marraine',"le parain Robert le Cointe la maraine Jeanne Noblet","",[b(60,594,532,584,10)])],
  ["{date|Le trente janvier 1649} {enfant|a été baptisé Pierre}, {parents|fils de François Maillard et de Marguerite Houdiard}, ses père et mère, {parrain|le parrain Robert le Cointe, la marraine Jeanne Noblet}."],
  lieu='Dhuisy (Seine-et-Marne)',date='1649',apports=[['Nouveau',"La naissance de Pierre Maillard et le nom de ses parents."],['Lecture incertaine',"Le nom de la mère, et ceux du parrain et de la marraine."]])
+
+P('lallement-mariage-1698','lallement-mariage-1698-montreuil',"Montreuil, 1698 : Médard et Jeanne",[150,95,760,665],
+ "Le 30 juin 1698, à Montreuil-aux-Lions, Médard Lallement, cordonnier, épouse Jeanne Champenois. L’acte commence au bas de la page précédente. Il dit d’où viennent les mariés et nomme leurs quatre parents.",
+ [('marie','epoux','Le marié',"Medard Lallemand cordonnier originaire de la Parroisse de Bericourt Diose de Rehims","Il vient du diocèse de Reims. Un arbre en ligne lit Barricourt, dans les Ardennes.",[b(590,178,730,169,10),b(300,197,730,184,10),b(300,219,730,206,10)]),
+  ('pere-marie','parent','Ses parents',"fils de Jean Lallemand et de feue Jeanne Renaud","Sa mère est morte.",[b(590,259,730,247,10),b(300,281,730,269,10)]),
+  ('mariee','epoux','La mariée',"Jeanne Champenois originaire de la Parroisse de Dhuisy","",[b(600,303,730,295,10),b(300,325,730,309,10),b(300,346,520,338,10)]),
+  ('pere-mariee','parent','Ses parents à elle',"fille des feus Charles Champenois et Louise Couillard","Tous deux sont morts.",[b(505,362,730,350,10),b(295,389,525,379,10)]),
+  ('accord','temoin','L’accord du père',"par Jean Lallemand son Pere en datte du vingtieme May 1698","Jean n’est pas là : il a donné son accord par écrit.",[b(300,478,730,466,10),b(300,500,730,488,10),b(300,525,360,522,10)]),
+  ('temoins','temoin','Les témoins',"en presence de Louis Porcher Ponce Lallemand et Louis Godefroy","",[b(300,622,730,603,11),b(300,644,730,622,11)])],
+ ["[…] notaire et contrôleur, le vingt-six du présent mois, entre {marie|Medard Lallemand, cordonnier, originaire de la paroisse de Béricourt, diocèse de Reims}, et demeurant depuis plus de deux ans dans la paroisse de Montreuil, {pere-marie|fils de Jean Lallemand et de feue Jeanne Renaud}, d’une part, et {mariee|Jeanne Champenois, originaire de la paroisse de Dhuisy}, demeurant à Montreuil, {pere-mariee|fille des feus Charles Champenois et Louise Couillard}, d’autre part. Sans opposition, j’ai, en vertu de la permission accordée audit Medard {accord|par Jean Lallemand son père, datée du vingtième mai 1698}, célébré le mariage {temoins|en présence de Louis Porcher, Ponce Lallemand et Louis Godefroy}, qui ont signé avec moi."],
+ lieu='Montreuil-aux-Lions (Aisne)',date='1698',mots=[['Feu, feue',"Mort, morte."]],
+ apports=[['Nouveau',"Une génération de plus : Jean Lallemant et Jeanne Renaud, Charles Champenois et Louise Couillard."]])
+
+page('lallement-mariage-1698-suite','lallement-mariage-1698-montreuil',SI+'lallement-mariage-1698-montreuil-2.jpg',"1698 : la date",[840,830,1225,955],
+ "Le début de l’acte, au bas de la page précédente : la date et les trois annonces à la messe.",
+ [('date','lieu','La date',"L’an 1698 le 30e Juin","",[b(853,864,1209,838,13)]),
+  ('bans','temoin','Les annonces',"les bans a trois Dimanches ou festes chomables a la Messe de Parroisse","Le mariage a été annoncé trois fois.",[b(875,889,1214,867,12),b(870,913,1215,892,12),b(875,940,1215,918,12)])],
+ ["{date|L’an 1698, le 30 juin}, après avoir publié {bans|les bans à trois dimanches ou fêtes chômables à la messe de paroisse}, et contrôlés à Gandelu […]"],
+ lieu='Montreuil-aux-Lions (Aisne)',date='1698',apports=[['Prouvé',"Le mariage est du 30 juin 1698."]])
+
+P('lallement-bapteme-1716','lallement-bapteme-1716-dhuisy',"Dhuisy, 1716 : la naissance de François",[145,490,640,590],
+ "Le 28 juin 1716, à Dhuisy, on baptise François, fils de Médard Lallement et de Jeanne Champenois. Le prénom est coupé au bord de la page ; le parrain s’appelle François.",
+ [('date','lieu','La date',"Ce 28e Juin 1716","",[b(158,510,380,506,10)]),
+  ('enfant','epoux','L’enfant',"a été baptisée Fran[çois]","La fin du prénom est dans la reliure. Le curé écrit « baptisée », puis « fils ».",[b(385,506,640,501,10)]),
+  ('parents','parent','Ses parents',"filz de medard Lallement et de Jeanne Champenois sa femme","",[b(186,532,640,524,10),b(163,553,260,551,10)]),
+  ('parrain','temoin','Parrain et marraine',"le parrein francois Charpentier la m[arraine] Charlotte Le Conte","",[b(265,551,640,543,10),b(165,574,300,572,10)])],
+ ["{date|Ce 28 juin 1716} {enfant|a été baptisée Fran[çois]}, {parents|fils de Médard Lallement et de Jeanne Champenois sa femme}, {parrain|le parrain François Charpentier, la marraine Charlotte Le Conte}, qui ont déclaré ne savoir signer."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1716',apports=[['Nouveau',"La naissance de François Lallement."]])
+
+P('champenois-deces-1738','champenois-deces-1738-dhuisy',"Dhuisy, 1738 : l’adieu à Jeanne",[60,405,635,640],
+ "Le 4 novembre 1738, à Dhuisy, on enterre Jeanne Champenois, femme de Médard Lallement. Son mari et quatre de ses fils sont là. Pierre et François signent.",
+ [('date','lieu','La date',"le quatrieme Novembre","1738.",[b(330,425,627,437,11)]),
+  ('morte','epoux','La défunte',"Jeanne Champenois femme de Medard Lallemand Mannouvrier","",[b(360,470,627,482,11),b(68,484,500,500,11)]),
+  ('age','epoux','Son âge',"aagée d’environ soixante quatre ans","",[b(68,509,330,518,11)]),
+  ('fils','parent','Ses fils',"d’Etienne et Medard Lallemand, de Pierre et Francois Lallemand ses enfans","Étienne et Médard ne savent pas signer.",[b(68,534,500,546,11),b(68,557,590,570,11)]),
+  ('signatures','temoin','Les signatures',"pierre lallemand, francois lallemand","",[b(80,603,495,618,14)])],
+ ["L’an 1738, {date|le quatrième novembre}, est décédée et a été inhumée le même jour {morte|Jeanne Champenois, femme de Médard Lallemand, manouvrier} de cette paroisse, {age|âgée d’environ soixante-quatre ans}, en présence de son mari, {fils|d’Étienne et Médard Lallemand, qui ont déclaré ne savoir signer, de Pierre et François Lallemand, ses enfants}, qui ont signé avec moi. {signatures|pierre lallemand, françois lallemand} (signatures)"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1738',apports=[['Nouveau',"La mort de Jeanne et quatre de ses fils."]])
+
+P('lallement-deces-1746','lallement-deces-1746-dhuisy',"Dhuisy, 1746 : Médard meurt subitement",[118,645,615,818],
+ "Le 16 avril 1746, à Dhuisy, Médard Lallement meurt « subitement ». On l’enterre le lendemain devant ses quatre fils.",
+ [('date','lieu','La date',"le seize Avril est decedé subitement","1746.",[b(330,653,575,649,11)]),
+  ('mort','epoux','Le défunt',"Medard Lallemant agé de soixante onze ans","",[b(280,706,581,696,11)]),
+  ('fils','parent','Ses fils',"Medard Lallemant et Etienne Lallemant ses enfans, Pierre et François Lallemant aussi ses enfans","",[b(145,734,590,721,11),b(140,759,590,746,11)]),
+  ('signature','temoin','La signature de François',"françois lallemand","",[b(375,765,556,763,12)])],
+ ["L’an 1746, {date|le seize avril, est décédé subitement} et le lendemain a été inhumé {mort|Médard Lallemant, âgé de soixante-onze ans}, en présence de {fils|Médard Lallemant et Étienne Lallemant, ses enfants, qui ont déclaré ne savoir signer, et Pierre et François Lallemant, aussi ses enfants}, qui ont signé avec nous. {signature|françois lallemand} (signature)"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1746',apports=[['Nouveau',"La mort de Médard."]])

@@ -1594,11 +1594,13 @@ François Dollé est manouvrier à Remonvoisin, un hameau de Neuilly-Saint-Front
 @mmclaret
 Marie Magdeleine Claret est la femme de François Dollé. Elle est présente au mariage de son fils Jean Baptiste en 1809, et le décès de sa fille la nomme en 1832.
 @flallement
-François Lallement est le fils de Médard, cordonnier, et de Jeanne Champenois. Il épouse Madeleine Girault à Dhuisy en février 1743, à 26 ans. Il vit encore en 1792, quand il assiste au mariage de son petit-fils.
+François Lallement est baptisé à Dhuisy en juin 1716, fils de Médard, cordonnier, et de Jeanne Champenois. Il épouse Madeleine Girault en février 1743. Il sait signer, et vit encore en 1792, quand il assiste au mariage de son petit-fils.
 @mmgiraultl
 Madeleine Girault est baptisée à Dhuisy en février 1717, fille de Michel Girault, manouvrier, et de Marie Poupart. Elle épouse François Lallement en 1743, dans la même paroisse.
+@jchampenois
+Jeanne Champenois, fille de Charles et de Louise Couillard, est originaire de Dhuisy. Orpheline, elle épouse Médard Lallement à Montreuil-aux-Lions en 1698. Elle meurt à Dhuisy en novembre 1738, vers 64 ans.
 @mlallemand
-Médard Lallement est cordonnier. Veuf de Jeanne Champenois, il assiste en 1743, à Dhuisy, au mariage de son fils François.
+Médard Lallement vient du diocèse de Reims. Il est cordonnier à Montreuil-aux-Lions quand il épouse Jeanne Champenois, en 1698, puis s’installe à Dhuisy. Il y meurt subitement en avril 1746, vers 71 ans.
 @michelg
 Michel Girault est manouvrier à Dhuisy. Veuf de Marie Poupart, il consent en 1743 au mariage de sa fille Madeleine.
 @claudefc
