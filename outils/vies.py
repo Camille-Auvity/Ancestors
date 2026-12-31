@@ -799,7 +799,7 @@ Marie Jeanne, appelée aussi Pétronille, a 41 ans quand naît son fils Victor L
 @lsdugue
 Louis Sébastien est manouvrier, puis domestique, à Remonvoisin, un hameau de Neuilly-Saint-Front. Il a 33 ans quand sa fille Félicité naît, en mars 1812. En 1836, il donne son consentement au mariage de sa fille avec Victor Lhermitte. Il sait signer.
 @mmdolle
-Marie Magdeleine est la femme de Louis Sébastien Dugué et la mère de Félicité. Elle meurt à Remonvoisin le 30 mars 1832. Son mariage avec Louis Sébastien n’est pas retrouvé, et son nom s’écrit peut-être « Dollet ».
+Marie Magdeleine est la fille de Marie Magdeleine Claret et, très probablement, de François Dollé. Elle épouse Louis Sébastien Dugué, dont elle a Félicité, née en 1812, et Jean Marie Auguste. Elle meurt à 55 ans, le 13 mars 1832. Son mariage n’est pas retrouvé, et son nom s’écrit parfois « Dollet ».
 @jlprevost
 Jean Louis meurt en mai 1810 à Ressons, un hameau de Latilly, dans l'Aisne. C'est l'acte de mariage de son fils Pierre Théodore, en 1836, qui le dit.
 @mmbricoteau
@@ -1530,6 +1530,10 @@ Véronique est la seconde femme de Pierre François Lepreux. Elle a 57 ans quand
 Claude Fallet, fils d’un autre Claude et de Madeleine Maillard, se marie encore mineur à Dhuisy, en janvier 1769, avec Marie Madeleine Lallement. Il est manouvrier et sait signer. Il est mort avant décembre 1792.
 @mmlallement
 Marie Madeleine est la fille de François Lallement et de Marie Madeleine Girault. Elle épouse Claude Fallet en 1769. Veuve, elle se remarie avec Nicolas Gallot, et elle assiste au mariage de son fils en 1792.
+@fdolle
+François Dollé est manouvrier à Remonvoisin, un hameau de Neuilly-Saint-Front. En 1809, à Latilly, il consent au mariage de son fils Jean Baptiste. Le décès de sa fille, en 1832, le nomme « Jean Baptiste » : sans doute une erreur des déclarants.
+@mmclaret
+Marie Magdeleine Claret est la femme de François Dollé. Elle est présente au mariage de son fils Jean Baptiste en 1809, et le décès de sa fille la nomme en 1832.
 '''
 def vies(P):
     o={};k=None

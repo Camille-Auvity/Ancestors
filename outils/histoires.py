@@ -1482,7 +1482,7 @@ dict(id='maisons-aime',titre='Les Aimé, seuls à Combe de Mars',quand='1841-192
  ('a', 'volle-aime-1898'),
  ('t', 'Sur la carte d’aujourd’hui, il y a toujours des bâtiments au même endroit, à une dizaine de mètres près.')],
  sur='Combe de Mars est prouvé : c’est la seule maison du lieu, et les Aimé y sont dans les recensements de 1861, puis de 1881 à 1921. Magnanoux est prouvé pour 1841, 1846 et 1855.',suppose='À Magnanoux, on ne sait pas laquelle des trois maisons était la leur. Le registre des propriétaires n’est pas en ligne : on sait qu’ils possédaient la ferme par les recensements.'),
-dict(id='maisons-lhermitte',titre='Les Lhermitte, voisins de l’instituteur',quand='1841-1911',fam=['Lepreux'],img='hameau-nanteuil',qui='evlher aprevost ptprevost alefevre anlefevre lhermitte louisl vblher ffdugue frlher mjgirault lsdugue mmdolle',
+dict(id='maisons-lhermitte',titre='Les Lhermitte, voisins de l’instituteur',quand='1841-1911',fam=['Lepreux'],img='hameau-nanteuil',qui='evlher aprevost ptprevost alefevre anlefevre lhermitte louisl vblher ffdugue frlher mjgirault lsdugue mmdolle fdolle mmclaret',
  chapo='Pendant près de dix ans, leur maison touche celle de l’instituteur dans la liste. Et une vieille énigme de prénom se résout.',
  corps=[('t', 'Angèle Lhermitte, la femme de Louis Lepreux, naît à Vichel-Nanteuil, dans l’Aisne. La commune réunit un village, Vichel, et un hameau, Nanteuil. Sept documents permettent de suivre sa famille de l’un à l’autre.'),
  ('h', 'Avant Nanteuil, à Sommelans'),
