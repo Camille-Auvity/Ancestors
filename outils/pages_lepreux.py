@@ -340,3 +340,59 @@ P('poupart-deces-1734','poupart-deces-1734-dhuisy',"Dhuisy, 1734 : la mort de Ma
  ["{date|Le sixième décembre mil sept cent trente quatre} est décédée et a été inhumée dans le cimetière de cette paroisse {defunte|Marie Poupart, femme de Michel Giraut}, manouvrier de cette paroisse, {age|âgée de cinquante huit ans}, {famille|en présence dudit son mari, de Louis Poupart, son frère}, de Nicolas Charbonnier, manouvrier de cette paroisse, qui ont signé. {signature|Michel Giraut, Nicolas Charbonnier} (signatures)"],
  lieu='Dhuisy (Seine-et-Marne)',date='1734',mots=[['Manouvrier',"Ouvrier payé à la journée."]],
  apports=[['Nouveau',"La mort de Marie Poupart, son âge et son frère Louis."]])
+
+P('girault-bapteme-1717','girault-bapteme-1717-dhuisy',"Dhuisy, 1717 : la naissance de Madeleine",[715,570,1240,668],
+ "Le 12 février 1717, à Dhuisy, on baptise Madeleine, fille de Michel Girault et de Marie Poupart. Elle épousera François Lallement en 1743.",
+ [('date','lieu','La date',"Ce 12 fevrier 1717","",[b(722,586,895,579,11)]),
+  ('enfant','epoux','L’enfant',"a esté baptizée Magdelaine","",[b(897,579,1232,573,11)]),
+  ('parents','parent','Ses parents',"de Michel Girault et de marie poupart","",[b(720,610,1100,602,12)]),
+  ('parrain','temoin','Parrain et marraine',"le parein Denis fournier et la Mareine Marguerite Doyen","Ils ne savent ni écrire ni signer.",[b(820,633,1232,624,11),b(722,660,880,656,11)])],
+ ["{date|Le 12 février 1717} a {enfant|été baptisée Magdelaine}, fille {parents|de Michel Girault et de Marie Poupart}, ses père et mère, {parrain|le parrain Denis Fournier et la marraine Marguerite Doyen}, qui ont déclaré ne savoir écrire ni signer."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1717',apports=[['Nouveau',"La date de naissance de Madeleine Girault."]])
+
+P('maillard-mariage-1703','maillard-mariage-1703-dhuisy',"Dhuisy, 1703 : Pierre et Madeleine Noel",[175,590,695,735],
+ "Le 7 mai 1703, à Dhuisy, Pierre Maillard épouse Madeleine Noel. L’acte commence en bas de la page de gauche et finit en haut de la page de droite. Elle est assistée de son père et de ses frères, qui signent.",
+ [('date','lieu','La date',"Ce 7 jour de May","1703.",[b(195,610,420,603,12)]),
+  ('marie','epoux','Le marié',"Pierre maillard","",[b(505,652,690,645,12)]),
+  ('siens','parent','Sa famille à lui',"assisté de son pere franç[ois] et Nico[las] Maillard et Sanson Josset son oncle","Son père, deux Maillard, et un oncle Josset : le côté de sa mère.",[b(195,688,690,677,12),b(195,718,420,712,12)]),
+  ('mariee','epoux','La mariée',"et Magdelaine","Son nom, « Noel », est écrit en haut de la page suivante.",[b(440,716,650,710,12)])],
+ ["{date|Le septième jour de mai} ont été conjoints par mariage en face de notre mère Sainte Église de la paroisse de Dhuisy {marie|Pierre Maillard} {siens|assisté de son père, François et Nicolas Maillard et Sanson Josset, son oncle}, {mariee|et Magdelaine} […]"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1703',mots=[['Assisté de',"Accompagné de."]],
+ apports=[['Nouveau',"La date du mariage des parents de Madeleine Maillard."]])
+
+page('maillard-mariage-1703-suite','maillard-mariage-1703-dhuisy',SI+'maillard-mariage-1703-dhuisy-1.jpg',"1703 : les frères Noel",[695,20,1235,160],
+ "La suite de l’acte, en haut de la page de droite : la famille de la mariée et les signatures. Les Maillard ne savent pas signer.",
+ [('siens','parent','Sa famille à elle',"noel assistée de son pere Jean et Simon Noel ses freres","Le père n’est pas prénommé ; Jean et Simon sont les frères.",[b(700,42,1140,30,13),b(702,66,800,61,11)]),
+  ('signatures','temoin','Les signatures',"Jean Noel, Simon Noel","Les Noel savent signer.",[b(1060,101,1228,95,17),b(718,150,840,144,15)])],
+ ["[…] {siens|Noel, assistée de son père, Jean et Simon Noel, ses frères}, lesquels ont signé avec moi à la réserve desdits Maillard, qui ont déclaré ne savoir signer. {signatures|Jean Noel, Simon Noel} (signatures)"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1703',apports=[['Nouveau',"Deux frères de Madeleine Noel : Jean et Simon."]])
+
+P('maillard-bapteme-1676','maillard-bapteme-1676-dhuisy',"Dhuisy, 1676 : la naissance de Pierre",[640,362,1135,485],
+ "Le 6 avril 1676, à Dhuisy, on baptise Pierre, fils de Pierre Maillard, manouvrier, et de Marie Josset. Son grand-père Sanson Josset est le parrain.",
+ [('enfant','epoux','L’enfant et son père',"pierre filz de pierre Mailliard Manouvrier","",[b(632,374,1140,355,11)]),
+  ('mere','parent','Sa mère',"et de Marie Josset","",[b(632,397,755,392,11)]),
+  ('date','lieu','La date',"le sixiesme Jour d’avril mil six cent soixante et seze","",[b(790,391,1135,371,11),b(632,421,890,408,11)]),
+  ('parrain','temoin','Parrain et marraine',"le parrain Sanson Josset la Marraine Marguerite de la Forge","",[b(842,437,1130,420,10),b(632,466,962,450,11)])],
+ ["{enfant|Pierre, fils de Pierre Maillard, manouvrier,} {mere|et de Marie Josset}, a été baptisé {date|le sixième jour d’avril mil six cent soixante et seize} par moi, sieur curé dudit lieu soussigné, {parrain|le parrain Sanson Josset, la marraine Marguerite de la Forge}, qui ont déclaré ne savoir écrire ni signer."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1676',mots=[['Manouvrier',"Ouvrier payé à la journée."]],
+ apports=[['Prouvé',"Pierre Maillard est né à Dhuisy en 1676, de Pierre Maillard et de Marie Josset."]])
+
+P('maillard-mariage-1672','maillard-mariage-1672-dhuisy',"Dhuisy, 1672 : Pierre et Marie Josset",[800,545,1220,760],
+ "Le 21 novembre 1672, à Dhuisy, Pierre Maillard épouse Marie Josset. L’acte nomme leurs quatre parents. L’écriture est serrée, et un nom a été ajouté entre les lignes.",
+ [('date','lieu','La date',"Cejourdhuy 21 novembre 1672","",[b(880,563,1140,553,10)]),
+  ('marie','epoux','Le marié',"Pierre maillart","",[b(1090,578,1215,573,10)]),
+  ('parents','parent','Ses parents',"fils de Fran[çois] maillart et marguerite [Houdiard]","La mère est ajoutée entre les lignes ; son nom est difficile à lire.",[b(815,605,985,596,10),b(985,588,1100,580,9)]),
+  ('mariee','epoux','La mariée',"et de marie Josset","",[b(995,598,1120,591,9)]),
+  ('beaux','parent','Ses parents à elle',"fille de Sanson Josset et Louisse Jolly","",[b(1125,592,1190,588,9),b(815,628,1040,619,10)])],
+ ["{date|Aujourd’hui 21 novembre 1672} a été faite la célébration du mariage d’entre {marie|Pierre Maillart}, {parents|fils de François Maillart et de Marguerite Houdiard}, {mariee|et de Marie Josset}, {beaux|fille de Sanson Josset et Louise Joly}, de cette paroisse, après la publication des bans […]"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1672',mots=[['Ban',"L’annonce du mariage à la messe."]],
+ apports=[['Nouveau',"Deux générations : les parents de Pierre Maillard et ceux de Marie Josset."],['Lecture incertaine',"Le nom de la mère du marié."]])
+
+P('maillard-bapteme-1649','maillard-bapteme-1649-dhuisy',"Dhuisy, 1649 : le plus ancien Maillard",[55,528,560,615],
+ "Le 30 janvier 1649, à Dhuisy, on baptise Pierre, fils de François Maillard et de Marguerite Houdiard. Le registre est abîmé sur les bords.",
+ [('date','lieu','La date',"Le XXX de janvier 1649","XXX veut dire trente.",[b(70,551,282,546,10)]),
+  ('enfant','epoux','L’enfant',"a esté baptizé Pierre","",[b(300,545,500,541,10)]),
+  ('parents','parent','Ses parents',"fils de fran[çois] maillard et de Margueritte Houdiard","",[b(502,541,572,540,10),b(60,573,392,559,10)]),
+  ('parrain','temoin','Parrain et marraine',"le parain Robert le Cointe la maraine Jeanne Noblet","",[b(60,594,532,584,10)])],
+ ["{date|Le trente janvier 1649} {enfant|a été baptisé Pierre}, {parents|fils de François Maillard et de Marguerite Houdiard}, ses père et mère, {parrain|le parrain Robert le Cointe, la marraine Jeanne Noblet}."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1649',apports=[['Nouveau',"La naissance de Pierre Maillard et le nom de ses parents."],['Lecture incertaine',"Le nom de la mère, et ceux du parrain et de la marraine."]])

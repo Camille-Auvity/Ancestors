@@ -1112,11 +1112,15 @@ Jeanne naît à Puymaury, à Saint-Dizier-les-Domaines. Son père meurt en 1824.
 Marie vit à Puymaury, à Saint-Dizier-les-Domaines. Elle n'est pas mariée quand sa fille Anne naît, en mai 1828. L'enfant porte le nom de sa mère. Marie est présente au mariage d'Anne, en 1851, et habite toujours au même endroit.
 Elle est très probablement la fille de Léonard Mazurier, maçon, née à Puymaury en 1799. Un voisin du Theil, Jean-Baptiste Mazurier, avait déclaré la naissance d'Anne : ce serait son frère.
 @annedupra
-Anne est la mère de Marie Martinat. Son nom est écrit Dupra. Elle est morte avant le mariage de sa fille, en janvier 1785.
+Anne a 22 ans quand elle épouse Antoine Martinat, à Viplaix, en février 1759. Ses parents, Annet Leprat, marchand, et Marie Desfougères, sont déjà morts. Son tuteur, Antoine Desfougères, marchand à Bord, est présent. Son nom change d’un acte à l’autre : Leprat, Deprat, Dupra, Dupré. Elle meurt avant septembre 1783.
+@mauricemartinat
+Maurice est laboureur. En 1737, il vit au village de Lavaud, à Saint-Pierre-le-Bost. En 1759, il vient d’arriver de Mesples à Viplaix et il assiste au mariage de son fils Antoine. En février 1732, un Morice Martinat, très probablement lui, avait perdu sa femme Martine, âgée d’environ seize ans.
+@magdelainechapuzet
+Magdelaine est la femme de Maurice Martinat et la mère d’Antoine, né en 1737. Son père est très probablement Antoine Chapuzet, le parrain de l’enfant, qui signe de son nom.
 @antmartinat
-Antoine est propriétaire et père de Marie, baptisée à Mesples en 1766. Il est mort avant le mariage de sa fille, en janvier 1785.
+Antoine naît le 20 février 1737 au village de Lavaud, à Saint-Pierre-le-Bost. Son grand-père, Antoine Chapuzet, est son parrain. À 22 ans, il épouse Anne Leprat à Viplaix. En 1766, quand sa fille Marie est baptisée, il est laboureur à Domière. Veuf, il est enterré à Mesples le 28 septembre 1783, à 46 ans.
 @martinat
-Marie est baptisée à Mesples le 2 novembre 1766, fille d'Antoine Martinat, propriétaire, et d'Anne Duprat. Orpheline, elle épouse Gilbert Auvity le 18 janvier 1785 avec l'accord de son oncle et tuteur, Antoine Martinat. Ils ont au moins quatre enfants : Madeleine, Barbe, Denis et Léonard. Elle meurt à Domière, à Mesples, en mars 1808.
+Marie est baptisée à Mesples le 2 novembre 1766, fille d'Antoine Martinat et d'Anne Leprat. Orpheline, elle épouse Gilbert Auvity le 18 janvier 1785 avec l'accord de son oncle et tuteur, Antoine Martinat. Ils ont au moins quatre enfants : Madeleine, Barbe, Denis et Léonard. Elle meurt à Domière, à Mesples, en mars 1808.
 @jbrun
 Jeanne est orpheline et domestique quand elle se marie, en février 1786, à Saint-Saturnin. Elle épouse Michel Cotineau, un journalier. Leur fils Vincent sera meunier. Elle meurt vers 1817 à Déguilly, mais personne n'a inscrit son décès au registre. C'est l'acte de mariage de Vincent qui le raconte.
 @cboursault
@@ -1566,7 +1570,7 @@ Marie Magdeleine Claret est la femme de François Dollé. Elle est présente au 
 @flallement
 François Lallement est le fils de Médard, cordonnier, et de Jeanne Champenois. Il épouse Madeleine Girault à Dhuisy en février 1743, à 26 ans. Il vit encore en 1792, quand il assiste au mariage de son petit-fils.
 @mmgiraultl
-Madeleine Girault est la fille de Michel Girault, manouvrier, et de Marie Poupart. Elle épouse François Lallement à Dhuisy en 1743, à 25 ans.
+Madeleine Girault est baptisée à Dhuisy en février 1717, fille de Michel Girault, manouvrier, et de Marie Poupart. Elle épouse François Lallement en 1743, dans la même paroisse.
 @mlallemand
 Médard Lallement est cordonnier. Veuf de Jeanne Champenois, il assiste en 1743, à Dhuisy, au mariage de son fils François.
 @michelg
@@ -1584,13 +1588,17 @@ Jean Fallet épouse Marguerite Levasseur à Vendrest le 18 juin 1685, et il sign
 @mlevasseur
 Marguerite Levasseur épouse Jean Fallet à Vendrest en juin 1685. Elle est la mère de Sébastien, baptisé en 1688.
 @pmaillard
-Pierre Maillard est le père de Madeleine. Il est mort avant son mariage, en 1747.
+Pierre Maillard naît à Dhuisy en avril 1676. En mai 1703, il y épouse Madeleine Noel. Il ne sait pas signer. Il est mort avant janvier 1747, quand sa fille Madeleine épouse Claude Fallet.
 @mpoupart
 Marie Poupart est la femme de Michel Girault, manouvrier à Dhuisy, et la mère de Madeleine. Elle meurt en décembre 1734, à 58 ans. Son frère Louis est à son enterrement.
 @mmlalitte
 Marie Madeleine Lalitte, fille de feu Pierre Lalitte, épouse Sébastien Fallet à Chamigny en 1711. Elle n’est pas une ancêtre : Claude, né en 1724, est le fils de Marie Vol.
+@pmaillardv
+Pierre Maillard est baptisé à Dhuisy le 30 janvier 1649. En 1672, il y épouse Marie Josset. Il est encore vivant en 1703, au mariage de son fils.
+@mjosset
+Marie Josset, fille de Sanson Josset et de Louise Joly, épouse Pierre Maillard à Dhuisy en 1672. Leur fils Pierre naît en 1676.
 @mnoel
-Madeleine Noel est la veuve de Pierre Maillard. En 1747, à Dhuisy, elle consent au mariage de sa fille.
+Madeleine Noel épouse Pierre Maillard à Dhuisy en 1703, assistée de ses frères Jean et Simon. En 1747, veuve, elle consent au mariage de sa fille Madeleine.
 @vguidet
 Vincent Guidet est manouvrier à Courmont. Avec Marie Anne Vaudron, il a un fils, Nicolas, né en 1739. Il meurt le 27 octobre 1750, à 56 ans environ. Ses parents ne sont pas trouvés : le registre a des lacunes.
 @mavaudron
