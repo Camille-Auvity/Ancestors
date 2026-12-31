@@ -1546,7 +1546,7 @@ Louis est maréchal-ferrant. Il épouse Marguerite Lourdelet à Vendrest en 1686
 @lourdelet
 Marguerite épouse Louis Desaunois à Vendrest en 1686. Elle ne sait pas signer. Veuve en 1732, elle meurt à Germigny le 19 mai 1742, vers 83 ans, entourée de son fils Jean et de ses gendres.
 @nguidet
-Nicolas Guidet est le fils de Vincent Guidet et de Marie Anne Vaudron. En 1767, paroissien de Courmont mais habitant Bruyères, il épouse Marie Marguerite Droux à Arcy-Sainte-Restitue. Il a 28 ans. Leur fille Marie Geneviève naît en 1770.
+Nicolas Guidet naît à Courmont le 7 mai 1739, fils de Vincent Guidet, manouvrier, et de Marie Anne Vaudron. En 1767, paroissien de Courmont mais habitant Bruyères, il épouse Marie Marguerite Droux à Arcy-Sainte-Restitue. Il a 28 ans. Leur fille Marie Geneviève naît en 1770.
 @droux
 Marie Marguerite Droux est la fille de Pierre Droux et de Marie Deshuriaux. Elle épouse Nicolas Guidet à Arcy-Sainte-Restitue en 1767, à 26 ans. Sa fille Marie Geneviève se marie au même endroit en 1792.
 @borel
@@ -1556,7 +1556,7 @@ Claude Fallet, fils d’un autre Claude et de Madeleine Maillard, naît à Dhuis
 @mmlallement
 Marie Madeleine est la fille de François Lallement et de Marie Madeleine Girault. Elle épouse Claude Fallet en 1769. Veuve, elle se remarie avec Nicolas Gallot, et elle assiste au mariage de son fils en 1792.
 @fdolle
-François Dollé est manouvrier à Remonvoisin, un hameau de Neuilly-Saint-Front. En 1809, à Latilly, il consent au mariage de son fils Jean Baptiste. Le décès de sa fille, en 1832, le nomme « Jean Baptiste » : sans doute une erreur des déclarants.
+François Dollé est manouvrier à Remonvoisin, un hameau de Neuilly-Saint-Front. En janvier 1776, il fait baptiser à Priez son fils Jean Baptiste. En 1809, à Latilly, il consent au mariage de son fils Jean Baptiste. Le décès de sa fille, en 1832, le nomme « Jean Baptiste » : sans doute une erreur des déclarants.
 @mmclaret
 Marie Magdeleine Claret est la femme de François Dollé. Elle est présente au mariage de son fils Jean Baptiste en 1809, et le décès de sa fille la nomme en 1832.
 @flallement
@@ -1567,6 +1567,28 @@ Madeleine Girault est la fille de Michel Girault, manouvrier, et de Marie Poupar
 Médard Lallement est cordonnier. Veuf de Jeanne Champenois, il assiste en 1743, à Dhuisy, au mariage de son fils François.
 @michelg
 Michel Girault est manouvrier à Dhuisy. Veuf de Marie Poupart, il consent en 1743 au mariage de sa fille Madeleine.
+@claudefc
+Claude Fallet naît à Vendrest le 9 novembre 1724. Orphelin et mineur, il épouse Madeleine Maillard à Dhuisy en janvier 1747, avec son oncle maternel François Vol pour curateur. Leur fils Claude naît en 1748. Il ne signe pas.
+@mmaillard
+Madeleine Maillard est la fille de Pierre Maillard et de Madeleine Sort. Elle épouse Claude Fallet à Dhuisy en 1747, à 26 ans. Son père est déjà mort, sa mère est présente.
+@sebfallet
+Sébastien Fallet est baptisé à Vendrest en janvier 1688, fils de Jean Fallet et de Marguerite Levasseur. Avec Marie Vol, il a un fils, Claude, né en 1724. Il est mort avant le mariage de celui-ci, en 1747.
+@marievol
+Marie Vol, qu’on écrit aussi Volle, est la femme de Sébastien Fallet et la sœur de François Vol, laboureur à Crépoil. Elle est morte avant 1747.
+@jeanfallet
+Jean Fallet et Marguerite Levasseur font baptiser leur fils Sébastien à Vendrest en 1688. Ce sont les plus anciens Fallet de la famille lus dans un acte.
+@mlevasseur
+Marguerite Levasseur est la femme de Jean Fallet et la mère de Sébastien, baptisé à Vendrest en 1688.
+@pmaillard
+Pierre Maillard est le père de Madeleine. Il est mort avant son mariage, en 1747.
+@msort
+Madeleine Sort est la veuve de Pierre Maillard. En 1747, à Dhuisy, elle consent au mariage de sa fille.
+@vguidet
+Vincent Guidet est manouvrier à Courmont. Avec Marie Anne Vaudron, il a un fils, Nicolas, né en 1739. Il meurt le 27 octobre 1750, à 56 ans environ. Ses parents ne sont pas trouvés : le registre a des lacunes.
+@mavaudron
+Marie Anne Vaudron est la femme de Vincent Guidet. Veuve depuis 1750, elle meurt à Courmont le 12 février 1775, à 78 ans environ.
+@jbdolle
+Jean Baptiste Dollé naît à Remontvoisin en janvier 1776. Il est baptisé à Priez à la demande du curé de Neuilly. Il se marie à Latilly en 1809 et il est témoin, en 1836, au mariage de sa nièce Félicité Dugué.
 '''
 def vies(P):
     o={};k=None

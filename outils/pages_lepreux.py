@@ -223,3 +223,89 @@ P('fallet-bapteme-1748','fallet-bapteme-1748-dhuisy',"Dhuisy, 1748 : la naissanc
   ('parrain','temoin','Parrain et marraine',"Mailliard et la marreine a esté Marie Fales","Une personne de chaque famille.",[b(36,375,656,377,16)])],
  ["L’an mil sept cent quarante huit, {date|le vingt deuxième juillet}, est né et le même jour a été baptisé par moi prêtre curé soussigné {enfant|Claude, fils} de {parents|Claude Falès et de Madeleine Mailliard sa femme}. Le parrain a été […] {parrain|Mailliard, et la marraine a été Marie Falès}, lesquels ont déclaré ne savoir signer."],
  lieu='Dhuisy (Seine-et-Marne)',date='1748',apports=[['Nouveau',"La date de naissance du grand-père de Marie Madeleine Fallet."]])
+
+P('fallet-mariage-1747','fallet-mariage-1747-dhuisy',"Dhuisy, 1747 : Claude et Madeleine",[655,590,1260,880],
+ "Le 9 janvier 1747, à Dhuisy, Claude Fallet, 22 ans, orphelin, épouse Madeleine Maillard, 26 ans. L’acte nomme leurs quatre parents. Il continue sur la page suivante.",
+ [('date','lieu','La date',"L’an mil sept cens quarante sept le neuvieme janvier","",[b(712,612,1228,616,11)]),
+  ('epoux','epoux','Le marié',"Claude Fallet fils mineur agé de vingt deux ans","Il est mineur : on l’est alors jusqu’à 25 ans.",[b(990,640,1228,642,11),b(712,659,900,664,11)]),
+  ('parents','parent','Ses parents',"de deffunt Sebastien Fallet et de deffunte Marie vol","Les deux sont morts.",[b(905,664,1245,675,11),b(712,682,830,686,11)]),
+  ('mariee','epoux','La mariée',"Madeleine Mailliart fille majeure agé de vingt six ans","",[b(1060,698,1232,702,11),b(712,712,940,719,11)]),
+  ('beaux','parent','Ses parents à elle',"de deffunt Pierre Mailliart et de Madeleine Sort","Sa mère est vivante : elle est présente.",[b(945,719,1235,728,11),b(712,737,900,741,11)])],
+ ["{date|L’an mil sept cent quarante sept, le neuvième janvier}, après la publication du ban du futur mariage entre {epoux|Claude Fallet, fils mineur âgé de vingt deux ans}, {parents|de défunt Sébastien Fallet et de défunte Marie Vol, ses père et mère}, d’une part, et {mariee|Madeleine Maillard, fille majeure âgée de vingt six ans}, {beaux|de défunt Pierre Maillard et de Madeleine Sort, ses père et mère}, d’autre part […]"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1747',mots=[['Ban',"L’annonce du mariage à la messe."],['Défunt',"Mort avant ce jour."]],
+ apports=[['Nouveau',"Les parents de Claude Fallet et de Madeleine Maillard."]])
+
+page('fallet-mariage-1747-suite','fallet-mariage-1747-dhuisy',SI+'fallet-mariage-1747-dhuisy-2.jpg',"1747 : l’oncle et les témoins",[60,40,650,520],
+ "La suite de l’acte : l’oncle de Claude, frère de sa mère, est son curateur. La mère de la mariée consent, et son frère signe parmi les témoins.",
+ [('curateur','parent','L’oncle curateur',"du consentement de François vol oncle maternel et Curateur de l’époux","Un curateur veille sur un mineur orphelin.",[b(75,104,617,90,12),b(75,132,330,124,12)]),
+  ('laboureur','lieu','Où il vit',"laboureur demeurant à Crepoil","Ajouté en renvoi à la fin de l’acte.",[b(420,434,620,427,12),b(85,462,330,457,12)]),
+  ('mere','parent','La mère de la mariée',"presente et consentante Madeleine Sort mere de l’epouse","",[b(75,187,617,160,12)]),
+  ('temoins','temoin','Les témoins',"Roch Mailliart frere de ladite epouse […] Antoine Bonnet maitre d’ecole","Le frère, des manouvriers, un berger et le maître d’école.",[b(78,212,617,190,12),b(85,240,620,220,12),b(85,262,620,248,12)])],
+ ["[…] par paroles de présent audit mariage, et leur ai donné la bénédiction nuptiale, {curateur|du consentement de François Vol, oncle maternel et curateur de l’époux}, {laboureur|laboureur demeurant à Crépoil}, {mere|présente et consentante Madeleine Sort, mère de l’épouse}, en présence de {temoins|Roch Maillard, frère de ladite épouse, de Roch Noël, d’Antoine Pogart, manouvriers de cette paroisse, de Jean Toupry, berger, d’Antoine Bonnet, maître d’école} […]"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1747',mots=[['Curateur',"Celui qui veille sur les intérêts d’un mineur sans parents."],['Manouvrier',"Ouvrier payé à la journée."]],
+ apports=[['Nouveau',"François Vol, oncle maternel, laboureur à Crépoil."]])
+
+P('fallet-bapteme-1724','fallet-bapteme-1724-vendrest',"Vendrest, 1724 : la naissance de Claude",[115,355,660,445],
+ "Le 9 novembre 1724, à Vendrest, Claude Fallet naît et il est baptisé le jour même.",
+ [('date','lieu','La date',"Le 9 9bre 1724","9bre veut dire novembre.",[b(140,380,310,376,8)]),
+  ('enfant','epoux','L’enfant',"Claude fils","",[b(520,369,630,366,8)]),
+  ('parents','parent','Ses parents',"de Sebastien fallet et de Marie volle","Le nom de la mère s’écrit ici « Volle ».",[b(140,402,400,394,8)]),
+  ('parrain','temoin','Le parrain',"son parain Claude volle","Il donne son prénom à l’enfant et signe.",[b(405,394,630,386,8),b(440,426,590,421,9)])],
+ ["{date|Le 9 novembre 1724} est né et a été baptisé et nommé {enfant|Claude, fils} {parents|de Sébastien Fallet et de Marie Volle}, {parrain|son parrain Claude Volle}, sa marraine Magdelaine Rain, qui a déclaré ne savoir signer."],
+ lieu='Vendrest (Seine-et-Marne)',date='1724',apports=[['Nouveau',"La date et le lieu de naissance du grand-père de Claude (né en 1771)."]])
+
+P('fallet-bapteme-1688','fallet-bapteme-1688-vendrest',"Vendrest, 1688 : Sébastien Fallet",[655,300,1040,450],
+ "Le 22 janvier 1688, à Vendrest, on baptise Sébastien, fils de Jean Fallet et de Marguerite Levasseur. L’écriture est difficile, les noms des parrains restent incertains.",
+ [('date','lieu','La date',"Le vingt deux","Janvier 1688, l’acte est en tête du registre de l’année.",[b(668,388,790,392,8)]),
+  ('enfant','epoux','L’enfant',"baptisé et nommé Sebastien","",[b(850,393,1022,400,8),b(665,401,745,404,8)]),
+  ('parents','parent','Ses parents',"fils de Jean falle et de marguerite Levasseur","",[b(970,413,1025,415,8),b(665,421,990,433,8)])],
+ ["{date|Le vingt deux} dudit mois a été {enfant|baptisé et nommé Sébastien}, par Jean Blanchard et Magdelaine Bazi (lecture incertaine), {parents|fils de Jean Falle et de Marguerite Levasseur}."],
+ lieu='Vendrest (Seine-et-Marne)',date='1688',apports=[['Nouveau',"Les parents de Sébastien Fallet."],['Lecture incertaine',"Les noms du parrain et de la marraine."]])
+
+P('guidet-bapteme-1739','guidet-bapteme-1739-courmont',"Courmont, 1739 : Nicolas Guidet",[320,1140,1010,1370],
+ "Le 7 mai 1739, à Courmont, dans l’Aisne, Nicolas Guidet naît et il est baptisé le jour même.",
+ [('date','lieu','La date',"Le septieme May 1739","",[b(330,1170,985,1165,15)]),
+  ('enfant','epoux','L’enfant',"a esté baptisé Nicolas","",[b(345,1205,700,1205,15)]),
+  ('parents','parent','Ses parents',"fils de Vincent Guidet manouvrier et de Marie Vaudron sa femme","",[b(705,1205,980,1205,15),b(345,1237,970,1240,15)]),
+  ('parrain','temoin','Parrain et marraine',"Antoine Guidet garçon, la Mareine Marguerite Duval","Ils ne savent pas signer.",[b(340,1270,975,1275,15),b(345,1308,955,1305,15),b(340,1343,870,1343,15)])],
+ ["{date|Le septième mai 1739} est né et le même jour {enfant|a été baptisé Nicolas}, {parents|fils de Vincent Guidet, manouvrier, et de Marie Vaudron sa femme}, {parrain|le parrain Antoine Guidet, garçon, la marraine Marguerite Duval, qui ont déclaré ne savoir signer de ce interpellés}."],
+ lieu='Courmont (Aisne)',date='1739',mots=[['Manouvrier',"Ouvrier payé à la journée."]],
+ apports=[['Prouvé',"Nicolas Guidet est né à Courmont le 7 mai 1739."],['Nouveau',"Ses parents étaient déjà nommés au mariage de 1767 ; voici sa naissance."]])
+
+P('guidet-deces-1750','guidet-deces-1750-courmont',"Courmont, 1750 : la mort de Vincent",[760,590,1350,780],
+ "Le 27 octobre 1750, Vincent Guidet meurt à Courmont. L’acte continue sur la page suivante, qui donne son âge.",
+ [('date','lieu','La date',"L’an mil sept Cens Cinquante Le vingt Sept octobre","",[b(830,665,1305,648,18)]),
+  ('defunt','epoux','Le mort',"Vincent Guidet manouvrier de cette paroisse","Le curé écrit « Guider ».",[b(840,708,1305,690,18)]),
+  ('sacrements','temoin','Avant de mourir',"apres avoir receu les Sacremens","",[b(838,750,1050,744,18)])],
+ ["{date|L’an mil sept cent cinquante, le vingt sept octobre}, est décédé {defunt|Vincent Guidet, manouvrier de cette paroisse}, {sacrements|après avoir reçu les sacrements}. Il était âgé d’environ […]"],
+ lieu='Courmont (Aisne)',date='1750',apports=[['Nouveau',"La date de la mort de Vincent Guidet."]])
+
+page('guidet-deces-1750-suite','guidet-deces-1750-courmont',SI+'guidet-deces-1750-courmont-2.jpg',"1750 : son âge et son enterrement",[180,130,750,460],
+ "La suite de l’acte : Vincent a environ 56 ans. Il est enterré le lendemain.",
+ [('age','epoux','Son âge',"Cinquante Six ans","Il serait donc né vers 1694.",[b(250,176,420,171,18)]),
+  ('enterrement','lieu','Son enterrement',"le lendemain vingt huit […] dans le Cimetiere de Cette paroisse","",[b(430,170,735,159,18),b(250,220,710,200,18),b(255,267,715,245,18)]),
+  ('presents','temoin','Qui est là',"en presence de ses parens et amis qui ont Signé","",[b(260,306,710,287,18)])],
+ ["{age|Cinquante six ans}. Et {enterrement|le lendemain vingt huit du même mois son corps a été inhumé dans le cimetière de cette paroisse avec les cérémonies ordinaires de l’Église}, {presents|en présence de ses parents et amis qui ont signé} […]"],
+ lieu='Courmont (Aisne)',date='1750',apports=[['Nouveau',"Son âge : environ 56 ans."]])
+
+P('vaudron-deces-1775','vaudron-deces-1775-courmont',"Courmont, 1775 : Marie Anne Vaudron",[340,120,1010,345],
+ "Marie Anne Vaudron meurt à Courmont le 12 février 1775 au soir. Elle est enterrée le lendemain, à 78 ans environ.",
+ [('date','lieu','La date',"le Lundy treize fevrier","C’est le jour de l’enterrement.",[b(360,157,990,148,12)]),
+  ('defunte','epoux','La morte',"marie anne Vaudron","",[b(470,180,720,176,12)]),
+  ('mari','parent','Son mari',"Epouse de vincent Guidet vivant manouvrier","« Vivant » veut dire : de son vivant.",[b(725,176,995,172,12),b(360,207,470,204,12)]),
+  ('age','epoux','Son âge',"agée de Soixante dix huit ans ou Environ","",[b(478,204,855,196,12)]),
+  ('temoin','temoin','Qui est là',"en presence du maitre d’Ecole qui a Signé avec moy","",[b(750,252,1000,244,12),b(360,294,745,275,12)])],
+ ["{date|L’an mil sept cent soixante quinze, le lundi treize février}, le corps de {defunte|Marie Anne Vaudron}, {mari|épouse de Vincent Guidet vivant manouvrier}, {age|âgée de soixante dix huit ans ou environ}, décédée de la veille vers les sept heures du soir, a été inhumée par moi curé soussigné dans le cimetière de cette paroisse, {temoin|en présence du maître d’école qui a signé avec moi}."],
+ lieu='Courmont (Aisne)',date='1775',apports=[['Nouveau',"La date de sa mort et son âge."]])
+
+P('dolle-bapteme-1776','dolle-bapteme-1776-priez',"Priez, 1776 : un fils Dollé",[350,330,925,720],
+ "Le 11 janvier 1776, à Priez, on baptise Jean Baptiste, fils de François Dollé et de Marie Madeleine Claret, qui habitent Remontvoisin, à Neuilly-Saint-Front. C’est le curé de Neuilly qui a demandé à son voisin de Priez de le faire.",
+ [('date','lieu','La date',"L’an mil sept cens soixante seize le onzieme jour de Janvier","",[b(365,350,905,370,13)]),
+  ('cure','temoin','La demande',"que nous a fait faire le sieur Druillet curé de Neuilli St Front","Le curé de Neuilly envoie l’enfant à Priez.",[b(700,388,905,393,13),b(368,397,915,417,13)]),
+  ('enfant','epoux','L’enfant',"Jean batiste né du meme jour au matin","",[b(820,437,910,440,13),b(368,453,720,463,13)]),
+  ('parents','parent','Ses parents',"françois Dolé manouvrier à Remontvoisin […] Marie Madelene Claret sa femme","",[b(365,480,915,493,13),b(365,503,915,517,13)]),
+  ('parrain','temoin','Le parrain',"Jean Batiste Claret fils de Jean Claret","Il signe. Sans doute un parent de la mère.",[b(362,533,915,547,13),b(362,563,700,566,13)]),
+  ('marraine','temoin','La marraine',"Marie Jeanne Bourguin fille de Louis Bourguin charpentier","",[b(705,566,910,567,13),b(362,590,875,593,13),b(362,617,520,619,13)])],
+ ["{date|L’an mil sept cent soixante seize, le onzième jour de janvier}, […] acquiesçant à la demande {cure|que nous a fait faire le sieur Druillet, curé de Neuilly Saint Front}, a été baptisé dans notre église {enfant|Jean Baptiste, né du même jour au matin}, du légitime mariage de {parents|François Dolé, manouvrier à Remontvoisin, paroisse dudit Neuilly, et de Marie Madeleine Claret sa femme}. {parrain|Le parrain a été Jean Baptiste Claret, fils de Jean Claret, aussi manouvrier, qui a signé avec nous} ; {marraine|la marraine Marie Jeanne Bourguin, fille de Louis Bourguin, charpentier} […]"],
+ lieu='Priez (Aisne)',date='1776',mots=[['Acquiesçant',"Acceptant."],['Manouvrier',"Ouvrier payé à la journée."]],
+ apports=[['Nouveau',"La naissance de Jean Baptiste, et les Dollé à Remontvoisin dès 1776."]])
