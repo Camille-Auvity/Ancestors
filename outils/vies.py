@@ -952,12 +952,26 @@ Marie Magdeleine est la femme de Fidèle Cazé. Elle meurt à Sorel, dans la Som
 @alexthib0
 Alexis est laboureur à La Neuville-Sire-Bernard. Il est déjà mort quand son fils François se marie, en 1779. Un Alexis Thibauville, sans doute un autre de ses fils, est maire du village en 1791.
 @cdequeh
-Catherine est la femme d’Alexis Thibauville. Elle est morte avant le mariage de son fils, en 1779. La lecture de son nom, Dequehaigny, n’est pas sûre.
+Catherine est la femme d’Alexis Thibauville. Elle est morte avant le mariage de son fils, en 1779.
 @jnentre
-Jacques est garde-chasse du comte de Villers. En 1779, il assiste au mariage de sa fille Marguerite avec François Thibauville. Il a aussi pour gendre un Alexis Thibauville.
+Jacques épouse Marie Anne Lescuyer à La Neuville-Sire-Bernard le 9 février 1740. Il ne sait pas signer. Il devient garde-chasse du comte de Villers.
+En 1779, il assiste au mariage de sa fille Marguerite avec François Thibauville. Il a aussi pour gendre un Alexis Thibauville.
 Il meurt le 28 mars 1786, à environ 73 ans.
+@adneutre
+Adrien est manouvrier à La Neuville-Sire-Bernard, comme son père. Il s’y marie en juillet 1698 avec Marie Duchaussoy, puis en mai 1713 avec Claire Hourdé, la mère de Jacques. Il est mort avant 1740.
+@chourde
+Claire épouse Adrien Neutre le 29 mai 1713. En février 1740, veuve, elle assiste au mariage de son fils Jacques.
+@marneutre
+Martin est manouvrier à La Neuville-Sire-Bernard. Sa femme, Magdelaine Buquet, meurt le 5 juillet 1698. Le 29 du même mois, il est au mariage de son fils Adrien.
+C’est le plus ancien Neutre retrouvé dans les registres.
+@mbuquet
+Magdelaine est la femme de Martin Neutre. Elle meurt le 5 juillet 1698. Elle est probablement la mère d’Adrien, mais aucun acte lu ne le dit.
+@clescuyer
+Claude est le père de Marie Anne Lescuyer. Il est déjà mort quand elle se marie, en février 1740.
+@ncotteret
+La mère de Marie Anne Lescuyer est une Cotteret, dont le prénom est illisible sur l’acte de 1740. Elle est morte avant ce mariage : ses frères Antoine et Henry veillent sur sa fille.
 @malescuyer
-Marie Anne est la femme de Jacques Nentre. Veuve, elle meurt le 14 novembre 1791, à 76 ans.
+Marie Anne n’a plus ses parents quand elle épouse Jacques Neutre, en février 1740 : ses oncles Cotteret l’assistent. Veuve, elle meurt le 14 novembre 1791, à 76 ans.
 Son fils Maurice, garde-chasse comme son père, est à l’enterrement, avec ses deux gendres Thibauville : le maire et le maréchal.
 @thib12
 Augustine Louise Sophie naît à Ham le 15 avril 1812, avant le mariage de ses parents, qui la reconnaissent en décembre 1813. On ne sait pas encore ce qu’elle est devenue.
@@ -966,11 +980,11 @@ Marie Élisabeth Augustine naît à Ham en février 1814. Elle meurt à La Neuvi
 @thib15
 Marie Anastasie Valérine naît à La Neuville-Sire-Bernard le 12 novembre 1815. C’est très probablement elle qui meurt le 1er février 1816, à trois mois, sous le nom de Marie Augustine Sophie.
 @frthib
-François est maréchal : il ferre les chevaux. En novembre 1779, à 26 ans, il épouse Marguerite Nentre à La Neuville-Sire-Bernard. Il signe.
+François est maréchal : il ferre les chevaux. En novembre 1779, à 26 ans, il épouse Marguerite Neutre à La Neuville-Sire-Bernard. Il signe.
 Leur fils François Éloi naît en juillet 1780. Huit autres enfants suivent jusqu’en 1791 ; au moins deux meurent petits.
 En 1813, il est présent au mariage de son fils et donne son accord.
 @mnentre
-Marguerite est la fille de Jacques Nentre, garde-chasse. Elle épouse François Thibauville à 23 ans. Elle ne sait pas signer. Son nom se lit Nentre ou Neutre.
+Marguerite est la fille de Jacques Neutre, garde-chasse. Elle épouse François Thibauville à 23 ans. Elle ne sait pas signer.
 @rossillion
 Pernette se marie à Vienne, dans l'Isère, en janvier 1738, avec Claude Vellay, un vigneron. Elle est aussi fille de vigneron. Ses deux familles se mêlent encore en 1744 : sa sœur Anne épouse Philibert, le frère de Claude.
 Elle a au moins quatre enfants entre 1739 et 1745, Françoise, Louise, Claudine et Jacques. Jacques partira pour Orange.
