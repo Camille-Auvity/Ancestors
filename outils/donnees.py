@@ -106,7 +106,7 @@ SOSA={}
 for n,k in SO.items():SOSA.setdefault(k,n)
 F=lambda k:P[k]['s']=='F'
 prenom=lambda k:{'cam':'Camille','marielouisel':'Marie Louise'}.get(k) or (P[k]['pre'].split()[0] if k in VIV else USU.get(k,P[k]['pre'].split(' (')[0].split()[0]))
-USU={'celiner':'Céline','marier89':'Mélanie','jeanr87':'Jean','antoiner':'Antoine','robertav':'Robert','vchaurs':'Henriette','evlher':'Victor Émile','pfthib':'Pierre François','ernestine':'Ernestine','zelie':'Zélie','roch':'Antoine Roch','telle':'Marie Philomène','esprit':'Esprit','mariusj':'Marius','jb1739':'Jean-Baptiste','georgetted':'Georgette','marcellet':'Marcelle','marielouisel':'Marie Louise'}
+USU={'celiner':'Céline','marier89':'Mélanie','jeanr87':'Jean','antoiner':'Antoine','robertav':'Robert','vchaurs':'Henriette','evlher':'Victor Émile','pfthib':'Pierre François','maherb':'Marie Augustine','ernestine':'Ernestine','zelie':'Zélie','roch':'Antoine Roch','telle':'Marie Philomène','esprit':'Esprit','mariusj':'Marius','jb1739':'Jean-Baptiste','georgetted':'Georgette','marcellet':'Marcelle','marielouisel':'Marie Louise'}
 def rel(k):
     if k=='cam':return 'C’est Camille, le point de départ de l’arbre'
     f=F(k);n=SOSA.get(k)

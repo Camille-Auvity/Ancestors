@@ -541,7 +541,10 @@ En 1851, il est manouvrier et habite rue Saint-Martin, avec quatre enfants. En 1
 @ftelle
 François est marchand filatier : il vend du fil. En 1813, à 76 ans, il est présent au mariage de son fils et signe. Il meurt à près de 89 ans, trois ans après sa femme Geneviève, morte à 78 ans.
 @pfthib
-Il est tisseur en coton, puis journalier, et meurt à l'hospice de Ham. Son acte de décès l'appelle François Éloi. Un enfant de ce nom naît dans son village en 1780, fils d'un maréchal. C'est peut-être lui, mais les âges ne collent pas bien.
+François Éloi naît le 18 juillet 1780 à La Neuville-Sire-Bernard, dans la Somme. Son père est maréchal. Les actes l’appellent François, François Éloi ou Pierre François.
+En 1813, il est caporal à la compagnie de réserve de la Somme. Le 16 décembre, il épouse au village Marie Magdeleine Hubeaux, qui vit à Ham. Ils reconnaissent une fille née l’année d’avant.
+En 1815, il est tisserand au village. Le couple y perd deux petites filles, en 1815 et en 1816. On le retrouve ensuite à Ham, tisseur en coton, puis journalier.
+Il meurt à l’hospice de Ham le 4 juillet 1839. Les âges des actes ne sont pas sûrs : il se dit âgé de 37 ans en 1825, alors qu’il en a 44.
 @evlher
 Victor Émile est domestique de ferme. Il sait signer. En 1864, il épouse Angélique Prévost, couturière et orpheline.
 Son village, Sommelans, a perdu ses registres pendant la Grande Guerre. Ils ont été recopiés en 1930, à la machine.
@@ -824,11 +827,15 @@ Marguerite est fileuse. Elle épouse Jean-Baptiste Simon à Hordain, en 1807, à
 @pcaze
 Philippine épouse Pierre François Telle à Sorel, dans la Somme, en février 1813. Le haut de l'acte est déchiré. Elle ne sait pas signer, mais l'un de ses oncles, Rémy Cazé, est huissier. Elle meurt à Saint-Quentin en 1838. En 1823, à la naissance de son fils, l'acte l'appelle Joséphine.
 @maherb
-Marie Augustine naît à Ham vers 1787, fille de Pierre Honoré Hubaut et de Marie Anne Ducoin. Avec Pierre François Thibauville, son mari, elle vit à Ham. Trois filles Thibauville y naissent en 1814, 1817 et 1819, très probablement les leurs. Elle a 38 ans à la naissance de Marie Louise Franceline, en 1825. Veuve en 1839, elle est présente au mariage de sa fille à Saint-Quentin, en 1846. Elle meurt à l'hospice de Ham le 5 février 1870, à 82 ans. Son propre mariage n'est pas retrouvé.
+Marie Magdeleine Justine naît le 4 juin 1786. Son père, Louis Hubaut, est sabotier. Sa mère s’appelle Marie Anne Ducoin. Les actes écrivent Hubeaux, Hubaud ou Hubaut, et l’appellent aussi Marie Augustine.
+Elle vit à Ham. En avril 1812, elle y a une première fille avec François Thibauville. Ils se marient en décembre 1813, à La Neuville-Sire-Bernard. Elle ne sait pas signer.
+Une fille naît à Ham en 1814 ; elle meurt au village l’été suivant. Deux autres naissent à Ham en 1817 et 1819, très probablement les leurs. Elle a 39 ans à la naissance de Marie Louise Franceline, en 1825.
+Veuve en 1839, elle est présente au mariage de sa fille à Saint-Quentin, en 1846. Elle meurt à l’hospice de Ham le 5 février 1870, à 83 ans.
 @phhubaut
-Pierre Honoré est le père de Marie Augustine, née à Ham vers 1787. Un seul acte lu le nomme, le décès de sa fille, en 1870. Il était déjà mort.
+Louis est sabotier. En décembre 1813, il donne son accord au mariage de sa fille par une procuration passée à Ham devant notaire.
+L’acte de décès de sa fille, en 1870, l’appelle Pierre Honoré. C’est l’acte de mariage, fait de son vivant, qui est retenu ici.
 @maducoin
-Marie Anne est la mère de Marie Augustine Hubaut. Son nom vient de l'acte de décès de sa fille, à Ham, en 1870. On ne sait rien de plus.
+Marie Anne est la femme de Louis Hubaut. En 1813, elle consent avec lui au mariage de leur fille.
 @mgazet
 Michel est le père d'Anne Marguerite, née à Orange en 1779. Il est mort avant qu'elle se marie, le 31 décembre 1797. On ne sait rien de plus.
 @deloye
@@ -942,10 +949,28 @@ Elle meurt à Fins le 3 janvier 1823, à 78 ans.
 Fidèle meurt à Sorel, dans la Somme, en août 1825. On connaît cette date par le mariage de son petit-fils Pierre Telle, en 1846. Un homme de la famille, Rémy Cazé, est huissier.
 @mmrobert
 Marie Magdeleine est la femme de Fidèle Cazé. Elle meurt à Sorel, dans la Somme, en mai 1832, sept ans après lui.
+@alexthib0
+Alexis est laboureur à La Neuville-Sire-Bernard. Il est déjà mort quand son fils François se marie, en 1779. Un Alexis Thibauville, sans doute un autre de ses fils, est maire du village en 1791.
+@cdequeh
+Catherine est la femme d’Alexis Thibauville. Elle est morte avant le mariage de son fils, en 1779. La lecture de son nom, Dequehaigny, n’est pas sûre.
+@jnentre
+Jacques est garde-chasse du comte de Villers. En 1779, il assiste au mariage de sa fille Marguerite avec François Thibauville. Il a aussi pour gendre un Alexis Thibauville.
+Il meurt le 28 mars 1786, à environ 73 ans.
+@malescuyer
+Marie Anne est la femme de Jacques Nentre. Veuve, elle meurt le 14 novembre 1791, à 76 ans.
+Son fils Maurice, garde-chasse comme son père, est à l’enterrement, avec ses deux gendres Thibauville : le maire et le maréchal.
+@thib12
+Augustine Louise Sophie naît à Ham le 15 avril 1812, avant le mariage de ses parents, qui la reconnaissent en décembre 1813. On ne sait pas encore ce qu’elle est devenue.
+@thib14
+Marie Élisabeth Augustine naît à Ham en février 1814. Elle meurt à La Neuville-Sire-Bernard le 1er juillet 1815, rue de l’École, à 17 mois.
+@thib15
+Marie Anastasie Valérine naît à La Neuville-Sire-Bernard le 12 novembre 1815. C’est très probablement elle qui meurt le 1er février 1816, à trois mois, sous le nom de Marie Augustine Sophie.
 @frthib
-François est maréchal : il ferre les chevaux. En juillet 1780, il fait baptiser un fils, François Éloy, à La Neuville-Sire-Bernard, dans la Somme. C'est probablement un ancêtre de Camille, si ce fils est bien le père de Marie Louise Franceline Thibauville.
+François est maréchal : il ferre les chevaux. En novembre 1779, à 26 ans, il épouse Marguerite Nentre à La Neuville-Sire-Bernard. Il signe.
+Leur fils François Éloi naît en juillet 1780. Huit autres enfants suivent jusqu’en 1791 ; au moins deux meurent petits.
+En 1813, il est présent au mariage de son fils et donne son accord.
 @mnentre
-Marguerite est la femme de François Thibauville, maréchal. En 1780, son frère Maurice Benoît est le parrain de leur fils François Éloy. Son nom se lit Nentre ou Neutre. Le lien avec Camille est probable, pas prouvé.
+Marguerite est la fille de Jacques Nentre, garde-chasse. Elle épouse François Thibauville à 23 ans. Elle ne sait pas signer. Son nom se lit Nentre ou Neutre.
 @rossillion
 Pernette se marie à Vienne, dans l'Isère, en janvier 1738, avec Claude Vellay, un vigneron. Elle est aussi fille de vigneron. Ses deux familles se mêlent encore en 1744 : sa sœur Anne épouse Philibert, le frère de Claude.
 Elle a au moins quatre enfants entre 1739 et 1745, Françoise, Louise, Claudine et Jacques. Jacques partira pour Orange.
