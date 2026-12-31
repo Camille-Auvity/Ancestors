@@ -199,3 +199,27 @@ P('lhermitte-mariage-1836','lhermitte-mariage-1836-sommelans',"Sommelans, 1836 :
   "{ne|née le vingt trois mars mil huit cent douze}, fille majeure de {pere|Louis Sébastien Dugué, domestique} au hameau de Remonvoisin […]"],
  lieu='Sommelans (Aisne)',date='1836',mots=[['Valet de charrue',"Domestique de ferme qui mène l’attelage et laboure."],['Manouvrier',"Ouvrier payé à la journée."]],
  apports=[['Prouvé',"Félicité est la fille de Louis Sébastien Dugué et de Marie Madeleine Dollé."],['Nouveau',"La date du mariage et les prénoms des parents de Victor."]])
+
+P('lallement-mariage-1743','lallement-mariage-1743-dhuisy',"Dhuisy, 1743 : François et Madeleine",[20,10,645,720],
+ "Le 4 février 1743, à Dhuisy, François Lallement, 26 ans, fils d’un cordonnier, épouse Madeleine Girault, 25 ans, fille d’un manouvrier. L’acte nomme leurs quatre parents.",
+ [('date','lieu','La date',"L’an mil sept cent quarante trois, le quatre février","",[b(105,38,610,40,15)]),
+  ('epoux','epoux','Le marié',"Francois Lallemand aagé de vingt six ans","",[b(130,93,560,93,13)]),
+  ('pere','parent','Son père',"Medard Lallemand Cordonnier","",[b(125,119,420,116,13)]),
+  ('mere','parent','Sa mère',"deffunte Jeanne Champenois","Elle est déjà morte.",[b(425,116,550,113,13),b(120,143,280,141,13)]),
+  ('domicile','lieu','D’où il vient',"de fait de la paroisse de Colombe et de droit de cette paroisse","Il habite Colombe, sans doute Coulombs, et reste rattaché à Dhuisy.",[b(385,136,615,132,13),b(100,169,430,163,13)]),
+  ('mariee','epoux','La mariée',"Madelaine Giraut aagée de vingt cinq ans","",[b(440,163,628,160,13),b(105,197,390,192,13)]),
+  ('beaux','parent','Ses parents à elle',"fille de Michel Giraut Manouvrier et de Deffunte Marie Poupart","",[b(400,192,582,187,13),b(108,222,618,213,13)]),
+  ('temoins','temoin','Les deux familles',"Medard Lallemand […] Michel Giraut pere de Lepouse […] Pierre Lallemand et Etienne Lallemant Medard Lallemand freres de Lepoux","Les pères, les frères du marié, un beau-frère et un cousin de la mariée.",[b(120,580,642,576,13),b(115,606,640,602,13),b(112,632,640,628,13),b(112,656,640,652,13),b(112,680,640,676,13),b(112,704,640,700,13)])],
+ ["L’an mil sept cent quarante trois, {date|le quatre février} […] entre {epoux|François Lallemand, âgé de vingt six ans}, fils de {pere|Médard Lallemand, cordonnier}, et de {mere|défunte Jeanne Champenois}, ses père et mère, {domicile|de fait de la paroisse de Colombe et de droit de cette paroisse}, et {mariee|Madeleine Giraut, âgée de vingt cinq ans}, {beaux|fille de Michel Giraut, manouvrier, et de défunte Marie Poupart} […]",
+  "{temoins|Présent et consentant Médard Lallemand et Michel Giraut, père de l’épouse, et aussi en présence de Pierre Lallemand, et Étienne Lallemant et Médard Lallemand, frères de l’époux, et de Denis Fournier, beau-frère de l’épouse, Nicolas Giraut, cousin germain de ladite épouse} […]"],
+ lieu='Dhuisy (Seine-et-Marne)',date='1743',mots=[['Cordonnier',"Artisan qui fait et répare les chaussures."],['Défunte',"Morte avant ce jour."]],
+ apports=[['Nouveau',"Les parents de François Lallement et de Madeleine Girault."]])
+
+P('fallet-bapteme-1748','fallet-bapteme-1748-dhuisy',"Dhuisy, 1748 : la naissance du premier Claude",[20,245,665,430],
+ "Le 22 juillet 1748, à Dhuisy, naît Claude, fils de Claude Fallet et de Madeleine Maillard. Il est baptisé le jour même.",
+ [('date','lieu','La date',"le vingt deuxieme juillet","",[b(32,273,656,276,16)]),
+  ('enfant','epoux','L’enfant',"Claude fils","",[b(330,305,656,310,16)]),
+  ('parents','parent','Ses parents',"de Claude Fales et de Madelline Mailliard sa femme","Le nom s’écrit comme on l’entend.",[b(36,340,610,341,16)]),
+  ('parrain','temoin','Parrain et marraine',"Mailliard et la marreine a esté Marie Fales","Une personne de chaque famille.",[b(36,375,656,377,16)])],
+ ["L’an mil sept cent quarante huit, {date|le vingt deuxième juillet}, est né et le même jour a été baptisé par moi prêtre curé soussigné {enfant|Claude, fils} de {parents|Claude Falès et de Madeleine Mailliard sa femme}. Le parrain a été […] {parrain|Mailliard, et la marraine a été Marie Falès}, lesquels ont déclaré ne savoir signer."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1748',apports=[['Nouveau',"La date de naissance du grand-père de Marie Madeleine Fallet."]])

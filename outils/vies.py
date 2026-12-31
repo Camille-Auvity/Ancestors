@@ -1527,13 +1527,21 @@ Marie Marguerite Droux est la fille de Pierre Droux et de Marie Deshuriaux. Elle
 @borel
 Véronique est la seconde femme de Pierre François Lepreux. Elle a 57 ans quand il meurt, à Brumetz, en 1836.
 @claudefb
-Claude Fallet, fils d’un autre Claude et de Madeleine Maillard, se marie encore mineur à Dhuisy, en janvier 1769, avec Marie Madeleine Lallement. Il est manouvrier et sait signer. Il est mort avant décembre 1792.
+Claude Fallet, fils d’un autre Claude et de Madeleine Maillard, naît à Dhuisy le 22 juillet 1748. Il s’y marie encore mineur, en janvier 1769, avec Marie Madeleine Lallement. Il est manouvrier et sait signer. Il est mort avant décembre 1792.
 @mmlallement
 Marie Madeleine est la fille de François Lallement et de Marie Madeleine Girault. Elle épouse Claude Fallet en 1769. Veuve, elle se remarie avec Nicolas Gallot, et elle assiste au mariage de son fils en 1792.
 @fdolle
 François Dollé est manouvrier à Remonvoisin, un hameau de Neuilly-Saint-Front. En 1809, à Latilly, il consent au mariage de son fils Jean Baptiste. Le décès de sa fille, en 1832, le nomme « Jean Baptiste » : sans doute une erreur des déclarants.
 @mmclaret
 Marie Magdeleine Claret est la femme de François Dollé. Elle est présente au mariage de son fils Jean Baptiste en 1809, et le décès de sa fille la nomme en 1832.
+@flallement
+François Lallement est le fils de Médard, cordonnier, et de Jeanne Champenois. Il épouse Madeleine Girault à Dhuisy en février 1743, à 26 ans. Il vit encore en 1792, quand il assiste au mariage de son petit-fils.
+@mmgiraultl
+Madeleine Girault est la fille de Michel Girault, manouvrier, et de Marie Poupart. Elle épouse François Lallement à Dhuisy en 1743, à 25 ans.
+@mlallemand
+Médard Lallement est cordonnier. Veuf de Jeanne Champenois, il assiste en 1743, à Dhuisy, au mariage de son fils François.
+@michelg
+Michel Girault est manouvrier à Dhuisy. Veuf de Marie Poupart, il consent en 1743 au mariage de sa fille Madeleine.
 '''
 def vies(P):
     o={};k=None
