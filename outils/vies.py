@@ -550,7 +550,7 @@ De 1876 à 1881, il vit au hameau de Nanteuil, à côté de l'instituteur. En 18
 Angélique est couturière. Elle a 8 ans quand son père meurt et bientôt 19 quand elle perd sa mère, morte à Clermont, dans l'Oise. Elle a sa dernière fille, Angèle, à presque 43 ans.
 Les recensements l'appellent souvent Félicité. Celui de 1901 donne son vrai prénom et sa date de naissance. Elle est alors veuve et journalière. En 1911, elle vit chez sa fille Angèle, à Vichel.
 @vblher
-Victor Bonaventure est valet de charrue, puis manouvrier. Il assiste au mariage de son fils en 1864, à 57 ans. Il meurt à Sommelans le 4 août 1877.
+Victor Bonaventure naît à Sommelans le 16 juin 1807. Valet de charrue, il épouse Félicité Dugué en 1836, puis devient manouvrier. Il assiste au mariage de son fils en 1864, à 57 ans. Il meurt à Sommelans le 4 août 1877.
 @ptprevost
 Pierre Théodore est manouvrier. Il perd sa première femme, Marie Angélique Darré, le 29 juillet 1836. Il se remarie deux mois après, avec Anastasie Lefèvre.
 @dumery
@@ -714,8 +714,7 @@ Elle porte deux prénoms : Henriette à son mariage, en 1856, et Victoire à cel
 Zoé s'appelle Lepreux, et elle épouse un Lepreux, Firmin, en 1852. L'acte ne parle d'aucun lien de parenté. Son père est maçon.
 Elle est journalière à Lucy-le-Bocage, dans l'Aisne. On la suit rue de Marigny pendant vingt ans. En 1901, elle y vit avec son fils Léon. En 1906, elle est seule. En 1911, à environ 78 ans, elle est toujours dans la même rue.
 @ffdugue
-Félicité Françoise est mariée à Victor Lhermitte. Leur fils Émile naît en 1838. Elle a 65 ans quand son mari meurt, en 1877.
-Elle est très probablement née au hameau de Remonvoisin, à Neuilly-Saint-Front, en 1812 : les prénoms et l'âge sont les bons. Mais aucun acte ne relie directement cette naissance à elle. Son mariage n'a pas été retrouvé.
+Félicité Françoise naît le 23 mars 1812 au hameau de Remonvoisin, à Neuilly-Saint-Front. Elle est couturière quand elle épouse Victor Lhermitte à Sommelans, le 1er février 1836. Leur fils Victor Émile naît en 1838. Elle a 65 ans quand son mari meurt, en 1877.
 @alefevre
 Anastasie a 32 ans quand elle épouse Pierre Théodore Prévost, un veuf, en 1836. En 1841, le couple vit à Nanteuil. Leur fille Angélique naît en 1843.
 Elle meurt en 1862 à Clermont, dans l'Oise, loin de chez elle. Aucun acte ne dit pourquoi elle s'y trouvait.
@@ -794,13 +793,13 @@ Veuve en 1873, elle meurt en janvier 1887. L’acte lui donne 84 ans ; née en 1
 @mlacas
 Marie naît à Saint-Laurent-d'Olt. À 21 ans, elle y épouse Antoine Kanglès, un menuisier venu de Rodez. Leur fille Marie naît en 1838. Elle est encore en vie en 1857, quand cette fille se marie à son tour.
 @frlher
-François est manouvrier : il travaille de ses mains, à la journée. Il a 41 ans en juin 1807, à la naissance de son fils Victor. Il ne sait pas signer. C'est le seul acte où on le trouve.
+François, qu’on appelle aussi Alexis, est manouvrier : il travaille de ses mains, à la journée. Il a 41 ans en juin 1807, à la naissance de son fils Victor. Il ne sait pas signer. En février 1836, il consent au mariage de son fils.
 @mjgirault
-Marie Jeanne a 41 ans quand naît son fils Victor Lhermitte, en juin 1807. Elle n'est connue que par cet acte.
+Marie Jeanne, appelée aussi Pétronille, a 41 ans quand naît son fils Victor Lhermitte, en juin 1807. Elle est encore en vie au mariage de son fils, en 1836.
 @lsdugue
-Louis Sébastien est manouvrier à Remonvoisin, un hameau de Neuilly-Saint-Front. Il a 33 ans quand sa fille Félicité naît, en mars 1812. Il sait signer. C'est très probablement un ancêtre de Camille, par cette fille.
+Louis Sébastien est manouvrier, puis domestique, à Remonvoisin, un hameau de Neuilly-Saint-Front. Il a 33 ans quand sa fille Félicité naît, en mars 1812. En 1836, il donne son consentement au mariage de sa fille avec Victor Lhermitte. Il sait signer.
 @mmdolle
-Marie Magdeleine est la femme de Louis Sébastien Dugué et la mère de Félicité, née en 1812 à Neuilly-Saint-Front. Son mariage n'est pas retrouvé, et son nom s'écrit peut-être « Dollet ».
+Marie Magdeleine est la femme de Louis Sébastien Dugué et la mère de Félicité. Elle meurt à Remonvoisin le 30 mars 1832. Son mariage avec Louis Sébastien n’est pas retrouvé, et son nom s’écrit peut-être « Dollet ».
 @jlprevost
 Jean Louis meurt en mai 1810 à Ressons, un hameau de Latilly, dans l'Aisne. C'est l'acte de mariage de son fils Pierre Théodore, en 1836, qui le dit.
 @mmbricoteau
@@ -825,7 +824,11 @@ Marguerite est fileuse. Elle épouse Jean-Baptiste Simon à Hordain, en 1807, à
 @pcaze
 Philippine épouse Pierre François Telle à Sorel, dans la Somme, en février 1813. Le haut de l'acte est déchiré. Elle ne sait pas signer, mais l'un de ses oncles, Rémy Cazé, est huissier. Elle meurt à Saint-Quentin en 1838. En 1823, à la naissance de son fils, l'acte l'appelle Joséphine.
 @maherb
-Marie Augustine a 38 ans à la naissance de sa fille Marie Louise Franceline, à Ham, en 1825. Elle est présente à son mariage en 1846, à Saint-Quentin. Son nom est écrit Herbaud ou Herbaut. Son propre mariage n'est pas retrouvé.
+Marie Augustine naît à Ham vers 1787, fille de Pierre Honoré Hubaut et de Marie Anne Ducoin. Avec Pierre François Thibauville, son mari, elle vit à Ham. Trois filles Thibauville y naissent en 1814, 1817 et 1819, très probablement les leurs. Elle a 38 ans à la naissance de Marie Louise Franceline, en 1825. Veuve en 1839, elle est présente au mariage de sa fille à Saint-Quentin, en 1846. Elle meurt à l'hospice de Ham le 5 février 1870, à 82 ans. Son propre mariage n'est pas retrouvé.
+@phhubaut
+Pierre Honoré est le père de Marie Augustine, née à Ham vers 1787. Un seul acte lu le nomme, le décès de sa fille, en 1870. Il était déjà mort.
+@maducoin
+Marie Anne est la mère de Marie Augustine Hubaut. Son nom vient de l'acte de décès de sa fille, à Ham, en 1870. On ne sait rien de plus.
 @mgazet
 Michel est le père d'Anne Marguerite, née à Orange en 1779. Il est mort avant qu'elle se marie, le 31 décembre 1797. On ne sait rien de plus.
 @deloye
@@ -889,7 +892,7 @@ Suzanne est la femme de Joseph Souteyrand, propriétaire. Elle est encore en vie
 @francoisl
 Pierre François naît à Germigny-sous-Coulombs le 16 juin 1763. Sa sœur jumelle meurt le jour même. En 1792, garçon meunier, il épouse Marie Geneviève Guidet à Arcy-Sainte-Restitue. Il garde ensuite un moulin à Germigny, puis travaille à la journée, et marie son fils Michel en 1819 et sa fille en 1825. Remarié avec Véronique Borel, il est encore domestique à 74 ans. Il meurt à Brumetz, à la ferme de la Grange Cauret, le 22 août 1836.
 @guidet
-Marie Geneviève est la fille de Nicolas Guidet et de Marie Marguerite Droux. Encore mineure, elle épouse Pierre François Lepreux à Arcy-Sainte-Restitue en 1792. Elle est la mère de Michel, de Marie Antoinette et de Thomas. Elle vit encore en 1825 et meurt avant 1836.
+Marie Geneviève naît le 17 mai 1770 au hameau de Servenay, à Arcy-Sainte-Restitue. Elle est la fille de Nicolas Guidet et de Marie Marguerite Droux. À 22 ans, encore mineure à l’époque, elle épouse Pierre François Lepreux, à Arcy, en 1792. Elle est la mère de Michel, de Marie Antoinette et de Thomas. Elle vit encore en 1825 et meurt avant 1836.
 @pcrouzet
 Pierre est maçon à Saint-Laurent-d'Olt, dans l'Aveyron. Il y meurt en mai 1816. Son fils Louis a environ 14 ans.
 @mjvayssade
@@ -1488,19 +1491,19 @@ Mère d’Adèle Rosalie Lavechin. Elle meurt en 1832.
 @nicolas
 Nicolas est baptisé à Germigny le 9 septembre 1725. Charretier, il habite Coulombs quand il épouse Marie Anne Moussard, le 22 juin 1750. Il ne sait pas signer. En 1763, sa femme met au monde des jumeaux : seul le garçon, François Pierre, survit.
 @moussard
-Marie Anne a dix-sept ans quand elle épouse Nicolas Lepreux, en 1750. Son père est déjà mort. Elle sait signer, ce que ni son mari ni sa mère ne savent faire. En 1792, elle ne peut pas venir au mariage de son fils à Arcy et donne son accord par écrit.
+Marie Anne naît le 17 février 1733 à Saint-Gengoulph, dans l’Aisne, où son père est garde du seigneur. Elle a dix-sept ans quand elle épouse Nicolas Lepreux, en 1750. Son père est déjà mort. Elle sait signer, ce que ni son mari ni sa mère ne savent faire. En 1792, elle ne peut pas venir au mariage de son fils à Arcy et donne son accord par écrit.
 @antoinel
 Antoine naît à Germigny le 10 octobre 1669. Il a 35 ans quand il épouse Marguerite des Aulnois, en 1704, et ses parents sont déjà morts. Il est laboureur, un paysan qui a ses chevaux et cultive pour son compte, et il sait signer. Il a au moins quatre fils entre 1714 et 1725. En 1742, à 72 ans, il signe à l’enterrement de sa belle-mère. Il est mort avant juin 1750.
 @desaunois
 Marguerite est la fille de Louis Desaunois, maréchal-ferrant, et de Marguerite Lourdelet. Elle épouse Antoine Lepreux à 18 ans, en 1704. Elle perd un fils nommé Nicolas à un jour, en décembre 1723, puis en a un second, qu’elle accompagne à son mariage en 1750. Elle ne sait pas signer.
 @claudefa
-Claude est ouvrier agricole à Dhuisy. Au mariage de sa fille, en 1819, il a 48 ans. Il est mort avant 1848.
+Claude naît à Dhuisy le 9 juin 1771. Son grand-père François Lallement est son parrain. Il épouse Marie Madeleine Bazile Lecomte à Dhuisy en décembre 1792, à 21 ans. Il est ouvrier agricole. Au mariage de sa fille, en 1819, il a 48 ans. Il est mort avant 1848.
 @lecomte
 Née à Dhuisy le 15 avril 1772, fille de Pierre Lecomte et de Marie Jeanne Girault, elle épouse Claude Fallet. Veuve, elle vit chez sa fille et son gendre Michel Lepreux à Germigny, où elle meurt le 12 mars 1848.
 @josephm
-Joseph Moussard est manouvrier, c'est-à-dire ouvrier à la journée. Il est mort quand sa fille Marie Anne se marie, en 1750.
+Joseph Moussard est le fils de Jean Moussart. En 1733, il est garde de la terre et seigneurie de Saint-Gengoulph. Au mariage de sa fille, en 1750, il est dit manouvrier, et il est mort.
 @annep
-Anne Poncet est la femme de Joseph Moussard. Veuve, elle assiste au mariage de sa fille en 1750. Elle ne sait pas signer.
+Anne Poncet est la fille de Louis Poncet et de Magdelaine Le Conte, et la femme de Joseph Moussard. Veuve, elle assiste au mariage de sa fille en 1750. Elle ne sait pas signer.
 @jgouyet
 Jacques vit sans doute à Jalesches, dans la Creuse, le village de sa fille Henriette. En septembre 1785, il est à son mariage avec Léonard Rapinat, à Châtelus-Malvaleix, avec son frère Jean. Il est alors veuf de Marguerite Le Cocq.
 @mlecocq
@@ -1518,11 +1521,15 @@ Louis est maréchal-ferrant. Il épouse Marguerite Lourdelet à Vendrest en 1686
 @lourdelet
 Marguerite épouse Louis Desaunois à Vendrest en 1686. Elle ne sait pas signer. Veuve en 1732, elle meurt à Germigny le 19 mai 1742, vers 83 ans, entourée de son fils Jean et de ses gendres.
 @nguidet
-Nicolas Guidet est le père de Marie Geneviève, qui épouse Pierre François Lepreux à Arcy-Sainte-Restitue en 1792.
+Nicolas Guidet est le fils de Vincent Guidet et de Marie Anne Vaudron. En 1767, paroissien de Courmont mais habitant Bruyères, il épouse Marie Marguerite Droux à Arcy-Sainte-Restitue. Il a 28 ans. Leur fille Marie Geneviève naît en 1770.
 @droux
-Marie Marguerite Droux est la mère de Marie Geneviève Guidet, mariée à Arcy-Sainte-Restitue en 1792.
+Marie Marguerite Droux est la fille de Pierre Droux et de Marie Deshuriaux. Elle épouse Nicolas Guidet à Arcy-Sainte-Restitue en 1767, à 26 ans. Sa fille Marie Geneviève se marie au même endroit en 1792.
 @borel
 Véronique est la seconde femme de Pierre François Lepreux. Elle a 57 ans quand il meurt, à Brumetz, en 1836.
+@claudefb
+Claude Fallet, fils d’un autre Claude et de Madeleine Maillard, se marie encore mineur à Dhuisy, en janvier 1769, avec Marie Madeleine Lallement. Il est manouvrier et sait signer. Il est mort avant décembre 1792.
+@mmlallement
+Marie Madeleine est la fille de François Lallement et de Marie Madeleine Girault. Elle épouse Claude Fallet en 1769. Veuve, elle se remarie avec Nicolas Gallot, et elle assiste au mariage de son fils en 1792.
 '''
 def vies(P):
     o={};k=None

@@ -517,6 +517,29 @@ d('volle-bapteme-1725',_AN+'Bapteme-Jacques-Volle-1725-Mezilhac-vue185.jpg',"Jac
  ["L'an mille sept cent vingtcinq et {date|le cinquiesme jour du mois de mars} par moy soubsigné a été baptisé {fils|Jacques Vole né le jour d'hyer}, fils naturel et {parents|legitime de Gabriel et Anthoinette Nury}, mariés {lieu|du lieu de Prat la Mounte}, parroisse de Mesilhac. {parrains|Son parrain a été Jacques Brieude, sa marraine Louise Nogier}, presents Pierre Roche et Pierre Nury (…)."],
  _R1+'185',_L1+'185',apports=[['Lu',"La date, les parents et la maison."],['Très probable',"Que ce soit le mari de Suzanne : aucun acte lu ne le dit."]])
 
+# 1704
+l=[_L(75,61,800,39,11),_L(70,83,815,61,11),_L(66,107,860,87,11),_L(63,130,830,110,11),_L(65,218,780,204,11),_L(68,241,720,230,11)]
+d('chambonnet-mariage-1704',_AN+'Mariage-Jacques-Chambonnet-Francoise-Charreyre-1704-Mezilhac-vue11.jpg',"Jacques Chambonnet épouse Françoise Charreyre",'10 juin 1704','Mézilhac (Ardèche)','jacqch fcharreyre pchamb',[30,20,890,300],
+ "Les parents de Pierre se marient à Mézilhac. Ils habitent tous deux La Feuille. L’acte ne nomme pas leurs parents.",
+ [('date','lieu','La date',"le dixiesme juin de l’an mil sept cens quatre","",[l[0](75,800)]),
+  ('marie','epoux','Le marié',"Jaques Chambonnet de la Feuille","",[l[2](140,610)]),
+  ('mariee','epoux','La mariée',"francoise charreyre dud. lieu","Du même hameau.",[l[3](200,640)]),
+  ('temoins','temoin','Les témoins',"pierre malartre, pierre brunel, andré chassons et pierre cuer","Aucun témoin ne porte le nom des mariés.",[l[4](65,780),l[5](68,200)])],
+ ["Le {date|dixiesme juin de l’an mil sept cens quatre}, après les fiançailles faites et bans de mariage publiés et contrôllés entre {marie|Jaques Chambonnet de la Feuille} de cette parroisse de Mesilhac d’une part, et {mariee|Francoise Charreyre dud. lieu} et parroisse d’autre, sans aucun empêchement (…) les ay mariés (…) en présence de {temoins|Pierre Malartre, Pierre Brunel, André Chassons et Pierre Cuer}, illitérés aussi bien que les parties. Teyssier, prieur."],
+ _R1+'11',_L1+'11',apports=[['Lu',"La date, les mariés et leur hameau."],['Non dit',"Les parents des mariés."]])
+
+# 1705
+l=[_L(128,243,862,260,11),_L(125,266,868,284,11),_L(120,296,860,312,11),_L(118,321,866,336,11),_L(116,343,866,357,11),_L(113,366,830,379,11)]
+d('chambonnet-bapteme-1705',_AN+'Bapteme-Pierre-Chambonnet-1705-Mezilhac-vue18.jpg',"Pierre, le père de Suzanne, vient de naître",'22 mars 1705','Mézilhac (Ardèche)','pchamb jacqch fcharreyre',[60,215,900,400],
+ "Neuf mois après le mariage, Jacques et Françoise font baptiser Pierre. Le parrain et la marraine sont peut-être ses grands-parents, mais l’acte ne le dit pas.",
+ [('date','lieu','La date',"le vinte deuxiesme mars","1705.",[l[0](480,860)]),
+  ('fils','epoux','L’enfant',"pierre chambonnet (…) né le le vintiesme","Il est né le 20 mars.",[l[1](215,510),l[3](230,560)]),
+  ('parents','parent','Ses parents',"legitime a Jaques et francoise charriere","Charriere et Charreyre sont le même nom.",[l[1](690,868),l[2](120,490)]),
+  ('lieu','lieu','La maison',"habitans a la feuille","La Feuille.",[l[2](500,760)]),
+  ('parrains','temoin','Parrain et marraine',"pierre charriere, claire ribeyre","Une piste pour les grands-parents.",[l[4](135,790)])],
+ ["L’an mil sept cens cinq et {date|le vinte deuxiesme mars} a esté baptisé {fils|Pierre Chambonnet} fils naturel et {parents|legitime a Jaques et Francoise Charriere}, {lieu|habitans a la Feuille} de cette parroisse, {fils|né le vintiesme} dudit mois. {parrains|Son parrain a esté Pierre Charriere, sa marraine Claire Ribeyre}, presens Mathieu et Claude Charreyre, tous illitérés. Teyssier, prieur."],
+ _R1+'18',_L1+'18',apports=[['Lu',"La naissance, les parents et la maison."],['Piste',"Que Claire Ribeyre soit une grand-mère."]])
+
 # 1727
 l=[_L(250,382,1060,398),_L(130,412,1080,430),_L(250,455,1080,462),_L(250,492,1060,505),_L(180,668,1000,648),_L(170,708,1000,700),_L(180,750,1000,750),_L(180,795,960,800),_L(180,838,960,845)]
 d('chambonnet-mariage-1727',_AN+'Mariage-Pierre-Chambonnet-x-Jeanne-Ville-1727-Mezilhac-vue199-200.jpg',"Les parents de Suzanne se marient",'8 juin 1727','Mézilhac (Ardèche)','pchamb jville jacqch fcharreyre evi chambonnet',[0,360,1155,890],
