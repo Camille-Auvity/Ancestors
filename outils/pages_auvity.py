@@ -178,7 +178,7 @@ page('barbe-1788','naissance-barbe-auvity-1788',SI+'naissance-barbe-auvity-1788-
   ('cure','temoin','Le curé',"Chaumeton, curé","Lecture du nom. Personne d’autre ne sait signer.",[[730,370,1080,405]])],
  ["{marge|Bapt. Barbe Auvity.} {date|L’an mil sept cent quatre vingt huit le seize novembre} {enfant|a été baptisée par moi soussigné Barbe née d’aujourd’hui}, {parents|du légitime mariage de Gilbert Auvity journalier à Domière de cette paroisse, et de Marie Martinat}. {parrains|Le parrain a été François Martinat, la marraine Barbe Martinat, frère et sœur, cousin et cousine de la dite enfant}, qui ont déclaré ne savoir signer, de ce interpellés. {cure|Chaumeton curé}."],
  cote='Archives départementales de l’Allier, Mesples, 2 MI EC179/1, vue 268',
- apports=[['Lu',"Barbe, ses parents et ses parrain et marraine."],['Déduction',"Que ce Gilbert soit le Gilbert baptisé à Préveranges en 1760."]])
+ apports=[['Lu',"Barbe, ses parents et ses parrain et marraine."]])
 
 page('touzet-1813','naissance-marguerite-touzet-1813',SI+'naissance-marguerite-touzet-1813-1.jpg',"Juin 1813 : Marguerite Touzet, au moulin",[1010,610,1920,1300],
  "La mère de Françoise Cotineau naît au moulin des Paumes, à Préveranges. La sage-femme la présente au maire.",

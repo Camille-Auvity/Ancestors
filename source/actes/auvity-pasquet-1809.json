@@ -720,8 +720,8 @@
    "texte": "Gilbert Auvity, de Domière, est le veuf de Marie Martinat."
   },
   {
-   "statut": "Manque",
-   "texte": "Les noms de ses parents. C’est pour cela que le lien avec le baptême de 1760 reste une déduction."
+   "statut": "Prouvé",
+   "texte": "Cet acte ne nomme pas les parents de Gilbert, mais son premier mariage, en 1785, les donne : Pierre Auvity et Jeanne Perrot."
   }
  ],
  "lignee": [
@@ -735,7 +735,7 @@
   ],
   [
    "Gilbert",
-   "1760, très probable"
+   "1760"
   ],
   [
    "Denis",

@@ -94,7 +94,7 @@ lignes=["{date|L’an mil sept cents soixante le vingt huit aoust} a eté Baptis
 signatures="{vic|Sacrot vic de preveranges}",
 moderne="{date|Le 28 août 1760} a été baptisé {gilbert|Gilbert}, {hier|né la veille vers sept heures du soir} {vil|dans un village au nom peu lisible}, fils légitime de {pere|Pierre Auvity, laboureur}, et de {mere|Jeanne Perrot, son épouse}. Parrain : {par|Gilbert Perrot, journalier}. Marraine : {mar|Marguerite Pinot}. Ils ont déclaré ne pas savoir signer. {vic|Sacrot, vicaire de Préveranges}.",
 mots=[["Labr","Abréviation de laboureur."],["Interpellés","À qui on a posé la question : « savez-vous signer ? »"]],
-apports=[["Prouvé","Ce Gilbert est le fils de Pierre Auvity et de Jeanne Perrot."],["Très probable","C’est le Gilbert qu’on retrouve à Mesples, le père de Denis. Aucun acte ne le dit. L’indice : en 1814, un témoin du mariage de Denis est son « cousin germain » Gilbert, 46 ans. Ce cousin est très probablement le fils de François, né en 1768. François et le père de Denis seraient donc frères, et l’enfant de 1760 est le seul fils Gilbert connu du couple."]],
+apports=[["Prouvé","Ce Gilbert est le fils de Pierre Auvity et de Jeanne Perrot."],["Prouvé","C’est le Gilbert qu’on retrouve à Mesples, le père de Denis : en 1785, son mariage avec Marie Martinat nomme Pierre Auvity et Jeanne Perrot."]],
 source=PR,lien="http://180187.free.fr/1744-1790/1760/253vvf.jpg")
 
 v=V(77,724,986);w=V(77,1016,986)
@@ -179,7 +179,7 @@ lignes=["mairie De {pal|St pallais} arondissement Communal De montluçon départ
 signatures="{maire|Aumeusnier m.re}",
 moderne="{date|Le 27 juin 1809}, à la mairie de {pal|Saint-Palais}, ont été mariés {gilbert|Gilbert Auvity}, {age|47 ans}, {dom|journalier à Domière, commune de Mesples}, {marie|veuf de Marie Martinat, morte le 22 mars 1808}, et {cath|Catherine Pasquet}, 44 ans, née à Soumans, dans la Creuse, le 22 janvier 1763, fille de {pma|feu Pierre Pasquet et de feue Françoise Quéretard}. Témoins : {jac|Jacques Auvity}, Pierre Fromentaux, {floq|Pierre Floquet} et Joseph Desfauchaire. Personne ne sait signer, sauf {maire|le maire, Blaise Aumeusnier}.",
 mots=[["Journalier","Ouvrier agricole payé à la journée."],["J’aprouve les deux rature","Dans la marge, le maire confirme qu’il a bien voulu rayer ces mots."]],
-apports=[["Prouvé","Gilbert Auvity, de Domière, est le veuf de Marie Martinat."],["Manque","Les noms de ses parents. C’est pour cela que le lien avec le baptême de 1760 reste une déduction."]],
+apports=[["Prouvé","Gilbert Auvity, de Domière, est le veuf de Marie Martinat."],["Prouvé","Cet acte ne nomme pas les parents de Gilbert, mais son premier mariage, en 1785, les donne : Pierre Auvity et Jeanne Perrot."]],
 source="Mariages de Saint-Palais, an IX-1820, 253 E-DEPOT 1E/6, vue 30. Archives départementales de l’Allier.",lien="https://archives.allier.fr/ark:84133/1ebb15b102eb6ee089730050568b525d.fiche=arko_fiche_5fd1fa4f598eb.moteur=arko_default_5f992f52cfc55")
 
 LI=BASE+'lignee/'

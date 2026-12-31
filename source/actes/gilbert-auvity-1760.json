@@ -527,8 +527,8 @@
    "texte": "Ce Gilbert est le fils de Pierre Auvity et de Jeanne Perrot."
   },
   {
-   "statut": "Très probable",
-   "texte": "C’est le Gilbert qu’on retrouve à Mesples, le père de Denis. Aucun acte ne le dit. L’indice : en 1814, un témoin du mariage de Denis est son « cousin germain » Gilbert, 46 ans. Ce cousin est très probablement le fils de François, né en 1768. François et le père de Denis seraient donc frères, et l’enfant de 1760 est le seul fils Gilbert connu du couple."
+   "statut": "Prouvé",
+   "texte": "C’est le Gilbert qu’on retrouve à Mesples, le père de Denis : en 1785, son mariage avec Marie Martinat nomme Pierre Auvity et Jeanne Perrot."
   }
  ],
  "lignee": [
@@ -542,7 +542,7 @@
   ],
   [
    "Gilbert",
-   "1760, très probable"
+   "1760"
   ],
   [
    "Denis",

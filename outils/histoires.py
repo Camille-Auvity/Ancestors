@@ -179,7 +179,7 @@ dict(id='sous-le-nom-du-frere',titre='Marié sous le nom de son frère mort',qua
  corps=[('t','L’acte de mariage donne sa date de naissance, son village et ses parents. Tout correspond à Léonard, fils de Gilbert Auvity, né à Mesples en l’an III. Mais le registre de Mesples contient aussi l’acte de décès de ce Léonard, en mars 1799. Il avait 4 ans.'),('a','leonard-auvity-1799'),
  ('t','En 1837, la femme du mariage, Françoise Amichaut, est veuve. Le mort s’appelle Denis Auvity. L’explication la plus simple : Denis, frère de Léonard, s’est marié avec les papiers de l’enfant mort. Sa propre naissance n’a jamais été retrouvée.'),
  ('h', 'Le témoin de 1814'),
- ('t', 'L’acte de mariage donne un autre indice. Un des témoins, Gilbert Auvity, 46 ans, se dit cousin germain du marié. Son baptême, en 1768, dit qui étaient ses grands-parents : Pierre Auvity et Jeanne Perrot. Le père de Denis serait donc un autre de leurs fils. C’est ainsi qu’on remonte jusqu’à Culan, dans le Cher.'),
+ ('t', 'L’acte de mariage donne un autre indice. Un des témoins, Gilbert Auvity, 46 ans, se dit cousin germain du marié. Son baptême, en 1768, dit qui étaient ses grands-parents : Pierre Auvity et Jeanne Perrot. Le père de Denis, lui, est nommé avec eux ailleurs : en 1785, à Mesples, son mariage avec Marie Martinat le dit fils de Pierre Auvity et de Jeanne Perrot. C’est ainsi qu’on remonte jusqu’à Culan, dans le Cher.'),
  ('h', 'Sept enfants, un an avant sa mort'),
  ('t', 'En 1836, Denis vit à Saint-Palais, dans l’Allier, avec Françoise et sept enfants. Il est inscrit sous son vrai prénom. Il meurt l’année suivante, la veille de Noël.'),
  ('d','denis-1836'),('a','denis-auvity-1837')],

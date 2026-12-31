@@ -98,8 +98,8 @@ En 1836, il vit à Saint-Palais avec sa femme et sept enfants. Il meurt aux Simo
 @amichaux
 On écrit son nom Amichaux, Amichaut, Amichaud ou Amichot. Veuve de Denis Auvity en décembre 1837, elle se remarie avec Louis Debize. En 1846, plusieurs de ses fils Auvity vivent encore avec elle, au Simonnet.
 @gilberta60
-Gilbert est journalier à Domière, à Mesples. Il est marié à Marie Martinat dès 1788. Il perd son fils Léonard, 4 ans, en 1799, puis sa femme en 1808. L'année suivante, il épouse Catherine Pasquet.
-Aucun acte ne nomme ses parents. On le rattache à Pierre Auvity et à Jeanne Perrot grâce à un indice : en 1814, au mariage de son fils, un Gilbert Auvity de 46 ans se dit cousin germain du marié. Ce cousin est un petit-fils de Pierre et Jeanne. Et le couple n'a qu'un seul autre fils appelé Gilbert, baptisé à Préveranges en 1760.
+Le 18 janvier 1785, à Mesples, Gilbert épouse Marie Martinat. Il est journalier à Domière. Il perd son fils Léonard, 4 ans, en 1799, puis sa femme en 1808. L'année suivante, il épouse Catherine Pasquet.
+Son acte de mariage de 1785 nomme ses parents, Pierre Auvity et Jeanne Perrot, déjà morts. Il est encore mineur, et c'est son frère François, de Préveranges, qui l'autorise. Gilbert est donc l'enfant baptisé à Préveranges en 1760.
 @pierrea
 Pierre se marie une première fois à Culan, en 1734, avec Gilberte Joanny. Ce jour-là, trois couples se marient ensemble. Veuf, il épouse Jeanne Perrot, dix ans après.
 Il quitte Culan pour Préveranges, où il est laboureur. C'est lui qui installe la famille dans ce village, où elle restera plus d'un siècle. Il meurt en janvier 1767, à environ 57 ans.
@@ -1111,8 +1111,12 @@ Jeanne naît à Puymaury, à Saint-Dizier-les-Domaines. Son père meurt en 1824.
 @mmazurier
 Marie vit à Puymaury, à Saint-Dizier-les-Domaines. Elle n'est pas mariée quand sa fille Anne naît, en mai 1828. L'enfant porte le nom de sa mère. Marie est présente au mariage d'Anne, en 1851, et habite toujours au même endroit.
 Elle est très probablement la fille de Léonard Mazurier, maçon, née à Puymaury en 1799. Un voisin du Theil, Jean-Baptiste Mazurier, avait déclaré la naissance d'Anne : ce serait son frère.
+@annedupra
+Anne est la mère de Marie Martinat. Son nom est écrit Dupra. Elle est morte avant le mariage de sa fille, en janvier 1785.
+@antmartinat
+Antoine est propriétaire et père de Marie, baptisée à Mesples en 1766. Il est mort avant le mariage de sa fille, en janvier 1785.
 @martinat
-Marie est la femme de Gilbert Auvity, un journalier. Ils ont au moins trois enfants : Barbe, baptisée en 1788, Denis et Léonard. Elle meurt à Mesples, dans l'Allier, en mars 1808. Son mariage n'est pas retrouvé. Il aiderait à savoir qui étaient les parents de Gilbert.
+Marie est baptisée à Mesples le 2 novembre 1766, fille d'Antoine Martinat, propriétaire, et d'Anne Duprat. Orpheline, elle épouse Gilbert Auvity le 18 janvier 1785 avec l'accord de son oncle et tuteur, Antoine Martinat. Ils ont au moins quatre enfants : Madeleine, Barbe, Denis et Léonard. Elle meurt à Domière, à Mesples, en mars 1808.
 @jbrun
 Jeanne est orpheline et domestique quand elle se marie, en février 1786, à Saint-Saturnin. Elle épouse Michel Cotineau, un journalier. Leur fils Vincent sera meunier. Elle meurt vers 1817 à Déguilly, mais personne n'a inscrit son décès au registre. C'est l'acte de mariage de Vincent qui le raconte.
 @cboursault
@@ -1348,7 +1352,7 @@ Silvain est manœuvre à Puymaury, à Saint-Dizier-les-Domaines. En février 178
 @jejanicot
 Jeanne est la femme de Silvain Parisé, manœuvre à Puymaury. Elle est morte avant février 1782, quand sa fille Agathe se marie.
 @meardon
-Anne est la femme d'un Gilbert Auvity, au début du XVIIIe siècle. Leur fils Pierre naît sans doute à Culan en août 1717. Elle meurt probablement en janvier 1727 : un relevé signale à Culan, le 21, l'inhumation d'une Anne Meardon. Son nom est aussi écrit Merdon ou Mardon. Son mariage n'est pas retrouvé.
+Anne est la femme de Gilbert Auvity, laboureur à Culan, et la mère de leurs nombreux enfants, dont Pierre, né en août 1717. Elle meurt à Culan le 20 janvier 1727, à environ 45 ans, et elle est enterrée le lendemain. Son nom est aussi écrit Merdon ou Mardon. Ni son baptême ni son mariage ne sont retrouvés.
 @macotineau
 Martin est le père de Gilbert Cotineau, sabotier. Il est nommé au mariage de son fils à Préveranges, en février 1755. On ne sait rien de plus.
 @mgadeix
