@@ -1114,3 +1114,79 @@ A('mariages-des-deux-jean-auvity-1685',"Les mariages des deux Jean Auvity",
   ('epoux','Jean le jeune',"Jehan Auvity le jeune, fils d’Étienne et de défunte Marguerite Sertain","",L(718,1355,[860,883],10,2)),
   ('epoux','Gilberte Bonnefoy',"et Gilberte Bonnefoy, fille de Jehan et de Catherine Veillat","",L(718,1355,[906,927],10,2))],
  apports=[['Lu',"La date, les deux couples et leurs parents."],['À savoir',PAS_SUR]])
+
+def S(x0,x1,lignes,h=11):
+    "Lignes penchées : (hauteur à gauche, hauteur à droite)."
+    return [[x0,a,x1,b,h] for a,b in lignes]
+
+A('sepulture-annet-desbordes-saint-sauvier-1776-03-14',"La mort d’Annet Desbordes",
+ "Annet, laboureur, est enterré à Saint-Sauvier le 14 mars 1776, vers cinquante ans. Son acte est le deuxième de la page.",[60,360,1075,520],
+ [('date','La date',"L’an mil sept cent soixante et seize le quatorze mars","La date de l’enterrement.",S(150,1060,[(383,373)],12)),
+  ('epoux','Le défunt',"le corps d’Annet Desbordes, laboureur, âgé d’environ cinquante ans, décédé d’hier","",S(150,1060,[(409,398)],12)),
+  ('lieu','Son village',"au village des Chez de cette paroisse, a été inhumé dans le cimetière","",S(150,1060,[(436,426)],12)),
+  ('temoin','Les témoins',"en présence de Jean […], de François Duté, laboureur, et de Léonard Mayet, journalier","",S(150,1060,[(462,452),(488,478)],12))],
+ apports=[['Lu',"La date, l’âge, le métier et le village."]],
+ mots=[['Journalier',"Ouvrier payé à la journée."]])
+
+A('sepulture-anne-pinon-saint-sauvier-1782-05-15',"La mort d’Anne Pinon",
+ "Veuve d’Annet Desbordes, elle est enterrée le 15 mai 1782, vers cinquante ans. Son acte est en bas de la page.",[60,830,1085,1030],
+ [('date','La date',"L’an mil sept cent quatre vingt deux le quinze mai","La date de l’enterrement.",S(170,560,[(848,866)],11)+S(560,1040,[(880,893)],11)),
+  ('epoux','La défunte',"le corps de Anne Pinon veuve d’Annet Laborde, laboureur, âgée d’environ cinquante ans","Laborde : c’est la famille Desbordes.",S(170,560,[(875,898)],11)+S(560,1070,[(900,919)],11)),
+  ('lieu','Son village',"décédée d’hier au village des Chez de cette paroisse","",S(170,700,[(903,928)],11)),
+  ('parent','Son fils',"en présence de François Laborde son fils","",S(170,1060,[(950,984)],11))],
+ apports=[['Lu',"La date, l’âge, le mari et le fils."]])
+
+A('sepulture-suzanne-almies-les-hermaux-1792-12-27',"La mort de Suzanne Almiès",
+ "Suzanne meurt aux Hermaux le 26 décembre 1792, vers soixante ans. Son acte est le deuxième de la page.",[100,255,1040,440],
+ [('epoux','La défunte',"Suzanne Almiès, femme de Jean Vayssade du lieu et paroisse des Hermaux","",S(150,1000,[(308,253)],12)),
+  ('epoux','Son métier et son âge',"fournière et âgée d’environ 60 ans","La fournière fait cuire le pain au four du village.",S(150,1000,[(340,285)],12)),
+  ('date','La date',"est décédée le 26 et enterrée le 27 décembre 1792 au cimetière des Hermaux","",S(150,1030,[(372,315)],12)+S(150,560,[(402,375)],12))],
+ apports=[['Lu',"La date, l’âge, le métier et le mari."]],
+ mots=[['Fournière',"Femme qui tient le four à pain."]])
+
+A('mariage-martin-rapinat-1766',"Le mariage de Françoise Rapinat, fille de Pierre",
+ "En février 1766, à Saint-Dizier, Françoise Rapinat, fille de Pierre et de Catherine, épouse Jean Martin, meunier. Son acte est sur la page de droite.",[820,440,1360,900],
+ [('epoux','Le marié',"Jean Martin, meunier, fils de défunt Antoine Martin et de Marguerite Moreau","",S(865,1330,[(573,548),(594,569)],10)),
+  ('epoux','La mariée',"avec Françoise Rapina, fille de Pierre Rapina et de Catherine Aufort, tous de cette paroisse","",S(865,1330,[(615,590),(636,611)],10)),
+  ('temoin','Sa famille',"en présence de Léonard Rapina oncle de l’épouse, de Pierre Rapina son père, de Léonard Rapina son frère","Trois Rapinat à la noce.",S(865,1330,[(790,766),(812,788),(833,809)],10))],
+ apports=[['Lu',"La date, les mariés, les parents et la famille."],['Lecture incertaine',"Le nom de la mère."]])
+
+A('mariage-pierre-martin-meresse-x-jeanne-francoise-lenglet-iwuy-1760-11-11',"Le mariage de Pierre Martin Méresse et Jeanne Françoise Lenglet",
+ "Ils se marient à Iwuy en novembre 1760. Lui est veuf, elle a trente-trois ans. Leur acte occupe le milieu de la page.",[150,680,870,1100],
+ [('date','La date',"L’an mil sept cent soixante […] novembre, après la publication des trois bans","",S(190,830,[(718,700)],13)),
+  ('epoux','Le marié',"Pierre Martin Méresse, veuf de feue Marie Josèphe Berthin","Il a déjà été marié.",S(190,835,[(757,725),(785,753)],13)),
+  ('epoux','La mariée',"Jeanne Françoise Lenglet, fille âgée de trente trois ans","",S(190,835,[(812,782)],13)),
+  ('parent','Ses parents',"de Casimir, tisserand, et de feue Marie Dominique Allard","Un ancêtre tisserand de plus.",S(190,835,[(840,813),(868,840)],13)),
+  ('temoin','La signature',"Pierre Martin Méresse","Le marié signe, la mariée ne sait pas écrire.",S(190,800,[(1058,1040)],14))],
+ apports=[['Lu',"La date, le veuvage, l’âge et les parents de la mariée."]])
+
+A('mariage-jacques-chenu-x-marie-anne-huot-epieds-1725-11-12',"Le mariage de Jacques Chenu et Marie Anne Huot",
+ "Le 12 novembre 1725, à Épieds, Jacques épouse Marie Anne. Ce sont les parents d’Angélique, notre ancêtre. Leur acte est en haut de la page.",[150,110,910,610],
+ [('date','La date',"L’an mil sept cent vingt cinq le douzième novembre","",S(260,895,[(150,141)],13)),
+  ('epoux','Le marié',"Jacques Chenu, fils de Jean Chenu et de défunte Louise Lagnier","",S(240,895,[(238,230),(270,261)],13)),
+  ('epoux','La mariée',"Marie Anne Huot, fille des défunts Nicolas Huot et de Magdelaine Seret","Quatre ancêtres sont nommés sur ces lignes.",S(240,895,[(304,293),(337,326)],13)),
+  ('temoin','Les signatures',"lesdits conjoints qui ont déclaré ne savoir signer","",S(240,895,[(540,526),(568,556)],12))],
+ apports=[['Lu',"La date, les mariés et leurs quatre parents."]])
+
+A('mariage-jean-vayssade-x-suzanne-almies-les-hermaux-1762-10-20',"Le mariage de Jean Vayssade et Suzanne Almiès",
+ "Le curé des Hermaux recopie en octobre 1762 le contrat passé chez le notaire. Suzanne, venue de Vébron, vit au village depuis dix ans.",[200,250,990,800],
+ [('epoux','Le marié',"Jean Vayssade, fils légitime de Joseph Vayssade et de Françoise Rodier, du lieu des Hermaux","",S(220,965,[(322,298),(388,352)],14)),
+  ('epoux','La mariée',"Suzanne Almiès, fille de feus Jean Almiès et Marguerite Lapise, du lieu de Vébron en Cévennes","",S(220,965,[(440,402),(495,458),(545,508)],14)),
+  ('lieu','Dix ans aux Hermaux',"ladite Almiès ayant resté environ dix ans au lieu des Hermaux","",S(220,965,[(598,560),(645,610)],14)),
+  ('date','Le contrat',"reçu par Maître Reversat, notaire de Saint-Germain, le quinzième octobre mil sept cent soixante deux","",S(220,965,[(692,652),(742,720)],14))],
+ apports=[['Lu',"Les parents, le village de Suzanne, le notaire et la date."],['Piste',"Le contrat chez le notaire Reversat reste à trouver."]])
+
+A('mariage-de-francois-amichaud-et-francoise-pasquet-1739',"Le mariage de François Amichaud et Françoise Pasquet",
+ "Le 9 février 1739, à Saint-Marien, François épouse une veuve de Préveranges. Leur acte est sur la page de gauche.",[60,390,700,740],
+ [('epoux','Le marié',"François Amichaud, fils de feu Louis et de Marguerite Defourneau, de cette paroisse","",S(80,690,[(434,420),(456,440)],10)),
+  ('epoux','La mariée',"et Françoise Pasquet, veuve de Jean Jamet, de la paroisse de Préveranges","",S(80,690,[(478,462),(500,482)],10)),
+  ('temoin','Les proches',"Marguerite Defourneau mère de l’époux, Gilbert Baudichon son beau-frère, la mère de l’épouse","",S(80,690,[(612,592),(634,614),(656,636)],10))],
+ apports=[['Lu',"La date, les mariés et leurs parents."]])
+
+A('mariage-de-louis-gadiot-et-anne-francoise-gaudichon-1743',"Le mariage de Louis Gadiot et Anne Françoise Gaudichon",
+ "Ils se marient en juillet 1743. La fin de l’acte, avec les noms, est en haut de la page de droite.",[690,190,1200,440],
+ [('epoux','Le marié',"le mariage entre Louis Gadio, majeur, fils de défunt Louis Gadio, vivant manouvrier, et de Marguerite […]","",S(695,1185,[(241,207),(266,232),(294,252)],9)),
+  ('epoux','La mariée',"et Anne Françoise Gaudichon, fille majeure d’Antoine Gaudichon et de […] de La Porte","",S(695,1185,[(322,283),(352,307)],9)),
+  ('temoin','Les signatures',"Antoine Gaudichon, Claude Gadiot","Le père de la mariée signe.",S(730,1150,[(408,370)],16))],
+ apports=[['Lu',"Les mariés et leurs parents."],['Lecture incertaine',"Le nom de la mère du marié."]],
+ mots=[['Manouvrier',"Ouvrier payé à la journée."]])
