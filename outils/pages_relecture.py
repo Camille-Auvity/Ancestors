@@ -347,7 +347,7 @@ A('naissance-marguerite-mareau-1839',"La naissance de Marguerite Adeline Mareau"
  [('date','La date',"L’an mil huit cent trente neuf, le vingt un juillet","",[[213, 89, 708, 89, 14], [213, 115, 461, 119, 10]]),
   ('parent','Le père',"le sieur Amand Apollinaire Mareau, âgé de vingt sept ans","Le nom s’écrit aussi « Marceau ».",[[491, 167, 708, 173, 10], [213, 193, 683, 199, 10]]),
   ('lieu','La maison',"née audit lieu de Fontaine Drain […] aujourd’hui à sept heures du matin","",[[213, 274, 708, 278, 10], [213, 324, 411, 329, 10]]),
-  ('parent','La mère',"de son légitime mariage avec Adèle Rosalie Lapechin, son épouse, âgée de vingt sept ans","",[[411, 327, 708, 332, 10], [213, 352, 683, 356, 10], [213, 377, 461, 380, 10]]),
+  ('parent','La mère',"de son légitime mariage avec Adèle Rosalie Lavechin, son épouse, âgée de vingt sept ans","",[[411, 327, 708, 332, 10], [213, 352, 683, 356, 10], [213, 377, 461, 380, 10]]),
   ('epoux','Les prénoms',"les prénoms de Marguerite Adeline","Écrits en souligné.",[[572, 423, 708, 428, 10], [213, 449, 275, 450, 10]]),
   ('temoin','Les témoins',"Amand Apollinaire Lemistre, âgé de quarante trois ans, et Louis Levasseur","Le père ne sait pas signer.",[[213, 482, 702, 486, 10], [213, 508, 702, 512, 10], [213, 534, 702, 538, 10]])],
  apports=[['Lu',"La date, le hameau et les deux parents."],['Lecture incertaine',"L’orthographe des noms de famille."]])
@@ -402,3 +402,50 @@ A('deces-de-louis-ripon-1811',"La mort de Louis Ripon",
   ('epoux','Le défunt',"Louis Rippon, couvreur, âgé de soixante ans","Il était né vers 1751.",[[990,731,1270,726,10]]),
   ('lieu','La maison',"est décédé au lieu de la Loge du Grand Bougnat en sa maison","",[[910,806,1270,800,10]])],
  apports=[['Lu',"La date, l’âge, le métier et le lieu."]])
+
+# Lignée Hardy et alliés
+A('mariage-hardy-garnier-1812-09-30-nogent-l-artaud',"Le mariage de Louis Germain Hardy et Victoire Garnier",
+ "Le 30 septembre 1812, à Nogent-l’Artaud, Louis Germain épouse Victoire. L’acte commence en haut de la page de droite.",[715,110,1290,770],
+ [('epoux','Le marié',"Louis Germain Hardy, manouvrier, demeurant en cette commune où il est né le onze janvier mil sept cent quatre vingt onze","",[[822,172,1277,172,11],[822,194,1277,194,11],[822,218,1277,218,11]]),
+  ('parent','Ses parents',"fils mineur de défunt Jean Antoine Hardy et de Marie Catherine Mauclère, à présent sa veuve","Son père est mort. Sa mère consent au mariage.",[[822,243,1277,243,11],[822,268,1277,268,11]]),
+  ('epoux','La mariée',"Victoire Léocade Garnier […] née à Saulchery le seize février mil sept cent quatre vingt neuf","Elle est majeure, ses parents sont morts.",[[862,321,1277,321,11],[830,344,1277,344,11],[830,367,1000,367,11]]),
+  ('parent','Ses parents',"fille majeure des défunts Antoine Garnier et Marie Madeleine Bedel","",[[1000,367,1277,367,11],[830,389,1240,389,11]]),
+  ('temoin','Le frère',"de Claude Antoine Hardy, garde port, âgé de trente six ans, frère de l’époux","Un garde-port surveille le port où l’on charge les marchandises sur la rivière.",[[790,719,1278,719,11],[790,744,1150,744,11]])],
+ apports=[['Lu',"Les naissances et les parents des deux mariés, et le frère de l’époux."],['Lecture incertaine',"L’année écrite en tête de l’acte."]])
+
+A('naissance-jean-baptiste-hardy-1826',"La naissance de Germain Jean Baptiste Hardy",
+ "Il naît le 24 août 1826 au soir, à Nogent-l’Artaud. Son acte, le numéro 67, est sur la page de droite.",[705,320,1370,730],
+ [('date','La date',"L’an mil huit cent vingt six le vingt cinq août à sept heures","La date de la déclaration.",[[828,340,1298,338,12]]),
+  ('parent','Le père',"est comparu Louis Germain Hardy, âgé de trente six ans, berger","Le père signe.",[[1230,438,1300,436,12],[782,463,1293,459,12]]),
+  ('epoux','L’enfant',"né hier à dix heures du soir en sa demeure […] les prénoms de Germain Jean Baptiste","",[[790,510,1300,505,12],[790,557,1300,553,12]]),
+  ('parent','La mère',"Victoire Léocade Garnier son épouse, âgée de trente sept ans","",[[790,530,1300,526,12]]),
+  ('temoin','Les témoins',"Louis Pierre Garnier, âgé de soixante huit ans, marchand épicier, et Nicolas Médard Darviller, instituteur","Un Garnier, sans doute un parent de la mère.",[[790,600,1300,595,12],[790,622,1300,617,12],[790,643,1300,638,12]])],
+ apports=[['Lu',"La date, le métier du père et les âges des parents."]])
+
+A('mariage-bourniche-masson-1845',"Le mariage de Louis Prosper Bourniche et Marie Louise Masson",
+ "Le 25 février 1845, à La Chapelle-sur-Chézy. L’acte commence en bas de la page de gauche et continue à droite.",[260,90,1180,800],
+ [('date','La date',"le vingt cinq jour du mois de février à trois heures après midi","",[[300,652,665,640,9]]),
+  ('epoux','Le marié',"Louis Prosper Constant Bourniche, cultivateur, âgé de vingt deux ans, né à Nogent l’Artaud","",[[385,737,660,722,9],[282,752,666,737,9],[282,766,660,751,9]]),
+  ('parent','Ses parents',"fils mineur de François Constant Bourniche, cultivateur, âgé de cinquante et un ans, et de Louise Augustine Adélaïde Fouquet","Ils habitent la Bisgauderie, à Montfaucon.",[[805,176,1180,178,10],[805,198,1180,198,10],[805,217,1180,218,10],[805,236,1180,236,10]]),
+  ('epoux','La mariée',"et Marie Louise Joséphine Masson, sans profession, âgée de vingt un ans, née à La Chapelle sur Chézy","",[[1045,262,1180,264,10],[805,283,1180,283,10],[805,302,1180,303,10]]),
+  ('parent','Ses parents',"fille majeure de Louis Masson, âgé de cinquante deux ans, cultivateur, et de Marie Henriette Lemoine","",[[805,370,1180,372,10],[805,391,1180,393,10],[805,413,1100,414,10]])],
+ apports=[['Lu',"La date, les âges, les naissances et les parents des deux mariés."],['Lecture incertaine',"Le nom de jeune fille de la mère du marié."]])
+
+A('mariage-crapart-camus-1826',"Le mariage de Jean Pierre Crapart et Denise Camus",
+ "Le 17 janvier 1826, à Choisy-en-Brie, un charron épouse la fille d’un charron. L’acte est au milieu de la page de gauche.",[260,265,625,580],
+ [('date','La date',"L’an mil huit cent vingt six le dix sept janvier, dix heures du matin","",[[272,273,608,272,9]]),
+  ('epoux','Le marié',"Jean Pierre Crapart, charron […] âgé de vingt sept ans, né à Choisy le dix nivôse an sept","Le dix nivôse an sept tombe à la fin de décembre 1798.",[[265,309,612,319,9],[265,331,612,342,9],[265,354,455,361,9]]),
+  ('parent','Ses parents',"fils majeur de Jacques Antoine Toussaint Crapart, charron à Coffery […] et de Marie Jeanne Camus","Ils ont soixante-trois et soixante-sept ans.",[[455,361,612,368,9],[265,377,612,394,9],[265,400,612,420,9]]),
+  ('epoux','La mariée',"et Denise Suzanne Camus […] âgée de dix neuf ans, née à Choisy le sept novembre mil huit cent six","",[[284,478,612,495,9],[265,494,612,511,9]]),
+  ('parent','Ses parents',"fille mineure de Jean François Camus, charron […] et de Denise Gabrielle Landrin","Le marié et le beau-père ont le même métier.",[[265,513,612,532,9],[265,552,612,571,9]])],
+ apports=[['Lu',"La date, les métiers, les naissances et les parents."],['Lecture incertaine',"Le nom de la mère de la mariée."]],
+ mots=[['Charron',"Artisan qui fait les roues et les charrettes."]])
+
+A('mariage-marot-lavechin-1837',"Le mariage d’Amand Marot et Adèle Lavechin",
+ "Le 6 juillet 1837, à Nogent-l’Artaud, un berger veuf se remarie. L’acte est sur la page de gauche.",[140,120,710,520],
+ [('date','La date',"L’an mil huit cent trente sept, le sixième jour du mois de juillet","",[[272,152,688,146,10]]),
+  ('epoux','Le marié',"Amand Apollinaire Marot, âgé de vingt cinq ans, berger […] né le deux mai mil huit cent douze","",[[286,261,706,265,10],[260,281,706,284,10],[260,300,470,303,10]]),
+  ('parent','Un premier mariage',"veuf en premières noces de défunte Antoinette Adèle Eugénie Masson, décédée le vingt sept juin mil huit cent trente six","Il a perdu sa première femme un an plus tôt.",[[470,303,706,306,10],[260,321,706,326,10],[260,341,706,345,10]]),
+  ('parent','Ses parents',"fils de Claude Ponce Marot […] et de Marie Marguerite Robinet","Ils sont présents.",[[260,366,706,370,10],[260,388,706,391,10]]),
+  ('epoux','La mariée',"Adèle Rosalie Lavechin, âgée de vingt six ans […] fille majeure de défunt Louis Thomas Lavechin et de défunte Anne Rosalie Mentel","Ses deux parents sont morts.",[[290,425,706,430,10],[260,447,706,452,10],[260,470,706,475,10],[260,490,706,497,10],[260,508,706,515,10]])],
+ apports=[['Lu',"La date, le veuvage, les âges et les parents."],['Lecture incertaine',"L’orthographe des noms propres."]])
