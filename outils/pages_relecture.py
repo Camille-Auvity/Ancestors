@@ -900,3 +900,88 @@ A('mariage-leonard-jomiau-x-marguerite-boutillon-saint-sauvier-1810-02-20',"Le m
   ('epoux','La mariée',"Marguerite Boutillon, fille mineure de Marien et de Marie Fromenteau, laboureurs","",[[240,914,930,904,13],[190,945,930,936,13]]),
   ('lieu','Sa naissance',"le futur époux né en la commune de Treignat le deux mai mil sept cent quatre vingt deux","C’est la date de son baptême, que nous avons.",[[190,1145,944,1135,13],[190,1172,944,1162,13]])],
  apports=[['Lu',"La date, les parents et la naissance de Léonard."],['Recoupé',"La naissance à Treignat concorde avec l’acte de 1782."]])
+
+A('deces-isidore-caplier-iwuy-1804-01-23',"La mort d’Isidore Caplier",
+ "Isidore meurt à Iwuy en janvier 1804, à quarante-trois ans. Son acte est le premier de la page.",[60,60,945,715],
+ [('date','La date',"L’an douze de la République française, le troisième jour du mois de pluviôse","C’est le 24 janvier 1804.",[[272,84,935,80,13],[232,108,935,104,13]]),
+  ('temoin','Ses frères',"Pierre Caplier, âgé de cinquante quatre ans, tonnelier, et François Joseph Caplier, âgé de quarante ans, tailleur","Les deux déclarants sont ses frères.",[[232,158,920,152,13],[232,186,920,180,13],[232,212,920,206,13]]),
+  ('epoux','Le défunt',"Isidore, âgé de quarante trois ans […] fils de défunt Dominique Caplier et de défunte Marie Anne Jacquemart, et époux de Louise Méresse, encore vivante","",[[232,404,920,398,13],[232,432,920,426,13],[232,460,920,454,13],[232,488,920,482,13]])],
+ apports=[['Lu',"La date, les frères, les parents et la femme."],['Lecture incertaine',"Le métier d’Isidore."]],
+ mots=[['Pluviôse',"Mois du calendrier républicain, de janvier à février."]])
+
+A('mariage-isidore-caplier-x-marie-louise-meresse-iwuy-1789-06-16',"Le mariage d’Isidore Caplier et Marie Louise Méresse",
+ "Ils se marient à Iwuy le 16 juin 1789. Les deux mariés savent signer.",[60,70,1075,1310],
+ [('date','La date',"L’an mil sept cent quatre vingt neuf le seize juin","Avec un seul ban : l’archevêque de Cambrai les dispense des deux autres.",[[195,112,1040,100,17],[195,148,600,142,17]]),
+  ('epoux','Le marié',"Isidore Caplier, journalier de cette paroisse, âgé de vingt huit ans, fils des feus Dominique Caplier et de Marie Anne Joseph Jacquemart","Ses deux parents sont morts.",[[200,497,993,450,18],[200,543,993,500,18],[200,595,993,560,18],[200,640,900,612,18]]),
+  ('epoux','La mariée',"Marie Louise Méresse, fileuse, âgée de vingt cinq ans, fille de Pierre Martin Méresse et de Jeanne Françoise Lenglet","",[[200,678,993,653,18],[200,722,993,698,18],[200,760,993,750,18],[200,808,700,795,18]]),
+  ('temoin','Les signatures',"Isidore Caplier, Marie Louise Méresse, François Joseph Caplier","Le frère d’Isidore signe aussi.",[[215,1072,640,1068,22],[165,1150,720,1140,25],[165,1222,690,1214,25]])],
+ apports=[['Lu',"La date, les âges, les métiers et les parents."]])
+
+A('bapteme-jean-chenu-fils-de-jacques-epieds-1729-02-02',"Le baptême de Jean Chenu",
+ "Jean naît à Épieds le 2 février 1729. C’est un frère aîné d’Angélique, notre ancêtre.",[250,315,950,625],
+ [('date','La date',"L’an 1729 le deuxième jour de février est né","",[[268,345,945,345,17]]),
+  ('epoux','L’enfant',"Jean Chenu, fils de Jacque Chenu et de Marianne Huyot","",[[268,380,945,380,17],[268,413,520,413,17]]),
+  ('temoin','Le parrain et la marraine',"par Jean Allart le parrain qui a signé et par Jeanne Chertier la marraine","",[[268,482,945,482,17],[268,515,800,515,17]])],
+ apports=[['Lu',"La date, les parents et les parrains."],['Déduit',"Mêmes parents qu’Angélique : c’est son frère."]])
+
+A('bapteme-jean-vayssade-les-hermaux-1735-07-10',"Le baptême de Jean Vayssade",
+ "Jean naît aux Hermaux, en Lozère, le 10 juillet 1735. Son acte est l’avant-dernier de la page.",[55,1000,950,1160],
+ [('epoux','L’enfant',"Jean Vayssade","",[[67,1062,270,1050,13]]),
+  ('parent','Ses parents',"fils à Joseph et à Françoise Rodier, mariés du lieu et paroisse des Hermaux","",[[270,1050,930,1017,13],[67,1087,400,1070,13]]),
+  ('date','La date',"est né et baptisé le dixième juillet mil sept cent trente cinq","",[[400,1070,930,1040,13],[67,1113,380,1100,13]]),
+  ('temoin','Le parrain et la marraine',"parrain Jean Belot, marraine Jeanne Rodier","La marraine porte le nom de la mère.",[[380,1100,930,1070,13],[67,1142,200,1136,13]])],
+ apports=[['Lu',"La date, les parents et les parrains."]])
+
+A('bapteme-suzanne-almies-vebron-1736-03-11',"Le baptême de Suzanne Almiès",
+ "Suzanne naît à Vébron, dans les Cévennes, en mars 1736. Son acte est le dernier de la page.",[110,1055,995,1190],
+ [('epoux','L’enfant',"Suzanne Almiès","",[[150,1078,420,1081,13]]),
+  ('parent','Ses parents',"fille de Jean et Marguerite Lapize, mariés du lieu de Vébron","",[[420,1081,975,1098,13],[150,1108,330,1110,13]]),
+  ('date','La date',"est née le huitième mars mil sept cent trente six et a été baptisée le onze","",[[330,1110,975,1124,13],[150,1134,250,1136,13]]),
+  ('temoin','Le parrain et la marraine',"parrain Étienne Lapize, marraine Suzanne Almiès, ses oncle et tante","",[[250,1136,975,1150,13],[150,1160,480,1164,13]])],
+ apports=[['Lu',"La date, les parents, l’oncle et la tante."]])
+
+A('mariage-blaise-desmoulins-x-jeanne-lafaye-saint-palais-1761-01-28',"Le mariage de Blaise Desmoulins et Jeanne Lafaye",
+ "Le 28 janvier 1761, à Saint-Palais, Blaise, tisserand, épouse Jeanne, une veuve. Leur acte est en bas de la page.",[150,665,1000,860],
+ [('date','La date',"L’an mil sept cent soixante et un et le vingt huit janvier","",[[182,692,985,676,10]]),
+  ('epoux','Le marié',"Blaise Desmoulins, tisserand […] âgé de trente deux ans, de la paroisse de Viplaix","",[[182,730,975,720,10],[182,750,975,740,10]]),
+  ('parent','Ses parents',"fils des défunts Gilbert Desmoulins et de Marie Coffin, de leur vivant laboureurs à Viplaix","Deux ancêtres de plus.",[[182,772,975,762,10],[182,791,975,781,10]]),
+  ('epoux','La mariée',"Jeanne Lafaye, âgée de trente ans, veuve de Jean Rullet, laboureur au village des Bruges","",[[182,812,975,803,10],[182,831,975,822,10]])],
+ apports=[['Lu',"La date, les âges, les parents de Blaise et le premier mari de Jeanne."],['Lecture incertaine',"Le nom de la mère de Blaise."]])
+
+A('bapteme-de-louis-gadiot-1750',"Le baptême de Louis Gadiot",
+ "Louis naît à Nanteuil-sur-Ourcq le 28 mai 1750. C’est un frère cadet de Jean Louis, notre ancêtre.",[200,550,680,710],
+ [('epoux','L’enfant',"Louis Gadiot","",[[212,577,330,574,12]]),
+  ('parent','Ses parents',"fils de Louis Gadiot, manouvrier de cette paroisse, et de Anne Françoise Gaudichon sa femme","",[[330,574,670,554,12],[212,602,670,580,12]]),
+  ('date','La date',"naquit le vingt huit du mois de may mil sept cent cinquante et a été baptisé le même jour","",[[212,627,670,606,12],[212,652,670,634,12]]),
+  ('temoin','Le parrain et la marraine',"le parrain a été Louis […] et la marraine Françoise Claret","",[[212,678,670,662,12],[212,704,560,690,12]])],
+ apports=[['Lu',"La date et les parents."],['Lecture incertaine',"Le nom du parrain."]])
+
+A('bapteme-de-martin-prevost-1701',"Le baptême de Martin Prévost",
+ "Martin naît à Nanteuil-sur-Ourcq le 7 octobre 1701. Son acte ouvre la page de gauche.",[100,100,660,250],
+ [('date','La date',"Ce jourd’huy septième octobre est venu au monde et a été baptisé le huitième","",[[218,123,655,121,11],[218,143,300,143,11]]),
+  ('epoux','L’enfant et ses parents',"Martin, fils de Martin Prévot et de Louise de Laitre son épouse","",[[300,143,655,139,11],[218,167,400,167,11]]),
+  ('temoin','Le parrain et la marraine',"le parrain Louis Dumontier et la marraine Marie Tonnelier","La marraine ne sait pas écrire, le parrain signe.",[[400,167,655,165,11],[218,189,655,191,11]])],
+ apports=[['Lu',"La date, les parents et les parrains."]])
+
+A('deces-de-marie-anne-huot-femme-chenu-1748',"La mort de Marie Anne Huot",
+ "Femme de Jacques Chenu, elle meurt en mars 1748, quatre ans après la naissance d’Angélique. Son acte est sur la page de gauche.",[185,195,670,315],
+ [('date','La date',"Ce jourd’huy 21 mars 1748 a été inhumée, décédée d’hier","",[[190,202,660,224,11]]),
+  ('epoux','La défunte',"Marie Anne Huot, âgée d’environ quarante cinq ans","",[[190,224,660,244,11]]),
+  ('epoux','Son mari',"femme de Jacques Chenu, manouvrier, lequel a assisté à son convoi et a déclaré ne savoir signer","",[[190,270,660,282,11],[190,292,660,303,11]])],
+ apports=[['Lu',"La date, l’âge et le mari."]])
+
+A('deces-de-marie-francoise-lebrun-femme-prevost-1727',"La mort de Marie Françoise Lebrun",
+ "Femme de Martin Prévost, elle meurt à vingt-cinq ans, le 28 novembre 1727, dix jours après la naissance de son fils Jean. La même double page garde les trois actes.",[130,75,1260,725],
+ [('date','Sa mort',"Le 28 novembre 1727 est décédée en cette paroisse Marie Françoise Lebrun, femme de Martin Prévost, âgée de vingt cinq ans","En haut de la page de droite.",[[723,90,1246,98,10],[723,110,1246,118,10]]),
+  ('parent','La naissance de Jean',"Le 18 novembre a été baptisé Jean, fils de Martin Prévost, manouvrier, et de Marie Françoise Lebrun","En bas de la page de gauche.",[[150,694,728,703,10],[150,714,728,723,10]]),
+  ('parent','La mort de Jean',"Le 7 décembre est décédé Jean Prévost […] âgé de trois semaines","Le bébé meurt neuf jours après sa mère.",[[722,544,1250,555,9],[722,560,1250,573,9]])],
+ apports=[['Lu',"Les trois dates, les âges et les liens."],['Recoupé',"Les trois actes nomment le même couple."]])
+
+A('deces-marie-therese-tison-1805',"La mort de Marie Thérèse Tison",
+ "Veuve de Mathias Bara, elle meurt chez elle à Hordain en avril 1805, à soixante-quatorze ans. Son acte est en bas de la page de gauche.",[90,505,710,840],
+ [('date','La date',"L’an treize de la République, le huitième jour du mois de floréal","C’est le 28 avril 1805.",[[190,521,700,505,13]]),
+  ('temoin','Les voisins',"Barbotin Lambert, âgé de soixante quatorze ans, journalier, et Bara Jean Baptiste, âgé de quarante deux ans","Deux voisins.",[[140,595,700,572,13],[140,624,700,610,13],[140,653,700,644,13]]),
+  ('date','L’heure du décès',"que le sept du présent à six heures du soir","Le 27 avril.",[[140,687,700,678,13]]),
+  ('epoux','La défunte',"Tison Marie Thérèse, âgée de soixante quatorze ans, fileuse de sa profession, veuve de Bara Mathias, est décédée en sa maison","",[[140,720,700,712,13],[140,753,700,745,13]])],
+ apports=[['Lu',"La date, l’âge, le métier et le mari."]],
+ mots=[['Fileuse',"Femme qui file le lin ou la laine."],['Floréal',"Mois du calendrier républicain, d’avril à mai."]])
