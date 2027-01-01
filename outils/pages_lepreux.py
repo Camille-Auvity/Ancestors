@@ -583,3 +583,44 @@ P('girault-deces-1677','girault-deces-1677-dhuisy',"Dhuisy, 1677 : la mort de Pi
   ('age','epoux','Son âge',"âgé de quarante ans ou environ","",[b(632,544,948,537,13)])],
  ["Aujourd’hui {date|quinzième jour du mois de février mil six cent septante-sept} a été décédé et inhumé dans le cimetière de l’église Saint-Nicolas de Dhuisy {mort|le corps de Pierre Girault}, {metier|manouvrier}, {age|âgé de quarante ans ou environ}."],
  lieu='Dhuisy (Seine-et-Marne)',date='1677',apports=[['Nouveau',"La mort du père de Michel."]])
+
+P('droux-mariage-1718','droux-mariage-1718-arcy',"Arcy, 1718 : les parents de Marguerite",[315,580,1320,1470],
+ "Le 15 février 1718, à Arcy-Sainte-Restitue, Pierre Droux épouse Marie Deshureaux. Lui vient d’Augy, près de Braine, et travaille chez les laboureurs. L’acte nomme leurs quatre parents.",
+ [('date','lieu','La date',"quinzié de fevrier mil sept cent dix huit","",[b(470,1340,1220,1340,17)]),
+  ('pierre','epoux','Le marié',"Pierre Drou né au village d’Augis lez Braine","Il a environ trente-cinq ans.",[b(865,852,1245,848,16),b(470,884,800,884,16)]),
+  ('metier','temoin','Son travail',"au service des laboureurs, et nottament chez le sieur Pottier a Servenay","",[b(470,918,1300,912,16),b(470,950,865,948,16)]),
+  ('parents','parent','Ses parents',"fils des deffunt Pierre Drou, et Jeanne Mouzin sa femme","Ils vivaient à Augy.",[b(900,981,1250,978,16),b(470,1014,900,1012,16)]),
+  ('marie','epoux','La mariée',"Marie Deshureaux","",[b(672,1079,935,1077,16)]),
+  ('beaux','parent','Ses parents à elle',"fille de deffunt Remi Deshureaux […] et de Madeleine Chayere","Son père est enterré à Arcy, sa mère est présente.",[b(940,1077,1250,1076,16),b(470,1113,1285,1110,16),b(470,1146,600,1146,16)]),
+  ('hameau','lieu','Le hameau',"habitante de Servenay hameau de notre Paroisse","",[b(610,1146,1275,1143,16)])],
+ ["[…] avoir conjoint en mariage {pierre|Pierre Drou né au village d’Augis lez Braine} et demeurant depuis plusieurs années en notre paroisse {metier|au service des laboureurs, et notamment chez le sieur Pottier à Servenay}, et depuis la Saint-Martin en la paroisse de Maast, ledit conjoint {parents|fils des défunts Pierre Drou et Jeanne Mouzin sa femme}, âgé d’environ trente cinq ans, d’une part,",
+  "et de l’autre part {marie|Marie Deshureaux}, {beaux|fille de défunt Remi Deshureaux, inhumé au cimetière de notre paroisse, et de Madeleine Chayere sa femme}, {hameau|habitante de Servenay, hameau de notre paroisse} […]. Aujourd’hui {date|quinzième de février mil sept cent dix huit}."],
+ lieu='Arcy-Sainte-Restitue (Aisne)',date='1718',apports=[['Prouvé',"Les parents de Pierre et de Marie."],['Nouveau',"Pierre est né à Augy, pas à Arcy."]])
+
+P('droux-bapteme-1741','droux-bapteme-1741-arcy',"Arcy, 1741 : la naissance de Marguerite",[1185,775,2070,1075],
+ "Pierre Droux et Marie Deshureaux font baptiser une fille à Arcy le 15 octobre 1741. Elle s’appelle Anne Marguerite. En 1767, son acte de mariage dit seulement Marguerite, et lui donne vingt-six ans.",
+ [('date','lieu','La date',"ce quinze octobre mil sept cent quarante et un","Elle est née la veille.",[b(1300,937,2000,914,15)]),
+  ('enfant','epoux','L’enfant',"Anne Marguerite née hier","",[b(1315,800,1740,806,15)]),
+  ('parents','parent','Ses parents',"fille de Pierre Droux […] et de Marie Deshureaux sa femme","",[b(1760,808,1990,820,15),b(1300,845,1500,842,15),b(1300,879,2030,866,15)]),
+  ('metier','temoin','Le métier et le hameau',"man-ouvrier demeurant à Servenay","Manouvrier : il loue ses bras à la journée.",[b(1505,842,2030,838,15)])],
+ ["{enfant|Anne Marguerite née hier}, {parents|fille de Pierre Droux} {metier|manouvrier demeurant à Servenay}, hameau de cette paroisse, {parents|et de Marie Deshureaux sa femme}, a été baptisée par moi vicaire d’Arcy soussigné {date|ce quinze octobre mil sept cent quarante et un}."],
+ lieu='Arcy-Sainte-Restitue (Aisne)',date='1741',apports=[['Nouveau',"La naissance de Marguerite."],['Recoupé',"Le couple du mariage de 1718 est bien celui de ses parents."]])
+
+P('droux-deces-1747','droux-deces-1747-arcy',"Arcy, 1747 : la mort de Pierre",[1180,270,2100,800],
+ "Pierre Droux est enterré à Arcy le 15 avril 1747. Sa femme fait sa marque, son fils Pierre signe.",
+ [('date','lieu','La date',"Le samedy quinzieme du mois d’avril","",[b(1320,323,1870,305,16)]),
+  ('pierre','epoux','Le défunt',"Pierre droux habitant de Servenay","",[b(1870,305,2060,298,16),b(1320,356,1640,349,16)]),
+  ('age','parent','Son âge',"agé d’environ soixante et huit ans","L’acte de 1718 le faisait plus jeune de quelques années.",[b(1645,349,2060,336,16),b(1320,390,1380,389,16)]),
+  ('famille','temoin','Les présents',"Marie deshuriaux sa femme, Pierre droux son fils, Louis Le Cler son gendre","Une autre fille est donc déjà mariée.",[b(1320,485,2030,462,16),b(1320,520,2030,500,16),b(1320,555,1620,548,16)])],
+ ["{date|Le samedi quinzième du mois d’avril} {pierre|Pierre Droux habitant de Servenay}, {age|âgé d’environ soixante et huit ans}, est décédé […], en présence de {famille|Marie Deshuriaux sa femme, de Pierre Droux son fils, de Louis Le Cler son gendre} et de Pierre Doigt son voisin."],
+ lieu='Arcy-Sainte-Restitue (Aisne)',date='1747',apports=[['Lu',"La date, l’âge et les présents."]])
+
+P('droux-bapteme-1681','droux-bapteme-1681-augy',"Augy, 1681 : le baptême de Pierre",[20,615,900,905],
+ "Pierre Droux est baptisé à Augy, près de Braine, le 20 juillet 1681. Il est le fils de Pierre Droux et de Jeanne Mouzin.",
+ [('date','lieu','La date',"le 20eme de Juillet","L’année 1681 est donnée par les actes voisins.",[b(210,672,500,674,19)]),
+  ('pierre','epoux','L’enfant',"a esté baptisé pierre Drouet","",[b(505,674,845,678,19),b(135,724,252,725,19)]),
+  ('parents','parent','Ses parents',"fils de pierre et de Jeanne Mousain sa mere","Mousain : c’est Mouzin.",[b(255,725,855,730,19)]),
+  ('paroisse','lieu','La paroisse',"tous deux de la paroisse daugy","",[b(135,775,595,788,19)]),
+  ('parrains','temoin','Parrain et marraine',"pierre Drouet, et marie soié","",[b(260,827,670,835,19)])],
+ ["{date|Le 20e de juillet} {pierre|a été baptisé Pierre Drouet}, {parents|fils de Pierre et de Jeanne Mousain sa mère}, {paroisse|tous deux de la paroisse d’Augy}. Le parrain et la marraine, {parrains|Pierre Drouet et Marie Soié}, ont signé avec moi."],
+ lieu='Augy (Aisne)',date='1681',apports=[['Nouveau',"La date et le lieu de naissance de Pierre."],['Prouvé',"Il est bien le fils de Pierre Droux et de Jeanne Mouzin."]])

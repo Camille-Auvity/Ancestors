@@ -1598,7 +1598,7 @@ Marguerite épouse Louis Desaunois à Vendrest en 1686. Elle ne sait pas signer.
 @nguidet
 Nicolas Guidet naît à Courmont le 7 mai 1739, fils de Vincent Guidet, manouvrier, et de Marie Anne Vaudron. En 1767, paroissien de Courmont mais habitant Bruyères, il épouse Marie Marguerite Droux à Arcy-Sainte-Restitue. Il a 28 ans. Leur fille Marie Geneviève naît en 1770.
 @droux
-Marie Marguerite Droux est la fille de Pierre Droux et de Marie Deshuriaux. Elle épouse Nicolas Guidet à Arcy-Sainte-Restitue en 1767, à 26 ans. Sa fille Marie Geneviève se marie au même endroit en 1792.
+Marie Marguerite Droux naît au hameau de Servenay en octobre 1741, fille de Pierre Droux et de Marie Deshureaux ; son baptême la nomme Anne Marguerite. Elle épouse Nicolas Guidet à Arcy-Sainte-Restitue en 1767, à 26 ans. Sa fille Marie Geneviève se marie au même endroit en 1792.
 @borel
 Véronique est la seconde femme de Pierre François Lepreux. Elle a 57 ans quand il meurt, à Brumetz, en 1836.
 @claudefb
@@ -1635,6 +1635,18 @@ Marie Morin épouse François Noël à Vendrest en 1634 et fait baptiser leur fi
 Pierre Girault, manouvrier à Dhuisy, meurt en février 1677, à quarante ans environ. Il laisse sa femme Marie Cornet et leurs fils Lambert et Michel.
 @mcornet
 Marie Cornet, veuve de Pierre Girault depuis 1677, est enterrée à Dhuisy en janvier 1708, à soixante-quinze ans environ.
+@pdroux
+Pierre Droux est baptisé à Augy, près de Braine, le 20 juillet 1681. Orphelin de père et de mère à son mariage, il travaille chez les laboureurs d’Arcy-Sainte-Restitue et épouse Marie Deshureaux en 1718. Manouvrier au hameau de Servenay, il y meurt en avril 1747.
+@mdeshuriaux
+Marie Deshureaux, ou Deshuriaux, habite le hameau de Servenay. Fille de Rémi et de Madeleine Chayere, elle épouse Pierre Droux en 1718. Veuve en 1747, elle assiste au mariage de sa fille Marguerite en 1767.
+@ppdroux
+Pierre Droux et sa femme Jeanne Mouzin vivaient à Augy, près de Braine. Le registre y nomme cinq de leurs enfants : Nicolas en 1674, Sébastien en 1676, Marie en 1679, Pierre en 1681 et Jeanne en 1683. Ils sont morts avant le mariage de Pierre, en 1718.
+@jmouzin
+Jeanne Mouzin, femme de Pierre Droux, vivait à Augy, près de Braine. Elle est morte avant 1718.
+@rdeshureaux
+Rémi Deshureaux est enterré au cimetière d’Arcy-Sainte-Restitue avant le mariage de sa fille Marie, en 1718.
+@mchayere
+Madeleine Chayere, veuve de Rémi Deshureaux, assiste au mariage de sa fille Marie à Arcy en 1718. Elle ne sait pas signer.
 @mlallemand
 Médard Lallement vient du diocèse de Reims. Il est cordonnier à Montreuil-aux-Lions quand il épouse Jeanne Champenois, en 1698, puis s’installe à Dhuisy. Il y meurt subitement en avril 1746, vers 71 ans.
 @michelg
