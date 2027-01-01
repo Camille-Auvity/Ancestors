@@ -271,3 +271,83 @@ A('deces-francois-eloi-crapart-1911',"La mort de François Éloi Crapart",
   ('epoux','Sa femme',"époux de Mareau Marguerite Adeline, âgée de soixante douze ans","",[[982, 511, 1286, 503, 12], [868, 540, 1286, 528, 12]]),
   ('date','La mort',"est décédé hier, à huit heures du matin, en son domicile","Le 3 juillet 1911.",[[868, 591, 1286, 583, 12], [868, 620, 1074, 614, 12]])],
  apports=[['Lu',"La naissance, les parents, la femme et la date de la mort."]])
+
+A('matricule-gustave-bourniche',"La fiche militaire de Gustave Bourniche",
+ "Gustave, le plus jeune frère de Marie Zélia, est de la classe 1900. La fiche raconte sa vie de soldat jusqu’à sa mort en novembre 1914.",[50,40,860,1300],
+ [('epoux','Son nom',"Bourniche Gustave Frédéric","Matricule 160, classe 1900.",[[50,40,545,140]]),
+  ('date','Sa naissance',"né le 22 décembre 1880 à Charly sur Marne, vigneron","Il habite Saulchery.",[[55,188,510,288]]),
+  ('parent','Ses parents',"fils de feu Louis Constant et de feue Legrand Félicie Eulalie","Ses deux parents sont morts.",[[55,290,540,312]]),
+  ('temoin','Son portrait',"cheveux et sourcils châtains, yeux bleus, visage ovale, 1 m 61","",[[565,195,840,290]]),
+  ('temoin','Le service',"incorporé au 87e régiment d’infanterie à compter du 15 novembre 1901","Trois ans, puis un certificat de bonne conduite.",[[70,535,530,640]]),
+  ('temoin','Le garde champêtre',"dispensé de ses périodes d’exercices comme garde champêtre à Saulchery","",[[70,785,480,862]]),
+  ('date','La guerre',"rappelé au 67e régiment d’infanterie […] décédé suite de blessures de guerre le 14 novembre 1914","Il meurt à l’hôpital de Dijon, à 33 ans, trois mois après la mobilisation.",[[70,1048,480,1160]])],
+ apports=[['Lu',"La naissance, le signalement, le service et la mort au combat."]],
+ mots=[['Classe',"L’année où un homme a vingt ans."]])
+
+A('matricule-celestin-crapart',"La fiche militaire de Célestin Crapart",
+ "Célestin, un oncle d’Ernestine, est charretier à Verdelot. La fiche va jusqu’à la fin de la Grande Guerre.",[15,70,780,1330],
+ [('epoux','Son nom',"Crapart Célestin Médard","Matricule 787.",[[20,75,450,165]]),
+  ('date','Sa naissance',"né le 7 juin 1870 à Verdelot, profession de charretier","",[[25,205,470,290]]),
+  ('parent','Ses parents',"fils de François Éloi et de Mareau Marguerite Adeline","",[[25,290,475,318]]),
+  ('temoin','Son portrait',"cheveux et sourcils châtains, yeux bleus, visage allongé, 1 m 78","Il est très grand pour son temps.",[[480,205,750,290]]),
+  ('temoin','Le conseil',"ajourné en 1891 pour faiblesse, bon en 1892","",[[30,418,470,445]]),
+  ('temoin','Le service',"dirigé le 12 novembre 1892 sur le 76e de ligne","",[[45,518,440,575]]),
+  ('date','La guerre',"rappelé à l’activité […] mis en sursis d’appel comme agriculteur en 1917 […] libéré le 10 décembre 1918","Il sert de 1914 à 1917, puis il retourne aux champs.",[[50,1040,440,1310]])],
+ apports=[['Lu',"La naissance, le signalement et les services."]],
+ mots=[['Sursis d’appel',"La permission de quitter l’armée pour un travail utile au pays."]])
+
+A('matricule-georges-crapart',"La fiche militaire de Georges Crapart",
+ "Georges, un oncle d’Ernestine, est de la classe 1892. Cuirassier à vingt ans, il finit sergent pendant la Grande Guerre.",[100,70,880,1360],
+ [('epoux','Son nom',"Crapart Georges Arthur","Matricule 869.",[[105,80,480,148]]),
+  ('date','Sa naissance',"né le 30 mars 1872 à Verdelot, profession de charretier","",[[108,188,582,275]]),
+  ('parent','Ses parents',"fils de François Éloi et de Mareau Marguerite Adeline","",[[108,277,582,298]]),
+  ('temoin','Le cuirassier',"dirigé le 16 novembre 1893 sur le 8e régiment de cuirassiers","La cavalerie lourde. Il a un certificat de bonne conduite.",[[135,505,560,640]]),
+  ('date','La guerre',"rappelé à l’activité par décret du 1er août 1914 […] nommé sergent en 1917","Il change plusieurs fois de régiment et finit au génie.",[[140,1015,528,1100],[140,1105,528,1270]]),
+  ('temoin','Le retour',"campagne contre l’Allemagne […] libéré du service militaire en 1919","",[[140,1270,528,1362]])],
+ apports=[['Lu',"La naissance, les parents et les services."]])
+
+A('matricule-edmond-bourniche',"La fiche militaire d’Edmond Bourniche",
+ "Edmond, le frère de Marie Zélia, est vigneron à Saulchery. Dragon à vingt ans, il sert de nouveau de 1914 à 1918.",[55,95,800,1390],
+ [('epoux','Son nom',"Bourniche Edmond Ernest Émile","Matricule 787, classe 1891.",[[65,100,470,190]]),
+  ('date','Sa naissance',"né le 11 juillet 1871 à La Chapelle sur Chézy, profession de vigneron","",[[65,245,522,325]]),
+  ('parent','Ses parents',"fils de Louis et de Legrand Eulalie, domiciliés à Saulchery","",[[65,327,522,370]]),
+  ('temoin','Son portrait',"cheveux et sourcils châtains, yeux châtains, 1 m 64","",[[535,250,795,325]]),
+  ('temoin','Le dragon',"incorporé au 5e régiment de dragons à compter de novembre 1892","Les dragons sont des cavaliers.",[[80,565,470,720]]),
+  ('date','La guerre',"conduit les chevaux de la réquisition à Château-Thierry […] passé au parc d’aviation le 15 mars 1916","Il commence la guerre avec les chevaux et la continue dans l’aviation.",[[80,1025,465,1100]]),
+  ('temoin','La fin',"libéré du service militaire le 20 décembre 1918","",[[85,1190,465,1230]])],
+ apports=[['Lu',"La naissance, le signalement et les services."]])
+
+A('naissance-blanche-crapart-1866',"La naissance de Blanche Crapart",
+ "Blanche, la mère d’Ernestine, naît à Verdelot le 14 octobre 1866. Son acte est au milieu de la page de droite.",[780,495,1310,700],
+ [('date','La date',"L’an mil huit cent soixante six, le quatorze octobre, heure de midi","",[[786,508,1300,521,8]]),
+  ('parent','Le père',"Crapart François Éloy, âgé de trente six ans, charron","Il fabrique les roues et les charrettes.",[[786,539,1305,554,8],[786,554,1000,560,8]]),
+  ('parent','La mère',"de son légitime mariage avec Marguerite Adeline Mareau, son épouse, âgée de vingt sept ans","",[[786,586,1305,601,8],[786,602,880,606,8]]),
+  ('epoux','Les prénoms',"les prénoms de Blanche Désirée","Écrits en grosses lettres.",[[786,620,1090,630,9]])],
+ apports=[['Lu',"La date, les parents et leur âge."],['Lecture difficile',"La page est très pâle."]])
+
+A('mariage-hardy-bourniche',"Le mariage d’Émile Hardy et Marie Zélia Bourniche",
+ "Le 27 décembre 1890, à Saulchery, Émile épouse Marie Zélia. Lui a 26 ans, elle 17. L’acte commence en bas de la page de gauche.",[305,60,1260,850],
+ [('date','La date',"L’an mil huit cent quatre vingt dix, le vingt septième jour du mois de décembre","",[[375,553,682,556,11],[312,578,682,578,11]]),
+  ('epoux','Le marié',"Émile Ernest Hardi, vigneron, domicilié à Saulchery, âgé de vingt six ans huit mois","Il est né à Blesmes le 14 avril 1864.",[[312,682,682,686,11],[312,706,682,710,11],[312,730,682,734,11]]),
+  ('parent','Ses parents',"fils majeur de Jean Baptiste Hardi […] et de Marie Julie Bourgogne","Ils sont vignerons.",[[312,778,682,786,11],[312,805,682,810,11]]),
+  ('epoux','La mariée',"et demoiselle Marie Zélia Bourniche, vigneronne, âgée de dix sept ans cinq mois","Elle est mineure, ses parents sont là.",[[850,128,1245,130,10],[850,149,1245,151,10],[850,168,1245,171,10]])],
+ apports=[['Lu',"La date, les âges, la naissance d’Émile et ses parents."]])
+
+A('mariage-hardy-michiel',"Le mariage d’Henri Hardy et Ernestine Michiel",
+ "En pleine guerre, Henri se marie à Saulchery pendant une permission, le 14 mars 1917. L’acte est sur la page de droite. Les lignes d’autres familles sont floutées.",[710,390,1345,900],
+ [('date','La date',"Le quatorze mars mil neuf cent dix sept, cinq heures du soir","",[[915,408,1345,405,13],[915,436,990,436,13]]),
+  ('epoux','Le marié',"Henri Louis Hardy, garçon charcutier, militaire en permission régulière","Né à Charly sur Marne le 9 juillet 1893.",[[915,527,1342,522,13],[915,557,1342,552,13],[915,588,1342,583,13]]),
+  ('parent','Ses parents',"fils majeur de Émile Ernest Hardy, garde champêtre, et de Marie Zélia Bourniche","",[[1040,617,1342,613,13],[915,648,1342,643,13]]),
+  ('epoux','La mariée',"Ernestine Julia Michiel, sans profession, née à Saint Cyr sur Morin le trente janvier mil huit cent quatre vingt onze","",[[1160,708,1342,705,13],[915,738,1342,735,13],[915,769,1342,766,13],[915,799,1160,797,13]]),
+  ('parent','Ses parents',"fille majeure de Pierre Michiel et de Blanche Désirée Crapart […] tous deux décédés","Ernestine est orpheline.",[[1040,829,1342,826,13],[915,860,1342,857,13],[915,890,1000,889,13]])],
+ apports=[['Lu',"La date, les naissances et les parents des deux mariés."]])
+
+A('naissance-marguerite-mareau-1839',"La naissance de Marguerite Adeline Mareau",
+ "La grand-mère d’Ernestine naît le 21 juillet 1839 à Bussières, au hameau de Fontaine Drain. Son acte est sur la page de gauche.",[65,40,715,560],
+ [('date','La date',"L’an mil huit cent trente neuf, le vingt un juillet","",[[213, 89, 708, 89, 14], [213, 115, 461, 119, 10]]),
+  ('parent','Le père',"le sieur Amand Apollinaire Mareau, âgé de vingt sept ans","Le nom s’écrit aussi « Marceau ».",[[491, 167, 708, 173, 10], [213, 193, 683, 199, 10]]),
+  ('lieu','La maison',"née audit lieu de Fontaine Drain […] aujourd’hui à sept heures du matin","",[[213, 274, 708, 278, 10], [213, 324, 411, 329, 10]]),
+  ('parent','La mère',"de son légitime mariage avec Adèle Rosalie Lapechin, son épouse, âgée de vingt sept ans","",[[411, 327, 708, 332, 10], [213, 352, 683, 356, 10], [213, 377, 461, 380, 10]]),
+  ('epoux','Les prénoms',"les prénoms de Marguerite Adeline","Écrits en souligné.",[[572, 423, 708, 428, 10], [213, 449, 275, 450, 10]]),
+  ('temoin','Les témoins',"Amand Apollinaire Lemistre, âgé de quarante trois ans, et Louis Levasseur","Le père ne sait pas signer.",[[213, 482, 702, 486, 10], [213, 508, 702, 512, 10], [213, 534, 702, 538, 10]])],
+ apports=[['Lu',"La date, le hameau et les deux parents."],['Lecture incertaine',"L’orthographe des noms de famille."]])

@@ -954,3 +954,5 @@ girault-deces-1753-montreuil|Décès|Enterrement de Michel Girault|25 janvier 17
 champenois-bapteme-1661-dhuisy|Naissance|Baptême de Marie Champenois|5 avril 1661|Dhuisy (Seine-et-Marne)|mariech61 cchampenois lcouillard|Une sœur de Jeanne.|Dhuisy, 5MI1846 (1570-1742)|48|https://archives-en-ligne.seine-et-marne.fr/mdr/index.php/docnumViewer/calculHierarchieDocNum/138645/870:991974:18166:138645/900/1440|1
 mariage-beydon-faure-1790|Mariage|Mariage d’Antoine Beydon et de Jeanne Marie Faure|10 juin 1790|Mézilhac (Ardèche)|abeydon jmfaure jabeydon mbourret|Le frère de Jean Pierre. Eux aussi ont eu besoin d’une dispense de parenté. L’acte commence en haut de la page.|Mézilhac, registre paroissial 1780-1792|211|https://archives.ardeche.fr/ark:/39673/39037d24b5267929bcc7099473e8aef3/daogrp/0/211|1
 '''.strip().split('\n')]
+from pages_manquants import MANQUANTS
+FEUILLES+=MANQUANTS      # contrôle du 01/01/2027 : papiers de l’Excel absents du site
