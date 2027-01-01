@@ -821,6 +821,14 @@ d('chaussabel-1827',_CH+'Naissance-Henriette-Chaussabel-1827.jpg',"La naissance 
  ["L’an {date|mil huit cent vingt sept, le trois du mois d’avril}, est comparu {pere|Pierre Saussabel, âgé de trente six ans, cultivateur, demeurant au lieu de La Feuille}, lequel nous a présenté {ne|un enfant du sexe féminin, né au lieu de La Feuille, le deux du mois} (…), de lui déclarant et de {mere|Françoise Feratier, son épouse}, auquel il a déclaré vouloir donner les prénoms de {prenom|Henriette Feratier}.",
   "En présence de {temoins|[…] Vialle, âgé de trente ans, et de Jean Louis Vialle, âgé de trente quatre ans, cultivateurs à La Feuille. Le déclarant et les témoins ont dit ne savoir signer}."],
  _ADA+'naissances 1827, vue 8',_KA+'vta87a4c42834f21c6e/daogrp/0/8',apports=[['Lu',"Les parents, le lieu et les témoins."]])
+d('chaussabel-1782',_CH+'Bapteme-Jean-Pierre-Chaussabel-1782-acte.jpg',"Le baptême de Jean Pierre Chaussabel",'8 avril 1782','Mézilhac (Ardèche)','pchauss pchauss0 fpeyronnet',[0,0,1211,450],
+ "Très probablement le baptême de Pierre, au mas du Sarralier.",
+ [('date','lieu','La naissance',"mil sept cents quatre vingts deux et le septieme avril","",[[125,8,1185,48]]),
+  ('ne','epoux','L’enfant',"jean pierre Chaussabel fils legitime de pierre et de françoise peyronnet","Le décès de 1832 nomme les mêmes parents.",[[125,52,1185,94],[145,96,760,136]]),
+  ('lieu','lieu','Le hameau',"habitants au mas du Sarralier","La lecture du nom du mas est incertaine.",[[750,96,975,136],[140,138,300,180]]),
+  ('parrains','temoin','Parrain et marraine',"Charles Chaussabel et Marie Anne Peyronnet","Un de chaque côté de la famille.",[[420,140,1170,182],[140,184,660,228]])],
+ ["L’an {date|mil sept cents quatre vingts deux et le septième avril} est né et baptisé le huit {ne|Jean Pierre Chaussabel, fils légitime de Pierre et de Françoise Peyronnet}, {lieu|habitants au mas du Sarralier}, paroisse de Mézilhac. Son {parrains|parrain Charles Chaussabel, sa marraine Marie Anne Peyronnet}."],
+ _ADA+'registre paroissial 1780-1792, vue 45',_KA+'39037d24b5267929bcc7099473e8aef3/daogrp/0/45',apports=[['Lu',"La date, les parents et le hameau."],['Très probable',"Que cet enfant soit notre Pierre."]])
 d('ferratier-1774',_CH+'Mariage-Ferratier-Fenouil-1774.jpg',"Les parents de Françoise se marient",'27 janvier 1774','Mézilhac (Ardèche)','francfen eferrat jferr mvernet74 ffenouil mpascal74',[0,0,1211,988],
  "Étienne Ferratier, du Crouzet, épouse Françoise Fenouil, venue d’Antraigues. L’acte nomme leurs quatre parents.",
  [('date','lieu','La date',"mil sept cens soixante et quatorze et [le] vingt septieme de janvier","",[[170,30,1130,68],[160,66,420,105]]),

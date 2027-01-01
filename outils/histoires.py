@@ -650,6 +650,8 @@ dict(id='francoise-la-feuille',titre='Françoise, de La Feuille',quand='1774-186
  ('h','1832'),
  ('t','En septembre 1832, Marianne meurt à la maison. Son père la suit six semaines plus tard. Son acte donne le nom de ses parents : Pierre Chaussabel et Françoise Peyronnet.'),
  ('d','chaussabel-pierre-1832'),
+ ('t','Pierre est très probablement le Jean Pierre baptisé à Mézilhac en avril 1782, fils du même couple. Une sœur, Marianne, était née en 1780.'),
+ ('d','chaussabel-1782'),
  ('h','Un second mariage, 1836'),
  ('t','Quatre ans plus tard, le 21 août 1836, Françoise épouse Henri Souche, un cultivateur du même hameau. Elle a cinquante ans, lui trente deux. Parmi les témoins, un Jean Pierre Beydon, très probablement le futur maire : soixante-deux ans plus tard, son petit-fils épousera l’arrière-petite-fille de Françoise.'),
  ('d','souche-1836'),
