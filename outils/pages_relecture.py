@@ -985,3 +985,132 @@ A('deces-marie-therese-tison-1805',"La mort de Marie Thérèse Tison",
   ('epoux','La défunte',"Tison Marie Thérèse, âgée de soixante quatorze ans, fileuse de sa profession, veuve de Bara Mathias, est décédée en sa maison","",[[140,720,700,712,13],[140,753,700,745,13]])],
  apports=[['Lu',"La date, l’âge, le métier et le mari."]],
  mots=[['Fileuse',"Femme qui file le lin ou la laine."],['Floréal',"Mois du calendrier républicain, d’avril à mai."]])
+
+PAS_SUR="Les parents de Gilbert Auvity, notre ancêtre, ne sont pas connus : ce lien de famille n’est pas prouvé."
+A('bapteme-de-marie-auvity-1651',"Le baptême de Marie Auvity",
+ "Le plus ancien acte Auvity du site : Marie est baptisée à Culan en novembre 1651. Son acte est en haut de la page de droite.",[765,95,1340,320],
+ [('date','La date',"Aujourd’huy treizième jour du mois de novembre mil six cent cinquante un","",[[778,112,1320,108,12],[778,137,1320,133,12]]),
+  ('epoux','L’enfant et ses parents',"Marie Auvity, fille de Martial Auvity et de Marie Vacquelin","",[[778,165,1320,161,14],[778,195,1320,191,13]]),
+  ('lieu','Le village',"[…] du village de Chastelus de cette paroisse de Culan","",[[778,245,1320,241,13]]),
+  ('temoin','Le parrain et la marraine',"parrain Mathurin Auvity et marraine Suzanne Bruneau","Le parrain est un Auvity.",[[778,274,1320,270,12],[778,299,1320,295,12]])],
+ apports=[['Lu',"La date, les parents, le village et les parrains."],['À savoir',PAS_SUR]])
+
+A('bapteme-de-jehan-auvity-1666',"Le baptême de Jehan Auvity",
+ "Fils de Martial Auvity, il est baptisé à Culan en avril 1666. Son acte est au milieu de la page de droite.",[715,530,1345,640],
+ [('epoux','L’enfant et ses parents',"le dix neuf avril 1666 […] Jehan, fils de Martial Auvity et de Marie […] sa femme","Le nom de la mère se lit mal.",[[730,548,1320,546,12],[730,572,1320,570,12]]),
+  ('temoin','Le parrain et la marraine',"parrain Jehan Sauvagot, marraine Gabrielle […]","",[[730,597,1320,595,12],[730,621,1320,619,12]])],
+ apports=[['Lu',"La date, l’enfant et son père."],['À savoir',PAS_SUR]])
+
+A('bapteme-de-jeanne-auvity-1668',"Le baptême de Jeanne Auvity",
+ "Autre enfant de Martial Auvity, baptisée à Culan en décembre 1668. Son acte est sur la page de droite.",[690,450,1300,645],
+ [('date','La date',"Aujourd’huy troisième jour de décembre mil six cent soixante huit","",[[698,466,1262,470,12],[698,491,1262,495,12]]),
+  ('epoux','L’enfant et ses parents',"Jeanne, fille de Martial Auvity et de Marie […] sa femme","Le nom de la mère se lit mal.",[[698,527,1262,523,13],[698,557,1262,551,13]]),
+  ('temoin','Le parrain et la marraine',"parrain Jehan […], marraine Jeanne Denisot","",[[698,588,1262,582,13]])],
+ apports=[['Lu',"La date, l’enfant et son père."],['À savoir',PAS_SUR]])
+
+A('bapteme-de-marguerite-auvity-1669',"Le baptême de Marguerite Auvity",
+ "Marguerite naît à Culan le 6 juin 1669 et est baptisée le lendemain. Son acte est en haut de la page de gauche.",[95,100,710,300],
+ [('date','La date',"Le sixième juin 1669 est née et le septième baptisée","",[[150,138,700,108,11],[150,166,700,134,11]]),
+  ('parent','Ses parents',"Marguerite Auvity, fille de Mathelin Auvity et d’Anne […]","Le nom de la mère se lit mal.",[[150,197,700,166,13]]),
+  ('temoin','Le parrain et la marraine',"parrain Anthoine […], marraine Marguerite Barton","La marraine signe.",[[150,234,700,204,13],[150,266,700,238,13]])],
+ apports=[['Lu',"La date, l’enfant et son père."],['À savoir',PAS_SUR]])
+
+A('bapteme-danthoine-auvity-1675',"Le baptême d’Anthoine Auvity",
+ "Fils de Jehan Auvity, il est baptisé à Culan en août 1675. Son acte commence tout en bas de la page de gauche, abîmée.",[105,955,715,1045],
+ [('date','La date',"le treizième jour du mois d’août mil six cent soixante quinze","",[[150,950,700,953,11]]),
+  ('epoux','L’enfant et ses parents',"a été baptisé Anthoine Auvity, fils de Jehan Auvity et de Gabrielle Janardin sa femme","",[[115,975,700,978,11],[115,1000,700,1003,11]])],
+ apports=[['Lu',"La date, l’enfant et ses parents."],['Lecture incertaine',"Le nom de la mère."],['À savoir',PAS_SUR]])
+
+A('bapteme-de-jean-auvity-1705',"Le baptême de Jean, fils de Gilbert Auvity",
+ "Jean naît à Culan le 10 mars 1705. C’est un fils de Gilbert Auvity et d’Anne Merdon, donc un frère de Pierre, notre ancêtre. Son acte est en bas de la page de gauche.",[105,685,690,835],
+ [('date','La date',"L’an mil sept cent cinq le dixième du mois de mars","",[[135,679,670,685,11],[135,701,670,707,11]]),
+  ('parent','Ses parents',"Jean, fils de Gilbert Auvity, journalier, et d’Anne Merdon, né ledit jour","",[[135,743,670,747,11],[135,764,380,766,11]]),
+  ('temoin','Le parrain et la marraine',"son parrain Jean Auvity, tailleur d’habits, et sa marraine Étiennette Cheminot","Le parrain est un Auvity, tailleur.",[[135,768,670,772,11],[135,789,670,793,11],[135,811,670,813,11]])],
+ apports=[['Lu',"La date, les parents, le métier du père et les parrains."]],
+ mots=[['Journalier',"Ouvrier payé à la journée."]])
+
+def L(x0,x1,ys,h=11,pente=0):
+    "Une zone par ligne ; pente = de combien la ligne descend de gauche à droite."
+    return [[x0,y,x1,y+pente,h] for y in ys]
+PROCHE="Anne Auvity est sans doute une proche parente de Gilbert Auvity, notre ancêtre, mais ce lien n’est pas prouvé."
+
+A('bapteme-de-mathurin-auvity-1632',"Le baptême de Mathurin Auvity",
+ "Le plus ancien acte Auvity retrouvé : Mathurin est baptisé à Culan en novembre 1632. Son acte est au milieu de la page de gauche, à l’encre très pâle.",[60,420,645,615],
+ [('epoux','L’enfant',"Mathurin Auvity (écrit aussi dans la marge)","",[[62,483,170,485,16]]),
+  ('date','La date',"le […] jour du mois de novembre mil six cent trente deux a été baptisé","",L(180,640,[481,501],10,8)),
+  ('parent','Ses parents',"Mathurin Auvity, fils de Léonard Auvity et de Jehanne Grangier","",L(180,640,[522,542],10,8))],
+ apports=[['Lu',"La date et le nom de l’enfant."],['Lecture incertaine',"Les noms des parents."],['À savoir',PAS_SUR]])
+
+A('mariages-danne-auvity-et-de-marie-auvity-1677',"Les mariages d’Anne et de Marie Auvity",
+ "Le 1er juillet 1677, à Culan, le curé marie le même jour Marie Auvity puis Anne Auvity. Les deux actes sont repris en grand sous la page.",[60,895,1090,1400],
+ [('date','La date',"Le premier jour de juillet mil six cent soixante et dix sept","",L(75,1075,[931,972],17,6)),
+  ('epoux','Marie Auvity',"après les fiançailles faites […] Mathieu Amyot avec Marie Auvity","",L(90,1075,[1017,1060,1095],17,8)),
+  ('date','Le même jour',"Le susdit jour, premier jour de juillet 1677, nous avons aussi reçu à la bénédiction nuptiale","",L(75,1085,[1208,1248],17,10)),
+  ('epoux','Anne Auvity',"François Desfougères avec Anne Auvity","",L(90,1085,[1292,1335],17,12))],
+ apports=[['Lu',"La date et les noms des deux couples."],['À savoir',PAS_SUR]])
+
+A('bapteme-de-marie-desfougeres-1678',"Le baptême de Marie Desfougères",
+ "Premier enfant connu de François Desfougères et d’Anne Auvity, baptisée à Culan en juin 1678. Son acte est sur la page de gauche.",[80,615,695,735],
+ [('date','La date',"le onzième juin mil six cent soixante dix huit","",L(135,685,[599,625],9,-3)),
+  ('parent','Ses parents',"Marie, fille de François Desfougères et d’Anne Auvity","",L(135,685,[645,665],10,-4)),
+  ('temoin','Le parrain et la marraine',"parrain Hubert Rombault, maître chirurgien de cette ville ; marraine […] femme de Me Gilbert […], bailli","Des notables.",L(135,685,[685,703,720],9,-6))],
+ apports=[['Lu',"La date, les parents et le métier du parrain."],['À savoir',PROCHE]],
+ mots=[['Bailli',"Officier qui rend la justice au nom du seigneur."]])
+
+A('bapteme-de-mathieu-desfougeres-1680',"Le baptême de Mathieu Desfougères",
+ "Fils de François Desfougères et d’Anne Auvity, baptisé à Culan en janvier 1680. Son acte ouvre la page de droite.",[718,105,1368,275],
+ [('date','La date',"Aujourd’hui vingt huitième jour du mois de janvier mil six cent quatre vingt","",L(728,1358,[123,148],11,4)),
+  ('parent','Ses parents',"Mathieu, fils de François Desfougères et d’Anne Auvity","Au-dessus, le curé avait commencé un autre acte, qu’il a barré.",L(728,1358,[191,213],11,2)),
+  ('temoin','Le parrain et la marraine',"parrain Mathieu Amyot, marraine Marie Bonnet, né le vingt sixième du courant","Mathieu Amyot est le mari de Marie Auvity.",L(728,1358,[213,236],11,0))],
+ apports=[['Lu',"La date, les parents et les parrains."],['À savoir',PROCHE]])
+
+A('bapteme-de-marguerite-desfougeres-1693',"Le baptême de Marguerite Desfougères",
+ "Fille de François Desfougères et d’Anne Auvity, baptisée à Culan en mai 1693. L’encre est presque effacée, en bas de la page de droite.",[710,740,1370,830],
+ [('date','La date',"l’an mil six cent quatre vingt treize, le dix neuvième jour du mois de may","",L(718,1355,[751,772],10,6)),
+  ('parent','L’enfant et ses parents',"Marguerite, fille de François Desfougères et d’Anne Auvity","",L(718,1355,[793],10,6))],
+ apports=[['Lu',"La date, l’enfant et ses parents."],['Lecture incertaine',"Le jour, à cause de l’encre pâlie."],['À savoir',PROCHE]])
+
+A('bapteme-de-marie-desfougeres-1696',"Le baptême d’une autre Marie Desfougères",
+ "Autre fille de François Desfougères et d’Anne Auvity, baptisée le 8 septembre 1696. Son acte est le dernier de la page.",[250,900,1360,1140],
+ [('date','La date',"le huitième jour du mois de septembre 1696","",L(290,1340,[925,971],20,-2)),
+  ('parent','Ses parents',"Marie, fille de François Desfougères, laboureur, et d’Anne Auvity","",L(290,1340,[1017],20,0)),
+  ('temoin','Le parrain et la marraine',"parrain Gabriel Lanoix, marraine Marie Combaud, qui ont dit ne savoir signer","",L(290,1340,[1063,1108],20,0))],
+ apports=[['Lu',"La date, les parents, le métier du père et les parrains."],['À savoir',PROCHE]])
+
+A('deces-danne-auvity-femme-desfougeres-1711',"La mort d’Anne Auvity",
+ "Anne meurt à Culan le 30 octobre 1711, à cinquante ans environ. Son acte est en haut de la page de gauche.",[180,105,700,255],
+ [('date','La date',"L’an mil sept cent onze, le trentième du mois d’octobre","",L(182,695,[120],10,8)),
+  ('epoux','La défunte',"est décédée en cette paroisse Anne Auvity","",L(182,695,[145],10,8)),
+  ('epoux','Son mari et son âge',"épouse de François Desfougères, laboureur, âgée d’environ cinquante ans","",L(182,695,[170,193],10,8)),
+  ('lieu','Sa sépulture',"inhumée dans le cimetière de Saint-Ursin","",L(182,695,[217,240],10,8))],
+ apports=[['Lu',"La date, l’âge, le mari et le cimetière."],['À savoir',PROCHE]])
+
+A('bapteme-de-philippe-auvity-1697',"Le baptême de Philippe Auvity",
+ "Philippe, fils de Gilbert Auvity et d’Anne Merdon, est baptisé le 2 juin 1697. C’est un frère de Pierre, notre ancêtre. Son acte est le dernier de la page.",[180,760,1370,1040],
+ [('date','La date',"L’an mil six cent quatre vingt dix sept, le deuxième jour de juin","",[[200,785,620,815,20],[620,820,1340,868,20],[200,828,450,840,20]]),
+  ('parent','L’enfant et ses parents',"fut baptisé Philippe, fils de Gilbert Auvity et d’Anne Merdon son épouse","",[[450,838,1330,905,20],[200,870,1320,943,20]]),
+  ('temoin','Le parrain et la marraine',"parrain Philippe Rossigneux, marraine Gilberte Jannière, qui ont déclaré ne savoir signer","",[[200,918,1320,983,20],[200,962,1000,1015,20]])],
+ apports=[['Lu',"La date, les parents et les parrains."]])
+
+A('mariage-de-marguerite-auvity-et-michel-desgros-1687',"Le mariage de Marguerite Auvity et Michel Desgros",
+ "Marguerite, baptisée en 1669, se marie à Culan le 27 janvier 1687, à dix-sept ans. Son acte est en bas de la page de droite.",[712,720,1368,945],
+ [('date','La date',"Aujourd’hui vingt septième jour de janvier mil six cent quatre vingt sept","",L(722,1355,[730,752],10,2)),
+  ('epoux','Le marié',"Michel Desgros, fils de défunt Jehan Desgros et de Françoise […]","",L(722,1355,[774,796],10,2)),
+  ('epoux','La mariée',"avec Marguerite Auvity, fille de Mathurin Auvity et de Anne Graptron","",L(722,1355,[797,821],10,2)),
+  ('temoin','Les proches',"en présence de […] Auvity son frère, Étienne Auvity son oncle paternel, Marie […]","Toute une parenté Auvity.",L(722,1355,[845,867,890,912],10,2))],
+ apports=[['Lu',"La date, les parents des mariés et l’oncle."],['À savoir',PAS_SUR]])
+
+A('mariage-de-francois-auvity-1691',"Le mariage de François Auvity",
+ "Fils de Mathurin Auvity et d’Anne Graptron, François se marie à Culan le 19 février 1691. L’acte commence en bas à gauche et finit en haut à droite.",[40,40,1375,955],
+ [('date','La date',"L’an mil six cent quatre vingt onze, le dix neuvième jour du mois de février","",L(60,680,[760,795],15,-6)),
+  ('epoux','Le marié et ses parents',"après les fiançailles et les trois bans, François, fils de Mathurin Auvity et d’Anne Graptron","Le nom de la mariée ne se lit pas.",L(60,680,[832,870,905],15,-6)),
+  ('temoin','Les proches',"en présence de François Auvity […] du Gorre, de Léonard Molat","",L(718,1370,[205,243],15,0))],
+ apports=[['Lu',"La date et les parents du marié."],['Lecture incertaine',"La mariée."],['À savoir',PAS_SUR]])
+
+A('mariages-des-deux-jean-auvity-1685',"Les mariages des deux Jean Auvity",
+ "Le 27 novembre 1685, à Culan, deux Jean Auvity épousent le même jour deux femmes Bonnefoy. Les deux actes sont sur la page de droite.",[712,590,1368,950],
+ [('epoux','Jean l’aîné',"Jehan Auvity l’aîné, demeurant à la Grange […] avec Françoise Bonnefoy","",L(718,1355,[603,622,641],9,-3)),
+  ('parent','Les parents et les témoins',"fille de Jehan et de Catherine Bonnefoy, en présence d’Étienne Auvity","",L(718,1355,[659,677,696],9,-3)),
+  ('epoux','Jean le jeune',"Jehan Auvity le jeune, fils d’Étienne et de défunte Marguerite Sertain","",L(718,1355,[860,883],10,2)),
+  ('epoux','Gilberte Bonnefoy',"et Gilberte Bonnefoy, fille de Jehan et de Catherine Veillat","",L(718,1355,[906,927],10,2))],
+ apports=[['Lu',"La date, les deux couples et leurs parents."],['À savoir',PAS_SUR]])
