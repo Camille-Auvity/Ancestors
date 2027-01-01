@@ -482,5 +482,5 @@ def pieces(src,SL,refaire=False):
         o=dict(doc=1,id=a['id'],titre=ap(a['titre']),date=a['date'],lieu=ap(a['lieu']),image=img,largeur=w,hauteur=h,cadre=z(a['cadre']),resume=ap(a['resume']),passages=ps,lignes=ln,signatures=[],moderne=[],
           numeros=False,aide=ap(a['aide']),cles=CLES,mots=ap(a['mots']),apports=[dict(statut=s,texte=ap(t)) for s,t in a['apports']],source=ap(a['source']),lien=a['lien'],lignee=[],ligneeTitre='',ligneeFin='',personne=-1)
         json.dump(o,open(src+f"documents/{a['id']}.json",'w'),ensure_ascii=False,separators=(',',':'))
-        c=o['cadre'];liste.append(dict(id=a['id'],t=o['titre'],d=a['date'],l=o['lieu'],r=o['resume'],p=[SL[q] for q in a['qui'].split()],f=os.path.basename(a['fichier']),q=round((c[2]-c[0])/(c[3]-c[1]),3)))
+        c=o['cadre'];liste.append(dict(id=a['id'],t=o['titre'],d=a['date'],l=o['lieu'],r=o['resume'],p=[SL[q] for q in a['qui'].split() if q in SL],f=os.path.basename(a['fichier']),q=round((c[2]-c[0])/(c[3]-c[1]),3)))
     return liste

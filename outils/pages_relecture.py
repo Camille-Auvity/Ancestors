@@ -449,3 +449,123 @@ A('mariage-marot-lavechin-1837',"Le mariage d’Amand Marot et Adèle Lavechin",
   ('parent','Ses parents',"fils de Claude Ponce Marot […] et de Marie Marguerite Robinet","Ils sont présents.",[[260,366,706,370,10],[260,388,706,391,10]]),
   ('epoux','La mariée',"Adèle Rosalie Lavechin, âgée de vingt six ans […] fille majeure de défunt Louis Thomas Lavechin et de défunte Anne Rosalie Mentel","Ses deux parents sont morts.",[[290,425,706,430,10],[260,447,706,452,10],[260,470,706,475,10],[260,490,706,497,10],[260,508,706,515,10]])],
  apports=[['Lu',"La date, le veuvage, les âges et les parents."],['Lecture incertaine',"L’orthographe des noms propres."]])
+
+# Ancêtres directs, septième génération
+A('mariage-desbordes-jomiau-1814',"Le mariage de François Desbordes et Marie Anne Jomiau",
+ "Le 21 juin 1814, à Saint-Pierre-le-Bost, ils se marient et reconnaissent leurs deux enfants. L’acte commence en bas de la page de gauche.",[265,55,1365,900],
+ [('date','La date',"L’an mil huit cent quatorze et le vingt un juin","",[[275,880,690,882,11]]),
+  ('epoux','Le marié',"François Desbordes né au village de Chez, commune de Saint Sauvier, le vingt six mars mil sept cent quatre vingt cinq, journalier","",[[875,76,1352,72,9],[875,94,1352,90,9],[875,112,1000,111,9]]),
+  ('parent','Ses parents',"fils majeur des défunts Jean Desbordes […] et de Marie Desmoulins décédée dans la commune de Saint Sauvier le dix huit germinal an onze","Son père est mort à Boussac-Bourg.",[[1000,111,1352,108,9],[875,130,1352,126,9],[875,148,1352,145,9],[875,166,1352,163,9],[875,184,1080,183,9]]),
+  ('epoux','La mariée',"et Marie Anne Jomiau née au village de Faugère, commune de Saint Martinien, le quinze février mil sept cent quatre vingt deux, journalière","",[[1080,183,1352,181,9],[875,204,1352,201,9],[875,222,1352,219,9]]),
+  ('parent','Ses parents',"fille majeure de défunt Denis Jomiau […] et de Françoise Puret ici présente et consentante","Sa mère vit avec elle.",[[875,260,1352,256,9],[875,278,1352,275,9],[875,296,1352,293,9]]),
+  ('epoux','Les enfants reconnus',"il est né d’eux deux enfants […] le garçon de Nicolas et la fille sous celui de Marguerite","Ils sont nés avant le mariage et deviennent légitimes.",[[875,638,1352,634,9],[875,657,1352,653,9],[875,675,1352,671,9],[875,693,1352,689,9],[875,711,1352,707,9]])],
+ apports=[['Lu',"Les naissances et les parents des deux mariés, et leurs deux enfants."]])
+
+A('naissance-de-jean-pierre-chaussabel-1825',"La naissance de Jean Pierre Chaussabel",
+ "Il naît le 30 janvier 1825 à six heures du matin, au lieu de la Feuille, à Mézilhac.",[150,250,930,1150],
+ [('date','La date',"L’an mil huit cent vingt cinq, le trentième du mois de janvier","",[[185,337,860,335,19],[175,378,520,376,19]]),
+  ('parent','Le père',"Est comparu Pierre Chaussabel âgé de quarante ans, cultivateur, demeurant au lieu de la Feuille","",[[200,520,620,517,18],[180,555,880,550,18],[180,590,880,583,18]]),
+  ('epoux','L’enfant',"un enfant du sexe masculin né le même jour […] les prénoms de Jean Pierre","",[[180,622,800,617,18],[180,662,460,660,18],[180,765,760,758,18]]),
+  ('parent','La mère',"de lui, déclarant, et de Françoise Ferratier, son épouse","",[[180,697,520,694,18]]),
+  ('temoin','Les témoins',"Pierre Volle âgé de quarante ans […] et Jacques Chaussabel âgé de cinquante ans, cultivateurs à la Feuille","Personne ne sait signer.",[[180,835,700,828,18],[180,868,960,862,18],[380,905,760,900,18],[180,940,860,933,18],[180,975,660,970,18]])],
+ apports=[['Lu',"La date, le lieu, les parents et les témoins."]])
+
+A('naissance-de-marianne-chaussabel-1811',"La naissance de Marianne Chaussabel",
+ "Marianne naît en novembre 1811, à Mézilhac. Son grand-père maternel est témoin.",[150,240,920,1000],
+ [('date','La date',"L’an mil huit cent onze, le neuf jour du mois de novembre","La date de la déclaration.",[[235,323,870,322,19],[235,357,520,356,19]]),
+  ('parent','Le père',"Est comparu Jean Pierre Chaussabel âgé de trente ans, cultivateur","L’acte l’appelle Jean Pierre.",[[255,495,700,492,17],[190,530,870,525,17]]),
+  ('epoux','L’enfant',"un enfant du sexe féminin né le jour avant […] les prénoms de Marianne","",[[230,590,870,585,17],[230,625,620,622,17],[190,728,780,722,17]]),
+  ('parent','La mère',"de lui, déclarant, et de Françoise Ferratier, son épouse","",[[190,662,620,658,17]]),
+  ('temoin','Le grand-père',"Étienne Ferratier âgé de soixante ans, maçon, demeurant au lieu du Crouzet","C’est le père de Françoise.",[[250,795,560,791,17],[230,828,910,822,17]])],
+ apports=[['Lu',"La date, les parents et le témoin Ferratier."]])
+
+A('naissance-de-marie-chaussabel-1814',"La naissance de Marie Chaussabel",
+ "Marie naît en mars 1814, à Mézilhac. Un Ferratier est encore témoin.",[150,230,920,1000],
+ [('date','La date',"L’an mil huit cent quatorze, le seize jour du mois de mars","",[[190,308,870,305,19],[180,345,520,343,19]]),
+  ('parent','Le père',"Est comparu Jean Pierre Chaussabel âgé de trente deux ans, cultivateur","",[[255,485,720,480,17],[180,520,860,515,17]]),
+  ('epoux','L’enfant',"un enfant du sexe féminin né le même jour […] les prénoms de Marie","",[[180,590,870,583,17],[180,625,620,620,17],[180,725,640,720,17]]),
+  ('parent','La mère',"de lui, déclarant, et de Françoise Ferratier, son épouse","",[[180,660,620,655,17]]),
+  ('temoin','Les témoins',"Étienne Ferratier âgé de trente six ans, cultivateur au Crouzet, et Henri Masson, quarante ans","",[[180,795,520,790,17],[180,830,880,824,17],[380,865,700,861,17]])],
+ apports=[['Lu',"La date, les parents et les témoins."],['Lecture incertaine',"Le nom du second témoin."]])
+
+A('deces-de-marie-rapinat-veuve-megret-1816',"La mort de Marie Rapinat",
+ "Marie, veuve d’un maçon, meurt à Pommerange en mars 1816. Son acte est en haut de la page de gauche.",[165,120,600,500],
+ [('date','La date',"L’an mil huit cent seize, le vingt trois du mois de mars","",[[183,180,545,180,10],[183,200,360,200,10]]),
+  ('temoin','Les déclarants',"Jean […] et Jean Nicaud, laboureurs demeurant à Pommerange, âgés de cinquante ans","",[[183,263,560,262,10],[183,283,480,282,10]]),
+  ('epoux','La défunte',"Marie Rapinat, veuve de Jean Mégret, maçon, demeurant à Pommerange","L’acte ne dit ni son âge ni ses parents.",[[200,357,560,355,10],[183,377,500,376,10]])],
+ apports=[['Lu',"La date, le village et le nom du mari."]])
+
+A('deces-de-jacques-pinet-1820',"La mort de Jacques Pinet",
+ "Jacques meurt chez lui, à Agnielles, le 22 mai 1820. Son acte est le premier de la page.",[25,35,1215,480],
+ [('date','La date',"L’an mil huit cent vingt et le vingt trois mai","La date de la déclaration.",[[40,62,1180,82,17]]),
+  ('temoin','Les voisins',"Jean Joseph Blache âgé de vingt quatre ans […] et Jean Pierre Bermond […] voisins de feu Jacques Pinet","Les deux voisins signent.",[[520,150,1180,168,17],[40,190,1180,218,17],[40,232,840,252,17]]),
+  ('epoux','Le défunt',"ledit Jacques Pinet âgé de cinquante six ans, cultivateur de cette commune, y marié","",[[300,290,1140,308,17],[40,322,640,335,17]]),
+  ('lieu','La mort',"est décédé le vingt deux mai mil huit cent vingt à sept heures du soir en sa maison située audit Agnielles","",[[640,338,1180,350,17],[40,370,1180,393,17]])],
+ apports=[['Lu',"La date, l’heure, l’âge et la maison."]])
+
+A('deces-de-marie-anne-gadiot-1832',"La mort de Marie Anne Gadiot",
+ "Marie Anne meurt chez elle, à Vichel-Nanteuil, le 25 juillet 1832. Son acte, le numéro 9, est sur la page de gauche.",[200,250,700,690],
+ [('date','La date',"L’an mil huit cent trente deux, le vingt cinquième jour du mois de juillet","",[[335,262,690,262,9],[335,281,520,281,9]]),
+  ('epoux','La défunte',"Marie Anne Gadiot âgée de quarante huit ans, épouse de Antoine Lefèvre vivant","",[[430,454,690,453,9],[318,473,690,473,9],[318,492,560,492,9]]),
+  ('parent','Ses parents',"fille de défunt Louis Gadiot et de défunte Marianne Chenu","Ses deux parents sont morts à Vichel.",[[450,530,690,529,9],[318,549,690,549,9],[318,568,690,568,9]]),
+  ('date','L’heure',"est décédée ce jour […] à deux heures du soir","",[[318,586,690,586,9],[318,605,560,605,9]])],
+ apports=[['Lu',"La date, l’âge, le mari et les parents."]])
+
+A('deces-de-silvain-desjobert-1824',"La mort de Silvain Desjobert",
+ "Silvain meurt à Puimaury, à Saint-Dizier-les-Domaines, le 19 avril 1824.",[230,240,1130,880],
+ [('date','La date',"L’an mil huit cent vingt quatre, le vingtième jour du mois d’avril","La date de la déclaration.",[[360,343,1000,326,18],[380,380,700,370,18]]),
+  ('temoin','Les déclarants',"Étienne Brunet, cultivateur au village de Grauvergne, voisin du décédé, et Jean Baugerand, meunier aux Boissières","",[[360,520,1090,483,14],[360,545,1090,508,14],[360,570,1090,535,14]]),
+  ('epoux','Le défunt',"le jour d’hier dix neuf […] à neuf heures du matin, Desjobert Silvain, cultivateur, âgé de cinquante huit ans","Le nom s’écrit ici « Dejaubert ».",[[360,612,1090,570,14],[360,650,1090,615,14],[360,700,900,672,14]]),
+  ('parent','Sa femme',"époux de Jeanne Maldant","",[[360,690,640,678,14]]),
+  ('lieu','La maison',"est décédé en sa maison située au lieu de Puimaury","",[[480,835,900,826,12]])],
+ apports=[['Lu',"La date, l’âge, la femme et le lieu."],['Lecture incertaine',"L’orthographe des noms propres."]])
+
+A('bapteme-francois-desbordes-saint-sauvier-1785-10-02',"Le baptême de François Desbordes",
+ "François naît et est baptisé le 2 octobre 1785, à Saint-Sauvier. Son acte est au milieu de la page.",[75,530,960,800],
+ [('date','La date',"L’an mil sept cent quatre vingt cinq le deux octobre","",[[160,548,940,556,16]]),
+  ('epoux','L’enfant',"a été baptisé par moi curé soussigné François, né de ce jour aux Chez de cette paroisse","",[[180,590,920,598,16],[180,625,380,628,16]]),
+  ('parent','Les parents',"du légitime mariage de Jean Desbordes, laboureur dudit lieu, et de Marie Desmoulins son épouse","",[[380,628,920,636,16],[180,668,920,676,16]]),
+  ('temoin','Le parrain et la marraine',"a été parrain François Desbordes, oncle de l’enfant, et marraine Marie […]","L’enfant porte le prénom de son oncle.",[[200,705,920,715,16],[200,740,920,750,16]])],
+ apports=[['Lu',"La date, le village, les parents et le parrain."],['Lecture incertaine',"Le nom de la marraine."]])
+
+A('deces-dantoine-lefevre-1846',"La mort d’Antoine Lefèvre",
+ "Antoine meurt à Vichel-Nanteuil le 25 mars 1846, quatorze ans après Marie Anne. Son acte, le numéro 4, est sur la page de droite.",[670,365,1190,670],
+ [('date','La date',"L’an mil huit cent quarante six, le vingt cinquième jour du mois de mars, à trois heures de relevée","La date de la déclaration.",[[752,386,1150,370,11],[752,408,950,402,11]]),
+  ('epoux','Le défunt',"que Antoine Lefèvre, âgé de soixante quatre ans, manouvrier, domicilié en cette commune","",[[675,576,1180,548,10],[675,596,1000,587,10]]),
+  ('parent','Sa femme et ses parents',"veuf de Marie Anne Gadiot […] fils des défunts Louis Lefèvre et de Marie Rose Devillers","",[[790,595,1180,582,10],[675,618,1180,601,10],[675,638,1000,629,10]]),
+  ('lieu','La mort',"est décédé en sa demeure ce jourd’hui à sept heures du matin","",[[880,630,1180,620,10],[675,660,900,653,10]])],
+ apports=[['Lu',"La date, l’âge, la femme et les parents."],['Lecture incertaine',"Le nom de la mère."]])
+
+A('deces-de-jean-louis-prevost-et-marie-madeleine-lallemand-181',"Deux morts à Latilly, en mai 1810",
+ "En moins d’une semaine, Jean Louis Prévost meurt à 41 ans, puis Marie Madeleine Lallemand, la mère de sa femme. Un acte par page.",[300,90,1195,700],
+ [('epoux','Jean Louis Prévost',"que Jean Louis Prevost, manouvrier, domicilié en cette commune, âgé de quarante un ans, était décédé ce matin à quatre heures","L’acte est sur la page de gauche, daté du douze mai.",[[305,468,690,459,11],[305,490,690,481,11],[305,509,690,500,11]]),
+  ('parent','Ses parents et sa femme',"de Louis Prevost et de Angélique Chenu, et mary de Marie Madeleine Bricoteau","",[[305,531,690,524,11],[305,564,690,557,11],[305,587,600,581,11]]),
+  ('epoux','Marie Madeleine Lallemand',"que Marie Madeleine Lallemand, veuve de Louis Bricoteau, était décédée hier dix sept du présent mois à trois heures après midy","L’acte est sur la page de droite, daté du dix-huit mai.",[[760,345,1190,334,11],[760,369,1190,358,11],[760,393,1190,382,11],[760,417,1000,411,11]]),
+  ('lieu','Sa naissance',"la dite Marie Madeleine Lallemand née à Cointicourt","",[[760,440,1190,430,11]])],
+ apports=[['Lu',"Les deux dates, les âges et les liens de famille."]])
+
+A('deces-marguerite-desbordes-1877',"La mort de Marguerite Desbordes",
+ "Marguerite, blanchisseuse, meurt aux Plats, à Nouzerines, le 10 décembre 1877. Son acte est le numéro 7, au milieu de la page.",[40,520,880,945],
+ [('date','La date',"L’an mil huit cent soixante-dix-sept, et le dix du mois de décembre","",[[272,541,872,533,12]]),
+  ('temoin','Les déclarants',"Jean Desbordes, âgé de cinquante huit ans, cultivateur […] frère à la défunte, et Antoine Floquet, âgé de quarante deux ans, cultivateur […] neveu","Son frère et son neveu.",[[650,601,872,597,11],[250,627,872,617,11],[250,649,872,640,11],[250,671,700,665,11]]),
+  ('epoux','La défunte',"que Marguerite Desbordes, veuve en secondes noces de Jean Échégu, née à Saint-Pierre-le-Bost, âgée de soixante-cinq ans, blanchisseuse, domiciliée à Boussac","Elle s’est mariée deux fois.",[[420,710,872,700,11],[260,733,872,723,11],[260,756,872,748,11],[260,779,600,775,11]]),
+  ('parent','Ses parents',"fille de feu François Desbordes et de feue Marie Jomiau","Elle est née avant leur mariage, qui l’a reconnue en 1814.",[[560,779,872,773,11],[260,802,560,800,11]])],
+ apports=[['Lu',"La date, le métier, les deux mariages et les parents."]])
+
+A('naissance-dune-seconde-marie-chaussabel-1817',"La naissance d’une seconde Marie Chaussabel",
+ "En janvier 1817, une autre fille de Pierre et Françoise reçoit le prénom de Marie.",[150,260,860,940],
+ [('date','La date',"L’an mil huit cent dix sept, le trente du mois de janvier","La date de la déclaration.",[[235,290,730,284,19],[165,325,420,323,19]]),
+  ('parent','Le père',"Est comparu Pierre Chaussabel, âgé de trente six ans, cultivateur, demeurant au lieu de la Feuille","",[[180,460,640,454,17],[160,495,780,487,17],[160,528,790,520,17]]),
+  ('epoux','L’enfant',"un enfant du sexe féminin né le jour précédent […] les prénoms de Marie","",[[160,562,780,555,17],[160,595,600,590,17],[160,693,680,687,17]]),
+  ('parent','La mère',"de lui, déclarant, et de Françoise Ferratier, son épouse","",[[160,628,560,623,17]]),
+  ('temoin','Les témoins',"Jean Louis Vialle, âgé de soixante quinze ans, et Louis Chaussabel, vingt cinq ans, cultivateurs","Le premier signe.",[[175,765,750,757,17],[160,832,780,825,17],[160,865,500,862,17]])],
+ apports=[['Lu',"La date, les parents et les témoins."]])
+
+A('naissance-nicolas-desbordes-fils-de-charlotte-jomiau-saint-sauvier-1810-10-10',"La naissance de Nicolas Desbordes",
+ "En octobre 1810, à Saint-Sauvier, François Desbordes se déclare le père d’un garçon né hors mariage. C’est l’acte numéro 36.",[60,485,960,1250],
+ [('date','La date',"le onze octobre mil huit cent dix à une heure après midy","La date de la déclaration.",[[260,508,900,503,13]]),
+  ('parent','Le père',"est comparu François Desbordes, domestique à la Prugne, commune de Saint Pierre le Bost","",[[250,600,900,593,13],[260,625,900,618,13]]),
+  ('parent','La mère',"que hier soir […] Charlotte Jomiau, fille à défunt Denis et à Marie Redon, s’est accouchée","L’acte la nomme Charlotte. En 1814, c’est Marie Anne Jomiau qui reconnaît Nicolas : la différence n’est pas expliquée.",[[260,762,930,752,13],[260,790,930,780,13],[260,815,900,808,13]]),
+  ('epoux','L’enfant',"d’un enfant de sexe masculin […] vouloir donner le prénom de Nicolas","",[[260,839,900,832,13],[65,955,245,955,13],[65,985,245,985,13],[65,1015,245,1015,13]]),
+  ('parent','La reconnaissance',"dont lui François Desbordes s’est déclaré en présence des susdits deux témoins être le père","",[[260,865,900,858,13],[260,893,900,888,13]])],
+ apports=[['Lu',"La date, le père et la reconnaissance."],['À vérifier',"Le prénom et la mère de la maman, qui ne collent pas avec le mariage de 1814."]])
