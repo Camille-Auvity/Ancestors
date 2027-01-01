@@ -712,9 +712,9 @@ En 1846, ils vivent à Magnanoux avec les parents de Jean Pierre et trois domest
 Jacques est cultivateur à Marcols, en Ardèche. En 1856, il épouse Henriette Chaussabel à Mézilhac. Leur fille Julie naît l'année suivante.
 Il est présent au mariage de Julie en 1877. Il est encore là en 1898, à 69 ans, pour celui de sa petite-fille.
 @ffratier
-Françoise vit à La Feuille, à Mézilhac. Elle a au moins deux enfants avec Pierre Chaussabel, Pierre vers 1825 et Henriette en 1827. Veuve, elle se remarie à cinquante ans avec Henri Souche, qui en a trente deux. En 1856, elle assiste au mariage d'Henriette. Elle meurt chez elle en 1869, à quatre-vingts ans.
+Françoise vit à La Feuille, à Mézilhac. Servante au Crouzet à vingt ans, elle a au moins six enfants avec Pierre Chaussabel, de 1811 à 1830. Il meurt en 1832. Veuve, elle se remarie à cinquante ans avec Henri Souche, qui en a trente deux. En 1856, elle assiste au mariage d'Henriette. Elle meurt chez elle en 1869, à quatre-vingts ans.
 @vchaurs
-Elle naît à La Feuille, un hameau de Mézilhac, au printemps 1827. Elle porte deux prénoms : Henriette à sa naissance et à son mariage, en 1856, Victoire à celui de sa fille, en 1877. Elle vit ensuite à Marcols avec Jacques Monteil. Son frère Pierre est cordonnier à Aubenas.
+Elle naît à La Feuille, un hameau de Mézilhac, très probablement le 23 avril 1830, sous les prénoms de Victoire Mélanie. Elle se marie en 1856 sous le nom d’Henriette, celui d’une sœur morte à huit jours en 1827, et se fait appeler Victoire en 1877. Elle vit ensuite à Marcols avec Jacques Monteil. Son frère Jean Pierre est cordonnier à Aubenas.
 @zoe
 Zoé s'appelle Lepreux, et elle épouse un Lepreux, Firmin, en 1852. L'acte ne parle d'aucun lien de parenté. Son père est maçon.
 Elle est journalière à Lucy-le-Bocage, dans l'Aisne. On la suit rue de Marigny pendant vingt ans. En 1901, elle y vit avec son fils Léon. En 1906, elle est seule. En 1911, à environ 78 ans, elle est toujours dans la même rue.
@@ -783,7 +783,7 @@ Jacques est cultivateur à Marcols, en Ardèche. Son père y est propriétaire. 
 @msouteyrand
 Marianne est la fille d'un propriétaire de Marcols. Elle épouse Jacques Monteil en février 1823. En 1856, elle est présente au mariage de son fils, qui s'appelle Jacques, comme son père.
 @pchauss
-Pierre est connu par un seul acte : le mariage de sa fille Henriette, à Mézilhac, en 1856. Il était déjà mort.
+Pierre est cultivateur à La Feuille, à Mézilhac. Les registres écrivent son nom « Saussabel ». Avec Françoise Ferratier, il a au moins six enfants entre 1811 et 1830. Il meurt chez lui le 19 octobre 1832, à cinquante-deux ans, six semaines après sa fille Marianne.
 @fallet
 Marie Madeleine est la fille de Claude Fallet, ouvrier agricole à Dhuisy, et de Marie Madeleine Lecomte. Elle épouse Michel Lepreux en 1819. Le mariage précise qu'elle ne signe pas. Veuve en 1849, elle vit encore à Germigny en 1851 avec son dernier fils, et elle est à Lucy-le-Bocage en décembre 1852 au mariage de Firmin.
 @protais
