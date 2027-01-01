@@ -351,3 +351,54 @@ A('naissance-marguerite-mareau-1839',"La naissance de Marguerite Adeline Mareau"
   ('epoux','Les prénoms',"les prénoms de Marguerite Adeline","Écrits en souligné.",[[572, 423, 708, 428, 10], [213, 449, 275, 450, 10]]),
   ('temoin','Les témoins',"Amand Apollinaire Lemistre, âgé de quarante trois ans, et Louis Levasseur","Le père ne sait pas signer.",[[213, 482, 702, 486, 10], [213, 508, 702, 512, 10], [213, 534, 702, 538, 10]])],
  apports=[['Lu',"La date, le hameau et les deux parents."],['Lecture incertaine',"L’orthographe des noms de famille."]])
+
+# Lignée du Berry (Duplaix, Moutat, Ripon, Cotineau)
+A('mariage-ripon-cotineau-1779',"Le mariage de Louis Ripon et Françoise Cotineau",
+ "Le 9 février 1779, à Préveranges, Louis épouse Françoise. Il a vingt-six ans, elle en a dix-huit. Leur acte est en haut de la page.",[100,100,1240,660],
+ [('date','La date',"L’an mil sept cent soixante dix neuf le neuf février","",[[250,152,760,132,15]]),
+  ('epoux','Le marié',"Louis Rippon, âgé de vingt six ans […] fils majeur de défunt Philippe Rippon et de défunte Françoise Lazarde","Il a déjà perdu son père et sa mère.",[[170,200,1195,160,15],[170,241,1195,200,15]]),
+  ('epoux','La mariée',"et Françoise Cottineau, âgée de dix huit ans, fille de Gilbert Cottineau, sabotier, et de Françoise Valet","Le nom s’écrit aussi « Cotineau ».",[[170,290,1195,241,15],[170,325,640,305,15]]),
+  ('temoin','La famille présente',"le père et la mère de l’épouse, Jean Valet son oncle, Antoine Valet son cousin, François Rippon et Jean Rippon, frères de l’époux","Personne ne sait signer.",[[170,530,1195,485,15],[170,575,1195,530,15],[170,618,1195,573,15]])],
+ apports=[['Lu',"La date, les âges et les parents des deux mariés."],['Lecture incertaine',"Le détail des liens de parenté des témoins."]])
+
+A('bapteme-jean-duplaix-1761',"Le baptême de Jean Duplaix",
+ "Jean naît le 7 avril 1761 au soir, au village de Chezelles, à Préveranges. Il est baptisé le lendemain.",[60,45,1200,350],
+ [('date','La date',"L’an mil sept cent soixante un le huit avril","La date du baptême.",[[235,68,800,75,14]]),
+  ('epoux','L’enfant',"Jean né d’hier environ les neuf heures du soir au village de Chezelles","",[[235,105,1170,117,15],[235,148,470,153,15]]),
+  ('parent','Les parents',"du légitime mariage d’Antoine Duplaix, laboureur dudit lieu, et d’Anne Besicaud sa femme","",[[475,154,1170,160,15],[235,190,530,196,15]]),
+  ('temoin','Le parrain et la marraine',"parrain Jean Duplaix frère de l’enfant et marraine Anne Morat femme de Martin Duplaix","Le parrain porte son prénom. C’est son frère.",[[535,196,1170,202,15],[235,237,1170,245,15]])],
+ apports=[['Lu',"La naissance, le village, les parents et le parrain."]],
+ mots=[['Laboureur',"Paysan qui cultive avec son attelage."]])
+
+A('mariage-duplaix-moutat-1784',"Le mariage de Jean Duplaix et Anne Moutat",
+ "Le 17 février 1784, à Saint-Saturnin, Jean le tisserand épouse Anne, une jeune veuve. C’est le début de l’acte.",[100,0,1280,560],
+ [('date','La date',"L’an mil sept cent quatre vingt quatre le dix septième jour de février","",[[290,40,1270,22,18],[270,108,470,104,18]]),
+  ('epoux','Le marié',"Jean Duplaix, tixerant, fils mineur d’Antoine Duplaix, laboureur, et de défunte Anne Besicot","Jean est tisserand. Sa mère est morte.",[[880,93,1270,76,18],[270,172,1270,124,20],[270,232,470,222,18]]),
+  ('epoux','La mariée',"et Anne Moutat, veuve majeure de Silvain Larrère, laboureur, de cette paroisse","Elle a déjà été mariée une fois.",[[1070,182,1270,172,18],[270,290,1200,238,20],[270,355,560,340,18]]),
+  ('date','Les bans',"par trois dimanches consécutifs […] vingt cinq janvier dernier, premier et huit de ce mois","Le mariage est annoncé trois dimanches de suite, dans les deux églises.",[[270,440,1270,385,18],[270,505,800,480,18]])],
+ apports=[['Lu',"La date, le métier de Jean, le premier mariage d’Anne et les parents de Jean."]],
+ mots=[['Tixerant',"Tisserand."]])
+
+A('deces-de-jean-duplaix-1797',"La mort de Jean Duplaix",
+ "Jean meurt chez lui, à la Couture, à trente-cinq ans. La déclaration est faite le 1er floréal an V, le 20 avril 1797.",[60,110,1330,560],
+ [('date','La date',"Aujourd’huy premier floréal cinquième année républicaine, dix heures du matin","C’est le calendrier de la Révolution.",[[360,132,1290,150,17]]),
+  ('temoin','Les déclarants',"Pierre Moutat âgé de soixante ans, cultivateur, et François Boubet, journalier","Il porte le nom d’Anne et pourrait être son père, mais l’acte ne le dit pas.",[[640,285,1300,305,17],[300,320,1300,345,17]]),
+  ('epoux','Le défunt',"que Jean Duplaix âgé de trente cinq ans époux de Anne Moutat est décédé d’hier huit heures du soir","",[[640,355,1300,372,17],[300,398,1300,418,17]]),
+  ('lieu','La maison',"dans sa maison située au lieu de la Couture en cette commune","",[[1150,398,1300,402,17],[300,438,1000,452,17]])],
+ apports=[['Lu',"La date, l’heure, l’âge et le lieu."]])
+
+A('deces-de-francoise-cotineau-1807',"La mort de Françoise Cotineau",
+ "Françoise meurt au Grand Bougnat, à Saint-Marien, le 26 août 1807. Son acte est en bas de la page de droite.",[850,505,1250,840],
+ [('date','La date',"L’an mil huit cent sept, le vingt sept du mois d’août, à quatre heures du soir","La date de la déclaration.",[[866,552,1215,547,9],[866,573,1110,570,9]]),
+  ('temoin','Les déclarants',"Louis Rippon, couvreur, et […] demeurant au Grand Bougnat","Le premier est son mari.",[[866,634,1236,627,9],[866,655,1150,650,9]]),
+  ('epoux','La défunte',"le vingt six de ce mois, à trois heures du soir, Françoise Cottineau épouse du sieur Louis Rippon, âgée de quarante","Elle a en réalité quarante-six ans.",[[1005,686,1236,681,9],[866,708,1236,702,9],[866,727,1050,723,9]]),
+  ('lieu','La maison',"est décédée en sa maison de demeure au Grand Bougnat","",[[905,793,1230,785,9]])],
+ apports=[['Lu',"La date, le lieu et le nom du mari."],['Lecture incertaine',"L’âge et le nom du second déclarant."]])
+
+A('deces-de-louis-ripon-1811',"La mort de Louis Ripon",
+ "Louis, couvreur, meurt au Grand Bougnat le 11 octobre 1811, quatre ans après Françoise. Son acte est en bas de la page de droite.",[860,520,1310,865],
+ [('date','La date',"L’an mil huit cent onze, le onze du mois d’octobre, à deux heures du soir","",[[880,561,1236,561,10],[880,582,1100,582,10]]),
+  ('temoin','Les déclarants',"Jean Boubet et Jean Martin, cultivateurs au lieu du Grand Bougnat","",[[878,650,1250,645,10],[878,671,1000,670,10]]),
+  ('epoux','Le défunt',"Louis Rippon, couvreur, âgé de soixante ans","Il était né vers 1751.",[[990,731,1270,726,10]]),
+  ('lieu','La maison',"est décédé au lieu de la Loge du Grand Bougnat en sa maison","",[[910,806,1270,800,10]])],
+ apports=[['Lu',"La date, l’âge, le métier et le lieu."]])

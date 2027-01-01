@@ -1048,9 +1048,9 @@ Joseph est ouvrier. Il est nommé en janvier 1784 au mariage de son fils Hubert,
 @jmdobie
 Jeanne Marguerite est la femme de Joseph Bara, ouvrier, et la mère d'Hubert. Elle est nommée au mariage de son fils à Hordain, en 1784. Son nom est difficile à lire.
 @martelle
-Martin épouse Marie Anne Barlemont à Fins, dans la Somme, en avril 1736. Il signe « m telle ». Leur fils François naît l'année suivante, et un autre enfant en 1738. En 1740, il signe à l'enterrement du meunier Antoine Barlemont, probablement son beau-père.
+Martin épouse Marie Anne Barlemont à Fins, dans la Somme, en avril 1736. Il signe « m telle ». Leur fils François naît l'année suivante, et un autre enfant en 1738. En 1740, il signe à l'enterrement du meunier Antoine Barlemont, son beau-père.
 @mabarlemont
-Marie Anne est probablement la fille du meunier de Fins, dans la Somme. Elle épouse Martin Telle en avril 1736. Leur fils François est baptisé en 1737. Son nom s'écrit aussi Berlemont.
+Marie Anne est la fille du meunier de Fins, dans la Somme. Elle épouse Martin Telle en avril 1736. Leur fils François est baptisé en 1737. Son nom s'écrit aussi Berlemont.
 @clsolem
 Claude est laboureur et fermier à Fins, dans la Somme. Un laboureur, à l'époque, a sa charrue et ses bêtes. Sa fille Geneviève naît en 1744. Il est mort avant qu'elle se marie, en janvier 1771.
 @accardon
@@ -1079,13 +1079,13 @@ Jacques Paul meurt à Hordain la veille de Noël 1776, à environ 70 ans. L'acte
 @ccarrain
 Catherine est la femme de Jacques Paul Tison. Elle est nommée quand il meurt à Hordain, en décembre 1776. Elle est très probablement la mère de Marie Thérèse. Son nom est difficile à lire.
 @adtelle
-Adrien est probablement le père de Martin Telle, mais aucun acte ne le dit. L'idée vient de deux baptêmes à Fins, dans la Somme, en 1737 et 1738 : un autre Adrien Telle y apparaît comme le fils du premier, puis comme l'oncle de l'enfant de Martin.
+Adrien est le père de Martin Telle : le baptême de Martin, à Fins, dans la Somme, le 1er novembre 1705, le nomme avec Jeanne Lupart. Il se remarie ensuite avec Marie Boitel, dont il a un fils, Adrien, en 1718.
 @mboitel
-Marie est la femme d'Adrien Telle, à Fins, dans la Somme. Elle est probablement la mère de Martin. Aucun acte ne le dit directement.
+Marie est la femme d'Adrien Telle, à Fins, dans la Somme. C'est sa seconde femme : leur fils Adrien est baptisé en 1718. Martin, né en 1705, est le fils de Jeanne Lupart.
 @anbarlemont
-Antoine est le meunier de Fins, dans la Somme. Il meurt en octobre 1740, à environ 60 ans. Martin Telle signe à son enterrement. Antoine est probablement son beau-père, mais aucun acte ne le dit encore.
+Antoine est le meunier de Fins, dans la Somme. Il meurt en octobre 1740, à environ 60 ans. Martin Telle signe à son enterrement. En 1743, à l'enterrement de Jacques, fils d'Antoine, Martin est dit beau-frère du défunt : Antoine est donc son beau-père.
 @mdallonville
-Marie est meunière à Fins, dans la Somme. En février 1744, plus de trois ans après la mort de son mari Antoine Barlemont, un baptême l'appelle encore la meunière du village. Elle est probablement la mère de Marie Anne.
+Marie est meunière à Fins, dans la Somme. En février 1744, plus de trois ans après la mort de son mari Antoine Barlemont, un baptême l'appelle encore la meunière du village. Elle est très probablement la mère de Marie Anne.
 @margbremond
 Marguerite épouse Esprit Colombet à Rasteau, dans le Vaucluse, en octobre 1665. Leur fils Christophe est baptisé en avril 1674. Elle meurt avant février 1679 : à cette date, Esprit se remarie. Christophe n'a pas encore 5 ans.
 @clfauriole
