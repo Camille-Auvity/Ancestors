@@ -443,3 +443,39 @@ P('lallement-deces-1746','lallement-deces-1746-dhuisy',"Dhuisy, 1746 : Médard m
   ('signature','temoin','La signature de François',"françois lallemand","",[b(375,765,556,763,12)])],
  ["L’an 1746, {date|le seize avril, est décédé subitement} et le lendemain a été inhumé {mort|Médard Lallemant, âgé de soixante-onze ans}, en présence de {fils|Médard Lallemant et Étienne Lallemant, ses enfants, qui ont déclaré ne savoir signer, et Pierre et François Lallemant, aussi ses enfants}, qui ont signé avec nous. {signature|françois lallemand} (signature)"],
  lieu='Dhuisy (Seine-et-Marne)',date='1746',apports=[['Nouveau',"La mort de Médard."]])
+
+P('champenois-bapteme-1622','champenois-bapteme-1622-dhuisy',"Dhuisy, 1622 : la naissance d’un Charles",[618,385,1120,495],
+ "Le 13 février 1622, à Dhuisy, on baptise Charles, fils de Marin Champenois et d’Antoinette Josset. Un premier Charles avait été baptisé en janvier 1620.",
+ [('date','lieu','La date',"Le 13 febvrier 1622","",[b(630,404,880,400,12)]),
+  ('enfant','epoux','L’enfant',"fut bapt[isé] Charle filz de","",[b(890,400,1105,397,12)]),
+  ('parents','parent','Ses parents',"Marin Champenois et d’Anthoinette Josset","",[b(625,432,1100,427,12)]),
+  ('parrain','temoin','Parrain et marraine',"le parrin Pierre du Boze … et Jehanne Josset marraine","",[b(625,460,1095,456,12),b(625,488,765,484,11)])],
+ ["{date|Le 13 février 1622} {enfant|fut baptisé Charles, fils de} {parents|Marin Champenois et d’Antoinette Josset}, {parrain|le parrain Pierre du Boze, fils de Jacques, et Jeanne Josset marraine}."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1622',apports=[['Probable',"Ce serait le père de Jeanne. Aucun acte lu ne le dit."]])
+
+P('champenois-bapteme-1633','champenois-bapteme-1633-dhuisy',"Dhuisy, 1633 : un frère, Louis",[640,305,1145,400],
+ "Le 6 mai 1633, Marin Champenois et Antoinette Josset font baptiser un fils, Louis. Ce prénom revient dix-huit ans plus tard auprès de Charles.",
+ [('date','lieu','La date',"Le 6e may 1633","",[b(655,323,870,322,11)]),
+  ('enfant','epoux','L’enfant',"fut baptisé Louis filz","",[b(875,322,1115,319,11)]),
+  ('parents','parent','Ses parents',"de Marin Champenois et d’Anthounette Josset","",[b(655,347,1135,344,11)]),
+  ('parrain','temoin','Parrain et marraine',"le parrin Louis Julian la marrinne Magdaleine Blanot","",[b(655,367,1090,365,11),b(655,389,910,388,10)])],
+ ["{date|Le 6 mai 1633} {enfant|fut baptisé Louis, fils} {parents|de Marin Champenois et d’Antoinette Josset}, {parrain|le parrain Louis Julian, la marraine Madeleine Blanot}."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1633',apports=[['Nouveau',"Louis, fils de Marin."]])
+
+P('champenois-bapteme-1651','champenois-bapteme-1651-dhuisy',"Dhuisy, 1651 : Charles et Louise",[635,668,1185,805],
+ "Le 18 avril 1651, Charles Champenois et Louise Couillard font baptiser leur fils Louis. Le parrain s’appelle Louis Champenois : sans doute le frère de Charles.",
+ [('date','lieu','La date',"Le 18me de avril 1651","",[b(660,710,915,697,12)]),
+  ('enfant','epoux','L’enfant',"a esté baptizé Louis filz de","",[b(920,697,1165,684,12)]),
+  ('parents','parent','Ses parents',"Charle Champenois et de Louisse Couilliard","Le couple est nommé en entier.",[b(650,745,1170,713,12)]),
+  ('parrain','temoin','Le parrain',"le parain Louis Champenois","C’est ce qui le rattache à la famille de Marin.",[b(735,762,960,749,11)])],
+ ["{date|Le 18 avril 1651} {enfant|a été baptisé Louis, fils de} {parents|Charles Champenois et de Louise Couillard}, le père et la mère, {parrain|le parrain Louis Champenois}, la marraine […] le Coulte."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1651',apports=[['Nouveau',"Un frère de Jeanne."],['Probable',"Charles serait le frère du Louis baptisé en 1633."]])
+
+P('champenois-deces-1691','champenois-deces-1691-dhuisy',"Dhuisy, 1691 : la mort de Charles",[140,5,695,70],
+ "Charles Champenois meurt à Dhuisy le 19 novembre 1691. On l’enterre le lendemain. Le prêtre lui donne environ soixante ans.",
+ [('date','lieu','La date',"Le lundy 19me novembre 1691 est décédé","Un lundi.",[b(152,28,450,23,9)]),
+  ('mort','epoux','Le défunt',"Charles Champenois","",[b(455,23,572,21,9)]),
+  ('age','epoux','Son âge',"aagé de soixante ans ou environ","S’il est né en 1622, il en avait 69 : ces âges sont souvent approximatifs.",[b(576,21,680,19,9),b(152,45,262,43,9)]),
+  ('inhume','lieu','L’enterrement',"inhumé le mardy 20me … dans le cimetière de St Nicolas de Dhuisy","",[b(300,43,684,36,9),b(149,62,400,57,9)])],
+ ["{date|Le lundi 19 novembre 1691 est décédé} {mort|Charles Champenois}, {age|âgé de soixante ans ou environ}, et a été {inhume|inhumé le mardi 20 du même mois dans le cimetière de Saint-Nicolas de Dhuisy}, par moi prêtre curé soussigné."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1691',apports=[['Nouveau',"La mort du père de Jeanne."]])

@@ -1599,6 +1599,14 @@ François Lallement est baptisé à Dhuisy en juin 1716, fils de Médard, cordon
 Madeleine Girault est baptisée à Dhuisy en février 1717, fille de Michel Girault, manouvrier, et de Marie Poupart. Elle épouse François Lallement en 1743, dans la même paroisse.
 @jchampenois
 Jeanne Champenois, fille de Charles et de Louise Couillard, est originaire de Dhuisy. Orpheline, elle épouse Médard Lallement à Montreuil-aux-Lions en 1698. Elle meurt à Dhuisy en novembre 1738, vers 64 ans.
+@cchampenois
+Charles Champenois vit à Dhuisy. Il est marié avec Louise Couillard dès 1651, quand naît leur fils Louis, et meurt en novembre 1691. Il est probablement le fils de Marin Champenois et d’Antoinette Josset, baptisé en 1622.
+@lcouillard
+Louise Couillard est la femme de Charles Champenois. Elle a un fils en 1651, une fille en 1657, puis Jeanne vers 1674. Elle est morte avant 1698.
+@mchampenois
+Marin Champenois, de Dhuisy, fait baptiser des fils avec Antoinette Josset de 1620 à 1633. Il est probablement le grand-père de Jeanne.
+@antjosset
+Antoinette Josset, femme de Marin Champenois, est nommée aux baptêmes de leurs fils à Dhuisy entre 1620 et 1633.
 @mlallemand
 Médard Lallement vient du diocèse de Reims. Il est cordonnier à Montreuil-aux-Lions quand il épouse Jeanne Champenois, en 1698, puis s’installe à Dhuisy. Il y meurt subitement en avril 1746, vers 71 ans.
 @michelg
