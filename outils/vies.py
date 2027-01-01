@@ -958,9 +958,25 @@ Pierre est le père d’Alexis, baptisé à La Neuville-Sire-Bernard en 1706. Av
 @magboitel
 Magdelaine est la femme de Pierre Thibauville et la mère d’Alexis. Elle est morte avant le mariage de son fils, en 1750.
 @henrydeq
-Henry vit au Quesnel entre 1726 et 1730 : Catherine Sené et lui y font baptiser au moins quatre enfants, dont Catherine. On le retrouve ensuite clerc de la paroisse de La Neuville-Sire-Bernard. Il signe comme témoin un grand nombre d’actes du village. En 1750, il marie sa fille Catherine à Alexis Thibauville ; en 1757, il est à son enterrement.
+Henry est le fils de Léger Dequehaigny et de Marie Lefebvre. Il naît vers 1702. Le 4 novembre 1722, au Quesnel, à 20 ans, il épouse Catherine Sené. Ils sont parents au quatrième degré et il leur faut une dispense, accordée à Amiens. Henry signe.
+Entre 1726 et 1730, Catherine et lui font baptiser au moins quatre enfants, dont Catherine. On le retrouve ensuite clerc de la paroisse de La Neuville-Sire-Bernard. Il signe comme témoin un grand nombre d’actes du village. En 1750, il marie sa fille Catherine à Alexis Thibauville ; en 1757, il est à son enterrement.
 @csene
-Catherine est la femme d’Henry Dequehaigny. Au mariage de sa fille, en 1750, elle signe d’une croix.
+Catherine est baptisée au Quesnel le 24 février 1701. Elle est la fille de Joseph Sené et de Charlotte Gavin, tous deux morts quand elle épouse Henry Dequehaigny, en novembre 1722. Elle a 22 ans, et ses frères Charles et Pierre sont là.
+Elle ne sait pas signer. En 1750, au mariage de sa fille, elle trace une croix.
+@legerdq
+Léger vit au Quesnel. En septembre 1701, il perd sa femme, Noëlle Marchand. En octobre, il enterre sans doute son frère Jean, qui a 19 ans. Le 22 novembre, il se remarie avec Marie Lefebvre, la mère d’Henry. En 1722, il assiste au mariage de son fils.
+@mlefeb
+Marie est la fille de François Lefebvre. Elle épouse Léger Dequehaigny au Quesnel le 22 novembre 1701. Elle est la mère d’Henry, et elle meurt avant son mariage, en 1722.
+@flefeb
+En novembre 1701, François accompagne sa fille Marie à son mariage avec Léger Dequehaigny. On ne sait rien d’autre de lui.
+@jsene
+Joseph est le père de Catherine, baptisée au Quesnel en 1701. Il est mort avant son mariage, en 1722.
+@cgavin
+Charlotte est la femme de Joseph Sené et la mère de Catherine. Elle est morte avant 1722.
+@jacqdq
+Jacques est sans doute le père de Léger, mais aucun acte de Léger ne le dit. Il est mort avant le mois d’octobre 1701.
+@mpouillet
+Marie est enterrée au Quesnel le 13 octobre 1701, à 60 ans, veuve de Jacques Dequehaigny. Son fils Jean meurt deux semaines plus tard. Elle est sans doute la mère de Léger.
 @cdequeh
 Catherine est baptisée Marie Catherine au Quesnel, le 10 février 1730. Elle est la fille d’Henry Dequehaigny, clerc, et de Catherine Sené. À 20 ans, à La Neuville-Sire-Bernard, elle épouse Alexis Thibauville, qui en a 43.
 Elle meurt le 22 janvier 1757, à 27 ans. Son fils François a trois ans.
