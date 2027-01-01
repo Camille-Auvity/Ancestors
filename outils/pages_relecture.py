@@ -1385,10 +1385,15 @@ A('journal-248e-ri-1917-10-29',"Le jour de sa capture, dans le journal du régim
   ('date','La nuit',"Ce n’est qu’à 22 h 30 que le signal de la contre-attaque est donné […] les feux des mitrailleuses ennemies empêchent toute progression à droite","",[[232,605,702,760]])],
  apports=[['Lu',"Le déroulement du jour de sa disparition."],['Déduit',"Le journal ne nomme pas Henri ; le lien vient de la date et du lieu de sa fiche."]])
 
+M45,_a,_b=montage('Mariage-Hardy-Mangon-1745-montage.jpg',[(SI+'mariage-hardy-mangon-1745-01-12-pavant-1.jpg',(986,1114,1700,1264)),(SI+'mariage-hardy-mangon-1745-01-12-pavant-2.jpg',(350,107,1000,857))])
 A('mariage-hardy-mangon-1745-01-12-pavant',"Le mariage de Pierre Antoine Hardy et Marie Françoise Mangon",
- "Leur acte de mariage commence tout en bas de la page de droite, le 12 janvier 1745, et continue à la page suivante.",[690,640,1190,880],
- [('date','La date',"Ce jourd’hui douze janvier mil sept cent quarante cinq, après les fiançailles…","Le curé de Pavant commence l’acte ici.",S(765,1120,[(820,828),(840,848)],11))],
- apports=[['Lu',"La date du mariage."],['À savoir',"Les noms des mariés et des témoins sont à la page suivante."]])
+ "Leur acte commence tout en bas d’une page, le 12 janvier 1745, et continue en haut de la suivante. Les deux morceaux sont mis bout à bout.",[0,0,1094,1400],
+ [('date','La date',"Ce jourd’hui douze janvier mil sept cent quarante cinq, après les fiançailles…","",[[160,48,1050,140]]),
+  ('epoux','Le marié',"Antoine, fils de feu Pierre Hardy, vivant potier de terre, et de Jeanne Vallé","Les deux plus anciens Hardy connus.",S(12,988,[(600,622)],17)),
+  ('epoux','La mariée',"Marie Françoise, fille de feu Jacques Mangon, vivant laboureur, et de Jeanne […]","Le nom de sa mère se lit mal.",S(12,988,[(645,668),(686,707)],17)),
+  ('lieu','D’où elle vient',"de la paroisse de Jouarre","",S(12,988,[(732,754)],17))],
+ apports=[['Lu',"La date, les mariés et leurs quatre parents."]],
+ aide="Les deux pages entières sont dans « Actes ».",f=M45)
 
 A('sepulture-antoine-jacques-hardy-1746-10-01-pavant',"La mort d’Antoine Jacques Hardy, sept mois",
  "Antoine Jacques meurt à sept mois, à Pavant. Son enterrement ouvre la page de droite, le 1er octobre 1746.",[760,75,1190,260],
