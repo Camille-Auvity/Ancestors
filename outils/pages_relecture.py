@@ -1256,3 +1256,131 @@ A('sepulture-joseph-vayssade-les-hermaux-1776-05-26',"La mort de Joseph Vayssade
   ('temoin','Les témoins',"présents Antoine Bordy et Antoine Manhe, illettrés","",S(150,1010,[(212,230),(240,245)],13))],
  apports=[['Lu',"La date, l’âge et les témoins."]],
  mots=[['Septante',"Soixante-dix, encore dit ainsi dans le Midi à l’époque."]])
+
+A('naissance-enfant-jean-baptiste-hardy',"La naissance de Julie Georgina Hardy",
+ "Julie naît à La Chapelle-sur-Chézy le 6 février 1857. Son acte occupe le haut de la page de gauche.",[300,180,665,545],
+ [('parent','Le père',"Jean Baptiste Hardy, âgé de trente ans, berger","Il signe l’acte de sa main.",S(310,660,[(196,196),(218,218)],10)),
+  ('date','La naissance',"un enfant du sexe féminin, née hier six février à trois heures du soir","",S(310,660,[(240,240),(262,262)],10)),
+  ('parent','La mère',"et de Marie Julie Bourgogne, âgée de vingt-sept ans, son épouse","",S(310,660,[(284,284),(306,306)],10)),
+  ('epoux','L’enfant',"les prénoms de Julie Georgina","",S(310,660,[(328,328),(350,350)],10)),
+  ('temoin','La signature',"Jean Baptiste Hardy","",S(390,660,[(515,515)],14))],
+ apports=[['Lu',"La date, les parents et leurs âges."]])
+
+A('naissance-enfant-jean-baptiste-hardy2',"La naissance de Marie Hardy",
+ "Marie naît en août 1851 à l’hospice de Château-Thierry. C’est la sage-femme qui la déclare.",[300,100,720,540],
+ [('date','La naissance',"un enfant du sexe féminin née […] dix août à quatre heures du soir, en l’hospice de l’hôtel-Dieu","",S(315,715,[(162,162),(186,186),(210,210)],11)),
+  ('parent','Le père',"monsieur Jean Baptiste Hardy, jardinier, âgé de vingt-cinq ans","",S(315,715,[(236,236),(270,270)],11)),
+  ('parent','La mère',"et de Marie Louise Bourgogne, âgée de vingt et un ans, son épouse","",S(315,715,[(296,296),(320,320)],11)),
+  ('epoux','L’enfant',"les prénoms de Marie","",S(315,715,[(345,345)],11))],
+ apports=[['Lu',"La date, le lieu et les parents."]])
+
+A('deces-fils-emile-ernest-hardy',"La mort de Roger Hardi, huit mois",
+ "Roger meurt à Saulchery le 29 février 1916, à huit mois. Son acte est en bas de la page de gauche.",[245,465,700,945],
+ [('date','La date',"Le vingt neuf février mil neuf cent seize, onze heures et demie du soir","",S(258,690,[(481,481),(510,510)],13)),
+  ('epoux','L’enfant',"Roger Henri Hardi, né à Saulchery le vingt huit juin mil neuf cent quinze","",S(258,690,[(540,540)],13)),
+  ('parent','Les parents',"fils de Émile Ernest Hardi, garde champêtre, et de Marie Zélia Bourniche","",S(258,690,[(569,569),(599,599)],13)),
+  ('lieu','La maison',"est décédé en son domicile, rue principale","",S(258,690,[(629,629)],13)),
+  ('temoin','Les signatures',"Lescuyer, Hardi","Son père signe ; le voisin est l’instituteur.",S(260,640,[(905,905)],20))],
+ apports=[['Lu',"La date, l’âge, les parents et la rue."]],
+ mots=[['Garde champêtre',"Agent de la commune chargé de surveiller les champs."]])
+
+A('naissance-fille-emile-ernest-hardy',"La naissance d’Alice Yvonne Hardi",
+ "Alice naît à Ruvet, hameau de Charly, le 2 décembre 1896. Son acte est sur la page de droite, avec une note ajoutée plus tard dans la marge.",[710,60,1255,600],
+ [('parent','Le père',"Hardi Émile Ernest, âgé de trente-deux ans, vigneron, domicilié à Ruvet","",S(826,1250,[(209,209),(234,234),(260,260)],12)),
+  ('date','La naissance',"un enfant du sexe féminin, né en sa demeure, hier deux décembre à deux heures de l’après-midi","",S(826,1250,[(288,288),(312,312)],11)),
+  ('parent','La mère',"Bourniche Marie Zélia, âgée de vingt-trois ans, vigneronne","",S(826,1250,[(336,336),(360,360)],11)),
+  ('epoux','L’enfant',"les prénoms de Alice Yvonne","",S(826,1250,[(385,385)],11)),
+  ('temoin','Les témoins',"Vincent Alfred, son oncle, et Hardy Jean Baptiste, soixante-dix ans, son grand-père","",S(826,1250,[(408,408),(432,432),(456,456),(480,480)],11)),
+  ('date','La note en marge',"Décédée à Enghien-les-Bains (Val-d’Oise) le 31 mars 1977","",[[712,305,822,450]])],
+ apports=[['Lu',"La naissance, les parents, les témoins et le décès en 1977."]])
+
+A('naissance-fille2-emile-ernest-hardy',"La naissance de Rosa Henriette Hardi",
+ "Rosa naît à Charly le 6 mars 1899. Son acte est au milieu de la page de gauche.",[180,240,730,690],
+ [('date','La date',"le six mars [1899], à midi","",S(305,720,[(257,257)],11)),
+  ('parent','Le père',"a comparu Hardi Émile Ernest, âgé de trente-trois ans, vigneron","",S(305,720,[(355,355),(379,379)],11)),
+  ('parent','La mère',"et de Bourniche Marie Zélia, âgée de vingt-cinq ans, vigneronne","",S(305,720,[(427,427),(450,450)],11)),
+  ('epoux','L’enfant',"les prénoms de Rosa Henriette","",S(305,720,[(498,498)],11)),
+  ('temoin','Les grands-pères',"Hardi Jean Baptiste, soixante-treize ans, et Bourniche Constant, cinquante-deux ans, vignerons à Saulchery","",S(305,720,[(522,522),(546,546),(570,570),(594,594)],11))],
+ apports=[['Lu',"La naissance, les parents et les deux grands-pères."]])
+
+A('naissance-hardy-i-ernest',"La naissance d’Émile Ernest Hardy",
+ "Émile Ernest naît à Blesmes le 14 avril 1864. Son acte est en haut de la page de gauche.",[150,130,680,640],
+ [('date','La date',"L’an mil huit cent soixante quatre, le quatorzième jour du mois d’avril","",S(265,665,[(155,155),(180,180)],11)),
+  ('parent','Le père',"Jean Baptiste Hardy, âgé de trente-sept ans, berger","",S(265,665,[(296,296),(321,321)],11)),
+  ('parent','La mère',"et de Marie Julie Bourgogne, âgée de trente-quatre ans, son épouse","",S(265,665,[(372,372),(397,397)],11)),
+  ('epoux','L’enfant',"les prénoms de Émile Ernest","",S(265,665,[(447,447)],11)),
+  ('temoin','La signature',"Hardy","Le père signe, à côté de l’instituteur.",S(270,665,[(608,608)],18))],
+ apports=[['Lu',"La date, le lieu, les parents et leurs âges."]])
+
+A('naissance-frederic-hardy-1813',"La naissance de Frédéric Hardy",
+ "Frédéric naît à Nogent-l’Artaud le 18 août 1813. Son acte est en bas de la page de gauche.",[250,640,705,890],
+ [('date','La date',"Du dix huit août mil huit cent treize […] né aujourd’hui à neuf heures du matin","",S(262,700,[(664,676),(768,780),(801,805)],13)),
+  ('epoux','L’enfant',"Frédéric","",S(340,480,[(765,768)],16)),
+  ('parent','Les parents',"fils de Louis Germain Hardy, manouvrier, et de Victoire Léocade Garnier, sa femme","",S(262,700,[(801,808),(836,840)],13))],
+ apports=[['Lu',"La date et les parents."]])
+
+A('bapteme-jean-antoine-hardy-1747-09-18-pavant',"Le baptême de Jean Antoine Hardy",
+ "Jean Antoine naît et est baptisé à Pavant le 18 septembre 1747. Son acte est le premier de la page de droite.",[745,385,1215,575],
+ [('date','La date',"Jean Antoine, né et baptisé ce dix huit septembre","",S(757,1200,[(398,420)],10)),
+  ('parent','Les parents',"fils de Pierre Antoine Hardy, berger, et de Françoise Mangon, sa femme","",S(757,1200,[(420,445),(442,467)],10)),
+  ('temoin','Le parrain',"le parrain Jean Mongrolle, garçon de la paroisse de Romilly","",S(757,1200,[(463,489)],10)),
+  ('temoin','La marraine',"la marraine Dame Madeleine Dupré, épouse de Monsieur Thibert, marchand","Elle signe de sa main.",S(757,1200,[(486,514),(534,546)],11))],
+ apports=[['Lu',"La date, les parents, le parrain et la marraine."]])
+
+A('mariage-hardy-mauclere-1773-01-11-nogent-l-artaud',"Le mariage de Jean Antoine Hardy et Marie Catherine Mauclère",
+ "Ils se marient à Nogent-l’Artaud le lundi 11 janvier 1773. L’acte commence en haut de la page de droite.",[755,40,1375,300],
+ [('date','La date',"L’an mil sept cent soixante treize, le lundi onze janvier","",S(770,1330,[(72,56)],12)),
+  ('epoux','Le marié',"Jean Antoine Hardy, âgé d’environ vingt-six ans, fils de Pierre Antoine Hardy, berger, et de Marie Françoise Mangon","",S(770,1355,[(94,75),(119,99),(142,122)],11)),
+  ('epoux','La mariée',"Marie Catherine Mauclère, âgée d’environ dix-neuf ans, fille de Louis, maréchal, et de défunte Marie Françoise […]","Le nom est difficile à lire ; elle a perdu sa mère.",S(770,1340,[(165,145),(190,170),(214,194)],11))],
+ apports=[['Lu',"La date, les mariés, leurs âges et leurs parents."],['À savoir',"La page suivante porte la suite de l’acte et les signatures."]],
+ mots=[['Maréchal',"Maréchal-ferrant, le forgeron qui ferre les chevaux."]])
+
+A('deces-louis-germain-gabriel-hardy-1846-08-07-la-chapelle-sur',"La mort d’un soldat en convalescence",
+ "Louis Germain Gabriel, soldat, était en convalescence chez les siens à La Chapelle-sur-Chézy. Il meurt à l’hospice de Château-Thierry en août 1846. Cette copie de l’acte est sur la page de droite.",[770,110,1260,500],
+ [('epoux','Le soldat',"Louis Germain Gabriel Hardy, chasseur au […] régiment d’infanterie légère","",S(785,1245,[(282,289),(302,310)],10)),
+  ('lieu','La convalescence',"domicilié en ce moment à La Chapelle-sur-Chézy où il était en convalescence, âgé de vingt cinq ans et demi","",S(785,1245,[(322,330),(340,350)],9)),
+  ('parent','Les parents',"fils du sieur Louis Germain Hardy, manouvrier, et de Dame Victoire Garnier","",S(785,1245,[(360,370),(380,390)],9)),
+  ('date','La mort',"est décédé à Château-Thierry le jour d’hier, sept août, à onze heures du matin, en l’hospice de l’Hôtel-Dieu","",S(785,1245,[(400,412),(420,432)],9))],
+ apports=[['Lu',"La date, le lieu, l’âge, le régiment et les parents."],['Piste',"Le dossier militaire du soldat peut dire de quoi il est mort."]])
+
+A('mariage-victoire-eleonore-hardy-bourgeois-1846-10-14-la-chap',"Le mariage de Victoire Éléonore Hardy",
+ "Victoire épouse François Gustave Bourgeois à La Chapelle-sur-Chézy le 14 octobre 1846, deux mois après la mort de son frère.",[250,120,1275,780],
+ [('date','La date',"L’an mil huit cent quarante six, le quatorzième jour du mois d’octobre","",S(262,660,[(500,498),(524,520)],12)),
+  ('epoux','Le marié',"François Gustave Bourgeois, berger, âgé de vingt-deux ans, né à Villiers-sur-Marne","",S(262,660,[(604,598),(625,620),(644,640)],10)),
+  ('epoux','La mariée',"Victoire Éléonore Hardy, âgée de vingt-quatre ans, domestique, née à Nogent-l’Artaud le trois octobre 1822","",S(790,1260,[(157,165),(177,185),(197,205)],10)),
+  ('parent','Ses parents',"fille de Louis Germain Hardy, âgé de cinquante cinq ans, manouvrier, et de défunte Victoire Léocade Garnier","",S(790,1260,[(218,225),(238,246),(258,266),(278,285)],10))],
+ apports=[['Lu',"La date, les mariés, leurs âges et le père de la mariée."]])
+
+A('table-decenale-deces-emile-hardi',"Émile et Roger dans la table des décès",
+ "La table classe par ordre alphabétique les morts de la commune sur dix ans. Deux Hardi se suivent sur la page de gauche.",[55,650,685,825],
+ [('epoux','Émile Ernest',"Hardi Émile Ernest, 3 avril 1921","",[[60,722,682,752]]),
+  ('parent','Roger Henri',"Hardi Roger Henri, 29 février 1916","Son fils, mort à huit mois.",[[60,754,682,782]])],
+ apports=[['Lu',"La date de l’acte de décès de chacun."]])
+
+A('table-decenale-deces-henri-hardy',"Henri Louis dans la table des décès",
+ "La table classe par ordre alphabétique les morts de la commune sur dix ans.",[55,620,690,720],
+ [('epoux','Henri Louis',"Hardy Henri Louis, 1er mai 1929","Il meurt à trente-cinq ans.",[[60,655,682,686]])],
+ apports=[['Lu',"La date de l’acte de décès."]])
+
+A('registre-matricule-hardy-louis',"La fiche militaire d’Henri Louis Hardy",
+ "Charcutier, soldat depuis 1913, sergent en 1917, prisonnier en Allemagne : sa fiche raconte six ans de service.",[115,140,890,1170],
+ [('epoux','L’état civil',"Né le 9 juillet 1893 à Charly-sur-Marne, charcutier, fils de Émile Ernest et de Bourniche Marie Zélia","",[[140,158,610,282]]),
+  ('lieu','Son portrait',"Cheveux blond foncé, yeux gris, visage rond, 1 mètre 68, bras gauche de travers","",[[614,168,880,298]]),
+  ('date','La guerre',"Caporal le 19 juillet 1914 […] passé au 248e régiment d’infanterie le 29 octobre 1915 […] sergent le 27 avril 1917","",[[136,495,612,610]]),
+  ('date','La capture',"Disparu le 29 octobre 1917 au bois le Chaume, prisonnier de guerre […] en captivité à Meschede. Évadé d’Allemagne","La fiche note qu’il s’est évadé, et qu’il est de retour le 8 novembre 1918.",[[136,612,612,668]]),
+  ('date','La mort',"Décédé à Château-Thierry le 1er mai 1929","",[[120,806,612,850]])],
+ apports=[['Lu',"Naissance, métier, signalement, unités, captivité et décès."]])
+
+A('fiche-croix-rouge-henri-hardy-index',"La fiche de la Croix-Rouge",
+ "Pendant la guerre, la Croix-Rouge de Genève tenait un fichier des prisonniers. Cette fiche renvoie à leurs listes.",[60,400,910,1160],
+ [('epoux','Le prisonnier',"Hardy Henri","",[[170,440,800,700]]),
+  ('lieu','Son grade et son unité',"Sergent, 248e d’infanterie","",[[65,790,620,880]]),
+  ('date','Les numéros de listes',"P 74378, P 78165","Ils renvoient aux registres des prisonniers à Genève.",[[385,935,915,1170]])],
+ apports=[['Lu',"Le grade, l’unité et les numéros."],['Piste',"Les registres de la Croix-Rouge peuvent donner le camp et les dates."]])
+
+A('journal-248e-ri-1917-10-29',"Le jour de sa capture, dans le journal du régiment",
+ "Le 29 octobre 1917, le jour où Henri disparaît, le 248e régiment raconte une attaque au bois le Chaume, près de Verdun.",[40,105,700,840],
+ [('date','Le bombardement',"De 15 h à 15 h 30, le bombardement ennemi par gros calibre devient très violent","",[[232,108,695,192]]),
+  ('lieu','La contre-attaque',"la contre-attaque est fixée à 20 h 30","",[[232,340,700,460]]),
+  ('date','La nuit',"Ce n’est qu’à 22 h 30 que le signal de la contre-attaque est donné […] les feux des mitrailleuses ennemies empêchent toute progression à droite","",[[232,605,702,760]])],
+ apports=[['Lu',"Le déroulement du jour de sa disparition."],['Déduit',"Le journal ne nomme pas Henri ; le lien vient de la date et du lieu de sa fiche."]])
