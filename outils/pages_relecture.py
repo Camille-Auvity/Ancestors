@@ -565,7 +565,7 @@ A('naissance-nicolas-desbordes-fils-de-charlotte-jomiau-saint-sauvier-1810-10-10
  "En octobre 1810, à Saint-Sauvier, François Desbordes se déclare le père d’un garçon né hors mariage. C’est l’acte numéro 36.",[60,485,960,1250],
  [('date','La date',"le onze octobre mil huit cent dix à une heure après midy","La date de la déclaration.",[[260,508,900,503,13]]),
   ('parent','Le père',"est comparu François Desbordes, domestique à la Prugne, commune de Saint Pierre le Bost","",[[250,600,900,593,13],[260,625,900,618,13]]),
-  ('parent','La mère',"que hier soir […] Charlotte Jomiau, fille à défunt Denis et à Marie Redon, s’est accouchée","L’acte la nomme Charlotte. En 1814, c’est Marie Anne Jomiau qui reconnaît Nicolas : la différence n’est pas expliquée.",[[260,762,930,752,13],[260,790,930,780,13],[260,815,900,808,13]]),
+  ('parent','La mère',"que hier soir […] Charlotte Jomiau, fille à défunt Denis et à Marie Redon, s’est accouchée","L’acte la nomme Charlotte. En 1814, Marie Anne Jomiau reconnaît Nicolas : c’est la même femme, avec le même compagnon et le même père, Denis, mort en 1807. L’acte de 1814 lui donne pourtant une autre mère, Françoise Puret : Marie Redon reste donc probable.",[[260,762,930,752,13],[260,790,930,780,13],[260,815,900,808,13]]),
   ('epoux','L’enfant',"d’un enfant de sexe masculin […] vouloir donner le prénom de Nicolas","",[[260,839,900,832,13],[65,955,245,955,13],[65,985,245,985,13],[65,1015,245,1015,13]]),
   ('parent','La reconnaissance',"dont lui François Desbordes s’est déclaré en présence des susdits deux témoins être le père","",[[260,865,900,858,13],[260,893,900,888,13]])],
  apports=[['Lu',"La date, le père et la reconnaissance."],['À vérifier',"Le prénom et la mère de la maman, qui ne collent pas avec le mariage de 1814."]])
@@ -741,3 +741,82 @@ A('bapteme-nicolas-desbordes-saint-sauvier-1787-05-03',"Le baptême de Nicolas D
   ('parent','Ses parents',"du légitime mariage de Jean Laborde, laboureur, et de Marie Desmoulins son épouse","C’est la famille Desbordes, mariée en 1784.",[[155,768,1030,756,13],[155,797,420,794,13]]),
   ('temoin','Le parrain et la marraine',"a été parrain […] Nicolas de Méritroux, et marraine Marie Gaudros","Le père est absent.",[[420,794,1030,784,13],[155,826,900,818,13]])],
  apports=[['Lu',"La date, les parents et les parrains."],['Lecture incertaine',"Les noms du parrain et de la marraine."]])
+
+A('deces-de-jean-aldebert-1815',"La mort de Jean Aldebert",
+ "Jean meurt chez lui, au village, le 3 janvier 1815. Son acte ouvre le registre de l’année.",[505,545,1040,830],
+ [('date','La date',"L’an mil huit cent quinze, le troisième du mois de janvier","La déclaration est faite à une heure du soir.",[[515,562,1000,562,10],[515,581,760,581,10]]),
+  ('temoin','Les déclarants',"Jean Pierre et François Cayrac, frères, cultivateurs","Des voisins.",[[640,665,1015,660,11],[515,697,830,695,11]]),
+  ('epoux','Le défunt',"Jean Aldebert […] mari de Marie […] âgé d’environ quarante huit ans","",[[640,746,1010,742,10],[515,765,1000,760,10]]),
+  ('date','L’heure du décès',"le trois janvier à quatre heures du matin […] est décédé dans sa maison","",[[640,728,1000,724,9],[515,747,640,747,9],[515,800,900,795,11]])],
+ apports=[['Lu',"La date, l’âge et le mariage."],['Lecture incertaine',"Les noms des déclarants et de l’épouse."]])
+
+A('deces-de-louis-prevost-1803',"La mort de Louis Prévost",
+ "Louis, manouvrier, meurt à Nanteuil-sur-Ourcq le 9 floréal de l’an XI, en avril 1803. Son acte est sur la page de gauche.",[325,360,730,660],
+ [('date','La date',"Du dixième jour du mois de floréal l’an onze","",[[335,373,700,371,11]]),
+  ('epoux','Le défunt',"Louis Prévost, manouvrier, demeurant à Nanteuil-sur-Ourcq","",[[335,398,700,394,11],[335,418,690,414,11]]),
+  ('date','L’heure du décès',"décédé le neuf floréal à six heures du matin","",[[335,456,705,452,11]]),
+  ('parent','Son âge',"âgé de soixante douze ans","Il est né à Billy, près de l’Ourcq.",[[430,475,720,471,11],[335,490,560,488,11]]),
+  ('temoin','Les déclarants',"Laplante, charron […] et Jean Louis Prévost, manouvrier à Latilly, âgé de trente quatre ans","Jean Louis est sans doute son fils.",[[335,548,700,544,11],[335,588,700,584,11],[335,606,700,602,11]])],
+ apports=[['Lu',"La date, l’âge et le métier."],['Déduit',"Le lien avec Jean Louis Prévost."]],
+ mots=[['Floréal',"Mois du calendrier républicain, d’avril à mai."]])
+
+A('deces-de-marie-jeanne-chenu-femme-gadiot-1786',"La mort de Marie Jeanne Chenu",
+ "Elle meurt en juillet 1786, trois ans après son mariage, à trente-neuf ans. Son acte est le premier de la page de gauche.",[240,80,700,330],
+ [('date','La date',"L’an mil sept cent quatre vingt six le vingt neuf juillet","La date de l’enterrement.",[[250,98,690,96,10],[250,120,330,120,10]]),
+  ('epoux','La défunte',"le corps de Marie Jeanne Chenu, âgée de trente neuf ans environ, décédée d’hier","",[[330,120,690,117,10],[250,141,690,138,10]]),
+  ('epoux','Son mari',"épouse de Jean Louis Gadiot, jardinier","Resté veuf, il se remariera.",[[250,163,690,160,10]]),
+  ('temoin','Les présents',"en présence de son mari, de Jacques Gadiot, du clerc de cette paroisse et de celui de Vichel","",[[250,206,690,204,10],[250,228,690,226,10],[250,250,690,248,10],[250,270,690,268,10]])],
+ apports=[['Lu',"La date, l’âge, le mari et le métier."]])
+
+A('deces-denis-jomiau-saint-sauvier-1807-04-06',"La mort de Denis Jomiau",
+ "Denis meurt à Saint-Sauvier en avril 1807. C’est son fils Léonard qui le déclare. Son acte est le numéro 11.",[150,170,930,440],
+ [('date','La date',"le six avril mil huit cent sept à cinq heures du soir","",[[365,196,910,188,11]]),
+  ('temoin','Son fils',"est comparu Léonard Jomiau, colon au Chezeau, assisté d’Antoine et Laurent Redon","Les Redon sont la famille de sa mère.",[[365,282,915,274,11],[365,310,915,302,11],[365,338,600,336,11]]),
+  ('epoux','Le défunt',"Denis Jomiau son père, âgé de soixante dix ans, est décédé ce matin dans sa maison","",[[600,336,915,330,11],[365,366,915,360,11],[365,394,700,390,11]])],
+ apports=[['Lu',"La date, l’âge et le fils."],['Déduit',"Les Redon seraient les parents de Marie Redon, sa femme."]],
+ mots=[['Colon',"Paysan qui cultive la terre d’un autre contre une part de la récolte."]])
+
+A('deces-detienne-ferratier-1816',"La mort d’Étienne Ferratier",
+ "Étienne meurt au Crouzet, à Mézilhac, le 5 mai 1816. Toute la page est son acte.",[60,330,910,960],
+ [('date','La date',"L’an mil huit cent seize, le six du mois de mai","La date de la déclaration.",[[175,352,660,340,18],[175,388,360,386,16]]),
+  ('temoin','Les voisins',"Louis Vialle, demeurant au Crouzet, sabotier, et Jacques Faure, cultivateur","",[[175,526,470,522,16],[175,555,760,551,16],[175,628,720,623,16]]),
+  ('epoux','Le défunt',"Étienne Feratier, âgé de soixante dix ans, cultivateur, demeurant au Crouzet","Le nom s’écrit aussi Ferratier.",[[450,730,700,728,18],[380,764,740,760,16],[175,800,700,795,18]]),
+  ('date','L’heure du décès',"est décédé le cinq du mois de mai à six heures du matin en sa maison","",[[175,905,700,900,18],[175,942,900,935,18]])],
+ apports=[['Lu',"La date, l’âge, le hameau et les voisins."]],
+ mots=[['Sabotier',"Artisan qui fait des sabots."]])
+
+A('deces-jean-desbordes-1806',"La mort de Jean Desbordes",
+ "Jean meurt à la Léchère, à Boussac-Bourg, en mars 1806. Son acte est le numéro 21, en bas de la page.",[45,745,790,1115],
+ [('date','La date',"mil huit cent six, le dix neuvième jour du mois de mars","",[[215,765,740,765,14],[215,797,460,797,14]]),
+  ('temoin','Les déclarants',"[…] propriétaires au lieu de la Léchère","Des voisins.",[[215,877,760,877,14],[215,905,600,905,14]]),
+  ('epoux','Le défunt',"Jean Desbordes, cultivateur, demeurant à la Léchère, âgé de quarante trois ans","Il est mort le 17 mars à une heure du matin.",[[215,966,760,962,14],[215,1000,760,998,14],[215,1032,470,1032,14]]),
+  ('parent','Sa dernière femme',"époux en dernières noces de Gabrielle Mayet","Il avait été marié à Marie Desmoulins.",[[470,1032,760,1030,14],[215,1065,560,1065,14]])],
+ apports=[['Lu',"La date, l’âge et la dernière épouse."],['Recoupé',"Marie Desmoulins est morte en 1803."]])
+
+A('deces-marie-desmoulins-saint-sauvier-1803-04-07',"La mort de Marie Desmoulins",
+ "Marie meurt au Chezeau, à Saint-Sauvier, en avril 1803. Son acte est le troisième de la page.",[125,995,985,1260],
+ [('date','La date',"aujourd’hui dix huitième jour du mois de germinal an onze","C’est le 8 avril 1803.",[[140,1014,975,1004,13]]),
+  ('epoux','La défunte',"Marie Demoulin, décédée d’hier à six heures du soir, âgée de quarante ans","",[[200,1045,960,1036,13],[140,1075,600,1070,13]]),
+  ('parent','Son mari',"épouse de Jean Desborde, laboureur au Chezeau de cette commune, native de Saint-Palais","",[[600,1070,960,1064,13],[140,1106,560,1100,13]]),
+  ('temoin','Les voisins',"Antoine Jessé, trente deux ans, laboureur au Chezeau, et Joseph […] trente huit ans, à Doujat","",[[140,1140,960,1128,13],[140,1170,960,1158,13],[140,1200,900,1190,13]])],
+ apports=[['Lu',"La date, l’âge, le mari et le lieu de naissance."]],
+ mots=[['Germinal',"Mois du calendrier républicain, de mars à avril."]])
+
+A('deces-pierre-rapinat-1790',"La mort de Pierre Rapinat",
+ "Pierre, manœuvre, est enterré le 19 avril 1790 à Saint-Dizier. Son acte est sur la page de droite.",[775,262,1330,470],
+ [('date','La date',"le dix neuf avril mil sept cent quatre vingt dix","C’est la date de l’enterrement.",[[895,283,1320,283,9]]),
+  ('epoux','Le défunt',"Pierre Rapinat, manœuvre, veuf en secondes noces de défunte Marie […]","Il s’est marié deux fois.",[[895,322,1320,324,9],[895,340,1320,342,9],[895,360,1120,362,9]]),
+  ('lieu','La Coste',"au village de la Coste en cette même paroisse, âgé d’environ soixante et dix huit ans","",[[895,378,1320,380,9],[895,398,1320,400,9]]),
+  ('temoin','Ses enfants',"ont assisté à son convoi Nicolas, Léonard et Jean Rapinat ses enfants, Jean Martin son gendre","Trois fils et un gendre.",[[895,416,1320,420,9],[895,436,1320,440,9],[895,454,1320,458,9]])],
+ apports=[['Lu',"La date, l’âge, le hameau et les enfants."]],
+ mots=[['Manœuvre',"Ouvrier qui travaille de ses mains, payé à la journée."]])
+
+A('mariage-antoine-desbordes-x-louise-laurent-saint-sauvier-1776-02-19',"Le mariage d’Antoine Desbordes et Louise Laurent",
+ "Ils se marient à Saint-Sauvier le 19 février 1776. Leur acte est le deuxième de la page.",[60,705,1090,1190],
+ [('date','La date',"L’an mil sept cent soixante et seize le dix neuf février","",[[190,730,760,722,13]]),
+  ('epoux','Le marié',"Antoine Desbordes, fils d’Annet Desbordes, laboureur, et d’Anne Pinon sa femme","",[[150,757,1040,745,13],[150,786,600,780,13]]),
+  ('epoux','La mariée',"Louise Laurent, fille mineure de défunt Claude Laurent, tisserand, et de défunte Marguerite […]","Elle est orpheline.",[[600,780,1040,772,13],[150,815,1040,802,13],[150,843,300,841,13]]),
+  ('temoin','Son curateur',"procédant sous l’autorité de Jean Pinon, laboureur, son curateur","Un Pinon, comme la mère du marié.",[[300,841,1040,830,13],[150,872,640,865,13]]),
+  ('temoin','Les proches',"Antoine Desbordes, journalier, oncle de l’époux, et Pierre Laurent, frère de l’épouse","Personne ne sait signer.",[[150,1062,1040,1050,13],[150,1090,1040,1078,13]])],
+ apports=[['Lu',"La date, les parents et les proches."]],
+ mots=[['Curateur',"Adulte chargé de veiller sur un mineur orphelin."]])
