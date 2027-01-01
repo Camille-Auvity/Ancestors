@@ -458,7 +458,13 @@ def pieces(src,SL,refaire=False):
     for a in D:
         W,H=Image.open(a['fichier']).size;r=min(1,2200/W);w,h=round(W*r),round(H*r);k=a['k']*r
         n=noms.setdefault(a['fichier'],a['id']);img=f'documents/{n}.jpg'
-        if refaire or not os.path.exists(src+img):
+        page_publiee=os.path.relpath(os.path.realpath(a['fichier']),os.path.realpath(src)).replace(os.sep,'/')
+        if r==1 and page_publiee.startswith('images/feuilles/'):
+            # La page est déjà sur le site : pas de seconde copie (poids, limite GitHub Pages de 1 Go)
+            if os.path.exists(src+img):
+                os.makedirs(src+'../originaux/documents-doublons',exist_ok=True);os.replace(src+img,src+f'../originaux/documents-doublons/{n}.jpg')
+            img=page_publiee
+        elif refaire or not os.path.exists(src+img):
             im=Image.open(a['fichier']).convert('RGB');(im if r==1 else im.resize((w,h),Image.LANCZOS)).save(src+img,quality=80,progressive=True)
         v=src+f"documents/{a['id']}-v.jpg"
         if refaire or not os.path.exists(v):
