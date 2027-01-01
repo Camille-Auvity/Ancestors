@@ -1384,3 +1384,235 @@ A('journal-248e-ri-1917-10-29',"Le jour de sa capture, dans le journal du régim
   ('lieu','La contre-attaque',"la contre-attaque est fixée à 20 h 30","",[[232,340,700,460]]),
   ('date','La nuit',"Ce n’est qu’à 22 h 30 que le signal de la contre-attaque est donné […] les feux des mitrailleuses ennemies empêchent toute progression à droite","",[[232,605,702,760]])],
  apports=[['Lu',"Le déroulement du jour de sa disparition."],['Déduit',"Le journal ne nomme pas Henri ; le lien vient de la date et du lieu de sa fiche."]])
+
+A('mariage-hardy-mangon-1745-01-12-pavant',"Le mariage de Pierre Antoine Hardy et Marie Françoise Mangon",
+ "Leur acte de mariage commence tout en bas de la page de droite, le 12 janvier 1745, et continue à la page suivante.",[690,640,1190,880],
+ [('date','La date',"Ce jourd’hui douze janvier mil sept cent quarante cinq, après les fiançailles…","Le curé de Pavant commence l’acte ici.",S(765,1120,[(820,828),(840,848)],11))],
+ apports=[['Lu',"La date du mariage."],['À savoir',"Les noms des mariés et des témoins sont à la page suivante."]])
+
+A('sepulture-antoine-jacques-hardy-1746-10-01-pavant',"La mort d’Antoine Jacques Hardy, sept mois",
+ "Antoine Jacques meurt à sept mois, à Pavant. Son enterrement ouvre la page de droite, le 1er octobre 1746.",[760,75,1190,260],
+ [('epoux','L’enfant',"Antoine Jacques […] âgé d’environ sept mois","",S(768,1165,[(94,124)],10)),
+  ('parent','Les parents',"fils de Pierre Antoine Hardy, pasteur du troupeau […] de cette paroisse, et de Marie Françoise Mangon","Le père est berger.",S(768,1165,[(120,148),(143,170)],10)),
+  ('date','L’enterrement',"mort d’hier et enterré le premier octobre","",S(768,1165,[(164,188)],10))],
+ apports=[['Lu',"L’âge, les parents et la date."]])
+
+A('table-decenale-mariage-hardy-bourniche',"Le mariage d’Émile et Marie Zélia dans la table",
+ "La table classe les mariages de la commune sur dix ans. Leur ligne est en bas de la page de gauche.",[150,770,695,860],
+ [('epoux','Les mariés',"Hardi Émile Ernest, Bourniche Marie Zélia, 27 décembre 1890","",[[155,792,690,852]])],
+ apports=[['Lu',"La date du mariage."]],
+ mots=[['Xbre',"Décembre : le dixième mois de l’ancien calendrier romain."]])
+
+A('table-decenale-naissance-esnest-hardy',"La naissance d’Émile dans la table",
+ "La table classe les naissances de la commune sur dix ans. Sa ligne est sur la page de droite.",[715,420,1265,520],
+ [('epoux','Émile Ernest',"Hardy Ernest Émile, 14 avril 1864","La table inverse ses deux prénoms.",[[720,452,1262,488]])],
+ apports=[['Lu',"La date de naissance."]])
+
+A('table-decenale-mariage-henri-hardy',"Le mariage d’Henri Louis et Ernestine dans la table",
+ "La table classe les mariages de la commune sur dix ans. Leur ligne est sur la page de gauche.",[60,450,690,550],
+ [('epoux','Les mariés',"Hardy Henri Louis, Michiel Ernestine Julia, 14 mars 1917","Il est alors sergent au front ; sept mois plus tard il est prisonnier.",[[65,460,680,522]])],
+ apports=[['Lu',"La date du mariage."]])
+
+A('table-decenale-naissance-henri-louis-hardy-hardi',"Les trois enfants Hardi dans la table",
+ "La table classe les naissances de la commune sur dix ans. Alice, Henri Louis et Rosa se suivent sur la page de gauche.",[145,355,700,450],
+ [('epoux','Henri Louis',"Hardi Henri Louis, 9 juillet 1893","",[[148,397,695,428]]),
+  ('parent','Ses sœurs',"Hardi Alice Yvonne, 2 décembre 1896 ; Hardi Rosa Henriette, 6 mars 1899","",[[148,366,695,397],[148,428,695,459]])],
+ apports=[['Lu',"Les trois dates de naissance."]])
+
+A('naissance-marie-hardy-1851',"La naissance de Marie Hardy : le début de l’acte",
+ "L’acte de Marie commence en bas de la page de droite, à la mairie de Château-Thierry, le 11 août 1851.",[720,610,1255,800],
+ [('date','La date',"L’an mil huit cent cinquante et un, le onzième jour du mois d’août à onze heures du matin","",S(826,1248,[(622,625),(648,650)],11)),
+  ('lieu','La mairie',"de la ville de Château-Thierry […] est comparue madame Augustine Julienne","La suite, à la page suivante, donne les parents.",S(826,1248,[(722,722),(746,746),(772,772)],11))],
+ apports=[['Lu',"La date et le lieu."]])
+
+A('recensement-saint-cyr-1891',"Les Michiel à Saint-Cyr en 1891",
+ "Le recensement liste les habitants maison par maison. Le foyer de Pierre Michiel est vers le bas de la page de gauche.",[60,150,660,850],
+ [('parent','Le père',"Michiel Pierre, […] ans, né en Italie, chef","",[[195,688,645,718]]),
+  ('parent','Sa femme',"Crapart Blanche, femme","",[[195,718,645,746]]),
+  ('epoux','Leur fille',"Michiel Ernestine, enfant","La future femme d’Henri Louis Hardy.",[[195,744,645,772]]),
+  ('temoin','Un nourrisson',"Bocquin Charlotte, quelques mois, nourrisson","La famille élève un bébé en nourrice.",[[195,772,645,800]])],
+ apports=[['Lu',"La composition du foyer."],['Lecture incertaine',"La page est très pâle : les âges et le métier se lisent mal."]])
+
+A('recensement-saint-cyr-1896',"Les Michiel à Saint-Cyr en 1896",
+ "Cinq ans plus tard, la famille compte deux enfants. Elle est sur la page de droite.",[730,100,1330,1000],
+ [('parent','Les parents',"Michiel Pierre, chef ; Crapart Blanche, femme","",[[862,628,1250,652],[862,652,1250,680]]),
+  ('epoux','Les enfants',"Michiel Ernestine, enfant ; Michiel Ernest, 4 ans","",[[862,680,1250,705],[862,705,1250,732]])],
+ apports=[['Lu',"La composition du foyer."]])
+
+A('recensement-saint-cyr-1901-michiel',"Les Michiel à Saint-Cyr en 1901",
+ "Le père est chauffeur, trois enfants sont là, et la famille garde encore un nourrisson.",[820,150,1330,900],
+ [('parent','Les parents',"Michiel Pierre, 37 ans, chef, chauffeur ; Crapart Blanche, femme","Le chauffeur entretient le feu des chaudières à la papeterie.",[[866,706,1310,736],[866,736,1310,764]]),
+  ('epoux','Les enfants',"Michiel Ernestine ; Michiel Ernest ; Michiel Pauline, 9 mois","",[[866,764,1310,792],[866,792,1310,818],[866,818,1310,846]]),
+  ('temoin','Le nourrisson',"un enfant en nourrice","",[[866,846,1310,874]])],
+ apports=[['Lu',"Les parents, les trois enfants et le nourrisson."]])
+
+A('recensement-saint-cyr-1901-crapart',"Émile Crapart en 1901",
+ "Le frère de Blanche vend du vin à Saint-Cyr, et Augustine Riverain, notée comme sa femme, tient l’épicerie.",[820,150,1340,740],
+ [('parent','Le chef de famille',"Crapart Émile, chef, marchand de vin, patron","",[[866,572,1330,600]]),
+  ('parent','La femme',"Riverain Augustine, femme, épicière","",[[866,604,1330,632]]),
+  ('epoux','La maison',"Crapart René, fils ; Riverain Nathalie, belle-sœur","",[[866,634,1330,662],[866,662,1330,690]])],
+ apports=[['Lu',"Le métier et la composition du foyer."],['Lecture incertaine',"Les âges se lisent mal."]])
+
+A('recensement-saint-cyr-1911-crapart',"Émile Crapart, hôtelier en 1911",
+ "Dix ans plus tard, Émile est devenu hôtelier.",[780,130,1340,760],
+ [('parent','Le chef de famille',"Crapart Émile, chef, hôtelier, patron","",[[866,640,1300,672]]),
+  ('parent','Sa femme',"Riverain Augustine, femme","",[[866,672,1300,700]]),
+  ('epoux','Leur fils',"Crapart René, fils","",[[866,700,1300,728]])],
+ apports=[['Lu',"Le métier et la composition du foyer."]])
+
+A('deces-blanche-crapart-1911',"La mort de Blanche Crapart",
+ "La mère d’Ernestine meurt à Saint-Cyr-sur-Morin en octobre 1911, à quarante-cinq ans. Son acte commence en bas de la page de droite.",[710,600,1345,920],
+ [('date','La date',"L’an mil neuf cent onze, le vendredi vingt octobre","",S(885,1330,[(630,630),(654,654)],12)),
+  ('temoin','Les déclarants',"Crapart Émile Augustin, âgé de quarante-deux ans, hôtelier, frère de la défunte, et un voisin papetier","",S(885,1330,[(724,724),(748,748),(772,772),(796,796),(820,820)],12)),
+  ('epoux','La défunte',"Crapart Blanche Désirée, âgée de quarante cinq ans","La suite de l’acte est à la page suivante.",S(885,1330,[(877,877)],13))],
+ apports=[['Lu',"La date, les déclarants et l’âge."]])
+
+A('naissance-pauline-michiel-1900',"La naissance de Pauline Michiel",
+ "La petite sœur d’Ernestine naît en septembre 1900. Son acte commence tout en bas de la page.",[700,770,1345,985],
+ [('epoux','L’enfant',"N° 39, naissance Michiel Pauline Adèle, 21 septembre","",[[712,788,845,918]]),
+  ('date','Le début de l’acte',"L’an mil neuf cent […] septembre, à huit heures du soir […] commune de Saint-Cyr-sur-Morin","Le reste est à la page suivante.",S(858,1330,[(803,803),(829,829),(856,856),(886,886)],13))],
+ apports=[['Lu',"Le nom, la date et le lieu."]])
+
+A('deces-adeline-crapart-1922',"La mort d’Adeline Crapart",
+ "La sœur de Blanche meurt à l’hospice de Rebais en novembre 1922. Son acte est recopié à Verdelot, en haut de la page de gauche.",[130,70,680,310],
+ [('date','La mort',"Le quatorze novembre mil neuf cent vingt deux […] est décédée à l’hospice de Rebais","",S(255,665,[(90,90),(118,118),(149,149)],14)),
+  ('epoux','La défunte',"Adeline Adèle Crapart, sans profession, née à Nogent-l’Artaud le vingt octobre 1860","",S(255,665,[(187,187),(222,222)],15)),
+  ('parent','Sa famille',"fille de Éloi François Crapart et de Marguerite Adeline Mareau […] veuve de Marie Félix Galbois","",S(255,665,[(254,254),(284,284),(314,314)],14))],
+ apports=[['Lu',"La date, la naissance, les parents et le mari."]])
+
+A('deces-jacques-crapart-1829',"La mort de Jacques Crapart",
+ "Jacques Antoine Eustache meurt à Choisy en janvier 1829. Son acte est le second de la page de droite.",[610,370,1070,700],
+ [('date','La date',"L’an mil huit cent vingt neuf, le samedi dix janvier","",S(688,1060,[(390,390),(410,410)],10)),
+  ('temoin','Les déclarants',"Jean Pierre Crapart, charron […]","Son fils, charron comme lui.",S(688,1060,[(430,430),(450,450)],10)),
+  ('epoux','Le défunt',"Jacques Antoine Eustache Crapart, charron […] né à […] mil sept cent cinquante huit, fils d’Antoine et de Louise Lemaire […] marié à Marie Jeanne Camus","",S(688,1060,[(515,515),(538,538),(560,560),(582,582),(604,604)],10))],
+ apports=[['Lu',"La date, les parents et la femme."],['Lecture incertaine',"La reproduction est très contrastée."]])
+
+A('naissance-francois-eloi-crapart-1830',"La naissance de François Éloi Crapart",
+ "Le grand-père de Blanche naît à Choisy le 29 octobre 1830. Son acte est le second de la page de gauche.",[130,300,610,690],
+ [('date','La date',"L’an mil huit cent trente, le vendredi vingt neuf octobre","",S(255,600,[(318,318),(345,345)],12)),
+  ('parent','Le père',"Jean Pierre Crapart, charron […] âgé de trente ans","",S(255,600,[(372,372),(398,398)],12)),
+  ('parent','La mère',"de son légitime mariage avec Denise Suzanne Camus, son épouse, âgée de vingt quatre ans","",S(255,600,[(450,450),(476,476)],12)),
+  ('epoux','L’enfant',"les prénoms de François Éloi","",S(255,600,[(502,502)],12))],
+ apports=[['Lu',"La date et les parents."]])
+
+A('bapteme-jacques-crapart-1758',"Le baptême de Jacques Crapart",
+ "Jacques Antoine Eustache naît et est baptisé le 20 septembre 1758. Son acte est sur la page de droite.",[710,250,1345,550],
+ [('date','La date',"L’an mil sept cent cinquante huit le vingt septembre Jacques Antoine Eustache, né d’aujourd’hui","",S(725,1335,[(275,260),(303,290)],13)),
+  ('parent','Les parents',"du légitime mariage d’Antoine Crapart le jeune, charron, et de Louise Le Maire","",S(725,1335,[(335,322),(365,352)],13)),
+  ('temoin','Le parrain et la marraine',"le parrain Jacques Antoine Crapart […] la marraine Marie Magdeleine Le Fèvre","",S(725,1335,[(425,412),(455,442)],13))],
+ apports=[['Lu',"La date, les parents et le métier du père."]],
+ mots=[['Charron',"L’artisan qui fabrique les roues et les charrettes."]])
+
+A('mariage-marot-lambert-1838',"Le remariage de Claude Ponce Marot",
+ "Veuf à cinquante-trois ans, Claude Ponce se remarie à Nogent-l’Artaud le 24 décembre 1838. L’acte commence sur la page de gauche.",[145,430,720,880],
+ [('date','La date',"L’an mil huit cent trente huit, le vingt quatrième jour du mois de décembre","",S(258,705,[(442,442),(466,466)],11)),
+  ('epoux','Le marié',"Claude Ponce Marot, âgé de cinquante trois ans […] né à Citry le trois octobre 1784","",S(258,705,[(566,566),(590,590)],11)),
+  ('parent','Sa première femme',"veuf en premières noces de défunte Marie Marguerite Robinet","",S(258,705,[(640,640),(665,665)],11)),
+  ('epoux','La mariée',"Et Marie Hélène Lambert, âgée de cinquante et un ans","",S(258,705,[(838,838)],11))],
+ apports=[['Lu',"La date, les mariés, leurs âges et le veuvage."]])
+
+A('deces-claude-ponce-marot-1861',"La mort de Claude Ponce Marot",
+ "Il meurt à Nogent-l’Artaud le 1er janvier 1861. C’est le premier acte de l’année, sous le titre du registre.",[690,375,1205,860],
+ [('date','La date',"L’an mil huit cent soixante et un, le premier jour du mois de janvier","",S(750,1195,[(388,388),(410,410)],11)),
+  ('temoin','Les déclarants',"[…] Delétain, cultivateur, et Éloi François Crapart, âgé de trente un ans, charron","Crapart est le mari de sa petite-fille.",S(750,1195,[(502,502),(524,524)],11)),
+  ('epoux','Le défunt',"Claude Ponce Marot, âgé de soixante seize ans, propriétaire […] né à Citry, le trois octobre 1784","",S(750,1195,[(567,567),(589,589),(611,611)],11)),
+  ('parent','Sa famille',"marié en secondes noces à Marie Hélène Lambert […] fils des défunts François Marot et Catherine Geneviève Mayeur","",S(750,1195,[(633,633),(656,656),(678,678)],11))],
+ apports=[['Lu',"La date, l’âge, la naissance, la femme et les parents."]])
+
+A('matricule-louis-jules-crapart',"La fiche militaire de Louis Jules Crapart",
+ "Le frère de Blanche a fait son service dans l’infanterie. La fiche donne ses parents et les communes où il a vécu.",[80,100,830,900],
+ [('epoux','L’état civil',"Crapart Louis Jules, né en octobre 1864 à Verdelot […] charretier, fils de Éloi et de Marie Marguerite […]","",[[86,188,560,360]]),
+  ('date','Le service',"au 131e régiment d’infanterie […] passé dans la réserve le 1er novembre 1889","",[[128,540,560,612],[128,768,508,800]]),
+  ('lieu','Ses domiciles',"Verdelot […] Jouarre […] Nogent-l’Artaud […] Lizy-sur-Ourcq","La liste suit ses déménagements.",[[560,818,822,905]])],
+ apports=[['Lu',"Les parents, le métier, le régiment et les communes."],['Lecture incertaine',"L’écriture est pâle sur la reproduction."]])
+
+A('naissance-marie-louise-bourgogne-1829',"La naissance de Marie Louise Bourgogne",
+ "Elle naît à Saint-Eugène en octobre 1829. Son acte commence en bas de la page de droite.",[700,780,1275,935],
+ [('epoux','L’enfant',"N° 7, naissance de Marie Louise Bourgogne, née le 23 octobre","",[[704,788,808,900]]),
+  ('date','La date',"L’an mil huit cent vingt neuf, le vingt troisième jour du mois d’octobre","",S(832,1265,[(806,800),(828,822)],11)),
+  ('parent','Le père',"A comparu François Rémy Bourgogne, âgé de vingt neuf ans, vigneron, demeurant à Saint-Eugène","La suite, avec la mère, est à la page suivante.",S(832,1265,[(896,890),(918,912)],11))],
+ apports=[['Lu',"La date, le lieu et le père."]])
+
+A('mariage-bourgogne-tillois-1834',"Le second mariage de François Rémy Bourgogne",
+ "Veuf, le vigneron se remarie à Saint-Eugène le 23 juillet 1834. L’acte commence sur la page de droite.",[710,585,1300,865],
+ [('date','La date',"L’an mil huit cent trente quatre, le vingt trois juillet, huit heures du soir","",S(828,1295,[(600,602),(622,624)],11)),
+  ('epoux','Le marié',"François Rémy Bourgogne, âgé de trente quatre ans, vigneron […] né en ladite commune le treize germinal an huit","",S(828,1295,[(702,704),(738,740),(759,761)],11)),
+  ('parent','Ses parents',"fils majeur de défunt Claude Bourgogne […] et de Marie Françoise Bourgogne","",S(828,1295,[(783,785),(806,808),(829,831)],11))],
+ apports=[['Lu',"La date, l’âge, la naissance et les parents du marié."],['À savoir',"La mariée, Marie Thérèse Tillois, est nommée dans la marge."]])
+
+A('matricule-louis-constant-bourniche',"La fiche militaire de Louis Constant Bourniche",
+ "Né en 1847, il est de la génération de la guerre de 1870. Sa fiche tient sur une ligne du registre, à gauche et à droite.",[40,390,1350,585],
+ [('epoux','L’état civil',"Bourniche Louis Constant, fils de Louis Prosper Constant et de Masson Marie Louise Joséphine […] né le 16 mars 1847 à La Chapelle-sur-Chézy","",[[155,390,560,482]]),
+  ('lieu','Son portrait',"Cultivateur à Essômes […] yeux gris, front haut, nez petit, visage ovale","",[[155,482,560,548]]),
+  ('date','La dispense',"Dispensé à titre de soutien de famille […] passé dans l’armée territoriale le 30 juin 1877","",[[940,415,1012,578],[1228,390,1345,550]])],
+ apports=[['Lu',"Les parents, la naissance, le métier et la dispense."]],
+ mots=[['Soutien de famille',"Celui dont le travail fait vivre les siens ; il est dispensé de tout ou partie du service."]])
+
+A('matricule-sosthene-hardy',"La fiche militaire de Sosthène Hardy",
+ "Berger comme son père, Sosthène est un fils de Jean-Baptiste Hardy et de Julie Bourgogne.",[150,645,700,815],
+ [('epoux','L’état civil',"Hardy Sosthène Baptiste, né à Saint-Eugène, fils de Jean Baptiste et de Bourgogne Julie","",[[182,645,520,745]]),
+  ('lieu','Son portrait',"Yeux gris bleu, nez long, visage ovale, marqué de rousseurs ; 1 mètre 64, berger","",[[182,748,640,808]]),
+  ('date','La décision',"Dispensé du service d’activité en temps de paix. Bon pour le service auxiliaire","",[[448,695,566,790]])],
+ apports=[['Lu',"Les parents, le métier, le portrait et la décision."]])
+
+A('bapteme-claude-ponce-marot-1784',"Le baptême de Claude Ponce Marot",
+ "Né le 3 octobre 1784, il est baptisé le lendemain. La suite de son acte ouvre la page de droite.",[715,25,1325,290],
+ [('epoux','L’enfant',"Claude Ponce, fils de légitime","",S(722,1310,[(88,50)],13)),
+  ('parent','Les parents',"mariage de François Marot, berger, et de Catherine Geneviève Mayeur, ses père et mère, de cette paroisse","",S(722,1310,[(118,80),(140,102),(165,128)],11)),
+  ('temoin','Le parrain et la marraine',"le parrain a été Claude […] Leroux […] la marraine Catherine Angélique Baudin","",S(722,1310,[(213,177),(237,201)],11))],
+ apports=[['Lu',"Les parents et le métier du père."]])
+
+A('bapteme-louis-francois-bourniche-1791',"Le baptême de Louis François Bourniche",
+ "Louis François est baptisé le 23 mai 1791, né de la veille. Son acte est le second de la page de droite.",[755,420,1215,620],
+ [('date','La date',"L’an mil sept cent quatre vingt onze, le lundi vingt trois du mois de mai","",S(768,1200,[(442,424),(464,446)],11)),
+  ('epoux','L’enfant',"Louis François, né de la veille","",S(768,1200,[(488,470)],11)),
+  ('parent','Les parents',"du légitime mariage de Louis François Bourniche et de Catherine Constance Hubier","",S(768,1200,[(510,492),(532,514)],11)),
+  ('temoin','Le parrain et la marraine',"le parrain a été Étienne Vignon […] la marraine Geneviève Bourniche","",S(768,1200,[(554,536),(576,558)],11))],
+ apports=[['Lu',"La date, les parents, le parrain et la marraine."]])
+
+A('mariage-bourgogne-petit-1824',"Le mariage de François Rémy Bourgogne et Marie Louise Petit",
+ "Le vigneron de Saint-Eugène épouse Marie Louise, couturière, en février 1824. Ce sont les parents de Marie Julie.",[250,500,1280,880],
+ [('date','La date',"L’an mil huit cent vingt quatre, le onzième jour du mois de février","",S(262,705,[(522,522),(545,545)],12)),
+  ('epoux','Le marié',"Bourgogne François Rémi, vigneron […] fils de défunt Claude Bourgogne, décédé en février 1806, et de Marie Françoise Bourgogne","",S(262,705,[(638,640),(660,662),(683,685),(706,708)],11)),
+  ('epoux','La mariée',"demoiselle Marie Louise Petit, âgée de vingt sept ans, couturière, fille d’Étienne Petit, vigneron, et de Marie Louise Titon","",S(262,705,[(768,768),(792,792),(815,815),(838,838)],11))],
+ apports=[['Lu',"La date, les mariés, leurs métiers et leurs parents."],['À savoir',"La page de droite porte la déclaration du mariage et les signatures."]])
+
+A('deces-marie-francoise-bourgogne-1842',"La mort de Marie Françoise Bourgogne",
+ "La mère de François Rémy meurt à Saint-Eugène le 10 janvier 1842, à soixante-treize ans. Son acte est en bas de la page de droite.",[710,775,1290,905],
+ [('epoux','La défunte',"N° 2, décès de Marie Françoise Bourgogne, du 10 janvier 1842, âgée de 73 ans","",[[716,778,842,892]]),
+  ('date','La date',"L’an mil huit cent quarante deux, le dixième jour du mois de janvier, à neuf heures du matin","",S(850,1282,[(800,802),(822,824)],11)),
+  ('temoin','Les déclarants',"ont comparu Joseph Lefevre, âgé de soixante sept ans, vigneron, et Georges Doulet […]","La suite de l’acte est à la page suivante.",S(850,1282,[(878,880),(895,897)],9))],
+ apports=[['Lu',"La date, l’âge et les déclarants."]])
+
+A('mariage-de-charles-francois-leblanc-et-lucie-carlier-1819',"La fin du mariage Leblanc et Carlier",
+ "Cette page ne porte que la fin de l’acte de Charles François Leblanc et Lucie Carlier. Le reste de la page est un autre mariage.",[255,90,915,305],
+ [('temoin','Les témoins',"journalier, tous quatre domiciliés à Hordain","",S(265,905,[(122,122)],13)),
+  ('epoux','Les mariés',"les deux premiers témoins l’ont signé avec nous, les deux derniers et les parties contractantes ont déclaré ne savoir signer","Les mariés ne savent pas signer.",S(265,905,[(148,148),(174,174),(205,205)],13)),
+  ('temoin','Le maire',"Sardel, maire","",S(262,860,[(272,272)],30))],
+ apports=[['Lu',"Les mariés ne signent pas."],['Piste',"Le début de l’acte est à la page précédente du registre."]])
+
+A('plan-dalignement-de-la-rue-du-pont-1905',"La rue du Pont en 1905",
+ "Le plan dessine chaque maison de la rue où vivent les Hardy, à Saulchery, jusqu’à la Marne.",[0,0,1400,302],
+ [('lieu','Le titre',"Voirie urbaine, commune de Saulchery, plan d’alignement de la rue du Pont","",[[35,25,195,150]]),
+  ('lieu','Les maisons',"Les bâtiments sont en gris, avec le nom des propriétaires.","En rouge, la limite prévue pour la rue.",[[205,40,600,270]]),
+  ('lieu','La Marne',"Au bout de la rue, la rivière.","",[[1230,20,1390,210]])],
+ apports=[['Vu',"La forme de la rue et des maisons."],['Lecture incertaine',"Les noms sont trop petits sur cette reproduction."]])
+
+A('plan-dalignement-de-la-grande-rue-du-pont-1897',"La grande rue du Pont en 1897",
+ "Huit ans avant le plan de 1905, la même commune fait lever la grande rue du Pont, maison par maison.",[0,0,1400,168],
+ [('lieu','La rue',"Les maisons en gris bordent la rue des deux côtés.","",[[0,30,700,140]]),
+  ('lieu','La suite',"La rue continue vers la droite, avec ses carrefours.","En rouge, les notes sur l’alignement.",[[700,30,1390,150]])],
+ apports=[['Vu',"Le tracé de la rue et des maisons."],['Lecture incertaine',"Les noms sont illisibles sur cette reproduction."]])
+
+A('plan-dalignement-de-la-grande-rue-1887',"La Grande Rue de Saulchery en 1887",
+ "Le plan montre la rue principale du village, avec chaque maison et, au-dessus, le nom du propriétaire.",[0,0,1400,249],
+ [('lieu','La rue',"Les maisons en gris, de part et d’autre de la Grande Rue.","",[[20,40,790,200]]),
+  ('lieu','Vers Charly',"Au bout du plan, la route continue vers Charly.","",[[1250,40,1390,215]])],
+ apports=[['Vu',"Le tracé de la rue et des maisons."],['Lecture incertaine',"Les noms sont illisibles sur cette reproduction."]])
+
+A('plan-du-hameau-du-tour-1809',"Le hameau du Tour en 1809",
+ "Le cadastre de Saint-Laurent-d’Olt dessine chaque village sur une même feuille. Le Tour, où vit Jean Aldebert, y figure deux fois : le haut et le bas.",[0,0,1400,972],
+ [('lieu','La feuille',"Commune de Saint-Laurent, feuille des villages","",[[685,60,870,205]]),
+  ('lieu','Tour-bas',"Tour-bas","",[[322,540,485,628]]),
+  ('lieu','Tour-haut',"Tour-haut","",[[540,645,712,885]])],
+ apports=[['Vu',"La place et les maisons du hameau en 1809."],['À savoir',"Le plan ne dit pas quelle maison était la sienne."]])
