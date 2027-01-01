@@ -106,3 +106,168 @@ A('moussart-mariage-1728-saint-gengoulph',"Le mariage de Nicolas Moussart et Ant
   ('parent','Les témoins',"en présence de Martin et Jacques Campiaux, oncles maternels de la mariée","Les frères de sa mère.",[[860, 395, 1302, 424, 11], [761, 411, 993, 425, 11]])],
  apports=[['Lu',"La date, les parents des deux mariés et les oncles présents."]],
  mots=[['Bans',"L’annonce du mariage, lue à la messe trois dimanches de suite."]])
+
+A('mariage-beydon-faure-1790',"Le mariage d’Antoine Beydon et Jeanne Marie Faure",
+ "Ils se marient à Mézilhac le 10 juin 1790. Il a fallu une dispense, car ils étaient parents. L’acte est en haut de la page.",[78,155,885,690],
+ [('date','La date',"L’an mil sept cent quatre vingt dix et le dixième jour du mois de juin","",[[128,212,828,168,13]]),
+  ('temoin','La dispense',"la dispense […] obtenue, avec celle d’un empêchement de parenté","Les deux mariés sont cousins.",[[116,262,850,218,13],[116,296,850,246,13]]),
+  ('epoux','Le marié',"entre Antoine Beydon, fils légitime de Jean Antoine et de Marie Bourret","",[[400,282,850,248,12],[114,340,852,278,13]]),
+  ('epoux','La mariée',"et Jeanne Marie Faure, fille aussi légitime de Jean et de Marie Vernet","",[[560,346,852,318,12],[114,402,852,338,13]]),
+  ('temoin','Les témoins',"en présence de Claude Chassoux, François Michel, Jean Faure et Claude Michel","Tous disent ne pas savoir signer, les mariés aussi.",[[200,603,870,535,13],[118,640,850,572,13],[118,668,420,645,13]])],
+ apports=[['Lu',"La date, la dispense et les parents des deux mariés."]],
+ mots=[['Dispense',"La permission de l’Église pour se marier entre parents."]])
+
+A('deces-antoine-martinat-1783',"L’enterrement d’Antoine Martinat",
+ "Antoine Martinat est enterré à Mesples le 28 septembre 1783. Son acte est en bas de la page de gauche.",[140,662,705,852],
+ [('date','La date',"L’an mil sept cent quatre vingt trois, le vingt huit de septembre","",[[165,670,668,686,10],[150,688,668,704,10]]),
+  ('epoux','Le défunt',"a été inhumé […] le corps d’Antoine Martinat, de cette paroisse","",[[150,708,660,724,10]]),
+  ('date','Son âge',"âgé d’environ quarante cinq ans, veuf d’Anne Dupré","Sa femme s’appelait Anne Leprat à leur mariage. Le curé écrit ici « Dupré ».",[[170,736,672,748,10]]),
+  ('temoin','Son frère',"en présence d’Antoine Martinat frère","Le frère porte le même prénom.",[[170,756,655,768,10]]),
+  ('temoin','Les autres',"qui ont déclaré ne savoir signer","Le curé Chaumeton signe seul.",[[170,790,640,806,10],[170,810,560,826,11]])],
+ apports=[['Lu',"La date, l’âge approximatif et le nom de sa femme."]])
+
+A('deces-marie-martinat-1808',"La mort de Marie Martinat",
+ "Marie Martinat meurt à Domière en mars 1808. C’est le premier acte de l’année, sur la page de droite.",[722,325,1365,680],
+ [('date','La date',"Du vingt trois mars mil huit cent huit","Elle est morte la veille, à deux heures.",[[880,350,1300,332,12]]),
+  ('epoux','La défunte',"acte de décès de Marie Martinat, décédée d’hier […] au village de Domière","",[[870,378,1362,354,12],[870,402,1200,388,12]]),
+  ('parent','Ses parents',"fille de défunt Antoine et de défunte Anne Leprat","",[[870,428,1362,406,12]]),
+  ('epoux','Son mari',"femme à Gilbert Auvity, demeurant audit lieu","",[[870,456,1230,440,12]]),
+  ('temoin','Les déclarants',"Maurice Martinat, âgé de quarante cinq ans, et Pierre Boutan, trente six ans","Deux voisins. Maurice porte son nom de jeune fille.",[[870,482,1330,462,12],[870,510,1345,482,12],[870,535,1355,510,12]])],
+ apports=[['Lu',"La date, le lieu, les parents et le mari."]])
+
+A('deces-martine-martinat-1732',"L’enterrement de Martine, femme de Maurice Martinat",
+ "Martine meurt à environ seize ans, en février 1732. Son acte est au milieu de la page, sous une tache ronde.",[155,470,760,590],
+ [('epoux','La défunte',"Martine, vivante femme de Maurice Martinat","",[[175,500,520,486,11]]),
+  ('date','Son âge',"âgée d’environ seize ans, est décédée","",[[520,486,755,477,11]]),
+  ('date','Les dates',"le neuf et a été inhumée le dix février mil sept cent trente deux","Morte le 9, enterrée le 10.",[[175,522,755,499,11]]),
+  ('lieu','Le cimetière',"dans le cimetière de cette paroisse","",[[175,541,480,531,11]])],
+ apports=[['Lu',"La date, l’âge et le nom du mari."],['Lecture difficile',"La page est pâle et tachée."]])
+
+A('mariage-auvity-martinat-1785',"Le mariage de Gilbert Auvity et Marie Martinat",
+ "Gilbert et Marie se marient à Mesples le 18 janvier 1785. Ils sont tous les deux mineurs et orphelins. L’acte commence sur la page de gauche.",[150,115,690,505],
+ [('date','La date',"L’an mil sept cent quatre vingt cinq, le dix huit janvier","",[[175,146,672,140,11],[175,173,640,168,11]]),
+  ('epoux','Le marié',"Gilbert Auvity, laboureur à Domière, fils mineur de défunt Pierre et de défunte Jeanne Perrot","Ses deux parents sont morts.",[[175,204,672,196,11],[175,232,672,224,11],[175,260,672,252,11]]),
+  ('parent','Son frère',"sous l’autorité de François Auvity son frère, en la paroisse de Préveranges","Son frère aîné donne son accord.",[[175,288,672,280,11],[175,318,672,310,11]]),
+  ('epoux','La mariée',"Marie Martinat, fille mineure de défunt Antoine, vivant propriétaire, et de défunte Anne Dupras","Sa mère est écrite « Dupras », ailleurs « Leprat ».",[[175,346,672,338,11],[175,376,672,368,11],[175,405,672,398,11]]),
+  ('parent','Son oncle',"d’Antoine Martinat son oncle et tuteur nommé en justice","C’est lui qui s’occupe de l’orpheline.",[[175,434,672,426,11],[175,462,672,454,11]])],
+ apports=[['Lu',"La date, les parents morts, le frère du marié et l’oncle de la mariée."]],
+ mots=[['Tuteur',"La personne chargée d’un orphelin mineur."]])
+
+A('naissance-antoine-martinat-1737',"Le baptême d’Antoine Martinat",
+ "Antoine naît au village de Lavaud, à Saint-Pierre-le-Bost, le 20 février 1737. Son acte est en haut de la page de droite.",[785,75,1290,265],
+ [('date','La date',"Le vingtième février mil sept cent trente sept est né","",[[797, 90, 1250, 119, 10]]),
+  ('epoux','L’enfant',"et a été baptisé avant midi Antoine Martinat, fils de Maurice","",[[797, 110, 1266, 140, 10]]),
+  ('parent','Les parents',"Martinat, laboureur, habitant du village de Lavaud […] et de Magdelaine Chapuzet","Laboureur : il cultive avec son propre attelage.",[[797, 129, 1270, 162, 10], [797, 148, 1273, 182, 10]]),
+  ('temoin','Le parrain',"son parrain, Antoine Chapuzet, son aïeul","C’est son grand-père.",[[797, 167, 1277, 200, 10]]),
+  ('temoin','La marraine',"et sa marraine Gilberte, qui a déclaré ne savoir signer","Son nom de famille reste incertain.",[[797, 188, 1239, 220, 10]])],
+ apports=[['Lu',"La date, le village, les parents et le parrain."]])
+
+A('naissance-jean-baptiste-auvity-1785',"Marie Martinat marraine",
+ "Le 6 août 1785, à Mesples, Marie Martinat est marraine d’un enfant Auvity. L’acte est en bas de la page de gauche.",[150,708,690,870],
+ [('date','La date',"L’an mil sept cent quatre vingt cinq, le six d’août","",[[187, 725, 644, 747, 10]]),
+  ('epoux','L’enfant',"a été baptisé […] Jean Baptiste, né de ce matin","",[[204, 747, 648, 769, 10]]),
+  ('parent','Ses parents',"du légitime mariage de Jacques Auvity, laboureur à Domière, et de Marguerite Simon","",[[204, 766, 669, 788, 10], [204, 787, 677, 807, 10]]),
+  ('temoin','La marraine',"la marraine Marie Martinat, femme de Gilbert Auvity","Mariée depuis sept mois avec Gilbert.",[[204, 826, 660, 840, 10]])],
+ apports=[['Lu',"La date, les parents de l’enfant et la marraine."]])
+
+A('naissance-marie-martinat-1766',"Le baptême de Marie Martinat",
+ "Marie naît vers minuit et elle est baptisée à Mesples le 2 novembre 1766. Son acte est sur la page de gauche.",[120,430,660,580],
+ [('date','La date',"L’an mil sept cent soixante six et le second du mois de novembre","",[[132, 449, 655, 474, 10]]),
+  ('epoux','L’enfant',"a été baptisée […] Marie, née vers la minuit","",[[132, 469, 643, 494, 10]]),
+  ('parent','Ses parents',"du légitime mariage d’Antoine Martinat, laboureur de Domière, et d’Anne Dupra","Anne est ailleurs écrite « Leprat ».",[[132, 488, 635, 513, 10], [132, 511, 410, 523, 10]]),
+  ('temoin','Le parrain',"a été parrain Antoine Martinat, oncle et commun","Commun : il vit avec la famille.",[[286, 522, 647, 536, 10], [132, 532, 265, 539, 10]]),
+  ('temoin','La marraine',"marraine Marie Martinat, tante et commune","Elle donne son prénom à l’enfant.",[[265, 539, 655, 561, 10]])],
+ apports=[['Lu',"La date, les parents, le parrain et la marraine."]],
+ mots=[['Commun',"Membre d’une communauté : plusieurs foyers d’une famille qui exploitent ensemble."]])
+
+A('naissance-pierre-auvity-1717',"Le baptême de Pierre Auvity",
+ "Pierre est baptisé à Culan en août 1717. Son acte est en haut de la page de droite.",[705,30,1300,215],
+ [('epoux','L’enfant',"a été baptisé par moi soussigné Pierre, fils légitime","",[[732, 53, 1268, 35, 11]]),
+  ('parent','Les parents',"de Gilbert Auvity, laboureur, et d’Anne Meardon sa femme","Le curé écrit « Auviry ».",[[723, 87, 1282, 70, 11]]),
+  ('date','La date',"né le même jour et an que dessus","La date est dans l’acte qui précède : août 1717.",[[723, 117, 1263, 98, 11]]),
+  ('temoin','Le parrain',"son parrain a été Pierre Guerinet","",[[723, 150, 1025, 140, 11], [1025, 140, 1277, 128, 11]]),
+  ('temoin','La marraine',"et sa marraine Marguerite Auvity, qui a déclaré ne savoir signer","Une parente.",[[723, 179, 1254, 151, 11], [723, 206, 916, 198, 11]]),
+  ('temoin','Qui signe',"le parrain a signé avec nous","La signature de Guerinet est en dessous.",[[916, 198, 1208, 183, 11], [934, 234, 1099, 222, 11]])],
+ apports=[['Lu',"Les parents, le parrain et la marraine."]])
+
+A('sepulture-anne-meardon-1727',"L’inhumation d’Anne Meardon",
+ "Anne Meardon est enterrée en janvier 1727. Son acte est en haut de la page de gauche.",[150,132,668,330],
+ [('date','La date',"L’an mil sept cent vingt sept, le vingt un du mois de janvier","",[[222, 154, 666, 165, 11], [222, 188, 374, 185, 11]]),
+  ('lieu','Le cimetière',"a été inhumée par moi […] dans le cimetière de Saint-Ursin","",[[374, 185, 666, 180, 11], [222, 218, 666, 207, 11]]),
+  ('epoux','La défunte',"Anne Meardon, vivante épouse de Gilbert Auvity, laboureur","",[[390, 243, 666, 233, 11], [222, 282, 502, 268, 11]]),
+  ('date','Son âge',"décédée du jour d’hier, étant âgée d’environ quarante cinq ans","Son âge est approximatif.",[[502, 268, 666, 262, 11], [222, 314, 666, 294, 11]])],
+ apports=[['Lu',"La date, le cimetière, le mari et l’âge."]])
+
+A('mariage-martinat-leprat-1759',"Le mariage d’Antoine Martinat et d’Anne Leprat",
+ "Ils se marient à Viplaix en février 1759. Ils ont tous les deux vingt deux ans. L’acte commence en bas de la page de droite.",[845,415,1340,600],
+ [('date','La date',"L’an mil sept cent cinquante neuf, le treize février","",[[860, 427, 1321, 417, 9], [860, 449, 936, 445, 9]]),
+  ('epoux','Le marié',"entre Antoine Martinat, âgé de vingt deux ans","",[[860, 466, 1313, 451, 9]]),
+  ('parent','Ses parents',"fils de Maurice Martinat, laboureur […] et de Magdelaine Chapuzet","",[[860, 485, 1302, 472, 9], [860, 538, 1302, 527, 9]]),
+  ('epoux','La mariée',"et Anne Leprat, âgée de vingt deux ans","",[[860, 555, 1313, 543, 9]]),
+  ('parent','Ses parents',"fille de feu Annet Leprat, vivant marchand, et de feue Marie Desfougères","Ses deux parents sont morts. Son père était marchand.",[[860, 571, 1313, 564, 9], [860, 590, 1302, 583, 9]])],
+ apports=[['Lu',"La date, les âges et les parents des deux mariés."]])
+
+A('naissance-jean-auvity-1707',"Le baptême de Jean Auvity",
+ "Jean naît à Culan en mars 1707, fils de Gilbert et d’Anne Meardon. Son acte est en bas de la page de droite.",[720,645,1310,840],
+ [('date','La date',"L’an mil sept cent sept, le neuf du mois de mars","",[[975,636,1290,640,10],[760,652,1250,668,10]]),
+  ('epoux','Les parents',"Jean, fils légitime de Gilbert Auvity et d’Anne Meardon","Le curé écrit « Auvity ».",[[761, 681, 1296, 698, 11]]),
+  ('date','La naissance',"sa femme, né de la nuit précédente","",[[761, 713, 1038, 722, 11]]),
+  ('temoin','Le parrain',"son parrain a été Jean Auvity","Un parent du même nom.",[[1038, 722, 1296, 729, 11], [761, 747, 911, 748, 11]]),
+  ('temoin','La marraine',"et sa marraine Marie Faure","",[[911, 746, 1110, 754, 11], [761, 779, 833, 778, 11]]),
+  ('temoin','Qui signe',"qui ont déclaré ne savoir signer","Le curé signe avec un témoin.",[[833, 778, 1242, 783, 11], [761, 806, 1106, 808, 11]])],
+ apports=[['Lu',"Les parents, le parrain et la marraine."]])
+
+A('naissance-madeleine-auvity-1786',"Le baptême de Madeleine Auvity",
+ "Madeleine naît à Domière le 13 janvier 1786. C’est la fille aînée connue de Gilbert et de Marie. Son acte est en bas de la page de gauche.",[215,555,690,720],
+ [('date','La date',"L’an mil sept cent quatre vingt six, le treize de janvier, jour du baptême de Notre Seigneur","",[[237, 564, 675, 571, 9], [222, 584, 471, 582, 9]]),
+  ('epoux','L’enfant',"a été baptisée […] Madeleine, née de ce matin","",[[471, 582, 675, 581, 9], [222, 604, 489, 602, 9]]),
+  ('parent','Ses parents',"de Gilbert Auvity, à Domière, et de Marie Anne Martinat son épouse","",[[222, 624, 672, 623, 9], [222, 645, 507, 643, 9]]),
+  ('temoin','Le parrain',"le parrain a été Maurice Martinat, oncle de l’enfant","Le frère de Marie.",[[507, 643, 672, 643, 9], [222, 666, 500, 665, 9]]),
+  ('temoin','La marraine',"la marraine Madeleine Jamet, femme de Pardoux Juillet, à Domière","",[[500, 665, 668, 663, 9], [222, 688, 668, 685, 9]])],
+ apports=[['Lu',"La date, les parents, le parrain et la marraine."]])
+
+A('naissance-marie-auvity-1715',"Le baptême de Marie Auvity",
+ "Marie est baptisée à Culan le 3 novembre 1715. Son acte est en haut de la page de gauche.",[140,90,670,300],
+ [('date','La date',"L’an mil sept cent quinze, le trois du mois de novembre","",[[164, 110, 666, 104, 12], [173, 141, 246, 140, 12]]),
+  ('epoux','L’enfant',"a été baptisée […] Marie, fille légitime","",[[254, 140, 666, 135, 12], [173, 172, 368, 167, 12]]),
+  ('parent','Ses parents',"de Gilbert Auvity, laboureur, et d’Anne Meardon sa femme","",[[368, 167, 650, 161, 12], [173, 201, 666, 190, 12]]),
+  ('temoin','Le parrain',"son parrain a été Denis Simonet","",[[507, 212, 666, 208, 12], [173, 255, 368, 247, 12]]),
+  ('temoin','La marraine',"et sa marraine Marie Rochepelle, qui ont signé avec nous","Les deux savent signer.",[[368, 247, 666, 237, 12], [173, 284, 621, 265, 12]])],
+ apports=[['Lu',"La date, les parents, le parrain et la marraine."]])
+
+A('naissance-marie-jeanne-auvity-1714',"Le baptême de Marie Jeanne Auvity",
+ "Marie Jeanne est baptisée à Culan le 30 mai 1714. Son acte est en bas de la page de droite.",[720,715,1320,905],
+ [('date','La date',"L’an mil sept cent quatorze, le trente du mois de mai","",[[748, 743, 1228, 721, 11], [738, 775, 775, 773, 11]]),
+  ('epoux','L’enfant',"a été baptisée […] Marie Jeanne, fille légitime","",[[785, 775, 1269, 740, 11], [738, 805, 854, 798, 11]]),
+  ('parent','Ses parents',"de Gilbert Auvity, laboureur, et d’Anne Meardon sa femme, née du jour d’hier","",[[863, 798, 1292, 770, 11], [738, 835, 1251, 803, 11]]),
+  ('temoin','Le parrain',"son parrain a été Léger Auvoux","",[[738, 863, 1066, 840, 11]]),
+  ('temoin','La marraine',"et sa marraine demoiselle Marie Jeanne Maugenest","Elle donne son prénom et elle signe.",[[1066, 840, 1251, 826, 11], [738, 888, 1015, 874, 11], [937, 893, 1228, 879, 11]])],
+ apports=[['Lu',"La date, les parents, le parrain et la marraine."]])
+
+A('naissance-pierre-auvity-1713',"Le baptême d’un premier Pierre Auvity",
+ "Le 31 janvier 1713, Gilbert et Anne font baptiser un fils prénommé Pierre. Son acte est sur la page de gauche.",[150,135,700,340],
+ [('date','La date',"L’an mil sept cent treize, le dernier jour du mois de janvier","",[[197, 167, 679, 150, 12], [205, 196, 383, 190, 12]]),
+  ('epoux','L’enfant',"a été baptisé […] Pierre, fils légitime","",[[387, 190, 683, 177, 12], [205, 226, 514, 213, 12]]),
+  ('parent','Ses parents',"de Gilbert Auvity et d’Anne Meardon sa femme","",[[522, 213, 679, 207, 12], [205, 258, 675, 237, 12]]),
+  ('date','La naissance',"né du jour d’hier","Il est né la veille.",[[205, 287, 421, 277, 12]]),
+  ('temoin','Le parrain',"son parrain a été Alexandre Maugenest, bourgeois","Un bourgeois de Culan tient l’enfant.",[[429, 277, 675, 264, 12], [205, 315, 679, 294, 12]])],
+ apports=[['Lu',"La date, les parents et le parrain."]])
+
+A('deces-claude-bourgogne-1806',"La mort de Claude Bourgogne",
+ "Claude Bourgogne meurt à Saint-Eugène le dernier jour de février 1806. Son acte est en bas de la page de droite.",[750,485,1285,865],
+ [('date','La déclaration',"L’an mil huit cent six, le premier de mars","",[[758, 499, 1260, 514, 12], [758, 528, 873, 532, 12]]),
+  ('temoin','Les déclarants',"ont comparu Claude Bourgogne et Jean Baptiste Bourgogne, tous deux habitants de cette commune","Claude, le père, ne sait pas signer. Jean Baptiste signe.",[[997, 608, 1264, 619, 12], [758, 623, 1264, 648, 12]]),
+  ('epoux','Le défunt',"que le nommé Claude Bourgogne","",[[935, 662, 1244, 678, 12]]),
+  ('parent','Ses parents',"fils de Claude Bourgogne et de Marie Jacob","",[[758, 683, 1141, 701, 12]]),
+  ('date','La mort',"est décédé d’hier, onze heures du soir, le dernier de février, âgé de quarante six ans","L’acte écrit 46 ans.",[[1141, 701, 1244, 705, 12], [758, 711, 1264, 732, 12], [758, 738, 832, 740, 12]])],
+ apports=[['Lu',"La date de la mort, l’âge et les parents."]])
+
+A('deces-francois-eloi-crapart-1911',"La mort de François Éloi Crapart",
+ "Le grand-père d’Ernestine meurt à Verdelot en juillet 1911, à 80 ans. La suite de son acte est sur la page de droite.",[800,90,1290,720],
+ [('temoin','Les déclarants',"ont comparu Budan Léon Joseph, instituteur, et Delabarre Léon Aristide, entrepreneur de maçonnerie","Deux amis du défunt.",[[868, 199, 1286, 190, 12], [868, 225, 1286, 217, 12], [868, 250, 1286, 242, 12], [868, 276, 1286, 268, 12]]),
+  ('epoux','Le défunt',"Crapart François Éloi, âgé de quatre vingts ans, sans profession","",[[1131, 328, 1286, 322, 12], [868, 356, 1286, 348, 12]]),
+  ('date','Sa naissance',"né le vingt neuf octobre mil huit cent trente, à Choisy en Brie","",[[1062, 382, 1286, 377, 12], [868, 411, 1286, 402, 12], [868, 437, 1085, 433, 12]]),
+  ('parent','Ses parents',"fils légitime des défunts Crapart Jean Pierre et Camus Denise Suzanne","",[[1051, 460, 1286, 454, 12], [868, 488, 1286, 480, 12], [868, 514, 982, 511, 12]]),
+  ('epoux','Sa femme',"époux de Mareau Marguerite Adeline, âgée de soixante douze ans","",[[982, 511, 1286, 503, 12], [868, 540, 1286, 528, 12]]),
+  ('date','La mort',"est décédé hier, à huit heures du matin, en son domicile","Le 3 juillet 1911.",[[868, 591, 1286, 583, 12], [868, 620, 1074, 614, 12]])],
+ apports=[['Lu',"La naissance, les parents, la femme et la date de la mort."]])

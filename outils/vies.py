@@ -1713,7 +1713,12 @@ Marie Jeanne meurt en juillet 1786. Il se remarie avec Marianne Ribert et meurt 
 Marie Jeanne, qu'on appelle aussi Marianne, est la fille d'un maréchal-ferrant de Villeneuve-sur-Fère. Elle épouse Jean Louis Gadiot, jardinier, en avril 1783.
 Elle le suit à Nanteuil-sur-Ourcq, où naît leur fille en 1784. Elle y meurt en juillet 1786, vers 39 ans.
 @pchenu
-Pierre Chenu est maréchal-ferrant à Villeneuve-sur-Fère. En 1783, il assiste au mariage de sa fille Marie Jeanne avec un jardinier de Nanteuil-sur-Ourcq.
+Pierre Chenu est maréchal-ferrant à Villeneuve-sur-Fère. En 1783, il assiste au mariage de sa fille Marie Jeanne avec un jardinier de Nanteuil-sur-Ourcq. Il signe « P chenu ».
+@lprevost
+Louis est manouvrier à Nanteuil-sur-Ourcq. Il s’y marie une première fois en juillet 1755, puis épouse Angélique Chenu à Brécy en novembre 1767. Aux deux mariages, il ne sait pas signer.
+Il meurt à Nanteuil en avril 1803.
+@achenu
+Angélique naît à Brécy en mars 1744 et perd sa mère à quatre ans. Elle se marie en 1767, encore mineure, avec Louis Prévost. Son oncle Nicolas Huot, manouvrier, est témoin. Les deux époux signent d’une croix.
 @mprevostp
 Martin Prévost vit à Brécy avant son mariage. En novembre 1700, il épouse Louise de Laître à Nanteuil-sur-Ourcq et signe « Martin Prevost ». Louise déclare ne pas savoir signer.
 Il travaille à la journée, et un acte le dit aussi tisserand. Il meurt à Nanteuil en avril 1726.
