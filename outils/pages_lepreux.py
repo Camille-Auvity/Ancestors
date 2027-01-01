@@ -624,3 +624,32 @@ P('droux-bapteme-1681','droux-bapteme-1681-augy',"Augy, 1681 : le baptême de Pi
   ('parrains','temoin','Parrain et marraine',"pierre Drouet, et marie soié","",[b(260,827,670,835,19)])],
  ["{date|Le 20e de juillet} {pierre|a été baptisé Pierre Drouet}, {parents|fils de Pierre et de Jeanne Mousain sa mère}, {paroisse|tous deux de la paroisse d’Augy}. Le parrain et la marraine, {parrains|Pierre Drouet et Marie Soié}, ont signé avec moi."],
  lieu='Augy (Aisne)',date='1681',apports=[['Nouveau',"La date et le lieu de naissance de Pierre."],['Prouvé',"Il est bien le fils de Pierre Droux et de Jeanne Mouzin."]])
+
+P('lavoisier-bapteme-1641','lavoisier-bapteme-1641-trocy',"Trocy, 1641 : le baptême de Catherine",[170,405,620,510],
+ "Catherine, fille de Pierre Lavoisier et de Jeanne Collinet, est baptisée à Trocy-en-Multien le 18 juin 1641. C’est très probablement la femme de Vincent Noël.",
+ [('date','lieu','La date',"Le 18 de juin","L’année 1641 est en tête de page.",[b(236,442,357,436,9)]),
+  ('enfant','epoux','L’enfant',"a esté baptizé Catherine fille","",[b(357,436,603,428,9)]),
+  ('parents','parent','Ses parents',"de Pierre Lavasie et Jeanne Collinet","Les mots barrés ensuite sont une erreur du curé.",[b(250,461,477,450,9)]),
+  ('parrains','temoin','Parrain et marraine',"Jacques Collinet et Jeanne Nicolas","",[b(250,484,603,467,9),b(248,495,292,492,8)])],
+ ["{date|Le 18e de juin} {enfant|a été baptisé Catherine fille} de {parents|Pierre Lavasie et Jeanne Collinet}. {parrains|Le parrain Jacques Collinet et la marraine Jeanne Nicolas.}"],
+ lieu='Trocy-en-Multien (Seine-et-Marne)',date='1641',apports=[['Probable',"Les parents de Catherine. Son mariage de 1661 ne les nomme pas."]])
+
+P('girault-deces-1753','girault-deces-1753-montreuil',"Montreuil, 1753 : la mort de Michel Girault",[20,985,1090,1380],
+ "Michel Girault meurt à Montreuil-aux-Lions le 24 janvier 1753, à environ 78 ans, chez son gendre. Il était bûcheron à Dhuisy.",
+ [('date','lieu','La date',"le vingt quatre janvier est décédé","En 1753.",[b(45,1034,1060,1004,18)]),
+  ('mort','epoux','Le défunt',"Michel Girault","",[b(80,1086,318,1076,18)]),
+  ('age','epoux','Son âge',"âgé de soixante dix huit ans ou environ","Il serait donc né vers 1675.",[b(318,1076,1045,1048,18)]),
+  ('gendre','parent','Chez son gendre',"Denis Gérard habitant en cette paroisse son gendre","",[b(70,1142,1030,1100,18)]),
+  ('metier','lieu','Son métier',"bûcheron demeurant à Dhuisy diocèse de Meaux","",[b(48,1207,1030,1152,18)]),
+  ('femme','parent','Sa femme',"il avait été marié à Marie Poupart","",[b(228,1236,700,1214,18)]),
+  ('temoins','temoin','Les témoins',"François Noël, Jean Girault, Nicolas Girault","Avec le curé.",[b(140,1318,975,1300,26),b(140,1358,640,1345,20)])],
+ ["L’an 1753 {date|le vingt-quatre janvier est décédé} {mort|Michel Girault}, {age|âgé de soixante-dix-huit ans ou environ}, chez {gendre|Denis Gérard, habitant en cette paroisse, son gendre}, en son vivant {metier|bûcheron demeurant à Dhuisy, diocèse de Meaux}. {femme|Il avait été marié à Marie Poupart.} Le lendemain il a été inhumé en présence des soussignés : {temoins|François Noël, Jean Girault, Nicolas Girault}."],
+ lieu='Montreuil-aux-Lions (Aisne)',date='1753',apports=[['Nouveau',"La date et le lieu de sa mort."],['Prouvé',"Il est bien le mari de Marie Poupart."]])
+
+P('champenois-bapteme-1661','champenois-bapteme-1661-dhuisy',"Dhuisy, 1661 : le baptême de Marie",[620,540,1115,650],
+ "Marie, fille de Charles Champenois et de Louise Couillard, est baptisée à Dhuisy le 5 avril 1661. On ne la connaissait pas.",
+ [('date','lieu','La date',"Le cinquième avril 1661","",[b(670,580,853,571,10)]),
+  ('enfant','epoux','L’enfant',"a esté baptisée Marie","",[b(870,571,1080,559,10)]),
+  ('parents','parent','Ses parents',"née du mariage de Charles Champenois et de Louise Couillard","",[b(668,603,1070,583,10),b(667,629,790,630,10)])],
+ ["{date|Le cinquième avril 1661} {enfant|a été baptisée Marie}, {parents|née du mariage de Charles Champenois et de Louise Couillard}."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1661',apports=[['Nouveau',"Une sœur de Jeanne."]])

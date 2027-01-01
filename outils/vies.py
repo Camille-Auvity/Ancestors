@@ -930,9 +930,9 @@ François Joseph est cultivateur à Iwuy, dans le Nord. Il est en vie au mariage
 @madienne
 Marie Anne Josèphe est la femme de François Joseph Locquet, cultivateur. Elle est en vie au mariage de sa fille Félicité, à Iwuy, en 1818.
 @fleblanc
-François est le père de Charles Henri Leblanc, qui travaille dans une carrière à Hordain. Il est encore en vie au mariage de ce fils, en novembre 1821.
+François est journalier à Hordain et habite rue du Pont. Albertine Tison et lui ont au moins deux fils : Charles François, né en 1796, et Charles Henri. Il assiste à leurs mariages, en 1819 et 1821.
 @altison
-Albertine est née Tison, et son fils Charles Henri Leblanc épouse une Tison, Rosalie, en 1821. L'acte ne donne aucun lien de parenté. C'est la seule trace qu'on ait d'elle.
+Albertine est née Tison. Elle a au moins deux fils avec François Leblanc, Charles François, né à Hordain le 29 avril 1796, et Charles Henri, qui épouse une Tison, Rosalie, en 1821. Les actes ne disent pas si les deux femmes sont parentes.
 @ftison
 François est le père de Rosalie, fileuse à Hordain. Il est encore en vie quand elle se marie, en novembre 1821. Il a aussi un fils, Jean Baptiste, tisseur.
 @ddeo
@@ -963,20 +963,21 @@ Entre 1726 et 1730, Catherine et lui font baptiser au moins quatre enfants, dont
 @csene
 Catherine est baptisée au Quesnel le 24 février 1701. Elle est la fille de Joseph Sené et de Charlotte Gavin, tous deux morts quand elle épouse Henry Dequehaigny, en novembre 1722. Elle a 22 ans, et ses frères Charles et Pierre sont là.
 Elle ne sait pas signer. En 1750, au mariage de sa fille, elle trace une croix.
+@nicolasdq
+Nicolas est le père de Léger. Il est enterré au Quesnel le 7 juin 1694, à 50 ans, en présence de ses fils Léger et Antoine.
+@mparvillers
+Marie est la mère de Léger. Elle a aussi deux fils nommés Harlay, Martin et Honoré. Elle meurt en décembre 1694, à 60 ans, six mois après Nicolas Dequehaigny.
 @legerdq
-Léger vit au Quesnel. En septembre 1701, il perd sa femme, Noëlle Marchand. En octobre, il enterre sans doute son frère Jean, qui a 19 ans. Le 22 novembre, il se remarie avec Marie Lefebvre, la mère d’Henry. En 1722, il assiste au mariage de son fils.
+Léger est le fils de Nicolas Dequehaigny et de Marie de Parvillers. Il perd ses deux parents en 1694. Le 31 mai 1695, au Quesnel, il épouse Noëlle Marchand. Leur fille Marie meurt à neuf jours, leur fils Nicolas à quatre ans, en octobre 1701, un mois après sa mère.
+Le 22 novembre 1701, Léger se remarie avec Marie Lefebvre, la mère d’Henry. En 1722, il assiste au mariage de son fils.
 @mlefeb
 Marie est la fille de François Lefebvre. Elle épouse Léger Dequehaigny au Quesnel le 22 novembre 1701. Elle est la mère d’Henry, et elle meurt avant son mariage, en 1722.
 @flefeb
 En novembre 1701, François accompagne sa fille Marie à son mariage avec Léger Dequehaigny. On ne sait rien d’autre de lui.
 @jsene
-Joseph est le père de Catherine, baptisée au Quesnel en 1701. Il est mort avant son mariage, en 1722.
+Joseph est le père de Catherine, baptisée au Quesnel en 1701. Sa fille Antoinette meurt à neuf ans en 1693, et une seconde Antoinette naît en 1696. Il est mort avant le mariage de Catherine, en 1722.
 @cgavin
 Charlotte est la femme de Joseph Sené et la mère de Catherine. Elle est morte avant 1722.
-@jacqdq
-Jacques est sans doute le père de Léger, mais aucun acte de Léger ne le dit. Il est mort avant le mois d’octobre 1701.
-@mpouillet
-Marie est enterrée au Quesnel le 13 octobre 1701, à 60 ans, veuve de Jacques Dequehaigny. Son fils Jean meurt deux semaines plus tard. Elle est sans doute la mère de Léger.
 @cdequeh
 Catherine est baptisée Marie Catherine au Quesnel, le 10 février 1730. Elle est la fille d’Henry Dequehaigny, clerc, et de Catherine Sené. À 20 ans, à La Neuville-Sire-Bernard, elle épouse Alexis Thibauville, qui en a 43.
 Elle meurt le 22 janvier 1757, à 27 ans. Son fils François a trois ans.
@@ -1616,7 +1617,7 @@ Madeleine Girault est baptisée à Dhuisy en février 1717, fille de Michel Gira
 @jchampenois
 Jeanne Champenois, fille de Charles et de Louise Couillard, est originaire de Dhuisy. Orpheline, elle épouse Médard Lallement à Montreuil-aux-Lions en 1698. Elle meurt à Dhuisy en novembre 1738, vers 64 ans.
 @cchampenois
-Charles Champenois vit à Dhuisy. Il est marié avec Louise Couillard dès 1651, quand naît leur fils Louis, et meurt en novembre 1691. Il est probablement le fils de Marin Champenois et d’Antoinette Josset, baptisé en 1622.
+Charles Champenois vit à Dhuisy. Il est marié avec Louise Couillard dès 1651, quand naît leur fils Louis, et meurt en novembre 1691. Il est peut-être le fils de Marin Champenois et d’Antoinette Josset, mais rien ne le prouve.
 @lcouillard
 Louise Couillard est la femme de Charles Champenois. Elle a un fils en 1651, une fille en 1657, puis Jeanne vers 1674. Elle est morte avant 1698.
 @mchampenois
@@ -1626,7 +1627,7 @@ Antoinette Josset, femme de Marin Champenois, est nommée aux baptêmes de leurs
 @vnoel
 Vincent Noël, laboureur à Vendrest, est baptisé en 1635. Il épouse Catherine Lavoisier en 1661, puis Marie Poncet en 1679. Il est enterré à Dhuisy en septembre 1709 : quatre de ses fils signent.
 @clavoisier
-Catherine Lavoisier épouse Vincent Noël à Vendrest en 1661. Elle meurt en mars 1679, à quarante ans environ, la veille du baptême de son fils Simon.
+Catherine Lavoisier est très probablement la fille de Pierre Lavoisier et de Jeanne Collinet, baptisée à Trocy-en-Multien le 18 juin 1641. Elle épouse Vincent Noël à Vendrest en 1661. Elle meurt en mars 1679, la veille du baptême de son fils Simon.
 @fnoel
 François Noël épouse Marie Morin à Vendrest en 1634. Il meurt en mars 1679, à soixante-dix ans environ.
 @mmorin
@@ -1650,7 +1651,7 @@ Madeleine Chayere, veuve de Rémi Deshureaux, assiste au mariage de sa fille Mar
 @mlallemand
 Médard Lallement vient du diocèse de Reims. Il est cordonnier à Montreuil-aux-Lions quand il épouse Jeanne Champenois, en 1698, puis s’installe à Dhuisy. Il y meurt subitement en avril 1746, vers 71 ans.
 @michelg
-Michel Girault, manouvrier à Dhuisy, fils de Pierre et de Marie Cornet, épouse Marie Poupart en 1701. Leur fille Madeleine naît en 1717.
+Michel Girault, manouvrier puis bûcheron à Dhuisy, fils de Pierre et de Marie Cornet, épouse Marie Poupart en 1701. Leur fille Madeleine naît en 1717. Veuf, il meurt en janvier 1753, à environ 78 ans, chez son gendre Denis Gérard, à Montreuil-aux-Lions.
 @claudefc
 Claude Fallet naît à Vendrest le 9 novembre 1724. Orphelin et mineur, il épouse Madeleine Maillard à Dhuisy en janvier 1747, avec son oncle maternel François Vol pour curateur. Leur fils Claude naît en 1748. Il ne signe pas.
 @mmaillard
