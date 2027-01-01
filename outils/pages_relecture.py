@@ -1,10 +1,10 @@
 """Papiers annotés lors de la relecture du 01/01/2027. Coordonnées lues sur l'image réduite à 1400 px au plus ; k les ramène à l'image."""
 from PIL import Image
-from pages import page,SI
+from pages import page,SI,montage
 
-def A(fe,titre,resume,cadre,passages,apports=None,mots=None,aide='',n=1,lieu=''):
+def A(fe,titre,resume,cadre,passages,apports=None,mots=None,aide='',n=1,lieu='',f=None):
     """passages = (rôle, titre court, texte lu, note, [zones x0,y0,x1,y1])."""
-    f=SI+f'{fe}-{n}.jpg';w,h=Image.open(f).size;k=max(w/1400,h/1400)
+    f=f or SI+f'{fe}-{n}.jpg';w,h=Image.open(f).size;k=max(w/1400,h/1400)
     P=[(f'p{i}','lieu' if r=='date' else r,lab,lu,note,z) for i,(r,lab,lu,note,z) in enumerate(passages)]
     page(fe,fe,f,titre,cadre,resume,P,['{p%d|%s}'%(i,p[3]) for i,p in enumerate(P)],k=k,mots=mots or [],apports=apports or [],aide=aide,lieu=lieu)
 
@@ -569,3 +569,175 @@ A('naissance-nicolas-desbordes-fils-de-charlotte-jomiau-saint-sauvier-1810-10-10
   ('epoux','L’enfant',"d’un enfant de sexe masculin […] vouloir donner le prénom de Nicolas","",[[260,839,900,832,13],[65,955,245,955,13],[65,985,245,985,13],[65,1015,245,1015,13]]),
   ('parent','La reconnaissance',"dont lui François Desbordes s’est déclaré en présence des susdits deux témoins être le père","",[[260,865,900,858,13],[260,893,900,888,13]])],
  apports=[['Lu',"La date, le père et la reconnaissance."],['À vérifier',"Le prénom et la mère de la maman, qui ne collent pas avec le mariage de 1814."]])
+
+# Ancêtres directs, septième génération et au-delà (suite)
+A('bapteme-anne-lacoste-1733',"Le baptême d’Anne Lacoste",
+ "Anne est baptisée le 26 juillet 1733 à Saint-Dizier. Son acte est le dernier de la page.",[55,1185,1015,1325],
+ [('date','La date',"Le 26 juillet de l’an 1733","",[[65,1217,1000,1203,13]]),
+  ('epoux','L’enfant',"a été baptisée Anne de La Coste","Le curé écrit son nom en deux mots.",[[65,1243,560,1236,12]]),
+  ('parent','Ses parents',"fille de Sylvain et de Barbe Panieux, ses père et mère, du village de la […]","Le nom du village se lit mal.",[[560,1236,990,1231,12],[65,1267,450,1262,12]]),
+  ('temoin','Le parrain et la marraine',"son parrain Pierre La Coste, sa marraine Anne […], qui n’ont su signer","",[[450,1262,990,1256,12],[65,1290,420,1286,12]])],
+ apports=[['Lu',"La date, les parents et le parrain."],['Lecture incertaine',"Le village et le nom de la marraine."]])
+
+A('bapteme-dangelique-chenu-1744',"Le baptême d’Angélique Chenu",
+ "Angélique naît et est baptisée le 23 mars 1744 à Brécy. Son acte est en bas de la page de droite.",[735,615,1240,748],
+ [('date','La date',"Le vingt trois mars 1744 est née et a été baptisée","",[[760,638,1225,620,10]]),
+  ('parent','Ses parents',"une fille du légitime mariage de Jacques Chenu, manouvrier de cette paroisse, et de Marie Anne Huot","Le curé écrit « Huyot ».",[[755,660,1225,640,10],[755,680,905,674,10]]),
+  ('epoux','Son prénom',"à laquelle a été imposé le nom d’Angélique","",[[905,674,1140,665,10]]),
+  ('temoin','Le parrain et la marraine',"la marraine Angélique Watrel […] ont déclaré ne savoir signer, ainsi que le père","Le père ne sait pas signer.",[[755,702,1220,684,10],[755,723,1150,711,10]])],
+ apports=[['Lu',"La date, les parents et la marraine."]],
+ mots=[['Manouvrier',"Ouvrier payé à la journée."]])
+
+A('bapteme-de-jean-hippolyte-crouzet-1789',"Le baptême de Jean Hippolyte Crouzet",
+ "Jean Hippolyte naît et est baptisé le 20 avril 1789 à Saint-Laurent-d’Olt. Son acte est le premier de la page.",[140,40,950,235],
+ [('epoux','L’enfant',"Jean Hippolyte Crouzet, fils légitime","",[[165,80,560,73,15]]),
+  ('parent','Ses parents',"de Pierre, maçon, et de Marie Jeanne Veyssade, mariés à Saint-Laurent","La mère est ici « Veyssade » ; on écrit aussi Vayssade.",[[560,73,910,66,15],[150,114,700,102,15]]),
+  ('date','La date',"est né et a été baptisé le vingt avril mil sept cent quatre vingt neuf","Moins de trois mois avant la prise de la Bastille.",[[700,102,920,97,15],[150,147,800,133,15]]),
+  ('temoin','Le parrain et la marraine',"parrain Hippolyte Guérin, fils, soussigné, et la marraine Marie Jeanne Crouzet qui n’a su signer","Le parrain signe.",[[150,180,900,167,15],[150,212,700,200,15]])],
+ apports=[['Lu',"La date, les parents, le métier du père et les parrains."]])
+
+A('bapteme-de-jean-louis-gadiot-1746',"Le baptême de Jean Louis Gadiot, un jumeau",
+ "Jean Louis naît le 8 juillet 1746, avec une sœur jumelle, Anne Louise. Leurs deux actes se suivent en haut de la page de droite.",[690,85,1215,335],
+ [('epoux','Le jumeau',"Jean Louis, fils jumeau de Louis Gadiot et d’Anne Gaudichon sa femme","",[[705,117,1175,108,14],[705,148,880,145,14]]),
+  ('date','La date',"naquit le huit juillet mil sept cent quarante six et fut baptisé le même jour","",[[880,145,1180,138,14],[705,179,1140,171,14]]),
+  ('temoin','Le parrain et la marraine',"a eu pour parrain Jean Pelletier et pour marraine Anne Lotret","",[[705,207,1040,201,13]]),
+  ('parent','La jumelle',"Anne Louise, fille jumelle de Louis Gadiot et d’Anne Gaudichon","Elle est baptisée le même jour.",[[705,268,1200,255,13],[705,290,1200,278,13],[705,312,1180,301,13]])],
+ apports=[['Lu',"La date, les parents et la sœur jumelle."]])
+
+A('bapteme-isidore-caplier-iwuy-1761-01-09',"Le baptême d’Isidore Caplier",
+ "Isidore est baptisé à Iwuy le 9 janvier 1761. Son acte est au milieu de la page.",[180,470,915,820],
+ [('date','La date',"L’an mil sept cent soixante et un le neuf janvier","",[[195,512,870,486,16]]),
+  ('epoux','L’enfant',"fut baptisé Isidore Caplier","",[[195,545,530,532,16]]),
+  ('parent','Ses parents',"fils de Dominique, tonnelier de son métier, et de Marie Anne Josèphe Jacquemart son épouse légitime","Le père fabrique des tonneaux.",[[530,532,900,518,16],[195,580,880,552,16],[195,613,520,600,16]]),
+  ('temoin','Le parrain et la marraine',"le parrain fut Pierre Louis Jacquemart, jeune homme de la paroisse de Crèvecœur résidant en cette paroisse","Le parrain porte le nom de la mère. Le père est absent.",[[520,600,900,587,16],[195,647,880,620,16],[195,680,870,655,16],[195,715,850,690,16]]),
+  ('temoin','La signature du parrain',"Pierre Louis Jacquemart","",[[225,802,460,795,16]])],
+ apports=[['Lu',"La date, les parents, le métier du père et le parrain."]],
+ mots=[['Tonnelier',"Artisan qui fabrique des tonneaux."]])
+
+A('deces-de-louis-gadiot-1802',"La mort de Jean Louis Gadiot",
+ "Jardinier à Nanteuil-sur-Ourcq, il meurt en mars 1802. Son acte est en bas de la page de gauche.",[185,355,690,700],
+ [('date','La date',"Du vingt huit jour du mois de ventôse l’an dix","C’est le 19 mars 1802.",[[270,366,675,366,12]]),
+  ('epoux','Le défunt',"Louis Gadiot, jardinier en cette commune, époux de Marianne Ribert","« Jean » est ajouté en marge. Sa femme n’est plus Marie Jeanne Chenu : il s’est sans doute remarié.",[[300,395,680,395,11],[245,416,680,416,11],[245,436,690,436,11],[195,402,262,402,12]]),
+  ('date','L’heure du décès',"décédé le vingt sept ventôse à neuf heures du soir","",[[265,458,660,456,11]]),
+  ('parent','Son âge et ses parents',"âgé de cinquante trois ans […] né à Nanteuil-sur-Ourcq, fils de Louis Gadiot et de Anne Françoise Godichon","Né en 1746, il avait en réalité 55 ans.",[[265,477,680,477,11],[245,497,560,497,11],[265,522,680,520,11],[245,542,380,540,11]]),
+  ('temoin','Les témoins',"Laplante Antoine, charron […] et Joseph Tanart, manouvrier","",[[265,562,680,562,11],[265,581,600,581,11],[265,615,680,615,11],[265,628,680,628,11]])],
+ apports=[['Lu',"La date, le métier, la femme et les parents."],['Recoupé',"C’est le jumeau baptisé en 1746 : mêmes parents."]],
+ mots=[['Ventôse',"Mois du calendrier républicain, de février à mars."],['Charron',"Artisan qui fabrique des roues et des charrettes."]])
+
+A('deces-de-pierre-crouzet-1816',"La chute de Pierre Crouzet",
+ "Pierre meurt le 20 mai 1816, après une chute. Toute la page est son acte.",[150,60,1300,580],
+ [('date','La date',"L’an mil huit cent seize et le vingt du mois de mai","La déclaration est faite à quatre heures du soir.",[[360,90,1240,90,18],[320,122,760,122,18]]),
+  ('temoin','Les déclarants',"Jacques et François Crouzet, père et fils, maçons, habitants du lieu de Saint-Laurent","Toute une famille de maçons.",[[490,291,1280,291,19],[310,330,840,330,19]]),
+  ('epoux','Le défunt',"Pierre Crouzet leur frère, marié, âgé d’environ quarante huit ans","Il est mort à six heures du matin.",[[700,442,1230,442,18],[320,478,760,478,18]]),
+  ('lieu','La chute',"est décédé à la suite d’une chute au village de Capjalac","L’acte ne dit pas d’où il est tombé.",[[500,538,1170,538,19]])],
+ apports=[['Lu',"La date, l’âge, le métier de la famille et la cause de la mort."],['Lecture incertaine',"Le nom du village."]])
+
+A('mariage-de-louis-gadiot-et-marie-jeanne-chenu-1783',"Le mariage de Jean Louis Gadiot et Marie Jeanne Chenu",
+ "Ils se marient le 30 avril 1783. L’acte est en bas de la page de droite.",[695,372,1280,855],
+ [('date','La date',"L’an mil sept cent quatre vingt trois le trente d’avril","",[[760,391,1240,380,10]]),
+  ('epoux','Le marié',"Jean Louis Godiot, fils majeur des défunts Louis Godiot, vivant manouvrier, et Anne Françoise Godichon, de la paroisse de Nanteuil-sur-Ourcq","Ses deux parents sont morts.",[[700,432,1240,414,10],[700,453,1200,437,10]]),
+  ('epoux','La mariée',"Marie Jeanne Chenu, fille majeure de Pierre Chenu, maréchal, et de Marie Louise Desprez, de cette paroisse","Son père est maréchal-ferrant.",[[700,473,1240,456,10],[700,496,1230,477,10]]),
+  ('date','Les bans',"le treize, le vingt et le vingt sept du présent mois","Aucune opposition.",[[700,538,1240,520,10],[700,560,900,552,10]]),
+  ('temoin','Les proches',"du consentement dudit Pierre Chenu, de Nicolas Godiot frère de l’époux […] de François Touzé […] cousin de l’époux","Nicolas est le frère du marié.",[[700,708,1235,688,10],[700,728,1240,708,10],[700,750,1230,732,10]]),
+  ('temoin','Les signatures',"P. Chenu, François Touze, Nicolas Gadiot","",[[700,796,1110,786,14]])],
+ apports=[['Lu',"La date, les parents des deux mariés et le métier du père de la mariée."]],
+ mots=[['Maréchal',"Maréchal-ferrant : il ferre les chevaux."]])
+
+M67,_a,_b=montage('Mariage-Prevost-Chenu-1767-montage.jpg',[(SI+'mariage-de-louis-prevost-et-angelique-chenu-1767-1.jpg',(887,546,1594,964)),(SI+'mariage-de-louis-prevost-et-angelique-chenu-1767-2.jpg',(238,71,864,733))])
+A('mariage-de-louis-prevost-et-angelique-chenu-1767',"Le mariage de Louis Prévost et Angélique Chenu",
+ "Le 3 novembre 1767, à Brécy, Louis, déjà veuf, épouse Angélique. L’acte commence en bas d’une page et finit sur la suivante : les deux morceaux sont mis bout à bout.",[0,0,905,1400],
+ [('date','La date',"L’an mil sept cent soixante et sept le mardi trois novembre","",[[195,22,895,18,16]]),
+  ('epoux','Le marié',"se sont épousés Louis Prévost, manouvrier, veuf en premières noces de Marie Antoinette Boivin, de la paroisse de Nanteuil-sur-Ourcq","Il a déjà été marié.",[[195,492,840,478,16],[170,602,800,578,16],[170,636,470,628,16]]),
+  ('epoux','La mariée',"Angélique Chenu, fille mineure","Elle n’a pas encore l’âge de se marier sans accord.",[[470,628,830,616,16],[150,676,300,672,16]]),
+  ('parent','Ses parents',"de feu Jacques Chenu, vivant manouvrier, et de défunte Marie Anne Huot","Ses deux parents sont morts.",[[300,672,810,650,16],[170,718,790,692,16]]),
+  ('temoin','Son oncle',"Nicolas Huot, manouvrier, oncle et curateur de l’épouse","Orpheline et mineure, elle a un curateur : le frère de sa mère, sans doute.",[[150,1090,760,1068,16],[150,1122,300,1118,16]]),
+  ('temoin','Les marques des mariés',"ont déclaré ne savoir signer et ont fait leur marque","Chacun trace une croix.",[[240,1215,450,1305],[450,1200,620,1290]])],
+ apports=[['Lu',"La date, le veuvage, les parents d’Angélique et son oncle."]],
+ mots=[['Curateur',"Adulte chargé de veiller sur un mineur orphelin."]],
+ aide="Les deux pages entières sont dans « Actes ».",f=M67)
+
+M13,_a,_b=montage('Deces-Bricoteau-1813-montage.jpg',[(SI+'deces-de-marie-madeleine-bricoteau-1813-1.jpg',(0,333,822,662)),(SI+'deces-de-marie-madeleine-bricoteau-1813-2.jpg',(390,95,1200,740))])
+A('deces-de-marie-madeleine-bricoteau-1813',"La mort de Marie Madeleine Bricoteau",
+ "Marie Madeleine meurt le 5 août 1813. L’acte commence en bas d’une page et finit sur la suivante : les deux morceaux sont mis bout à bout.",[0,0,1165,1400],
+ [('date','La date',"L’an mil huit cent treize le cinq août dix heures du matin","La déclaration à la mairie de Latilly.",[[170,45,1160,35,26],[170,100,1060,92,26]]),
+  ('temoin','Son fils et son frère',"Jean Louis Prévost, manouvrier […] vingt un ans, fils de la décédée, et Jean Louis Bricoteau, trente trois ans, frère","",[[170,345,1140,335,26],[170,402,1140,394,26],[230,535,1140,520,26],[230,590,1140,578,26],[230,700,1140,688,26]]),
+  ('epoux','La défunte',"Marie Madeleine Bricoteau est décédée ce matin à huit heures à son domicile […] à l’âge de quarante quatre ans","",[[230,757,1140,745,26],[230,815,1140,802,26],[230,868,1140,858,26],[230,920,300,920,24]]),
+  ('parent','Ses parents et son mari',"de Louis Bricoteau et Marie Madeleine Lallemand, et veuve de Jean Louis Prévost","",[[230,982,1140,970,26],[230,1037,1140,1025,26],[230,1092,420,1090,26]])],
+ apports=[['Lu',"La date, l’âge, les parents et le mari."]],
+ aide="Les deux pages entières sont dans « Actes ».",f=M13)
+
+A('mariage-de-jean-pierre-chaussabel-1852',"Le mariage de Jean Pierre Chaussabel et Rosalie Liganesche",
+ "À Aubenas, le 26 octobre 1852, un cordonnier de Mézilhac épouse une jeune femme de dix-sept ans. Voici la première page.",[0,90,920,1300],
+ [('date','La date',"L’an mil huit cent cinquante-deux, le vingt-six du mois d’octobre, à huit heures du soir","",[[190,308,800,322,15],[190,345,760,345,15]]),
+  ('epoux','Le marié',"Jean Pierre Chaussabel, âgé de vingt-sept ans, cordonnier, natif de Mézilhac, domicilié à Aubenas","",[[175,490,880,482,14],[175,518,860,514,14],[175,545,860,540,14]]),
+  ('parent','Ses parents',"fils majeur de feu Pierre Chaussabel et de Françoise Ferratier, ménagère, à Mézilhac","Sa mère est là et consent.",[[175,575,860,570,14],[175,625,700,622,14],[175,690,700,688,14]]),
+  ('epoux','La mariée',"Rosalie Liganesche, âgée de dix-sept ans, sans profession, native d’Aubenas","",[[200,925,850,915,14],[175,950,860,940,14],[175,976,860,968,14]]),
+  ('parent','Orpheline',"fille mineure de feu Henri Liganesche et de feue Jeanne Charre","Ses deux parents sont morts. Un conseil de famille donne son accord.",[[175,1000,800,995,14],[175,1052,600,1050,14],[175,1108,860,1098,14]])],
+ apports=[['Lu',"La date, les âges, les métiers et les parents."],['Lecture incertaine',"Le nom de la mère de Rosalie."]],
+ mots=[['Conseil de famille',"Réunion de parents ou d’amis qui décide pour un mineur orphelin."]])
+
+A('bapteme-de-joseph-crouzet-1790',"Le baptême de Joseph Crouzet",
+ "Joseph est baptisé le 1er décembre 1790 à Saint-Laurent-d’Olt. Son acte est le troisième de la page.",[105,575,905,765],
+ [('epoux','L’enfant',"Joseph Crouzet, fils légitime","",[[128,600,480,595,15]]),
+  ('parent','Ses parents',"de Pierre, tisserand, et de Marie Jeanne Veyssade, mariés à Saint-Laurent","En 1789, le père est dit maçon.",[[480,595,880,590,15],[128,640,560,634,15]]),
+  ('date','La date',"est né et a été baptisé le premier décembre mil sept cent quatre vingt dix","",[[560,634,880,630,15],[128,678,560,674,15]]),
+  ('temoin','Le parrain et la marraine',"parrain Jacques Crouzet et la marraine Marianne Veyssade, qui n’ont su signer","Un membre de chaque famille.",[[560,674,880,668,15],[128,715,880,706,15]])],
+ apports=[['Lu',"La date, les parents et les parrains."]])
+
+A('bapteme-etienne-ferratier-1775',"Le baptême d’Étienne Ferratier",
+ "Étienne naît le 23 avril 1775 au Crouzet, à Mézilhac. Son acte est le dernier de la page.",[135,935,945,1110],
+ [('date','La date',"L’an mil sept cent soixante quinze et le vingt troisième avril est né","",[[235,962,915,948,11]]),
+  ('epoux','L’enfant',"et baptisé le vingt quatre Étienne Ferratier","",[[235,990,560,978,11]]),
+  ('parent','Ses parents',"fils légitime d’Étienne et de Françoise Fenouil, habitants au Crouzet, paroisse de Mézilhac","",[[560,978,920,966,11],[235,1018,920,994,11]]),
+  ('temoin','Le parrain et la marraine',"son parrain Bernard Lefort et sa marraine Catherine Duplan","Personne ne sait signer.",[[235,1043,920,1022,11],[235,1070,920,1048,11]])],
+ apports=[['Lu',"La date, les parents et le hameau."],['Lecture incertaine',"Le nom du parrain."]])
+
+A('bapteme-leonard-jomiau-treignat-1782-05-02',"Le baptême de Léonard Jomiau",
+ "Léonard est baptisé en mai 1782 à Treignat. Le curé écrit « Jaumaud ».",[170,910,1015,1175],
+ [('date','La date',"L’an mil sept cent quatre vingt deux et le deux may","",[[190,945,1000,922,18]]),
+  ('epoux','L’enfant',"a été baptisé Léonard Jaumaud, né d’hier, fils légitime","",[[190,990,1005,965,18]]),
+  ('parent','Ses parents',"de Denis Jaumaud, journalier au Ginet, et de Marie Redon son épouse","La famille s’écrira ensuite Jomiau.",[[190,1032,1005,1008,18],[190,1075,440,1068,18]]),
+  ('temoin','Le parrain et la marraine',"parrain Léonard Debreuil, marraine Marie Palaud, qui ne savent signer","",[[440,1070,900,1050,18],[190,1118,900,1095,18],[190,1160,550,1148,18]])],
+ apports=[['Lu',"La date, les parents et le hameau."]],
+ mots=[['Journalier',"Ouvrier payé à la journée."]])
+
+A('bapteme-marianne-chaussabel-1780',"Le baptême de Marianne Chaussabel",
+ "Marianne naît le 4 novembre 1780 à Mézilhac. Son acte est au milieu de la page.",[150,430,1285,755],
+ [('date','La date',"L’an mil sept cent quatre vingt et le quatrième novembre est née","",[[270,470,1265,442,19]]),
+  ('epoux','L’enfant',"et baptisée le six Marianne Chaussebel, fille","",[[270,510,1240,485,19]]),
+  ('parent','Ses parents',"légitime de Pierre et de Françoise Peyronnet, habitants au mas du Sarailler, paroisse de Mézilhac","",[[270,557,1245,525,19],[270,602,740,586,19]]),
+  ('temoin','Le parrain et la marraine',"son parrain Antoine Peyronnet, sa marraine Jeanne Chaussebel","Un membre de chaque famille.",[[740,586,1245,572,19],[270,648,1245,620,19]])],
+ apports=[['Lu',"La date, les parents et le hameau."]])
+
+A('bapteme-marie-desmoulins-saint-palais-1762-03-21',"Le baptême de Marie Desmoulins",
+ "Marie est baptisée le 21 mars 1762 à Saint-Palais. Son acte est le quatrième de la page.",[100,870,960,1055],
+ [('date','La date',"L’an mil sept cent soixante deux et le vingt un mars","",[[135,890,950,892,12]]),
+  ('epoux','L’enfant',"a été baptisée […] Marie, née d’hier environ dix heures du soir","",[[135,914,950,916,12]]),
+  ('parent','Ses parents',"du légitime mariage de Blaise Desmoulins et de Jeanne Lafaye son épouse, tisserands aux Bruges","",[[135,940,950,942,12],[135,965,620,966,12]]),
+  ('temoin','Le parrain',"a été parrain Blaise Sartin, laboureur","",[[620,966,950,968,12],[135,990,500,992,12]])],
+ apports=[['Lu',"La date, les parents et leur métier."],['Lecture incertaine',"Le nom du village."]])
+
+A('bapteme-marie-jeanne-vayssade-les-hermaux-1763-07-18',"Le baptême de Marie Jeanne Vayssade",
+ "Marie Jeanne naît aux Hermaux, en Lozère, le 18 juillet 1763. Son acte est le premier de la page.",[70,75,975,305],
+ [('epoux','L’enfant',"Marie Jeanne Vayssade, fille","",[[85,98,560,112,14]]),
+  ('parent','Ses parents',"à Jean et à Suzanne Almié, du lieu des Hermaux","",[[560,112,940,122,14],[85,122,560,132,14]]),
+  ('date','La date',"est née et baptisée le dix huitième juillet mil sept cent soixante trois","",[[560,132,960,148,14],[85,154,950,176,14]]),
+  ('temoin','Le parrain et la marraine',"parrain Joseph Vayssade, marraine Marie Jeanne Deltour","Elle reçoit le prénom de sa marraine.",[[85,188,960,215,14],[85,222,960,248,14]])],
+ apports=[['Lu',"La date, les parents et les parrains."]])
+
+A('bapteme-marie-louise-meresse-iwuy-1763-10-29',"Le baptême de Marie Louise Méresse",
+ "Marie Louise naît et est baptisée à Iwuy le 29 octobre 1763. Son acte est en haut de la page.",[170,130,690,420],
+ [('date','La date',"L’an mil sept cent soixante trois le vingt neuf octobre","",[[195,150,620,156,10],[195,170,460,174,10]]),
+  ('epoux','L’enfant',"fut baptisée Marie Louise Méresse, née aujourd’hui sur les cinq heures du matin","",[[460,174,640,176,10],[195,190,640,196,10],[195,212,300,214,10]]),
+  ('parent','Ses parents',"fille de Pierre Martin, mulquinier de son métier, et de Jeanne Françoise Lenglet","Le père tisse des toiles fines.",[[300,214,640,216,10],[195,233,640,238,10]]),
+  ('temoin','Le parrain et la marraine',"parrain Louis Joseph Guidez, marraine Scolastique Lenglet","Seul le parrain sait signer.",[[195,297,640,303,10],[195,319,640,323,10],[195,395,480,398,12]])],
+ apports=[['Lu',"La date, les parents et le métier du père."]],
+ mots=[['Mulquinier',"Tisserand de toiles fines de lin."]])
+
+A('bapteme-nicolas-desbordes-saint-sauvier-1787-05-03',"Le baptême de Nicolas Desbordes",
+ "Nicolas naît le 3 mai 1787 à Saint-Sauvier. Le curé écrit « Laborde ».",[40,680,1065,880],
+ [('date','La date',"L’an mil sept cent quatre vingt sept le trois mai a été baptisé","",[[155,710,1040,698,13]]),
+  ('epoux','L’enfant',"Nicolas, né de ce jour","",[[155,738,760,730,13]]),
+  ('parent','Ses parents',"du légitime mariage de Jean Laborde, laboureur, et de Marie Desmoulins son épouse","C’est la famille Desbordes, mariée en 1784.",[[155,768,1030,756,13],[155,797,420,794,13]]),
+  ('temoin','Le parrain et la marraine',"a été parrain […] Nicolas de Méritroux, et marraine Marie Gaudros","Le père est absent.",[[420,794,1030,784,13],[155,826,900,818,13]])],
+ apports=[['Lu',"La date, les parents et les parrains."],['Lecture incertaine',"Les noms du parrain et de la marraine."]])
