@@ -794,3 +794,52 @@ d('volle-deces-1854',_AN+'Deces-Jean-Antoine-Volle-1854-Mezilhac-n33.jpg',"La mo
   ('mort','lieu','La mort',"décédé le vingt du mois d'octobre (…) dans sa maison située à la Feuille","À quatre heures du matin.",[_V(700,512,1000,510),_V(660,532,1060,530),_V(650,548,760,548)])],
  ["(…) Lesquels nous ont déclaré que {qui|Volle Antoine, âgé de cinquante sept ans, cultivateur demeurant à la Feuille}, {femme|époux de Henriette Chastanier}, {parents|fils de feu Volle Jean Pierre et de feue Marie Jeanne Michel}, est {mort|décédé le vingt du mois d'octobre à quatre heures du matin dans sa maison située à la Feuille}."],
  _AD+'décès 1854, NC 17053, acte n° 33',_K+'vta283490902f13ae4a',apports=[['Lu',"L’âge, la femme, les parents et le lieu."]])
+
+# ---------- 01/01/2027 : les Beydon de 1791, puis Henriette Chaussabel et sa mère
+_BY=F+'volle/beydon/';_CH=F+'volle/chaussabel/';_KA='https://archives.ardeche.fr/ark:/39673/';_ADA='Archives départementales de l’Ardèche, Mézilhac, '
+_bb=lambda *q:b(*q,22)
+d('beydon-1791',_BY+'Mariage-Beydon-Jean-Pierre-Suzanne-1791.jpg',"Beydon épouse Beydon",'22 février 1791','Mézilhac (Ardèche)','jpbeydon0 subeydon jabeydon mbourret jebeydon mdamon',[60,820,1190,1700],
+ "Le vicaire marie Jean Pierre Beydon et Suzanne Beydon. Les deux portent le même nom : il a fallu une permission de l’Église.",
+ [('date','lieu','La date',"l’an mil sept cent quatre vingt onze et le vingt deuxième février","",[_bb(175,895,1105,815),_bb(175,940,500,915)]),
+  ('dispense','parent','La dispense',"un empêchement de parenté au troisième degré","Troisième degré : les deux mariés avaient des arrière-grands-parents communs.",[_bb(375,1022,1120,955),_bb(175,1083,275,1074)]),
+  ('mari','epoux','Le marié',"sieur Jean Pierre Beydon, fils de sieur Jean Antoine et de demoiselle Marie Bourret, du mas de St Berin","St Berin est très probablement Saint-Brint, la ferme où vivra leur fils.",[_bb(370,1066,750,1035),_bb(750,1035,1140,1004),_bb(180,1125,1140,1035),_bb(180,1170,640,1128)]),
+  ('femme','epoux','La mariée',"demoiselle Suzanne Beydon, fille de sieur Jean Beydon et de feue demoiselle Marie Damon, de Mézilhac","Sa mère est déjà morte.",[_bb(870,1115,1170,1087),_bb(190,1215,1130,1130),_bb(185,1265,640,1222)]),
+  ('temoins','temoin','Les témoins et les signatures',"Jean Ville, Jacques Antoine Arsac, Jean Antoine Fargier et Jean Beydon","Les Beydon signent leur nom.",[_bb(390,1497,1125,1432),_bb(190,1560,1150,1486),[200,1540,1115,1695]])],
+ ["{date|L’an mil sept cent quatre vingt onze et le vingt deuxième février}, les bans de mariage publiés une fois à la messe du prône, ayant obtenu la dispense de deux autres et d’{dispense|un empêchement de parenté au troisième degré} entre {mari|sieur Jean Pierre Beydon, fils légitime de sieur Jean Antoine et demoiselle Marie Bourret, du mas de St Berin}, paroisse de Mézilhac, d’une part, et {femme|demoiselle Suzanne Beydon, aussi fille légitime de sieur Jean Beydon et feue demoiselle Marie Damon}, du lieu et paroisse de Mézilhac, d’autre part (…)",
+  "(…) en présence de {temoins|Jean Ville, Jacques Antoine Arsac, Jean Antoine Fargier et Jean Beydon, signés avec les parties}."],
+ _ADA+'registre paroissial 1780-1792, vue 222',_KA+'39037d24b5267929bcc7099473e8aef3/daogrp/0/222',
+ mots=[['Dispense',"La permission de se marier malgré un empêchement, ici la parenté."],['Sieur, demoiselle',"Des titres de politesse, donnés aux familles qui ont un peu de bien."]],
+ apports=[['Lu',"Les mariés, leurs quatre parents et la dispense."],['Déduit',"Les arrière-grands-parents communs, d’après le troisième degré."]])
+d('chaussabel-1827',_CH+'Naissance-Henriette-Chaussabel-1827.jpg',"La naissance d’Henriette, à La Feuille",'3 avril 1827','Mézilhac (Ardèche)','vchaurs pchauss ffratier',[1260,390,2390,1370],
+ "Pierre Chaussabel vient déclarer sa fille à la mairie. Le greffier écrit son nom comme il l’entend, « Saussabel ».",
+ [('date','lieu','La déclaration',"mil huit cent vingt sept, le trois du mois d’avril","À onze heures du matin.",[[1305,410,2195,465],[1300,468,2280,508]]),
+  ('pere','parent','Le père',"Pierre [Chaussabel], trente six ans, cultivateur au lieu de La Feuille","Il serait donc né vers 1791.",[[1495,630,1920,678],[1300,680,2290,720],[1300,722,2370,765]]),
+  ('ne','epoux','La naissance',"un enfant du sexe féminin, né au lieu de La Feuille, le deux du mois","La fin de la date se lit mal.",[[1300,768,2060,802],[1300,806,2140,848],[1300,852,2010,886]]),
+  ('mere','parent','La mère',"Françoise Feratier, son épouse","",[[1300,890,2220,932]]),
+  ('prenom','epoux','Le prénom',"Henriette Feratier","Le greffier ajoute le nom de la mère après le prénom.",[[1300,972,1935,1012]]),
+  ('temoins','temoin','Les témoins',"[…] Vialle, trente ans, et Jean Louis Vialle, trente quatre ans, cultivateurs à La Feuille","Personne ne sait signer.",[[1300,1025,2200,1062],[1300,1150,1770,1182],[1300,1195,2350,1238],[1290,1290,2100,1362]])],
+ ["L’an {date|mil huit cent vingt sept, le trois du mois d’avril}, est comparu {pere|Pierre Saussabel, âgé de trente six ans, cultivateur, demeurant au lieu de La Feuille}, lequel nous a présenté {ne|un enfant du sexe féminin, né au lieu de La Feuille, le deux du mois} (…), de lui déclarant et de {mere|Françoise Feratier, son épouse}, auquel il a déclaré vouloir donner les prénoms de {prenom|Henriette Feratier}.",
+  "En présence de {temoins|[…] Vialle, âgé de trente ans, et de Jean Louis Vialle, âgé de trente quatre ans, cultivateurs à La Feuille. Le déclarant et les témoins ont dit ne savoir signer}."],
+ _ADA+'naissances 1827, vue 8',_KA+'vta87a4c42834f21c6e/daogrp/0/8',apports=[['Lu',"Les parents, le lieu et les témoins."]])
+d('souche-1836',_CH+'Mariage-Souche-Ferratier-1836.jpg',"Françoise se remarie",'21 août 1836','Mézilhac (Ardèche)','ffratier pchauss eferrat jbeydon',[0,380,2400,1680],
+ "Veuve de Pierre Chaussabel, Françoise épouse à cinquante ans Henri Souche, qui en a trente deux.",
+ [('date','lieu','La date',"mil huit cent trente six, le vingt un du mois d’août","À sept heures du soir.",[[265,430,935,466],[240,466,1070,500]]),
+  ('mari','epoux','Le marié',"Henri Souche, trente deux ans, cultivateur au mas de La Feuille","",[[330,622,690,660],[290,656,1030,692],[620,692,1170,726]]),
+  ('pmari','temoin','Ses parents',"André Souche et Marie Anne Chasson","",[[265,722,860,756],[310,784,880,818]]),
+  ('femme','epoux','La mariée',"Françoise Ferratier, cinquante ans, ménagère, native de Mézilhac","Elle vit à La Feuille.",[[320,1140,860,1190],[240,1200,980,1236],[240,1240,1180,1290]]),
+  ('parents','parent','Ses parents',"fille légitime de […] Étienne […] et de feue Françoise […]","Après « Étienne », le nom ressemble à « Chanière » et non à Ferratier. La lecture est incertaine, comme celle du nom de la mère.",[[500,1274,885,1308],[330,1340,930,1374]]),
+  ('veuve','parent','Veuve',"se trouvant veuve de Pierre Chaussabel","C’est la preuve que son premier mari est mort avant août 1836.",[[230,1438,1185,1496]]),
+  ('beydon','temoin','Un témoin',"Jean Pierre Beydon, trente ans, cultivateur à Mézilhac","Très probablement le futur maire. Son petit-fils Marius épousera en 1898 l’arrière-petite-fille de Françoise.",[[1595,985,2075,1030],[1595,1030,2335,1064]])],
+ ["L’an {date|mil huit cent trente six, le vingt un du mois d’août}, sont comparus {mari|Henri Souche, de trente deux ans, cultivateur, domicilié au mas de La Feuille}, fils légitime d’{pmari|André Souche et de Marie Anne Chasson}, et {femme|Françoise Ferratier, âgée de cinquante ans, ménagère, native de Mézilhac, domiciliée au mas de La Feuille}, {parents|fille légitime de […] Étienne […] et de feue Françoise […]}, (…) {veuve|se trouvant veuve de Pierre Chaussabel}.",
+  "En présence de (…) {beydon|Jean Pierre Beydon, de trente ans, cultivateur, domicilié à Mézilhac} (…)."],
+ _ADA+'mariages 1836, acte n° 7, vues 8 et 9',_KA+'vta5b1e28e4a47e8671/daogrp/0/8',apports=[['Lu',"Les époux et le veuvage de Françoise."],['Lecture incertaine',"Les noms de ses parents."],['Très probable',"Que le témoin soit le futur maire."]])
+d('ferratier-1869',_CH+'Deces-Francoise-Ferratier-1869.jpg',"La mort de Françoise",'24 avril 1869','Mézilhac (Ardèche)','ffratier eferrat pchauss25',[140,80,1180,1230],
+ "Son fils Pierre Chaussabel, cordonnier à Aubenas, vient déclarer sa mort avec un voisin.",
+ [('date','lieu','La déclaration',"mil huit cent soixante neuf, le vingt cinq du mois d’avril","",[[340,200,1110,240],[320,236,1000,270]]),
+  ('fils','parent','Son fils',"Chaussabel Pierre, quarante quatre ans, cordonnier à Aubenas, fils de la défunte","Le frère d’Henriette.",[[330,440,1150,468],[330,470,1150,545]]),
+  ('voisin','temoin','Le voisin',"Souche Louis, soixante ans, cultivateur à Mézilhac","",[[330,548,1150,580],[330,582,1150,652]]),
+  ('defunte','epoux','La défunte',"Françoise Feratier, native de Mézilhac, âgée de quatre vingt ans, ménagère, épouse de Souche Henry","Quatre-vingts ans la feraient naître vers 1789.",[[360,656,1110,730],[330,732,1000,800]]),
+  ('parents','parent','Ses parents',"fille de feux Étienne Feratier et de feux [en blanc]","Le nom de la mère n’est pas écrit.",[[330,794,800,830],[330,869,520,901]]),
+  ('mort','lieu','La mort',"le vingt quatre du mois d’avril, à cinq heures du matin, dans sa maison","",[[330,937,1060,969],[330,971,880,1009]])],
+ ["L’an {date|mil huit cent soixante neuf, le vingt cinq du mois d’avril}, sont comparus {fils|Chaussabel Pierre, de quarante quatre ans, cordonnier à Aubenas, fils de la défunte}, et {voisin|Souche Louis, de soixante ans, cultivateur à Mézilhac, voisin}, lesquels ont déclaré que {defunte|Françoise Feratier, native de Mézilhac, âgée de quatre vingt ans, ménagère, épouse de Souche Henry}, {parents|fille de feux Étienne Feratier et de feux […]}, est décédée {mort|le vingt quatre du mois d’avril, à cinq heures du matin, dans sa maison}."],
+ _ADA+'décès 1869, acte n° 11, vue 8',_KA+'vtad9b7ad5e83913071/daogrp/0/8',apports=[['Lu',"Son âge, son mari, son père et son fils."]])

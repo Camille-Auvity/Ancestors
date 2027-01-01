@@ -711,8 +711,10 @@ En 1846, ils vivent à Magnanoux avec les parents de Jean Pierre et trois domest
 @jmonteil
 Jacques est cultivateur à Marcols, en Ardèche. En 1856, il épouse Henriette Chaussabel à Mézilhac. Leur fille Julie naît l'année suivante.
 Il est présent au mariage de Julie en 1877. Il est encore là en 1898, à 69 ans, pour celui de sa petite-fille.
+@ffratier
+Françoise vit à La Feuille, à Mézilhac. Elle a au moins deux enfants avec Pierre Chaussabel, Pierre vers 1825 et Henriette en 1827. Veuve, elle se remarie à cinquante ans avec Henri Souche, qui en a trente deux. En 1856, elle assiste au mariage d'Henriette. Elle meurt chez elle en 1869, à quatre-vingts ans.
 @vchaurs
-Elle porte deux prénoms : Henriette à son mariage, en 1856, et Victoire à celui de sa fille, en 1877. Elle naît à Mézilhac et vit ensuite à Marcols avec Jacques Monteil. L'acte de 1877 déforme aussi son nom, écrit « Chaursabel ».
+Elle naît à La Feuille, un hameau de Mézilhac, au printemps 1827. Elle porte deux prénoms : Henriette à sa naissance et à son mariage, en 1856, Victoire à celui de sa fille, en 1877. Elle vit ensuite à Marcols avec Jacques Monteil. Son frère Pierre est cordonnier à Aubenas.
 @zoe
 Zoé s'appelle Lepreux, et elle épouse un Lepreux, Firmin, en 1852. L'acte ne parle d'aucun lien de parenté. Son père est maçon.
 Elle est journalière à Lucy-le-Bocage, dans l'Aisne. On la suit rue de Marigny pendant vingt ans. En 1901, elle y vit avec son fils Léon. En 1906, elle est seule. En 1911, à environ 78 ans, elle est toujours dans la même rue.
@@ -765,9 +767,9 @@ Marie Madeleine épouse Jean Pierre Grimaud à La Faurie, en janvier 1805. Leur 
 @armandon
 Rose se marie en octobre 1810, à environ 36 ans, avec Jean Sanial, un tisserand de Mézilhac. Son père est cultivateur, et sa mère est déjà morte. Leur fille Victoire naît vers 1814.
 @jpbeydon0
-Jean Pierre porte le même nom que sa femme, Suzanne Beydon. Étaient-ils parents ? Aucun acte lu ne le dit. En janvier 1805, il signe l'acte de naissance de son fils, qui s'appelle aussi Jean Pierre et qui deviendra maire de Mézilhac.
+Jean Pierre est du mas de Saint-Brint, écrit « St Berin ». Le 22 février 1791, il épouse Suzanne, qui porte le même nom que lui : il leur faut une dispense de parenté au troisième degré. En janvier 1805, il signe l'acte de naissance de son fils, qui s'appelle aussi Jean Pierre et qui deviendra maire de Mézilhac.
 @subeydon
-Suzanne naît Beydon et épouse un Beydon. Un lien de parenté est possible, mais il n'est pas trouvé. On la connaît par la naissance de son fils Jean Pierre, en 1805, et par l'acte de décès de ce fils, en 1887.
+Suzanne naît Beydon et épouse un Beydon, en février 1791. Ils avaient des arrière-grands-parents communs, et l'Église leur accorde une dispense. Sa mère, Marie Damon, était déjà morte à son mariage.
 @jpaime0
 Jean Pierre est cultivateur. Il vit au Champ, à Saint-Pierreville, quand il épouse Jeanne Berthiaud à Gluiras, en 1807. En 1841, il habite Magnanoux, un hameau de Saint-Genest-Lachamp. Il y est encore en 1846, avec son fils, sa belle-fille et trois domestiques.
 @jberthiaud
@@ -782,8 +784,6 @@ Jacques est cultivateur à Marcols, en Ardèche. Son père y est propriétaire. 
 Marianne est la fille d'un propriétaire de Marcols. Elle épouse Jacques Monteil en février 1823. En 1856, elle est présente au mariage de son fils, qui s'appelle Jacques, comme son père.
 @pchauss
 Pierre est connu par un seul acte : le mariage de sa fille Henriette, à Mézilhac, en 1856. Il était déjà mort.
-@ffratier
-Françoise est veuve quand sa fille Henriette se marie, à Mézilhac, en 1856. Elle est présente, et l'acte la dit ménagère. On ne sait rien de plus.
 @fallet
 Marie Madeleine est la fille de Claude Fallet, ouvrier agricole à Dhuisy, et de Marie Madeleine Lecomte. Elle épouse Michel Lepreux en 1819. Le mariage précise qu'elle ne signe pas. Veuve en 1849, elle vit encore à Germigny en 1851 avec son dernier fils, et elle est à Lucy-le-Bocage en décembre 1852 au mariage de Firmin.
 @protais
