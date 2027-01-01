@@ -3127,3 +3127,4 @@ import pages_floquet  # papiers Floquet annotés (fichier à part)
 import pages_beaujard  # papiers Beaujard annotés (fichier à part)
 import pages_beaujard_free  # actes Beaujard photographiés par des particuliers, source citée
 import pages_lepreux  # actes Lepreux du 30/12
+import pages_relecture  # relecture du 01/01/2027

@@ -1573,7 +1573,7 @@ Antoine naît à Germigny le 10 octobre 1669. Il a 35 ans quand il épouse Margu
 @desaunois
 Marguerite est la fille de Louis Desaunois, maréchal-ferrant, et de Marguerite Lourdelet. Elle épouse Antoine Lepreux à 18 ans, en 1704. Elle perd un fils nommé Nicolas à un jour, en décembre 1723, puis en a un second, qu’elle accompagne à son mariage en 1750. Elle ne sait pas signer.
 @claudefa
-Claude naît à Dhuisy le 9 juin 1771. Son grand-père François Lallement est son parrain. Il épouse Marie Madeleine Bazile Lecomte à Dhuisy en décembre 1792, à 21 ans. Il est ouvrier agricole. Au mariage de sa fille, en 1819, il a 48 ans. Il est mort avant 1848.
+Claude naît à Dhuisy le 9 juin 1771. Son parrain est un François Lallement encore célibataire, sans doute un frère de sa mère. Il épouse Marie Madeleine Bazile Lecomte à Dhuisy en décembre 1792, à 21 ans. Il est ouvrier agricole. Au mariage de sa fille, en 1819, il a 48 ans. Il est mort avant 1848.
 @lecomte
 Née à Dhuisy le 15 avril 1772, fille de Pierre Lecomte et de Marie Jeanne Girault, elle épouse Claude Fallet. Veuve, elle vit chez sa fille et son gendre Michel Lepreux à Germigny, où elle meurt le 12 mars 1848.
 @josephm
@@ -1682,6 +1682,53 @@ Vincent Guidet est manouvrier à Courmont. Avec Marie Anne Vaudron, il a un fils
 Marie Anne Vaudron est la femme de Vincent Guidet. Veuve depuis 1750, elle meurt à Courmont le 12 février 1775, à 78 ans environ.
 @jbdolle
 Jean Baptiste Dollé naît à Remontvoisin en janvier 1776. Il est baptisé à Priez à la demande du curé de Neuilly. Il se marie à Latilly en 1809 et il est témoin, en 1836, au mariage de sa nièce Félicité Dugué.
+@plecomte
+Pierre Lecomte est manouvrier, c'est-à-dire qu'il loue ses bras à la journée. En 1770, déjà veuf, il vient de Coulombs épouser à Dhuisy Marie Jeanne Girault, veuve elle aussi.
+Il signe « pierre Le Comte » au bas de l'acte. Sa femme déclare ne pas savoir signer. Leur fille Marie Madeleine se marie en 1792.
+@jgirault
+De Jean Girault, on a une trace de sa main. En novembre 1770, au mariage de sa fille Marie Jeanne à Dhuisy, il signe « Jean girault ».
+@jheanv
+Jean Volle, qu'on appelle Jhean, se marie à Mézilhac en août 1672, à 27 ans. Son père Gabriel est déjà mort.
+Il s'installe ensuite au Pré la Motte, la maison de sa femme Delphine Chiraussel. C'est là que naît leur fils Gabriel en 1678.
+Il est mort quand Gabriel passe son contrat de mariage, en 1702.
+@gabv1678
+Gabriel naît au Pré la Motte, à Mézilhac, en 1678. Son père mort, il se marie en 1702 avec la permission de son oncle Jacques Chiraussel.
+Le contrat est passé chez maître Gerland, notaire à Marcols, quelques semaines avant la noce avec Antoinette Nury. Il meurt en janvier 1747, à 68 ans.
+@nury
+Antoinette Nury est dite « de la Viole » à son mariage, en 1702. Son père Jacques lui donne 130 livres de dot.
+@ecambret
+Étienne Cambret habite le bourg de Clugnat. En février 1751, il marie sa fille Marie à Antoine Portet.
+Les mariés, leurs parents et les témoins déclarent ne pas savoir signer. Étienne est le seul de la noce à mettre son nom : « Cambret ».
+@sbambrie
+Sébastien Bambrie, qu'on écrit aussi Bambier, vit au village de la Riberolle, à Clugnat. Il s'y marie en 1723 avec Jeanne Alapique.
+Il est encore là en 1758 pour le mariage de sa fille. Il meurt à la Riberolle en décembre 1764, vers 68 ans.
+@gjamet
+Gilbert Jamet est maçon au Courtioux, un village de Clugnat. Il s'y marie en 1744 avec Françoise Picaud.
+Veuf, il épouse Catherine Tallot en 1756. Il vit encore en janvier 1785, quand Catherine est morte.
+@lgadiot
+Jean Louis Gadiot naît à Nanteuil-sur-Ourcq en juillet 1746, avec une sœur jumelle, Anne Louise. Il devient jardinier.
+En 1783, à 36 ans, il va se marier à Villeneuve-sur-Fère avec Marie Jeanne Chenu, la fille du maréchal-ferrant. Leur fille Marie Jeanne naît l'année suivante.
+Marie Jeanne meurt en juillet 1786. Il se remarie avec Marianne Ribert et meurt à Nanteuil en mars 1802.
+@mchenu
+Marie Jeanne, qu'on appelle aussi Marianne, est la fille d'un maréchal-ferrant de Villeneuve-sur-Fère. Elle épouse Jean Louis Gadiot, jardinier, en avril 1783.
+Elle le suit à Nanteuil-sur-Ourcq, où naît leur fille en 1784. Elle y meurt en juillet 1786, vers 39 ans.
+@pchenu
+Pierre Chenu est maréchal-ferrant à Villeneuve-sur-Fère. En 1783, il assiste au mariage de sa fille Marie Jeanne avec un jardinier de Nanteuil-sur-Ourcq.
+@mprevostp
+Martin Prévost vit à Brécy avant son mariage. En novembre 1700, il épouse Louise de Laître à Nanteuil-sur-Ourcq et signe « Martin Prevost ». Louise déclare ne pas savoir signer.
+Il travaille à la journée, et un acte le dit aussi tisserand. Il meurt à Nanteuil en avril 1726.
+@pamichaut
+Pierre Amichaut, ou Amicheau, naît en mai 1743 au village du Magnoux, à Préveranges. Comme son père, il est marchand.
+Il épouse Gilberte Ferrasson à Saint-Marien en 1763, puis, veuf, Marguerite Barot en 1780. En 1787, au mariage de son fils François, il signe « Pierre amicheau ».
+Il meurt à Préveranges en juin 1818 (date connue par un relevé, l'acte n'est pas lu).
+@antoinechapuzet
+Antoine Chapuzet est laboureur. En février 1737, à Saint-Pierre-le-Bost, il tient sur les fonts son petit-fils Antoine Martinat et signe « Chapuzet ».
+La marraine, ce jour-là, déclare ne pas savoir signer.
+@eferrat
+Étienne Ferratier est cultivateur et maçon à Mézilhac, au lieu du Crouzet. En 1811, à 60 ans, il est témoin à une naissance chez les Chaussabel.
+Un acte de décès à son nom, au Crouzet, le dit mort en mai 1816 à 70 ans. Le nom de sa femme n'y est pas écrit : c'est très probablement lui.
+@gpasquet
+Gilbert Pasquet a une longue vie pour son temps : il est enterré à Préveranges en juin 1738, à environ 80 ans, veuf de Françoise Debeide. Il avait marié sa fille trois ans plus tôt.
 '''
 def vies(P):
     o={};k=None
