@@ -1190,3 +1190,69 @@ A('mariage-de-louis-gadiot-et-anne-francoise-gaudichon-1743',"Le mariage de Loui
   ('temoin','Les signatures',"Antoine Gaudichon, Claude Gadiot","Le père de la mariée signe.",S(730,1150,[(408,370)],16))],
  apports=[['Lu',"Les mariés et leurs parents."],['Lecture incertaine',"Le nom de la mère du marié."]],
  mots=[['Manouvrier',"Ouvrier payé à la journée."]])
+
+A('bapteme-joseph-vayssade-les-hermaux-1704-07-06',"Le baptême de Joseph Vayssade",
+ "Joseph naît aux Hermaux le 6 juillet 1704. Le curé écrit « Beyssade ». Son acte est le troisième de la page.",[60,555,975,740],
+ [('epoux','L’enfant et ses parents',"L’an mil sept cent quatre a été baptisé Joseph Beyssade, fils à Pierre et à Catherine Teyssier","",S(80,950,[(600,573),(635,608)],15)),
+  ('date','La date',"qui naquit le 6 juillet dite année","",S(420,950,[(631,608)],13)),
+  ('temoin','Le parrain et la marraine',"son parrain a été Joseph […] et la marraine Marie Teyssier","La marraine porte le nom de la mère.",S(80,950,[(668,643)],14))],
+ apports=[['Lu',"La date et les parents."],['À savoir',"Dans cette région, Vayssade, Veyssade et Beyssade sont le même nom."]])
+
+A('deces-de-martin-prevost-1726',"La mort de Martin Prévost",
+ "Martin, manouvrier, meurt le 10 avril 1726. Son acte est au milieu de la page de gauche.",[200,470,750,570],
+ [('date','La date',"Le 10 avril mil sept cent vingt six est décédé et enterré","",S(205,725,[(486,497)],9)),
+  ('epoux','Le défunt',"dans le cimetière de cette paroisse le sieur Martin Prévost, manouvrier, après avoir reçu tous les sacrements","",S(205,725,[(501,515),(515,530)],9)),
+  ('temoin','Les signatures',"Martin Prévost, Louis Prévost","Deux parents signent, dont un autre Martin.",S(205,700,[(548,560)],14))],
+ apports=[['Lu',"La date, le métier et la sépulture."]],
+ mots=[['Manouvrier',"Ouvrier payé à la journée."]])
+
+A('mariage-dantoine-gaudichon-et-anne-de-la-porte-1712',"Le mariage d’Antoine Gaudichon et Anne de La Porte",
+ "Ils se marient le 12 juillet 1712. Leur acte est en bas de la page de gauche, et Antoine signe de sa main.",[205,580,750,770],
+ [('date','La date',"Ce jourd’hui douzième de juillet mil sept cent douze","",S(225,750,[(610,597)],10)),
+  ('epoux','Le marié',"Antoine Godichon, fils de Jean Godichon, de la paroisse de Rozet-Saint-Albin","",S(225,750,[(630,617)],10)),
+  ('epoux','La mariée',"avec Anne de La Porte, fille de Louis de La Porte, de cette paroisse","",S(225,750,[(655,640)],10)),
+  ('temoin','La signature',"Antoine Gaudichon","Son père ou un parent signe à côté.",S(225,750,[(752,735)],14))],
+ apports=[['Lu',"La date, les mariés et leurs pères."]])
+
+A('mariage-de-louis-micheau-et-marguerite-defourneaux-1703',"Le mariage de Louis Micheau et Marguerite Defourneaux",
+ "Ils se marient à la fin de 1703. L’acte est sur la page de gauche, d’une petite écriture serrée.",[200,470,750,590],
+ [('epoux','Le marié',"entre Louis Micheau, fils de feu Thomas et de Marie […]","Le nom de sa mère se lit mal.",S(225,745,[(522,511),(545,532)],9)),
+  ('epoux','La mariée',"et de Marguerite Defourneaux, fille de […] et de Louise Bonnard","",S(225,745,[(564,549)],9))],
+ apports=[['Lu',"Les mariés, le père du marié et la mère de la mariée."],['Lecture incertaine',"La page est difficile : la mère du marié et le père de la mariée."]])
+
+A('mariage-de-martin-prevost-et-louise-de-laitre-1700',"Le mariage de Martin Prévost et Louise de Laistre",
+ "Ils se marient le 9 novembre 1700. Toute la page de gauche est leur acte, et Martin le signe.",[110,100,655,520],
+ [('date','La date',"Ce jourd’hui neuf novembre 1700","",S(225,650,[(134,130)],11)),
+  ('epoux','Le marié',"Martin Prévost, fils de Jean Prévost, manouvrier, et de Simonne Douillet","Deux ancêtres de plus.",S(225,650,[(224,215),(243,234),(262,255)],10)),
+  ('epoux','La mariée',"Louise de Laistre, fille de défunt François de Laistre, manouvrier, et de Jeanne Couteau","Elle est de Nanteuil-sur-Ourcq.",S(225,650,[(335,325),(362,350),(385,374)],11))],
+ apports=[['Lu',"La date, les mariés et leurs quatre parents."]])
+
+A('mariage-jean-almies-x-marguerite-lapise-vebron-1730-11-16',"Le mariage de Jean Almiès et Marguerite Lapize",
+ "Ils se marient à Vébron, dans les Cévennes, le 16 novembre 1730. Leur acte est en bas de la page.",[100,835,950,1010],
+ [('date','La date',"Ce jourd’hui 16 novembre 1730, j’ai béni le mariage","",S(130,560,[(863,880)],12)),
+  ('epoux','Les mariés',"de Jean Almiès avec Marguerite Lapize, les bans ayant été dûment publiés","",S(560,945,[(880,898)],12)+S(130,560,[(894,908)],12)),
+  ('lieu','La promesse',"les parties ayant promis et juré de vivre et mourir dans la religion catholique, apostolique et romaine","Le curé note ce serment : la famille était sans doute d’origine protestante.",S(130,940,[(925,955),(952,983)],12)),
+  ('temoin','Les présents',"présents Charles […], Jean Rossel et autres","",S(130,940,[(978,1002)],12))],
+ apports=[['Lu',"La date, les mariés et le serment."],['Déduit',"L’origine protestante, à partir du serment demandé."]])
+
+A('mariage-joseph-vayssade-x-francoise-rodier-les-hermaux-1732-01-22',"Le mariage de Joseph Vayssade et Françoise Rodier",
+ "Le 22 janvier 1732, Joseph épouse Françoise aux Hermaux. Les lignes du curé montent de gauche à droite.",[100,140,945,640],
+ [('date','La date',"Le 22e janvier 1732 j’ai donné","",S(250,900,[(178,150)],14)),
+  ('epoux','Les mariés',"la bénédiction nuptiale à Joseph Vayssade et Françoise Roudier, du lieu et paroisse des Hermaux","",S(145,905,[(228,160),(282,210)],16)),
+  ('temoin','Les témoins',"en la présence de Joseph Belot, Antoine Roudier, Joseph Boissonnade","",S(145,930,[(462,392),(515,428)],15)),
+  ('lieu','Le contrat',"contrat de mariage reçu par Maître Reversat, notaire de Nogaret","",S(145,925,[(565,480),(606,522)],15))],
+ apports=[['Lu',"La date, les mariés, les témoins et le notaire."],['Piste',"Le contrat chez le notaire Reversat reste à trouver."]])
+
+A('sepulture-francoise-rodier-les-hermaux-1765-03-21',"La mort de Françoise Rodier",
+ "Femme de Joseph Vayssade, elle est enterrée aux Hermaux le 21 mars 1765. Son acte tient en trois lignes au milieu de la page.",[180,530,1050,660],
+ [('epoux','La défunte',"Françoise Rodier, femme à Joseph Vayssade des Hermaux","",S(200,1030,[(560,568)],12)),
+  ('date','La date',"a été enterrée le vingt un mars mil sept cent soixante cinq","La date de l’enterrement.",S(200,1030,[(598,600),(636,636)],12))],
+ apports=[['Lu',"La date et le mari."]])
+
+A('sepulture-joseph-vayssade-les-hermaux-1776-05-26',"La mort de Joseph Vayssade",
+ "Joseph meurt le 25 mai 1776, à soixante-dix ans environ. Son acte ouvre la page.",[130,120,1020,270],
+ [('epoux','Le défunt',"Joseph Vayssade, âgé de septante ans ou environ","Né en 1704, il en avait en réalité soixante et onze.",S(150,1010,[(150,163)],13)),
+  ('date','La date',"est décédé le vingt cinquième mai mil sept cent septante six et enterré le lendemain","",S(150,1010,[(181,196)],13)),
+  ('temoin','Les témoins',"présents Antoine Bordy et Antoine Manhe, illettrés","",S(150,1010,[(212,230),(240,245)],13))],
+ apports=[['Lu',"La date, l’âge et les témoins."]],
+ mots=[['Septante',"Soixante-dix, encore dit ainsi dans le Midi à l’époque."]])
