@@ -1623,10 +1623,22 @@ Louise Couillard est la femme de Charles Champenois. Elle a un fils en 1651, une
 Marin Champenois, de Dhuisy, fait baptiser des fils avec Antoinette Josset de 1620 à 1633. Il est probablement le grand-père de Jeanne.
 @antjosset
 Antoinette Josset, femme de Marin Champenois, est nommée aux baptêmes de leurs fils à Dhuisy entre 1620 et 1633.
+@vnoel
+Vincent Noël, laboureur à Vendrest, est baptisé en 1635. Il épouse Catherine Lavoisier en 1661, puis Marie Poncet en 1679. Il est enterré à Dhuisy en septembre 1709 : quatre de ses fils signent.
+@clavoisier
+Catherine Lavoisier épouse Vincent Noël à Vendrest en 1661. Elle meurt en mars 1679, à quarante ans environ, la veille du baptême de son fils Simon.
+@fnoel
+François Noël épouse Marie Morin à Vendrest en 1634. Il meurt en mars 1679, à soixante-dix ans environ.
+@mmorin
+Marie Morin épouse François Noël à Vendrest en 1634 et fait baptiser leur fils Vincent l’année suivante.
+@pierreg
+Pierre Girault, manouvrier à Dhuisy, meurt en février 1677, à quarante ans environ. Il laisse sa femme Marie Cornet et leurs fils Lambert et Michel.
+@mcornet
+Marie Cornet, veuve de Pierre Girault depuis 1677, est enterrée à Dhuisy en janvier 1708, à soixante-quinze ans environ.
 @mlallemand
 Médard Lallement vient du diocèse de Reims. Il est cordonnier à Montreuil-aux-Lions quand il épouse Jeanne Champenois, en 1698, puis s’installe à Dhuisy. Il y meurt subitement en avril 1746, vers 71 ans.
 @michelg
-Michel Girault est manouvrier à Dhuisy. Veuf de Marie Poupart, il consent en 1743 au mariage de sa fille Madeleine.
+Michel Girault, manouvrier à Dhuisy, fils de Pierre et de Marie Cornet, épouse Marie Poupart en 1701. Leur fille Madeleine naît en 1717.
 @claudefc
 Claude Fallet naît à Vendrest le 9 novembre 1724. Orphelin et mineur, il épouse Madeleine Maillard à Dhuisy en janvier 1747, avec son oncle maternel François Vol pour curateur. Leur fils Claude naît en 1748. Il ne signe pas.
 @mmaillard
@@ -1650,7 +1662,7 @@ Pierre Maillard est baptisé à Dhuisy le 30 janvier 1649. En 1672, il y épouse
 @mjosset
 Marie Josset, fille de Sanson Josset et de Louise Joly, épouse Pierre Maillard à Dhuisy en 1672. Leur fils Pierre naît en 1676.
 @mnoel
-Madeleine Noel épouse Pierre Maillard à Dhuisy en 1703, assistée de ses frères Jean et Simon. En 1747, veuve, elle consent au mariage de sa fille Madeleine.
+Madeleine Noël est baptisée à Vendrest en juillet 1677. Sa mère meurt quand elle a un an et demi, et son père se remarie la même année. Elle épouse Pierre Maillard à Dhuisy en 1703, assistée de ses frères Jean et Simon.
 @vguidet
 Vincent Guidet est manouvrier à Courmont. Avec Marie Anne Vaudron, il a un fils, Nicolas, né en 1739. Il meurt le 27 octobre 1750, à 56 ans environ. Ses parents ne sont pas trouvés : le registre a des lacunes.
 @mavaudron

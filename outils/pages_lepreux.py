@@ -479,3 +479,107 @@ P('champenois-deces-1691','champenois-deces-1691-dhuisy',"Dhuisy, 1691 : la mort
   ('inhume','lieu','L’enterrement',"inhumé le mardy 20me … dans le cimetière de St Nicolas de Dhuisy","",[b(300,43,684,36,9),b(149,62,400,57,9)])],
  ["{date|Le lundi 19 novembre 1691 est décédé} {mort|Charles Champenois}, {age|âgé de soixante ans ou environ}, et a été {inhume|inhumé le mardi 20 du même mois dans le cimetière de Saint-Nicolas de Dhuisy}, par moi prêtre curé soussigné."],
  lieu='Dhuisy (Seine-et-Marne)',date='1691',apports=[['Nouveau',"La mort du père de Jeanne."]])
+
+P('noel-bapteme-1677','noel-bapteme-1677-vendrest',"Vendrest, 1677 : Madeleine, fille de Vincent Noël",[665,378,1070,462],
+ "Madeleine Noël, qui épousera Pierre Maillard en 1703, est baptisée à Vendrest le 25 juillet 1677. La feuille volante est posée sur le registre de 1679.",
+ [('date','lieu','La date',"Le 25 juillet","L’année est celle du cahier, certifié par le curé en janvier 1678.",[b(672,391,786,392,10)]),
+  ('enfant','epoux','L’enfant',"nommée Magdelaine","",[b(668,408,860,411,10)]),
+  ('parrains','temoin','Parrain et marraine',"par Julien Glay et Marie Lourdelet","",[b(862,411,1028,413,10),b(668,428,838,431,10)]),
+  ('parents','parent','Ses parents',"fille de Vincent Noël et de Catherine Lavoisier","Le prêtre avait d’abord écrit Lourdelet, puis il l’a barré.",[b(842,431,1062,436,10),b(668,447,786,449,10),b(972,455,1064,458,10)])],
+ ["{date|Le 25 juillet} est née et a été baptisée et {enfant|nommée Madeleine} {parrains|par Julien Glay et Marie Lourdelet}, {parents|fille de Vincent Noël et de Catherine Lavoisier}."],
+ lieu='Vendrest (Seine-et-Marne)',date='1677',apports=[['Nouveau',"La naissance de Madeleine et le nom de sa mère."]])
+
+P('noel-mariage-1661','noel-mariage-1661-vendrest',"Vendrest, 1661 : Vincent et Catherine",[495,600,838,648],
+ "Le 15 octobre 1661, Vincent Noël épouse Catherine Lavoisier à Vendrest. L’acte tient en trois lignes et ne nomme pas leurs parents.",
+ [('date','lieu','La date',"Le quinzième octobre 1661","",[b(562,612,730,614,8)]),
+  ('epoux','epoux','Le marié',"Vincent Noël","",[b(500,626,592,627,8)]),
+  ('epouse','epoux','La mariée',"Catherine Lavoisier","",[b(594,627,712,629,8)]),
+  ('paroisse','lieu','La paroisse',"tous deux de la paroisse","",[b(714,629,832,631,8),b(500,640,560,640,7)])],
+ ["{date|Le quinzième octobre 1661} a été célébré le mariage de {epoux|Vincent Noël} et de {epouse|Catherine Lavoisier}, {paroisse|tous deux de la paroisse dudit lieu}."],
+ lieu='Vendrest (Seine-et-Marne)',date='1661',apports=[['Nouveau',"Le mariage des parents de Madeleine."]])
+
+P('noel-bapteme-1635','noel-bapteme-1635-vendrest',"Vendrest, 1635 : la naissance de Vincent",[172,682,628,748],
+ "Vincent Noël est baptisé à Vendrest en août 1635, dix mois après le mariage de ses parents.",
+ [('date','lieu','La date',"Le onzième","Le mois d’août est écrit en tête de colonne.",[b(178,701,236,699,9)]),
+  ('enfant','epoux','L’enfant',"fut baptisé Vincent, fils","",[b(245,699,455,694,9)]),
+  ('parents','parent','Ses parents',"de François Noël et de Marie Morin","",[b(470,694,620,690,9),b(214,722,305,720,9)]),
+  ('parrains','temoin','Parrain et marraine',"le parrain Vincent …, la marraine Marie …","Les noms de famille se lisent mal.",[b(308,720,620,714,9),b(224,737,350,735,8)])],
+ ["{date|Le onzième} {enfant|fut baptisé Vincent, fils} {parents|de François Noël et de Marie Morin}, {parrains|le parrain Vincent […], la marraine Marie […]}."],
+ lieu='Vendrest (Seine-et-Marne)',date='1635',apports=[['Nouveau',"Les parents de Vincent."]])
+
+P('noel-mariage-1634','noel-mariage-1634-vendrest',"Vendrest, 1634 : François et Marie",[678,276,1080,320],
+ "François Noël épouse Marie Morin à Vendrest en octobre 1634. C’est le plus ancien mariage lu dans cette branche.",
+ [('date','lieu','La date',"Le … octobre 1634","Le jour se lit mal.",[b(682,288,802,290,8)]),
+  ('epoux','epoux','Le marié',"François Noël","",[b(692,304,802,306,8)]),
+  ('epouse','epoux','La mariée',"avec Marie Morin","",[b(809,307,918,309,8)]),
+  ('temoins','temoin','Les témoins',"présents tous leurs parents","Aucun n’est nommé.",[b(921,309,1076,312,8)])],
+ ["{date|Le […] octobre 1634} fut administré le sacrement de mariage à {epoux|François Noël} {epouse|avec Marie Morin}, {temoins|présents tous leurs parents}."],
+ lieu='Vendrest (Seine-et-Marne)',date='1634',apports=[['Nouveau',"Une génération de plus."]])
+
+P('noel-deces-1679','noel-deces-1679-vendrest',"Vendrest, mars 1679 : une mort et un baptême",[260,305,665,548],
+ "Catherine Lavoisier meurt le 25 mars 1679, à quarante ans environ. Son fils Simon est baptisé le lendemain.",
+ [('date','lieu','La date',"le même jour","C’est le 25 mars, date de l’acte qui précède.",[b(266,320,420,323,10)]),
+  ('mort','epoux','La défunte',"inhumée au cimetière, Catherine Lavoisier","",[b(266,345,640,354,11),b(266,369,360,371,10)]),
+  ('age','epoux','Son âge et son mari',"âgée de quarante ans, femme de Vincent Noël","",[b(364,371,655,380,11),b(266,395,400,398,10)]),
+  ('simon','temoin','Le lendemain',"le 26 mars a été baptisé Simon","",[b(266,446,655,457,11),b(266,474,330,475,10)]),
+  ('parents','parent','Ses parents',"fils dudit Vincent Noël et de ladite femme Catherine Lavoisier","",[b(366,505,655,514,11),b(266,529,645,540,11)])],
+ ["{date|Le même jour} est décédée et a été {mort|inhumée au cimetière Catherine Lavoisier}, {age|âgée de quarante ans, femme de Vincent Noël} […]","{simon|Le 26 mars a été baptisé et nommé Simon} […] {parents|fils dudit Vincent Noël et de ladite femme Catherine Lavoisier}."],
+ lieu='Vendrest (Seine-et-Marne)',date='1679',apports=[['Nouveau',"La mort de la mère de Madeleine, qui a un an et demi."]])
+
+P('noel-deces-francois-1679','noel-deces-francois-1679-vendrest',"Vendrest, 1679 : la mort de François",[665,498,1040,590],
+ "François Noël meurt le 20 mars 1679, cinq jours avant sa belle-fille Catherine. Ses fils Vincent et Antoine sont là.",
+ [('date','lieu','La date',"Le 20 mars","",[b(668,512,790,512,10)]),
+  ('mort','epoux','Le défunt',"François Noël","",[b(755,533,882,532,10)]),
+  ('age','epoux','Son âge',"âgé de soixante-dix ans","",[b(940,531,1030,529,10),b(676,557,790,556,10)]),
+  ('fils','parent','Ses fils',"ses garçons Vincent et Antoine Noël","",[b(842,556,1025,555,10),b(676,578,1030,576,9)])],
+ ["{date|Le 20 mars} est décédé et a été inhumé au cimetière {mort|François Noël}, qui fut marié, {age|âgé de soixante-dix ans}, en présence de {fils|ses garçons Vincent et Antoine Noël} et du clerc."],
+ lieu='Vendrest (Seine-et-Marne)',date='1679',apports=[['Nouveau',"La mort du grand-père de Madeleine."]])
+
+P('noel-mariage-1679','noel-mariage-1679-germigny',"Germigny, 1679 : Vincent se remarie",[700,95,1130,320],
+ "Huit mois après la mort de Catherine, Vincent Noël, laboureur à Vendrest, épouse Marie Poncet, vingt-cinq ans. Pierre Lavoisier signe parmi les parents.",
+ [('date','lieu','La date',"Le septième de novembre 1679","",[b(738,107,1126,113,9)]),
+  ('epoux','epoux','Le marié',"Vincent Noël, laboureur à Vendrest, quarante ans","En réalité quarante-quatre d’après son baptême.",[b(712,127,1124,130,9),b(712,146,826,147,9)]),
+  ('epouse','epoux','La mariée',"et Marie Poncet, vingt-cinq ans","",[b(860,147,1112,148,9),b(712,163,830,163,9)]),
+  ('temoins','temoin','Les témoins',"Antoine Noël, Pierre Lavoisier, Antoine et Jean Poncet, Jacques Plisson","Tous parents, sans autre précision.",[b(822,182,1124,184,9),b(712,201,1120,203,9),b(712,221,1124,223,9)])],
+ ["{date|Le septième de novembre 1679} ont été mariés {epoux|Vincent Noël, laboureur demeurant à Vendrest, âgé de quarante ans}, {epouse|et Marie Poncet, âgée de vingt-cinq ans}, en présence d’{temoins|Antoine Noël, de Pierre Lavoisier, d’Antoine Poncet, Jean Poncet et Jacques Plisson, tous parents de part et d’autre}."],
+ lieu='Germigny-sous-Coulombs (Seine-et-Marne)',date='1679',apports=[['À vérifier',"Pierre Lavoisier est peut-être le père de Catherine. L’acte ne le dit pas."]])
+
+P('noel-deces-1709','noel-deces-1709-dhuisy',"Dhuisy, 1709 : les fils de Vincent",[105,765,650,872],
+ "Vincent Noël est enterré à Dhuisy le 18 septembre 1709. Jean, Roch, Simon et François signent.",
+ [('date','lieu','La date',"Ce 18 septembre 1709","",[b(112,791,400,781,10)]),
+  ('mort','epoux','Le défunt',"Vincent Noël","",[b(112,815,262,809,10)]),
+  ('age','epoux','Son âge',"âgé de 78 ans ou environ","Son baptême lui en donne 74.",[b(266,809,450,801,10)]),
+  ('fils','parent','Ses fils',"Jean, Roch, Simon et François Noël","",[b(465,801,640,792,10),b(128,845,640,813,11)]),
+  ('sign','temoin','Les signatures',"Jean Noël, Roch Noël, François Noël","",[b(215,862,590,838,11),b(420,858,580,852,9)])],
+ ["{date|Ce 18 septembre 1709} a été inhumé dans le cimetière {mort|Vincent Noël}, {age|âgé de 78 ans ou environ}, en présence de {fils|Jean, Roch, Simon et François Noël, ses fils}, qui ont signé : {sign|Jean Noël, Roch Noël, François Noël}."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1709',apports=[['Nouveau',"Trois frères ou demi-frères de plus pour Madeleine."]])
+
+P('girault-mariage-1701','girault-mariage-1701-dhuisy',"Dhuisy, 1701 : Michel et Marie",[160,272,675,398],
+ "Le 27 novembre 1701, Michel Girault épouse Marie Poupart. Chacun vient avec sa mère et un frère.",
+ [('date','lieu','La date',"Ce 27 novembre 1701","",[b(170,296,420,289,10)]),
+  ('epoux','epoux','Le marié',"Michel Girault, assisté de sa mère","La mère n’est pas nommée.",[b(172,323,475,311,11)]),
+  ('frere','temoin','Son frère',"Lambert Girault, son frère","",[b(482,311,670,303,11),b(172,349,232,346,10)]),
+  ('epouse','epoux','La mariée',"et Marie Poupart, assistée de sa mère","",[b(236,345,500,333,11)]),
+  ('famille','temoin','Sa famille',"Louis Poupart son frère et son parrain","",[b(505,333,670,321,11),b(172,370,505,354,11)]),
+  ('sign','temoin','Les signatures',"Lambert Girault, Louis Poupart","",[b(340,378,668,358,12)])],
+ ["{date|Ce 27 novembre 1701} ont été conjoints par lien de mariage {epoux|Michel Girault, assisté de sa mère}, {frere|Lambert Girault son frère}, {epouse|et Marie Poupart, assistée de sa mère}, {famille|Louis Poupart son frère et Michel […] son parrain}, qui ont signé : {sign|Lambert Girault, Louis Poupart}."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1701',apports=[['Nouveau',"La date du mariage."]])
+
+P('girault-deces-1708','girault-deces-1708-dhuisy',"Dhuisy, 1708 : la veuve de Pierre Girault",[685,205,1230,462],
+ "Marie Cornet est enterrée le 17 janvier 1708. Ses fils Lambert et Michel sont là : c’est l’acte qui prouve la filiation de Michel.",
+ [('date','lieu','La date',"Ce 17 janvier 1708","",[b(718,226,1016,219,13)]),
+  ('mort','epoux','La défunte',"à Dhuisy, Marie Cornet","",[b(690,300,915,290,14)]),
+  ('veuve','parent','Son mari',"veuve de défunt Pierre Girault","",[b(920,290,1205,278,14),b(730,342,866,336,14)]),
+  ('age','epoux','Son âge',"âgée de soixante et quinze ans environ","Un arbre en ligne dit 81.",[b(870,336,1205,318,15),b(700,378,880,369,14)]),
+  ('fils','parent','Ses fils',"Lambert et Michel Girault, ses enfants","",[b(968,364,1200,348,14),b(728,410,1016,396,14)])],
+ ["{date|Ce 17 janvier 1708} a été inhumée dans le cimetière de {mort|Dhuisy Marie Cornet}, {veuve|veuve de défunt Pierre Girault}, {age|âgée de soixante et quinze ans ou environ}, en présence de {fils|Lambert et Michel Girault, ses enfants}, témoins qui ont signé."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1708',apports=[['Nouveau',"Les parents de Michel."]])
+
+P('girault-deces-1677','girault-deces-1677-dhuisy',"Dhuisy, 1677 : la mort de Pierre Girault",[622,405,1142,565],
+ "Pierre Girault, manouvrier, est enterré à Dhuisy le 15 février 1677. Son fils Michel est encore un petit enfant.",
+ [('date','lieu','La date',"le quinzième jour de février 1677","",[b(635,415,1128,423,12),b(632,434,1128,437,11)]),
+  ('mort','epoux','Le défunt',"le corps de Pierre Girault","",[b(722,507,1052,502,12)]),
+  ('metier','epoux','Son métier',"manouvrier","",[b(1055,502,1136,500,11)]),
+  ('age','epoux','Son âge',"âgé de quarante ans ou environ","",[b(632,544,948,537,13)])],
+ ["Aujourd’hui {date|quinzième jour du mois de février mil six cent septante-sept} a été décédé et inhumé dans le cimetière de l’église Saint-Nicolas de Dhuisy {mort|le corps de Pierre Girault}, {metier|manouvrier}, {age|âgé de quarante ans ou environ}."],
+ lieu='Dhuisy (Seine-et-Marne)',date='1677',apports=[['Nouveau',"La mort du père de Michel."]])
