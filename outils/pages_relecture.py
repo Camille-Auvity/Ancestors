@@ -820,3 +820,83 @@ A('mariage-antoine-desbordes-x-louise-laurent-saint-sauvier-1776-02-19',"Le mari
   ('temoin','Les proches',"Antoine Desbordes, journalier, oncle de l’époux, et Pierre Laurent, frère de l’épouse","Personne ne sait signer.",[[150,1062,1040,1050,13],[150,1090,1040,1078,13]])],
  apports=[['Lu',"La date, les parents et les proches."]],
  mots=[['Curateur',"Adulte chargé de veiller sur un mineur orphelin."]])
+
+A('mariage-de-pierre-crouzet-et-marie-jeanne-vayssade-1788',"Le mariage de Pierre Crouzet et Marie Jeanne Vayssade",
+ "Ils se marient à Saint-Laurent-d’Olt le 21 octobre 1788. Elle vient des Hermaux, de l’autre côté de la limite avec la Lozère. Leur acte est au milieu de la page.",[120,270,975,805],
+ [('date','La date',"L’an mil sept cent quatre vingt huit et le vingt unième jour du mois d’octobre","",[[150,297,960,289,12],[150,322,400,320,12]]),
+  ('epoux','Le marié',"Pierre Crouzet, travailleur journalier, fils légitime de feu Jacques Crouzet et d’Antoinette Veyres, de Saint-Laurent","Son père est mort.",[[150,347,960,343,12],[150,372,900,368,12]]),
+  ('epoux','La mariée',"Marie Jeanne Vayssade, fille légitime de Jean Vayssade, travailleur, et de Suzanne Almiès, du lieu des Hermaux, diocèse de Mende","",[[150,397,960,395,12],[150,422,900,421,12]]),
+  ('temoin','Les signatures',"les conjoints n’ont su signer","Ni Pierre ni Marie Jeanne ne savent écrire.",[[140,668,850,662,12],[140,696,520,694,12]])],
+ apports=[['Lu',"La date, les parents et les lieux d’origine."]],
+ mots=[['Travailleur',"Dans le Midi, ouvrier de la terre."]])
+
+A('mariage-desbordes-agenin-1814',"Le mariage de Nicolas Desbordes et Marie Agenin",
+ "Nicolas, fils de Jean Desbordes et de Marie Desmoulins, se marie à Leyrat le 31 octobre 1814. L’acte retrace la mort de ses deux parents.",[145,600,910,1095],
+ [('date','La date',"L’an mil huit cent quatorze et le trente un d’octobre","",[[165,628,840,610,15],[165,660,300,657,15]]),
+  ('epoux','Le marié',"Nicolas Desbordes, né en la commune de Saint-Sauvier le trois mai 1787","",[[500,762,900,750,14],[165,802,860,778,14],[165,832,250,830,14]]),
+  ('parent','Ses parents',"fils de Jean Desbordes, décédé à la Léchère le 19 mars 1806, et de Marie Desmoulins, décédée au Chezeau en germinal","Ses parents sont morts tous les deux.",[[250,832,880,814,14],[165,866,860,846,14],[165,898,860,878,14]]),
+  ('epoux','La mariée',"Marie Agenin, née en ce bourg le 8 janvier 1777, fille de Jean Agenin […] et de feue Louise […]","Elle a dix ans de plus que lui.",[[250,975,890,955,14],[165,1008,890,990,14],[165,1040,700,1030,14],[165,1075,890,1055,14]])],
+ apports=[['Lu',"La date, la naissance de Nicolas et la mort de ses parents."]])
+
+A('mariage-jean-desbordes-x-marie-desmoulins-saint-sauvier-1784-11-10',"Le mariage de Jean Desbordes et Marie Desmoulins",
+ "Ils se marient à Saint-Sauvier le 10 novembre 1784. Leur acte commence au milieu de la page.",[180,485,1060,825],
+ [('date','La date',"L’an mil sept cent quatre vingt quatre le dix novembre","",[[230,505,1030,498,13]]),
+  ('epoux','Le marié',"Jean Desbordes, laboureur, âgé de vingt un ans, fils mineur de défunt Annet Desbordes et de défunte Anne Pinon","Orphelin, il a son frère Antoine pour curateur.",[[230,562,1030,555,13],[230,595,1030,592,13],[230,620,500,622,13]]),
+  ('epoux','La mariée',"Marie Desmoulins, âgée de vingt deux ans, domestique, fille de Blaise Desmoulins, tisserand, et de Jeanne Lafaye, de Saint-Palais","",[[500,622,1030,628,13],[230,652,1030,652,13],[230,678,900,682,13]])],
+ apports=[['Lu',"La date, les âges, les métiers et les parents."]],
+ mots=[['Curateur',"Adulte chargé de veiller sur un mineur orphelin."]])
+
+A('mariage-de-pierre-amicheau-et-gilberte-ferrasson-1763',"Le mariage de Pierre Amicheau et Gilberte Ferrasson",
+ "Ils se marient à Saint-Marien le 14 février 1763, le même jour que d’autres couples de la famille. L’acte est sur la page de droite.",[750,470,1310,860],
+ [('date','La date',"L’an mil sept cent soixante trois et le quatorze février","",[[790,497,1270,480,8],[770,518,880,514,8]]),
+  ('epoux','Le marié',"Pierre Amicheau, fils de François Amicheau et de défunte Françoise Paquet","",[[870,565,1295,548,9],[760,585,960,580,9]]),
+  ('epoux','La mariée',"Jeanne Gilberte Ferrasson, fille de Jean Ferrasson et de défunte Gilberte Gesset, de Saint-Pierre-le-Bost","",[[960,580,1295,565,9],[770,603,1295,582,9],[770,622,900,618,9]]),
+  ('temoin','Les autres couples',"Claude Ferrasson avec Françoise Amicheau","Un frère de la mariée épouse une sœur du marié.",[[900,620,1295,605,9],[770,642,1295,625,9]])],
+ apports=[['Lu',"La date et les parents des mariés."],['Lecture incertaine',"Le nom de la mère de la mariée."]])
+
+A('mariage-desjobert-lacoste-1763',"Le mariage de Nicolas Desjobert et Anne Lacoste",
+ "Le 8 février 1763, à Saint-Dizier, le curé marie plusieurs couples dans un seul acte. Nicolas et Anne sont le troisième.",[165,455,745,575],
+ [('epoux','Le marié',"entre Nicolas Desjobert […] fils de Jean Desjobert, marchand, et de défunte Jeanne Charmassier","Son père est marchand.",[[450,473,740,468,8],[250,494,700,486,8],[250,510,560,506,8]]),
+  ('epoux','La mariée',"avec Anne Lacoste, fille de Silvain Lacoste et de Barbe […], tous de cette paroisse","",[[560,505,740,502,8],[250,530,740,522,8],[250,550,600,545,8]])],
+ apports=[['Lu',"Les noms des mariés et de leurs parents."],['Recoupé',"Le baptême d’Anne, en 1733, donne les mêmes parents."]])
+
+A('premier-mariage-de-louis-prevost-avec-marie-antoinette-boivi',"Le premier mariage de Louis Prévost",
+ "À vingt-trois ans, Louis épouse Marie Antoinette Boivin, trente et un ans, le 1er juillet 1755. Devenu veuf, il épousera Angélique Chenu.",[180,85,700,425],
+ [('epoux','Le marié',"Louis Prévost, âgé de vingt et trois ans, fils mineur de Martin Prévost, manouvrier, et de Marie Couet","Il a un tuteur, Jacques Gadiot.",[[200,107,690,99,11],[200,131,690,122,11],[200,154,690,146,11]]),
+  ('epoux','La mariée',"Marie Antoinette Boivin, âgée de trente et un ans, fille de Pierre Boivin et de Marie Lévêque","Huit ans de plus que lui.",[[200,179,690,172,11],[200,201,690,194,11]]),
+  ('date','La date',"célébré […] le premier du mois de juillet mil sept cent cinquante cinq","",[[200,358,690,348,11],[200,388,690,378,11]]),
+  ('temoin','Les témoins',"Jacques Gadiot son tuteur, Joseph Couet son oncle du côté maternel","",[[200,410,690,400,11]])],
+ apports=[['Lu',"La date, les âges, les parents et le tuteur."]],
+ mots=[['Tuteur',"Adulte qui gère les affaires d’un mineur."]])
+
+A('mariage-danne-volle-et-jacques-roche-1819',"Le mariage d’Anne Volle et Jacques Roche",
+ "Anne, fille de Jacques Volle et de Suzanne Chambonnet, se marie à Mézilhac en avril 1819, à quarante-cinq ans. Voici la première page.",[35,295,880,1070],
+ [('date','La date',"L’an mil huit cent dix neuf, et le dix neuf du mois d’avril","",[[70,340,700,325,18],[70,368,200,365,16]]),
+  ('epoux','Le marié',"Jacques Roche, âgé de soixante cinq ans, cultivateur, natif d’Antraigues","",[[70,462,470,452,16],[50,492,800,478,16]]),
+  ('epoux','La mariée',"Anne Volle, de quarante cinq ans, native de Mézilhac, domiciliée au lieu de la Feuille","",[[110,860,300,848,16],[50,885,560,872,16],[45,915,480,905,16]]),
+  ('parent','Ses parents',"fille majeure de feu Jacques Volle et de feue Suzanne Chambonnet","Ses parents sont morts.",[[45,948,480,936,16],[45,1005,640,995,16]])],
+ apports=[['Lu',"La date, les âges, le hameau et les parents."]])
+
+M06,_a,_b=montage('Mariage-Prevost-Bricoteau-1806-montage.jpg',[(SI+'mariage-de-francois-denis-prevost-et-marie-francoise-bricote-1.jpg',(925,758,1476,975)),(SI+'mariage-de-francois-denis-prevost-et-marie-francoise-bricote-2.jpg',(360,64,906,977))])
+A('mariage-de-francois-denis-prevost-et-marie-francoise-bricote',"Le mariage de François Denis Prévost et Marie Françoise Bricoteau",
+ "Ils se marient à Latilly le 9 décembre 1806. L’acte commence en bas d’une page et continue sur la suivante : les deux morceaux sont mis bout à bout.",[0,0,861,1400],
+ [('date','La date',"L’an mil huit cent six le neuf décembre","",[[0,25,650,15,22]]),
+  ('epoux','Le marié',"François Denis Prévost, né le quatorze mai 1771 à Nanteuil-sur-Ourcq, fils majeur de Denis Prévost et de Geneviève Vallée","Son père est mort en l’an II.",[[20,215,650,207,20],[20,254,651,246,20],[12,312,650,307,24],[12,364,650,356,24],[12,415,650,407,24]]),
+  ('epoux','La mariée',"Marie Françoise Bricoteau, âgée de vingt huit ans, fille de Louis Bricoteau et de Marie Madeleine Lallemand","",[[12,518,690,512,24],[12,624,690,616,24],[12,679,690,669,24],[12,730,690,724,24]])],
+ apports=[['Lu',"La date, la naissance du marié et les parents des deux mariés."]],
+ aide="Les deux pages entières sont dans « Actes ».",f=M06)
+
+A('mariage-jamet-galland-1766',"Le mariage de Marie Galland, sœur de Jeanne",
+ "Le 10 février 1766, à Clugnat, Marie Galland épouse Jean Jamet, un veuf. Elle a les mêmes parents que Jeanne Galland, notre ancêtre.",[190,610,900,940],
+ [('date','La date',"le dix février mil sept cent soixante six","",[[205,655,880,640,14]]),
+  ('epoux','Le marié',"Jean Jammet, veuf de Marie Aufore, du village de Ligaudais","",[[210,818,880,802,14],[210,852,520,844,14]]),
+  ('epoux','La mariée',"Marie Galland, fille de défunt Sébastien Galland et d’Anne Tranchant, du village d’Étables","Son père est mort.",[[520,845,880,838,14],[210,887,880,873,14],[210,920,880,907,14]])],
+ apports=[['Lu',"La date, les mariés et les parents de Marie."],['Déduit',"Mêmes parents que Jeanne : elles sont sœurs."]])
+
+A('mariage-leonard-jomiau-x-marguerite-boutillon-saint-sauvier-1810-02-20',"Le mariage de Léonard Jomiau et Marguerite Boutillon",
+ "Ils se marient à Saint-Sauvier le 20 février 1810. Leur acte commence au milieu de la page.",[180,690,950,1190],
+ [('date','La date',"Le vingt février de l’an mil huit cent dix à neuf heures du matin","",[[200,715,930,700,13]]),
+  ('epoux','Le marié',"Léonard Jomeau, fils majeur de défunt Denis et de Marie Redon, laboureur au Chezeau","Son père Denis est mort en 1807.",[[200,826,930,815,13],[190,854,900,843,13],[190,880,450,878,13]]),
+  ('epoux','La mariée',"Marguerite Boutillon, fille mineure de Marien et de Marie Fromenteau, laboureurs","",[[240,914,930,904,13],[190,945,930,936,13]]),
+  ('lieu','Sa naissance',"le futur époux né en la commune de Treignat le deux mai mil sept cent quatre vingt deux","C’est la date de son baptême, que nous avons.",[[190,1145,944,1135,13],[190,1172,944,1162,13]])],
+ apports=[['Lu',"La date, les parents et la naissance de Léonard."],['Recoupé',"La naissance à Treignat concorde avec l’acte de 1782."]])
