@@ -1255,6 +1255,12 @@ Il est mort quand sa fille se marie, en 1789.
 Orpheline, elle épouse Jean Chaumillat à Bussière-Saint-Georges en 1770, sous l’autorité de son frère Silvain.
 Veuve, elle se remarie avec Silvain Amartin. Elle assiste au mariage de sa fille Françoise en 1789.
 Elle meurt aux Châtaigniers, à Boussac-Bourg, le 10 novembre 1805, à soixante ans.
+@rodaujourdhui
+Laboureur au village de Saint-Avy, il est veuf quand il épouse Jeanne Rousseaud en janvier 1769.
+Leur fille Marie naît en 1771. Il est mort avant 1806.
+@jrousseaud
+Fille de Jean Rousseaud et de Marie Benoît, du village de la Semenadisse, elle épouse Rodolphe Aujourd’hui en 1769.
+Elle est la mère de Marie, née en 1771. Elle est morte avant 1806.
 @brody
 Marie naît à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la Creuse. À 24 ans, elle épouse Jean Furet. Sa mère est morte, son père a 72 ans. Leur fille Marie naît en 1813.
 Son mari meurt en 1829. En 1840, au mariage de sa fille, l'acte lui donne 52 ans. Elle en a 62.
@@ -1419,7 +1425,9 @@ Veuve depuis 1831, elle meurt à La Faye-Chapon le 19 décembre 1840, à 75 ans.
 @jbnadaud
 Jean-Baptiste est cultivateur. Sa fille Françoise naît à Rimondeix, dans la Creuse, en 1799. Il perd sa femme en 1806. Il est nommé au mariage de Françoise, en 1821.
 @maujourdhui
-Elle s'appelle vraiment Aujourd'hui : c'est son nom de famille. Marie meurt à Rimondeix, dans la Creuse, en septembre 1806. Sa fille Françoise a 7 ans.
+Fille de Rodolphe Aujourd’hui et de Jeanne Rousseaud, elle naît au village de Saint-Avy, à Rimondeix, en décembre 1771.
+Elle épouse Jean Nadaud. Leur fille Françoise naît en 1799.
+Elle meurt à Saint-Avy le 20 septembre 1806, et son enfant le même jour.
 @jberth0
 Jean vit aux Courtiaux, à Clugnat. Il assiste au mariage de ses fils Clément, en 1810, et Jean, en 1827. Il est deux fois l'ancêtre de Camille : un fils de Clément a épousé une fille de Jean. Sa maison passe à Antoine Berthomier en 1843.
 À son contrat de mariage, en février 1776, il est manœuvre et apporte 200 livres.

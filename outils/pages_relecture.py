@@ -1897,6 +1897,28 @@ A('deces-catherine-portet-1840','Décès de Catherine Portet',
   ('lieu', 'Le lieu', 'demeurant au lieu de La Faye-Chapon en cette dite commune de Clugnat', '', [[302, 556, 1014, 588], [302, 590, 509, 621]])],
  apports=[['Lu', 'La date, l’âge et le veuvage.']],mots=[])
 
+A('deces-marie-aujourdhui-1806','Décès de Marie Aujourd’hui',
+ 'Marie meurt à Saint-Avy en septembre 1806. Son enfant meurt le même jour : son acte suit le sien. Les deux figurent dans un supplément au registre.',[225,140,1335,308],
+ [('date', 'La date', 'L’an mil huit cent six, le vingt unième jour du mois de septembre', 'L’acte est dressé au lendemain de la mort.', [[230,142,1250,163]]),
+  ('epoux', 'La défunte', 'Marie Aujourd’huy […] épouse de Jean Nadaud', '', [[700,222,1200,245],[240,243,640,265]]),
+  ('parent', 'Ses parents', 'fille de défunt Rodolphe Aujourd’huy et de défunte Jeanne Rousseaud', 'Les deux sont déjà morts en 1806.', [[650,240,1330,264],[240,262,670,285]])],
+ apports=[['Lu', 'La date, le mari et les deux parents.']],mots=[])
+
+A('mariage-aujourdhui-rousseaud-1769','Mariage de Rodolphe Aujourd’hui et Jeanne Rousseaud',
+ 'En janvier 1769, Rodolphe Aujourd’hui, veuf, épouse Jeanne Rousseaud dans la paroisse de Rimondeix.',[805,305,1370,935],
+ [('date', 'La date', 'le dix sept janvier mil sept cent soixante neuf', '', [[810,312,1295,345]]),
+  ('epoux', 'Le marié', 'Rodolphe Aujourd’huy, laboureur, veuf de Léonarde Jeandin, du village de Saint-Avy', 'Le nom de sa première femme est une lecture incertaine.', [[815,375,1345,440]]),
+  ('parent', 'La mariée et ses parents', 'Jeanne Rousseaud, fille de Jean Rousseaud, laboureur, et de défunte Marie Benoist', '', [[815,440,1350,525]]),
+  ('temoin', 'Les présents', 'en présence et du consentement de Léonard Chudet, Antoine Pinet et de Jean […]', 'La suite est à la page suivante.', [[815,870,1360,945]])],
+ apports=[['Lu', 'La date, les mariés et les parents de Jeanne.']],mots=[])
+
+A('bapteme-marie-aujourdhui-1771','Baptême de Marie Aujourd’hui',
+ 'Marie naît au village de Saint-Avy et elle est baptisée le même jour, en décembre 1771.',[140,55,690,295],
+ [('date', 'La date', 'le onze décembre mil sept cent soixante onze', '', [[165,62,685,88]]),
+  ('epoux', 'L’enfant et ses parents', 'Marie Aujourd’huy, fille légitime de Rodolphe Aujourd’huy, laboureur, et de Jeanne Rousseaud sa femme', '', [[165,90,670,185]]),
+  ('temoin', 'Parrain et marraine', 'Jean Rousseaud son grand père et Marie Benoist sa cousine', 'La marraine porte le nom de sa grand-mère.', [[165,188,670,262]])],
+ apports=[['Lu', 'La date, les parents et le grand-père.']],mots=[])
+
 A('naissance-elisabeth-ruchon-1768','Baptême d’Élisabeth Ruchon',
  'Élisabeth naît à Montebras, un village de Soumans, et elle est baptisée le même jour.',[60, 520, 1133, 790],
  [('date', 'La date et le village', 'Le vingt trois avril susdite année est née à Montebras et le même jour a été baptisée', '', [[170, 522, 1115, 560], [170, 552, 1115, 595]]), ('epoux', 'L’enfant', 'Élisabeth Ruchon fille légitime', '', [[320, 590, 1110, 632]]), ('parent', 'Ses parents', 'd’Antoine Ruchon tisserand et de Anne Carat', 'Le nom de la mère se lit « Corat » ici, « Carat » ailleurs.', [[170, 628, 1110, 672]]), ('temoin', 'Parrain et marraine', 'a été son parrain Gilbert Gaynet et la marraine demoiselle Élisabeth Bourdeau', 'Le nom du parrain se lit mal.', [[170, 668, 1115, 712], [170, 712, 1000, 752]])],
