@@ -2046,3 +2046,21 @@ A('bapteme-julienne-brigault-fille-de-pierre-neuilly-saint-front-1690-03-02',"Le
   ('temoin','La signature du père',"Brigault","Il signe ici comme père. Ailleurs sur la page, il signe « Brigault, clerc » au bas des actes d’enterrement.",[[498,530,665,520,20]])],
  apports=[['Lu',"La date, l’enfant, ses parents, le métier du père et sa signature."]],
  mots=[['Clerc',"Homme de la paroisse qui assiste le curé, chante et tient parfois l’école."]])
+
+A('deces-marie-bouchonnet-1838',"La mort de Marie Bouchonnet",
+ "Marie meurt à La Faye le 1er avril 1838, trois ans après son mari. Son acte est le troisième de la double page, en bas à gauche, et il nomme ses parents.",[90,500,720,930],
+ [('date','La date',"L’an mil huit cent trente huit, le deuxième jour du mois d’avril","C’est la déclaration.",[[185,548,545,585]]),
+  ('temoin','Les déclarants',"François Châtelin, trente sept ans, et Mathurin Gaty, trente deux ans, amis de la défunte","Deux voisins, aucun enfant.",[[188,625,558,702]]),
+  ('date','La mort',"le premier jour de ce mois, à cinq heures du matin","",[[190,704,548,722]]),
+  ('epoux','La défunte',"Marie Bouchonnet, âgée de soixante cinq ans, sans profession, à La Faye","Elle serait née vers 1773.",[[190,720,552,755]]),
+  ('parent','Ses parents',"fille de feu Jean Bouchonnet et de feue Anne Combeau","Deux ancêtres de plus.",[[370,754,552,772],[190,768,470,790]]),
+  ('epoux','Son mari',"veuve de Nicolas Darquet, et née en cette commune","Elle est née à Nouzerines.",[[300,785,565,805],[190,802,400,820]])],
+ apports=[['Lu',"La date, l’âge, le mari et les deux parents."]])
+
+A('deces-francoise-doizon-1829',"La mort de Françoise Doizon",
+ "Françoise meurt aux Bracons le 4 novembre 1829, un mois après le mariage de son fils Silvain. L’acte ne nomme pas ses parents.",[760,60,1380,420],
+ [('date','La date',"L’an mil huit cent vingt neuf, le cinquième jour du mois de novembre","C’est la déclaration.",[[890,122,1260,168]]),
+  ('temoin','Les déclarants',"Pierre Chauvet, trente quatre ans, maréchal, gendre de la défunte, et Jean Huguet, soixante cinq ans, son voisin","Lecture des noms à confirmer.",[[890,208,1305,250]]),
+  ('date','La mort',"le quatre de ce mois, à deux heures du soir","",[[1000,250,1295,272]]),
+  ('epoux','La défunte',"Françoise Doizon, âgée de cinquante huit ans, épouse de Jean Aussanaire, demeurant aux Bracons","Elle serait née vers 1771.",[[1000,272,1290,288],[890,284,1290,302]])],
+ apports=[['Lu',"La date, l’âge et le mari."]])

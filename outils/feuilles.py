@@ -974,6 +974,8 @@ deces-silvain-guillot-1801|Décès|Décès de Silvain Guillot|10 juillet 1801|Ch
 deces-jean-aussanaire-1841|Décès|Décès de Jean Aussanaire|1er décembre 1841|Bétête (Creuse)|jaussan fdoizon saussan|Jean Aussanaire meurt au Futheix, chez son gendre, à 78 ans.|Bétête, 4E24/8, acte n° 20|220|https://archives.creuse.fr/_recherche-images/show/7236/image/97261/219/full/2000,/0/default.jpg|1
 naissance-pierre-cholin-1822|Naissance|Naissance de Pierre Cholin|24 septembre 1822|Saint-Marien (Creuse)|pcholin ucholin amoizat|Pierre Cholin naît aux Coussières le 23 septembre 1822.|Saint-Marien, 4E235/6|37|https://archives.creuse.fr/_recherche-images/show/10803/image/101316/36/full/2000,/0/default.jpg|1
 deces-nicolas-darquet-1835|Décès|Décès de Nicolas Darquet|30 juillet 1835|Nouzerines (Creuse)|nidarquet mbouchonnet vdarquet mmartinatd edarquet|L’acte donne le nom de ses parents.|Nouzerines, 4E170/6, acte n° 7|176|https://archives.creuse.fr/_recherche-images/show/9711/image/99833/175/full/2000,/0/default.jpg|1
+deces-marie-bouchonnet-1838|Décès|Décès de Marie Bouchonnet|2 avril 1838|Nouzerines (Creuse)|mbouchonnet nidarquet jbouchonnet acombeau edarquet|L’acte donne le nom de ses parents.|Nouzerines, 4E170/6, acte n° 7|200|https://archives.creuse.fr/_recherche-images/show/9711/image/99833/199/full/2000,/0/default.jpg|1
+deces-francoise-doizon-1829|Décès|Décès de Françoise Doizon|5 novembre 1829|Bétête (Creuse)|fdoizon jaussan saussan|Elle meurt un mois après le mariage de son fils.|Bétête, 4E24/7, acte n° 16|174|https://archives.creuse.fr/_recherche-images/show/7235/image/97260/173/full/2000,/0/default.jpg|1
 '''.strip().split('\n')]
 from pages_manquants import MANQUANTS
 FEUILLES+=MANQUANTS      # contrôle du 01/01/2027 : papiers de l’Excel absents du site

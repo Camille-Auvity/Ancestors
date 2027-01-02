@@ -1289,11 +1289,11 @@ Jeanne est la fille d'un laboureur de Nouzerines. Le 29 janvier 1793, elle épou
 @jaussan
 Jean est cultivateur et propriétaire aux Bracons, un hameau de Bétête. En octobre 1829, il est au mariage de son fils Silvain, couvreur. Devenu veuf de Françoise Doizon, il meurt le 30 novembre 1841, à 78 ans, chez son gendre François Mathurin, au Futheix.
 @fdoizon
-Françoise est la femme de Jean Aussanaire, propriétaire aux Bracons, à Bétête. Elle assiste au mariage de son fils Silvain en octobre 1829. Elle meurt avant novembre 1841 : son mari est alors veuf.
+Françoise est née vers 1771. Elle est la femme de Jean Aussanaire, propriétaire aux Bracons, à Bétête. Elle assiste au mariage de son fils Silvain en octobre 1829, et meurt chez elle un mois plus tard, le 4 novembre, à 58 ans.
 @nidarquet
 Nicolas est né à Saint-Marien vers 1767, fils de Victor Darquet et de Marie Martinat. Propriétaire à La Faye, à Nouzerines, il assiste en 1829 au mariage de sa fille Élisabeth. Il meurt à La Faye le 29 juillet 1835, à 68 ans.
 @mbouchonnet
-Marie est la femme de Nicolas Darquet, qui possède des terres à La Faye, à Nouzerines. Elle assiste au mariage de sa fille Élisabeth, en 1829. On ne connaît pas ses dates.
+Marie est née à Nouzerines vers 1773, fille de Jean Bouchonnet et d’Anne Combeau. Femme de Nicolas Darquet, elle assiste au mariage de sa fille Élisabeth en 1829. Veuve en 1835, elle meurt à La Faye le 1er avril 1838, à 65 ans.
 @gouyet
 Henriette vient de Jalesches, dans la Creuse. Elle est la fille de Jacques Gouyet et de Marguerite Le Cocq, morte avant son mariage. En septembre 1785, elle épouse Léonard Rapinat à Châtelus-Malvaleix. Leur fils Pierre est baptisé en octobre 1786, avec sa grand-mère Jeanne Capton pour marraine.
 Son contrat de mariage lui promet la même part d'héritage qu'à ses frères et sœurs.
@@ -1808,6 +1808,10 @@ La marraine, ce jour-là, déclare ne pas savoir signer.
 Un acte de décès à son nom, au Crouzet, le dit mort en mai 1816 à 70 ans. Le nom de sa femme n'y est pas écrit : c'est très probablement lui.
 @gpasquet
 Gilbert Pasquet a une longue vie pour son temps : il est enterré à Préveranges en juin 1738, à environ 80 ans, veuf de Françoise Debeide. Il avait marié sa fille trois ans plus tôt.
+@jbouchonnet
+Jean est le père de Marie Bouchonnet. On le connaît par l’acte de décès de sa fille, en 1838. Il est alors déjà mort.
+@acombeau
+Anne Combeau est la mère de Marie Bouchonnet. On la connaît par l’acte de décès de sa fille, en 1838. Elle est alors déjà morte.
 '''
 def vies(P):
     o={};k=None
