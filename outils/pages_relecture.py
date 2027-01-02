@@ -2090,3 +2090,27 @@ A('bapteme-marie-catherine-brigault-neuilly-saint-front-1695-01-28',"Le baptême
   ('temoin','Le parrain et la marraine',"le parrein Charles Vign[…] et la marreine Marie Catherine Deschamps","Elle porte les prénoms de sa marraine. La fin du nom du parrain se lit mal.",S(930,1150,[(615,606)],13)+S(645,1105,[(645,639)],13)+S(645,975,[(675,672)],13)),
   ('temoin','La signature du père',"Brigault","Le curé note que le père est présent. Il signe avec un grand paraphe.",[[635,732,925,728,40]])],
  apports=[['Lu',"La date, l’enfant, ses parents et la marraine."],['À savoir',"Marie Catherine a donc vingt-deux ans quand elle épouse Simon Péry, en octobre 1717."]])
+
+A('mariage-gendreau-rabillon-1767',"La double noce du Boischevron",
+ "Le 27 octobre 1767, Étienne Gendreau épouse Anne Rabillon. Le même jour, le frère d’Anne épouse la demi-sœur d’Étienne. L’acte est sur la page de gauche, au milieu.",[80,285,720,600],
+ [('date','La date',"Le vingt sept octobre mil sept cens soixante sept, après les publications","",[[180,292,690,328]]),
+  ('epoux','Le marié',"Étienne Gendreau, laboureur, fils de défunt Claude Gendreau et de défunte Marie Rapin, du village du Boischevron","Deux ancêtres de plus.",[[240,308,690,330],[180,328,690,348]]),
+  ('epoux','La mariée',"Anne Rebillion, fille de défunt Jean Rebillion, laboureur, et de défunte Jeanne Doison, du village de Chestibillion, paroisse de Bétête","Deux autres.",[[375,348,690,370],[180,368,690,390],[180,388,425,412]]),
+  ('parent','L’autre couple',"Jacques Rebillion, frère d’Anne, et Marie Gendreau, fille de Claude Gendreau et de Marguerite Bordat","Claude Gendreau s’était remarié.",[[425,386,690,408],[180,408,690,488]]),
+  ('temoin','Les témoins',"George Combaud, Pierre Jannot, Léonard Doison et Jean Rebillion","Aucun ne sait signer.",[[180,535,690,572]])],
+ apports=[['Lu',"La date, les deux mariés et leurs quatre parents."]])
+
+A('naissance-marie-bouchonnet-1772',"Le baptême de Marie Bouchonnet",
+ "Marie naît à La Faye le dernier jour de février 1772, une année bissextile, et elle est baptisée le lendemain. L’acte est sur la page de gauche.",[60,310,700,450],
+ [('date','La date',"Du dernier février mil sept cent soixante douze, est née, et a été baptisée le premier mars","Le 29 février.",[[150,325,690,368]]),
+  ('parent','Ses parents',"Marie, fille de Jean Bouchonnet, laboureur, et d’Anne Combaud sa femme, du village de La Faye","",[[140,368,690,410]]),
+  ('temoin','Les parrains',"Antoine Larigoderie et Marie Bouchonnet","La marraine porte le nom de la famille.",[[140,408,690,432]])],
+ apports=[['Lu',"La naissance, le village et les parents."]])
+
+A('deces-etienne-gendreau-1807',"La mort d’Étienne Gendreau",
+ "Étienne meurt au Boischevron le 17 avril 1807. Son acte est en haut de la page de gauche. Il ne nomme pas ses parents.",[100,60,710,430],
+ [('date','La date',"L’an mil huit cent sept, le dix huit du mois d’avril","C’est la déclaration.",[[210,105,560,150]]),
+  ('parent','Le déclarant',"Jacques Gendreaux, fils du défunt, âgé de trente trois ans, propriétaire au Boischevron","",[[210,188,600,222]]),
+  ('epoux','Le défunt',"le dix sept de ce mois, est décédé Étienne Gendreaux, âgé de soixante deux ans, homme marié avec Anne Rébillion","Il serait né vers 1745.",[[210,240,620,300]]),
+  ('temoin','Le neveu',"Silvain Rebillon, neveu du défunt, âgé de trente trois ans","Lecture à confirmer.",[[210,300,690,330]])],
+ apports=[['Lu',"La date, l’âge, la femme et le fils."]])

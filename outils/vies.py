@@ -1301,7 +1301,7 @@ Françoise est née vers 1771. Elle est la femme de Jean Aussanaire, propriétai
 @nidarquet
 Nicolas est né à Saint-Marien vers 1767, fils de Victor Darquet et de Marie Martinat. Propriétaire à La Faye, à Nouzerines, il assiste en 1829 au mariage de sa fille Élisabeth. Il meurt à La Faye le 29 juillet 1835, à 68 ans.
 @mbouchonnet
-Marie est née à Nouzerines vers 1773, fille de Jean Bouchonnet et d’Anne Combeau. Femme de Nicolas Darquet, elle assiste au mariage de sa fille Élisabeth en 1829. Veuve en 1835, elle meurt à La Faye le 1er avril 1838, à 65 ans.
+Marie naît à La Faye, à Nouzerines, le 29 février 1772, fille de Jean Bouchonnet et d’Anne Combeau. Femme de Nicolas Darquet, elle assiste au mariage de sa fille Élisabeth en 1829. Veuve en 1835, elle meurt à La Faye le 1er avril 1838.
 @gouyet
 Henriette vient de Jalesches, dans la Creuse. Elle est la fille de Jacques Gouyet et de Marguerite Le Cocq, morte avant son mariage. En septembre 1785, elle épouse Léonard Rapinat à Châtelus-Malvaleix. Leur fils Pierre est baptisé en octobre 1786, avec sa grand-mère Jeanne Capton pour marraine.
 Son contrat de mariage lui promet la même part d'héritage qu'à ses frères et sœurs.
@@ -1455,9 +1455,9 @@ Jean est colon à Fugères, à Boussac-Bourg : il cultive la terre d'un autre et
 @jsavignat
 Jeanne travaille la terre à Boussac-Bourg avec son mari, Jean Bord. L'acte de 1823 la dit « colon », comme lui. Elle est au mariage de sa fille Marie, cette année-là.
 @etgendreau
-Étienne est laboureur à Boischevron, à Nouzerines. Il a au moins quatre enfants. Louise, l'ancêtre de Camille, est baptisée en mai 1779. L'acte de décès de Louise, en 1849, a permis de retrouver ses parents. Le mariage d'Étienne reste introuvable.
+Étienne est né vers 1745, fils de Claude Gendreau et de Marie Rapin. Laboureur à Boischevron, à Nouzerines, il épouse Anne Rabillon en octobre 1767, le jour où sa demi-sœur épouse le frère d’Anne. Louise, l’ancêtre de Camille, est baptisée en mai 1779. Il meurt chez lui le 17 avril 1807, à 62 ans.
 @arabillon
-Anne vit à Boischevron, à Nouzerines, avec Étienne Gendreau. Ses enfants Jacques, Magdeleine, Louise et Silvain naissent à partir de 1772. Au baptême de Louise, en 1779, la marraine s'appelle Louise Rebillon : elle porte le nom d'Anne, écrit un peu autrement.
+Anne vient de Chestibillion, à Bétête. Elle est la fille de Jean Rabillon et de Jeanne Doison, déjà morts quand elle épouse Étienne Gendreau, à Nouzerines, en 1767. Elle vit ensuite à Boischevron, et elle est encore en vie en 1807.
 @mabourdon
 Marie vient du bourg de Malleret. En janvier 1772, elle épouse Barthélemy Thomas à Nouzerines. Le même jour, sa sœur Jeanne épouse Jean, le frère de Barthélemy. Leur mère, veuve, leur donne 200 livres à chacune. Son fils Antoine naît en 1775. Elle est morte avant qu'il se marie, en janvier 1793.
 @jejannot0
@@ -1820,6 +1820,14 @@ Gilbert Pasquet a une longue vie pour son temps : il est enterré à Préverange
 Jean est le père de Marie Bouchonnet. On le connaît par l’acte de décès de sa fille, en 1838. Il est alors déjà mort.
 @acombeau
 Anne Combeau est la mère de Marie Bouchonnet. On la connaît par l’acte de décès de sa fille, en 1838. Elle est alors déjà morte.
+@cgendreau
+Claude vit au Boischevron, à Nouzerines. Il a Étienne avec Marie Rapin, puis Marie avec Marguerite Bordat. Il est mort quand ses deux enfants se marient, en 1767.
+@mrapin
+Marie Rapin est la femme de Claude Gendreau et la mère d’Étienne. Elle est morte avant 1767.
+@jrebillon
+Jean est laboureur à Chestibillion, à Bétête. Il est mort avant le mariage de sa fille Anne, en 1767.
+@jdoison
+Jeanne est la femme de Jean Rabillon, à Chestibillion, et la mère d’Anne. Elle est morte avant 1767.
 '''
 def vies(P):
     o={};k=None
