@@ -1865,6 +1865,23 @@ A('mariage-cholin-chaumillat-1789','Mariage d’André Cholin et de Françoise C
   ('temoin', 'Les témoins', 'en présence de Silvain Martin, de Léonard Gansonnet, de Vincent Vignaud et de Jean Liondor', 'Personne ne sait signer.', [[322, 828, 1030, 859], [322, 859, 1021, 891], [322, 891, 1026, 923]])],
  apports=[['Lu', 'La date, les époux, leurs âges et leurs parents.'], ['Lecture incertaine', 'Le nom de la mère d’André et celui du village.']],mots=[['Item', 'De même : le curé reprend la date de l’acte précédent.']])
 
+A('mariage-chaumillat-chatelain-1770','Mariage de Jean Chaumillat et de Claire Chatelain',
+ 'Seize mois avant la naissance de Françoise, Jean Chaumillat, du village de la Reine, épouse Claire Chatelain. Leurs quatre parents sont morts et l’acte les nomme.',[230, 110, 1385, 800],
+ [('date', 'La date', 'L’an mil sept cent soixante dix, le vingt six février', 'L’acte commence au bas de la page de gauche.', [[254, 727, 699, 748], [254, 745, 425, 766]]),
+  ('epoux', 'Le marié', 'Jean Chaumillat, fils de défunt Jean Chaumillat et de défunte Marguerite Mourat, demeurant au village de la Reine', 'Le nom de sa mère se lit Mourat ou Moutat.', [[811, 131, 1216, 149], [808, 149, 1228, 167], [808, 167, 1280, 186], [808, 187, 1125, 206]]),
+  ('epoux', 'La mariée', 'Claire Chatelain, fille de défunt Jean Chatelain et de défunte Marguerite Collet', 'Au baptême de 1771, la femme de Jean est appelée Marie.', [[1125, 187, 1283, 206], [808, 206, 1283, 226], [808, 226, 1271, 245]]),
+  ('parent', 'Son frère', 'ladite Claire Chatelain procédant sous l’autorité de Silvain Chatelain son frère et curateur, demeurant au village de la Grande Betouille', 'Lecture incertaine pour le nom du village.', [[808, 245, 1277, 265], [808, 265, 1277, 283], [808, 283, 1277, 303]]),
+  ('temoin', 'Les témoins', 'Nicolas Julien beau-frère de la mariée, Claude Molles et Antoine Gamaire cousins germains', '', [[808, 443, 1274, 460], [808, 460, 1274, 477], [808, 477, 1274, 494]])],
+ apports=[['Lu', 'La date, les époux et leurs quatre parents.'], ['Très probable', 'Ce couple est celui des parents de Françoise, née en juin 1771.']],mots=[['Curateur', 'Celui qui assiste un mineur émancipé ou un orphelin.']])
+
+A('deces-marie-chatelain-1805','Décès de Marie Chatelain',
+ 'La mère de Françoise meurt en 1805, à soixante ans, chez Nicolas Amartin. Elle est veuve en dernières noces de Silvain Amartin.',[120, 210, 1205, 785],
+ [('date', 'La date', 'L’an quatorze, le dix neuvième jour du mois de Brumaire', 'Soit le 10 novembre 1805.', [[325, 228, 1065, 268], [325, 272, 560, 312]]),
+  ('epoux', 'La défunte', 'Marie Chatelain âgée de soixante ans, veuve en dernière noce de Silvain Amartin', 'Ses parents ne sont pas nommés.', [[640, 508, 1070, 542], [335, 548, 1160, 585]]),
+  ('temoin', 'Les déclarants', 'Nicolas Amartin et Jean Amartin frères, cultivateurs', '', [[325, 392, 1125, 428], [325, 432, 880, 470]]),
+  ('lieu', 'Le lieu', 'demeurante au lieu des Châtaigniers en cette commune', '', [[320, 627, 1140, 662]])],
+ apports=[['Lu', 'La date, l’âge, le remariage et le lieu.']],mots=[['Brumaire an XIV', 'Mois du calendrier révolutionnaire, ici en novembre 1805.']])
+
 A('naissance-elisabeth-ruchon-1768','Baptême d’Élisabeth Ruchon',
  'Élisabeth naît à Montebras, un village de Soumans, et elle est baptisée le même jour.',[60, 520, 1133, 790],
  [('date', 'La date et le village', 'Le vingt trois avril susdite année est née à Montebras et le même jour a été baptisée', '', [[170, 522, 1115, 560], [170, 552, 1115, 595]]), ('epoux', 'L’enfant', 'Élisabeth Ruchon fille légitime', '', [[320, 590, 1110, 632]]), ('parent', 'Ses parents', 'd’Antoine Ruchon tisserand et de Anne Carat', 'Le nom de la mère se lit « Corat » ici, « Carat » ailleurs.', [[170, 628, 1110, 672]]), ('temoin', 'Parrain et marraine', 'a été son parrain Gilbert Gaynet et la marraine demoiselle Élisabeth Bourdeau', 'Le nom du parrain se lit mal.', [[170, 668, 1115, 712], [170, 712, 1000, 752]])],

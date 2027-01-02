@@ -1247,6 +1247,14 @@ Elle naît au village de la Reine, à Bussière-Saint-Georges, le 9 juin 1771, e
 Orpheline de père, elle épouse André Cholin, un laboureur de vingt-six ans, à Boussac-Bourg en février 1789. Elle a dix-sept ans.
 Veuve, elle se remarie avec Michel Floquet à Boussac-Bourg en octobre 1802. Leur fils Jean naît en 1813.
 Elle meurt au village des Coussières, à Saint-Marien, le 17 novembre 1848.
+@jchaumillat
+Laboureur au village de la Reine, à Bussière-Saint-Georges, il a perdu ses parents quand il épouse Claire Chatelain, le 26 février 1770. Sa fille Françoise naît en juin 1771.
+L’acte de 1771 appelle sa femme Marie : que les deux actes parlent du même couple est très probable.
+Il est mort quand sa fille se marie, en 1789.
+@mchatelain
+Orpheline, elle épouse Jean Chaumillat à Bussière-Saint-Georges en 1770, sous l’autorité de son frère Silvain.
+Veuve, elle se remarie avec Silvain Amartin. Elle assiste au mariage de sa fille Françoise en 1789.
+Elle meurt aux Châtaigniers, à Boussac-Bourg, le 10 novembre 1805, à soixante ans.
 @brody
 Marie naît à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la Creuse. À 24 ans, elle épouse Jean Furet. Sa mère est morte, son père a 72 ans. Leur fille Marie naît en 1813.
 Son mari meurt en 1829. En 1840, au mariage de sa fille, l'acte lui donne 52 ans. Elle en a 62.
