@@ -1219,15 +1219,23 @@ Françoise se marie à 18 ans, en 1779, avec Louis Ripon, un couvreur. Leur fils
 Nicolas naît aux Magnoux, à Préveranges, d'un père sabotier. Il épouse Marie Autissier en février 1788. Il meurt en 1796, à 41 ans. Sa fille Marie en a 2.
 @mautissier
 Marie a environ 27 ans quand elle épouse Nicolas Rétat à Préveranges, en 1788. Elle est veuve huit ans plus tard, avec une petite fille, Marie. Elle meurt à Culan en juillet 1816, deux ans avant le mariage de celle-ci.
+@mdanton
+Marie est la femme d’un laboureur de La Chaume, à Toulx-Sainte-Croix, et la mère de Jean, né en 1766.
+Veuve, elle se remarie avec Antoine Bigouret, qu’elle perd aussi. Le 7 mars 1791, à 53 ans, elle épouse Nicolas Jabot. Le même jour, dans la même église, son fils Jean épouse la fille de Nicolas, et sa fille Marie son fils.
 @chaumillat
-Anne Françoise est veuve d'André Cholin quand elle épouse Michel Floquet à Boussac-Bourg, en octobre 1802. Leur fils Jean naît en 1813. On ne connaît ni ses parents, ni ses dates.
+Elle naît au village de la Reine, à Bussière-Saint-Georges, le 9 juin 1771, et elle est baptisée Françoise. Son père est laboureur ; son oncle paternel est son parrain, sa tante maternelle sa marraine.
+Elle est veuve d’André Cholin quand elle épouse Michel Floquet à Boussac-Bourg, en octobre 1802. Leur fils Jean naît en 1813.
 @brody
 Marie naît à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la Creuse. À 24 ans, elle épouse Jean Furet. Sa mère est morte, son père a 72 ans. Leur fille Marie naît en 1813.
 Son mari meurt en 1829. En 1840, au mariage de sa fille, l'acte lui donne 52 ans. Elle en a 62.
 @jdumery0
-Jean vit à Chazeix, dans la Creuse. Il perd sa première femme, Marie Naboudet, en octobre 1806. Un autre fils naît en 1807, d'Élisabeth Michon. Ses deux fils s'appellent Jean, comme lui. En février 1827, il les marie le même jour, à deux sœurs.
+Jean naît à La Chaume, un village de Toulx-Sainte-Croix, le 30 décembre 1766. Son nom s’écrit alors « Démery ».
+Il se marie quatre fois : avec Marie Jabot en 1791, Gilberte Vincent en 1794, Marie Naboudet en 1799, puis Élisabeth Ruchon en 1808. Ce dernier jour, il reconnaît leur fils Jean, né en 1807.
+Il vit à Chazeix, à Lavaufranche, où il est propriétaire et conseiller municipal. En février 1827, il marie ses deux fils, qui s’appellent Jean tous les deux, le même jour à deux sœurs. Il meurt le 25 décembre de la même année. L’acte lui donne 66 ans : il en avait 60.
 @emichon
-Élisabeth est la seconde compagne connue de Jean Dumery. Leur fils Jean naît en 1807. Elle est morte avant ce fils, qui meurt en mai 1849. Son nom se lit Michon ou Muchon.
+Élisabeth naît à Montebras, un village de Soumans, le 23 avril 1768. Son père est tisserand.
+En 1791, elle est domestique à Chazeix et épouse Jean Vernaudon, un veuf. Il meurt en 1804. En 1807, elle a un fils de Jean Dumery, qui l’épouse en février 1808. Le même jour, son fils Vernaudon se marie lui aussi.
+Elle meurt le 29 décembre 1827, quatre jours après son second mari.
 @ctrompat
 Claude est meunier à Grosleroux, un hameau de Boussac-Bourg, dans la Creuse. Il est propriétaire de deux moulins, l'un pour la farine, l'autre pour les draps de laine, avec une maison et deux hectares et demi, au bord de la Petite Creuse.
 En février 1827, il marie deux de ses filles le même jour, à deux demi-frères. En 1835, ses biens sont partagés en trois. Il meurt au Grosleroux le 1er avril 1840, à soixante et onze ans.
