@@ -1709,3 +1709,34 @@ A('naissance-jean-dumery-lavaufranche-1807-10-03',"La naissance de Jean Dumery",
   ('parent','La mère',"d’Élisabeth Ruchons, propriétaire, demeurant audit lieu de Chazain […] âgée de trente ans","Elle est propriétaire, comme le père.",S(1080,1260,[(530,513)],10)+S(820,1270,[(572,532)],10)),
   ('lieu','La maison',"lequel enfant est né en la maison de ladite Ruchon, située audit lieu de Chazais","",S(820,1275,[(592,552)],10))],
  apports=[['Lu',"La date, l’âge des parents et la reconnaissance."],['Lecture incertaine',"Le nom de la mère et le surnom du père."],['Piste',"Aucun mariage des parents trouvé entre 1806 et 1810."]])
+
+A('mariage-blaise-leclert-x-marie-jeanne-royer-etrepilly-1761-06-30',"Le mariage de Blaise Leclert et Marie Jeanne Royer",
+ "Le 30 juin 1761, à Étrépilly, Blaise, manouvrier à Lucy-le-Bocage, épouse une fille du village. L’acte commence en bas de la page de droite et se termine sur la page suivante.",[705,610,1250,825],
+ [('date','La date',"L’an mille sept cent soixante un, le trentième jour du mois de juin","",S(720,1240,[(631,637)],11)+S(715,760,[(658,658)],11)),
+  ('epoux','Le marié',"Blaise Le Clere, manouvrier, fils majeur de feu Jean Le Clere et de Marie de Lizi, aussi défunte, de la paroisse de Lucy le Bocage","Ses deux parents sont morts.",S(1185,1240,[(662,664)],11)+S(718,1240,[(678,688)],11)+S(718,1005,[(700,705)],11)),
+  ('epoux','La mariée',"Marie Jeanne Royer, fille majeure de François Royer et de feue Marie Anne Trichet, de cette paroisse","Sa mère est morte, son père est présent.",S(1040,1242,[(705,709)],11)+S(718,1225,[(721,724)],11))],
+ apports=[['Lu',"La date, les mariés et leurs quatre parents."],['Preuve',"Cet acte confirme que Blaise est le fils de Jean Leclert. Avant lui, ce lien était seulement probable."]])
+
+A('bapteme-marie-jeanne-royer-etrepilly-1736-02-22',"Le baptême de Marie Jeanne Royer",
+ "Marie Jeanne naît à Étrépilly le 21 février 1736 et reçoit le baptême le lendemain. Son acte est en haut de la page de droite.",[705,50,1260,235],
+ [('date','La date',"L’an mil sept cent trente six, le vingt unième jour du mois de février est née, et le 22e a été baptisée","",S(712,1235,[(74,84)],12)+S(712,1150,[(101,104)],12)),
+  ('epoux','L’enfant',"Marie Jeanne Royer, fille de légitime mariage","",S(1155,1225,[(104,104)],12)+S(712,915,[(127,125)],12)),
+  ('parent','Ses parents',"de François Royer le jeune, manouvrier, et de Marie Anne Trichet, ses père et mère","On dit « le jeune » pour ne pas le confondre avec un autre François Royer du village.",S(915,1205,[(126,121)],12)+S(712,1245,[(152,146)],12))],
+ apports=[['Lu',"La date, l’enfant et ses parents."]])
+
+A('mariage-simon-sebastien-lepreux-x-veronique-crochard-gandelu-1800-02-19',"Le mariage de Simon Sébastien Lepreux et Véronique Crochard",
+ "Le 30 pluviôse an VIII, Simon se remarie à Gandelu. À cette époque, on ne se marie pas dans son village mais au chef-lieu du canton. L’acte commence en bas de la page de gauche.",[200,85,1250,780],
+ [('date','La date',"L’an huit de la République française […] le trente pluviôse, neuf heures du matin","C’est le 19 février 1800.",S(235,645,[(660,644),(685,667)],12)),
+  ('epoux','Le marié',"Simon Sébastien Le Preux, né le trente décembre mil sept cent soixante six, maçon journalier, demeurant à Lucy le Bocage","",S(1185,1238,[(167,165)],11)+S(742,1238,[(205,190),(226,212)],11)),
+  ('parent','Sa première femme',"veuf de défunte Marie Madeleine Le Clere, sa première femme, décédée le cinq thermidor an sept","Elle est morte sept mois plus tôt, le 23 juillet 1799.",S(740,1215,[(247,239)],11)+S(740,885,[(267,265)],11)),
+  ('epoux','La mariée',"Véronique Crochard, née le dix huit février mil sept cent soixante onze","",S(745,1225,[(352,339)],11)+S(745,930,[(376,372)],11)),
+  ('parent','Ses parents',"fille d’Étienne Crochard, manouvrier, demeurant à Champillon, commune de Bussiares, et de Marie Louise Harvy","",S(930,1225,[(371,363)],11)+S(745,1225,[(399,384)],11)+S(745,945,[(421,416)],11))],
+ apports=[['Lu',"La date, les mariés, la première femme et les parents de Véronique."]])
+
+A('bapteme-veronique-crochard-bussiares-1771-02-18',"Le baptême de Véronique Crochard",
+ "Véronique naît et reçoit le baptême le 18 février 1771, à Bussiares. Son acte est le premier de la page de gauche.",[285,40,705,225],
+ [('date','La date',"L’an 1771, le dix huit février est née et a été baptisée solennellement","",S(310,697,[(61,64)],12)),
+  ('epoux','L’enfant',"Véronique, fille d’Estienne","",S(520,697,[(90,92)],12)),
+  ('parent','Ses parents',"Crochart, manouvrier en cette paroisse, et de Marie Louise Harvy, son épouse","",S(300,697,[(116,117)],12)),
+  ('temoin','Le parrain',"Estienne Crochart, qui a signé","Le parrain porte le même nom que le père. C’est peut-être son fils d’un premier mariage.",S(365,605,[(139,139)],11)+S(303,432,[(204,203)],11))],
+ apports=[['Lu',"La date, les parents et le parrain."]])

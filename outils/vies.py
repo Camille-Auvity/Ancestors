@@ -789,6 +789,16 @@ Marianne est la fille d'un propriétaire de Marcols. Elle épouse Jacques Montei
 Pierre est cultivateur à La Feuille, à Mézilhac. Les registres écrivent son nom « Saussabel ». Avec Françoise Ferratier, il a au moins six enfants entre 1811 et 1830. Il meurt chez lui le 19 octobre 1832, à cinquante-deux ans, six semaines après sa fille Marianne.
 @fallet
 Marie Madeleine est la fille de Claude Fallet, ouvrier agricole à Dhuisy, et de Marie Madeleine Lecomte. Elle épouse Michel Lepreux en 1819. Le mariage précise qu'elle ne signe pas. Veuve en 1849, elle vit encore à Germigny en 1851 avec son dernier fils, et elle est à Lucy-le-Bocage en décembre 1852 au mariage de Firmin.
+@simonlep
+Simon Sébastien naît à Lucy-le-Bocage le 30 décembre 1766. Il est maçon et signe « Simon S. Lepreux ». Sa première femme, Marie Madeleine Leclerc, meurt en juillet 1799. Il se remarie le 19 février 1800 avec Véronique Crochard, à Gandelu, où se font alors les mariages du canton. Il est encore en vie en juillet 1828, au mariage de son fils Joseph Protais.
+@vcrochard
+Véronique naît à Bussiares le 18 février 1771. Son père, Étienne, est manouvrier au hameau de Champillon. Elle épouse Simon Sébastien Lepreux, un veuf, en février 1800. Une fille, née en mars 1801, ne vit qu'une heure. Une autre naît en juillet 1802, puis Joseph Protais en 1806. Véronique meurt à Lucy-le-Bocage le 6 septembre 1822.
+@gervaisl
+Gervais est baptisé à Montreuil-aux-Lions le 19 juin 1722. Orphelin de père et de mère, il épouse Geneviève Moureux à Lucy-le-Bocage le 10 novembre 1750. Il travaille à la journée. Son parrain, François Porcher, est encore à ses côtés ce jour-là et signe l'acte.
+@blaisel
+Blaise est baptisé à Lucy-le-Bocage le 30 novembre 1730. Son parrain est son frère aîné, qui s'appelle aussi Blaise. Manouvrier, il épouse Marie Jeanne Royer à Étrépilly le 30 juin 1761. Il est encore là en février 1798, au mariage de sa fille Marie Jeanne.
+@mjroyer
+Marie Jeanne naît à Étrépilly le 21 février 1736. Elle a vingt-cinq ans et a perdu sa mère quand elle épouse Blaise Leclert, en juin 1761. Le couple s'installe à Lucy-le-Bocage. Elle meurt avant le mariage de sa fille, en février 1798.
 @protais
 Joseph Protais naît à Lucy-le-Bocage le 5 juin 1806. Il est maçon, comme son père Simon Sébastien. Le 22 juillet 1828, il épouse Hélène Apoline Leclert. Il est présent en 1852 au mariage de sa fille Zoé, qui épouse un autre Lepreux. En 1856, à environ 50 ans, il est encore cité à la naissance de son petit-fils Joseph.
 @leclert
