@@ -2129,3 +2129,26 @@ A('deces-etienne-gendreau-1807',"La mort d’Étienne Gendreau",
   ('epoux','Le défunt',"le dix sept de ce mois, est décédé Étienne Gendreaux, âgé de soixante deux ans, homme marié avec Anne Rébillion","Il serait né vers 1745.",[[210,240,620,300]]),
   ('temoin','Le neveu',"Silvain Rebillon, neveu du défunt, âgé de trente trois ans","Lecture à confirmer.",[[210,300,690,330]])],
  apports=[['Lu',"La date, l’âge, la femme et le fils."]])
+
+A('deces-marie-doizon-1822',"La mort de Marie Doizon",
+ "Marie meurt le 24 novembre 1822, à Nouzerines. Son acte est en haut de la page de gauche. Il la dit âgée de quatre-vingt-treize ans.",[90,85,630,470],
+ [('date','La date',"L’an mil huit cent vingt deux, le vingt cinquième jour du mois de novembre","C’est la déclaration.",[[120,134,500,177]]),
+  ('temoin','Les gendres',"Antoine Mayet, cinquante ans, et Antoine Thomas, quarante deux ans, tous les deux gendres de la défunte","Antoine Thomas, de La Chinaud, est le mari de sa fille Jeanne.",[[115,217,500,281]]),
+  ('epoux','La défunte',"Marie Doizon, âgée de quatre vingt treize ans, veuve de feu Jean Jannot","L’âge est peut-être grossi. Le village se lit mal.",[[115,291,500,359]])],
+ apports=[['Lu',"La date, l’âge, le mari et deux gendres."],['À savoir',"L’acte ne nomme pas ses parents."]])
+
+A('deces-jean-ladet-1830',"La mort de Jean Ladet",
+ "Jean meurt à Montjoint le 29 janvier 1830. Son acte est en bas de la page de droite.",[720,460,1300,850],
+ [('date','La date',"L’an mil huit cent trente, le trentième jour du mois de janvier","C’est la déclaration.",[[912,531,1277,574]]),
+  ('parent','Ses fils',"Philippe Ladet, trente cinq ans, et Barthélemy Ladet, trente trois ans, propriétaires","Barthélemy est l’ancêtre de Camille.",[[900,611,1277,647]]),
+  ('epoux','Le défunt',"le vingt neuvième jour de ce mois, à onze heures du matin, Jean Ladet, âgé de cinquante sept ans","Il serait né vers 1773.",[[912,649,1267,701]]),
+  ('epoux','Sa femme',"veuf de feue Gilberthe Ladure","",[[900,699,1197,719]])],
+ apports=[['Lu',"La date, l’âge, la femme et deux fils."]])
+
+A('deces-antoinette-lamore-1830',"La mort d’Antoinette Lamore",
+ "Antoinette meurt à La Bétoulière le 15 avril 1830, deux mois et demi après Jean Ladet. Son acte est en haut de la page de droite.",[725,90,1300,440],
+ [('date','La date',"L’an mil huit cent trente, le seizième jour du mois d’avril","C’est la déclaration.",[[917,137,1277,181]]),
+  ('temoin','Les neveux',"Jean et Antoine Mousseau, frères, colons à La Bétoulière, neveux de la défunte","",[[912,214,1277,252]]),
+  ('epoux','La défunte',"le quinzième jour de ce mois, à neuf heures du matin, Antoinette Lamore","",[[912,257,1279,318]]),
+  ('epoux','Son mari',"âgée de soixante dix ans, veuve de feu Jean Bourdeau, colon","",[[912,297,1277,335]])],
+ apports=[['Lu',"La date, l’âge et le mari."],['À savoir',"L’acte ne nomme pas ses parents."]])

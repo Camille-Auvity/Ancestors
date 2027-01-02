@@ -1440,7 +1440,7 @@ Dans son contrat de mariage, elle apporte 90 livres et des meubles.
 @jbourdeau
 Jean est charpentier à Tercillat quand il épouse Antoinette Lamore, en février 1786. Il meurt à Bussière-Saint-Georges, dans la Creuse, le 4 mars 1803. Ses deux filles, appelées toutes les deux Marie, se marient le même jour, le 31 décembre 1814.
 @lacore
-Antoinette épouse Jean Bourdeau à Bussière-Saint-Georges le 27 février 1786, vers 25 ans. Elle vit alors à La Bétoulière. Elle est la mère de Marie, mariée à Gabriel Beaujard en 1814.
+Antoinette épouse Jean Bourdeau à Bussière-Saint-Georges le 27 février 1786, vers 25 ans. Elle vit alors à La Bétoulière. Elle est la mère de Marie, mariée à Gabriel Beaujard en 1814. Veuve depuis 1803, elle meurt à La Bétoulière le 15 avril 1830 ; deux neveux, Jean et Antoine Mousseau, déclarent sa mort.
 @jbourdeau0
 Jean meurt avant le 27 février 1786 : son fils se marie ce jour-là et l'acte le dit défunt.
 @fgaillard
@@ -1450,7 +1450,7 @@ Antoine est laboureur à La Bétoulière, à Bussière-Saint-Georges. En 1786, i
 @fgoutille
 Françoise est la mère d'Antoinette Lamore. L'acte de 1786 écrit son nom « Goustille ».
 @jladet
-Jean est propriétaire à Nouzerines, dans la Creuse, au hameau de Montjoint. Il est veuf quand son fils Barthélemy se marie, en février 1823. Le registre du cadastre y donne une ferme de dix hectares à « Jean Ladet et ses neveux ». On ne sait pas si c'est lui ou un parent du même nom.
+Jean est propriétaire à Nouzerines, dans la Creuse, au hameau de Montjoint. Il est veuf de Gilberte Ladure quand leur fils Barthélemy se marie, en février 1823. Le cadastre donne une ferme de dix hectares à « Jean Ladet et ses neveux » ; on ne sait pas si c’est lui ou un parent du même nom. Il meurt chez lui le 29 janvier 1830, à 57 ans.
 @gladure
 Gilberte est la mère de Barthélemy Ladet, né en 1797. Elle est morte avant février 1823. L'acte la dit morte en l'an III, soit 1794 ou 1795 : c'est impossible, son fils n'était pas né. On l'appelle aussi Berthe.
 @jbord
@@ -1466,7 +1466,7 @@ Marie vient du bourg de Malleret. En janvier 1772, elle épouse Barthélemy Thom
 @jejannot0
 Jean est laboureur à Nouzerines. Sa fille Jeanne naît en 1772. Il est mort avant janvier 1793, quand Jeanne et son frère Pierre se marient le même matin.
 @mdoizon
-Marie est veuve de Jean Jannot, laboureur à Nouzerines. En janvier 1793, elle marie deux enfants le même matin, Pierre puis Jeanne, à une heure d'écart.
+Marie est la femme de Jean Jannot, laboureur à Nouzerines. En janvier 1793, veuve, elle marie deux enfants le même matin, Pierre puis Jeanne, à une heure d’écart. Elle meurt le 24 novembre 1822, dite âgée de 93 ans.
 @leonardr
 Léonard est le fils de Pierre Rapinat et de Catherine Aufort. En janvier 1761, il passe un contrat de mariage chez un notaire de Châtelus ; il est alors laboureur. Le 2 février, à Saint-Dizier-les-Domaines, il épouse Jeanne Capton, qui est veuve. Leur fils Léonard naît en 1763 ; le père est alors métayer.
 On le retrouve laboureur au Batteix, à Châtelus-Malvaleix. Les Rapinat vivent encore dans ce hameau un siècle plus tard. Son fils se marie en 1785. Il est encore en vie en 1792.
