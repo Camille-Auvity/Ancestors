@@ -790,9 +790,9 @@ Pierre est cultivateur à La Feuille, à Mézilhac. Les registres écrivent son 
 @fallet
 Marie Madeleine est la fille de Claude Fallet, ouvrier agricole à Dhuisy, et de Marie Madeleine Lecomte. Elle épouse Michel Lepreux en 1819. Le mariage précise qu'elle ne signe pas. Veuve en 1849, elle vit encore à Germigny en 1851 avec son dernier fils, et elle est à Lucy-le-Bocage en décembre 1852 au mariage de Firmin.
 @protais
-Joseph Protais est maçon. Il est présent en 1852 au mariage de sa fille Zoé, qui épouse un autre Lepreux. En 1856, à environ 50 ans, il est encore cité à la naissance de son petit-fils Joseph.
+Joseph Protais naît à Lucy-le-Bocage le 5 juin 1806. Il est maçon, comme son père Simon Sébastien. Le 22 juillet 1828, il épouse Hélène Apoline Leclert. Il est présent en 1852 au mariage de sa fille Zoé, qui épouse un autre Lepreux. En 1856, à environ 50 ans, il est encore cité à la naissance de son petit-fils Joseph.
 @leclert
-Apolline est la mère de Zoé Lepreux. Elle a environ 50 ans quand sa fille se marie, en décembre 1852. Son prénom est presque effacé sur l'acte : c'est peut-être Hélène.
+Hélène Apoline naît à Lucy-le-Bocage le 15 février 1802. Ses deux parents s'appellent Leclert. Elle a vingt-six ans quand elle épouse Joseph Protais Lepreux, en juillet 1828. Ils sont les parents de Zoé.
 @maldebert
 Marguerite se marie un soir de réveillon, le 31 décembre 1827, à Saint-Laurent-d'Olt, dans l'Aveyron. Elle épouse Louis Crouzet, un fils de maçon. Elle a vingt et un ans, et son père, propriétaire cultivateur, est mort depuis douze ans. Huit jours plus tôt, elle a perdu un premier enfant d’un mois, Louis, dont le père n’est pas nommé. Leur fils Louis naît en 1831.
 Veuve en 1873, elle meurt en janvier 1887. L’acte lui donne 84 ans ; née en 1806, elle en avait 80. Deux voisins vont la déclarer : un ancien instituteur et le chantre de l'église.
@@ -1198,9 +1198,9 @@ Jean vit à Chazeix, dans la Creuse. Il perd sa première femme, Marie Naboudet,
 Élisabeth est la seconde compagne connue de Jean Dumery. Leur fils Jean naît en 1807. Elle est morte avant ce fils, qui meurt en mai 1849. Son nom se lit Michon ou Muchon.
 @ctrompat
 Claude est meunier à Grosleroux, un hameau de Boussac-Bourg, dans la Creuse. Il est propriétaire de deux moulins, l'un pour la farine, l'autre pour les draps de laine, avec une maison et deux hectares et demi, au bord de la Petite Creuse.
-En février 1827, il marie deux de ses filles le même jour, à deux demi-frères. En 1835, ses biens sont partagés en trois. Il est sans doute mort peu avant.
+En février 1827, il marie deux de ses filles le même jour, à deux demi-frères. En 1835, ses biens sont partagés en trois. Il meurt au Grosleroux le 1er avril 1840, à soixante et onze ans.
 @aagenin
-Anne est la femme du meunier Claude Trompat, au moulin de Grosleroux, à Boussac-Bourg. Elle est en vie en février 1827, quand sa fille Gilberte se marie, le même jour qu'une de ses sœurs. Son nom est difficile à lire.
+Anne est la femme du meunier Claude Trompat, au moulin de Grosleroux, à Boussac-Bourg. Elle est en vie en février 1827, quand sa fille Gilberte se marie, le même jour qu'une de ses sœurs. Elle a soixante-huit ans à la mort de son mari, en avril 1840. L'acte écrit son nom « Agenaine ».
 @cadenis
 Catherine naît à La Faye-Chapon, à Clugnat. Elle a environ 4 ans à la mort de son père. En 1808, elle est servante à Gadonnet quand elle épouse Pierre Geoffroy. Leur fils Charles naît en 1814. Elle est encore en vie en 1843, au mariage de ce fils.
 @chdemaison
@@ -1311,9 +1311,9 @@ Marie épouse Gilbert Autissier à Préveranges, en novembre 1755, selon un rele
 Gilberte se marie à Clugnat en février 1768 avec François Floquet, un métayer. C'est une double noce. Leur fils Léonard naît l'année suivante, au domaine de Bussière, et porte le prénom de son grand-père et parrain, Léonard Savignat. Michel, l'ancêtre de Camille, naît en 1775. On l'appelle aussi Berthe.
 Son contrat de mariage la dit héritière de son père, avec son frère René. Elle apporte un coffre et du linge.
 @jfuret0
-Jean est le père d'un autre Jean Furet, né en 1772. Il est en vie en octobre 1802, au mariage de ce fils à Saint-Silvain-Bas-le-Roc, dans la Creuse.
+Jean est le fils d'André, métayer à La Roche. Il épouse Jeanne Bourseaud le 31 janvier 1769, à Saint-Silvain-Bas-le-Roc, le même jour qu'un autre couple. Ils ont au moins trois fils : André en 1770, Pierre en 1771 et Jean en 1772. Il est en vie en octobre 1802, au mariage de ce fils à Saint-Silvain-Bas-le-Roc, dans la Creuse.
 @jbouresse
-Jeanne est la mère de Jean Furet. Elle est en vie au mariage de son fils à Saint-Silvain-Bas-le-Roc, en octobre 1802. Son nom est difficile à lire.
+Jeanne vient de Chazeix, à Lavaufranche. Son père est là le jour de ses noces, en janvier 1769. Elle est en vie au mariage de son fils à Saint-Silvain-Bas-le-Roc, en octobre 1802. Ce jour-là, son nom est écrit « Bouresse ».
 @fbrody
 François est cultivateur à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la Creuse. Il a 72 ans et il est veuf quand sa fille Marie se marie, en octobre 1802.
 @mcapillon
@@ -1351,7 +1351,7 @@ Jeanne meurt aux Courtiaux, à Clugnat, en septembre 1798. Sa fille Anne a 7 ans
 @jvernaudon
 Jean habite au Theix, dans la Creuse. Il assiste au mariage de sa fille Gilberte à Clugnat, en février 1827. On ne connaît pas ses dates.
 @maaupetit
-Marie habite au Theix, dans la Creuse, avec Jean Vernaudon. Elle assiste au mariage de sa fille Gilberte, en février 1827. Une autre ancêtre de Clugnat s'appelle Jeanne Aupetit. Aucun lien n'est connu.
+Marie habite au Theix, dans la Creuse, avec Jean Vernaudon. Elle assiste au mariage de sa fille Gilberte, en février 1827. Elle meurt au Theix le 2 avril 1828, à soixante-douze ans. Une autre ancêtre de Clugnat s'appelle Jeanne Aupetit. Aucun lien n'est connu.
 @dussous
 Marguerite épouse Étienne Beaujard à Bussière-Saint-Georges, en février 1776. Son père, un couvreur de Bétête, est déjà mort. Elle a au moins quatre enfants. Gabriel, l'ancêtre de Camille, naît en 1794. Deux de ses filles s'appellent Marie : on dit « la jeune » pour la seconde.
 Dans son contrat de mariage, elle apporte 90 livres et des meubles.

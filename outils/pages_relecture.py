@@ -1638,3 +1638,70 @@ A('fiche-matricule-francois-auvity',"La fiche militaire de François",
   ('epoux','La réhabilitation',"Réhabilité par arrêt de la cour d’appel de Bourges […] et relevé des incapacités légales de la condamnation à 40 jours de prison pour vol […]","La justice efface les effets de la condamnation. Cette partie, très pâle, se lit mal.",[[84, 504, 882, 616]]),
   ('temoin','La réforme',"Réformé n° 2 par la commission spéciale de réforme de Bourges le 12 août 1891 pour bronchite spécifique.","Il quitte l’armée pour raison de santé.",[[84, 611, 882, 667]])],
  apports=[['Lu',"La peine, les deux régiments, la réhabilitation et la réforme."],['Lecture incertaine',"La date de la réhabilitation et une partie du texte pâle."]],n=2)
+
+A('mariage-gervais-lepreux-x-genevieve-moureux-lucy-1750-11-10',"Le mariage de Gervais Lepreux et Geneviève Moureux",
+ "Le 10 novembre 1750, à Lucy-le-Bocage, Gervais, venu de Montreuil-aux-Lions, épouse Geneviève. Leur acte est en bas de la page de gauche.",[180,305,665,810],
+ [('date','La date',"L’an de grâce mil sept cent cinquante, le dix novembre","",S(195,655,[(329,337),(355,361)],11)),
+  ('epoux','Le marié',"Gervais Lepreux, fils mineur de défunt Martin Lepreux et de défunte Anne Cochon","Il a déjà perdu ses deux parents.",S(195,655,[(421,433),(443,453)],11)),
+  ('lieu','Son village',"de la paroisse de Montreuil aux Lions","Les Lepreux de Lucy viennent donc de là.",S(195,655,[(465,474)],11)),
+  ('epoux','La mariée',"Geneviève Moureux, fille mineure de défunt Louis Moureux et de Marguerite Mera","",S(195,655,[(487,496),(510,520)],11)),
+  ('temoin','Les proches du marié',"Martin Lepreux, frère de l’époux, François Porcher, son parrain, François Cochon, son cousin","François Porcher est bien le parrain nommé au baptême de Gervais en 1722.",S(195,655,[(617,626),(637,646),(656,665)],11)),
+  ('temoin','Les signatures',"François Porcher, François Cochon, Louis Moureux","",S(180,640,[(712,718)],15)+S(330,490,[(732,737)],13))],
+ apports=[['Lu',"La date, les mariés, leurs quatre parents et les témoins."],['Preuve',"Le parrain est le même homme dans l’acte de 1722 : c’est bien le même Gervais."]])
+
+A('mariage-joseph-protais-lepreux-x-helene-apoline-leclert-lucy-1828-07-22',"Le mariage de Joseph Protais Lepreux et Hélène Apoline Leclert",
+ "Le 22 juillet 1828, à Lucy-le-Bocage, un jeune maçon se marie. Ce sont les parents de Zoé. L’acte commence en bas de la page de droite et se termine sur la page suivante.",[665,475,1185,800],
+ [('date','La date',"L’an mil huit cent vingt huit, le vingt deuxième jour du mois de juillet, onze heures du matin","",S(785,1170,[(528,532),(549,551)],11)),
+  ('epoux','Le marié',"Joseph Prothais Le Preux, âgé de vingt deux ans accomplis, maçon","",S(780,1178,[(631,633),(651,654)],11)),
+  ('date','Sa naissance',"né en icelle le cinq juin mil huit cent six","",S(780,1170,[(693,696)],11)),
+  ('parent','Ses parents',"de Simon Sébastien Le Preux, aussi maçon […] et de défunte Véronique Crochard, sa seconde épouse, décédée","Le père est maçon comme son fils. Il s’était marié deux fois.",S(780,1170,[(716,719),(738,741),(761,767)],11))],
+ apports=[['Lu',"La date, l’âge, le métier et les parents du marié."]])
+
+A('mariage-antoine-leclert-x-marie-francoise-guerbette-lucy-1737-10-15',"Le mariage d’Antoine Leclert et Marie Françoise Guerbette",
+ "Le 15 octobre 1737, Antoine épouse Marie Françoise à Lucy-le-Bocage. Leur acte est en bas de la page de gauche.",[165,520,690,840],
+ [('date','La date',"L’an de grâce mil sept cent trente sept, le quinzième jour d’octobre","",S(180,685,[(551,562),(574,585)],11)),
+  ('epoux','Le marié',"Antoine Le Claire, fils de Jean Le Claire et de défunte Geneviève Picourt","Le curé écrit « Le Claire » ; c’est la famille Leclert.",S(510,688,[(636,641)],11)+S(180,688,[(648,660)],11)),
+  ('epoux','La mariée',"Marie Françoise Guerbette, fille de défunt Michel Guerbette et Nicole Bournon","",S(270,688,[(671,681)],11)+S(180,440,[(689,697)],11)),
+  ('temoin','Les signatures',"Jean Leclerc […] marque de l’épouse","La mariée trace une croix.",S(475,582,[(781,786)],11)+S(385,565,[(799,801)],11))],
+ apports=[['Lu',"La date, les mariés et leurs quatre parents."]])
+
+A('mariage-etienne-hubert-leclert-x-marie-marguerite-cochon-lucy-1773-01-12',"Le mariage d’Étienne Hubert Leclert et Marie Marguerite Cochon",
+ "Le 12 janvier 1773, Étienne Hubert épouse Marie Marguerite. C’est le tout premier acte du registre de l’année, sous la page imprimée. Il se termine sur la page suivante.",[700,575,1170,735],
+ [('date','La date',"L’an mil sept cent soixante treize, le mardi douzième jour du mois de janvier","",S(760,1130,[(592,599),(613,615)],8)),
+  ('epoux','Le marié',"Étienne Hubert Leclert […] fils mineur d’Antoine Leclert et de Marie Françoise Guerbette","",S(762,1132,[(631,631),(645,646)],8)),
+  ('epoux','La mariée',"Marie Marguerite Cochon […] fille mineure de défunt Jean Baptiste Cochon et de Marie Anne Delinge","",S(885,1130,[(671,667)],8)+S(762,1130,[(688,685)],8)+S(762,940,[(701,698)],8))],
+ apports=[['Lu',"La date, les mariés et leurs parents."]])
+
+A('bapteme-simon-sebastien-lepreux-lucy-1766-12-30',"Le baptême de Simon Sébastien Lepreux",
+ "Le fils de Gervais et Geneviève est baptisé le jour de sa naissance, le 30 décembre 1766. Son acte est le second de la page de gauche.",[190,355,700,610],
+ [('date','La date',"L’an mil sept cent soixante six, le trente décembre","",S(258,655,[(384,374),(405,396)],11)),
+  ('epoux','L’enfant',"Simon Sébastien, né d’aujourd’hui","",S(250,520,[(426,420)],11)),
+  ('parent','Ses parents',"Gervais Lepreux, manouvrier, et […] Geneviève Moureux, de cette paroisse","Son père travaille à la journée.",S(265,655,[(439,433),(461,454)],10)),
+  ('temoin','Le parrain',"Simon Pierre Moureux, de la paroisse de Bussiar […] qui a signé avec nous","Il porte le nom de la mère. Bussiares est un village voisin.",S(265,655,[(483,471),(503,493)],10)+S(262,545,[(594,578)],12))],
+ apports=[['Lu',"La date, les parents et le parrain."]])
+
+A('mariage-jean-furet-x-jeanne-bourseaud-saint-silvain-1769-01-31',"Le mariage de Jean Furet et Jeanne Bourseaud",
+ "Le 31 janvier 1769, le curé de Saint-Silvain-Bas-le-Roc marie deux couples le même jour. Jean et Jeanne sont le second. L’acte occupe la page de droite et se termine sur la suivante.",[730,235,1290,860],
+ [('date','La date',"Le trente et un janvier mil sept cent soixante neuf","",S(805,1215,[(258,250)],12)),
+  ('epoux','Le marié',"Jean Furet, fils d’André Furet, métayer, et de Françoise Gasty, demeurant tous à La Roche","Le père cultive une terre qui n’est pas à lui et partage la récolte.",S(800,1258,[(464,442),(486,463)],11)),
+  ('epoux','La mariée',"Jeanne Bourseaud, fille de Jean Bourseaud et de Léonarde Ménagier, demeurant tous à Chazeix, paroisse de Lavaufranche","",S(800,1258,[(507,485),(529,505)],11)),
+  ('temoin','Les pères',"[…] d’André Furet, père du second contractant, de Jean Bourseaud, père de la seconde contractante","Les deux pères sont là et donnent leur accord.",S(800,1262,[(821,796)],11)+S(800,960,[(843,836)],10))],
+ apports=[['Lu',"La date, les mariés, leurs quatre parents et leurs hameaux."],['Lecture incertaine',"Le nom Gasty, qui peut aussi se lire Garty."]])
+
+A('deces-claude-trompat-boussac-bourg-1840-04-01',"La mort de Claude Trompat",
+ "Claude meurt au Grosleroux, à Boussac-Bourg, le 1er avril 1840. Son acte est en bas de la page de droite.",[730,495,1310,910],
+ [('date','La date',"L’an mil huit cent quarante, le premier jour du mois d’avril, à deux heures du soir","",S(915,1275,[(539,539),(555,555)],9)),
+  ('epoux','Le défunt',"Claude Trompat, sans profession, âgé de soixante onze ans","Il est mort à quatre heures du matin.",S(915,1305,[(706,713),(725,727)],10)),
+  ('parent','Sa femme',"époux d’Élaine Agenaine, âgée de soixante huit ans","",S(1215,1290,[(727,729)],10)+S(905,1290,[(745,749)],10)),
+  ('lieu','Le hameau',"demeurant au lieu du Grosleroux, en cette commune","",S(905,1285,[(764,769)],10)),
+  ('temoin','Les déclarants',"[…] Montagne […] et Jean Montagne […] tous les deux tisserands","Deux voisins vont prévenir le maire.",S(910,1290,[(622,623),(637,637),(655,658)],10))],
+ apports=[['Lu',"La date, l’âge, le hameau et la femme de Claude."],['Corrigé',"Nous le croyions mort vers 1834."]])
+
+A('naissance-jean-dumery-lavaufranche-1807-10-03',"La naissance de Jean Dumery",
+ "Jean naît à Chazeix, dans la maison de sa mère, le 3 octobre 1807. Ses parents ne sont pas mariés, et son père vient le reconnaître. Son acte est au milieu de la page de droite.",[735,340,1300,715],
+ [('date','La date',"L’an mille huit cent sept […] et le trois du mois d’octobre, à cinq heures du soir","",S(820,1268,[(376,350),(396,369)],10)),
+  ('parent','Le père',"Jean Dumery […] propriétaire, demeurant au lieu Chazain […] âgé de quarante ans","L’acte ajoute un surnom, sans doute « dit le Boit ».",S(1040,1280,[(454,434)],10)+S(820,1280,[(491,454)],10)),
+  ('epoux','L’enfant',"auquel il déclare donner le prénom et nom de Jean Dumeris, se reconnaissant pour être le père de cet enfant","",S(820,1292,[(530,491)],10)+S(820,1010,[(551,537)],10)),
+  ('parent','La mère',"d’Élisabeth Ruchons, propriétaire, demeurant audit lieu de Chazain […] âgée de trente ans","Elle est propriétaire, comme le père.",S(1080,1260,[(530,513)],10)+S(820,1270,[(572,532)],10)),
+  ('lieu','La maison',"lequel enfant est né en la maison de ladite Ruchon, située audit lieu de Chazais","",S(820,1275,[(592,552)],10))],
+ apports=[['Lu',"La date, l’âge des parents et la reconnaissance."],['Lecture incertaine',"Le nom de la mère et le surnom du père."],['Piste',"Aucun mariage des parents trouvé entre 1806 et 1810."]])

@@ -197,7 +197,7 @@ lire('mariage-furet-brody-1802',"Jean Furet épouse Marie Brody, brumaire an XI"
  [285,45,1020,1150],(280,40,1.8421),
  [('date','lieu','La date',"Du quatrième jour du mois de Brumaire, l’an onze","Le 26 octobre 1802.",[(120,85,620,80),(640,85,1000,90)]),
   ('jean','epoux','Le marié',"Jean Furet, âgé de trente ans, né à Saint-Silvain-Bas-le-Roc le vingt neuf mars 1772, cultivateur à La Roche","",[(385,160,1100,150),(80,200,700,185),(80,240,1250,240),(80,285,620,280),(80,310,420,310),(380,315,1330,300)]),
-  ('pj','parent','Les parents du marié',"fils de Jean et de Jeanne Bouresse, ses père et mère","Les grands-parents Furet, vivants en 1802, demeurent aussi à La Roche.",[(555,345,1340,345),(555,385,1340,370),(340,415,770,410)]),
+  ('pj','parent','Les parents du marié',"fils de Jean et de Jeanne Bouresse, ses père et mère","Les grands-parents Furet, vivants en 1802, demeurent aussi à La Roche. Leur acte de 1769 écrit « Bourseaud » pour la grand-mère.",[(555,345,1340,345),(555,385,1340,370),(340,415,770,410)]),
   ('marie','epoux','La mariée',"Marie Brody, fille majeure, âgée de vingt cinq ans, née à La Roussille le vingt neuf avril 1778","",[(775,430,1340,430),(95,480,480,475),(620,480,880,470),(80,520,590,515),(80,550,890,550),(80,590,520,590),(640,590,1100,585),(80,630,370,620),(540,630,900,615)]),
   ('pm','parent','Les parents de la mariée',"fille majeure de François Brody et de défunte Marie Capillon","Marie Capillon est morte avant 1802.",[(440,655,1300,660),(360,690,640,690)]),
   ('pub','lieu','Les bans',"à Saint-Silvain-Bas-le-Roc, le vingt cinq vendémiaire an onze","Les publications précèdent le mariage.",B(0,[(200,810,1260,830),(80,860,560,860)])),
