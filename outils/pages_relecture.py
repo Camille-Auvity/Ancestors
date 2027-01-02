@@ -1901,13 +1901,13 @@ A('deces-marie-aujourdhui-1806','Décès de Marie Aujourd’hui',
  'Marie meurt à Saint-Avy en septembre 1806. Son enfant meurt le même jour : son acte suit le sien. Les deux figurent dans un supplément au registre.',[225,140,1335,308],
  [('date', 'La date', 'L’an mil huit cent six, le vingt unième jour du mois de septembre', 'L’acte est dressé au lendemain de la mort.', [[230,142,1250,163]]),
   ('epoux', 'La défunte', 'Marie Aujourd’huy […] épouse de Jean Nadaud', '', [[700,222,1200,245],[240,243,640,265]]),
-  ('parent', 'Ses parents', 'fille de défunt Rodolphe Aujourd’huy et de défunte Jeanne Rousseaud', 'Les deux sont déjà morts en 1806.', [[650,240,1330,264],[240,262,670,285]])],
+  ('parent', 'Ses parents', 'fille de défunt Christophe Aujourd’huy et de défunte Jeanne Rousseaud', 'Les deux sont déjà morts en 1806.', [[650,240,1330,264],[240,262,670,285]])],
  apports=[['Lu', 'La date, le mari et les deux parents.']],mots=[])
 
-A('mariage-aujourdhui-rousseaud-1769','Mariage de Rodolphe Aujourd’hui et Jeanne Rousseaud',
- 'En janvier 1769, Rodolphe Aujourd’hui, veuf, épouse Jeanne Rousseaud dans la paroisse de Rimondeix.',[805,305,1370,935],
+A('mariage-aujourdhui-rousseaud-1769','Mariage de Christophe Aujourd’hui et Jeanne Rousseaud',
+ 'En janvier 1769, Christophe Aujourd’hui, veuf, épouse Jeanne Rousseaud dans la paroisse de Rimondeix.',[805,305,1370,935],
  [('date', 'La date', 'le dix sept janvier mil sept cent soixante neuf', '', [[810,312,1295,345]]),
-  ('epoux', 'Le marié', 'Rodolphe Aujourd’huy, laboureur, veuf de Léonarde Jeandin, du village de Saint-Avy', 'Le nom de sa première femme est une lecture incertaine.', [[815,375,1345,440]]),
+  ('epoux', 'Le marié', 'Christophe Aujourd’huy, laboureur, veuf de Léonarde Jeandin, du village de Saint-Avy', 'Le curé abrège « Christophe ». Le nom de sa première femme est une lecture incertaine.', [[815,375,1345,440]]),
   ('parent', 'La mariée et ses parents', 'Jeanne Rousseaud, fille de Jean Rousseaud, laboureur, et de défunte Marie Benoist', '', [[815,440,1350,525]]),
   ('temoin', 'Les présents', 'en présence et du consentement de Léonard Chudet, Antoine Pinet et de Jean […]', 'La suite est à la page suivante.', [[815,870,1360,945]])],
  apports=[['Lu', 'La date, les mariés et les parents de Jeanne.']],mots=[])
@@ -1915,9 +1915,24 @@ A('mariage-aujourdhui-rousseaud-1769','Mariage de Rodolphe Aujourd’hui et Jean
 A('bapteme-marie-aujourdhui-1771','Baptême de Marie Aujourd’hui',
  'Marie naît au village de Saint-Avy et elle est baptisée le même jour, en décembre 1771.',[140,55,690,295],
  [('date', 'La date', 'le onze décembre mil sept cent soixante onze', '', [[165,62,685,88]]),
-  ('epoux', 'L’enfant et ses parents', 'Marie Aujourd’huy, fille légitime de Rodolphe Aujourd’huy, laboureur, et de Jeanne Rousseaud sa femme', '', [[165,90,670,185]]),
+  ('epoux', 'L’enfant et ses parents', 'Marie Aujourd’huy, fille légitime de Christophe Aujourd’huy, laboureur, et de Jeanne Rousseaud sa femme', '', [[165,90,670,185]]),
   ('temoin', 'Parrain et marraine', 'Jean Rousseaud son grand père et Marie Benoist sa cousine', 'La marraine porte le nom de sa grand-mère.', [[165,188,670,262]])],
  apports=[['Lu', 'La date, les parents et le grand-père.']],mots=[])
+
+A('mariage-nadaud-aujourdhui-1787','Mariage de Jean Nadaud et Marie Aujourd’hui',
+ 'En janvier 1787, Jean Nadaud, couvreur, épouse Marie Aujourd’hui, qui a seize ans et n’a plus son père.',[250,258,1220,548],
+ [('date', 'La date', 'le vingt trois janvier mil sept cent quatre vingt sept', 'Le curé a corrigé le quantième.', [[262,262,1150,292]]),
+  ('epoux', 'Le marié et ses parents', 'Jean Nadaud couvreur âgé d’environ vingt quatre ans, fils de Jean Nadaud laboureur et de défunte Rose Tixier', '', [[262,294,1200,348]]),
+  ('parent', 'La mariée et ses parents', 'Marie Aujourd’huy âgée de seize ans, fille mineure de feu Christophe Aujourd’huy laboureur et de Jeanne Rousseaud', '', [[262,350,1205,400]]),
+  ('temoin', 'Les présents', 'Jean Nadaud père, Jean Biguet, Jeanne Rousseaud mère et tutrice, Blaise Aujourd’huy oncle paternel', 'Blaise permet de remonter d’une génération.', [[255,468,1200,522]])],
+ apports=[['Lu', 'La date, les âges, les parents et l’oncle.']],mots=[])
+
+A('mariage-nadaud-rousseaud-1788','Mariage de Jean Nadaud et Jeanne Rousseaud',
+ 'Un an après le mariage de leurs enfants, Jean Nadaud et Jeanne Rousseaud, tous deux veufs, se marient à leur tour.',[195,465,935,1062],
+ [('date', 'La date', 'Le vingt neuf janvier mil sept cent quatre vingt huit', '', [[205,470,900,497]]),
+  ('epoux', 'Les mariés', 'Jean Nadaud, veuf de Rose Tixier […] et Jeanne Rousseaud veuve de Christophe Aujourd’huy', 'Le prénom Christophe est ici écrit en entier.', [[200,550,900,665]]),
+  ('temoin', 'Les présents', 'Silvain Billet, Léonard Rousseaud, Gilbert Candoret et Christophe Aujourd’huy', '', [[200,915,900,1025]])],
+ apports=[['Lu', 'La date, les deux veuvages et les témoins.']],mots=[])
 
 A('naissance-elisabeth-ruchon-1768','Baptême d’Élisabeth Ruchon',
  'Élisabeth naît à Montebras, un village de Soumans, et elle est baptisée le même jour.',[60, 520, 1133, 790],

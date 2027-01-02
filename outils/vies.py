@@ -1281,12 +1281,16 @@ Il est mort quand sa fille se marie, en 1789.
 Orpheline, elle épouse Jean Chaumillat à Bussière-Saint-Georges en 1770, sous l’autorité de son frère Silvain.
 Veuve, elle se remarie avec Silvain Amartin. Elle assiste au mariage de sa fille Françoise en 1789.
 Elle meurt aux Châtaigniers, à Boussac-Bourg, le 10 novembre 1805, à soixante ans.
-@rodaujourdhui
+@chraujourdhui
 Laboureur au village de Saint-Avy, il est veuf quand il épouse Jeanne Rousseaud en janvier 1769.
 Leur fille Marie naît en 1771. Il est mort avant 1806.
 @jrousseaud
-Fille de Jean Rousseaud et de Marie Benoît, du village de la Semenadisse, elle épouse Rodolphe Aujourd’hui en 1769.
-Elle est la mère de Marie, née en 1771. Elle est morte avant 1806.
+Fille de Jean Rousseaud et de Marie Benoît, elle épouse Christophe Aujourd’hui en 1769 et a de lui Marie, en 1771.
+Veuve, elle marie sa fille à Jean Nadaud en 1787.
+Un an plus tard, elle épouse le père de son gendre, veuf lui aussi.
+@jeannadaud0
+Laboureur au village de la Semenadisse, il a de Rose Tixier plusieurs enfants, dont Jean, né vers 1763, et Blaise, né en 1767.
+Veuf, il épouse en 1788 Jeanne Rousseaud, la mère de sa bru.
 @brody
 Marie naît à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la Creuse. À 24 ans, elle épouse Jean Furet. Sa mère est morte, son père a 72 ans. Leur fille Marie naît en 1813.
 Son mari meurt en 1829. En 1840, au mariage de sa fille, l'acte lui donne 52 ans. Elle en a 62.
@@ -1449,10 +1453,12 @@ Il meurt à La Faye-Chapon le 5 juillet 1831, à 71 ans.
 Femme d’Étienne Demaison, elle assiste au mariage de son fils Charles en 1821.
 Veuve depuis 1831, elle meurt à La Faye-Chapon le 19 décembre 1840, à 75 ans.
 @jbnadaud
-Jean-Baptiste est cultivateur. Sa fille Françoise naît à Rimondeix, dans la Creuse, en 1799. Il perd sa femme en 1806. Il est nommé au mariage de Françoise, en 1821.
+Couvreur, né vers 1763, fils de Jean Nadaud et de Rose Tixier, du village de la Semenadisse à Rimondeix.
+En janvier 1787, il épouse Marie Aujourd’hui. Leur fille Françoise naît en 1799.
+Veuf en septembre 1806. En 1821, l’acte de mariage de sa fille le nomme Jean-Baptiste.
 @maujourdhui
-Fille de Rodolphe Aujourd’hui et de Jeanne Rousseaud, elle naît au village de Saint-Avy, à Rimondeix, en décembre 1771.
-Elle épouse Jean Nadaud. Leur fille Françoise naît en 1799.
+Fille de Christophe Aujourd’hui et de Jeanne Rousseaud, elle naît au village de Saint-Avy, à Rimondeix, en décembre 1771.
+Orpheline de père, elle épouse Jean Nadaud à quinze ou seize ans, en janvier 1787. Leur fille Françoise naît en 1799.
 Elle meurt à Saint-Avy le 20 septembre 1806, et son enfant le même jour.
 @jberth0
 Jean vit aux Courtiaux, à Clugnat. Il assiste au mariage de ses fils Clément, en 1810, et Jean, en 1827. Il est deux fois l'ancêtre de Camille : un fils de Clément a épousé une fille de Jean. Sa maison passe à Antoine Berthomier en 1843.
