@@ -1972,3 +1972,77 @@ A('deces-nicolas-darquet-1835',"La mort de Nicolas Darquet",
   ('parent','Ses parents',"fils de feu Victor Darquet et de feue Marie Martinat","Deux ancêtres de plus.",[[270,1140,805,1172]]),
   ('lieu','Sa naissance',"né en la commune de Saint-Marien","",[[270,1165,825,1192]])],
  apports=[['Lu',"La date, l’âge, la veuve et les deux parents."]])
+
+A('mariage-jean-bricoteau-x-marguerite-pery-neuilly-saint-front-1745-11-09',"Le mariage de Jean Bricoteau et Marguerite Péry",
+ "Le 9 novembre 1745, Jean épouse Marguerite à Neuilly-Saint-Front, dans la paroisse Saint-Remy. Leur acte est en haut de la page de gauche.",[225,70,670,410],
+ [('date','La date',"L’an 1745, le neuf de novembre","",S(245,520,[(119,106)],11)),
+  ('epoux','Le marié',"Jean Bricaulaux, fils de deffunt Jean Bricaulaux et de Magdeleine Berlin, ses père et mère","Le curé écrit « Bricaulaux » pour Bricoteau. Le père du marié est déjà mort.",S(634,664,[(132,130)],10)+S(246,664,[(168,150)],10)+S(255,600,[(186,170)],10)),
+  ('epoux','La mariée',"et de Marie Marguerite Péry, fille de Simon Péry et de Marie Catherine Brigot, ses père et mère","",S(300,664,[(198,180)],10)+S(255,664,[(217,200)],10)),
+  ('temoin','Les signatures',"L’époux et l’épouse ont déclaré ne sçavoir signer","Deux témoins signent pour eux : Étienne de Biévre et Antoine Bouquet.",S(255,655,[(355,338)],10)+S(325,525,[(371,364)],11)+S(290,490,[(392,383)],12))],
+ apports=[['Lu',"La date, les mariés et leurs quatre parents."],['À savoir',"Le nom de la mère du marié peut aussi se lire « Bertin »."]])
+
+A('bapteme-jean-louis-bricoteau-neuilly-saint-front-1751-06-17',"Le baptême de Jean Louis Bricoteau",
+ "Jean Louis naît et reçoit le baptême le 17 juin 1751, à Neuilly-Saint-Front. Son acte est en bas de la page de gauche.",[130,630,700,850],
+ [('date','La date',"L’an 1751, le jeudy dix sept juin est né et a été baptisé","",S(235,690,[(670,662)],11)+S(245,395,[(696,692)],10)),
+  ('epoux','L’enfant',"Jean Louis","",S(243,345,[(718,716)],10)),
+  ('parent','Ses parents',"fils de Jean Bricoteaux, manouvrier, et de Margueritte Péry, son épouse","",S(350,690,[(716,708)],10)+S(240,605,[(742,735)],10)),
+  ('temoin','Le parrain et la marraine',"le parain a été Pierre Péry ; la maraine, Marie Louise Croch[art]","Pierre Péry porte le nom de la mère. Il signe.",S(250,690,[(764,752)],10)+S(367,482,[(805,796)],12))],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."],['Probable',"Jean Louis est très probablement le Louis Bricoteau mort à Latilly en 1807. Aucun acte ne le dit encore."]])
+
+A('bapteme-marie-madeleine-bricoteau-neuilly-saint-front-1773-11-30',"Le baptême de Marie Madeleine Bricoteau",
+ "Marie Madeleine naît et reçoit le baptême le 30 novembre 1773, à Neuilly-Saint-Front. Son acte, le numéro 85, est en bas de la page de gauche.",[185,560,735,830],
+ [('date','La date',"L’an mil sept cent soixante treize, le trente novembre est née et a été baptisée le même jour","",S(290,722,[(582,577)],11)+S(283,545,[(602,600)],10)),
+  ('epoux','L’enfant',"Marie Magdeleine","",S(430,572,[(621,619)],10)),
+  ('parent','Ses parents',"fille de Louis Bricoteaux, manouvrier, et de Marie Magdeleine Lallemand, ses père et mère de légitime mariage","",S(578,720,[(619,616)],10)+S(283,710,[(649,643)],10)+S(283,722,[(675,668)],11)),
+  ('temoin','Le parrain et la marraine',"le parrain Jean Bricoteaux, la marrainne Marie Jeanne Aubry, qui ont déclaré ne savoir signer","Le parrain est peut-être le grand-père de l’enfant.",S(290,722,[(706,697)],11)+S(283,722,[(736,726)],11))],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."],['À savoir',"À sa mort, en 1813, on lui donne 44 ans. D’après ce baptême, elle en a 39."]])
+
+A('bapteme-marie-anne-rosalie-bricoteau-latilly-1776-01-31',"Le baptême de Marie Anne Rosalie Bricoteau",
+ "Marie Anne Rosalie, sœur de Marie Madeleine, naît à Latilly le 31 janvier 1776. Son acte est en haut de la page de gauche.",[175,65,690,305],
+ [('epoux','L’enfant',"Marie Anne Rosalie","",S(296,445,[(95,92)],10)),
+  ('parent','Ses parents',"fille de Louis Bricoteau, manouvrier à Resson, hameau de cette paroisse, et de Magdeleine Lallemant, sa femme","La famille a quitté Neuilly pour Ressons.",S(450,682,[(91,90)],10)+S(296,680,[(117,111)],10)+S(296,440,[(144,140)],10)),
+  ('date','La date',"est née et a été baptisée le trente un de janvier","L’année, 1776, est en tête du registre.",S(445,684,[(139,133)],10)+S(296,372,[(165,161)],10)),
+  ('temoin','Le parrain',"le parein Estienne Bricoteau, fils mineur de Jacque Bricoteau, chartier à Neuilly St Frond","Encore des Bricoteau de Neuilly.",S(500,684,[(155,151)],10)+S(296,684,[(187,176)],10)+S(296,350,[(208,206)],10))],
+ apports=[['Lu',"La date, l’enfant, ses parents et le parrain."]])
+
+A('bapteme-marie-francoise-victoire-bricoteau-latilly-1778-02-05',"Le baptême de Marie Françoise Victoire Bricoteau",
+ "Marie Françoise Victoire, sœur de Marie Madeleine, est baptisée à Latilly le 5 février 1778. Son acte est au milieu de la page de gauche.",[160,315,685,590],
+ [('epoux','L’enfant',"Marie Françoise Victoire","",S(262,452,[(335,333)],10)),
+  ('parent','Ses parents',"fille de Louis Bricoteau, manouvrier à Resson, hameau de cette paroisse, et de Marie Magdeleine Lallemant, sa femme","",S(455,665,[(333,331)],10)+S(262,665,[(356,352)],10)+S(262,545,[(380,378)],10)),
+  ('date','La date',"est née le quatre février et a été baptisée le cinq","",S(552,668,[(378,375)],10)+S(256,500,[(403,400)],10)),
+  ('temoin','Le parrain',"le parein a été François Lallemant, fils mineur de François Jean Louis Lallemant, manouvrier au Vadon, paroisse de Mongru","Il porte le nom de la mère. C’est peut-être un parent.",S(254,668,[(427,419)],10)+S(250,668,[(456,453)],10)+S(250,402,[(480,476)],10))],
+ apports=[['Lu',"La date, l’enfant, ses parents et le parrain."]])
+
+A('mariage-simon-pery-x-marie-catherine-brigault-neuilly-saint-front-1717-10-19',"Le mariage de Simon Péry et Marie Catherine Brigault",
+ "Le 19 octobre 1717, Simon épouse Marie Catherine à Neuilly-Saint-Front, dans la paroisse Saint-Remy. Leur acte est au milieu de la page de gauche.",[130,360,670,640],
+ [('date','La date',"L’an de grace mil sept cent dix sept, mardi dix neufvième octobre","Un seul ban est publié. Une dispense évite les deux autres.",S(175,645,[(379,374)],11)+S(175,360,[(398,395)],10)),
+  ('epoux','Le marié',"Simon Péry, fils de Simon Péry et de Marie Brisfoteau, ses père et mère","Le nom de sa mère est aussi écrit Briffoteau.",S(378,635,[(476,473)],10)+S(175,568,[(493,488)],10)),
+  ('epoux','La mariée',"et de Marie Catherine Brigault, fille de défunt Pierre Brigault et Julienne Dieu, ses père et mère","Son père est déjà mort.",S(570,630,[(487,486)],10)+S(175,655,[(513,504)],10)+S(175,465,[(528,524)],10)),
+  ('temoin','Les marques',"marque de Simon Péry ; marque de Pierre Péry","Ils dessinent leurs initiales : ils ne savent pas écrire leur nom.",[[150,600,285,610,24]])],
+ apports=[['Lu',"La date, les mariés et leurs quatre parents."],['À savoir',"Quinze mois plus tard, Louis Péry, frère de Simon, épouse Marie Marguerite Brigault, sœur de Marie Catherine."]])
+
+A('deces-julienne-dieu-veuve-de-pierre-brigault-neuilly-saint-front-1721-09-06',"La mort de Julienne Dieu",
+ "Julienne, veuve de Pierre Brigault, meurt à Neuilly-Saint-Front le 6 septembre 1721. Son acte est en bas de la page de gauche.",[100,630,675,815],
+ [('date','La date',"Semedy 6 7bre 1721","« 7bre » veut dire septembre.",S(133,370,[(654,649)],11)),
+  ('epoux','La défunte',"Julienne Dieu, veufve de Pierre Brigaut, agée d’environ soixante cinq ans","Elle serait donc née vers 1656.",S(380,650,[(676,671)],11)+S(128,650,[(697,692)],11)+S(132,178,[(717,715)],10)),
+  ('lieu','L’enterrement',"son corps a été inhumé le même jour, au soir, avec les prières et cérémonies accoutumées","",S(200,640,[(714,709)],11)+S(132,655,[(735,730)],11)),
+  ('parent','Sa famille',"en présence de ses enfans, parens et voisins","",S(200,640,[(755,748)],11)+S(145,210,[(775,773)],10))],
+ apports=[['Lu',"La date, l’âge, le nom du mari et la présence des enfants."]])
+
+A('bapteme-marie-marguerite-pery-neuilly-saint-front-1723-07-18',"Le baptême de Marie Marguerite Péry",
+ "Marie Marguerite reçoit le baptême à Neuilly-Saint-Front le 18 juillet 1723. Son acte est le deuxième de la page de droite.",[675,228,1205,380],
+ [('date','La date',"Dimanche 18 juillet 1723","",S(692,920,[(254,244)],11)),
+  ('epoux','L’enfant',"Marie Marguerite","",S(1095,1180,[(239,236)],10)+S(695,810,[(274,269)],10)),
+  ('parent','Ses parents',"fille de Simon Péry et de Marie Catherine Brigault, mariez ensemble, de cette paroisse","",S(822,1168,[(268,253)],10)+S(692,1190,[(295,272)],11)),
+  ('temoin','Le parrain et la marraine',"Le parrain Étiene de Bierve, marchand bonnetier ; la marraine Marguerite […]","Étienne signe ici. Il signe encore au mariage de sa filleule, en 1745.",S(725,1190,[(312,290)],11)+S(697,930,[(333,319)],11)+S(985,1180,[(354,340)],12))],
+ apports=[['Lu',"La date, l’enfant, ses parents et le parrain."],['Mal lisible',"Le nom de la marraine est taché."]])
+
+A('bapteme-julienne-brigault-fille-de-pierre-neuilly-saint-front-1690-03-02',"Le baptême de Julienne Brigault",
+ "Julienne, sœur aînée de Marie Catherine, reçoit le baptême à Neuilly-Saint-Front le 2 mars 1690. Son acte est au milieu de la page de gauche.",[150,375,675,570],
+ [('date','La date',"Ce jourd’huy deuxième mars 1690","",S(170,545,[(402,404)],12)),
+  ('epoux','L’enfant',"Jullienne","",S(548,630,[(424,420)],10)),
+  ('parent','Ses parents',"fille de Pierre Brigault, clerc, et de Jullienne Dieu, ses père et mère","Le clerc aide le curé à l’église et tient souvent l’école.",S(182,635,[(446,440)],12)+S(182,390,[(466,464)],11)),
+  ('temoin','Le parrain et la marraine',"le parain Vincent Herbelin, la maraine Marguerite Bailleux, lesquels ont signez","",S(400,668,[(467,462)],12)+S(188,650,[(487,482)],12)+S(180,290,[(508,506)],10)),
+  ('temoin','La signature du père',"Brigault","Il signe ici comme père. Ailleurs sur la page, il signe « Brigault, clerc » au bas des actes d’enterrement.",[[498,530,665,520,20]])],
+ apports=[['Lu',"La date, l’enfant, ses parents, le métier du père et sa signature."]],
+ mots=[['Clerc',"Homme de la paroisse qui assiste le curé, chante et tient parfois l’école."]])
