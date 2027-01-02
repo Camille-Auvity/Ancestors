@@ -648,7 +648,7 @@ Barthélemy est domestique dans une ferme quand il se marie, en 1823, puis maço
 @pcholin
 Pierre est cultivateur aux Plats, à Nouzerines, où il meurt à 48 ans, en 1871.
 @jeanfu
-Jean est cultivateur à La Roche, à Saint-Silvain-Bas-le-Roc. Il épouse Marie Brody à l'automne 1802, et meurt à La Roche en mars 1829.
+Jean est baptisé à Saint-Silvain-Bas-le-Roc le 29 mars 1772. Sa marraine est sa grand-mère, Léonarde Ménagier. Il est cultivateur à La Roche. Il épouse Marie Brody à l'automne 1802, et meurt à La Roche en mars 1829.
 @vcotineau
 Vincent est meunier à Préveranges. En 1829, il épouse la fille d'un foulonnier, Marguerite Touzet, 16 ans. En 1872, il vit au moulin de Sauzé avec sept autres personnes, sur trois générations. Son fils François y est meunier, lui aussi. Vincent meurt au moulin en 1874.
 @micotineau
@@ -789,6 +789,28 @@ Marianne est la fille d'un propriétaire de Marcols. Elle épouse Jacques Montei
 Pierre est cultivateur à La Feuille, à Mézilhac. Les registres écrivent son nom « Saussabel ». Avec Françoise Ferratier, il a au moins six enfants entre 1811 et 1830. Il meurt chez lui le 19 octobre 1832, à cinquante-deux ans, six semaines après sa fille Marianne.
 @fallet
 Marie Madeleine est la fille de Claude Fallet, ouvrier agricole à Dhuisy, et de Marie Madeleine Lecomte. Elle épouse Michel Lepreux en 1819. Le mariage précise qu'elle ne signe pas. Veuve en 1849, elle vit encore à Germigny en 1851 avec son dernier fils, et elle est à Lucy-le-Bocage en décembre 1852 au mariage de Firmin.
+@laurentl
+Laurent naît à Lucy-le-Bocage le 10 août 1774. Manouvrier, il épouse Marie Jeanne Leclert le 13 février 1798. Ils sont parents : le grand-père de Marie Jeanne, Jean Leclert, est l'arrière-grand-père de Laurent. Veuf, il se remarie avec Marie Marguerite Rose Sirot. Il est propriétaire quand il meurt dans sa maison, le 25 octobre 1850, à soixante-seize ans. Son fils Étienne Laurent et son gendre Joseph Protais Lepreux déclarent sa mort.
+@mjleclert
+Marie Jeanne naît à Lucy-le-Bocage le 12 avril 1771. Son parrain et sa marraine viennent d'Étrépilly, le village de sa mère. En 1798, elle épouse Laurent Leclert, qui est aussi de sa famille. Elle est là en juillet 1828, au mariage de sa fille Hélène Apoline, et signe l'acte.
+@etienneh
+Étienne Hubert travaille à Latilly quand il épouse Marie Marguerite Cochon à Lucy-le-Bocage, le 12 janvier 1773. Son oncle et parrain, Blaise Leclert, est témoin. Il signe son nom en entier. Il est encore en vie en février 1798, au mariage de son fils Laurent.
+@mmcochon
+Marie Marguerite a vingt-deux ans et habite Essômes quand elle se marie, en janvier 1773. Son père, Jean Baptiste, est déjà mort. Elle signe l'acte de sa main. Sa mère est la marraine de son fils Laurent, en août 1774.
+@antleclert
+Antoine épouse Marie Françoise Guerbette à Lucy-le-Bocage le 15 octobre 1737. Il signe de trois lettres, « ALC ». On retrouve ces initiales en 1758, à l'enterrement de son père. Il est encore là en janvier 1773, au mariage de son fils Étienne Hubert.
+@mfguerbette
+Marie Françoise a perdu son père, Michel, quand elle épouse Antoine Leclert, en octobre 1737. Elle ne sait pas signer. Elle assiste au mariage de son fils Étienne Hubert, en janvier 1773.
+@jeanl
+Jean naît vers 1681. Manouvrier à Lucy-le-Bocage, il a des enfants de deux femmes : Geneviève Picourt, mère d'Antoine, puis Marie de Lizy, mère de Blaise. Il est enterré le 5 juin 1758, à environ soixante-dix-sept ans, devant ses fils François, Antoine et Blaise. Quarante ans plus tard, deux de ses descendants se marient ensemble.
+@gmoureux
+Geneviève est encore mineure quand elle épouse Gervais Lepreux à Lucy-le-Bocage, en novembre 1750. Son père, Louis, est mort. Sa mère s'est remariée avec Étienne Lejeune, qui signe l'acte avec Louis, le frère de la mariée. Son fils Simon Sébastien naît en décembre 1766.
+@martinlep
+Martin vit à Montreuil-aux-Lions avec Anne Cochon. Ils y font baptiser au moins cinq enfants, de 1709 à 1722. Gervais est le dernier que l'on connaît. Martin est mort quand sa fille Marie se marie, en novembre 1734.
+@fraroyer
+François est manouvrier à Étrépilly. On l'appelle « le jeune », car un autre François Royer, vigneron, vit dans le même village. Avec Marie Anne Trichet, il a au moins quatre enfants entre 1728 et 1736. Il est présent en juin 1761, au mariage de sa fille Marie Jeanne.
+@ecrochart
+Étienne est manouvrier à Champillon, un hameau de Bussiares. Sa première femme, Madeleine Collet, meurt en janvier 1768. Il se remarie avec Marie Louise Harvy, et Véronique naît en février 1771. Il est encore en vie en février 1800, au mariage de sa fille.
 @simonlep
 Simon Sébastien naît à Lucy-le-Bocage le 30 décembre 1766. Il est maçon et signe « Simon S. Lepreux ». Sa première femme, Marie Madeleine Leclerc, meurt en juillet 1799. Il se remarie le 19 février 1800 avec Véronique Crochard, à Gandelu, où se font alors les mariages du canton. Il est encore en vie en juillet 1828, au mariage de son fils Joseph Protais.
 @vcrochard

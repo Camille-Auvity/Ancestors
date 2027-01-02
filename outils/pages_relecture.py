@@ -1740,3 +1740,99 @@ A('bapteme-veronique-crochard-bussiares-1771-02-18',"Le baptême de Véronique C
   ('parent','Ses parents',"Crochart, manouvrier en cette paroisse, et de Marie Louise Harvy, son épouse","",S(300,697,[(116,117)],12)),
   ('temoin','Le parrain',"Estienne Crochart, qui a signé","Le parrain porte le même nom que le père. C’est peut-être son fils d’un premier mariage.",S(365,605,[(139,139)],11)+S(303,432,[(204,203)],11))],
  apports=[['Lu',"La date, les parents et le parrain."]])
+
+A('mariage-laurent-leclert-x-marie-jeanne-leclert-lucy-1798-02-13',"Le mariage de Laurent Leclert et Marie Jeanne Leclert",
+ "Le 25 pluviôse an VI, à Lucy-le-Bocage, deux Leclert se marient. L’acte commence sur la page de droite et se termine sur la page suivante.",[705,335,1260,795],
+ [('date','La date',"Aujourd’hui vingt cinquième jour du mois pluviôse, an sixième de la République française","C’est le 13 février 1798.",S(790,1210,[(372,384),(400,404)],11)),
+  ('epoux','Le marié',"Laurent Le Clert, âgé de vingt quatre ans [et] demi, manouvrier, domicilié en la commune de Lucy le Bocage","Il a en réalité vingt trois ans et demi.",S(925,1215,[(529,524)],11)+S(775,1215,[(551,547)],11)),
+  ('parent','Ses parents',"fils majeur d’Étienne Hubert Le Clert, manouvrier, et de Marie Marguerite Cochon, sa femme","",S(1160,1215,[(567,566)],11)+S(772,1215,[(591,587)],11)+S(930,1225,[(611,609)],11)+S(770,862,[(633,633)],11)),
+  ('epoux','La mariée',"Marie Jeanne Le Clert, âgée de vingt sept ans","Elle aura vingt sept ans en avril.",S(980,1210,[(633,631)],11)+S(772,885,[(655,655)],11)),
+  ('parent','Ses parents',"fille majeure de Blaise Le Clert, manouvrier, et de défunte Marie Jeanne Royer, sa femme","Sa mère est déjà morte.",S(925,1215,[(655,651)],11)+S(772,920,[(677,677)],11)+S(1000,1190,[(697,697)],11)+S(768,965,[(721,721)],11))],
+ apports=[['Lu',"La date, les mariés et leurs quatre parents."],['À savoir',"Les mariés sont parents. Jean Leclert, mort en 1758, est le grand-père de Marie Jeanne et l’arrière-grand-père de Laurent. L’acte n’en dit rien."]])
+
+A('naissance-helene-apoline-leclert-lucy-1802-02-15',"La naissance d’Hélène Apoline Leclert",
+ "Hélène Apoline naît à Lucy-le-Bocage le 26 pluviôse an X. Son acte est en haut de la page de droite.",[675,75,1240,545],
+ [('date','La date',"Du vingt sixième jour du mois de pluviôse, l’an dix. Née le vingt six de ce mois, à quatre heures du matin","C’est le 15 février 1802.",S(752,1185,[(136,139)],11)+S(742,1185,[(184,186)],10)+S(742,820,[(200,200)],8)),
+  ('epoux','L’enfant',"Hélène Apoline","",S(755,1050,[(167,163)],11)),
+  ('parent','Ses parents',"fille de Laurent Le Clert, manouvrier, et de Marie Jeanne Le Clert, sa femme","",S(850,1215,[(200,202)],9)+S(1060,1215,[(230,230)],10)+S(742,965,[(253,250)],10)),
+  ('temoin','Les signatures',"A. Delizy, Duclert, Poyart, François Guerbette, L. Le Clert","Le père signe « L. Le Clert ».",S(735,1155,[(410,420),(443,443)],17))],
+ apports=[['Lu',"La date, l’enfant, ses parents et la signature du père."]])
+
+A('deces-laurent-leclert-lucy-1850-10-25',"Le décès de Laurent Leclert",
+ "Laurent meurt chez lui, à Lucy-le-Bocage, le 25 octobre 1850. L’acte porte le numéro 15. Il commence en bas de la page de gauche et finit en haut de la page de droite.",[190,65,1215,790],
+ [('date','La date',"L’an mil huit cent cinquante, le vingt cinquième jour du mois d’octobre","",S(330,695,[(615,613)],11)+S(325,500,[(636,636)],11)),
+  ('temoin','Les déclarants',"Étienne Laurent Leclert, âgé de cinquante ans, propriétaire, et Joseph Protais Lepreux, âgé de quarante quatre ans","Son fils et son gendre.",S(640,695,[(714,714)],10)+S(322,695,[(735,733),(757,753)],11)),
+  ('epoux','Le défunt',"Laurent Leclert, âgé de soixante seize ans, propriétaire, domicilié à Lucy le Bocage, né au même lieu le dix août mil sept cent soixante quatorze","",S(905,1190,[(137,132)],11)+S(793,1190,[(158,155),(179,173)],11)),
+  ('parent','Ses deux femmes',"marié en premières noces à Marie Jeanne Leclert, et en secondes à Marie Marguerite Rose Sirot","",S(1135,1190,[(173,172)],10)+S(793,1195,[(199,194)],11)+S(793,1060,[(219,215)],11)),
+  ('parent','Ses parents',"fils de défunt Étienne Hubert Leclert et de défunte Marie Marguerite Cochon","",S(1140,1195,[(232,231)],10)+S(793,1195,[(256,251)],11)+S(793,925,[(276,274)],11))],
+ apports=[['Lu',"La date, l’âge, les deux mariages et les parents de Laurent."]])
+
+A('bapteme-laurent-leclert-lucy-1774-08-10',"Le baptême de Laurent Leclert",
+ "Laurent naît et reçoit le baptême le 10 août 1774, à Lucy-le-Bocage. Son acte est en bas de la page de droite.",[690,490,1180,715],
+ [('date','La date',"L’an mil sept cent soixante quatorze, le mercredy dixième jour du mois d’août, a été baptisé","",S(762,1135,[(508,509),(529,529)],10)),
+  ('epoux','L’enfant',"Laurent, né d’aujourd’huy","",S(1020,1140,[(547,547)],10)+S(762,852,[(569,568)],10)),
+  ('parent','Ses parents',"du légitime mariage d’Étienne Hubert Leclert, manouvrier, et de Marie Marguerite Cochon, de cette paroisse","",S(852,1135,[(568,566)],10)+S(762,1135,[(590,587)],10)+S(762,830,[(604,604)],9)),
+  ('temoin','Ses grands-parents',"le parrain a été Antoine Leclert ; la marraine, Marie Anne Delinge, veuve de défunt Jean Baptiste Cochon, de la paroisse de Belleau","Le parrain est son grand-père, la marraine sa grand-mère. Ils ne savent pas signer.",S(1000,1135,[(604,602)],9)+S(762,1135,[(620,619),(634,634)],8)+S(762,1085,[(653,654)],9))],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."],['À savoir',"L’acte ne donne pas la parenté du parrain. Elle se déduit de son nom et de sa paroisse."]])
+
+A('bapteme-marie-jeanne-leclert-lucy-1771-04-12',"Le baptême de Marie Jeanne Leclert",
+ "Marie Jeanne naît et reçoit le baptême le 12 avril 1771, à Lucy-le-Bocage. Son acte est sur la page de gauche.",[195,230,700,515],
+ [('date','La date',"L’an mil sept cent soixante onze, le douzième jour du mois d’avril, a été baptisée","",S(285,650,[(250,243),(275,263)],10)),
+  ('epoux','L’enfant',"Marie Jeanne, née d’aujourd’huy","",S(440,660,[(283,277)],10)+S(285,365,[(312,309)],10)),
+  ('parent','Ses parents',"du légitime mariage de Blaise Leclert, manouvrier, et de Marie Jeanne Royer, de cette paroisse","",S(365,678,[(306,295)],10)+S(285,655,[(332,311)],10)+S(285,380,[(357,353)],10)),
+  ('temoin','Le parrain et la marraine',"le parrain a été François Royer, fils de François Royer, qui a signé avec nous ; la marraine, Marie Anne Thévenin, fille de François Thévenin, tous deux de la paroisse d’Étrépilly","Ils viennent du village de la mère.",S(395,665,[(350,330)],10)+S(285,660,[(382,351),(402,370)],10)+S(285,520,[(422,406)],10)+S(300,465,[(492,488)],13))],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."]])
+
+A('sepulture-jean-leclert-lucy-1758-06-05',"L’inhumation de Jean Leclert",
+ "Jean est enterré à Lucy-le-Bocage le 5 juin 1758. L’acte commence en bas de la page de droite et se termine sur la page suivante.",[705,640,1250,830],
+ [('date','La date',"L’an de grâce mil sept cent cinquante huit, le cinq juin","",S(745,1230,[(662,660)],13)+S(762,920,[(692,692)],13)),
+  ('epoux','Le défunt',"le corps de Jean Le Clert, décédé en cette paroisse, âgé de soixante dix sept ans ou environ","Il serait donc né vers 1681.",S(925,1205,[(692,690)],13)+S(762,1230,[(722,718)],13)+S(762,900,[(750,750)],13)),
+  ('lieu','Le lieu',"a été inhumé dans le cimetière de cette paroisse","",S(915,1185,[(750,750)],13)+S(765,1130,[(780,783)],13))],
+ apports=[['Lu',"La date, le nom et l’âge."],['Preuve',"La page suivante nomme « François, Antoine et Blaise Les Clers, ses enfants ». Antoine et Blaise sont donc frères. Antoine signe « ALC », Blaise signe son nom."]])
+
+A('bapteme-blaise-leclert-lucy-1730-11-30',"Le baptême de Blaise Leclert",
+ "Blaise est baptisé à Lucy-le-Bocage le 30 novembre 1730. Son acte est au milieu de la page de gauche.",[235,395,695,520],
+ [('date','La date',"L’an de grâce mil sept cent trente, le trente novembre","",S(258,680,[(421,403)],10)),
+  ('epoux','L’enfant',"a été batisé Blaise","",S(258,395,[(437,432)],9)),
+  ('parent','Ses parents',"fils de Jean Le Clert, manouvrier, et de Marie de Lizy, mariez, habitants de cette paroisse","",S(395,680,[(432,418)],9)+S(258,680,[(456,436)],10)),
+  ('temoin','Le parrain',"le parrain Blaise Leclert ; la marraine Marie Anne Le Jeune","Le parrain est son frère aîné, qui porte le même prénom.",S(258,680,[(474,453)],9)+S(258,340,[(492,489)],9))],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."],['Preuve',"L’acte de mariage de 1761 confirme ses parents."]])
+
+A('bapteme-gervais-lepreux-montreuil-aux-lions-1722-06-19',"Le baptême de Gervais Lepreux",
+ "Gervais est baptisé à Montreuil-aux-Lions le 19 juin 1722. Son acte est sur la page de droite, sous le cachet.",[700,292,1215,430],
+ [('date','La date',"L’an mil sept cent vingt et deux et le 19 juin, j’ay baptizé","",S(718,1190,[(303,315)],9)),
+  ('parent','Ses parents',"le fils de Martin Le Preux et Anne Cochon, ses père et mère, mariez ensemble","",S(718,1195,[(321,338)],9)+S(715,850,[(342,346)],9)),
+  ('epoux','L’enfant',"auquel on a imposé le nom de Gervaiste","Le curé écrit « Gervaiste » pour Gervais.",S(852,1190,[(347,357)],9)),
+  ('temoin','Le parrain et la marraine',"le parrain François Porcher, la marraine Anne Porcher. Mr Jean Henry et Anne Maillet ayant répondu pour lesdits parrain et marraine à cause de leur jeune âge","Ce sont des enfants : deux adultes répondent pour eux. François Porcher sera encore là au mariage de Gervais, en 1750.",S(715,1190,[(363,374),(384,394)],9)+S(715,1075,[(400,406)],9))],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."]])
+
+A('mariage-francois-bruyand-x-marie-lepreux-montreuil-aux-lions-1734-11-23',"Le mariage de la sœur de Gervais Lepreux",
+ "Le 23 novembre 1734, Marie, la sœur de Gervais, se marie à Montreuil-aux-Lions. L’acte est en bas de la page de droite.",[725,508,1235,725],
+ [('date','La date',"Le mardi 23 novembre 1734, après la publication des trois bans","",S(755,1190,[(523,518)],10)),
+  ('epoux','Le marié',"François Bruyand, fils de François Bruyand défunt et de défunte Barbe Hugot, de la paroisse de Lucy le Bocage","",S(1120,1210,[(580,579)],10)+S(740,1210,[(606,602)],10)+S(740,945,[(628,626)],10)),
+  ('epoux','La mariée',"et Marie […], fille de défunt Martin Lepreux et d’Anne Cochon, ses père et mère, de cette paroisse","Son père est déjà mort en 1734. Sa mère est encore en vie.",S(1070,1210,[(624,621)],10)+S(740,1205,[(649,642)],10))],
+ apports=[['Lu',"La date, les mariés et leurs parents."],['À savoir',"Ce mariage relie les Lepreux à Lucy-le-Bocage. Gervais s’y marie à son tour seize ans plus tard."]])
+
+A('bapteme-jean-furet-saint-silvain-1772-03-29',"Le baptême de Jean Furet",
+ "Jean est baptisé à Saint-Silvain-Bas-le-Roc le 29 mars 1772. Son acte est en bas de la page de droite.",[740,580,1335,715],
+ [('epoux','L’enfant',"Jean, fils légitime","",S(805,920,[(629,624)],10)),
+  ('parent','Ses parents',"de Jean Furet, laboureur à La Roche, en cette paroisse de Saint-Silvain Ballerot, et de Jeanne Bourseaud, sa femme","",S(920,1295,[(624,596)],10)+S(805,930,[(651,646)],10)),
+  ('date','La date',"le vingt neuf mars 1772","",S(805,960,[(672,667)],10)),
+  ('temoin','Le parrain et la marraine',"le parrain a été Jean Villatte, dudit lieu ; la marraine, Léonarde Menagier, de Chezeix, paroisse de Lavaufranche, sa grand-mère maternelle","La marraine est donc la mère de Jeanne Bourseaud.",S(962,1315,[(667,636)],10)+S(805,1100,[(690,672)],10))],
+ apports=[['Lu',"La date, l’enfant, ses parents et la grand-mère marraine."]])
+
+A('deces-marie-aupetit-champeix-1828-04-02',"Le décès de Marie Aupetit",
+ "Marie meurt au village du Teix le 2 avril 1828. Son acte est en bas de la page de droite. Champeix était alors une commune du canton de Boussac.",[895,515,1370,920],
+ [('date','La date',"L’an mil huit cent vingt huit, le trois avril […] le deux avril, à huit heures du soir, est décédée","L’acte est écrit le lendemain de la mort.",S(925,1285,[(576,577)],11)+S(1020,1290,[(709,705)],9)+S(925,1140,[(727,722)],9)),
+  ('temoin','Les déclarants',"Antoine Vernaudon, âgé de vingt sept ans, fils de la décédée, et Philippe Aufort, âgé de cinquante un ans, gendre de la décédée","Son fils et son gendre, tous deux propriétaires cultivateurs.",S(925,1325,[(660,657),(675,670)],9)),
+  ('epoux','La défunte',"Marie Aupetit, âgée de soixante douze ans","Elle serait donc née vers 1756.",S(1140,1310,[(721,717)],9)+S(925,1020,[(744,741)],9)),
+  ('parent','Son mari',"épouse de Jean Vernaudon, propriétaire cultivateur, demeurant audit village du Teix","",S(1022,1305,[(740,735)],9)+S(915,1275,[(765,752)],10))],
+ apports=[['Lu',"La date, l’âge, le mari, le fils et le gendre."],['À savoir',"L’acte ne nomme pas ses parents."]])
+
+A('deces-veronique-crochard-lucy-1822-09-06',"Le décès de Véronique Crochard",
+ "Véronique meurt à Lucy-le-Bocage le 6 septembre 1822. L’acte commence en bas de la page de gauche et finit en haut de la page de droite.",[175,80,1200,790],
+ [('date','La date',"L’an mil huit cent vingt deux, le septième jour du mois de septembre […] le jour d’hier, six septembre, vers les onze heures du soir","",S(290,672,[(610,607)],11)+S(250,385,[(631,631)],11)+S(1090,1180,[(177,176)],11)+S(735,1105,[(207,203)],11)),
+  ('temoin','Les déclarants',"Antoine Poyart, âgé de soixante sept ans, instituteur, et Antoine Bruyant, âgé de quarante quatre ans, maçon","Deux voisins. L’instituteur avait déjà signé la naissance d’Hélène Apoline en 1802.",S(325,670,[(741,739)],11)+S(250,668,[(765,761)],11)+S(728,875,[(138,136)],11)),
+  ('epoux','La défunte',"Véronique Crochard, âgée de cinquante deux ans","Elle a en réalité cinquante et un ans.",S(1108,1185,[(197,195)],11)+S(735,1045,[(231,226)],11)),
+  ('parent','Son mari',"épouse de Simon Sébastien Le Preux, maçon, domicilié audit Lucy le Bocage, son mary et son survivant","",S(820,1170,[(253,241)],11)+S(737,1185,[(279,266)],11))],
+ apports=[['Lu',"La date, l’âge et le mari."]])
