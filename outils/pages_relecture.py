@@ -1621,3 +1621,11 @@ A('plan-du-hameau-du-tour-1809',"Le hameau du Tour en 1809",
   ('lieu','Tour-bas',"Tour-bas","",[[322,540,485,628]]),
   ('lieu','Tour-haut',"Tour-haut","",[[540,645,712,885]])],
  apports=[['Vu',"La place et les maisons du hameau en 1809."],['À savoir',"Le plan ne dit pas quelle maison était la sienne."]])
+
+A('presse-1885-francois-auvity',"François Auvity dans le journal",
+ "Le 17 décembre 1885, une génisse disparaît d’une écurie de Préveranges. Dix jours plus tard, le journal de Bourges raconte l’histoire et nomme le coupable : François, 18 ans, un frère de Louis.",[0,0,1050,1350],
+ [('date','Le vol',"Le 17 décembre, dans la matinée, M. de Laprugne, en visitant ses écuries, s’aperçut qu’il lui avait été volé, pendant la nuit, une génisse pouvant valoir 250 francs.","",[[12,108,1040,338]]),
+  ('lieu','La foire',"Le voleur avait précisément conduit la bête à Boussac, et le métayer ne tarda pas à la découvrir.","Le métayer avait été envoyé à la foire de Boussac, dans la Creuse, le jour même.",[[12,622,1040,780]]),
+  ('epoux','Son nom',"C’est un ouvrier sabotier, âgé de 18 ans ; il se nomme Auvity François et habite Préveranges.","L’âge, le prénom et le village sont les siens.",[[12,842,1040,985]]),
+  ('temoin','Ses mots',"J’avais besoin d’argent pour mes plaisirs, a-t-il répondu, et ce moyen m’étant passé par la tête, je l’ai employé sans autre réflexion…","Le journal les rapporte à sa façon.",[[12,1100,1040,1292]])],
+ apports=[['Lu',"Le vol, la foire de Boussac, son métier de sabotier."]])
