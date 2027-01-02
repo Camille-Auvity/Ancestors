@@ -567,6 +567,20 @@ d('volle-bapteme-1725',_AN+'Bapteme-Jacques-Volle-1725-Mezilhac-vue185.jpg',"Jac
  ["L'an mille sept cent vingtcinq et {date|le cinquiesme jour du mois de mars} par moy soubsigné a été baptisé {fils|Jacques Vole né le jour d'hyer}, fils naturel et {parents|legitime de Gabriel et Anthoinette Nury}, mariés {lieu|du lieu de Prat la Mounte}, parroisse de Mesilhac. {parrains|Son parrain a été Jacques Brieude, sa marraine Louise Nogier}, presents Pierre Roche et Pierre Nury (…)."],
  _R1+'185',_L1+'185',apports=[['Lu',"La date, les parents et la maison."],['Prouvé',"Que ce soit le mari de Suzanne : leur contrat de 1753, et le frère aîné déjà marié en 1735."]])
 
+# 1680 : baptême de Françoise Charreyre
+l=[_L(215,858,1370,845,18),_L(300,945,1390,920,18),_L(230,985,1390,955,18),_L(190,1038,1390,1002,18),_L(200,1070,1350,1045,18),_L(175,1110,1360,1085,18)]
+d('charreyre-bapteme-1680',_AN+'Bapteme-Francoise-Charreyre-1680-Mezilhac-vue110.jpg',"Le baptême de Françoise Charreyre",'7 janvier 1680','Mézilhac (Ardèche)','fcharreyre mcharr mcros',[150,820,1420,1135],
+ "Françoise est baptisée à Mézilhac. Ses parents habitent La Feuille, le hameau où vit la Françoise Charreyre qui épouse Jacques Chambonnet en 1704 : c’est très probablement elle.",
+ [('date','lieu','La date',"Le septiesme jour du mois de Janvier annee 1680","1680, sous Louis XIV.",[l[0](215,1370)]),
+  ('fille','epoux','L’enfant',"Francoise Charreyre","",[l[1](300,720)]),
+  ('parents','parent','Ses parents',"fille naturelle et legitime a Mathieu et a Marguerite Cros","C’est l’acte qui remonte d’une génération.",[l[1](720,1390),l[2](230,560)]),
+  ('lieu','lieu','La maison',"du lieu de la Feuille, parroisse de Mezilhac","La Feuille.",[l[2](560,1390)]),
+  ('naissance','epoux','Sa naissance',"nee le 5 (…) jour dud mois et an","Deux jours avant le baptême.",[l[3](190,800)]),
+  ('parrain','temoin','Le parrain',"Laurens Duchamp du lieu du Crouzet","",[l[3](1000,1390),l[4](200,1000)]),
+  ('marraine','temoin','La marraine',"Francoise Chanac dud lieu du Crouzet","Son nom de famille se lit avec doute.",[l[5](175,1360)])],
+ ["{date|Le septiesme jour du mois de Janvier annee 1680} a esté baptisée par moy Jean Reynaud, prestre et prieur de Mezilhac, {fille|Francoise Charreyre} {parents|fille naturelle et legitime a Mathieu et a Marguerite Cros}, {lieu|du lieu de la Feuille, parroisse de Mezilhac}, {naissance|nee le 5 (…) jour dud mois et an}. {parrain|Son parrain a esté Laurens Duchamp du lieu du Crouzet}, {marraine|sa marraine Francoise Chanac dud lieu du Crouzet}."],
+ _R0+'110',_L0+'110',mots=[['Naturelle et légitime',"Née du couple marié."]],apports=[['Lu',"La date, les parents et le hameau."],['Probable',"Que ce soit la femme de Jacques Chambonnet : même prénom, même hameau, et elle aurait 24 ans en 1704."],['Manque',"Le mariage de Mathieu Charreyre et Marguerite Cros."]])
+
 # 1704
 l=[_L(75,61,800,39,11),_L(70,83,815,61,11),_L(66,107,860,87,11),_L(63,130,830,110,11),_L(65,218,780,204,11),_L(68,241,720,230,11)]
 d('chambonnet-mariage-1704',_AN+'Mariage-Jacques-Chambonnet-Francoise-Charreyre-1704-Mezilhac-vue11.jpg',"Jacques Chambonnet épouse Françoise Charreyre",'10 juin 1704','Mézilhac (Ardèche)','jacqch fcharreyre pchamb',[30,20,890,300],
