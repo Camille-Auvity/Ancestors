@@ -2064,3 +2064,12 @@ A('deces-francoise-doizon-1829',"La mort de Françoise Doizon",
   ('date','La mort',"le quatre de ce mois, à deux heures du soir","",[[1000,250,1295,272]]),
   ('epoux','La défunte',"Françoise Doizon, âgée de cinquante huit ans, épouse de Jean Aussanaire, demeurant aux Bracons","Elle serait née vers 1771.",[[1000,272,1290,288],[890,284,1290,302]])],
  apports=[['Lu',"La date, l’âge et le mari."]])
+
+A('bapteme-marie-catherine-brigault-neuilly-saint-front-1695-01-28',"Le baptême de Marie Catherine Brigault",
+ "Marie Catherine, fille du clerc de la paroisse, reçoit le baptême à Neuilly-Saint-Front le 28 janvier 1695. Son acte est en bas de la page de droite.",[630,395,1165,785],
+ [('date','La date',"L’an mil six cent quatre vingt quinze, le vingt huit janvier","",S(645,1120,[(427,411)],12)+S(645,920,[(450,446)],12)),
+  ('parent','Ses parents',"la fille de Pierre Brigault, clerc de ladite paroisse, et de Jullienne Dieu, ses père et mère","",S(1060,1155,[(494,490)],12)+S(645,1155,[(529,517)],13)+S(645,1085,[(558,552)],13)),
+  ('epoux','L’enfant',"à laquelle on a imposé le nom de Marie Catherine","",S(765,1135,[(585,576)],13)+S(645,920,[(618,617)],13)),
+  ('temoin','Le parrain et la marraine',"le parrein Charles Vign[…] et la marreine Marie Catherine Deschamps","Elle porte les prénoms de sa marraine. La fin du nom du parrain se lit mal.",S(930,1150,[(615,606)],13)+S(645,1105,[(645,639)],13)+S(645,975,[(675,672)],13)),
+  ('temoin','La signature du père',"Brigault","Le curé note que le père est présent. Il signe avec un grand paraphe.",[[635,732,925,728,40]])],
+ apports=[['Lu',"La date, l’enfant, ses parents et la marraine."],['À savoir',"Marie Catherine a donc vingt-deux ans quand elle épouse Simon Péry, en octobre 1717."]])

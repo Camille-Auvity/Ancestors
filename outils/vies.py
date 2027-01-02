@@ -851,15 +851,15 @@ Marie Marguerite reçoit le baptême à Neuilly-Saint-Front le 18 juillet 1723. 
 @spery
 Simon se marie à Neuilly-Saint-Front le 19 octobre 1717. Il ne sait pas écrire : il dessine ses initiales, S et P. Trois semaines plus tard, son frère François se marie à son tour. En janvier 1719, son frère Louis épouse la sœur de sa femme. Simon a au moins six enfants entre 1717 et 1726.
 @mcbrigot
-Marie Catherine est la fille du clerc de la paroisse. Son père est déjà mort quand elle épouse Simon Péry, en octobre 1717. Leur premier enfant, Simon, naît en décembre. Sa sœur Marie Marguerite épouse Louis Péry, le frère de Simon, quinze mois plus tard.
+Marie Catherine reçoit le baptême à Neuilly-Saint-Front le 28 janvier 1695. Son père, le clerc de la paroisse, signe l'acte. Il est déjà mort quand elle épouse Simon Péry, en octobre 1717. Leur premier enfant, Simon, naît en décembre. Sa sœur Marie Marguerite épouse Louis Péry, le frère de Simon, quinze mois plus tard.
 @spery0
 Simon est le père de Simon, François, Louis et Rémy, tous mariés dans la paroisse Saint-Remy de Neuilly-Saint-Front entre 1717 et 1726.
 @mbriffoteau
 Marie est la mère de Simon, François, Louis et Rémy Péry. Le curé écrit son nom « Brisfoteau ».
 @pbrigault
-Pierre est le clerc de la paroisse Saint-Remy, à Neuilly-Saint-Front. Il aide le curé et sait écrire. Entre 1689 et 1693, sa signature, « Brigault, clerc », est au bas de presque tous les enterrements. En avril 1689, il enterre sa première femme, Catherine Ribaut. Il se remarie vite : en mars 1690, il fait baptiser Julienne, la fille qu'il a avec Julienne Dieu. Il est mort quand sa fille Marie Catherine se marie, en 1717.
+Pierre est le clerc de la paroisse Saint-Remy, à Neuilly-Saint-Front. Il aide le curé et sait écrire. De 1689 à 1699, sa signature, « Brigault, clerc », revient au bas des enterrements. En avril 1689, il enterre sa première femme, Catherine Ribaut. Il se remarie vite : en mars 1690, il fait baptiser Julienne, la fille qu'il a avec Julienne Dieu. Il est mort quand sa fille Marie Catherine se marie, en 1717.
 @jdieu
-Julienne épouse Pierre Brigault, le clerc de la paroisse, devenu veuf en 1689. Ils ont au moins quatre enfants. Elle voit ses filles Marie Catherine et Marie Marguerite épouser deux frères, Simon et Louis Péry. Elle meurt le 6 septembre 1721, vers soixante-cinq ans. On l'enterre le soir même, devant ses enfants.
+Julienne épouse Pierre Brigault, le clerc de la paroisse, devenu veuf en 1689. Ils ont au moins sept enfants entre 1690 et 1697. Deux filles, Françoise et Angélique, meurent toutes petites. Elle voit ses filles Marie Catherine et Marie Marguerite épouser deux frères, Simon et Louis Péry. Elle meurt le 6 septembre 1721, vers soixante-cinq ans. On l'enterre le soir même, devant ses enfants.
 @mmbricoteau
 Marie Madeleine naît à Neuilly-Saint-Front le 30 novembre 1773. Ses parents s'installent à Ressons, un hameau de Latilly, quand elle est toute petite. Elle y meurt en août 1813. Elle était veuve depuis trois ans. Son fils Pierre Théodore Prévost épousera Anastasie Lefèvre en 1836.
 @anlefevre
