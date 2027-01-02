@@ -1589,12 +1589,16 @@ A('deces-marie-francoise-bourgogne-1842',"La mort de Marie Françoise Bourgogne"
   ('temoin','Les déclarants',"ont comparu Joseph Lefevre, âgé de soixante sept ans, vigneron, et Georges Doulet […]","La suite de l’acte est à la page suivante.",S(850,1282,[(878,880),(895,897)],9))],
  apports=[['Lu',"La date, l’âge et les déclarants."]])
 
-A('mariage-de-charles-francois-leblanc-et-lucie-carlier-1819',"La fin du mariage Leblanc et Carlier",
- "Cette page ne porte que la fin de l’acte de Charles François Leblanc et Lucie Carlier. Le reste de la page est un autre mariage.",[255,90,915,305],
- [('temoin','Les témoins',"journalier, tous quatre domiciliés à Hordain","",S(265,905,[(122,122)],13)),
-  ('epoux','Les mariés',"les deux premiers témoins l’ont signé avec nous, les deux derniers et les parties contractantes ont déclaré ne savoir signer","Les mariés ne savent pas signer.",S(265,905,[(148,148),(174,174),(205,205)],13)),
-  ('temoin','Le maire',"Sardel, maire","",S(262,860,[(272,272)],30))],
- apports=[['Lu',"Les mariés ne signent pas."],['Piste',"Le début de l’acte est à la page précédente du registre."]])
+M19,_a,_b=montage('Mariage-Leblanc-Carlier-1819-montage.jpg',[(SI+'mariage-de-charles-francois-leblanc-et-lucie-carlier-1819-1.jpg',(1150,395,2115,1425)),(SI+'mariage-de-charles-francois-leblanc-et-lucie-carlier-1819-2.jpg',(240,95,1205,385))])
+A('mariage-de-charles-francois-leblanc-et-lucie-carlier-1819',"Le mariage de Charles François Leblanc et Lucie Carlier",
+ "Ils se marient à Hordain le 17 mars 1819. L’acte commence sur une page et finit à la suivante : les deux morceaux sont mis bout à bout.",[0,0,1013,1400],
+ [('date','La date',"L’an mil huit cent dix neuf, le dix sept du mois de mars à huit heures du matin","",S(122,1005,[(43,13),(78,48)],16)),
+  ('epoux','Le marié',"Charles François Leblanc, âgé de vingt un ans, journalier […] fils mineur assisté de François Leblanc son père, journalier, et d’Albertine Tison sa mère","",S(122,1005,[(152,110),(187,145),(222,180),(257,215)],15)),
+  ('epoux','La mariée',"Lucie Joseph Carlier, âgée de vingt un ans, journalière […] fille majeure de Joseph Carlier, menuisier, et de Marie Jacqueline Nève","Ses parents sont présents et consentent.",S(122,1005,[(292,249),(327,283),(362,318)],15)),
+  ('temoin','Les témoins',"en présence de Géry Bara, 42 ans, Jean Baptiste Gustin, 25 ans, Jean Baptiste Lépine, 34 ans, marchand de tabac, et François Joseph Tison, 29 ans","Le dernier porte le nom de la mère du marié. L’acte ne dit pas s’ils sont parents.",S(122,1005,[(912,870),(952,908),(992,948),(1032,988)],17)),
+  ('lieu','Les signatures',"les deux premiers témoins l’ont signé avec nous, les deux derniers et les parties contractantes ont déclaré ne savoir signer","Les mariés ne signent pas.",S(75,975,[(1215,1215),(1248,1248)],15))],
+ apports=[['Lu',"La date, les mariés, leurs parents et les témoins."],['À savoir',"François Joseph Tison ne sait pas signer. Aucun lien de parenté n’est écrit."]],
+ aide="Les deux pages entières sont dans « Actes ».",f=M19)
 
 A('plan-dalignement-de-la-rue-du-pont-1905',"La rue du Pont en 1905",
  "Le plan dessine chaque maison de la rue où vivent les Hardy, à Saulchery, jusqu’à la Marne.",[0,0,1400,302],
