@@ -1847,6 +1847,24 @@ A('naissance-francoise-chaumillat-1771','Baptême de Françoise Chaumillat',
  [('date', 'La date', 'L’an mil sept cent soixante onze, le neuf juin a été baptisée Françoise', '', [[790, 123, 1180, 145], [790, 145, 1270, 167]]), ('lieu', 'Le village', 'Chaumillat, né le même jour au village de la Reine', 'La Reine est un village de Bussière-Saint-Georges.', [[780, 166, 1260, 188], [780, 186, 1000, 208]]), ('parent', 'Ses parents', 'du légitime mariage de Jean Chaumillat laboureur et de Marie Chatelain', '', [[780, 206, 1250, 228], [780, 226, 1080, 248]]), ('temoin', 'Parrain et marraine', 'le parrain a été Pierre Chaumillat oncle paternel de la baptisée et la marraine Françoise Chatelain tante maternelle', 'La fillette porte le prénom de sa marraine.', [[1080, 226, 1265, 248], [780, 246, 1265, 268], [780, 266, 1255, 290]])],
  apports=[['Lu', 'La date, le village, les parents, l’oncle et la tante.']],mots=[])
 
+A('deces-francoise-chaumillat-1848','Décès de Françoise Chaumillat',
+ 'Françoise meurt à l’automne 1848, au village des Coussières. L’acte lui donne quatre-vingts ans ; elle en avait soixante-dix-sept.',[732, 71, 1362, 341],
+ [('date', 'La date et le lieu', 'est décédé le dix sept du mois de novembre à six heures du soir au village des Coussières', 'L’acte est dressé le lendemain, 18 novembre.', [[870, 275, 1292, 299], [870, 293, 1021, 314]]),
+  ('epoux', 'La défunte', 'Chaumilliat Françoise, âgée de quatre vingt ans', 'Le nom de son mari Michel Floquet n’est pas donné.', [[1006, 184, 1146, 197], [872, 218, 1016, 233]]),
+  ('lieu', 'Où elle est née', 'née en la commune de Bussière Saint George', '', [[1121, 203, 1354, 218]]),
+  ('parent', 'Ses parents', 'fille de feu Chaumilliat Jean et de feu Chatelain', 'Les mêmes noms qu’au baptême de 1771.', [[1079, 236, 1348, 252]]),
+  ('temoin', 'Les déclarants', 'Cannier Léonard, vingt cinq ans, cantonnier, et Amartin Jean, trente deux ans, cultivateur, demeurant au village des Coussières', 'Deux voisins.', [[1124, 135, 1354, 151], [872, 149, 1354, 164], [872, 161, 1246, 175]])],
+ apports=[['Lu', 'La date, le lieu, le village natal et les parents.']],mots=[])
+
+A('mariage-cholin-chaumillat-1789','Mariage d’André Cholin et de Françoise Chaumillat',
+ 'Avant d’épouser Michel Floquet, Françoise a été mariée à André Cholin. Elle a dix-sept ans, son père est mort et sa mère est présente.',[0, 190, 1077, 1110],
+ [('date', 'La date', 'Item […] Vu le congé de Mr le vicaire de Préveranges et celui du curé de Saint Pierre le Bost en date du 23 février 1789', '« Item » renvoie au mariage précédent, daté du 23 février 1789.', [[388, 430, 1002, 467], [378, 467, 1011, 505], [378, 509, 655, 550]]),
+  ('epoux', 'Le marié', 'entre André Cholin laboureur âgé de 26 ans, fils de Jean Cholin ici présent et consentant et de Marie Daosaud du village de Sugère', 'Le nom de sa mère et celui du village se lisent mal.', [[378, 193, 1007, 223], [378, 223, 1026, 253], [336, 253, 1021, 284]]),
+  ('epoux', 'La mariée', 'Françoise Chaumilliat âgée de 18 ans fille mineure de défunt Jean Chaumilliat', 'Elle a en fait dix-sept ans.', [[322, 284, 1035, 317], [322, 315, 730, 347]]),
+  ('parent', 'Sa mère', 'et de Marie Chatelain ici présente et consentante du village de Sugère', 'Marie Chatelain est donc encore vivante en 1789.', [[739, 315, 1044, 347], [378, 347, 1040, 378]]),
+  ('temoin', 'Les témoins', 'en présence de Silvain Martin, de Léonard Gansonnet, de Vincent Vignaud et de Jean Liondor', 'Personne ne sait signer.', [[322, 828, 1030, 859], [322, 859, 1021, 891], [322, 891, 1026, 923]])],
+ apports=[['Lu', 'La date, les époux, leurs âges et leurs parents.'], ['Lecture incertaine', 'Le nom de la mère d’André et celui du village.']],mots=[['Item', 'De même : le curé reprend la date de l’acte précédent.']])
+
 A('naissance-elisabeth-ruchon-1768','Baptême d’Élisabeth Ruchon',
  'Élisabeth naît à Montebras, un village de Soumans, et elle est baptisée le même jour.',[60, 520, 1133, 790],
  [('date', 'La date et le village', 'Le vingt trois avril susdite année est née à Montebras et le même jour a été baptisée', '', [[170, 522, 1115, 560], [170, 552, 1115, 595]]), ('epoux', 'L’enfant', 'Élisabeth Ruchon fille légitime', '', [[320, 590, 1110, 632]]), ('parent', 'Ses parents', 'd’Antoine Ruchon tisserand et de Anne Carat', 'Le nom de la mère se lit « Corat » ici, « Carat » ailleurs.', [[170, 628, 1110, 672]]), ('temoin', 'Parrain et marraine', 'a été son parrain Gilbert Gaynet et la marraine demoiselle Élisabeth Bourdeau', 'Le nom du parrain se lit mal.', [[170, 668, 1115, 712], [170, 712, 1000, 752]])],
@@ -1881,3 +1899,76 @@ A('deces-dumery-ruchon-1827','Décès de Jean Dumery et d’Élisabeth Ruchon',
  'Jean meurt le 25 décembre 1827 à Chazeix, Élisabeth le 29. Les deux actes sont sur la même double page.',[100, 130, 1300, 890],
  [('epoux', 'Jean', 'le sieur Jean Dumeris âgé de soixante six ans propriétaire et membre du conseil municipal de cette commune', 'Il a en réalité 60 ans.', [[155, 715, 532, 732], [155, 732, 532, 748], [155, 747, 532, 762]]), ('date', 'Sa mort', 'aujourd’hui vingt cinq de ce mois à huit heures du matin', '', [[155, 698, 532, 715]]), ('parent', 'Sa femme', 'époux en quatrièmes noces d’Élisabeth Ruchon', 'C’est bien son quatrième mariage.', [[155, 762, 532, 795]]), ('epoux', 'Élisabeth', 'la nommée Élisabeth Ruchon veuve en secondes noces de Jean Dumeris', '', [[920, 318, 1292, 332], [920, 338, 1292, 372]]), ('date', 'Sa mort', 'le jour d’hier vingt neuf de ce mois à quatre heures du soir', '', [[920, 300, 1292, 332]])],
  apports=[['Lu', 'Les deux dates, le lieu et le métier.'], ['Écart', 'L’âge de Jean est trop fort de six ans.']],mots=[])
+
+# Côté maternel du père (ancêtres de Lucette), 02/01/2027
+A('deces-jean-megret-1812',"La mort de Jean Mégret",
+ "Jean meurt le 5 décembre 1812, à onze heures du matin. Deux voisins vont le déclarer le lendemain. Son acte est en bas de la page.",[0,700,957,1300],
+ [('date','La date',"L’an mil huit cent douze, le six du mois de décembre","C’est le jour de la déclaration.",[[298,750,825,775]]),
+  ('temoin','Les déclarants',"Jean Nicaud, laboureur, âgé de soixante ans, et Jean Chicot, meunier, âgé de quarante ans","Deux voisins, qui ne savent pas signer.",[[295,870,828,905],[295,908,828,940]]),
+  ('date','Le jour de la mort',"lesquels nous ont déclaré que, [le] cinq de ce mois, à onze heures du matin","Il est mort la veille.",[[298,950,825,972],[298,974,560,1000]]),
+  ('epoux','Le défunt',"Mégret Jean, maçon, âgé de soixante ans, demeurant à Soumeranges","L’acte ne dit ni sa femme ni ses parents.",[[560,978,830,1008],[298,1008,865,1040]])],
+ apports=[['Lu',"La date exacte, l’âge, le métier et le hameau."],['À savoir',"Les parents ne sont pas nommés."]])
+
+A('deces-marguerite-nigron-1835',"La mort de Marguerite Nigron",
+ "Marguerite meurt au Batteix le 31 janvier 1835. L’encre est très pâle. Son nom est répété dans la marge.",[0,60,967,670],
+ [('date','La date',"L’an mil huit cent trente cinq, le premier du mois de février","La déclaration est faite le lendemain de la mort.",[[288,158,810,182],[288,182,700,205]]),
+  ('temoin','Les déclarants',"Jean Lauzanne et autre Jean Lauzanne, tous les deux maçons, âgés de plus de trente ans","Ils habitent aussi le Batteix.",[[283,280,885,305],[283,308,830,332]]),
+  ('date','Le jour de la mort',"le trente un janvier","",[[478,375,640,398]]),
+  ('epoux','La défunte',"Marguerite Nigron, née à Châtelus, femme d’Étienne Lauzanne, demeurant au Batteix","C’est bien la mère de Jeanne.",[[283,425,862,455],[283,465,400,495]]),
+  ('lieu','Son âge',"âgée de soixante quinze ans","Elle serait donc née vers 1760. Ses parents ne sont pas nommés.",[[370,562,640,586]]),
+  ('temoin','La marge',"N° 4, Nigron Marguerite","",[[10,495,215,520]])],
+ apports=[['Lu',"La date, le mari, l’âge et le hameau."],['Lecture incertaine',"Le lien des déclarants avec la défunte, écrit trop pâle."]])
+
+A('deces-etienne-lauzanne-1841',"La mort d’Étienne Lauzanne",
+ "Étienne meurt au Batteix le 24 mai 1841. Deux de ses fils, maçons, le déclarent. Son acte est l’avant-dernier bloc de la page.",[0,890,940,1200],
+ [('date','La date',"L’an mil huit cent quarante un, le vingt cinq mai","C’est le jour de la déclaration.",[[180,915,700,940]]),
+  ('temoin','Les fils',"[…] Lauzanne, âgé de trente quatre ans, et autre […] Lauzanne, âgé de quarante ans, tous les deux maçons, demeurant au Batteix, fils du défunt","Les deux portent, semble-t-il, le même prénom.",[[228,985,915,1012],[180,1015,900,1045]]),
+  ('epoux','Le défunt',"qu’Étienne Lauzanne leur père, âgé de soixante dix huit ans, veuf de Marguerite Nigron","Il serait né vers 1763.",[[180,1048,912,1075],[180,1078,420,1102]]),
+  ('date','La mort',"est décédé au Batteix, le jour d’hier à trois heures après midi","Donc le 24 mai.",[[420,1078,915,1102]])],
+ apports=[['Lu',"La date, l’âge, la veuve et le hameau."]])
+
+A('deces-silvain-megret-1841',"La mort de Silvain Mégret",
+ "Silvain meurt à Soumeranges le 6 septembre 1841. Ses déclarants sont deux Rapinat. Son acte est en bas de la page.",[0,905,939,1225],
+ [('date','La date',"L’an mil huit cent quarante un, le six septembre","La mort et la déclaration sont du même jour.",[[180,935,915,968]]),
+  ('temoin','Un voisin Rapinat',"Antoine Rapinat, maçon, âgé de quarante quatre ans, voisin du défunt","Sept ans plus tard, la fille de Silvain épouse un Rapinat.",[[260,1010,915,1038]]),
+  ('temoin','Son gendre',"Étienne Rapinat, cultivateur, âgé de vingt cinq ans, gendre du défunt, demeurant à La Forêt, commune de Genouillac","Un Rapinat a donc déjà épousé une fille de Silvain avant 1841.",[[180,1045,915,1072],[180,1078,560,1102]]),
+  ('epoux','Le défunt',"Silvain Mégret, cultivateur, époux en secondes noces de Jeanne Lauzanne, âgé de cinquante huit ans","Jeanne est la mère de Catherine.",[[360,1105,915,1132],[180,1135,915,1165]])],
+ apports=[['Lu',"La date, l’âge, la veuve et les deux déclarants."],['À savoir',"Le lien entre Antoine Rapinat et les ancêtres Rapinat reste à chercher."]])
+
+A('deces-silvain-guillot-1801',"La mort de Silvain Guillot",
+ "Silvain meurt à La Prugne le 10 juillet 1801. L’acte date du calendrier républicain : le 22 messidor an IX. Il est sur un formulaire imprimé.",[0,190,760,720],
+ [('date','La date',"Du vingt deuxième jour du mois de messidor l’an neuf","La déclaration est du 11 juillet 1801.",[[232,210,712,245]]),
+  ('epoux','Le défunt',"Silvain Guillot, décédé le vingt un messidor à onze heures du soir, cultivateur, âgé de trente huit ans, né à Saint-Dizier","Il serait né vers 1763.",[[235,250,710,275],[235,282,665,305]]),
+  ('parent','Sa femme',"époux de […] Lacoste, demeurant au Theil, commune de Saint-Dizier","Marie Lacoste, son épouse.",[[232,320,612,345],[232,350,612,372]]),
+  ('parent','Ses parents',"fils de feu Pierre Lacoste et de défunte Élisabeth Aubrun","« Lacoste » est le nom de sa femme : le père s’appelle sans doute Pierre Guillot.",[[235,418,645,440]]),
+  ('temoin','Les déclarants',"Jean Assimon, meunier, voisin, et Jean Lacoste, cultivateur, beau-frère du défunt","Le beau-frère signe.",[[235,442,712,485],[235,488,712,535]])],
+ apports=[['Lu',"La date, l’âge, le lieu de naissance, la mère."],['Déduit',"Le nom du père : Pierre Guillot, probable."]])
+
+A('deces-jean-aussanaire-1841',"La mort de Jean Aussanaire",
+ "Jean meurt le 30 novembre 1841 au Futheix, chez son gendre. Son acte est le dernier de la page.",[0,905,935,1260],
+ [('date','La date',"L’an mil huit cent quarante un, le premier décembre, à deux heures après midi","C’est la déclaration.",[[152,928,905,962]]),
+  ('temoin','Les déclarants',"Silvain Aussanaire, quarante cinq ans, fils du défunt, et François Mathurin, trente six ans, son gendre","Le fils habite les Bracons, le gendre le Futheix.",[[150,988,915,1012],[150,1015,915,1045],[150,1045,915,1072]]),
+  ('date','La mort',"le trente du mois de novembre expiré, à une heure après midi","",[[300,1068,915,1095]]),
+  ('epoux','Le défunt',"Jean Aussanaire, âgé de soixante dix huit ans, né en cette commune, veuf de Françoise Doizon, cultivateur, demeurant aux Bracons","Françoise est donc morte avant lui.",[[150,1095,915,1122],[150,1122,915,1148]]),
+  ('lieu','La maison',"est décédé en la maison de François Mathurin son gendre, sise au Futheix","",[[150,1150,915,1178]])],
+ apports=[['Lu',"La date, l’âge, la veuve, le fils et le gendre."]])
+
+A('naissance-pierre-cholin-1822',"La naissance de Pierre Cholin",
+ "Pierre naît aux Coussières le 23 septembre 1822, à une heure du matin. Son père le déclare le lendemain. Son acte est en bas de la page.",[0,885,905,1310],
+ [('date','La date',"L’an mil huit cent vingt deux, le vingt quatre du mois de septembre","C’est la déclaration.",[[120,895,820,918],[105,920,300,948]]),
+  ('parent','Le père',"Ursin Cholin, âgé de trente sept ans, laboureur, demeurant aux Coussières","Les Coussières sont aussi le village de Françoise Chaumillat.",[[455,968,850,995],[115,1000,845,1025]]),
+  ('date','La naissance',"né du vingt trois de ce mois à une heure du matin","",[[125,1058,800,1085]]),
+  ('epoux','La mère',"Anne Nouérat, son épouse","Le nom s’écrit aussi Moizat ou Noizat dans les actes suivants.",[[220,1078,600,1103]]),
+  ('epoux','L’enfant',"auquel il a déclaré vouloir donner le prénom de Pierre","",[[125,1108,565,1135]]),
+  ('temoin','Les témoins',"François Tacque, journalier, trente deux ans, et Thomas Gibard, laboureur, trente deux ans","",[[120,1135,860,1165],[120,1170,840,1200]])],
+ apports=[['Lu',"La date, le hameau, le métier du père, le nom de la mère."],['Probable',"Ursin serait le fils de Françoise Chaumillat : à prouver par son mariage."]])
+
+A('deces-nicolas-darquet-1835',"La mort de Nicolas Darquet",
+ "Nicolas meurt à La Faye le 29 juillet 1835. L’acte est sur un formulaire imprimé, et il nomme ses parents.",[0,760,1021,1320],
+ [('date','La date',"L’an mil huit cent trente cinq, le trentième jour du mois de juillet","C’est la déclaration.",[[262,810,790,840]]),
+  ('temoin','Les déclarants',"Jean Darquet, vingt deux ans, fils du défunt, et Antoine Merot, vingt neuf ans, son ami","Jean signe « Darquet ».",[[270,935,800,1000],[270,1000,800,1025]]),
+  ('date','La mort',"le vingt neuvième jour de ce mois, à neuf heures du matin","",[[450,1045,720,1070],[270,1070,430,1095]]),
+  ('epoux','Le défunt',"Nicolas Darquet, âgé de soixante huit ans, propriétaire à La Faye, époux de Marie Bouchonnet","Sa femme vit encore.",[[430,1070,795,1095],[270,1092,790,1120],[270,1122,790,1150]]),
+  ('parent','Ses parents',"fils de feu Victor Darquet et de feue Marie Martinat","Deux ancêtres de plus.",[[270,1140,805,1172]]),
+  ('lieu','Sa naissance',"né en la commune de Saint-Marien","",[[270,1165,825,1192]])],
+ apports=[['Lu',"La date, l’âge, la veuve et les deux parents."]])

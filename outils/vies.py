@@ -642,11 +642,11 @@ En 1835, il reçoit le moulin à draps de son beau-père. Il le cède à son fr�
 @trompat
 Gilberte est la fille d'un meunier. Elle naît au moulin de Malleret. Le jour de son mariage, elle est la seule des mariés à savoir écrire : elle signe son nom, en lettres bien rondes.
 @smegret
-Silvain est cultivateur à Châtelus-Malvaleix. Veuf, il se remarie en 1825 avec Jeanne Lauzanne. Sa mère s'appelle Marie Rapinat. En 1848, sa fille Catherine épouse un Rapinat : le lien entre les deux familles reste à trouver.
+Silvain est cultivateur à Châtelus-Malvaleix. Veuf, il se remarie en 1825 avec Jeanne Lauzanne. Sa mère s’appelle Marie Rapinat. Il meurt à Soumeranges le 6 septembre 1841, à 58 ans. Un voisin, Antoine Rapinat, et son gendre, Étienne Rapinat, le déclarent. En 1848, sa fille Catherine épouse à son tour un Rapinat.
 @bladet
 Barthélemy est domestique dans une ferme quand il se marie, en 1823, puis maçon à Nouzerines. En 1832, il a une maison à lui, à Montjoint, avec un jardin et une part de grange. Il meurt à 50 ans. Sa femme, Marie Bord, le suit trois ans plus tard.
 @pcholin
-Pierre est cultivateur aux Plats, à Nouzerines, où il meurt à 48 ans, en 1871.
+Pierre est né aux Coussières, à Saint-Marien, le 23 septembre 1822. Il est cultivateur aux Plats, à Nouzerines, où il meurt en 1871, à 48 ans.
 @jeanfu
 Jean est baptisé à Saint-Silvain-Bas-le-Roc le 29 mars 1772. Sa marraine est sa grand-mère, Léonarde Ménagier. Il est cultivateur à La Roche. Il épouse Marie Brody à l'automne 1802, et meurt à La Roche en mars 1829.
 @vcotineau
@@ -1224,7 +1224,9 @@ Marie est la femme d’un laboureur de La Chaume, à Toulx-Sainte-Croix, et la m
 Veuve, elle se remarie avec Antoine Bigouret, qu’elle perd aussi. Le 7 mars 1791, à 53 ans, elle épouse Nicolas Jabot. Le même jour, dans la même église, son fils Jean épouse la fille de Nicolas, et sa fille Marie son fils.
 @chaumillat
 Elle naît au village de la Reine, à Bussière-Saint-Georges, le 9 juin 1771, et elle est baptisée Françoise. Son père est laboureur ; son oncle paternel est son parrain, sa tante maternelle sa marraine.
-Elle est veuve d’André Cholin quand elle épouse Michel Floquet à Boussac-Bourg, en octobre 1802. Leur fils Jean naît en 1813.
+Orpheline de père, elle épouse André Cholin, un laboureur de vingt-six ans, à Boussac-Bourg en février 1789. Elle a dix-sept ans.
+Veuve, elle se remarie avec Michel Floquet à Boussac-Bourg en octobre 1802. Leur fils Jean naît en 1813.
+Elle meurt au village des Coussières, à Saint-Marien, le 17 novembre 1848.
 @brody
 Marie naît à La Roussille, à Saint-Silvain-Bas-le-Roc, dans la Creuse. À 24 ans, elle épouse Jean Furet. Sa mère est morte, son père a 72 ans. Leur fille Marie naît en 1813.
 Son mari meurt en 1829. En 1840, au mariage de sa fille, l'acte lui donne 52 ans. Elle en a 62.
@@ -1259,17 +1261,17 @@ Leur fils Antoine, l'ancêtre de Camille, naît en 1822. Elle meurt trois ans pl
 Marie est la fille de colons de Boussac-Bourg : ils cultivent la terre d'un autre et partagent la récolte. Elle se marie à 17 ans avec Barthélemy Ladet, un domestique qui deviendra maçon. Leur fille Jeanne naît en 1826.
 Barthélemy meurt en 1848. Marie meurt à son tour en juillet 1851, à 45 ans. C'est son gendre, Antoine Beaujard, qui va le déclarer.
 @ucholin
-Ursin est le père de Pierre Cholin, cultivateur aux Plats, à Nouzerines. Il est mort avant son fils, en avril 1871. L'acte de décès de Pierre est le seul qui parle de lui.
+Ursin est laboureur aux Coussières, à Saint-Marien, quand son fils Pierre naît en 1822. Il a alors 37 ans. Il est probablement le fils d’André Cholin et de Françoise Chaumillat, qui vivait dans ce village, mais aucun acte lu ne le dit encore.
 @amoizat
 Anne est la mère de Pierre Cholin, cultivateur à Nouzerines. Elle est nommée au décès de son fils, en 1871. Son nom se lit Moizat ou Noizat.
 @jejannot
 Jeanne est la fille d'un laboureur de Nouzerines. Le 29 janvier 1793, elle épouse Antoine Thomas, de La Chinaud. Elle a 20 ans. Une heure plus tôt, son frère Pierre a épousé Marie Thomas, du même hameau. Elle est présente au mariage de sa fille Marie, en 1825.
 @jaussan
-Jean est propriétaire aux Bracons, un hameau de Bétête. Il a 62 ans quand son fils Silvain, couvreur, se marie, en octobre 1829. Il est présent. On ne sait pas quand il meurt.
+Jean est cultivateur et propriétaire aux Bracons, un hameau de Bétête. En octobre 1829, il est au mariage de son fils Silvain, couvreur. Devenu veuf de Françoise Doizon, il meurt le 30 novembre 1841, à 78 ans, chez son gendre François Mathurin, au Futheix.
 @fdoizon
-Françoise est la femme de Jean Aussanaire, propriétaire aux Bracons, à Bétête. Elle assiste au mariage de son fils Silvain, en octobre 1829. On ne sait rien de plus.
+Françoise est la femme de Jean Aussanaire, propriétaire aux Bracons, à Bétête. Elle assiste au mariage de son fils Silvain en octobre 1829. Elle meurt avant novembre 1841 : son mari est alors veuf.
 @nidarquet
-Nicolas possède environ 48 hectares, une maison et une grange à La Faye, à Nouzerines. C'est beaucoup pour l'époque. Il a 68 ans en octobre 1829, au mariage de sa fille Élisabeth.
+Nicolas est né à Saint-Marien vers 1767, fils de Victor Darquet et de Marie Martinat. Propriétaire à La Faye, à Nouzerines, il assiste en 1829 au mariage de sa fille Élisabeth. Il meurt à La Faye le 29 juillet 1835, à 68 ans.
 @mbouchonnet
 Marie est la femme de Nicolas Darquet, qui possède des terres à La Faye, à Nouzerines. Elle assiste au mariage de sa fille Élisabeth, en 1829. On ne connaît pas ses dates.
 @gouyet
@@ -1280,16 +1282,25 @@ Jean vit à Rizat, un hameau de Ladapeyre, dans la Creuse. Il y fait baptiser de
 @simonet
 Jeanne vit à Rizat, à Ladapeyre, avec Jean Guitard. Elle y a des enfants dès 1785. Marie, l'ancêtre de Camille, naît en avril 1800. Son mariage n'est pas retrouvé.
 @jmegret
-Jean est le père de Silvain Mégret, né en 1782. Il meurt en décembre 1812. On le sait par l'acte de mariage de son fils, en 1825.
+Jean est maçon à Soumeranges, à Châtelus-Malvaleix. Il est le père de Silvain, né en 1782. Il meurt le 5 décembre 1812, à environ 60 ans. Sa femme, Marie Rapinat, lui survit un peu plus de trois ans.
 @mrapinat0
 Marie est née Rapinat, et sa petite-fille Catherine Mégret épousera un Rapinat, Silvestre. Les deux familles étaient peut-être parentes, mais rien ne le prouve encore. Elle serait morte en mars 1816 : l'année reste à confirmer.
 @elauzanne
-Étienne est cultivateur à Châtelus-Malvaleix. Il a 63 ans en février 1825, quand sa fille Jeanne se marie. Il vit au Batai, c'est-à-dire au Batteix. En 1836, un Étienne Lauzanne y possède encore trois parcelles : c'est très probablement lui. C'est dans ce hameau que sa petite-fille Catherine et son mari Silvestre Rapinat auront leur maison.
+Étienne est cultivateur à Châtelus-Malvaleix. Il a 63 ans en février 1825, quand sa fille Jeanne se marie. Il vit au Batteix, où il possède trois parcelles en 1836. Sa femme meurt en 1835. Il meurt au Batteix le 24 mai 1841, à 78 ans, et ses fils maçons le déclarent. C’est dans ce hameau que sa petite-fille Catherine et son mari Silvestre Rapinat auront leur maison.
+@pguillot0
+Pierre serait le père de Silvain Guillot. L’acte de décès de son fils, en 1801, l’appelle « Pierre Lacoste », sans doute par erreur : c’est le nom de sa belle-fille. Il est alors déjà mort.
+@eaubrun
+Élisabeth Aubrun est la mère de Silvain Guillot. On la connaît par l’acte de décès de son fils, en 1801. Elle est alors déjà morte.
+@acholin
+André est le premier mari de Françoise Chaumillat, la même femme qui épouse ensuite Michel Floquet en 1802. Il est probablement le père d’Ursin Cholin. Un arbre en ligne le dit mort en 1799.
+@vdarquet
+Victor est le père de Nicolas Darquet. On le connaît par l’acte de décès de son fils, en 1835. Il est alors déjà mort.
+@mmartinatd
+Marie Martinat est la mère de Nicolas Darquet. On la connaît par l’acte de décès de son fils, en 1835. Elle est alors déjà morte.
 @mnigron
-Marguerite est la femme d'Étienne Lauzanne, cultivateur, et la mère de Jeanne, née en 1790. On la connaît par le mariage de sa fille, en 1825. Son nom est difficile à lire.
+Marguerite est née à Châtelus vers 1760. Elle est la femme d’Étienne Lauzanne et la mère de Jeanne, née en 1790. Elle meurt au Batteix le 31 janvier 1835, à 75 ans. Une autre Marguerite Nigron est morte à Châtelus en 1829 : ce n’est pas elle.
 @siguillot
-Silvain meurt à La Prugne, à Châtelus-Malvaleix, en juillet 1801. Son fils Louis n'a que 3 ans environ. C'est l'acte de mariage de Louis, en 1826, qui donne la date.
-En 1787, il était laboureur au Theil et ses parents l'avaient choisi comme héritier. En février 1790, il emprunte 325 livres en un jour avec son beau-frère, Louis Simonet.
+Silvain est né à Saint-Dizier-les-Domaines vers 1763. En 1787, il est laboureur au Theil et ses parents le choisissent comme héritier. En février 1790, il emprunte 325 livres en un jour avec son beau-frère, Louis Simonet. Il meurt à La Prugne, à Châtelus-Malvaleix, le 10 juillet 1801, à 38 ans. Son fils Louis n’a qu’environ 3 ans.
 @mlacoste
 Marie est veuve en 1801, avec un fils de 3 ans environ, Louis. Elle habite au Theil en février 1826, et elle assiste à son mariage.
 Elle vient de La Varenne. Son contrat de 1787 lui donne 750 livres, dont 150 déjà payées par son frère Silvain.
