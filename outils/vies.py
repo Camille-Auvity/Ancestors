@@ -56,7 +56,8 @@ Elle vit à Chereix, chez ses parents, avec son mari, ses deux fils et les trois
 En 1946, Léonie est cultivatrice. Elle et Alphonse ont leur propre foyer, avec leurs deux fils et deux de leurs neveux. Ses parents habitent juste à côté.
 Elle meurt à Guéret le 5 décembre 1994, à 91 ans.
 @francoisa68
-François naît à Préveranges en 1867, fils de Gabriel et frère de Louis. En décembre 1885, à 18 ans, il est ouvrier sabotier. Il vole une génisse chez M. de Laprugne et la mène à la foire de Boussac. Il est pris le soir même, et le journal raconte l’affaire dix jours plus tard.
+François naît à Préveranges en 1867, fils de Gabriel et frère de Louis. En décembre 1885, à 18 ans, il est ouvrier sabotier. Il vole une génisse chez M. de Laprugne et la mène à la foire de Boussac. Il est pris le soir même, et le journal raconte l’affaire dix jours plus tard. En janvier 1886, le tribunal de Saint-Amand le condamne à 40 jours de prison.
+Il fait son service au 1er bataillon d’Afrique, puis au 81e régiment d’infanterie. En 1890, la cour d’appel de Bourges le réhabilite. Réformé en 1891 pour raison de santé.
 @louisa
 Louis naît au hameau de Mont, à Préveranges. À 20 ans, il est tisserand et mesure 1,57 m. Au tirage au sort de février 1878, à Châteaumeillant, il tire le numéro 3. Un petit numéro envoie à l'armée, mais on le trouve trop faible. Il est ajourné deux ans de suite, puis versé dans le service auxiliaire. Aucun régiment ne l'appellera.
 Il épouse Catherine Dagois en 1881 et devient cultivateur. La famille passe de Préveranges à Saint-Saturnin, où naît Alphonse, puis dans la Creuse. En 1911, elle est au Mas, à Saint-Dizier-les-Domaines, avec huit enfants à la maison.

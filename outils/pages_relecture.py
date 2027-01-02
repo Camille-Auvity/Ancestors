@@ -1623,9 +1623,18 @@ A('plan-du-hameau-du-tour-1809',"Le hameau du Tour en 1809",
  apports=[['Vu',"La place et les maisons du hameau en 1809."],['À savoir',"Le plan ne dit pas quelle maison était la sienne."]])
 
 A('presse-1885-francois-auvity',"François Auvity dans le journal",
- "Le 17 décembre 1885, une génisse disparaît d’une écurie de Préveranges. Dix jours plus tard, le journal de Bourges raconte l’histoire et nomme le coupable : François, 18 ans, un frère de Louis.",[0,0,1050,1350],
- [('date','Le vol',"Le 17 décembre, dans la matinée, M. de Laprugne, en visitant ses écuries, s’aperçut qu’il lui avait été volé, pendant la nuit, une génisse pouvant valoir 250 francs.","",[[12,108,1040,338]]),
-  ('lieu','La foire',"Le voleur avait précisément conduit la bête à Boussac, et le métayer ne tarda pas à la découvrir.","Le métayer avait été envoyé à la foire de Boussac, dans la Creuse, le jour même.",[[12,622,1040,780]]),
-  ('epoux','Son nom',"C’est un ouvrier sabotier, âgé de 18 ans ; il se nomme Auvity François et habite Préveranges.","L’âge, le prénom et le village sont les siens.",[[12,842,1040,985]]),
-  ('temoin','Ses mots',"J’avais besoin d’argent pour mes plaisirs, a-t-il répondu, et ce moyen m’étant passé par la tête, je l’ai employé sans autre réflexion…","Le journal les rapporte à sa façon.",[[12,1100,1040,1292]])],
+ "Le 17 décembre 1885, une génisse disparaît d’une écurie de Préveranges. Dix jours plus tard, le journal de Bourges raconte l’histoire et nomme le coupable : François, 18 ans, un frère de Louis.",[0,0,1089,1400],
+ [('date','Le vol',"Le 17 décembre, dans la matinée, M. de Laprugne, en visitant ses écuries, s’aperçut qu’il lui avait été volé, pendant la nuit, une génisse pouvant valoir 250 francs.","",[[12,112,1079,351]]),
+  ('lieu','La foire',"Le voleur avait précisément conduit la bête à Boussac, et le métayer ne tarda pas à la découvrir.","Le métayer avait été envoyé à la foire de Boussac, dans la Creuse, le jour même.",[[12,645,1079,809]]),
+  ('epoux','Son nom',"C’est un ouvrier sabotier, âgé de 18 ans ; il se nomme Auvity François et habite Préveranges.","L’âge, le prénom et le village sont les siens.",[[12,873,1079,1021]]),
+  ('temoin','Ses mots',"J’avais besoin d’argent pour mes plaisirs, a-t-il répondu, et ce moyen m’étant passé par la tête, je l’ai employé sans autre réflexion…","Le journal les rapporte à sa façon.",[[12,1141,1079,1340]])],
  apports=[['Lu',"Le vol, la foire de Boussac, son métier de sabotier."]])
+
+A('fiche-matricule-francois-auvity',"La fiche militaire de François",
+ "Comme tous les hommes de sa classe, François a sa fiche au recrutement. Elle garde la suite de l’affaire de la génisse : la prison, le service, puis la réhabilitation.",[0,0,1400,812],
+ [('date','La peine',"Condamné le 5 janvier 1886 par le tribunal de St Amand à 40 jours de prison pour vol.","Plus bas, la fiche redonne la date du jugement, moins lisible.",[[84, 341, 882, 373]]),
+  ('temoin','Le bataillon d’Afrique',"1er Bataillon d’Afrique, puis 81e Régiment d’infanterie","Les bataillons d’Afrique recevaient les jeunes gens déjà condamnés.",[[1059, 98, 1339, 177]]),
+  ('temoin','Le service',"Parti en détachement le 12 novembre 1888 […]. Passé le 2 février 1890 au 81e Régiment d’infanterie […]","",[[84, 371, 882, 499]]),
+  ('epoux','La réhabilitation',"Réhabilité par arrêt de la cour d’appel de Bourges […] et relevé des incapacités légales de la condamnation à 40 jours de prison pour vol […]","La justice efface les effets de la condamnation. Cette partie, très pâle, se lit mal.",[[84, 504, 882, 616]]),
+  ('temoin','La réforme',"Réformé n° 2 par la commission spéciale de réforme de Bourges le 12 août 1891 pour bronchite spécifique.","Il quitte l’armée pour raison de santé.",[[84, 611, 882, 667]])],
+ apports=[['Lu',"La peine, les deux régiments, la réhabilitation et la réforme."],['Lecture incertaine',"La date de la réhabilitation et une partie du texte pâle."]],n=2)
