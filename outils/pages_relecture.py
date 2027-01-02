@@ -1882,6 +1882,21 @@ A('deces-marie-chatelain-1805','Décès de Marie Chatelain',
   ('lieu', 'Le lieu', 'demeurante au lieu des Châtaigniers en cette commune', '', [[320, 627, 1140, 662]])],
  apports=[['Lu', 'La date, l’âge, le remariage et le lieu.']],mots=[['Brumaire an XIV', 'Mois du calendrier révolutionnaire, ici en novembre 1805.']])
 
+A('deces-etienne-demaison-1831','Décès d’Étienne Demaison',
+ 'Étienne meurt à La Faye-Chapon en juillet 1831, à 71 ans. Son acte donne le nom de ses deux parents, inconnus jusqu’ici.',[241, 122, 1385, 773],
+ [('date', 'La date', 'L’an mil huit cent trente un, le sixième jour du mois de juillet', 'L’acte est dressé le lendemain de la mort.', [[317, 213, 1026, 247], [317, 247, 1026, 281]]),
+  ('epoux', 'Le défunt', 'le cinquième jour de ce mois […] Étienne Demaison âgé de soixante onze ans, époux de Catherine Portet', '', [[317, 457, 1379, 499], [302, 499, 1379, 544], [302, 544, 582, 588]]),
+  ('parent', 'Ses parents', 'fils de feu Jean Demaison et de feue Anne Delomme, né à Clugnat', 'C’est le seul acte lu qui les nomme.', [[582, 544, 1379, 588], [317, 588, 1349, 639]]),
+  ('temoin', 'Les déclarants', 'Martial Aubo, 47 ans, et Antoine Demaison, 65 ans, cultivateurs à La Faye-Chapon', 'Antoine porte le même nom ; leur lien n’est pas dit.', [[1020, 341, 1379, 383], [296, 383, 1379, 457]])],
+ apports=[['Lu', 'La date, l’âge, la femme et les parents.']],mots=[])
+
+A('deces-catherine-portet-1840','Décès de Catherine Portet',
+ 'Catherine meurt à La Faye-Chapon en décembre 1840, à 75 ans, veuve d’Étienne Demaison. L’acte ne nomme pas ses parents.',[290, 146, 1148, 749],
+ [('date', 'La date', 'L’an mil huit cent quarante, le vingtième jour du mois de décembre', '', [[320, 162, 1002, 195], [302, 191, 911, 228]]),
+  ('epoux', 'La défunte', 'hier dix neuvième de ce mois […] Portet Catherine âgée de soixante quinze ans, épouse de feu Demaison Étienne propriétaire', '', [[545, 454, 1032, 487], [302, 491, 1032, 523], [302, 523, 1032, 554]]),
+  ('lieu', 'Le lieu', 'demeurant au lieu de La Faye-Chapon en cette dite commune de Clugnat', '', [[302, 556, 1014, 588], [302, 590, 509, 621]])],
+ apports=[['Lu', 'La date, l’âge et le veuvage.']],mots=[])
+
 A('naissance-elisabeth-ruchon-1768','Baptême d’Élisabeth Ruchon',
  'Élisabeth naît à Montebras, un village de Soumans, et elle est baptisée le même jour.',[60, 520, 1133, 790],
  [('date', 'La date et le village', 'Le vingt trois avril susdite année est née à Montebras et le même jour a été baptisée', '', [[170, 522, 1115, 560], [170, 552, 1115, 595]]), ('epoux', 'L’enfant', 'Élisabeth Ruchon fille légitime', '', [[320, 590, 1110, 632]]), ('parent', 'Ses parents', 'd’Antoine Ruchon tisserand et de Anne Carat', 'Le nom de la mère se lit « Corat » ici, « Carat » ailleurs.', [[170, 628, 1110, 672]]), ('temoin', 'Parrain et marraine', 'a été son parrain Gilbert Gaynet et la marraine demoiselle Élisabeth Bourdeau', 'Le nom du parrain se lit mal.', [[170, 668, 1115, 712], [170, 712, 1000, 752]])],

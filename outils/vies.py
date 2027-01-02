@@ -1410,9 +1410,12 @@ Il est manœuvre et vient de Nouziers. En février 1782, il se marie avec ses de
 Marie est veuve en 1789, avec une petite fille, Catherine. Elle est présente à son mariage, à Clugnat, en février 1808. Une Catherine Portet vit dans la même commune. On ne sait pas si elles sont parentes.
 En février 1782, ses sœurs Anne et Marguerite et elle épousent trois frères Adenis, par un seul contrat. En février 1790, elle se remarie avec Charles Geoffroy, veuf lui aussi. C'est son fils que Catherine épousera.
 @etdemaison
-Étienne est cultivateur à Clugnat. Il est présent en mars 1821 au mariage de son fils Charles, né à La Faye-Chapon.
+Fils de Jean Demaison et d’Anne Delomme, né à Clugnat vers 1760, il vit à La Faye-Chapon avec Catherine Portet.
+Il assiste au mariage de son fils Charles en 1821.
+Il meurt à La Faye-Chapon le 5 juillet 1831, à 71 ans.
 @caportet
-Catherine est cultivatrice à Clugnat. Elle est présente au mariage de son fils Charles Demaison, en 1821. Une autre ancêtre du même coin s'appelle Marie Portet, mais aucun lien n'est établi.
+Femme d’Étienne Demaison, elle assiste au mariage de son fils Charles en 1821.
+Veuve depuis 1831, elle meurt à La Faye-Chapon le 19 décembre 1840, à 75 ans.
 @jbnadaud
 Jean-Baptiste est cultivateur. Sa fille Françoise naît à Rimondeix, dans la Creuse, en 1799. Il perd sa femme en 1806. Il est nommé au mariage de Françoise, en 1821.
 @maujourdhui
