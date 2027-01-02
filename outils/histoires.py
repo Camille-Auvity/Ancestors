@@ -1760,3 +1760,18 @@ HISTOIRES.append(dict(id='entre-cousins',titre='Quand on se mariait entre cousin
  ('t','En 1852, à Lucy-le-Bocage, Firmin Lepreux épouse Zoé Lepreux. Malgré le nom, aucun ancêtre commun n’a été trouvé.'),
  ('a','lepreux-lepreux-1852')],
  sur='Les parents de chacun sont nommés dans des actes, génération après génération, jusqu’à l’ancêtre commun.',suppose='Il y a sans doute d’autres cousinages, plus anciens ou pas encore visibles.'))
+
+HISTOIRES.append(dict(id='almies-lapise',titre='Catholiques sur le papier, à Vébron',quand='1666-1762',fam=['Lepreux'],img='%mariage-jean-almies-x-marguerite-lapise-vebron-1730-11-16',
+ qui='jealmies mlapise sannieux jvayssade',
+ chapo='À Vébron, dans les Cévennes, Jean Almiès et Marguerite Lapise se marient à l’église en 1730. Tout indique que leurs familles avaient été protestantes. Voici ce qui est lu, et ce qui reste probable.',
+ corps=[('h','Un serment au mariage'),
+ ('t','Depuis 1685 et la révocation de l’édit de Nantes, le culte protestant est interdit en France. Les anciens protestants, appelés « nouveaux convertis », doivent se marier à l’église. Le 16 novembre 1730, les deux époux jurent de « vivre et mourir dans la religion catholique, apostolique et romaine ». Cette phrase est demandée aux familles d’origine protestante.'),
+ ('d','mariage-jean-almies-x-marguerite-lapise-vebron-1730-11-16'),
+ ('h','En 1666, devant le pasteur'),
+ ('t','Soixante-quatre ans plus tôt, Vébron a son registre protestant. Le 2 janvier 1666 y naît Jeanne, fille de Pierre Almiès. Le pasteur Barjon la baptise. Le parrain est Claude Lapise et la marraine Marguerite Almiès : les deux noms de nos mariés de 1730. Le registre est aux Archives de la Lozère (4 E 193/2). On ne sait pas encore comment Pierre, Claude et Marguerite sont liés à Jean et à Marguerite Lapise.'),
+ ('h','Six enfants, puis les Hermaux'),
+ ('t','Le couple fait baptiser ses enfants à l’église de Vébron, dont Suzanne en mars 1736.'),
+ ('d','bapteme-suzanne-almies-vebron-1736-03-11'),
+ ('t','Vers 1752, Suzanne quitte les Cévennes pour les Hermaux, sur l’Aubrac. En 1762, elle y épouse Jean Vayssade. Ses parents sont alors morts tous les deux.'),
+ ('d','mariage-jean-vayssade-x-suzanne-almies-les-hermaux-1762-10-20')],
+ sur='Le mariage de 1730 et son serment, le baptême protestant de 1666, le baptême de Suzanne et son mariage aux Hermaux sont lus dans les registres.',suppose='Que les Almiès et les Lapise de nos mariés aient été protestants est très probable, sans être prouvé : aucune filiation n’est établie avec les personnes de 1666. Aucun galérien, prisonnier ou camisard de la famille n’a été trouvé.'))
