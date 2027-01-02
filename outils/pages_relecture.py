@@ -2174,3 +2174,202 @@ A('deces-antoinette-lamore-1830',"La mort d’Antoinette Lamore",
   ('epoux','La défunte',"le quinzième jour de ce mois, à neuf heures du matin, Antoinette Lamore","",[[912,257,1279,318]]),
   ('epoux','Son mari',"âgée de soixante dix ans, veuve de feu Jean Bourdeau, colon","",[[912,297,1277,335]])],
  apports=[['Lu',"La date, l’âge et le mari."],['À savoir',"L’acte ne nomme pas ses parents."]])
+
+A('mariage-simon-pery-x-marie-briffoteau-neuilly-saint-front-1691-04-30',"Le mariage de Simon Péry et Marie Briffoteau",
+ "Simon et Marie se marient à Neuilly-Saint-Front, dans la paroisse Saint-Front, le 30 avril 1691. Leur acte est en bas de la page de gauche.",[190,505,690,785],
+ [('date','La date',"Le trentiesme jour du mois d’apvril mil six cens quatre vingt et unze","",S(222,640,[(521,524)],11)+S(220,347,[(542,541)],11)),
+  ('epoux','Le marié',"Simon Péry, aagé de vingt quatre ans ou environ, de la parroisse du Mont Saint Remy de Nully","« Nully » est Neuilly. La ville a deux paroisses, Saint-Front et Saint-Remy-du-Mont.",S(488,648,[(558,556)],11)+S(216,668,[(575,574)],11)+S(216,390,[(594,593)],11)),
+  ('epoux','La mariée',"Marie Briffoteaux, aagée de vingt deux ans ou environ, de cette parroisse","",S(448,658,[(591,590)],11)+S(210,648,[(611,611)],11)),
+  ('temoin','Les signatures',"Trois témoins et le curé Dombras","Les mariés ne signent pas.",[[232,705,472,700,14],[310,732,400,725,18],[468,728,622,728,20],[206,752,400,752,20]])],
+ apports=[['Lu',"La date, les deux noms, les deux âges et les paroisses."],['À savoir',"L’acte ne nomme pas les parents. Simon serait né vers 1667 et Marie vers 1669."]])
+
+A('bapteme-simon-pery-neuilly-saint-front-1692-02-03',"Le baptême de Simon Péry",
+ "Simon, premier enfant de Simon Péry et de Marie Briffoteau, reçoit le baptême le 3 février 1692. Son acte est au milieu de la page de gauche.",[190,235,690,405],
+ [('date','La date',"Le troiziesme jour du mois de febvrier mil six cens quatre vingt et douze","",S(222,645,[(256,252)],11)+S(215,480,[(275,271)],11)),
+  ('epoux','L’enfant',"Simon","",S(296,345,[(295,294)],11)),
+  ('parent','Ses parents',"filz de Simon Péry et de Marie Briffoteaux, ses père et mère","Ils sont mariés depuis neuf mois.",S(352,645,[(293,287)],11)+S(213,498,[(314,309)],11)),
+  ('temoin','Le parrain et la marraine',"son parain Pierre […] ; sa maraine Élizabeth […], qui a déclaré ne sçavoir signé","Le parrain signe, la marraine non. Leurs noms de famille se lisent mal.",S(500,605,[(311,308)],11)+S(212,645,[(337,329)],11)+S(212,670,[(355,350)],11)),
+  ('temoin','Les signatures',"Le parrain et le curé Dombras","",[[212,390,345,394,13],[490,373,645,375,18]])],
+ apports=[['Lu',"La date, l’enfant et ses parents."],['À savoir',"Simon a vingt-cinq ans quand il épouse Marie Catherine Brigault, en octobre 1717."]])
+
+A('mariage-pierre-brigault-x-julienne-dieu-neuilly-saint-front-1689-06-20',"Le mariage de Pierre Brigault et Julienne Dieu",
+ "Pierre, clerc de la paroisse voisine, épouse Julienne le 20 juin 1689, deux mois après la mort de sa première femme. L’acte est au milieu de la page de gauche.",[130,237,675,560],
+ [('date','La date',"Le vingtiesme jour du mois de juin mil six cens quatre vingt et neuf","",S(178,645,[(255,250)],11)+S(168,292,[(273,269)],11)),
+  ('epoux','Le marié',"Pierre Brigault, aagé de quarante deux ans ou environ, de la parroisse du Mont Saint Remy de Nully","Il serait né vers 1647.",S(390,648,[(287,284)],11)+S(155,645,[(310,300)],12)+S(155,262,[(329,325)],12)),
+  ('epoux','La mariée',"Julienne Dieu, aagée de trente quatre ans ou environ, de cette parroisse","Elle serait née vers 1655.",S(325,640,[(326,319)],12)+S(168,455,[(352,345)],12)),
+  ('temoin','Les témoins',"présence d’Alexandre Brigault, Jean Brigault, Pierre Dieu, Louis Dieu […]","Alexandre est le frère du marié, d’après un acte d’avril 1689.",S(168,610,[(418,395)],12)+S(165,640,[(437,416)],12)),
+  ('temoin','Les signatures',"Trois Brigault et Louis Dieu","Chez le clerc, toute la famille sait écrire.",[[160,464,360,455,24],[370,455,628,445,24],[410,503,605,495,20],[165,510,350,508,20]])],
+ apports=[['Lu',"La date, les deux noms, les deux âges, les paroisses et les témoins."],['À savoir',"L’acte ne nomme pas les parents des mariés."]])
+
+A('mariage-francois-nicolas-lhermitte-x-marie-jeanne-petronille-girault-sommelans-1792-12-04',"Le mariage de François Nicolas Lhermitte et Pétronille Girault",
+ "Ils se marient à la mairie de Sommelans le 4 décembre 1792, l’an premier de la République. C’est un des tout premiers mariages civils du village.",[115,62,690,600],
+ [('date','La date',"Ce jourd’huy quatre décembre mil sept cent quatre vingt douze, l’an premier de la république françoise","L’officier écrit d’abord « vingt novembre », puis le raye.",S(222,648,[(83,82)],12)+S(203,628,[(103,102)],10)+S(200,275,[(124,124)],10)),
+  ('epoux','Le marié',"François Nicolas Lhermite, manouvrier, né le quinze février mil sept cent soixante six","« Nicolas » est ajouté dans la marge.",S(405,625,[(147,147)],11)+S(200,465,[(165,166)],11)+[[126,156,186,158,12]]),
+  ('parent','Ses parents',"son père Alexis Lhermitte, manouvrier, domicilié en la commune de Neuilly Saint Front, et Marie Jeanne Lebrun, sa mère","",S(468,648,[(168,167)],11)+S(198,648,[(181,186)],11)+S(198,370,[(203,203)],11)),
+  ('epoux','La mariée',"Marie Jeanne Pétronille Giraut, née le vingt sept may mil sept cent soixante six","Son acte de baptême dit le 25 mai.",S(222,635,[(222,226)],11)+S(198,402,[(242,241)],11)),
+  ('parent','Ses parents',"son père deffunt Pierre Girault et sa mère Genevière Grégoire, tous de la commune de Sommelan","",S(406,625,[(243,245)],11)+S(198,655,[(262,265)],11)),
+  ('temoin','Les témoins',"Pierre Louis Fiseux, garde champêtre, son beau père ; François Grégoire, oncle maternel de la fille","Pierre Louis est le second mari de sa mère.",S(345,640,[(285,285)],11)+S(200,658,[(305,306)],11)+S(200,658,[(325,326)],11)),
+  ('temoin','La signature du père',"Alexis Lhermitte","Le père du marié signe. Les mariés déclarent qu’ils ne savent pas écrire.",[[400,512,578,516,15]])],
+ apports=[['Lu',"Les noms, les dates de naissance et les quatre parents."],['À savoir',"Ce François est bien le père de Victor Bonaventure, né en 1807 : même village, même âge, même femme. On l’appelle parfois Alexis, comme son père."]])
+
+A('bapteme-francois-theodore-delahaye-parrain-lhermitte-marraine-girault-sommelans-1784-11-12',"Nicolas et Pétronille, parrain et marraine",
+ "Le 12 novembre 1784, à Sommelans, le fils d’un berger est baptisé. Son parrain et sa marraine ont dix-huit ans. Ils se marieront huit ans plus tard.",[695,545,1215,810],
+ [('date','La date',"L’an mil sept cent quatre vingt quatre, le douze de novembre","",S(705,1180,[(576,562)],13)+S(703,812,[(607,604)],12)),
+  ('epoux','L’enfant',"François Théodore, fils de Joseph Delahaye, berger en ce lieu, et de Charlotte Bluquette, son épouse","",S(953,1182,[(630,618)],12)+S(703,1195,[(663,648)],13)+S(703,910,[(694,688)],12)),
+  ('temoin','Le parrain',"le parrain a été Nicolas François Lhermitte","",S(922,1180,[(687,676)],12)+S(708,892,[(722,716)],12)),
+  ('temoin','La marraine',"la marraine a été Marie Jeanne Pétronille Giraut","",S(898,1180,[(714,702)],12)+S(700,972,[(751,746)],13)),
+  ('lieu','Ils ne signent pas',"lesquels ont déclaré ne sçavoir signer, de ce interpellé","",S(985,1180,[(744,737)],12)+S(698,1070,[(775,769)],13))],
+ apports=[['Lu',"Les noms du parrain et de la marraine, dans la même phrase."],['À savoir',"On choisit souvent pour parrain et marraine deux jeunes gens du village. Ceux-ci se marient le 4 décembre 1792."]])
+
+A('mariage-pierre-louis-fisseux-x-marie-genevieve-gregoire-veuve-girault-sommelans-1780-01-11',"Le second mariage de Marie Geneviève Grégoire",
+ "Veuve de Pierre Girault, Marie Geneviève se remarie à Sommelans le 11 janvier 1780. Sa fille Pétronille a treize ans.",[165,78,690,825],
+ [('date','La date',"L’an mil sept cent quatre vingt, le onze de janvier","",S(180,632,[(97,94)],12)),
+  ('epoux','Le marié',"Pierre Louis Fisseux, mannouvrier, agé d’environ quarante six ans","",S(436,632,[(220,219)],12)+S(182,552,[(251,246)],12)),
+  ('epoux','La mariée',"Marie Geneviève Grégoire, agée d’environ trente neuf ans, veuve de Pierre Giraut, mannouvrier, aussi de cette paroisse","",S(186,655,[(352,346)],12)+S(182,650,[(376,369)],12)+S(184,290,[(402,400)],12)),
+  ('parent','Son oncle',"Nicolas Viet, laboureur en ce lieu, oncle maternel de l’épouse","C’est le frère de sa mère, Marie Jeanne Viet.",S(570,635,[(506,505)],12)+S(184,630,[(541,533)],12)),
+  ('parent','Son frère et son beau-frère',"François Grégoire, mannouvrier à Maubry ; Pierre Bourniche, mannouvrier en ce lieu, beau frère","Maubry est un hameau de Neuilly-Saint-Front.",S(210,630,[(566,560)],12)+S(184,635,[(590,587)],12)+S(465,635,[(615,613)],12)+S(184,565,[(643,640)],12)),
+  ('temoin','Les signatures',"Viet, François Grégoire, Pierre Bourniche, Maugras, Pierre Fisseux","Maugras est le maître d’école. La mariée ne sait pas signer.",[[205,712,290,712,14],[182,745,378,732,16],[400,727,648,725,18],[180,780,295,778,15],[312,772,460,765,15]])],
+ apports=[['Lu',"La date, les mariés, le nom du premier mari et les liens des témoins."],['À savoir',"Pierre Louis devient le beau-père de Pétronille. Il est témoin à son mariage, en 1792."]])
+
+A('naissance-marie-jeanne-cecile-lhermitte-sommelans-1795-03-27',"La naissance de Marie Jeanne Cécile Lhermitte",
+ "Marie Jeanne Cécile, fille de François et de Pétronille, naît à Sommelans le 7 germinal an III, c’est-à-dire le 27 mars 1795. Son acte est au milieu de la page de gauche.",[90,265,680,725],
+ [('date','La date',"Ce jourd’huy sept germinal l’an trois de la république","",S(170,628,[(286,293)],12)),
+  ('parent','Le père',"Pierre François Lhermitte, manouvrié demeurant en cette commune","L’officier se trompe de premier prénom : c’est François Nicolas.",S(520,628,[(342,344)],10)+S(166,628,[(357,358)],9)),
+  ('epoux','L’enfant',"une fille née le sept germinal, trois et demy du matin […] Marie Jeanne Cécile","",S(345,612,[(508,509)],10)+S(160,395,[(523,523)],10)+S(443,605,[(561,566)],10)+S(160,300,[(573,573)],10)),
+  ('parent','La mère',"Marie Jeanne Pétronille Giro, sa femme","L’officier écrit le nom comme il l’entend : Giro pour Girault.",S(158,490,[(539,545)],11)),
+  ('temoin','Un témoin',"Geneviève Cécile Aurelle Giro, fille de défunt Pierre Giro et Geneviève Grégoire","Elle a les mêmes parents que la mère. C’est sa sœur, et l’enfant porte son prénom, Cécile.",S(372,625,[(380,380)],9)+S(166,585,[(395,397)],10)+S(166,325,[(417,415)],11))],
+ apports=[['Lu',"La date, l’enfant, ses deux parents et sa tante."]],
+ mots=[['Germinal',"Mois du calendrier révolutionnaire, de la fin mars à la mi-avril."]])
+
+A('bapteme-marie-jeanne-petronille-girault-sommelans-1766-05-25',"Le baptême de Marie Jeanne Pétronille Girault",
+ "Marie Jeanne Pétronille naît et reçoit le baptême à Sommelans le 25 mai 1766. Son acte est le premier de l’année, en bas de la page de droite.",[765,595,1275,850],
+ [('date','La date',"L’an mil sept cent soixante six, le vingt cinq de may, est née et le même jour a été baptisée","",S(785,1235,[(606,620)],12)+S(785,1115,[(634,650)],12)),
+  ('epoux','L’enfant',"Marie Jeanne Pétronille","",S(868,1052,[(667,676)],12)),
+  ('parent','Ses parents',"fille de Pierre Giraut, mannouvrier, et de Geneviève Grégoire, son épouse","",S(1062,1205,[(678,684)],12)+S(780,1210,[(692,708)],13)+S(783,842,[(716,718)],12)),
+  ('temoin','Le parrain et la marraine',"le parrain a été Pierre Ducrocq, la marraine Marie Jeanne Grégoire, qui ont signez avec nous","Un Pierre Ducrocq est aussi témoin à son mariage, en 1792.",S(848,1190,[(722,738)],12)+S(783,1235,[(752,768)],13)),
+  ('temoin','Les signatures',"Pierre Ducrocq, Marie Jeanne Grégoire","Une femme de la famille sait écrire son nom.",[[768,830,948,832,14],[950,832,1215,818,16]])],
+ apports=[['Lu',"La date, l’enfant, ses deux parents, le parrain et la marraine."]])
+
+A('bapteme-francois-nicolas-lhermitte-neuilly-saint-front-1766-02-16',"Le baptême de François Nicolas Lhermitte",
+ "François Nicolas naît à Neuilly-Saint-Front le 15 février 1766 et reçoit le baptême le lendemain. Son acte, à l’encre pâle, porte le numéro 23, en bas de la page de gauche.",[130,500,715,785],
+ [('date','La date',"L’an mil sept cens soixante six, le seizième jour de février, est né d’hier à sept heures du matin","Il est donc né le 15 février.",S(248,712,[(523,521)],12)+S(248,670,[(550,545)],12)),
+  ('epoux','L’enfant',"François Nicolas","",S(245,420,[(603,598)],12)),
+  ('parent','Ses parents',"fils d’Alexis Lhermitte, manouvrier, et de Marie Jeanne Lebrun, ses père et mère, de cette paroisse","",S(422,708,[(598,591)],12)+S(252,708,[(625,608)],12)),
+  ('temoin','Le parrain et la marraine',"le parrain François Viet, la marraine Marie Marguerite […], qui ont déclaré ne savoir signer","Les Viet sont la famille du beau-père d’Alexis.",S(320,695,[(647,633)],12)+S(246,705,[(675,660)],12))],
+ apports=[['Lu',"La date, l’enfant et ses deux parents. La date de naissance est celle que donne l’acte de mariage de 1792."],['Mal lisible',"Le nom de la marraine."]])
+
+A('mariage-pierre-girault-x-marie-genevieve-gregoire-sommelans-1761-11-17-p1',"Le mariage de Pierre Girault et Marie Geneviève Grégoire, première page",
+ "Pierre Girault, né à Chézy-en-Orxois, se marie à Sommelans le 17 novembre 1761. L’acte commence en bas de la page de droite.",[705,600,1225,815],
+ [('date','La date',"L’an mil sept cent soixante un, le dix sept de novembre","",S(710,1160,[(622,620)],12)+S(716,805,[(655,654)],12)),
+  ('epoux','Le marié',"Pierre Giraut, mannouvrier, natif de Chézy en Orxois, né le trente janvier mil sept cent trente cinq","La date est exacte : son acte de baptême existe.",S(850,1180,[(683,680)],12)+S(718,1185,[(710,705)],12)+S(718,815,[(740,737)],12)),
+  ('parent','Ses parents',"fils majeur des deffunts Pierre Giraut, mannouvrier, et d’Antoinette Dufresne, tous deux morts à Chézy en Orxois","Il a vingt-six ans et n’a plus ses parents.",S(820,1180,[(738,730)],12)+S(718,1165,[(772,763)],12)+S(718,975,[(800,794)],12))],
+ apports=[['Lu',"La date, le marié, sa date de naissance et ses parents."],['À savoir',"La suite de l’acte, avec la mariée, est sur la page suivante."]])
+
+A('mariage-pierre-girault-x-marie-genevieve-gregoire-sommelans-1761-11-17-p2',"Le mariage de Pierre Girault et Marie Geneviève Grégoire, seconde page",
+ "La suite de l’acte nomme la mariée, ses parents et les témoins. Elle remplit la page de gauche.",[150,90,690,825],
+ [('epoux','La mariée',"Marie Geneviève Grégoire, née le vingt huit septembre mil sept cent quarante un","« Marie » est le dernier mot de la page d’avant. Elle a vingt ans.",S(175,648,[(106,102)],12)+S(172,408,[(134,131)],12)),
+  ('parent','Ses parents',"fille mineure de deffunt Simon Grégoire, mannouvrier, et de Marie Jeanne Viet […], tous deux de cette paroisse","",S(412,650,[(131,128)],12)+S(172,650,[(168,155)],12)+S(175,620,[(197,187)],12)),
+  ('temoin','Le tuteur du marié',"François Dufresne, mannouvrier, demeurant à Monmarlet, hameau de Damard, tuteur de l’époux","C’est un parent de sa mère, Antoinette Dufresne.",S(390,655,[(468,462)],12)+S(172,645,[(505,487)],12)+S(178,285,[(531,528)],12)),
+  ('parent','Le consentement de la mère',"Marie Jeanne Viet, de cette paroisse, mère de l’épouse","",S(300,650,[(527,512)],12)+S(172,335,[(560,554)],12)),
+  ('temoin','Un oncle',"Nicolas Viet, mannouvrier en ce lieu, oncle maternel de l’épouse","",S(475,628,[(579,570)],12)+S(172,650,[(618,595)],12)),
+  ('temoin','Les signatures',"Jary, Chain, Pierre Maugras clerc, Nicolas Viet, Joseph Viet […]","La mariée déclare qu’elle ne sait pas signer.",[[500,740,605,738,18],[155,772,450,768,14],[450,763,578,760,13],[152,800,272,790,12]])],
+ apports=[['Lu',"La mariée, sa date de naissance, ses parents, le tuteur et l’oncle."]])
+
+A('mariage-simon-gregoire-x-marie-jeanne-viet-sommelans-1741-06-27',"Le mariage de Simon Grégoire et Marie Jeanne Viet",
+ "Un charretier et une servante se marient à Sommelans le 27 juin 1741. L’acte, d’une écriture très serrée, est au milieu de la page de gauche.",[170,270,690,480],
+ [('date','La date',"L’an mil sept cent quarante et un, le vingt septième jour du mois de juin","",S(182,655,[(290,280)],9)),
+  ('epoux','Le marié',"Simon Gringoire, fils de deffunt Louis Gringoire, vivant chartier, et de deffunte Magdelaine Després, ses père et mère, agé de vingt quatre ans","Le curé écrit Gringoire. Les actes suivants écrivent Grégoire.",S(478,655,[(300,294)],8)+S(188,658,[(321,306)],9)),
+  ('lieu','Son métier',"chartier domestique de la paroisse du Mont Saint Remy de Neuilly","Il conduit les charrettes d’un maître.",S(190,560,[(335,321)],9)),
+  ('epoux','La mariée',"Marie Jeanne Viet, fille de deffunt George Viet, vivant laboureur à Sommelan, et de Marie Jeanne Lebrun, […] agée de vingt deux ans environ, servante","Elle a en fait vingt ans : son baptême est d’août 1720.",S(560,658,[(320,317)],9)+S(190,658,[(349,332)],9)+S(190,500,[(365,353)],9)),
+  ('temoin','Les signatures',"Louis Lebrun, Nicolas Viet, Gilles Viet, François Herbelin, le maître d’école et le curé","",[[335,402,455,400,14],[455,398,658,402,13],[198,424,292,421,10],[330,430,560,422,13],[190,450,650,452,13]])],
+ apports=[['Lu',"La date, les mariés, leurs quatre parents et leurs métiers."],['À savoir',"Marie Geneviève, leur première fille, naît trois mois plus tard."]])
+
+A('bapteme-pierre-girault-chezy-en-orxois-1735-01-30',"Le baptême de Pierre Girault",
+ "Pierre naît et reçoit le baptême à Chézy-en-Orxois le 30 janvier 1735. Son acte est le dernier de la page de droite.",[680,595,1195,745],
+ [('date','La date',"L’an mil sept cent trente cinq, le trente jour de janvier, est né et le même jour a été bâtizé","",S(690,1168,[(612,612)],12)+S(688,925,[(632,632)],11)),
+  ('epoux','L’enfant',"Pierre","",S(695,790,[(649,649)],11)),
+  ('parent','Ses parents',"fils de Pierre Giraux et d’Antoinette Dufrene, ses père et mère, mariés ensemble","Ils sont mariés depuis neuf mois.",S(798,1145,[(651,651)],11)+S(686,1065,[(674,674)],11)),
+  ('temoin','Le parrain et la marraine',"le parrein Pierre Brulez, qui a signé, la marreine Madeleine Dufrene, qui a déclaré ne savoir signer","",S(1066,1172,[(673,673)],11)+S(688,1135,[(693,693)],11)+S(688,1170,[(714,713)],11)),
+  ('temoin','Les signatures',"Pierre Brulez et le vicaire Lemaire","",[[692,732,862,734,13],[890,732,1052,730,15]])],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."],['À savoir',"C’est la date que Pierre donne à son mariage, vingt-six ans plus tard."]])
+
+A('mariage-pierre-girault-x-antoinette-dufresne-chezy-en-orxois-1734-05-04',"Le mariage de Pierre Girault et Antoinette Dufresne",
+ "Pierre, veuf, se remarie à Chézy-en-Orxois le 4 mai 1734. L’acte est en bas de la page de gauche.",[165,410,705,752],
+ [('date','La date',"L’an mil sept cent trente quatre, le quatrième jour de may","",S(172,650,[(428,427)],12)+S(178,218,[(450,450)],11)),
+  ('epoux','Le marié',"Pierre Giraux, veuf de feüe Françoise Thomas, d’une part","L’acte ne dit ni son âge ni ses parents.",S(178,668,[(540,540)],13)),
+  ('epoux','La mariée',"Antoinette Dufrene, fille de Jean Dufrene et de deffunte Antoinette Lourdelet, tous deux de cette parroisse","",S(188,690,[(568,568)],13)+S(168,660,[(597,595)],13)+S(185,325,[(620,619)],11)),
+  ('temoin','Les signatures',"Jean Dufresne, Pierre Dufresne, Lourdelet […]","Le père signe. Les mariés déclarent ne pas savoir écrire.",[[400,684,545,685,13],[200,715,418,710,14],[425,714,560,708,15]])],
+ apports=[['Lu',"La date, les mariés, la première femme de Pierre et les parents d’Antoinette."]])
+
+A('bapteme-marie-jeanne-viet-sommelans-1720-08-27',"Le baptême de Marie Jeanne Viet",
+ "Marie Jeanne reçoit le baptême à Sommelans le 27 août 1720. Son acte est le dernier de la page de droite.",[665,655,1180,725],
+ [('date','La date',"Le vingt septième aoust mil sept cent vingt","",S(676,920,[(667,670)],9)),
+  ('epoux','L’enfant',"Marie Jeanne","",S(945,1045,[(672,673)],9)),
+  ('parent','Ses parents',"fille de George Viet et de Marie Jeanne Lebrun, ses père et mère","",S(1047,1152,[(673,675)],9)+S(678,880,[(683,689)],9)),
+  ('temoin','Le parrain et la marraine',"le parrain Antoine Le Febvre, la marraine Marie Bourgeois, qui ont déclaré ne sçavoir écrire","La lecture des deux noms n’est pas certaine.",S(880,1152,[(689,697)],9)+S(678,930,[(704,706)],9))],
+ apports=[['Lu',"La date, l’enfant et ses deux parents."]])
+
+A('mariage-alexis-lhermitte-x-marie-jeanne-lebrun-neuilly-saint-front-1760-04-15',"Le mariage d’Alexis Lhermitte et Marie Jeanne Lebrun",
+ "Alexis, de Sommelans, épouse Marie Jeanne à Neuilly-Saint-Front le 15 avril 1760. L’acte porte le numéro 44. Il finit en haut de la page de droite, avec les signatures.",[140,90,1275,735],
+ [('date','La date',"L’an mil sept cens soixante, le quinze avril","",S(172,545,[(298,293)],12)),
+  ('epoux','Le marié',"Alexis Lhermite, fils mineur de deffunt Alexis Lhermite et de Marguerite Frais, ses père et mère, de la paroisse de Sommelan","« Mineur » veut dire moins de vingt-cinq ans. La lecture de « Frais » n’est pas certaine.",S(412,688,[(360,355)],12)+S(186,678,[(398,385)],12)+S(186,392,[(429,421)],12)),
+  ('epoux','La mariée',"Marie Jeanne Lebrun, fille majeure de deffunt Jean Lebrun et de Marguerite Guyot, de cette paroisse","",S(515,684,[(418,414)],12)+S(186,684,[(458,443)],12)+S(190,318,[(486,481)],12)),
+  ('temoin','Les témoins',"Nicolas Viet, beau père de l’époux, Jean Demoncy, marchand, son parrain, Michel […], frère de l’épouse","La mère d’Alexis s’est donc remariée avec Nicolas Viet.",S(372,674,[(688,677)],12)+S(198,675,[(721,706)],13)),
+  ('temoin','Les signatures des mariés',"Alexis Lhermitte, Marie Jeanne Lebrun","Ils savent tous les deux écrire leur nom.",[[893,214,1052,207,14],[1073,231,1258,228,13]]),
+  ('temoin','Le beau-père',"Nicolas Viet","",[[1058,208,1188,203,13]])],
+ apports=[['Lu',"La date, les mariés, leurs quatre parents et le remariage de la mère d’Alexis."],['Lecture probable',"Le nom de famille de Marguerite, et celui de Michel."]])
+
+A('mariage-pierre-chenu-x-marie-louise-despres-grand-rozoy-1741-01-24',"Le mariage de Pierre Chenu et Marie Louise Després",
+ "Un maréchal-ferrant de Villeneuve-sur-Fère épouse la fille d’un laboureur de Cordoux, à Grand-Rozoy, le 24 janvier 1741. L’acte remplit la page de gauche.",[320,115,735,655],
+ [('date','La date',"L’an mil sept cent quarante et un, le vingt quatre janvier","",S(332,725,[(138,137)],12)+S(334,605,[(156,153)],12)),
+  ('epoux','Le marié',"Pierre Michel Chenu, garçon majeur","« Majeur » veut dire vingt-cinq ans ou plus.",S(638,725,[(178,173)],11)+S(328,650,[(213,194)],12)),
+  ('parent','Ses parents',"fils de deffunt Pierre Chenu et de Marie Thérèse Bou[…], ses père et mère, de la paroisse de Vilneuve sur Fère","Le nom de la mère disparaît dans la reliure.",S(652,725,[(194,190)],11)+S(332,725,[(233,205)],12)+S(333,722,[(250,218)],12)+S(338,630,[(270,245)],12)),
+  ('epoux','La mariée',"Marie Louise Després","",S(662,725,[(242,236)],11)+S(334,495,[(291,272)],12)),
+  ('parent','Ses parents',"fille de Jean Després, laboureur, et de Marie Bouton, ses père et mère, de cette paroisse","",S(497,722,[(271,250)],12)+S(334,712,[(314,272)],12)+S(338,722,[(336,285)],12)),
+  ('temoin','Les signatures',"Jean Després, Pierre Chenu […]","Le beau-père et le marié signent tous les deux.",[[338,614,442,608,14],[468,637,592,632,15]])],
+ apports=[['Lu',"La date, les mariés, le père du marié et les deux parents de la mariée."],['Mal lisible',"Le nom de famille de la mère de Pierre."],['À savoir',"Cordoux est un hameau de Grand-Rozoy."]])
+
+A('bapteme-marie-louise-despres-grand-rozoy-1717-09-29',"Le baptême de Marie Louise Després",
+ "Marie Louise naît et reçoit le baptême à Grand-Rozoy le 29 septembre 1717. Son acte est au milieu de la page de droite.",[695,195,1125,425],
+ [('date','La date',"L’an mil sept cens dix sept, le vingt neuf septembre","",S(712,1118,[(237,207)],12)+S(718,835,[(259,250)],12)),
+  ('parent','Ses parents',"la fille de Jean Desprez, laboureur, demeurant à Cordoü, et de Marie Bouton, sa femme","",S(716,1112,[(298,265)],12)+S(718,1108,[(320,285)],12)+S(718,772,[(338,334)],11)),
+  ('epoux','L’enfant',"on luy a imposé le nom de Marie Louise","",S(780,1108,[(333,304)],12)+S(718,832,[(359,350)],12)),
+  ('temoin','Le parrain et la marraine',"le parrein Antoine Després, la marreine Marguerite Cu[…], lesquels ont déclaré tous deux ne sçavoir signé","La fin du nom de la marraine se lit mal.",S(838,1118,[(348,318)],12)+S(718,1090,[(382,342)],13))],
+ apports=[['Lu',"La date, l’enfant, ses parents et le parrain."],['À savoir',"Marie Louise a vingt-trois ans quand elle épouse Pierre Chenu, en janvier 1741."]])
+
+A('bapteme-jean-pierre-chenu-villeneuve-sur-fere-1744-03-10',"Le baptême de Jean Pierre Chenu",
+ "Jean Pierre, fils du maréchal-ferrant de Villeneuve-sur-Fère, reçoit le baptême le 10 mars 1744. Son grand-père est son parrain. L’acte est en bas de la page de gauche.",[230,660,655,840],
+ [('date','La date',"Le dixiesme jour du mois de mars présente année 1744","",S(252,628,[(692,668)],12)+S(254,295,[(716,714)],11)),
+  ('epoux','L’enfant',"Jean Pierre","",S(510,622,[(699,689)],12)),
+  ('parent','Ses parents',"fils de Pierre Chenu, mareschal, et de Marie Louise Després, son espouse","",S(256,625,[(738,709)],12)+S(258,498,[(758,742)],12)),
+  ('parent','Le parrain, son grand-père',"le parain Jean Després, laboureur à Cordoü, paroisse du Grand Rozoy","",S(502,632,[(742,733)],12)+S(262,632,[(778,750)],12)+S(266,328,[(803,798)],11)),
+  ('temoin','La marraine',"Marie Catherine Chenu","Une parente du père, sans doute sa sœur.",S(440,632,[(789,773)],12)),
+  ('temoin','Les signatures',"Jean Després et Marie Catherine Chenu","",[[284,829,398,822,11],[398,812,592,795,14],[430,830,542,824,12]])],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."],['À savoir',"Cet acte relie les deux villages : le père de Marie Louise est bien le laboureur de Cordoux."]])
+
+A('bapteme-jean-francois-chenu-villeneuve-sur-fere-1747-01-17',"Le baptême de Jean François Chenu",
+ "Jean François, frère de Jean Pierre, reçoit le baptême à Villeneuve-sur-Fère le 17 janvier 1747. L’acte est serré sous le titre du registre, en bas de la page de droite.",[700,640,1230,815],
+ [('date','La date',"Le dix sept du mois de janvier 1747","",S(755,1038,[(677,660)],11)),
+  ('epoux','L’enfant',"Jean François","",S(838,950,[(692,685)],11)),
+  ('parent','Ses parents',"fils de Pierre Chenu, mareschal, et de Marie Louise Després, son espouse","",S(952,1205,[(686,671)],11)+S(758,1080,[(717,699)],11)),
+  ('temoin','Le parrain et la marraine',"François Donjon, mareschal à Coincy ; la marainne, épouse dudit Donjon","Le parrain a le même métier que le père, dans un bourg voisin.",S(765,1195,[(733,710)],11)+S(763,1215,[(757,728)],11)),
+  ('temoin','Les signatures',"Marie Madeleine […], Donjon et le curé","",[[843,774,1102,760,15],[1122,753,1222,743,13]])],
+ apports=[['Lu',"La date, l’enfant, ses parents et le parrain."]])
+
+A('bapteme-jeanne-chenu-villeneuve-sur-fere-1748-11-24',"Le baptême de Jeanne Chenu",
+ "Jeanne, fille du maréchal-ferrant de Villeneuve-sur-Fère, naît le 23 novembre 1748 et reçoit le baptême le lendemain. C’est probablement Marie Jeanne Chenu, la femme de Jean Louis Gadiot.",[755,395,1215,625],
+ [('date','La date',"Le vingt quatre du mois de novembre présente année 1748, a esté baptisée, née la veille","",S(775,1198,[(416,405)],12)+S(772,1185,[(439,427)],12)),
+  ('epoux','L’enfant',"Jeanne","",S(775,848,[(466,463)],12)),
+  ('parent','Ses parents',"fille de Pierre Chenu, mareschal, et de Marie Louise Després, son espouse","",S(855,1190,[(463,451)],12)+S(778,1185,[(492,477)],12)),
+  ('temoin','Le parrain et la marraine',"Jean […] Dubourg, laboureur de cette paroisse ; Jeanne Vaudron, fermière de Combernon","Combernon est une ferme près de Villeneuve-sur-Fère.",S(775,1180,[(516,504)],12)+S(772,1165,[(542,530)],12)+S(772,1195,[(568,552)],12)),
+  ('temoin','Les signatures',"Dubourg et Jeanne Vaudron","",[[785,602,918,595,16],[933,594,1155,590,16]])],
+ apports=[['Lu',"La date, l’enfant, ses parents, le parrain et la marraine."],['Pas certain',"L’acte dit « Jeanne », pas « Marie Jeanne ». Aucune autre fille du couple ne porte ce prénom dans le registre de 1743 à 1749. L’âge donné à son décès, 39 ans en 1786, est proche du sien."]])
+
+A('naissance-jean-marie-auguste-dugue-neuilly-saint-front-1805-03-28',"La naissance de Jean Marie Auguste Dugué",
+ "Jean Marie Auguste, frère aîné de Félicité Dugué, naît à Remonvoisin le 7 germinal an XIII, c’est-à-dire le 28 mars 1805. Son acte, le numéro 76, est au milieu de la page de droite.",[725,245,1270,665],
+ [('date','La date',"L’an treize, le sept germinal, à trois heures après midi","",S(868,1232,[(262,262)],11)+S(828,860,[(290,290)],10)),
+  ('parent','Le père',"Louis Sébastien Dugué, manouvrier à Remonvoisin, commune de Neuilly","Remonvoisin est un hameau de Neuilly-Saint-Front.",S(898,1232,[(338,337)],11)+S(815,945,[(362,362)],11)),
+  ('epoux','L’enfant',"né le sept germinal an treize, à quatre heures du matin […] Jean Marie Auguste","",S(875,1245,[(386,384)],11)+S(1160,1255,[(432,432)],11)+S(818,950,[(464,462)],11)),
+  ('parent','La mère',"Marie Madeleine Dollet, sa femme","",S(1005,1258,[(407,406)],11)),
+  ('temoin','La signature du père',"Louis Sébastien Dugué","Le père sait écrire.",[[982,588,1192,583,14]])],
+ apports=[['Lu',"La date, l’enfant et ses deux parents."],['À savoir',"Ses parents sont déjà mariés en mars 1805. Leur mariage n’est ni à Neuilly, ni à Latilly."]])

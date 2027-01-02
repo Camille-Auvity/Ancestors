@@ -831,9 +831,35 @@ Veuve en 1873, elle meurt en janvier 1887. L’acte lui donne 84 ans ; née en 1
 @mlacas
 Marie naît à Saint-Laurent-d'Olt. À 21 ans, elle y épouse Antoine Kanglès, un menuisier venu de Rodez. Leur fille Marie naît en 1838. Elle est encore en vie en 1857, quand cette fille se marie à son tour.
 @frlher
-François, qu’on appelle aussi Alexis, est manouvrier : il travaille de ses mains, à la journée. Il a 41 ans en juin 1807, à la naissance de son fils Victor. Il ne sait pas signer. En février 1836, il consent au mariage de son fils.
+François Nicolas naît à Neuilly-Saint-Front le 15 février 1766. À dix-huit ans, il est parrain à Sommelans, avec Pétronille Girault comme marraine. Il l'épouse huit ans plus tard, le 4 décembre 1792, devant l'officier public. Son père signe l'acte, lui ne sait pas écrire. Il est manouvrier : il travaille de ses mains, à la journée. Une fille, Marie Jeanne Cécile, naît en 1795, et Victor en 1807. On l'appelle aussi Alexis, comme son père. En février 1836, il consent au mariage de Victor.
+@mldespres
+Marie Louise naît le 29 septembre 1717 à Cordoux, un hameau de Grand-Rozoy, où son père est laboureur. À vingt-trois ans, elle épouse Pierre Chenu, maréchal-ferrant, et le suit à Villeneuve-sur-Fère. Elle y fait baptiser cinq enfants en moins de six ans. Son père vient tenir l'un d'eux sur les fonts baptismaux, en mars 1744.
+@jdespres
+Jean est laboureur à Cordoux, un hameau de Grand-Rozoy : il cultive avec ses propres chevaux. Il marie sa fille Marie Louise à un maréchal-ferrant en janvier 1741. Trois ans plus tard, il est le parrain de son petit-fils Jean Pierre Chenu, à Villeneuve-sur-Fère. Il signe les deux actes.
+@mbouton
+Marie vit à Cordoux, à Grand-Rozoy, avec son mari laboureur. Elle y met au monde Marie Louise en septembre 1717 et un fils en octobre 1719.
+@alexlh
+Alexis est de Sommelans. Son père est mort, et sa mère s'est remariée avec Nicolas Viet. Il n'a pas vingt-cinq ans quand il épouse Marie Jeanne Lebrun, à Neuilly-Saint-Front, le 15 avril 1760. Son beau-père est là. Les deux mariés savent écrire et signent l'acte. En décembre 1792, manouvrier à Neuilly, il signe encore le mariage de son fils François.
+@mjlebrunl
+Marie Jeanne est de Neuilly-Saint-Front. Elle a plus de vingt-cinq ans quand elle épouse Alexis Lhermitte, en avril 1760. Son père est mort, son frère Michel est témoin. Elle signe l'acte de son nom entier, ce qui est rare pour une femme de son milieu. Son fils François naît en février 1766.
+@pgirault
+Pierre naît à Chézy-en-Orxois le 30 janvier 1735. Il perd ses deux parents avant ses vingt-six ans, et un Dufresne, de la famille de sa mère, devient son tuteur. Il se marie à Sommelans le 17 novembre 1761 et y travaille comme manouvrier. Sa fille Pétronille naît en 1766. Il est mort avant janvier 1780.
+@mggregoire
+Marie Geneviève naît à Sommelans le 28 septembre 1741. À vingt ans, elle épouse Pierre Girault, un orphelin venu de Chézy-en-Orxois. Devenue veuve, elle se remarie le 11 janvier 1780 avec Pierre Louis Fisseux, qui sera garde champêtre du village. Elle ne sait pas écrire, mais son frère et son oncle signent pour elle. Elle vit toujours à Sommelans en 1792.
+@pgirault0
+Pierre est veuf de Françoise Thomas quand il épouse Antoinette Dufresne, le 4 mai 1734, à Chézy-en-Orxois. Leur fils Pierre naît neuf mois plus tard. Il est manouvrier. Il meurt à Chézy avant 1761.
+@adufresne
+Antoinette épouse Pierre Girault, un veuf, à Chézy-en-Orxois en mai 1734. Son père signe l'acte, elle ne sait pas écrire. Elle meurt avant le mariage de son fils Pierre, en 1761.
+@sgregoire
+Simon est charretier : il conduit les charrettes d'un maître, à Neuilly-Saint-Front. Son père faisait le même métier. À vingt-quatre ans, il épouse Marie Jeanne Viet à Sommelans, le 27 juin 1741. Leur fille Marie Geneviève naît trois mois plus tard. Il est mort avant novembre 1761.
+@mjviet
+Marie Jeanne est la fille d'un laboureur de Sommelans. Elle y reçoit le baptême le 27 août 1720. Son père meurt, et elle part servir à Neuilly-Saint-Front. Elle revient se marier à Sommelans en juin 1741. Vingt ans plus tard, veuve, elle consent au mariage de sa fille Marie Geneviève.
+@gviet
+Georges est laboureur à Sommelans. Il y fait baptiser sa fille Marie Jeanne en août 1720. Il est mort quand elle se marie, en 1741. Son fils Nicolas sait écrire.
+@mjclh
+Marie Jeanne Cécile naît à Sommelans le 27 mars 1795, à trois heures et demie du matin. Sa tante Geneviève Cécile, témoin de l'acte, lui donne son prénom.
 @mjgirault
-Marie Jeanne, appelée aussi Pétronille, a 41 ans quand naît son fils Victor Lhermitte, en juin 1807. Elle est encore en vie au mariage de son fils, en 1836.
+Marie Jeanne Pétronille naît à Sommelans le 25 mai 1766. Son père meurt quand elle est encore enfant, et sa mère se remarie en janvier 1780. En 1784, elle est marraine avec François Lhermitte, qu'elle épouse en décembre 1792. Elle a 41 ans quand naît son fils Victor, en juin 1807. Elle est encore en vie à son mariage, en 1836.
 @lsdugue
 Louis Sébastien est manouvrier, puis domestique, à Remonvoisin, un hameau de Neuilly-Saint-Front. Il a 33 ans quand sa fille Félicité naît, en mars 1812. En 1836, il donne son consentement au mariage de sa fille avec Victor Lhermitte. Il sait signer.
 @mmdolle
@@ -849,17 +875,17 @@ Jean est manouvrier à Neuilly-Saint-Front. Il y épouse Marguerite Péry le 9 n
 @mpery
 Marie Marguerite reçoit le baptême à Neuilly-Saint-Front le 18 juillet 1723. Son parrain, Étienne de Bierve, est marchand bonnetier. Elle épouse Jean Bricoteau en novembre 1745, et son parrain signe l'acte comme témoin. Elle-même ne sait pas signer. Pierre Péry, parrain de son fils Jean Louis en 1751, signe l'acte.
 @spery
-Simon se marie à Neuilly-Saint-Front le 19 octobre 1717. Il ne sait pas écrire : il dessine ses initiales, S et P. Trois semaines plus tard, son frère François se marie à son tour. En janvier 1719, son frère Louis épouse la sœur de sa femme. Simon a au moins six enfants entre 1717 et 1726.
+Simon reçoit le baptême à Neuilly-Saint-Front le 3 février 1692. Il s'y marie le 19 octobre 1717, à vingt-cinq ans. Il ne sait pas écrire : il dessine ses initiales, S et P. Trois semaines plus tard, son frère François se marie à son tour. En janvier 1719, son frère Louis épouse la sœur de sa femme. Simon a au moins six enfants entre 1717 et 1726.
 @mcbrigot
 Marie Catherine reçoit le baptême à Neuilly-Saint-Front le 28 janvier 1695. Son père, le clerc de la paroisse, signe l'acte. Il est déjà mort quand elle épouse Simon Péry, en octobre 1717. Leur premier enfant, Simon, naît en décembre. Sa sœur Marie Marguerite épouse Louis Péry, le frère de Simon, quinze mois plus tard.
 @spery0
-Simon est le père de Simon, François, Louis et Rémy, tous mariés dans la paroisse Saint-Remy de Neuilly-Saint-Front entre 1717 et 1726.
+Simon a environ vingt-quatre ans quand il épouse Marie Briffoteau, le 30 avril 1691, à Neuilly-Saint-Front. Il vient de l'autre paroisse de la ville, Saint-Remy. Leur fils Simon naît neuf mois plus tard. Trois autres fils, François, Louis et Rémy, se marient aussi à Neuilly entre 1717 et 1726.
 @mbriffoteau
-Marie est la mère de Simon, François, Louis et Rémy Péry. Le curé écrit son nom « Brisfoteau ».
+Marie a environ vingt-deux ans à son mariage avec Simon Péry, en avril 1691. Elle est la mère de Simon, François, Louis et Rémy. Le curé écrit son nom « Brisfoteau » ou « Briffoteaux ».
 @pbrigault
-Pierre est le clerc de la paroisse Saint-Remy, à Neuilly-Saint-Front. Il aide le curé et sait écrire. De 1689 à 1699, sa signature, « Brigault, clerc », revient au bas des enterrements. En avril 1689, il enterre sa première femme, Catherine Ribaut. Il se remarie vite : en mars 1690, il fait baptiser Julienne, la fille qu'il a avec Julienne Dieu. Il est mort quand sa fille Marie Catherine se marie, en 1717.
+Pierre est le clerc de la paroisse Saint-Remy, à Neuilly-Saint-Front. Il aide le curé et sait écrire. De 1689 à 1699, sa signature, « Brigault, clerc », revient au bas des enterrements. En avril 1689, il enterre sa première femme, Catherine Ribaut. Deux mois plus tard, le 20 juin, il épouse Julienne Dieu. Il a environ quarante-deux ans. Leur première fille, Julienne, naît en mars 1690. Il est mort quand sa fille Marie Catherine se marie, en 1717.
 @jdieu
-Julienne épouse Pierre Brigault, le clerc de la paroisse, devenu veuf en 1689. Ils ont au moins sept enfants entre 1690 et 1697. Deux filles, Françoise et Angélique, meurent toutes petites. Elle voit ses filles Marie Catherine et Marie Marguerite épouser deux frères, Simon et Louis Péry. Elle meurt le 6 septembre 1721, vers soixante-cinq ans. On l'enterre le soir même, devant ses enfants.
+Julienne a environ trente-quatre ans quand elle épouse Pierre Brigault, le 20 juin 1689. Il est clerc de la paroisse et veuf depuis deux mois. Ils ont au moins sept enfants entre 1690 et 1697. Deux filles, Françoise et Angélique, meurent toutes petites. Elle voit ses filles Marie Catherine et Marie Marguerite épouser deux frères, Simon et Louis Péry. Elle meurt le 6 septembre 1721, vers soixante-cinq ans. On l'enterre le soir même, devant ses enfants.
 @mmbricoteau
 Marie Madeleine naît à Neuilly-Saint-Front le 30 novembre 1773. Ses parents s'installent à Ressons, un hameau de Latilly, quand elle est toute petite. Elle y meurt en août 1813. Elle était veuve depuis trois ans. Son fils Pierre Théodore Prévost épousera Anastasie Lefèvre en 1836.
 @anlefevre
@@ -1803,10 +1829,10 @@ Jean Louis Gadiot naît à Nanteuil-sur-Ourcq en juillet 1746, avec une sœur ju
 En 1783, à 36 ans, il va se marier à Villeneuve-sur-Fère avec Marie Jeanne Chenu, la fille du maréchal-ferrant. Leur fille Marie Jeanne naît l'année suivante.
 Marie Jeanne meurt en juillet 1786. Il se remarie avec Marianne Ribert et meurt à Nanteuil en mars 1802.
 @mchenu
-Marie Jeanne, qu'on appelle aussi Marianne, est la fille d'un maréchal-ferrant de Villeneuve-sur-Fère. Elle épouse Jean Louis Gadiot, jardinier, en avril 1783.
+Marie Jeanne, qu'on appelle aussi Marianne, est la fille d'un maréchal-ferrant de Villeneuve-sur-Fère. Elle est sans doute la petite Jeanne baptisée là en novembre 1748. Elle épouse Jean Louis Gadiot, jardinier, en avril 1783.
 Elle le suit à Nanteuil-sur-Ourcq, où naît leur fille en 1784. Elle y meurt en juillet 1786, vers 39 ans.
 @pchenu
-Pierre Chenu est maréchal-ferrant à Villeneuve-sur-Fère. En 1783, il assiste au mariage de sa fille Marie Jeanne avec un jardinier de Nanteuil-sur-Ourcq. Il signe « P chenu ».
+Pierre est maréchal-ferrant à Villeneuve-sur-Fère : il ferre les chevaux et forge les outils. En janvier 1741, il va se marier à Grand-Rozoy avec Marie Louise Després, la fille d'un laboureur. Son père est déjà mort. Cinq enfants sont baptisés à Villeneuve entre 1743 et 1748. Le parrain de l'un d'eux est maréchal, comme lui, à Coincy. En 1783, il assiste au mariage de sa fille Marie Jeanne avec un jardinier de Nanteuil-sur-Ourcq. Il signe « P chenu ».
 @lprevost
 Louis est manouvrier à Nanteuil-sur-Ourcq. Il s’y marie une première fois en juillet 1755, puis épouse Angélique Chenu à Brécy en novembre 1767. Aux deux mariages, il ne sait pas signer.
 Il meurt à Nanteuil en avril 1803.
